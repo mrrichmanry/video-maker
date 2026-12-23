@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Mac: downloads every new episode to ~/YouTube, checked once an hour while the computer is on.
+# Mac: downloads every new episode to ~/YouTube, checked once an hour while the computer is on. GitHub keeps each one for 2 days.
 # Once: install https://cli.github.com, then  gh auth login -h github.com -p https -w
 # Install or update:
 #   gh api repos/mrrichmanry/video-maker/contents/download/mac.sh -H "Accept: application/vnd.github.raw" | bash
@@ -13,18 +13,19 @@ gh=$(command -v gh) || { echo "Install https://cli.github.com first"; exit 1; }
 mkdir -p "$own" "$to" "$(dirname "$plist")"
 printf 'gh=%q; to=%q; list=%q\n' "$gh" "$to" "$own/done.txt" > "$own/fetch.sh"
 cat >> "$own/fetch.sh" <<'EOF'
-# fetches releases that are not in done.txt yet, so episodes you delete or move do not come back
+# fetches finished episodes (kept 2 days on GitHub) that are not in done.txt yet, so episodes you delete or move do not come back
 set -euo pipefail
 repo=mrrichmanry/video-maker; touch "$list"
-for name in $("$gh" api "repos/$repo/releases?per_page=100" --jq '.[] | select(.draft | not) | .tag_name'); do
-  grep -qxF -- "$name" "$list" && continue
-  if [ ! -e "$to/$name" ]; then
-    rm -rf "$to/.$name"
-    "$gh" release download "$name" --repo "$repo" --dir "$to/.$name"
-    mv "$to/.$name" "$to/$name"
-  fi
-  echo "$name" >> "$list"
-  osascript -e "display notification \"$name\" with title \"New episode\"" || true
+for id in $("$gh" api "repos/$repo/actions/artifacts?per_page=100" --jq '.artifacts[] | select((.expired | not) and (.name | startswith("episodes-"))) | .name | ltrimstr("episodes-")'); do
+  grep -qxF -- "$id" "$list" && continue
+  tmp=$(mktemp -d)
+  "$gh" run download "$id" --repo "$repo" --name "episodes-$id" --dir "$tmp/x"
+  for d in "$tmp"/x/*/; do
+    [ -d "$d" ] || continue
+    name=$(basename "$d"); [ -e "$to/$name" ] || mv "$d" "$to/$name"
+    osascript -e "display notification \"$name\" with title \"New episode\"" || true
+  done
+  rm -rf "$tmp"; echo "$id" >> "$list"
 done
 EOF
 cat > "$plist" <<EOF

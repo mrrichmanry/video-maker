@@ -1,27 +1,45 @@
 name: render
+# Builds the episode files a push adds or changes (or the ones named when run by hand) and keeps each finished
+# episode on the run's page as an artifact for 2 days, where download/mac.sh or download/windows.ps1 picks it up.
 on:
   push:
     branches: [main]
     paths: ["episodes/*.json"]
   workflow_dispatch:
+    inputs:
+      episodes: {description: "episode names, separated by spaces, e.g. sears 2026-12-23", required: true}
 permissions:
-  contents: write
-concurrency: render
+  contents: read
+concurrency:
+  group: render-${{ github.run_id }}
 jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
-      GH_TOKEN: ${{ github.token }}
+      ASKED: ${{ inputs.episodes }}
+      BEFORE: ${{ github.event.before }}
     steps:
       - uses: actions/checkout@v7
+        with: {fetch-depth: 0}
+      - name: Which episodes
+        id: which
+        run: |
+          if [ -n "$ASKED" ]; then names="$ASKED"
+          else names=$(git diff --name-only --diff-filter=AM "$BEFORE" "$GITHUB_SHA" -- 'episodes/*.json' 2>/dev/null | xargs -rn1 basename | sed 's/\.json$//' | tr '\n' ' '); fi
+          for n in $names; do [ -f "episodes/$n.json" ] || { echo "no file episodes/$n.json"; exit 1; }; done
+          echo "names=$names" >> "$GITHUB_OUTPUT"; echo "building: $names"
       - uses: actions/setup-python@v7
+        if: steps.which.outputs.names != ''
         with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v7
+        if: steps.which.outputs.names != ''
         with: {node-version: "22", cache: npm}
       - uses: actions/cache@v6
+        if: steps.which.outputs.names != ''
         with: {path: model, key: kokoro-1.0-birefnet-tiny}
       - name: Install
+        if: steps.which.outputs.names != ''
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           sudo fallocate -l 8G /more-memory && sudo chmod 600 /more-memory && sudo mkswap -q /more-memory && sudo swapon /more-memory
@@ -29,16 +47,19 @@ jobs:
           npm ci --no-audit --no-fund
           npx remotion browser ensure
           bash get_model.sh
-      - name: Build every episode that has no release yet
+      - name: Build
+        if: steps.which.outputs.names != ''
         run: |
-          failed=0
-          for f in episodes/*.json; do
-            name=$(basename "$f" .json)
-            gh release view "$name" >/dev/null 2>&1 && continue
-            if python -u episode.py build "$f"; then
-              gh release create "$name" out/"$name"/* --target "$GITHUB_SHA" --title "$(head -1 out/"$name"/upload.txt)" --notes-file out/"$name"/upload.txt
-            else
-              failed=1
-            fi
+          failed=0; mkdir -p done
+          for name in ${{ steps.which.outputs.names }}; do
+            if python -u episode.py build "episodes/$name.json"; then mv "out/$name" "done/$name"; else failed=1; fi
           done
           exit $failed
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.which.outputs.names != ''
+        with:
+          name: episodes-${{ github.run_id }}
+          path: done/
+          retention-days: 2
+          compression-level: 0
+          if-no-files-found: ignore

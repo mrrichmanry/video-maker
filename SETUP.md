@@ -5,11 +5,11 @@
 | 주제, 자료 조사, 대본, 팩트체크, 사진 고르기 | Claude 예약 작업 (이미 내는 구독) |
 | 사진 | 미국 의회도서관, 저작권 제한 없는 것만 |
 | 목소리, 콜라주 애니메이션, 효과음, 음악, 렌더링 | GitHub Actions |
-| 완성본 내려받기 | 네 컴퓨터가 한 시간마다 자동으로 |
+| 완성본 내려받기 | 네 컴퓨터가 한 시간마다 자동으로 (GitHub에 2일 보관) |
 | 유튜브 업로드 | 너 |
 
 ## 한 번만 할 일
-1. 자동 내려받기 (약 5분, 안 하면 GitHub의 Releases에서 직접 받는다). 로그인 정보는 네 컴퓨터 안에만 저장된다.
+1. 자동 내려받기 (약 5분, 안 하면 GitHub의 Actions 탭에서 render 실행을 눌러 맨 아래 Artifacts에서 직접 받는다. GitHub는 2일 동안만 둔다). 로그인 정보는 네 컴퓨터 안에만 저장된다.
    - Mac, 터미널에서 (`brew`가 없으면 https://cli.github.com 에서 설치 파일을 받는다):
 
          brew install gh
@@ -44,3 +44,6 @@
 ## 내 컴퓨터에서 직접 만들 때
     pip install -r requirements.txt && npm ci && npx remotion browser ensure && bash get_model.sh
     python episode.py build episodes/sears.json
+
+## 다시 만들기
+Actions 탭, render, Run workflow에서 `episodes` 칸에 파일 이름을 적는다 (예: `sears 2026-12-23`).
