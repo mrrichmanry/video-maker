@@ -1,0 +1,750 @@
+{
+ "title": "Only 1 in 10 Families Owned Stock in 1929. The Crash Hit Everyone.",
+ "description": "The Dow rose six-fold in the 1920s, much of it on borrowed money. In October 1929 it fell about a quarter in two days, and it took until 1954 to get back. Here's how a crash in something most families didn't own reached almost everyone.",
+ "tags": [
+  "1929 stock market crash",
+  "Black Tuesday",
+  "Great Depression",
+  "margin",
+  "Federal Reserve",
+  "Irving Fisher",
+  "economic history",
+  "Wall Street"
+ ],
+ "thumb": [
+  "1 in 10",
+  "owned stock",
+  "1929 crash"
+ ],
+ "thumb_item": "https://www.loc.gov/item/99471695/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In October nineteen twenty-nine, crowds gathered outside the New York Stock Exchange. Inside, prices were falling faster than almost anyone there had ever seen. People wanted to know if their money was gone.",
+   "item": "https://www.loc.gov/item/99471695/",
+   "caption": "Crowds outside the Stock Exchange, 1929",
+   "mood": "tense",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "Over two days, Monday and Tuesday, the market lost nearly a quarter of its value. And then it kept going down, on and off, for almost three more years.",
+   "item": "https://www.loc.gov/item/2017656750/",
+   "caption": "The Stock Exchange from Broad Street, 1917",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "Here's the strange part, and it's the key to the whole story. By one textbook's count, |only about one American household in *ten* even owned stock.",
+   "lines": [
+    "Only about",
+    "*1 in 10* households"
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "So how did a crash in something most families didn't own end up |hitting *almost* everyone? That's the real story, and it's a lot bigger than Wall Street.",
+   "lines": [
+    "Most didn't own stock",
+    "it hit *everyone*"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "Let's go through it. |The boom. |The warnings. |The crash. |The long slide. And |what we *learned*.",
+   "title": "The 1929 crash, start to finish",
+   "points": [
+    "The *boom*",
+    "The *warnings*",
+    "The *crash*",
+    "The long *slide*",
+    "The *lessons*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a party. |The |*boom*.",
+   "number": 1,
+   "title": "The boom",
+   "line": "1921 to *1929*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "In the nineteen twenties, Wall Street was the place to be. New companies, new products like radios and cars, and stock prices that seemed to only go one way. Up.",
+   "item": "https://www.loc.gov/item/00650146/",
+   "caption": "Wall and Broad Streets, New York, 1929"
+  },
+  {
+   "type": "line",
+   "say": "Look at the Dow Jones average. In August nineteen twenty-one, it stood at sixty-three. By September nineteen twenty-nine, it hit three hundred eighty-one. Then, by July nineteen thirty-two, it was down to |*forty-one*.",
+   "title": "Dow Jones Industrial Average",
+   "points": [
+    [
+     1921,
+     63
+    ],
+    [
+     1929,
+     381
+    ],
+    [
+     1932,
+     41
+    ]
+   ],
+   "min": 0,
+   "max": 420,
+   "decimals": 0,
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "Why was money so easy? The OpenStax textbook says the Fed kept interest rates low after a recession in the early twenties, and |the money supply grew by nearly *sixty* percent.",
+   "lines": [
+    "Money supply",
+    "up nearly *60%*"
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "stat",
+   "say": "That's |*six* times as high, in eight years. Imagine your savings doing that. It's easy to see why people wanted in.",
+   "kicker": "The Dow, 1921 to 1929",
+   "value": 6,
+   "suffix": "x",
+   "label": "up about, in eight years",
+   "tone": "gold",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "Prices came in over the ticker, a machine that printed every trade on a long paper tape. People crowded around them all day, watching the numbers go by.",
+   "item": "https://www.loc.gov/item/00650846/",
+   "caption": "A new stock ticker, 1926"
+  },
+  {
+   "type": "card",
+   "say": "And a lot of people bought with |borrowed *money*. It was called buying on margin, and it was perfectly legal.",
+   "lines": [
+    "Buying",
+    "on *margin*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how it worked. You'd put down |about ten *percent* of the price yourself. And you'd borrow |the other *ninety*, using the stock as collateral.",
+   "title": "Buying a stock on margin, percent",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Your own money",
+     "value": 10,
+     "tone": "teal"
+    },
+    {
+     "label": "Borrowed",
+     "value": 90,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "When prices go up, that's wonderful. A small rise makes you a lot of money, fast, and it feels like genius. |But when prices *fall*, the loan doesn't shrink. You still owe it.",
+   "lines": [
+    "Prices fall",
+    "the loan *doesn't*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Let's make it simple. Say you put up a hundred dollars and borrowed nine hundred. |If the stock falls *ten* percent, your whole hundred is gone. And you still owe the nine hundred.",
+   "lines": [
+    "A 10% drop",
+    "and your money's *gone*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Some of the country's biggest bankers cheered it on. Charles Mitchell, who ran National City Bank, encouraged people to buy stocks.",
+   "item": "https://www.loc.gov/item/2014713377/",
+   "caption": "Charles E. Mitchell, National City Bank",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "And here's an awkward detail. Mitchell was also |a director of the New York *Fed*, the bank that was supposed to keep things steady.",
+   "lines": [
+    "Also a director",
+    "of the New York *Fed*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "So did one of the most famous economists in America. Irving Fisher of Yale was a believer, and people listened to him.",
+   "item": "https://www.loc.gov/item/90711701/",
+   "caption": "Professor Irving Fisher of Yale",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "quote",
+   "say": "what looks like a permanently high plateau",
+   "text": "what looks like a permanently high plateau",
+   "by": "Irving Fisher, on stock prices, October 1929",
+   "reader": "man",
+   "pace": "slow",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "He said that in the middle of October nineteen twenty-nine. |About *two* weeks before the crash. It's one of the most famous bad calls in financial history.",
+   "lines": [
+    "Mid-October",
+    "about *2 weeks* to go"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "And he didn't back down. On October twenty-third, |he told a group of bankers in Washington he *still* believed in stocks. The economist John Kenneth Galbraith later called Fisher and Mitchell the two prophets of the boom.",
+   "lines": [
+    "The two prophets",
+    "of the *boom*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "chapter",
+   "say": "But not everyone was cheering. |The |*warnings*.",
+   "number": 2,
+   "title": "The warnings",
+   "line": "1929",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "A business writer named Roger Babson saw trouble coming. On September fifth, nineteen twenty-nine, he made a prediction.",
+   "item": "https://www.loc.gov/item/2014706447/",
+   "caption": "Roger Babson",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "And there had already been one warning. In Florida, a huge land boom |went *bust* in nineteen twenty-five and twenty-six, according to the textbook. Prices that only went up suddenly didn't.",
+   "lines": [
+    "Florida's land boom",
+    "went *bust*"
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "quote",
+   "say": "sooner or later a crash is coming, and it may be terrific",
+   "text": "sooner or later a crash is coming, and it may be terrific",
+   "by": "Roger Babson, September 5, 1929",
+   "reader": "man",
+   "pace": "slow",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "Prices dropped sharply right after. People called it |the Babson *break*. Then they bounced back, and most people stopped worrying. Babson looked like a pessimist who'd guessed wrong.",
+   "lines": [
+    "The Babson",
+    "*break*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "Wall Street didn't slow down. The Stock Exchange was still hiring, and this is its own personnel office, in nineteen twenty-nine.",
+   "item": "https://www.loc.gov/item/92519176/",
+   "caption": "Stock Exchange personnel office, 1929"
+  },
+  {
+   "type": "card",
+   "say": "The Federal Reserve was worried too. In February nineteen twenty-nine, its board warned that its money |wasn't meant for *speculation*.",
+   "lines": [
+    "The Fed's money",
+    "*not* for speculation"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "The law was on the board's side. The Federal Reserve Act |barred the Fed from lending against paper used for *trading* stocks. But money moves around, and it's hard to tell what a loan is really for.",
+   "lines": [
+    "No Fed loans",
+    "for *trading* stocks"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "The Fed's board sat in Washington. Daniel Crissinger had chaired it earlier in the decade, from nineteen twenty-three to twenty-seven, while the boom was building.",
+   "item": "https://www.loc.gov/item/2014712299/",
+   "caption": "Daniel R. Crissinger, former Fed chairman"
+  },
+  {
+   "type": "card",
+   "say": "The board tried what it called direct action. It asked the regional Reserve Banks to |*deny* credit to banks that were lending to speculators.",
+   "lines": [
+    "Direct action",
+    "*deny* the credit"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "The New York Fed wanted something blunter. |It wanted to raise *interest* rates. The board turned it down again and again, through the spring and summer.",
+   "lines": [
+    "Raise rates?",
+    "*denied*, again and again"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "stat",
+   "say": "Finally, in August nineteen twenty-nine, the board agreed. New York's discount rate went up to |six *percent*.",
+   "kicker": "New York Fed, Aug. 1929",
+   "value": 6,
+   "suffix": "%",
+   "label": "discount rate, after months of asking",
+   "tone": "red",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "And there was a side effect nobody wanted. Because of the gold standard, |other countries had to raise their rates *too*. That helped push economies around the world into recession.",
+   "lines": [
+    "Other countries",
+    "had to follow *too*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "Overseas, things were cracking too. The textbook says |the London Stock Exchange *collapsed* on September twentieth, nineteen twenty-nine. Just over a month before New York.",
+   "lines": [
+    "London's exchange",
+    "*collapsed*"
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "And the market wasn't calm. Through September, prices jumped around, with sudden drops and quick rebounds. Wall Street was nervous, even if nobody wanted to say so out loud.",
+   "item": "https://www.loc.gov/item/00650326/",
+   "caption": "The New York Stock Exchange, 1921",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "chapter",
+   "say": "And then it broke. |The |*crash*.",
+   "number": 3,
+   "title": "The crash",
+   "line": "October *1929*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On Thursday, October twenty-fourth, the selling started in earnest. The OpenStax textbook says the exchange |lost *eleven* percent that day.",
+   "lines": [
+    "Thursday, October 24",
+    "down *11%*"
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "The biggest banks stepped in. Leaders from firms like J. P. Morgan, Chase National and National City bought big blocks of stock at high prices, to show the market they believed in it. It was meant to calm everyone down.",
+   "item": "https://www.loc.gov/item/99471908/",
+   "caption": "J. P. Morgan and Co., Wall and Broad Streets",
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "For a moment, it seemed to work. |But the Federal Reserve's historians are blunt about it. The effort *failed*.",
+   "lines": [
+    "The rescue",
+    "*failed*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "The next day, President Herbert Hoover went on the radio. He said the economy was on a sound and prosperous basis. He wanted people to stop panicking.",
+   "item": "https://www.loc.gov/item/2016889405/",
+   "caption": "Herbert Hoover speaking, 1929",
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "Later he'd call the economy |fundamentally *sound*. He wasn't wrong that factories and farms were still there. But confidence was gone, and that's hard to bring back with a speech.",
+   "lines": [
+    "Fundamentally",
+    "*sound*"
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "bars",
+   "say": "It didn't help. On Black Monday, October twenty-eighth, the Dow fell |nearly *thirteen* percent. On Black Tuesday, the next day, it fell |nearly *twelve* more.",
+   "title": "Black Monday and Black Tuesday, percent down",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Monday, Oct. 28",
+     "value": 13,
+     "tone": "red"
+    },
+    {
+     "label": "Tuesday, Oct. 29",
+     "value": 12,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "Think about that for a second. |Two days. A quarter of the market's value, *gone*.",
+   "lines": [
+    "Two days",
+    "a quarter, *gone*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "And the trading was frantic. On Black Tuesday, |more than sixteen million *shares* changed hands. A normal busy day was around three million. So that's more than five busy days, crammed into one.",
+   "kicker": "Traded on Black Tuesday",
+   "value": 16,
+   "suffix": " million",
+   "label": "shares, more than five busy days' worth",
+   "tone": "red",
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "The cartoonists gave it a name from an old Latin hymn. Dies irae, the day of wrath.",
+   "item": "https://www.loc.gov/item/96516489/",
+   "caption": "Oct. 29, dies irae, a cartoon, 1929"
+  },
+  {
+   "type": "card",
+   "say": "And the people who'd bought on margin got hit hardest. |When prices fell, their lenders wanted their *money*. Many had to sell at any price to pay them back, even stocks they'd wanted to keep.",
+   "lines": [
+    "Margin buyers",
+    "had to *sell*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Every one of those sales went out over the tickers, to brokers' offices all over the country. This is the Stock Exchange's central ticker control room.",
+   "item": "https://www.loc.gov/item/2013647237/",
+   "caption": "Ticker control room, Stock Exchange, 1922"
+  },
+  {
+   "type": "card",
+   "say": "That selling pushed prices down further. |Which forced more people to *sell*. It fed on itself, and nobody could stop it.",
+   "lines": [
+    "Selling caused",
+    "more *selling*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Money pulled out of stocks rushed into New York's banks. |But those banks had made millions in stock market *loans*, and their reserves ran short.",
+   "lines": [
+    "Banks ran",
+    "*short*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "Here, the Federal Reserve Bank of New York did something its historians now point to as the right move. It bought government bonds, sped up its lending to banks, and cut its interest rate.",
+   "item": "https://www.loc.gov/item/00650324/",
+   "caption": "The New York Stock Exchange, 1930",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "It promised banks it would supply |*whatever* reserves they needed. That kept the crash from turning into a banking panic right away, which could have been far worse.",
+   "lines": [
+    "Whatever",
+    "they *needed*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "And the Fed's board in Washington? |It said New York had gone *beyond* its authority. Even in a crisis, the Fed was arguing with itself.",
+   "lines": [
+    "Washington said",
+    "*too far*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "chapter",
+   "say": "But the damage didn't stop. |The long |*slide*.",
+   "number": 4,
+   "title": "The long slide",
+   "line": "1929 to *1954*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "By the middle of November, the Dow had lost |almost *half* its value.",
+   "kicker": "By mid-November 1929",
+   "value": 50,
+   "suffix": "%",
+   "label": "of the Dow's value, almost, gone",
+   "tone": "red",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "bars",
+   "say": "The OpenStax textbook puts it in dollars. On September first, stocks were worth about |sixty-four billion. By the end of November, about |*thirty* billion.",
+   "title": "Stock market value, billions of dollars",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "September 1, 1929",
+     "value": 64,
+     "tone": "gold"
+    },
+    {
+     "label": "November 30, 1929",
+     "value": 30,
+     "tone": "red"
+    }
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "Cartoonists tried to find something to laugh at. This one from late nineteen twenty-nine is called, I too know just how it feels to be hard hit.",
+   "item": "https://www.loc.gov/item/2016678861/",
+   "caption": "I, too, know how it feels to be hard hit, 1929"
+  },
+  {
+   "type": "photo",
+   "say": "And as the holidays came, another offered a cheerful Christmas carol. The joke wasn't hard to get. Nobody was feeling very cheerful.",
+   "item": "https://www.loc.gov/item/2016678885/",
+   "caption": "A cheerful Christmas carol, 1929"
+  },
+  {
+   "type": "card",
+   "say": "So how did this reach families who'd never owned a share? |Through what they *bought*.",
+   "lines": [
+    "Through what",
+    "people *bought*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "People who'd lost money, or were scared they might, stopped buying big things. |Cars. Appliances. *Furniture*. The things that keep factories running.",
+   "lines": [
+    "Big purchases",
+    "*stopped*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "Ford saw demand fall. It slowed production and sent workers home without pay. Here, Ford employees leave the plant in Detroit.",
+   "item": "https://www.loc.gov/item/2018649898/",
+   "caption": "Ford employees leaving the factory, Detroit",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "That's the chain. |Fewer cars sold meant fewer workers needed. Fewer paychecks meant less spending. And less spending meant fewer *sales* somewhere else.",
+   "lines": [
+    "Fewer sales",
+    "fewer *paychecks*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "By one measure, |fewer cars were built in November nineteen twenty-nine than in any month since November nineteen *nineteen*.",
+   "lines": [
+    "Fewest cars",
+    "in *ten* years"
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "bars",
+   "say": "And the jobs disappeared. The textbook counts |about one and a half million unemployed at the end of nineteen twenty-nine. A year later, |about four and a half *million*.",
+   "title": "Unemployed Americans, millions",
+   "items": [
+    {
+     "label": "End of 1929",
+     "value": 1.5,
+     "tone": "gold"
+    },
+    {
+     "label": "End of 1930",
+     "value": 4.5,
+     "tone": "red"
+    }
+   ],
+   "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "Those millions of people weren't all stockbrokers or investors. |Many of them had probably never bought a *share* in their lives. They lost their jobs anyway.",
+   "lines": [
+    "Never owned a share",
+    "lost the *job* anyway"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Lines for free food grew in the cities, as families ran out of money. This one formed beside the approach to the Brooklyn Bridge, in New York, in nineteen thirty.",
+   "item": "https://www.loc.gov/item/2017872383/",
+   "caption": "Bread line by the Brooklyn Bridge, 1930"
+  },
+  {
+   "type": "card",
+   "say": "Even so, by the fall of nineteen thirty, recovery seemed close. |Then the *banks* started failing, and that's a whole other story.",
+   "lines": [
+    "Recovery seemed close",
+    "then the *banks* failed"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "The Fed's historians say it was problems in the banking system, |not the crash *itself*, that turned the downturn into the Great Depression.",
+   "lines": [
+    "Not the crash itself",
+    "the *banks*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "line",
+   "say": "Here's the whole ride. Up to three hundred eighty-one in nineteen twenty-nine. Down to forty-one on July eighth, nineteen thirty-two, |*eighty-nine* percent below the peak. And only back to the top in nineteen fifty-four.",
+   "title": "Dow Jones Industrial Average",
+   "points": [
+    [
+     1929,
+     381
+    ],
+    [
+     1932,
+     41
+    ],
+    [
+     1954,
+     381
+    ]
+   ],
+   "min": 0,
+   "max": 420,
+   "decimals": 0,
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "stat",
+   "say": "And here's the hardest number of all. The Dow didn't get back to its nineteen twenty-nine high |until November nineteen fifty-*four*. Twenty-five years later.",
+   "kicker": "Back to the 1929 high",
+   "value": 25,
+   "suffix": " years",
+   "label": "later, in November 1954",
+   "tone": "red",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "By then, the trading floor looked a lot like it always had. But a whole generation had learned to be afraid of it, even decades later.",
+   "item": "https://www.loc.gov/item/2018727881/",
+   "caption": "New York Stock Exchange trading floor, 1955"
+  },
+  {
+   "type": "chapter",
+   "say": "So what do we take from it? |The |*lessons*.",
+   "number": 5,
+   "title": "The lessons",
+   "line": "Then and *now*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Economists still argue about it. Some, like Allan Meltzer, say the crash was |a *symptom* of a slowdown that had already started that summer, not the cause of it.",
+   "lines": [
+    "A symptom",
+    "not the *cause*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "list",
+   "say": "The Fed's historians draw two lessons. |Central banks should be careful about chasing stock prices, because bubbles are hard to *spot*. And |the damage can be contained, by making sure banks have the cash they need.",
+   "title": "The Fed's two lessons",
+   "points": [
+    "Bubbles are hard to *spot*",
+    "Keep the banks *supplied*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "quote",
+   "say": "irrational exuberance",
+   "text": "irrational exuberance",
+   "by": "Fed Chairman Alan Greenspan, December 5, 1996",
+   "reader": "man",
+   "pace": "slow",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "card",
+   "say": "Those two words came from Alan Greenspan in nineteen ninety-six. |Sixty-seven years after the crash, the Fed was still asking the same *question*. How do you tell when prices have gone too far?",
+   "lines": [
+    "Still asking",
+    "the same *question*"
+   ],
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "photo",
+   "say": "Every crash ends the same way, with somebody sweeping up the floor. And crashes keep coming. In October nineteen eighty-seven, the Dow fell twenty-two point six percent in a single day, more than either day in nineteen twenty-nine.",
+   "item": "https://www.loc.gov/item/2013646362/",
+   "caption": "Sweeping up the Stock Exchange floor, 1908",
+   "source": "Federal Reserve History, Stock Market Crash of 1929"
+  },
+  {
+   "type": "list",
+   "say": "So what's the takeaway for the rest of us? |Borrowed money cuts both ways. |When experts say prices can't fall, be careful. And |what happens on Wall Street *doesn't* stay on Wall Street.",
+   "title": "Three lessons from 1929",
+   "points": [
+    "Borrowed money cuts *both* ways",
+    "Beware \"can't fall\"",
+    "Wall Street *doesn't* stay there"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Remember, only about one family in ten owned stock. But almost every family felt the crash, in their paycheck, their bank and their town.",
+   "item": "https://www.loc.gov/item/2016889253/",
+   "caption": "Lou and Herbert Hoover, 1929"
+  },
+  {
+   "type": "card",
+   "say": "The market crashed in two days. |It took twenty-five *years* to come back.",
+   "lines": [
+    "Two days down",
+    "*25 years* back"
+   ]
+  }
+ ]
+}
