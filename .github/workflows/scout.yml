@@ -1,0 +1,47 @@
+# Photo search, photo check and scene preview on GitHub, for writers whose own computer cannot reach the Library of Congress.
+# Results land on the branch scout-results (out/, scout.log, photos.json), replaced on every run.
+name: scout
+on:
+  workflow_dispatch:
+    inputs:
+      find: {description: "searches, separated by ;", required: false, default: ""}
+      look: {description: "photo keys, separated by spaces", required: false, default: ""}
+      preview: {description: "episode file to preview, e.g. episodes/2026-12-24.json", required: false, default: ""}
+permissions:
+  contents: write
+concurrency: scout
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FIND: ${{ inputs.find }}
+      LOOK: ${{ inputs.look }}
+      PREVIEW: ${{ inputs.preview }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - uses: actions/setup-node@v7
+        if: inputs.preview != ''
+        with: {node-version: "22", cache: npm}
+      - uses: actions/cache@v6
+        with: {path: model, key: birefnet-tiny}
+      - name: Install
+        run: |
+          pip install -q numpy pillow opencv-python-headless onnxruntime
+          bash get_model.sh cutout
+          if [ -n "$PREVIEW" ]; then sudo apt-get install -y -qq ffmpeg >/dev/null; npm ci --no-audit --no-fund; npx remotion browser ensure; fi
+      - name: Run
+        run: |
+          set -o pipefail; : > scout.log
+          if [ -n "$FIND" ]; then IFS=';' read -ra W <<< "$FIND"; python -u episode.py find "${W[@]}" 2>&1 | tee -a scout.log || true; fi
+          if [ -n "$LOOK" ]; then read -ra K <<< "$LOOK"; python -u episode.py look "${K[@]}" 2>&1 | tee -a scout.log || true; fi
+          if [ -n "$PREVIEW" ]; then python -u episode.py preview "$PREVIEW" 2>&1 | tee -a scout.log || true; fi
+      - name: Save
+        run: |
+          mkdir -p /tmp/r/out && cp scout.log photos.json /tmp/r/ && cp out/*.jpg /tmp/r/out/ 2>/dev/null || true
+          [ -d out/check ] && mkdir -p /tmp/r/out/check && cp out/check/sheet*.jpg out/check/thumb.png /tmp/r/out/check/ 2>/dev/null || true
+          cd /tmp/r && git init -q -b scout-results && git add -A
+          git -c user.name=scout -c user.email=scout@users.noreply.github.com commit -qm "scout $GITHUB_RUN_ID"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" scout-results
