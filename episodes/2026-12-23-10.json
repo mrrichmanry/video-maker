@@ -1,0 +1,796 @@
+{
+ "title": "America Spent $375 Million on a Shortcut. Then Handed It Over.",
+ "description": "The French tried first and lost about 20,000 lives. Then the United States took over, beat yellow fever, rebuilt a railroad, dug the Culebra Cut and opened the Panama Canal in 1914. This is how the deal was done, what it cost, who did the digging, and why America gave the canal to Panama in 1999.",
+ "tags": [
+  "Panama Canal",
+  "Culebra Cut",
+  "Goethals",
+  "Gorgas",
+  "yellow fever",
+  "Theodore Roosevelt",
+  "economic history",
+  "American history"
+ ],
+ "thumb": [
+  "Built it",
+  "then gave",
+  "it away"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2016814119/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "This ship is being lifted through a set of locks, in the middle of the jungle, on its way from one ocean to another. It took the United States ten years and |about three hundred seventy-five million *dollars* to make that possible.",
+   "item": "https://www.loc.gov/item/2016814119/",
+   "caption": "Pedro Miguel Locks, Panama Canal",
+   "mood": "slow",
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "card",
+   "say": "And then, a lifetime later, America signed a treaty that |*handed* the whole thing over.",
+   "lines": [
+    "Built it",
+    "then *handed* it over"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal Treaties"
+  },
+  {
+   "type": "stat",
+   "say": "The total bill came to |about three hundred seventy-five million *dollars*. And that's before the forts to defend it.",
+   "kicker": "US cost of the canal",
+   "value": 375,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "about, not counting forts",
+   "tone": "gold",
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "card",
+   "say": "But here's what most people don't know. The Americans weren't the first to try. |The *French* went first, and it broke them.",
+   "lines": [
+    "The French tried first",
+    "and *went broke*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "list",
+   "say": "So here's how it went. |Why the French failed. |How America got the land. |How it beat the disease that killed the French effort. And |why it gave the canal *back*.",
+   "title": "The Panama Canal story",
+   "points": [
+    "Why the French *failed*",
+    "How America got the land",
+    "Beating the *mosquito*",
+    "Why give it *back*?"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, the people who tried before. |The |*French*.",
+   "number": 1,
+   "title": "The French",
+   "line": "1880 to *1889*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "The French effort was led by Ferdinand de Lesseps, and he wasn't just anybody. He'd already built the Suez Canal in Egypt. In eighteen eighty, his company started digging in Panama.",
+   "item": "https://www.loc.gov/item/2016796760/",
+   "caption": "Culebra Cut before flooding, Panama",
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "His plan was a canal |at *sea level*. No locks. Just dig a giant trench from one ocean to the other.",
+   "lines": [
+    "No locks",
+    "just a giant *trench*"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "card",
+   "say": "The trouble was the jungle. |Malaria and yellow fever tore through the workers, and |*nobody* knew yet that mosquitoes spread them.",
+   "lines": [
+    "Malaria",
+    "and *yellow fever*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "stat",
+   "say": "After nine years, the French company couldn't keep going. It went bankrupt. And the State Department's historians put the cost at |about twenty thousand *lives*.",
+   "kicker": "The French years",
+   "value": 20000,
+   "label": "lives lost, about",
+   "tone": "red",
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "One French resident even warned de Lesseps that so many would die |there wouldn't be enough *trees* in Panama for their graves.",
+   "lines": [
+    "Not enough trees",
+    "for the *graves*"
+   ],
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "photo",
+   "say": "When it collapsed, the French had moved about thirty million cubic yards of earth. That's a lot. But it wasn't anywhere near enough, and they'd run out of money.",
+   "item": "https://www.loc.gov/item/2016816297/",
+   "caption": "Culebra Cut, Panama",
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the Americans showed up. |The |*deal*.",
+   "number": 2,
+   "title": "The deal",
+   "line": "Panama, *1903*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "The United States wanted a canal of its own for its ships. In nineteen-oh-one, a treaty with Britain |cleared the way for America to build *its own*.",
+   "lines": [
+    "1901 treaty",
+    "build *its own*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "In June nineteen-oh-two, the Senate voted to build it |through Panama, not *Nicaragua*.",
+   "lines": [
+    "Not Nicaragua",
+    "*Panama*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "front",
+   "say": "There was just one problem, and it wasn't small. Panama belonged to |*Colombia*. Secretary of State John Hay signed a deal with Colombia's foreign minister. But the Colombian congress rejected it over the money.",
+   "title": "Panama and Colombia, 1903",
+   "bbox": [
+    -84.0,
+    3.0,
+    -72.0,
+    12.0
+   ],
+   "countries": {
+    "Colombia": "gold",
+    "Panama": "red",
+    "Costa Rica": "teal"
+   },
+   "points": [
+    {
+     "lon": -79.52,
+     "lat": 8.98,
+     "label": "Panama City"
+    },
+    {
+     "lon": -79.9,
+     "lat": 9.36,
+     "label": "Colón"
+    },
+    {
+     "lon": -74.07,
+     "lat": 4.71,
+     "label": "Bogotá"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      -75.0,
+      6.0
+     ],
+     "to": [
+      -79.0,
+      8.5
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "So on November third, nineteen-oh-three, Panama declared its |*independence*. And American warships had been sent to Panama City and Colón.",
+   "lines": [
+    "Panama breaks away",
+    "*1903*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "Soon after, the new country signed a canal treaty. America got |a ten-mile-wide strip of land across Panama, and Panama got |*ten* million dollars up front.",
+   "lines": [
+    "A 10-mile strip",
+    "for *$10 million*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "stat",
+   "say": "Plus |two hundred fifty thousand dollars a *year*, every year. And America promised to guarantee Panama's independence.",
+   "kicker": "Panama's yearly payment",
+   "value": 250000,
+   "prefix": "$",
+   "label": "a year, under the treaty",
+   "tone": "gold",
+   "source": "US State Dept, Office of the Historian, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "America also paid the bankrupt French company |*forty* million dollars for what it had left behind. Machines, buildings, and years of digging.",
+   "lines": [
+    "The French leftovers",
+    "*$40 million*"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "card",
+   "say": "Add those two payments to the digging, and |you're most of the way to that three hundred seventy-five million *dollar* bill. Forts cost about twelve million more on top.",
+   "lines": [
+    "Forts on top",
+    "*$12 million* more"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "chapter",
+   "say": "But money wasn't the hard part. |The |*mosquito*.",
+   "number": 3,
+   "title": "The mosquito",
+   "line": "1904 to *1906*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "When the Americans started work in nineteen-oh-four, the diseases came right back. New workers who'd never been exposed got sick, and |the death rate *jumped*.",
+   "lines": [
+    "New workers",
+    "*new* deaths"
+   ],
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "photo",
+   "say": "The man who'd fix it was an Army doctor named William Gorgas. He'd already fought yellow fever in Havana, where researchers had shown it was spread by mosquitoes.",
+   "item": "https://www.loc.gov/item/2016865338/",
+   "caption": "William C. Gorgas, surgeon general",
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "card",
+   "say": "So Gorgas didn't fight the disease. He |fought the *mosquito*.",
+   "lines": [
+    "Don't fight the fever",
+    "fight the *mosquito*"
+   ],
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "photo",
+   "say": "Thousands of sanitation workers sprayed and drained and cut grass. They even shipped crude oil by tanker all the way from California to spread on the water.",
+   "item": "https://www.loc.gov/item/2016796141/",
+   "caption": "Steam shovels, Panama Canal, 1905",
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "list",
+   "say": "His crews went after every place a mosquito could breed. |They drained standing water. |They sprayed oil on ponds. |They fumigated buildings. And |they put *screens* on windows.",
+   "title": "How Gorgas fought the mosquito",
+   "points": [
+    "Drain standing water",
+    "Spray *oil* on ponds",
+    "Fumigate buildings",
+    "Screen every *window*"
+   ],
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "stat",
+   "say": "His campaign started in nineteen-oh-five with a budget of |about two million *dollars*, and a sanitation squad of four thousand men.",
+   "kicker": "Gorgas, 1905",
+   "value": 2,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "budget for the fever fight",
+   "tone": "teal",
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "It worked. In about eighteen months, |yellow fever was *gone* from the isthmus.",
+   "lines": [
+    "About 18 months",
+    "and the fever's *gone*"
+   ],
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "photo",
+   "say": "And in nineteen-oh-five, with the fever under control, the work finally picked up speed. Now they could actually start building.",
+   "item": "https://www.loc.gov/item/2006680089/",
+   "caption": "Panama Canal construction",
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "card",
+   "say": "Malaria was harder. There was quinine, which eased the fever, but |it didn't *cure* it. Stop taking it and the fever came back.",
+   "lines": [
+    "Malaria stayed",
+    "quinine *eased* it"
+   ],
+   "source": "Smithsonian Libraries, Make the Dirt Fly"
+  },
+  {
+   "type": "card",
+   "say": "Gorgas didn't stay forever. He went on to become |the Army's *surgeon general*.",
+   "lines": [
+    "Gorgas moves on",
+    "*surgeon general*"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the digging. |The |*cut*.",
+   "number": 4,
+   "title": "The cut",
+   "line": "1906 to *1913*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "The second chief engineer, John Stevens, did something odd. He stopped the digging almost as soon as he arrived in nineteen-oh-five.",
+   "item": "https://www.loc.gov/item/2009633766/",
+   "caption": "Inspecting Culebra Cut, 1906",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "Why? Because the old Panama Railroad was sixty years old, and it wasn't up to the job. And |you can't dig a canal if you can't *haul away* the dirt.",
+   "lines": [
+    "First the railroad",
+    "*then* the canal"
+   ],
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "stat",
+   "say": "By June nineteen-oh-six, his crews had laid |three hundred fifty more miles of *track*. And by the middle of nineteen-oh-seven, the whole railroad was double-tracked.",
+   "kicker": "New track by June 1906",
+   "value": 350,
+   "suffix": " miles",
+   "label": "of new railroad track",
+   "tone": "teal",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "Then came the big decision. In early nineteen-oh-six, the lock plan won out. |Forget sea level. Build *locks* and a giant lake, and lift the ships over the mountains.",
+   "lines": [
+    "Forget sea level",
+    "build *locks*"
+   ],
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "photo",
+   "say": "Then Stevens quit in nineteen-oh-seven. Roosevelt replaced him with an Army engineer, George Goethals, who ran the job until it was done.",
+   "item": "https://www.loc.gov/item/2018707200/",
+   "caption": "George W. Goethals, 1913",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "Washington kept a close eye on it too. William Howard Taft visited |*five* times as Secretary of War. When he became president in nineteen-oh-nine, the canal was |about *halfway* done.",
+   "lines": [
+    "Taft visits five times",
+    "*halfway* by 1909"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "photo",
+   "say": "The real monster was the Culebra Cut, the stretch through the mountains. Crews blasted the rock, and steam shovels loaded it onto trains that hauled it away.",
+   "item": "https://www.loc.gov/item/2016814113/",
+   "caption": "Culebra Cut, looking south",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "stat",
+   "say": "The first Bucyrus steam shovel arrived in November nineteen-oh-four, and it could lift |*five* cubic yards in a single scoop.",
+   "kicker": "Bucyrus steam shovel",
+   "value": 5,
+   "suffix": " cu yd",
+   "label": "in a single scoop",
+   "tone": "gold",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "By March nineteen-oh-nine, more than sixty-eight shovels were digging |two million cubic yards in *one* month.",
+   "lines": [
+    "Two million cubic yards",
+    "in *one* month"
+   ],
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "photo",
+   "say": "And the Cut fought back. The canyon walls kept sliding in. One slide in October nineteen-oh-seven dumped half a million cubic yards back into the trench.",
+   "item": "https://www.loc.gov/item/2003676372/",
+   "caption": "Steam shovel at work in the Culebra Cut",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "Slides in nineteen twelve alone |dumped almost three million cubic yards back in. And |all of it had to be dug *again*.",
+   "lines": [
+    "The slides came back",
+    "dig it *again*"
+   ],
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "photo",
+   "say": "The heat in the Cut often hit a hundred twenty degrees. And the noise of dynamite and machines echoed off the walls all day long.",
+   "item": "https://www.loc.gov/item/2025714639/",
+   "caption": "Steam shovels at work in Culebra Cut",
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "The Culebra Cut was finally finished |on May twentieth, nineteen *thirteen*.",
+   "lines": [
+    "The Cut is done",
+    "*May 1913*"
+   ],
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "And Goethals, the man who'd driven it, became |the *first* governor of the Canal Zone in nineteen fourteen.",
+   "lines": [
+    "Goethals",
+    "*first* governor"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "photo",
+   "say": "And who did the digging? By nineteen-oh-seven, about twenty-four thousand men worked on the canal. More than three out of four came from the West Indies, many from Barbados.",
+   "item": "https://www.loc.gov/item/96514594/",
+   "caption": "Dinner time, Gatun Locks, 1912",
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "picto",
+   "say": "That's |*more* than seventy-five out of every hundred workers, mostly doing the hardest jobs. Digging, cutting brush, hauling lumber, and setting dynamite.",
+   "title": "Canal workers from the West Indies, 1907",
+   "count": 75,
+   "total": 100,
+   "label": "out of 100, more than",
+   "icon": "person",
+   "tone": "teal",
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "Pay was split in two. Mostly white skilled workers were on the |*Gold* Roll, paid in gold. Mostly Black laborers were on the |*Silver* Roll, paid in local silver.",
+   "lines": [
+    "Gold Roll",
+    "*Silver* Roll"
+   ],
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "photo",
+   "say": "And the housing was split the same way. West Indian workers slept seventy-two men to a shack, in bunks stacked three high. There wasn't much room to breathe.",
+   "item": "https://www.loc.gov/item/2005694582/",
+   "caption": "Lock construction, Panama Canal",
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "Some American workers brought their families. By nineteen twelve, |more than four thousand American *women and children* lived on the isthmus.",
+   "lines": [
+    "Families came too",
+    "*4,000* women and kids"
+   ],
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "stat",
+   "say": "Hospital records count |five thousand six hundred nine deaths from disease and accidents during the American years. That's far fewer than the French. But it's not *zero*.",
+   "kicker": "The American years",
+   "value": 5609,
+   "label": "deaths from disease and accidents",
+   "tone": "red",
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "bars",
+   "say": "Put the two eras side by side. The French years cost |about twenty thousand lives. The American years, |about *fifty-six hundred*.",
+   "title": "Deaths building the canal, about",
+   "items": [
+    {
+     "label": "French era, 1880s",
+     "value": 20000,
+     "tone": "red"
+    },
+    {
+     "label": "American era, 1904 to 1914",
+     "value": 5609,
+     "tone": "gold"
+    }
+   ],
+   "source": "US State Dept, Office of the Historian; Panama Canal Authority"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the water came in. |The |*locks*.",
+   "number": 5,
+   "title": "The locks",
+   "line": "1913 to *1914*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "To make the lake, they dammed the Chagres River at Gatun. When the dam was finished in June nineteen thirteen and the water rose, it made the biggest man-made lake in history at that point.",
+   "item": "https://www.loc.gov/item/2016814120/",
+   "caption": "Building the gates, Gatun Locks",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "The locks took an enormous amount of concrete. The two locks on the Pacific side, Pedro Miguel and Miraflores, needed |about two point four million cubic *yards* between them.",
+   "lines": [
+    "Two Pacific locks",
+    "*2.4 million* cubic yards"
+   ],
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "photo",
+   "say": "Their walls stood about eighty feet high, and workers stood right on top of them as they went up.",
+   "item": "https://www.loc.gov/item/2003673746/",
+   "caption": "The gates at Pedro Miguel, 1912",
+   "source": "PBS American Experience, Working the Panama Canal"
+  },
+  {
+   "type": "squares",
+   "say": "In all, the Americans dug out |about two hundred thirty-nine million cubic yards. The French had managed |about *thirty* million.",
+   "title": "Earth dug out, millions of cubic yards",
+   "unit": "Area shows cubic yards dug",
+   "items": [
+    {
+     "label": "The French era",
+     "value": 30,
+     "show": "about 30",
+     "tone": "red"
+    },
+    {
+     "label": "The American era",
+     "value": 239,
+     "show": "about 239",
+     "tone": "teal"
+    }
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "card",
+   "say": "Altogether, that's |more than *four times* what de Lesseps had planned for his sea-level canal.",
+   "lines": [
+    "Four times",
+    "the French *estimate*"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "card",
+   "say": "And here's the surprise. The final bill came in |about twenty-three million dollars *under* the nineteen-oh-seven estimate.",
+   "lines": [
+    "Under budget",
+    "by *$23 million*"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "timeline",
+   "say": "Then it all came together. |December nineteen thirteen, the waterway's connected. |January nineteen fourteen, an old French crane boat makes the first full trip. |August fifteenth, nineteen fourteen, the canal officially *opens*.",
+   "title": "Opening the canal",
+   "events": [
+    {
+     "year": "1913",
+     "text": "Waterway connected"
+    },
+    {
+     "year": "Jan 1914",
+     "text": "First full trip, a French crane boat"
+    },
+    {
+     "year": "Aug 1914",
+     "text": "Official opening"
+    }
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "photo",
+   "say": "The official first ship was a cement boat called the Ancon. The ceremony was small. No foreign leaders came, and that wasn't the plan. There was a reason for that.",
+   "item": "https://www.loc.gov/item/2007663295/",
+   "caption": "Miraflores Locks, approach wall, Panama Canal",
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "card",
+   "say": "Just weeks earlier, |*World War One* had broken out in Europe. A big international celebration planned for nineteen fifteen was called off.",
+   "lines": [
+    "The world was busy",
+    "*World War One*"
+   ],
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "stat",
+   "say": "The toll at opening? |Ninety *cents* per ton of cargo.",
+   "kicker": "Toll at opening, 1914",
+   "value": 90,
+   "suffix": "¢",
+   "label": "per cargo ton",
+   "tone": "gold",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "Each lock chamber could fit a ship |up to about one thousand fifty feet long and a hundred ten feet *wide*. Huge for nineteen fourteen.",
+   "lines": [
+    "1,050 by 110 feet",
+    "*huge* for 1914"
+   ],
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "card",
+   "say": "And the tolls added up for big ships. In nineteen seventy-five, the Queen Elizabeth Two paid a record |about forty-two *thousand* dollars for one trip.",
+   "lines": [
+    "One trip, 1975",
+    "about *$42,000*"
+   ],
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "photo",
+   "say": "Ships no longer had to sail all the way around South America. Now they could cross from one ocean to the other through about fifty miles of canal.",
+   "item": "https://www.loc.gov/item/2014697345/",
+   "caption": "The Santa Clara in Miraflores Locks",
+   "source": "Panama Canal Authority, End of the Construction"
+  },
+  {
+   "type": "stat",
+   "say": "And traffic kept growing for almost a century. In two thousand seven, the canal set a record of |more than three hundred twelve million *tons* in a year.",
+   "kicker": "Record year, 2007",
+   "value": 312,
+   "suffix": " million",
+   "label": "tons through the canal, more than",
+   "tone": "teal",
+   "source": "PBS American Experience, Creating the Canal"
+  },
+  {
+   "type": "chapter",
+   "say": "So why give it away? |The |*handover*.",
+   "number": 6,
+   "title": "The handover",
+   "line": "1977 to *1999*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "For decades, America ran the canal and the ten-mile zone around it. A strip of land run by another country, right through the middle of Panama.",
+   "item": "https://www.loc.gov/item/2022634962/",
+   "caption": "A ship in the Miraflores Locks, 1963"
+  },
+  {
+   "type": "photo",
+   "say": "On September seventh, nineteen seventy-seven, President Carter and Panama's leader Omar Torrijos signed two new treaties. It'd take a fight to get them through.",
+   "item": "https://www.loc.gov/item/2016814121/",
+   "caption": "Pedro Miguel Locks, from the lake",
+   "source": "US State Dept, Office of the Historian, Panama Canal Treaties"
+  },
+  {
+   "type": "card",
+   "say": "The Senate fight took months. The first treaty passed |in March nineteen seventy-eight, and the second |in *April*.",
+   "lines": [
+    "March 1978",
+    "and *April*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal Treaties"
+  },
+  {
+   "type": "card",
+   "say": "One handed the canal over to Panama. The other kept it neutral, and |let America defend it if that neutrality was *threatened*.",
+   "lines": [
+    "Hand it over",
+    "but keep it *neutral*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal Treaties"
+  },
+  {
+   "type": "bars",
+   "say": "The Senate needed two thirds to approve each one. Both passed |sixty-eight to |*thirty-two*. Barely more than they needed.",
+   "title": "Senate votes on the 1978 canal treaties",
+   "items": [
+    {
+     "label": "Yes",
+     "value": 68,
+     "tone": "teal"
+    },
+    {
+     "label": "No",
+     "value": 32,
+     "tone": "red"
+    }
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal Treaties"
+  },
+  {
+   "type": "card",
+   "say": "That's |just *one* vote more than two thirds. Two senators switching would've sunk it.",
+   "lines": [
+    "67 needed",
+    "*68* got"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal Treaties"
+  },
+  {
+   "type": "card",
+   "say": "The Canal Zone didn't last. It ceased to exist in nineteen seventy-nine. And on December thirty-first, nineteen ninety-nine, |the canal became *Panama's*.",
+   "lines": [
+    "December 31, 1999",
+    "it's *Panama's*"
+   ],
+   "source": "US State Dept, Office of the Historian, Panama Canal Treaties"
+  },
+  {
+   "type": "photo",
+   "say": "So America spent three hundred seventy-five million dollars and thousands of lives on a canal. It ran it for eighty-five years. And then it walked away by treaty.",
+   "item": "https://www.loc.gov/item/2016796152/",
+   "caption": "Pedro Miguel Locks from above"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Fix the real problem first. |Change the plan when the plan's wrong. And |nothing lasts *forever*, not even a canal.",
+   "title": "Three lessons from Panama",
+   "points": [
+    "Fix the *real* problem first",
+    "Change a *bad* plan",
+    "Nothing lasts *forever*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The French had a famous builder and a bold plan. The Americans had a doctor who understood mosquitoes, and engineers who rebuilt a railroad before they dug in earnest.",
+   "item": "https://www.loc.gov/item/2016814116/",
+   "caption": "Gatun Locks, west chamber"
+  },
+  {
+   "type": "card",
+   "say": "The canal wasn't won with shovels. |It was won with *screens*.",
+   "lines": [
+    "Not won with shovels",
+    "won with *screens*"
+   ]
+  }
+ ]
+}
