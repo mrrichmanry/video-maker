@@ -1,0 +1,753 @@
+{
+ "title": "Congress Paid for the Railroad by the Mile. Guess What Happened.",
+ "description": "The Pacific Railway Act of 1862 paid the builders of the first transcontinental railroad in government bonds and land for every mile of track: $16,000 a mile on flat ground, up to $48,000 in the mountains. This is the story of the race between the Central Pacific and the Union Pacific, the Chinese and immigrant crews who built it, the extra miles, the Credit Mobilier scandal, and the golden spike at Promontory Summit.\n\nSources\nNational Archives, Pacific Railway Act (1862): https://www.archives.gov/milestone-documents/pacific-railway-act\nNational Park Service, Golden Spike National Historical Park brochure: https://www.npshistory.com/publications/gosp/brochures/2021.pdf\nUniversity of Utah, Golden Spike exhibit: https://exhibits.lib.utah.edu/s/golden-spike/page/transcontinentalrr\nPBS American Experience, The Credit Mobilier Scandal: https://www.pbs.org/wgbh/americanexperience/features/tcrr-credit-mobilier-scandal\nUS Senate, The Expulsion Case of James W. Patterson: https://www.senate.gov/about/powers-procedures/expulsion/064JamesPatterson_expulsion.htm",
+ "tags": [
+  "transcontinental railroad",
+  "Credit Mobilier",
+  "golden spike",
+  "Union Pacific",
+  "Central Pacific",
+  "economic history",
+  "American history",
+  "railroads",
+  "1869",
+  "Leland Stanford"
+ ],
+ "thumb": [
+  "Paid by",
+  "the *mile*"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2018661146/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "May tenth, eighteen sixty-nine. Promontory Summit, Utah. Two railroads, one from the east and one from the west, finally |*meet*. It's taken seven years.",
+   "item": "https://www.loc.gov/item/2004679791/",
+   "caption": "The wedding of the rails, May 10, 1869",
+   "mood": "light",
+   "source": "National Park Service, Golden Spike brochure"
+  },
+  {
+   "type": "card",
+   "say": "It's one of the most famous photos in American history. And behind it is |a very *expensive* mistake.",
+   "lines": [
+    "A famous photo",
+    "an *expensive* mistake"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Because the government didn't pay for this railroad by the job. It paid by the mile. Every mile of track meant more money for the builders.",
+   "item": "https://www.loc.gov/item/2011631569/",
+   "caption": "Replica engines at Golden Spike, Utah, 1980",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "And when you pay people by the mile, guess what you get. |*Extra* miles. That's not a joke. It's pretty much what happened.",
+   "lines": [
+    "Pay by the mile",
+    "get *extra* miles"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So here's the story. |Why America wanted a railroad across the continent. |How the deal paid out. And |how a few insiders turned it into a *scandal*.",
+   "title": "Paid by the mile",
+   "points": [
+    "Why build it?",
+    "How the deal *paid*",
+    "How insiders *cashed in*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, the problem. |A country cut |*in half*.",
+   "number": 1,
+   "title": "Six months away",
+   "line": "Before *1869*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "In the eighteen fifties, California was booming after the gold rush. But getting there from the East? That's brutal.",
+   "item": "https://www.loc.gov/item/2003668259/",
+   "caption": "The Sierra Nevada summit and Donner Lake, 1868"
+  },
+  {
+   "type": "stat",
+   "say": "By ox-drawn wagon, the trip across the country took |about six *months*. Through deserts, mountains and snow. And nothing heavy could come along.",
+   "kicker": "Coast to coast, by wagon",
+   "value": 6,
+   "suffix": " months",
+   "label": "about, before the railroad",
+   "tone": "red",
+   "source": "National Park Service, Golden Spike brochure"
+  },
+  {
+   "type": "card",
+   "say": "You could also go by ship, all the way around South America. That wasn't quick either. Either way, |California was basically *another* country.",
+   "lines": [
+    "By ship? By wagon?",
+    "*months* either way"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Everybody agreed a railroad would fix that. That wasn't the hard part. The fight was over |*where* it should run. North and South each wanted it.",
+   "lines": [
+    "Everybody wanted it",
+    "*where* was the fight"
+   ]
+  },
+  {
+   "type": "map",
+   "say": "Then the Civil War broke out, and the Southern states walked out of Congress. That ended the argument. The northern route won, and Congress could finally pass the bill.",
+   "title": "The states that left, 1861",
+   "highlight": {
+    "South Carolina": "red",
+    "Mississippi": "red",
+    "Florida": "red",
+    "Alabama": "red",
+    "Georgia": "red",
+    "Louisiana": "red",
+    "Texas": "red",
+    "Virginia": "red",
+    "Arkansas": "red",
+    "North Carolina": "red",
+    "Tennessee": "red"
+   }
+  },
+  {
+   "type": "card",
+   "say": "And Lincoln wasn't neutral on this. Before he was president, he'd worked as a lawyer for railroads in Illinois. He |*believed* in them.",
+   "lines": [
+    "Lincoln, the lawyer",
+    "*believed* in railroads"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "On July first, eighteen sixty-two, in the middle of the war, President Lincoln signed the Pacific Railway Act.",
+   "item": "https://www.loc.gov/item/2005676086/",
+   "caption": "Farnham Street, Omaha, in the 1860s",
+   "source": "National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "It set up a race between |two *companies*. The Union Pacific would build west from Omaha. The Central Pacific would build east from Sacramento. Whoever built more, earned more.",
+   "lines": [
+    "Union Pacific, west",
+    "*Central Pacific*, east"
+   ],
+   "source": "National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "front",
+   "say": "The plan looked simple on a map. |One line west from Omaha. |One line east from *Sacramento*. Meet in the middle.",
+   "title": "Two companies, one railroad",
+   "bbox": [
+    -125,
+    35,
+    -93,
+    45
+   ],
+   "countries": {
+    "United States of America": "gold",
+    "Mexico": "ink",
+    "Canada": "ink"
+   },
+   "points": [
+    {
+     "lon": -95.94,
+     "lat": 41.26,
+     "label": "Omaha"
+    },
+    {
+     "lon": -121.49,
+     "lat": 38.58,
+     "label": "Sacramento"
+    },
+    {
+     "lon": -112.55,
+     "lat": 41.62,
+     "label": "Promontory"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      -95.94,
+      41.26
+     ],
+     "to": [
+      -112.3,
+      41.6
+     ],
+     "tone": "red"
+    },
+    {
+     "from": [
+      -121.49,
+      38.58
+     ],
+     "to": [
+      -112.8,
+      41.6
+     ],
+     "tone": "teal"
+    }
+   ],
+   "source": "Borders are today's. National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "chapter",
+   "say": "So how do you pay for it? |The |*mile* deal.",
+   "number": 2,
+   "title": "The mile deal",
+   "line": "July 1, *1862*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Nobody's going to build two thousand miles of track into empty country for free. So the government |offered two *rewards*.",
+   "lines": [
+    "No one builds",
+    "for *free*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "First, loans. For every mile of track, the government would hand the company |government *bonds*, paying six percent interest.",
+   "lines": [
+    "Every mile =",
+    "government *bonds*"
+   ],
+   "source": "National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "bars",
+   "say": "And the harder the ground, the bigger the reward. On flat land, |sixteen thousand dollars a mile. Between the mountains, |thirty-two thousand. In the toughest mountain stretch, |*forty-eight* thousand.",
+   "title": "Government bonds per mile of track",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Flat ground",
+     "value": 16000,
+     "tone": "teal"
+    },
+    {
+     "label": "Between the mountains",
+     "value": 32000,
+     "tone": "gold"
+    },
+    {
+     "label": "The hardest mountains",
+     "value": 48000,
+     "tone": "red"
+    }
+   ],
+   "source": "National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "And these bonds weren't a gift. They were a loan. The companies were supposed to |pay them *back*, with interest, eventually.",
+   "lines": [
+    "Not a gift",
+    "a *loan*"
+   ],
+   "source": "National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "Second, land. Lots of it. For every mile, the company got |five square-mile sections of land *on each side* of the track, in a checkerboard pattern.",
+   "lines": [
+    "Every mile =",
+    "land *on both sides*"
+   ],
+   "source": "National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "stat",
+   "say": "That's ten sections, or |about six thousand four hundred *acres*, for every single mile of track.",
+   "kicker": "Land per mile, 1862 act",
+   "value": 6400,
+   "suffix": " acres",
+   "label": "about, for each mile built",
+   "tone": "gold",
+   "source": "National Archives, Pacific Railway Act (1862). Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "Railroads could sell that land to settlers. And the land got more valuable |*because* the railroad was right there.",
+   "lines": [
+    "Build the railroad",
+    "the land gets *valuable*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "The act even capped the total. The main line could get |no more than fifty *thousand* of those thousand-dollar bonds.",
+   "kicker": "The bond cap",
+   "value": 50000,
+   "label": "bonds of $1,000 each, at most",
+   "tone": "red",
+   "source": "National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "Do the math, and that's |up to fifty million *dollars* in government credit, before you even count the land.",
+   "lines": [
+    "Up to *$50 million*",
+    "plus the land"
+   ],
+   "source": "National Archives, Pacific Railway Act (1862). Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "Now think about what that deal rewards. |Not a good railroad. Not a cheap railroad. |*Miles*. As many as possible.",
+   "lines": [
+    "Not good, not cheap",
+    "just *miles*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "And the money didn't come all at once. It flowed as the track went down. So both companies had every reason to |*hurry*, and lay as much track as they could, wherever they could.",
+   "item": "https://www.loc.gov/item/2002723148/",
+   "caption": "Central Pacific freight engine, 1866"
+  },
+  {
+   "type": "card",
+   "say": "It's a little like paying a writer by the word. You don't get a better book. You |get a *longer* one.",
+   "lines": [
+    "Pay by the word",
+    "get a *longer* book"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the building. |The |*race*.",
+   "number": 3,
+   "title": "The race",
+   "line": "1863 to *1869*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "The Central Pacific started first, out of Sacramento, in January eighteen sixty-three. And it ran straight into the Sierra Nevada, one of the steepest mountain ranges in the country.",
+   "item": "https://www.loc.gov/item/2002724185/",
+   "caption": "Bloomer Cut, Central Pacific, 1866",
+   "source": "University of Utah, Golden Spike exhibit"
+  },
+  {
+   "type": "stat",
+   "say": "Within about ninety miles, the line had to climb |to around seven thousand *feet*. Through solid granite.",
+   "kicker": "Central Pacific",
+   "value": 7000,
+   "suffix": " feet",
+   "label": "climbed within about 90 miles",
+   "tone": "red",
+   "source": "University of Utah, Golden Spike exhibit"
+  },
+  {
+   "type": "card",
+   "say": "The Central Pacific couldn't find enough workers. So it turned to Chinese immigrants. |More than ten *thousand* of them. They became the backbone of the whole Central Pacific workforce.",
+   "lines": [
+    "Not enough workers",
+    "*10,000+* Chinese"
+   ],
+   "source": "National Archives, Pacific Railway Act (1862)"
+  },
+  {
+   "type": "photo",
+   "say": "They blasted cuts and tunnels through the mountains, by hand and with black powder. Some of the cuts, like this one, were carved almost straight down through rock.",
+   "item": "https://www.loc.gov/item/2002721342/",
+   "caption": "Hornet Hill Cut, Central Pacific, 1866"
+  },
+  {
+   "type": "card",
+   "say": "It was dangerous work. Historians estimate |more than a *thousand* Chinese workers died building it. Nobody knows the real number.",
+   "lines": [
+    "Deaths?",
+    "*1,000+*, estimated"
+   ],
+   "source": "University of Utah, Golden Spike exhibit"
+  },
+  {
+   "type": "photo",
+   "say": "Once the Central Pacific finally broke out of the mountains, it hit the flat deserts of Nevada. And there, the crews could finally pick up speed.",
+   "item": "https://www.loc.gov/item/2005683011/",
+   "caption": "End of track on the Humboldt Plains, Nevada"
+  },
+  {
+   "type": "photo",
+   "say": "The Union Pacific didn't start laying track until eighteen sixty-five, after the war. Its crews were mostly Irish, German and Italian immigrants, and plenty of veterans.",
+   "item": "https://www.loc.gov/item/2003668240/",
+   "caption": "Bitter Creek Valley, Union Pacific line, 1868",
+   "source": "National Archives, Pacific Railway Act (1862); University of Utah"
+  },
+  {
+   "type": "card",
+   "say": "The Union Pacific had flat plains for hundreds of miles. Easier ground, |cheaper *bonds*. But it could lay track *fast*.",
+   "lines": [
+    "Flat plains",
+    "lay it *fast*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Then it hit the rough country of Wyoming and Utah, where crews had to cut deep trenches through ridges like this one.",
+   "item": "https://www.loc.gov/item/98508935/",
+   "caption": "Deep Cut, Bitter Creek, Union Pacific, 1868"
+  },
+  {
+   "type": "photo",
+   "say": "By eighteen sixty-eight, both crews were racing across Utah. Here's Echo Canyon, on the Union Pacific side. You can see why the photographers loved this stretch.",
+   "item": "https://www.loc.gov/item/2003668246/",
+   "caption": "Sentinel Rock, Echo Canyon, 1868"
+  },
+  {
+   "type": "card",
+   "say": "And because nobody had set a meeting point, the two crews actually graded |*past* each other. Building side by side, each one hoping to claim more of the route.",
+   "lines": [
+    "Parallel lines",
+    "*both* grabbing miles"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Congress finally had to step in and |set the meeting point at *Promontory* Summit, north of the Great Salt Lake. Otherwise they'd have kept going.",
+   "lines": [
+    "Congress steps in",
+    "meet at *Promontory*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Then came the showoff moment. On April twenty-eighth, eighteen sixty-nine, the Central Pacific laid |ten miles and fifty-six feet of track *in one day*.",
+   "kicker": "April 28, 1869",
+   "value": 10,
+   "suffix": " miles",
+   "label": "of track laid in a single day",
+   "tone": "teal",
+   "source": "National Park Service, Golden Spike brochure"
+  },
+  {
+   "type": "card",
+   "say": "It beat the Union Pacific's best day, which had been about eight and a half miles, set earlier that month. And it |won a ten-thousand-dollar *bet*.",
+   "lines": [
+    "Beat 8.5 miles",
+    "won a *$10,000* bet"
+   ],
+   "source": "National Park Service, Golden Spike brochure"
+  },
+  {
+   "type": "chapter",
+   "say": "But the real money wasn't in the track. |It was in |the *contracts*.",
+   "number": 4,
+   "title": "The insiders",
+   "line": "Crédit Mobilier",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "The Union Pacific was run by a man named Thomas Durant. And Durant figured out something clever. The real money wasn't in running a railroad. It was in |*building* one.",
+   "item": "https://www.loc.gov/item/98509044/",
+   "caption": "Union Pacific bridge at Ogden, 1868"
+  },
+  {
+   "type": "card",
+   "say": "So he set up a construction company with a fancy French-sounding name. |Crédit *Mobilier* of America. It sounded impressive, and that was kind of the point.",
+   "lines": [
+    "A construction firm",
+    "Crédit *Mobilier*"
+   ],
+   "source": "PBS American Experience, The Credit Mobilier Scandal"
+  },
+  {
+   "type": "card",
+   "say": "The name was borrowed from a French company. And it had one great feature for insiders. Investors could only lose |what they'd *put in*, not everything they owned.",
+   "lines": [
+    "Lose only",
+    "what you *put in*"
+   ],
+   "source": "PBS American Experience, The Credit Mobilier Scandal"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the trick. The same insiders controlled both the railroad and the construction company. So they were basically hiring themselves, and setting their own price.",
+   "item": "https://www.loc.gov/item/90707119/",
+   "caption": "Every public question..., a cartoon, 1873",
+   "source": "US Senate Historical Office, James Patterson expulsion case"
+  },
+  {
+   "type": "card",
+   "say": "It worked like this. A man named Herbert Hoxie put in |the *only* bid to build the Union Pacific. It was approved unanimously. Then he handed the contract straight to Crédit Mobilier.",
+   "lines": [
+    "One bid",
+    "*handed* straight over"
+   ],
+   "source": "PBS American Experience, The Credit Mobilier Scandal"
+  },
+  {
+   "type": "card",
+   "say": "The railroad paid the construction company with government bond money and investors' cash. And the construction company |charged far more than the work *cost*.",
+   "lines": [
+    "Charge the railroad",
+    "*far* more than cost"
+   ],
+   "source": "US Senate Historical Office, James Patterson expulsion case"
+  },
+  {
+   "type": "photo",
+   "say": "The railroad's investors paid. The government's bonds paid. And the profits landed in the insiders' pockets. Critics said the whole thing was a tub with no bottom.",
+   "item": "https://www.loc.gov/item/2010644174/",
+   "caption": "This tub has no bottom to stand on, 1875"
+  },
+  {
+   "type": "photo",
+   "say": "And remember the mile deal? Durant laid out a looping route west of Omaha, an ox-bow that added about nine unnecessary miles. Every one of those miles earned money.",
+   "item": "https://www.loc.gov/item/2024723318/",
+   "caption": "Interior of a passenger coach, Omaha, 1868",
+   "source": "PBS American Experience, The Credit Mobilier Scandal"
+  },
+  {
+   "type": "card",
+   "say": "Nine extra miles that |went *nowhere*, built because the deal paid for miles. Nobody needed them. Somebody got paid for them anyway.",
+   "lines": [
+    "Nine extra miles",
+    "to *nowhere*"
+   ],
+   "beat": true,
+   "source": "PBS American Experience, The Credit Mobilier Scandal"
+  },
+  {
+   "type": "photo",
+   "say": "Then came Congress. In eighteen sixty-seven, Congressman Oakes Ames of Massachusetts, a big investor, handed out Crédit Mobilier stock to |two senators and nine *representatives*.",
+   "item": "https://www.loc.gov/item/2017894158/",
+   "caption": "Oakes Ames of Massachusetts",
+   "source": "PBS American Experience, The Credit Mobilier Scandal"
+  },
+  {
+   "type": "card",
+   "say": "They got the shares |cheap, *below* what they were worth. And these were the people who wrote the railroad's laws.",
+   "lines": [
+    "Cheap shares",
+    "for the *lawmakers*"
+   ],
+   "source": "US Senate Historical Office, James Patterson expulsion case"
+  },
+  {
+   "type": "card",
+   "say": "In September eighteen seventy-two, in the middle of an election, a New York newspaper |published the *names*. Suddenly everybody wanted to know who'd taken the stock.",
+   "lines": [
+    "September 1872",
+    "the *names* come out"
+   ],
+   "source": "US Senate Historical Office, James Patterson expulsion case"
+  },
+  {
+   "type": "photo",
+   "say": "It became one of the biggest political scandals of the century. The accusations even reached the vice president, Schuyler Colfax. And the cartoonists had a field day with it.",
+   "item": "https://www.loc.gov/item/2004670946/",
+   "caption": "A Badly Used Bird, 1873",
+   "source": "PBS American Experience, The Credit Mobilier Scandal; US Senate"
+  },
+  {
+   "type": "card",
+   "say": "So what happened to the insiders? Congress investigated, and the testimony got messy fast. |The House censured *two* members, Oakes Ames and James Brooks.",
+   "lines": [
+    "The punishment?",
+    "*two* censures"
+   ],
+   "source": "PBS American Experience, The Credit Mobilier Scandal"
+  },
+  {
+   "type": "card",
+   "say": "And that's about it. |*No* criminal charges. No civil charges either. The money stayed where it landed. Nobody had to give it back.",
+   "lines": [
+    "Criminal charges?",
+    "*none*"
+   ],
+   "source": "PBS American Experience, The Credit Mobilier Scandal"
+  },
+  {
+   "type": "photo",
+   "say": "In the Senate, a committee recommended expelling one senator, James Patterson of New Hampshire. The Senate never voted him out. His term simply ran out.",
+   "item": "https://www.loc.gov/item/2017894157/",
+   "caption": "Oakes Ames, around 1860",
+   "source": "US Senate Historical Office, James Patterson expulsion case"
+  },
+  {
+   "type": "chapter",
+   "say": "So back to that famous day. |The |*golden spike*.",
+   "number": 5,
+   "title": "The last spike",
+   "line": "May 10, *1869*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "The ceremony was supposed to happen on May eighth. But Durant's train got held up by Union Pacific workers who hadn't been paid. So the whole thing slipped two days. Imagine waiting in the desert for that.",
+   "item": "https://www.loc.gov/item/2003668258/",
+   "caption": "Trestle work near Promontory, 1869",
+   "source": "University of Utah, Golden Spike exhibit"
+  },
+  {
+   "type": "card",
+   "say": "A railroad that was minting money for insiders |couldn't pay its own *workers* on time. That's the whole story, really, in one little delay.",
+   "lines": [
+    "Rich insiders",
+    "*unpaid* workers"
+   ],
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "Leland Stanford, the head of the Central Pacific, waited. When they finally lined up, there were four ceremonial spikes. Two gold, one silver, and one mixed.",
+   "item": "https://www.loc.gov/item/2018661146/",
+   "caption": "Leland Stanford, Central Pacific president",
+   "source": "University of Utah, Golden Spike exhibit"
+  },
+  {
+   "type": "card",
+   "say": "Durant was supposed to give a speech. He didn't. He said he |had a *headache*. On the biggest day of his career, he didn't say a word.",
+   "lines": [
+    "The big speech?",
+    "a *headache*"
+   ],
+   "source": "University of Utah, Golden Spike exhibit"
+  },
+  {
+   "type": "photo",
+   "say": "And here's a lovely detail. When the bosses swung their hammers at the last spike, they missed. A railway worker had to drive it in. It's the most honest moment of the whole day.",
+   "item": "https://www.loc.gov/item/2016688452/",
+   "caption": "Leland Stanford, 1873",
+   "source": "University of Utah, Golden Spike exhibit"
+  },
+  {
+   "type": "card",
+   "say": "At twelve forty-seven in the afternoon, a telegraph operator tapped out one word to the whole country. |*Done*.",
+   "lines": [
+    "12:47 p.m.",
+    "*D-O-N-E*"
+   ],
+   "source": "University of Utah, Golden Spike exhibit"
+  },
+  {
+   "type": "card",
+   "say": "That word went out over a telegraph line that had been |strung right *beside* the track, as the railroad advanced.",
+   "lines": [
+    "A telegraph line",
+    "*beside* the track"
+   ],
+   "source": "National Park Service, Golden Spike brochure"
+  },
+  {
+   "type": "bars",
+   "say": "The Central Pacific had built |six hundred ninety miles. The Union Pacific, |one thousand eighty-*six*, mostly across open plains and desert.",
+   "title": "Miles of track built",
+   "items": [
+    {
+     "label": "Central Pacific",
+     "value": 690,
+     "tone": "teal"
+    },
+    {
+     "label": "Union Pacific",
+     "value": 1086,
+     "tone": "red"
+    }
+   ],
+   "source": "National Park Service, Golden Spike brochure"
+  },
+  {
+   "type": "card",
+   "say": "Add them up and you get |one thousand seven hundred seventy-*six* miles. Yes, seventeen seventy-six. People loved pointing that out.",
+   "lines": [
+    "1,776 miles",
+    "like *1776*"
+   ],
+   "source": "National Park Service, Golden Spike brochure"
+  },
+  {
+   "type": "card",
+   "say": "And that trip across the country? |Six months by wagon. Now, |about a *week* by train. And it could carry freight, not just people. That's what the country really got.",
+   "lines": [
+    "Six months",
+    "to about a *week*"
+   ],
+   "source": "National Park Service, Golden Spike brochure"
+  },
+  {
+   "type": "photo",
+   "say": "And wherever the railroad stopped, towns grew up around it. Depots, warehouses, hotels. Here's a Central Pacific freight depot in Colfax, California, in eighteen sixty-six.",
+   "item": "https://www.loc.gov/item/2002722025/",
+   "caption": "Freight depot at Colfax, Central Pacific, 1866"
+  },
+  {
+   "type": "card",
+   "say": "And Stanford did fine out of it. He later used part of his fortune to found |Stanford *University*, named after his son.",
+   "lines": [
+    "Stanford's fortune",
+    "a *university*"
+   ]
+  },
+  {
+   "type": "timeline",
+   "say": "So here's the whole run. |Eighteen sixty-two, the act. |Eighteen sixty-three, Central Pacific starts. |Eighteen sixty-five, Union Pacific lays track. |Eighteen sixty-nine, the spike. |Eighteen seventy-two, the *scandal*.",
+   "title": "The first transcontinental railroad",
+   "events": [
+    {
+     "year": "1862",
+     "text": "Pacific Railway Act"
+    },
+    {
+     "year": "1863",
+     "text": "Central Pacific starts"
+    },
+    {
+     "year": "1865",
+     "text": "Union Pacific lays track"
+    },
+    {
+     "year": "1869",
+     "text": "The last spike"
+    },
+    {
+     "year": "1872",
+     "text": "The scandal breaks"
+    }
+   ],
+   "source": "National Park Service, Golden Spike brochure; University of Utah"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |People build exactly what you pay for. |If the buyer and seller are the same people, watch out. And |a great project can *still* be a rip-off.",
+   "title": "Three lessons",
+   "points": [
+    "You get what you *pay for*",
+    "Watch who's on *both sides*",
+    "Great *and* a rip-off"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "In eighteen eighty, the Union Pacific put up a giant stone pyramid in the Wyoming plains, honoring Oakes Ames and his brother Oliver. It's still out there, in the middle of nowhere.",
+   "item": "https://www.loc.gov/item/2015632843/",
+   "caption": "The Ames Monument, Wyoming",
+   "source": "Library of Congress, Ames Monument record"
+  },
+  {
+   "type": "card",
+   "say": "It's a monument to the men who figured out how to |turn *miles* into *money*.",
+   "lines": [
+    "Miles into",
+    "*money*"
+   ],
+   "pace": "slow"
+  }
+ ]
+}
