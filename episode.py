@@ -416,11 +416,11 @@ def papers(ep, name, d):
 def build(ep, name):
     d = ROOT / "out" / name; d.mkdir(parents=True, exist_ok=True); t0 = time.time(); say = lambda what: print(f"{what} ({time.time() - t0:.0f}s)", flush=True)
     photos(ep, name); say("photos ready")
-    x, end, lines = make.voice(ep); make.subtitles(lines, end, d / f"{name}.srt"); say(f"voice ready, {end / 60:.1f} minutes")
+    x, end, lines = make.voice(ep); make.subtitles(lines, end, d / f"{name}.srt"); say(f"voice ready, {end / 60:.2f} minutes")
     frames, film = make.shoot(for_film(ep["scenes"]), name); say("pictures ready")
     make.mix(x, end, ep["scenes"], film["notes"], name, d / "sound.wav"); say("sound ready")
     make.develop(frames, film, ep["scenes"], d / "sound.wav", d / f"{name}.mp4"); (d / "sound.wav").unlink(); shutil.rmtree(frames)
-    papers(ep, name, d); secs = measure(d / f"{name}.mp4"); say(f"done: out/{name}/ ({secs/60:.1f} minutes)")
+    papers(ep, name, d); secs = measure(d / f"{name}.mp4"); say(f"done: out/{name}/ ({secs/60:.2f} minutes)")
 
 
 if __name__ == "__main__":
