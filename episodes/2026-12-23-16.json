@@ -46,12 +46,12 @@
   },
   {
    "type": "list",
-   "say": "So let's tell the story of the Brooklyn Bridge, and follow the money the whole way. |The problem. |The family. |The fraud. And |the *payoff*.",
+   "say": "So let's tell the story of the Brooklyn Bridge, and follow the money the whole way. |The problem. |The family. |The scandal. And |the *payoff*.",
    "title": "The Brooklyn Bridge, start to finish",
    "points": [
     "The *problem*",
     "The *family*",
-    "The *fraud*",
+    "The *scandal*",
     "The *payoff*"
    ]
   },
@@ -240,9 +240,9 @@
   },
   {
    "type": "chapter",
-   "say": "And then came the scandal. |The |*fraud*.",
+   "say": "And then came the trouble. |The |*scandal*.",
    "number": 3,
-   "title": "The fraud",
+   "title": "The scandal",
    "line": "1872 to *1878*",
    "mood": "tense"
   },
@@ -354,7 +354,7 @@
   },
   {
    "type": "stat",
-   "say": "In the end, the fix worked. The extra cables made the bridge |six times *stronger* than it needed to be. The fraud forced a safety margin nobody planned.",
+   "say": "In the end, the fix worked. The extra cables made the bridge |six times *stronger* than it needed to be. The scandal forced a safety margin nobody had planned for.",
    "kicker": "Safety margin",
    "value": 6,
    "suffix": "x",
@@ -373,7 +373,7 @@
   },
   {
    "type": "photo",
-   "say": "Buildings had to come down too. Whole blocks were cleared to make room for the long approach ramp on the New York side.",
+   "say": "And on land, buildings had to come down too. Whole blocks were cleared to make room for the long approach ramp on the New York side.",
    "item": "https://www.loc.gov/item/90715542/",
    "caption": "Clearing the New York approach, 1877"
   },
