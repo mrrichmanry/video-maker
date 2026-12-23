@@ -78,7 +78,7 @@
   },
   {
    "type": "stat",
-   "say": "The price wasn't up to the market. It was set by law. |Twenty dollars and sixty-seven *cents* for one ounce of gold. It had stayed there for decades.",
+   "say": "The price wasn't up to the market. It was set by law. |Twenty dollars and sixty-seven *cents* for one ounce of gold. It had stayed there for decades. People planned their whole lives around it.",
    "kicker": "Gold, by law, until 1933",
    "value": 20.67,
    "prefix": "$",
@@ -298,7 +298,7 @@
   },
   {
    "type": "card",
-   "say": "On January thirtieth, nineteen thirty-four, Roosevelt signed |the Gold Reserve *Act*. It locked everything in.",
+   "say": "On January thirtieth, nineteen thirty-four, Roosevelt signed |the Gold Reserve *Act*. It locked everything in, and it made the changes permanent.",
    "lines": [
     "January 30, 1934",
     "the Gold Reserve *Act*"
@@ -400,7 +400,7 @@
   },
   {
    "type": "photo",
-   "say": "All that gold couldn't just sit around. It needed somewhere safe. So the Treasury built a new vault in Kentucky, at Fort Knox. Work started in nineteen thirty-five and finished in December nineteen thirty-six.",
+   "say": "All that gold couldn't just sit around. It needed somewhere safe. So the Treasury built a new vault in Kentucky, at Fort Knox. Work started in nineteen thirty-five and finished in December nineteen thirty-six. That's less than two years, start to finish.",
    "item": "https://www.loc.gov/item/2004672465/",
    "caption": "The Fort Knox Bullion Depository",
    "source": "US Mint, Fort Knox history"
@@ -478,7 +478,7 @@
   },
   {
    "type": "photo",
-   "say": "In nineteen forty-four, forty-four countries met at a hotel in Bretton Woods, New Hampshire, to set up the world's money after the war.",
+   "say": "In nineteen forty-four, forty-four countries met at a hotel in Bretton Woods, New Hampshire, to set up the world's money after the war. The war wasn't even over yet.",
    "item": "https://www.loc.gov/item/2011635594/",
    "caption": "Mount Washington Hotel, Bretton Woods",
    "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
@@ -576,7 +576,7 @@
   },
   {
    "type": "card",
-   "say": "That meant even foreign governments, which had been promised gold for decades, |couldn't swap dollars for gold *anymore*. The last link was gone.",
+   "say": "That meant even foreign governments, which had been promised gold for decades, |couldn't swap dollars for gold *anymore*. The last link between the dollar and gold was gone, and it's never come back.",
    "lines": [
     "The last link",
     "*gone*"
