@@ -378,7 +378,7 @@
   },
   {
    "type": "photo",
-   "say": "The next day, President Herbert Hoover went on the radio. He said the economy was on a sound and prosperous basis. He wanted people to stop panicking.",
+   "say": "The next day, President Herbert Hoover spoke up. In a radio address, he said the economy was on a sound and prosperous basis. He wanted people to stop panicking.",
    "item": "https://www.loc.gov/item/2016889405/",
    "caption": "Herbert Hoover speaking, 1929",
    "source": "OpenStax, U.S. History, The Stock Market Crash of 1929"
@@ -585,6 +585,7 @@
    "type": "bars",
    "say": "And the jobs disappeared. The textbook counts |about one and a half million unemployed at the end of nineteen twenty-nine. A year later, |about four and a half *million*.",
    "title": "Unemployed Americans, millions",
+   "decimals": 1,
    "items": [
     {
      "label": "End of 1929",
