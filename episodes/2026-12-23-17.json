@@ -20,7 +20,7 @@
  "scenes": [
   {
    "type": "photo",
-   "say": "In April nineteen seventeen, America entered the First World War, and it needed money fast. A lot of it. So the government did something unusual. Instead of only taxing people, it asked them to lend it their money.",
+   "say": "In April nineteen seventeen, America entered the First World War, and it needed money fast. So the government did something unusual. Instead of only taxing people, it asked them to lend it their money, with posters like this one by Howard Chandler Christy.",
    "item": "https://www.loc.gov/item/2002721117/",
    "caption": "Fight or buy bonds, Third Liberty Loan",
    "mood": "light",
@@ -410,7 +410,7 @@
   },
   {
    "type": "photo",
-   "say": "The government had its own propaganda office, the Committee on Public Information, run by George Creel. Artists like Howard Chandler Christy painted the posters. This one shows the Statue of Liberty and New York in flames.",
+   "say": "The government had its own propaganda office, the Committee on Public Information, run by George Creel. Famous illustrators painted the posters. This one, for the fourth loan, shows the Statue of Liberty and New York in flames.",
    "item": "https://www.loc.gov/item/2008677184/",
    "caption": "That liberty shall not perish, Fourth Loan",
    "source": "Federal Reserve History, Liberty Bonds"
@@ -462,7 +462,7 @@
   },
   {
    "type": "photo",
-   "say": "There were parades too. Bands, flags, marching units, all for the next drive. Whole streets shut down for them.",
+   "say": "There were parades too. Bands, flags, marching units, all for the next drive. Bankers and officials marched right along with everyone else.",
    "item": "https://www.loc.gov/item/2014705744/",
    "caption": "Liberty Loan parade, 1917"
   },
