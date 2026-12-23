@@ -3,7 +3,7 @@
 One line per episode. Minutes are GitHub Actions minutes, read from the run times (the billing page needs the owner's login).
 Writers without access to the Library of Congress use the `scout` workflow: it runs `find`, `look` and `preview` on GitHub and leaves the results on the branch `scout-results`.
 
-Actions minutes used so far (rounded up, 2026-12-23 21:25 UTC): about 660, of which scout runs about 230. Note: narration needs about 1,830+ words to clear 10 minutes (about 180 words a minute). Free limit 2,000 a month; stop new renders near 1,850.
+Actions minutes used so far (rounded up, 2026-12-23 21:55 UTC): about 725, of which scout runs about 250. Note: narration needs about 1,830+ words to clear 10 minutes (about 180 words a minute). Free limit 2,000 a month; stop new renders near 1,850.
 
 | Episode file | Title | Look | Render run | Minutes | Release |
 |---|---|---|---|---|---|
@@ -15,8 +15,10 @@ Actions minutes used so far (rounded up, 2026-12-23 21:25 UTC): about 660, of wh
 | episodes/2026-12-23-5.json | Breaking Up Standard Oil Made Rockefeller Three Times Richer | collage v2, more cartoons | 51422470476 done, 10.22 min video | 36 | artifact, 2 days |
 | episodes/2026-12-23-6.json | Napoleon Needed Cash. America Doubled in Size. | collage v2, two route maps | 51425550734 done, 10.65 min video | 30 | artifact, 2 days |
 | episodes/2026-12-23-7.json | Congress Paid for the Railroad by the Mile. Guess What Happened. | collage v2 | 51428045928 done, 10.13 min video | 32 | artifact, 2 days |
-| episodes/2026-12-23-8.json | America Gave Away 270 Million Acres. Here's Who Really Got It. | collage v2 | 51430606926 done but 9.89 min (too short); narration extended, re-render 51437807789 | 27 + rerun | artifact, 2 days |
+| episodes/2026-12-23-8.json | America Gave Away 270 Million Acres. Here's Who Really Got It. | collage v2 | 51430606926 done but 9.89 min (too short); narration extended, re-render 51437807789 done, 10.09 min video | 27 + 30 | artifact, 2 days |
 | episodes/2026-12-23-9.json | Hoover Dam Paid for Itself. Here's Who Paid the Rest. | collage v2, power-route map | 51432874990 done, 10.53 min video | 19 | artifact, 2 days |
 | episodes/2026-12-23-10.json | America Spent $375 Million on a Shortcut. Then Handed It Over. | collage v2, Panama map | 51434896682 done, 10.13 min video | 33 | artifact, 2 days |
-| episodes/2026-12-23-11.json | America Banned Gold for 40 Years. Here's What Happened. | collage v2 | 51439138484 | | artifact, 2 days |
-| episodes/2026-12-23-12.json | A 62-Day Army Road Trip Built America's Interstates | collage v2 | | | |
+| episodes/2026-12-23-11.json | America Banned Gold for 40 Years. Here's What Happened. | collage v2 | 51439138484 done, 10.19 min video | 18 | artifact, 2 days |
+| episodes/2026-12-23-12.json | A 62-Day Army Road Trip Built America's Interstates | collage v2, convoy route map | 51441807963 done, 10.52 min video | 26 | artifact, 2 days |
+| episodes/2026-12-23-13.json | The Pony Express Lasted 18 Months. A Wire Killed It. | collage v2, route-state map | 51445311466 | | artifact, 2 days |
+| episodes/2026-12-23-14.json | Carnegie Sold Out for $480 Million. Then Gave His Fortune Away. | collage v2, Scotland–Pittsburgh map, more quotes | | | |
