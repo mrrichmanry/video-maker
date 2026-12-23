@@ -1,0 +1,736 @@
+{
+ "title": "The Brooklyn Bridge Cost $18 Million. Walking Across Cost a Penny.",
+ "description": "It took 14 years, a father, a son and a daughter-in-law to build the Brooklyn Bridge, plus a scandal over bad wire. When it opened in 1883, 150,300 people walked across at a penny each. Here's the money story, from the caissons to today's $650 million repair bill.",
+ "tags": [
+  "Brooklyn Bridge",
+  "Roebling",
+  "Emily Roebling",
+  "New York City",
+  "infrastructure",
+  "tolls",
+  "economic history",
+  "American history"
+ ],
+ "thumb": [
+  "$18 million",
+  "to build",
+  "1 cent to cross"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2001704258/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In eighteen eighty-three, New York opened the longest suspension bridge in the world. It took fourteen years to build, and it cost |about eighteen million *dollars*. That was a staggering amount of money for one bridge.",
+   "item": "https://www.loc.gov/item/2001704258/",
+   "caption": "The great East River suspension bridge, 1890",
+   "mood": "light",
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "And when it opened, what did it cost you to walk across it? |*One* cent. A single penny.",
+   "lines": [
+    "To walk across",
+    "*one* cent"
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "The man who designed it |died before it was *built*. His son was left paralyzed building it. And his son's wife stepped in to help finish the job. It's a family story as much as a money story.",
+   "lines": [
+    "Father, son",
+    "and *Emily*"
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "list",
+   "say": "So let's tell the story of the Brooklyn Bridge, and follow the money the whole way. |The problem. |The family. |The fraud. And |the *payoff*.",
+   "title": "The Brooklyn Bridge, start to finish",
+   "points": [
+    "The *problem*",
+    "The *family*",
+    "The *fraud*",
+    "The *payoff*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, |the |*problem*.",
+   "number": 1,
+   "title": "The problem",
+   "line": "Before *1869*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "Back then, New York and Brooklyn weren't one city. They were two separate cities, and the prints of the day said so right in their titles. Between them was the East River, and there wasn't a single bridge across it.",
+   "item": "https://www.loc.gov/item/2014645205/",
+   "caption": "Brooklyn, seen from Trinity Church, 1853",
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "If you wanted to cross, you took a ferry. Boats like the Fulton Ferry shuttled people back and forth all day, from one shore to the other, near where the bridge would later rise.",
+   "item": "https://www.loc.gov/item/2017647707/",
+   "caption": "New York from the Fulton Street Ferry, 1860"
+  },
+  {
+   "type": "card",
+   "say": "Ferries worked, mostly. But they |depended on the *river*. You waited for the boat, you crowded on, and you hoped the water cooperated.",
+   "lines": [
+    "Ferries",
+    "at the river's *mercy*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And a bridge over a busy shipping river |wasn't a small *ask*. Tall ships still had to pass underneath it, so it couldn't sit low on the water.",
+   "lines": [
+    "Ships below",
+    "people *above*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "So the middle of the bridge sits |a hundred thirty-five *feet* above the water. High enough for ships to keep moving through the harbor.",
+   "kicker": "Clearance over the water",
+   "value": 135,
+   "suffix": " feet",
+   "label": "at the center of the span",
+   "tone": "teal",
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "And there was real money at stake. Two growing cities, |one river, and nothing *fixed* connecting them. Every trip across was a delay for workers and for business.",
+   "lines": [
+    "Two cities",
+    "*no* bridge"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So who would build it? |The |*family*.",
+   "number": 2,
+   "title": "The family",
+   "line": "1857 to *1872*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "John Roebling was an engineer who built suspension bridges, and he wasn't shy about big ideas. He started sketching this one |as early as eighteen fifty-*seven*, more than a decade before anyone broke ground.",
+   "lines": [
+    "John Roebling",
+    "sketches in *1857*"
+   ],
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "quote",
+   "say": "six lines of trusses",
+   "text": "six lines of trusses",
+   "by": "John Roebling's plan, 1854",
+   "reader": "man",
+   "pace": "slow",
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "That line comes from Roebling's early proposal. The trusses were there |to guard the bridge against swaying and *gales*. He was planning for the wind from day one.",
+   "lines": [
+    "Built for",
+    "the *wind*"
+   ],
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen fifty-seven, the first sketches. |Eighteen sixty-seven, the bridge company is formed and hires Roebling. |Eighteen sixty-nine, *disaster*.",
+   "title": "Getting the bridge started",
+   "events": [
+    {
+     "year": "1857",
+     "text": "Roebling's first sketches"
+    },
+    {
+     "year": "1867",
+     "text": "Bridge company hires him"
+    },
+    {
+     "year": "1869",
+     "text": "Roebling dies"
+    }
+   ],
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "Then, in eighteen sixty-nine, before construction really got going, |John Roebling *died*. An accident led to a tetanus infection, and it killed him. The designer never saw his bridge.",
+   "lines": [
+    "1869",
+    "the designer *dies*"
+   ],
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "His son, Washington Roebling, took over as chief engineer. He was young, and he inherited a project nobody had ever tried at this scale. And the first big job was underwater.",
+   "item": "https://www.loc.gov/item/93510895/",
+   "caption": "East River Bridge under construction, 1870s",
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "Workers dug out the riverbed from inside giant boxes called caissons. They were sunk to the bottom and filled with compressed air, so the water couldn't get in. It was the first bridge to use explosives inside a caisson.",
+   "item": "https://www.loc.gov/item/99472666/",
+   "caption": "Inside the East River Bridge caisson",
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "It was dangerous work, and things went wrong. An unexpected blast |*wrecked* one caisson. A fire damaged another. Every setback cost time and money.",
+   "lines": [
+    "A blast",
+    "and a *fire*"
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "And there was a hidden danger. Coming up from that compressed air too fast caused a sickness people called the bends. It could cripple a man, or worse. Newspapers drew the work for readers who'd never see it.",
+   "item": "https://www.loc.gov/item/99471867/",
+   "caption": "Building the bridge, as the papers showed it",
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "In the summer of eighteen seventy-two, Washington Roebling got it himself. |He was left *permanently* paralyzed. The chief engineer couldn't walk to his own job site.",
+   "lines": [
+    "Summer 1872",
+    "*paralyzed*"
+   ],
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "He couldn't go to the site anymore, but he didn't quit, and he didn't hand it off. Bedridden, he watched the work through a telescope and kept directing it.",
+   "item": "https://www.loc.gov/item/2017648960/",
+   "caption": "The bridge under construction, 1873",
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "He couldn't be there, so someone had to be. His wife, Emily Roebling, |became the *link*. He dictated his instructions to her, and she carried them to the engineers and workers on the bridge.",
+   "lines": [
+    "Emily Roebling",
+    "the *link*"
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "She didn't just carry messages. She took on real work. She handled |inspection and *management* work too. The engineering society says the bridge might not have been finished without her.",
+   "lines": [
+    "Inspection",
+    "and *management*"
+   ],
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the scandal. |The |*fraud*.",
+   "number": 3,
+   "title": "The fraud",
+   "line": "1872 to *1878*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, the two great towers went up, one on each side of the river. They were built of stone, and each tower took about three years to finish. That's a long time to stack rock.",
+   "item": "https://www.loc.gov/item/93510897/",
+   "caption": "East River Bridge towers, 1870s",
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "squares",
+   "say": "Compare the clocks. |The whole bridge took *fourteen* years. |Each tower alone took about three.",
+   "title": "How long it took, in years",
+   "unit": "Area shows years of work",
+   "items": [
+    {
+     "label": "The whole bridge",
+     "value": 14,
+     "show": "14 years",
+     "tone": "gold"
+    },
+    {
+     "label": "One stone tower",
+     "value": 3,
+     "show": "3 years",
+     "tone": "teal"
+    }
+   ],
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "bars",
+   "say": "The towers rose |about two hundred seventy-six *feet*. That was taller than New York's tallest office building at the time. And the main span stretched |about sixteen hundred feet.",
+   "title": "The Brooklyn Bridge in feet",
+   "items": [
+    {
+     "label": "Tower height",
+     "value": 276.5,
+     "tone": "gold"
+    },
+    {
+     "label": "Main span",
+     "value": 1595.5,
+     "tone": "teal"
+    }
+   ],
+   "decimals": 1,
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "The design first called for iron. Then it switched to steel, |to cut the *weight*. And it became the first use of galvanized steel wire in cables. New technology, on the biggest bridge anyone had built.",
+   "lines": [
+    "Iron out",
+    "*steel* in"
+   ],
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "bars",
+   "say": "There are |four main cables. Each one is nearly sixteen inches thick, and holds |more than five thousand *wires*.",
+   "title": "Inside the main cables",
+   "items": [
+    {
+     "label": "Main cables",
+     "value": 4,
+     "tone": "gold"
+    },
+    {
+     "label": "Steel wires in each, over",
+     "value": 5000,
+     "tone": "red"
+    }
+   ],
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "Workers spun those cables wire by wire, standing on a narrow catwalk about four feet wide, swaying high over the river. Not a job for anyone afraid of heights.",
+   "item": "https://www.loc.gov/item/93510898/",
+   "caption": "Spinning the cables, 1880",
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "And then, in eighteen seventy-eight, they found a problem. |Some of the wire going into the cables was *defective*. It wasn't what had been promised.",
+   "lines": [
+    "1878",
+    "*bad* wire"
+   ],
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "It turned into a scandal over inferior materials. Bad wire had made it into the cables of the longest suspension bridge in the world. And you can't see a bad wire once it's wrapped up with thousands of others.",
+   "item": "https://www.loc.gov/item/2003681570/",
+   "caption": "East River Bridge, a drawing, 1873",
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "And you can't just pull wire back out of a cable that's already spun. So they |*added* extra cables instead, to carry the load the bad wire might not.",
+   "lines": [
+    "Can't remove it",
+    "so *add* more"
+   ],
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "stat",
+   "say": "In the end, the fix worked. The extra cables made the bridge |six times *stronger* than it needed to be. The fraud forced a safety margin nobody planned.",
+   "kicker": "Safety margin",
+   "value": 6,
+   "suffix": "x",
+   "label": "stronger than necessary",
+   "tone": "teal",
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "And there was more trouble. At one point, |a cable *snapped* loose from its anchor and fell into the river. Another delay, another bill.",
+   "lines": [
+    "A cable",
+    "*snaps*"
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "Buildings had to come down too. Whole blocks were cleared to make room for the long approach ramp on the New York side.",
+   "item": "https://www.loc.gov/item/90715542/",
+   "caption": "Clearing the New York approach, 1877"
+  },
+  {
+   "type": "chapter",
+   "say": "And finally, |the |*payoff*.",
+   "number": 4,
+   "title": "The payoff",
+   "line": "May 24, *1883*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "On May twenty-fourth, eighteen eighty-three, after fourteen years, the bridge finally opened. Schools and businesses closed for the day so people could see it.",
+   "item": "https://www.loc.gov/item/2012645476/",
+   "caption": "The grand opening march over the bridge, 1883",
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "And Washington Roebling, the man who built it from his bed? |He *refused* to attend the celebration.",
+   "lines": [
+    "Washington Roebling",
+    "*stays home*"
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "timeline",
+   "say": "|At two in the afternoon, it opened to people on foot. |At five, it opened to *vehicles*. |That night, fireworks.",
+   "title": "Opening day, May 24, 1883",
+   "events": [
+    {
+     "year": "2 PM",
+     "text": "Open to walkers"
+    },
+    {
+     "year": "5 PM",
+     "text": "Open to vehicles"
+    },
+    {
+     "year": "Night",
+     "text": "Fireworks and lights"
+    }
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "That night, the fireworks lit up the whole river. Prints made of the night show the bridge glowing over the water, with crowds packed along both shores.",
+   "item": "https://www.loc.gov/item/2001702100/",
+   "caption": "Fireworks at the opening, 1883"
+  },
+  {
+   "type": "photo",
+   "say": "From above, you could finally see what the money bought. A single road in the sky, tying two cities together across one of the busiest rivers in the country.",
+   "item": "https://www.loc.gov/item/93500215/",
+   "caption": "Bird's eye view of the bridge, 1892"
+  },
+  {
+   "type": "stat",
+   "say": "On that first day, |a hundred fifty thousand three hundred *people* walked across. That's a small city's worth of people, in an afternoon and an evening.",
+   "kicker": "Walkers on opening day",
+   "value": 150300,
+   "label": "people, May 24, 1883",
+   "tone": "gold",
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "bars",
+   "say": "Each walker paid |one *cent*. Each vehicle paid |*five* cents. It wasn't meant to be expensive.",
+   "title": "Tolls on opening day, in cents",
+   "items": [
+    {
+     "label": "Each person on foot",
+     "value": 1,
+     "tone": "teal"
+    },
+    {
+     "label": "Each vehicle",
+     "value": 5,
+     "tone": "red"
+    }
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "So let's do the math. It isn't hard. A hundred fifty thousand people at a penny each. That's |about fifteen hundred *dollars*.",
+   "lines": [
+    "150,300 pennies",
+    "about *$1,503*"
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "Then add the eighteen hundred vehicles that crossed after five o'clock, at a nickel each. That's |another ninety *dollars*.",
+   "lines": [
+    "1,800 nickels",
+    "*$90*"
+   ],
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "stat",
+   "say": "So opening day, the busiest day of all, brought in |about sixteen hundred *dollars*.",
+   "kicker": "Opening day tolls",
+   "value": 1593,
+   "prefix": "$",
+   "label": "walkers and vehicles, rough math",
+   "tone": "red",
+   "source": "PBS Building Big, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "Now compare that to the eighteen million it cost. Even if every single day had been as busy as opening day, |it would have taken *more than thirty* years to pay back the cost.",
+   "lines": [
+    "At that pace",
+    "*30+ years*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And of course, not every day was opening day. |This bridge was never going to pay for *itself* with pennies. That wasn't how it was going to earn its keep.",
+   "lines": [
+    "Pennies",
+    "won't *pay it back*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "But that wasn't really the point. The point was what it connected, two cities that wanted to be closer. And it carried a lot more than walkers.",
+   "item": "https://www.loc.gov/item/2017647666/",
+   "caption": "Railway, cable road and promenade, 1893",
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "The deck was split up. There were |two elevated railroad tracks, two trolley tracks, a single-lane road, and a fifteen-foot *walkway* up the middle.",
+   "lines": [
+    "Rails, trolleys",
+    "a road, a *walkway*"
+   ],
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "The cable railway pulled cars across the bridge with a moving cable underneath, a lot like a ski lift on rails. Riders didn't have to walk the whole way, and they didn't need a horse.",
+   "item": "https://www.loc.gov/item/2002710244/",
+   "caption": "How the car cable worked, 1883",
+   "source": "ASCE, Historic Landmarks, Brooklyn Bridge"
+  },
+  {
+   "type": "bars",
+   "say": "The old tolls were small. |One cent to walk. |Two cents for each cow. |Three cents on *horseback*.",
+   "title": "Brooklyn Bridge tolls, before 1891, cents",
+   "items": [
+    {
+     "label": "On foot",
+     "value": 1,
+     "tone": "teal"
+    },
+    {
+     "label": "Each head of cattle",
+     "value": 2,
+     "tone": "gold"
+    },
+    {
+     "label": "On horseback",
+     "value": 3,
+     "tone": "red"
+    }
+   ],
+   "source": "NYC Municipal Archives, Happy Birthday Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "And by eighteen ninety-one, according to the city's archives, |walking across was *free*. The penny was gone, and the bridge was simply part of the city's streets.",
+   "lines": [
+    "By 1891",
+    "walking is *free*"
+   ],
+   "source": "NYC Municipal Archives, Happy Birthday Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "The promenade was a busy place. Photographers kept coming back to shoot the crowds walking between the cables, high over the river.",
+   "item": "https://www.loc.gov/item/2002706694/",
+   "caption": "On the promenade, 1898"
+  },
+  {
+   "type": "card",
+   "say": "And in eighteen ninety-eight, the two cities stopped being two cities at all. |Brooklyn became part of Greater *New York*. The bridge had helped tie them together.",
+   "lines": [
+    "1898",
+    "*one* city"
+   ],
+   "source": "Baruch College NYC Data, Brooklyn Bridge"
+  },
+  {
+   "type": "chapter",
+   "say": "So what's it worth now? |The |*bill*.",
+   "number": 5,
+   "title": "The bill",
+   "line": "1944 to *today*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "The bridge kept changing with the city. Trolley and train service ended in nineteen forty-five. The roadways were widened, and the bridge reopened in nineteen fifty-four.",
+   "item": "https://www.loc.gov/item/2006691795/",
+   "caption": "Brooklyn Bridge, 1915",
+   "source": "NYC Municipal Archives, Happy Birthday Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "That big rebuild ran from nineteen forty-four to nineteen fifty-four. It |*removed* the train and trolley tracks, widened the roads, and added stays between the four main cables.",
+   "lines": [
+    "1944 to 1954",
+    "a *rebuild*"
+   ],
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "Counting its approaches, the bridge runs |more than six thousand *feet*, over a mile from end to end.",
+   "lines": [
+    "With approaches",
+    "*6,016* feet"
+   ],
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "bars",
+   "say": "It's still one of the busiest bridges in the city. Today, on an average day in twenty twenty-four, |about a hundred three thousand vehicles crossed. |About twenty-nine thousand people on foot. And |about fifty-five hundred *cyclists*.",
+   "title": "Crossing the bridge on an average day, 2024",
+   "items": [
+    {
+     "label": "Vehicles",
+     "value": 103051,
+     "tone": "gold"
+    },
+    {
+     "label": "Pedestrians",
+     "value": 28845,
+     "tone": "teal"
+    },
+    {
+     "label": "Cyclists",
+     "value": 5504,
+     "tone": "red"
+    }
+   ],
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "And none of them |*pay* a toll. Not even the penny the first walkers paid.",
+   "lines": [
+    "Today's toll",
+    "*zero*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "In twenty twenty-one, the city even gave bikes |their own *protected* lane, taking one lane away from cars.",
+   "lines": [
+    "2021",
+    "a *bike* lane"
+   ],
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "bars",
+   "say": "But keeping it standing isn't cheap. One repair contract, from twenty ten to twenty seventeen, |cost six hundred fifty million *dollars*. That's |many times the original price.",
+   "title": "Then and now, millions of dollars",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Building it, 1869 to 1883",
+     "value": 18,
+     "tone": "teal"
+    },
+    {
+     "label": "One repair job, 2010 to 2017",
+     "value": 650,
+     "tone": "red"
+    }
+   ],
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "card",
+   "say": "That's not adjusted for inflation, so it isn't a fair fight. A dollar in eighteen eighty-three bought far more. |But it shows the *bill* never really ends.",
+   "lines": [
+    "The bill",
+    "never *ends*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And the work hasn't stopped. In twenty nineteen, the city started another big job, strengthening the stone towers and the old arches underneath. A hundred forty years later, the towers still need care.",
+   "item": "https://www.loc.gov/item/2021644133/",
+   "caption": "The Manhattan tower, 1893",
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "And from the top of a tower, the view still makes people stop. Then the honors started coming in.",
+   "item": "https://www.loc.gov/item/2004673010/",
+   "caption": "New York from the bridge tower, 1907",
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen sixty-four, a National Historic Landmark. |Nineteen sixty-seven, a New York City landmark. |Nineteen seventy-two, a landmark of civil *engineering*.",
+   "title": "The bridge becomes a landmark",
+   "events": [
+    {
+     "year": "1964",
+     "text": "National Historic Landmark"
+    },
+    {
+     "year": "1967",
+     "text": "New York City Landmark"
+    },
+    {
+     "year": "1972",
+     "text": "Civil engineering landmark"
+    }
+   ],
+   "source": "NYC Department of Transportation, Brooklyn Bridge"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson here? There are a few, and they aren't only about bridges. |Some things don't pay for themselves, and still pay off. |Hidden flaws cost the most. And |*build* in a margin.",
+   "title": "Three lessons from the Brooklyn Bridge",
+   "points": [
+    "It pays off, not *back*",
+    "Hidden flaws cost most",
+    "Build in a *margin*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "A father who never saw it built. A son who watched it through a telescope. A wife who carried the orders. And a city that paid just a penny to cross it.",
+   "item": "https://www.loc.gov/item/2004681907/",
+   "caption": "Life on the promenade, 1904"
+  },
+  {
+   "type": "card",
+   "say": "It never paid itself back. |It didn't *have* to.",
+   "lines": [
+    "It never paid back",
+    "it didn't *have* to"
+   ]
+  }
+ ]
+}
