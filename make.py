@@ -244,7 +244,7 @@ def mix(x, end, scenes, notes, name, dest):
         bus += band * (0.085 + 0.20 * env)
     bus.astype(np.float32).tofile(wav); src = ("-f", "f32le", "-ar", SR, "-ac", 2, "-i", wav)
     log = subprocess.run([str(v) for v in ("ffmpeg", "-hide_banner", *src, "-af", "loudnorm=I=-14:TP=-1.5:print_format=json", "-f", "null", "-")], capture_output=True, text=True).stderr
-    gain = -14 - float(json.loads(log[log.rindex("{"):])["input_i"])
+    gain = -14 - float(json.loads(log[log.rindex("{"):log.rindex("}") + 1])["input_i"])
     sh("ffmpeg", "-y", "-v", "error", *src, "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=0", "-c:a", "pcm_s16le", dest); wav.unlink()
 
 
