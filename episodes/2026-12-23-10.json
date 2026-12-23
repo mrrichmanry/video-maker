@@ -479,7 +479,7 @@
    "title": "Canal workers from the West Indies, 1907",
    "count": 75,
    "total": 100,
-   "label": "out of 100, more than",
+   "label": "per 100 workers, more than",
    "icon": "person",
    "tone": "teal",
    "source": "PBS American Experience, Working the Panama Canal"
@@ -654,7 +654,7 @@
   },
   {
    "type": "card",
-   "say": "Each lock chamber could fit a ship |up to about one thousand fifty feet long and a hundred ten feet *wide*. Huge for nineteen fourteen.",
+   "say": "The locks set a size limit for ships of |about one thousand fifty feet by a hundred ten feet *wide*. That was huge for nineteen fourteen.",
    "lines": [
     "1,050 by 110 feet",
     "*huge* for 1914"
