@@ -15,10 +15,11 @@
    - `rclone config show drive`가 보여 주는 내용을 `[drive]` 줄까지 전부 복사한다. 비밀번호와 같으니 다른 데 붙이지 않는다.
    - GitHub 저장소의 Settings, Secrets and variables, Actions, New repository secret에 이름 `RCLONE_CONF`로 붙여 넣는다.
 2. claude.ai/code/routines에서 **New task**를 누른다.
-   - Prompt: `Read WRITER.md in the repository and do exactly what it says.`
+   - Prompt: `Read WRITER.md in the repository and do exactly what it says. Push directly to main.`
    - Trigger: Schedule, 원하는 요일과 시간
    - Repository: `video-maker`
    - Cloud environment: `Default` (의회도서관 주소를 이미 허용해 둠)
+   - Advanced settings, Connectors: 전부 뺀다. 대본 쓰는 데 Gmail이나 Drive는 필요 없다.
 3. **Run now**로 한 번 돌려 본다.
 
 ## 매번 할 일 (약 5분)
