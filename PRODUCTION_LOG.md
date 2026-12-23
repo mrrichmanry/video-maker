@@ -3,7 +3,7 @@
 One line per episode. Minutes are GitHub Actions minutes, read from the run times (the billing page needs the owner's login).
 Writers without access to the Library of Congress use the `scout` workflow: it runs `find`, `look` and `preview` on GitHub and leaves the results on the branch `scout-results`.
 
-Actions minutes used so far (rounded up, 2026-12-23 22:30 UTC): about 820, of which scout runs about 280. Note: narration needs about 1,830+ words to clear 10 minutes (about 180 words a minute). Free limit 2,000 a month; stop new renders near 1,850.
+Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of which scout runs about 300. Note: narration now needs about 1,930+ words to clear 10 minutes safely (Brooklyn Bridge at 1,823 words came out 9:51, Liberty Bonds at 1,826 came out 9:55). Free limit 2,000 a month; stop new renders near 1,850.
 
 | Episode file | Title | Look | Render run | Minutes | Release |
 |---|---|---|---|---|---|
@@ -23,5 +23,7 @@ Actions minutes used so far (rounded up, 2026-12-23 22:30 UTC): about 820, of wh
 | episodes/2026-12-23-13.json | The Pony Express Lasted 18 Months. A Wire Killed It. | collage v2, route-state map | 51445311466 done, 10.39 min video | 18 | artifact, 2 days |
 | episodes/2026-12-23-14.json | Carnegie Sold Out for $480 Million. Then Gave His Fortune Away. | collage v2, Scotland–Pittsburgh map, more quotes | 51447368464 done, 10.45 min video | 27 | artifact, 2 days |
 | episodes/2026-12-23-15.json | 120,000 People Paid for the Statue of Liberty's Base. Most Gave $1. | collage v2, Atlantic route map | 51449334153 done, 10.30 min video | 19 | artifact, 2 days |
-| episodes/2026-12-23-16.json | The Brooklyn Bridge Cost $18 Million. Walking Across Cost a Penny. | collage v2, toll math | 51451584554 | | artifact, 2 days |
-| episodes/2026-12-23-17.json | America Borrowed $17 Billion From Its Own People to Fight WWI | collage v2, poster-heavy | | | |
+| episodes/2026-12-23-16.json | The Brooklyn Bridge Cost $18 Million. Walking Across Cost a Penny. | collage v2, toll math | 51451584554 came out 9.85 min (too short), re-render 51456383950 with longer narration | 26 + | artifact, 2 days |
+| episodes/2026-12-23-17.json | America Borrowed $17 Billion From Its Own People to Fight WWI | collage v2, poster-heavy | 51453602470 came out 9.92 min (too short), re-render 51457354433 | 20 + | artifact, 2 days |
+| episodes/2026-12-23-18.json | America's First Income Tax Was 1%. Fewer Than 1 in 100 Paid It. | collage v2, period cartoons | first render cancelled to lengthen, now 51457354433 | 1 + | artifact, 2 days |
+| episodes/2026-12-23-19.json | Pullman Built a Perfect Town. Then He Wouldn't Cut the Rent. | collage v2, strike newspaper pages | preview | | |
