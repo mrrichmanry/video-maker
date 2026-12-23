@@ -1,6 +1,7 @@
 name: render
 on:
   push:
+    branches: [main]
     paths: ["episodes/*.json"]
   workflow_dispatch:
 permissions:
