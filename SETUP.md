@@ -14,6 +14,7 @@
    - 터미널에서 `rclone config create drive drive scope=drive.file`을 실행하고, 열리는 브라우저에서 구글 계정으로 허용한다. 이 권한으로는 rclone이 직접 올린 파일만 볼 수 있다.
    - `rclone config show drive`가 보여 주는 내용을 `[drive]` 줄까지 전부 복사한다. 비밀번호와 같으니 다른 데 붙이지 않는다.
    - GitHub 저장소의 Settings, Secrets and variables, Actions, New repository secret에 이름 `RCLONE_CONF`로 붙여 넣는다.
+   - 저장소의 Actions, `send to drive`, Run workflow를 누르면 이미 만들어 둔 영상이 드라이브의 `YouTube` 폴더로 간다. 새 영상은 알아서 간다.
 2. claude.ai/code/routines에서 **New task**를 누른다.
    - Prompt: `Read WRITER.md in the repository and do exactly what it says. Push directly to main.`
    - Trigger: Schedule, 원하는 요일과 시간
