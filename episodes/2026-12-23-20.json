@@ -402,10 +402,12 @@
    "mood": "tense"
   },
   {
-   "type": "photo",
-   "say": "On Monday, September fifteenth, Cooke hosted President Ulysses Grant at his estate outside Philadelphia, called Ogontz. It had fifty-three rooms on two hundred acres. Nobody knows what the two men talked about. We can only guess.",
-   "item": "https://www.loc.gov/item/2016797558/",
-   "caption": "Jay Cooke's summer home on Gibraltar Island",
+   "type": "card",
+   "say": "On Monday, September fifteenth, Cooke hosted President Ulysses Grant at his estate outside Philadelphia, called Ogontz. It had |fifty-three rooms on two hundred *acres*. Nobody knows what the two men talked about. We can only guess.",
+   "lines": [
+    "Ogontz",
+    "*53* rooms, 200 acres"
+   ],
    "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
   },
   {
@@ -681,20 +683,17 @@
    "mood": "slow"
   },
   {
-   "type": "card",
-   "say": "He'd lost his bank, and he'd lost his good name. He was forced into bankruptcy. Smithsonian says that the day after the crash, |he ordered his servants to close up his *island* house on Lake Erie.",
-   "lines": [
-    "He closed up",
-    "his *island* house"
-   ],
+   "type": "photo",
+   "say": "He'd lost his bank, and he'd lost his good name. He was forced into bankruptcy. Smithsonian says that the day after the crash, he ordered his servants to close up his island house on Lake Erie.",
+   "item": "https://www.loc.gov/item/2016797558/",
+   "caption": "Jay Cooke's house on Gibraltar Island, 1880",
    "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
   },
   {
    "type": "photo",
-   "say": "That's this one, on Gibraltar Island, near Put-in-Bay. The stone house is still standing.",
+   "say": "The house sits on Gibraltar Island, near Put-in-Bay. Its layout was later drawn up for a national survey of historic buildings, so we can still see what he had to shut.",
    "item": "https://www.loc.gov/item/oh1907/",
-   "caption": "The Jay Cooke home on Gibraltar Island, Ohio",
-   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+   "caption": "Survey drawing of the Jay Cooke home, Ohio"
   },
   {
    "type": "card",
