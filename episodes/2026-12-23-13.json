@@ -502,7 +502,7 @@
    "say": "So what did it cost to send a letter? |The |*price*.",
    "number": 4,
    "title": "The price",
-   "line": "$5 an *ounce*",
+   "line": "$5 per *half ounce*",
    "mood": "tense"
   },
   {
@@ -658,16 +658,16 @@
   },
   {
    "type": "card",
-   "say": "But by then, it was too late. The company had spent more than a year |losing money on *every* run.",
+   "say": "But by then, it was too late. It had spent more than a year |losing *money*. One contract couldn't fix that.",
    "lines": [
     "Too late",
-    "*every* run lost money"
+    "a year of *losses*"
    ],
    "source": "USPS Historian, The Pony Express"
   },
   {
    "type": "card",
-   "say": "Wells Fargo ended up running the service, and it tried to cut prices to make it work. And the original owners, Russell, Majors and Waddell, |went *bankrupt*.",
+   "say": "Wells Fargo ended up running the service in its last months. And the original owners, Russell, Majors and Waddell, |went *bankrupt*.",
    "lines": [
     "The owners",
     "went *bankrupt*"
