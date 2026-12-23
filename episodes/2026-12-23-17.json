@@ -39,7 +39,7 @@
   },
   {
    "type": "card",
-   "say": "By the end of the war, about twenty million people had bought them. In a country with |about twenty-four million *households*.",
+   "say": "By the end of the war, about twenty million people had bought them. In a country with |about twenty-four million *households*. That's a huge share of the whole country.",
    "lines": [
     "20 million buyers",
     "*24 million* homes"
@@ -83,7 +83,7 @@
   },
   {
    "type": "card",
-   "say": "The Federal Reserve was brand new. Congress had passed the bill creating it |in December nineteen *thirteen*. The war in Europe started the next year.",
+   "say": "The Federal Reserve was brand new. Congress had passed the bill creating it |in December nineteen *thirteen*. The war in Europe started the next year. So it was learning on the job.",
    "lines": [
     "The Fed",
     "*brand new*"
@@ -193,7 +193,7 @@
   },
   {
    "type": "card",
-   "say": "They ran for |thirty *years*. The government could pay them off early, after fifteen.",
+   "say": "They ran for |thirty *years*. The government could pay them off early, after fifteen. That's a long time to wait for your money.",
    "lines": [
     "30-year bonds",
     "callable after *15*"
@@ -314,7 +314,7 @@
   },
   {
    "type": "photo",
-   "say": "And the posters kept going up, drive after drive, plastered on the sides of buildings in every city.",
+   "say": "And the posters kept going up, drive after drive, plastered on the sides of buildings in every city. You'd see the same faces and slogans on your way to work, every single day.",
    "item": "https://www.loc.gov/item/2016869491/",
    "caption": "Putting up a Liberty Loan poster, 1918"
   },
@@ -351,7 +351,7 @@
   },
   {
    "type": "card",
-   "say": "The posters didn't really sell interest rates. |They sold *feelings*. Duty, guilt, pride, and fear of being the one who didn't help.",
+   "say": "The posters didn't really sell interest rates. |They sold *feelings*. Duty, guilt, pride, and fear of being the one who didn't help. It worked better than any interest rate could.",
    "lines": [
     "Not interest rates",
     "*feelings*"
@@ -453,7 +453,7 @@
   },
   {
    "type": "card",
-   "say": "And it wasn't just one big push. |There were *five* drives, each one with weeks of rallies.",
+   "say": "And it wasn't just one big push. |There were *five* drives, each one with weeks of rallies. Each drive gave people a new reason, and a new deadline, to buy.",
    "lines": [
     "Five drives",
     "*weeks* of rallies"
@@ -474,7 +474,7 @@
   },
   {
    "type": "card",
-   "say": "Think of it as a concert where |the ticket was a *loan* to your own government.",
+   "say": "Think of it as a concert where |the ticket was a *loan* to your own government. And people kept buying tickets.",
    "lines": [
     "The ticket",
     "a *loan*"
@@ -553,7 +553,7 @@
   },
   {
    "type": "photo",
-   "say": "Stores told customers to take their change in Thrift Stamps instead of coins. Your spare change became a loan to the government.",
+   "say": "Stores told customers to take their change in Thrift Stamps instead of coins. Your spare change became a loan to the government. It was saving without even noticing.",
    "item": "https://www.loc.gov/item/2002695597/",
    "caption": "Take your change in Thrift Stamps",
    "source": "Federal Reserve History, Liberty Bonds"
@@ -581,7 +581,7 @@
   },
   {
    "type": "card",
-   "say": "So the pitch had two sides. |Help the country, and *help* yourself. You'd get your money back, with interest.",
+   "say": "So the pitch had two sides. |Help the country, and *help* yourself. You'd get your money back, with interest. That's a hard offer to turn down.",
    "lines": [
     "Help the country",
     "*help* yourself"
@@ -620,7 +620,7 @@
   },
   {
    "type": "share",
-   "say": "And by one estimate, |sixty-two *percent* of the bonds were bought by the public, not by banks.",
+   "say": "And by one estimate, |sixty-two *percent* of the bonds were bought by the public, not by banks. That means ordinary savers carried most of the load.",
    "title": "Bonds bought by the public",
    "value": 62,
    "label": "of bonds sold, one estimate",
@@ -691,6 +691,14 @@
    "caption": "Carter Glass with Victory Loan posters, 1919"
   },
   {
+   "type": "card",
+   "say": "By then, people were tired of drives. |The war was won, but the *bill* was still sitting there, and someone had to cover it.",
+   "lines": [
+    "The war was won",
+    "the *bill* wasn't paid"
+   ]
+  },
+  {
    "type": "photo",
    "say": "The Victory Loan posters changed their tone. The fighting was over. Now the pitch was about finishing the job and bringing everyone home.",
    "item": "https://www.loc.gov/item/2002719766/",
@@ -712,7 +720,7 @@
   },
   {
    "type": "card",
-   "say": "And after the war? People's savings rates |went back to about where they were *before* it.",
+   "say": "And after the war? People's savings rates |went back to about where they were *before* it. The war ended, and so did the urge to save.",
    "lines": [
     "Savings rates",
     "*back* to normal"

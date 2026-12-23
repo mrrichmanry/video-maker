@@ -28,7 +28,7 @@
   },
   {
    "type": "card",
-   "say": "Five years later, the top rate on that very same tax was |seventy-seven *percent*. That's how fast a tax can grow once it's there.",
+   "say": "But here's how quickly that changed. Five years later, the top rate on that very same tax was |seventy-seven *percent*. That's how fast a tax can grow once it's there, and once a government needs money.",
    "lines": [
     "1913: 1%",
     "1918: *77%*"
@@ -128,7 +128,7 @@
   },
   {
    "type": "photo",
-   "say": "They had so many stamps on hand that they actually needed an overflow vault just to keep them all in one place.",
+   "say": "They had so many stamps on hand that they actually needed an overflow vault just to keep them all in one place. That's a lot of paper for a tax most people never thought about.",
    "item": "https://www.loc.gov/item/2016852698/",
    "caption": "Overflow vault for revenue stamps, 1914"
   },
@@ -380,7 +380,7 @@
   },
   {
    "type": "card",
-   "say": "So that same year, |tariffs came *down*, and a new income tax arrived alongside them.",
+   "say": "So that same year, |tariffs came *down*, and a new income tax arrived alongside them. One door closed a little, and another one opened.",
    "lines": [
     "Tariffs down",
     "income tax *in*"
@@ -492,7 +492,7 @@
   },
   {
    "type": "card",
-   "say": "A new tax means new rules. |And new rules mean somebody has to help people *understand* them.",
+   "say": "A new tax means new rules. |And new rules mean somebody has to help people *understand* them. That somebody usually sends a bill.",
    "lines": [
     "New rules",
     "need *explaining*"
@@ -500,7 +500,7 @@
   },
   {
    "type": "photo",
-   "say": "And the old taxes didn't go anywhere. The bureau still ran labs and offices for all its other work, like this chemistry lab testing seized drugs.",
+   "say": "And the old taxes didn't go anywhere just because a new one showed up. The bureau still ran labs and offices for all its other work, like this chemistry lab testing seized drugs.",
    "item": "https://www.loc.gov/item/2016852669/",
    "caption": "Revenue Bureau drug testing lab, 1914"
   },
@@ -512,7 +512,7 @@
   },
   {
    "type": "card",
-   "say": "So in nineteen thirteen, the income tax was |a small new tool, used on a *few* people. But the tool was now there.",
+   "say": "So in nineteen thirteen, the income tax was |a small new tool, used on a *few* people. But the tool was now there, and it wasn't going anywhere.",
    "lines": [
     "A small tool",
     "but it was *there*"
@@ -572,7 +572,7 @@
   },
   {
    "type": "card",
-   "say": "That's the pattern. |A tax that starts small *doesn't* stay small when there's a war to pay for.",
+   "say": "That's the pattern. |A tax that starts small *doesn't* stay small when there's a war to pay for. And there's almost always a next war.",
    "lines": [
     "Starts small",
     "*doesn't* stay small"
@@ -620,7 +620,7 @@
   },
   {
    "type": "card",
-   "say": "Then came the Second World War. |And the income tax changed *again*.",
+   "say": "Then came the Second World War. |And the income tax changed *again*, in a way that most people still feel every payday.",
    "lines": [
     "World War Two",
     "changes it *again*"
@@ -678,7 +678,7 @@
   },
   {
    "type": "photo",
-   "say": "By nineteen sixty, almost half a century later, offices like this one in Baltimore were full of people checking returns. The little tax on the rich had become everyone's tax.",
+   "say": "By nineteen sixty, almost half a century later, offices like this one in Baltimore were full of people checking returns. The little tax on the rich had become everyone's tax. It's hard to imagine a bigger change from where it started.",
    "item": "https://www.loc.gov/item/2023630831/",
    "caption": "Checking income tax returns, Baltimore, 1960"
   },
