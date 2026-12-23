@@ -1,0 +1,796 @@
+{
+ "title": "Pullman Built a Perfect Town. Then He Wouldn't Cut the Rent.",
+ "description": "George Pullman got rich on sleeping cars and built a model company town south of Chicago. When the 1893 panic hit, he cut wages but not rents, and the 1894 strike spread across the country's railroads. Here's how the perfect town fell apart.",
+ "tags": [
+  "Pullman",
+  "Pullman strike",
+  "1894",
+  "Eugene Debs",
+  "company town",
+  "railroad history",
+  "labor history",
+  "economic history"
+ ],
+ "thumb": [
+  "the perfect",
+  "company town",
+  "the rent"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2016801929/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In eighteen eighty, a railroad car maker bought four thousand acres of empty land south of Chicago. He built a whole town on it, from scratch, for the people who worked for him.",
+   "item": "https://www.loc.gov/item/2018694828/",
+   "caption": "Car works, Pullman Palace Car Co., 1885",
+   "mood": "light",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "It had brick houses, a hotel, parks, churches, shops and a library. Visitors came from all over to see it, and they weren't disappointed. |It was meant to be the *perfect* company town.",
+   "lines": [
+    "The *perfect*",
+    "company town"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "photo",
+   "say": "And fourteen years later, that town was at the center of one of the biggest strikes in American history. Federal troops were sent in, and the trains stopped running across half the country.",
+   "item": "https://www.loc.gov/item/96506985/",
+   "caption": "The great railway strikes, Chicago, 1894",
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "What went wrong? It's not a complicated story. It mostly comes down to one number on a paycheck. |The *rent*.",
+   "lines": [
+    "One number",
+    "the *rent*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "list",
+   "say": "So here's the story of George Pullman and his town. |The sleeping car. |The model town. |The rent. |The strike. And |what was *left*.",
+   "title": "Pullman, start to finish",
+   "points": [
+    "The sleeping *car*",
+    "The model *town*",
+    "The *rent*",
+    "The *strike*",
+    "What was *left*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a bed on wheels. |The |sleeping *car*.",
+   "number": 1,
+   "title": "The sleeping car",
+   "line": "1831 to *1880*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "George Pullman was born in western New York in eighteen thirty-one. |He left school at *fourteen*, and he didn't go back.",
+   "lines": [
+    "Born 1831",
+    "left school at *14*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "As a young man, he worked with his father moving houses, while the Erie Canal was being widened. |It's an odd skill. But it would make him *rich*.",
+   "lines": [
+    "He moved",
+    "*houses*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "list",
+   "say": "Here's why. Chicago was built on a bog, and to put in sewers, |the city raised its streets. |Its buildings had to come up too. And |Pullman worked out how to *lift* them. That's how he made his early fortune.",
+   "title": "How Pullman got rich the first time",
+   "points": [
+    "Chicago *raises* its streets",
+    "Buildings must come *up*",
+    "Pullman *lifts* them"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "photo",
+   "say": "Then he turned to trains. Long trips back then meant sitting up all night on hard seats. Pullman wanted to sell a real bed. If you're stuck on a train for days, that's worth paying for.",
+   "item": "https://www.loc.gov/item/2022652382/",
+   "caption": "Pullman Palace cars at Sacramento, 1870"
+  },
+  {
+   "type": "card",
+   "say": "His first sleeping car was built in eighteen sixty-four. It was called |the *Pioneer*.",
+   "lines": [
+    "1864",
+    "the *Pioneer*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "stat",
+   "say": "He modeled the design on the canal packet boats he'd known as a boy. And it wasn't cheap. Each sleeping car cost |more than *five* times as much as a regular railway car.",
+   "kicker": "Cost of one sleeper",
+   "value": 5,
+   "suffix": "x",
+   "label": "a regular railway car, more than",
+   "tone": "red",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "So who'd pay for that? He pitched it as |luxury for the *middle class*. It wasn't just for the rich. It was for anyone who could buy a better ticket.",
+   "lines": [
+    "Luxury for the",
+    "*middle class*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "photo",
+   "say": "Here's what passengers paid for. A berth with curtains you could pull shut, so you could read or sleep in private.",
+   "item": "https://www.loc.gov/item/2012649450/",
+   "caption": "Reading in a Pullman berth, 1905"
+  },
+  {
+   "type": "card",
+   "say": "Then came a moment that put his name everywhere. After Abraham Lincoln was killed, |his body traveled home to Springfield in a Pullman *sleeper*.",
+   "lines": [
+    "Lincoln's funeral",
+    "in a Pullman *sleeper*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "Hundreds of thousands of people lined the route. |And orders for the new car started pouring *in*.",
+   "lines": [
+    "Hundreds of thousands",
+    "*watching*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen sixty-four, the first sleeper. |Eighteen sixty-seven, the Pullman Palace Car Company is founded. And the same year, |a hotel on wheels, with its own *kitchen*.",
+   "title": "Pullman's early years",
+   "events": [
+    {
+     "year": "1864",
+     "text": "The Pioneer sleeper"
+    },
+    {
+     "year": "1867",
+     "text": "The company is founded"
+    },
+    {
+     "year": "1867",
+     "text": "A hotel on wheels"
+    }
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "And here's the clever part of the business. Pullman didn't sell most of his cars. |He *leased* them to railroads, which couldn't afford to buy them outright.",
+   "lines": [
+    "He didn't sell",
+    "he *leased*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "card",
+   "say": "And he supplied the staff, too. The people who served the passengers worked for Pullman, |*not* for the railroad.",
+   "lines": [
+    "The staff",
+    "worked for *Pullman*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "photo",
+   "say": "Many of them were porters. The company hired African American freedmen as Pullman porters, and it became the largest employer of African Americans in the country.",
+   "item": "https://www.loc.gov/item/2016696467/",
+   "caption": "J. W. Mays, Pullman car porter, 1894",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "share",
+   "say": "Porters made up |*forty-four* percent of the workers running the Pullman car operation.",
+   "title": "Porters in the Pullman car workforce",
+   "value": 44,
+   "label": "of the rail car operation workers",
+   "tone": "teal",
+   "source": "NPS, The Pullman Story Part 2"
+  },
+  {
+   "type": "chapter",
+   "say": "Then Pullman had an even bigger idea. |The |model *town*.",
+   "number": 2,
+   "title": "The model town",
+   "line": "1880 to *1893*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "In eighteen eighty, he bought four thousand acres near Lake Calumet, about fourteen miles south of Chicago. He paid |eight hundred thousand *dollars*.",
+   "kicker": "The land, 1880",
+   "value": 800000,
+   "prefix": "$",
+   "label": "for 4,000 acres near Lake Calumet",
+   "tone": "gold",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "photo",
+   "say": "He'd build his factories there. And right next to them, he'd build homes for the workers, so they wouldn't have far to go.",
+   "item": "https://www.loc.gov/item/2016800766/",
+   "caption": "Main shops of the Pullman Palace Car Co."
+  },
+  {
+   "type": "card",
+   "say": "Work started in the spring of eighteen eighty. That summer, |more than a *hundred* railroad cars of supplies were unloaded there every week.",
+   "lines": [
+    "100+ railcars",
+    "of supplies a *week*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "stat",
+   "say": "One architect, Solon Spencer Beman, designed the plant and every one of the town's original buildings. There were |thirteen *hundred* of them.",
+   "kicker": "Original buildings",
+   "value": 1300,
+   "label": "all designed by Solon Spencer Beman",
+   "tone": "teal",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "The company even built its own brickyard. So the town was billed as |the first all-*brick* city.",
+   "lines": [
+    "The first",
+    "all-*brick* city"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "photo",
+   "say": "Worker housing was mostly row houses, with streets out front and alleys out back for the trash.",
+   "item": "https://www.loc.gov/item/2016801929/",
+   "caption": "Workmen's houses, Pullman, about 1890",
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "card",
+   "say": "And by the standards of the day, |they were *good* houses. They had indoor plumbing, and more room than most workers could get anywhere else.",
+   "lines": [
+    "Indoor plumbing",
+    "and *room*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "photo",
+   "say": "There were parks and a man-made lake, laid out with curving paths. It didn't look like a factory town at all.",
+   "item": "https://www.loc.gov/item/2016801928/",
+   "caption": "The park at Pullman, about 1890",
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "photo",
+   "say": "The first building that wasn't a factory was a hotel. Pullman named it the Hotel Florence, after his daughter.",
+   "item": "https://www.loc.gov/item/2016801926/",
+   "caption": "Hotel Florence, Pullman, about 1890",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "And remember, all of this was planned by one company. |Every house, every shop and every park in town belonged to *Pullman*. The people who lived there were renters.",
+   "lines": [
+    "Every building",
+    "owned by *Pullman*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "And at the heart of the town stood the Administration Building, with its clock tower looking out over the lake.",
+   "item": "https://www.loc.gov/item/il0042/",
+   "caption": "Pullman Administration Building and shops",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "stat",
+   "say": "People moved in fast. By the fall of eighteen eighty-three, the town's population |topped eight *thousand*.",
+   "kicker": "Pullman, fall 1883",
+   "value": 8000,
+   "label": "people, and growing",
+   "tone": "teal",
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "card",
+   "say": "And many came from far away. By eighteen eighty-five, |less than *half* the residents were born in America. Many came from Scandinavia, Germany, England and Ireland.",
+   "lines": [
+    "Less than *half*",
+    "born in America"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "photo",
+   "say": "In eighteen ninety-three, Chicago hosted the World's Fair. And the model town drew visitors from the fair, who came to see it for themselves.",
+   "item": "https://www.loc.gov/item/2016801927/",
+   "caption": "Water tower and shop entrance, Pullman",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "So far, it sounds like a dream. Good houses, clean streets, a job next door. |But there was a *catch*.",
+   "lines": [
+    "Sounds like a dream",
+    "but there's a *catch*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And the catch was money. |The |*rent*.",
+   "number": 3,
+   "title": "The rent",
+   "line": "A *6%* promise",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Pullman didn't build the town out of kindness, and he'd have told you so himself. He built it as an investment. |And he expected it to pay a *return*.",
+   "lines": [
+    "Not kindness",
+    "an *investment*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "quote",
+   "say": "capital will not invest in sentiment",
+   "text": "capital will not invest in sentiment",
+   "by": "George Pullman, 1882",
+   "reader": "man",
+   "pace": "slow",
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "stat",
+   "say": "So rents were set to bring the company a return of |six *percent* on what it spent on the town.",
+   "kicker": "The target return",
+   "value": 6,
+   "suffix": "%",
+   "label": "on the town, set through the rent",
+   "tone": "gold",
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "card",
+   "say": "And yet, even with those rents, |the town *never* reached six percent.",
+   "lines": [
+    "It *never* hit",
+    "six percent"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "card",
+   "say": "And you couldn't really dodge the rent. |It came straight out of your *paycheck*. The company paid you, and the company took its share back.",
+   "lines": [
+    "Rent came out",
+    "of your *paycheck*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "quote",
+   "say": "for rent, heat, gas, water, etc. are excessive",
+   "text": "for rent, heat, gas, water, etc. are excessive",
+   "by": "Chicago Tribune, 1888, on the company's charges",
+   "reader": "woman",
+   "pace": "slow",
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "photo",
+   "say": "Newspapers kept looking at the town. This page shows the homes of the workers, and asks what they were paid.",
+   "item": "https://www.loc.gov/item/95511227/",
+   "caption": "The homes and wages of Pullman workers, 1894"
+  },
+  {
+   "type": "stat",
+   "say": "One example comes from a magazine in August eighteen ninety-four. A two-room apartment in an attic was listed at |seven dollars and fifty *cents* a month.",
+   "kicker": "A two-room attic flat",
+   "value": 7.5,
+   "prefix": "$",
+   "decimals": 2,
+   "label": "in rent, August 1894",
+   "tone": "red",
+   "source": "NPS, The Pullman Story Part 2"
+  },
+  {
+   "type": "card",
+   "say": "That's a manageable rent when wages are steady. It could work, as long as nothing went wrong. |But in eighteen ninety-three, they *weren't*.",
+   "lines": [
+    "Fine while",
+    "wages *held*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "That year, a financial panic hit the country. And with it, |orders for new railroad cars *fell*.",
+   "lines": [
+    "The panic of 1893",
+    "orders *fell*"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "list",
+   "say": "So Pullman cut back. He |cut jobs. He |cut wages. And he made people |work *longer* hours.",
+   "title": "What Pullman did in 1893 and 1894",
+   "points": [
+    "Cut *jobs*",
+    "Cut *wages*",
+    "*Longer* hours"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "But there's one thing he didn't cut. |The *rent*. It stayed the same, and it kept coming out of smaller paychecks.",
+   "lines": [
+    "Wages down",
+    "rent the *same*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "The Park Service puts it plainly. With rents taken out of lower pay, workers were left with |what amounted to *starvation* wages.",
+   "lines": [
+    "What amounted to",
+    "*starvation* wages"
+   ],
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the workers walked out. |The |*strike*.",
+   "number": 4,
+   "title": "The strike",
+   "line": "May to *July 1894*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Many Pullman workers had joined a new union, the American Railway Union. It had formed in Chicago in June eighteen ninety-three.",
+   "item": "https://www.loc.gov/item/2007680125/",
+   "caption": "American Railway Union memento, 1895",
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "It was open to all white railroad workers, whatever their job. |And Pullman workers *qualified*, because the company ran a few miles of its own track.",
+   "lines": [
+    "Pullman workers",
+    "*qualified*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "Its president was Eugene Debs. Under him, the union won early fights, and its membership grew to a hundred fifty thousand.",
+   "item": "https://www.loc.gov/item/2004671916/",
+   "caption": "Eugene V. Debs, 1897",
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "Pullman workers formed a committee to talk to the company. They didn't start with a strike. |They got *nowhere*.",
+   "lines": [
+    "They tried talking",
+    "and got *nowhere*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "So on May eleventh, eighteen ninety-four, they |*walked* out. And the union's own leaders had advised against it.",
+   "lines": [
+    "May 11, 1894",
+    "they *walked out*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "Debs spoke to the strikers a few days later. He'd advised against the strike, but once it started, he didn't hold back.",
+   "item": "https://www.loc.gov/item/2017648266/",
+   "caption": "Eugene V. Debs making a speech, 1912"
+  },
+  {
+   "type": "quote",
+   "say": "a rich plunderer like Pullman is a greater felon than a poor thief",
+   "text": "a rich plunderer like Pullman is a greater felon than a poor thief",
+   "by": "Eugene Debs, May 16, 1894",
+   "reader": "man",
+   "pace": "slow",
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "The strikers gave Pullman five days to answer their demands. |He refused to *negotiate*.",
+   "lines": [
+    "Five days",
+    "he *refused*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "And Pullman could afford to wait. His cars were already out on lease. |A shut factory hurt the workers far *more* than it hurt him.",
+   "lines": [
+    "He could",
+    "*wait*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "At the Pullman works, the shops went quiet. This photo is believed to show the workers' gate at the company's rail yard around the time of the strike.",
+   "item": "https://www.loc.gov/item/2002695424/",
+   "caption": "Workers' gate at the Pullman yard, about 1894"
+  },
+  {
+   "type": "card",
+   "say": "So the union raised the stakes. On June twenty-sixth, |its members stopped handling Pullman *cars*, all across the country.",
+   "lines": [
+    "June 26",
+    "a *boycott*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "And that hit hard. Much of the nation's freight and passenger traffic |west of Detroit *stopped*.",
+   "lines": [
+    "West of Detroit",
+    "traffic *stopped*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "photo",
+   "say": "Newspapers covered it week after week. On the other side were twenty-four railroads with terminals in Chicago, working together.",
+   "item": "https://www.loc.gov/item/96506938/",
+   "caption": "The great railway strikes, Chicago, 1894",
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "They replaced strikers with other workers. And they |hitched Pullman cars to *mail* trains. Now if the trains stopped, the mail stopped too.",
+   "lines": [
+    "Pullman cars",
+    "on *mail* trains"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "That gave the federal government its opening. A court order was issued against the boycott, |using the Sherman *Antitrust* Act of eighteen ninety.",
+   "lines": [
+    "A court order",
+    "using the *antitrust* law"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "And then the troops came. Thousands of federal marshals and army soldiers were sent in, over the head of Illinois Governor John Peter Altgeld.",
+   "item": "https://www.loc.gov/item/89708517/",
+   "caption": "With U.S. troops in Chicago, 1894",
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "There was fighting in the Chicago rail yards. |Dozens of people were *killed*, and more were hurt.",
+   "lines": [
+    "Dozens",
+    "*killed*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "Debs was jailed for refusing to obey the court order. A magazine cover mocked him as King Debs.",
+   "item": "https://www.loc.gov/item/92515992/",
+   "caption": "King Debs, Harper's Weekly, 1894",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "It couldn't last. By the middle of July, |the boycott had *collapsed*. The union was beaten.",
+   "lines": [
+    "Mid-July",
+    "the boycott *collapsed*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "chapter",
+   "say": "So who won? |The |*fallout*.",
+   "number": 5,
+   "title": "The fallout",
+   "line": "1894 to *1969*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "In late July, President Grover Cleveland appointed a commission to look into the strike. Carroll Wright was on it.",
+   "item": "https://www.loc.gov/item/89708592/",
+   "caption": "Carroll D. Wright of the strike inquiry, 1894",
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "And Pullman himself was widely criticized, for his rules and for his refusal to sit down and talk with his workers.",
+   "item": "https://www.loc.gov/item/89708512/",
+   "caption": "Railway strike scenes in Chicago, 1894",
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "He testified and defended his model town. He didn't back down. But it's worth noticing what the company didn't do afterward. |It made little effort to *evict* people for back rent.",
+   "lines": [
+    "Little effort",
+    "to *evict*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "That year, eighteen ninety-four, Congress and President Cleveland also made |Labor Day a federal *holiday*.",
+   "lines": [
+    "1894",
+    "Labor Day, *federal*"
+   ],
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "photo",
+   "say": "George Pullman died in eighteen ninety-seven, three years after the strike. He was buried in Chicago under tons of steel and concrete.",
+   "item": "https://www.loc.gov/item/2016801921/",
+   "caption": "The Pullman residence, Chicago, about 1890",
+   "source": "NPS, The Pullman Story Part 2"
+  },
+  {
+   "type": "stat",
+   "say": "And his will left |one point two million *dollars* to start a free school, for the children of his workers and of the neighborhood next door.",
+   "kicker": "Left in his will",
+   "value": 1.2,
+   "prefix": "$",
+   "suffix": " million",
+   "decimals": 1,
+   "label": "for a free school for workers' children",
+   "tone": "gold",
+   "source": "NPS, George M. Pullman"
+  },
+  {
+   "type": "card",
+   "say": "Then the courts stepped in. In eighteen ninety-eight, |the Illinois Supreme Court ordered the company to *sell* the parts of the town that weren't factories.",
+   "lines": [
+    "1898",
+    "*sell* the town"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "card",
+   "say": "Most of it changed hands by nineteen oh seven, |and the residents got the *first* chance to buy their homes.",
+   "lines": [
+    "1907",
+    "residents buy *first*"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "And the company kept going. Its next president was Robert Todd Lincoln, Abraham Lincoln's oldest son. That's the same family whose funeral journey had put Pullman's name everywhere.",
+   "item": "https://www.loc.gov/item/il0122/",
+   "caption": "Hotel Florence, Pullman",
+   "source": "NPS, The Pullman Story Part 2"
+  },
+  {
+   "type": "card",
+   "say": "The cars changed too. In nineteen hundred, the company started using metal frames, and |by nineteen oh eight, it was building all-*steel* cars.",
+   "lines": [
+    "1908",
+    "all-*steel* cars"
+   ],
+   "source": "NPS, The Strike of 1894"
+  },
+  {
+   "type": "photo",
+   "say": "And the porters kept organizing. In nineteen twenty-five, they founded the Brotherhood of Sleeping Car Porters, led for four decades by A. Philip Randolph.",
+   "item": "https://www.loc.gov/item/2017828610/",
+   "caption": "A porter making up an upper berth, 1942",
+   "source": "NPS, The Pullman Story Part 2"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty-seven, Pullman signed a contract with them. It was |the first major labor deal between an African American union and a *corporation*.",
+   "lines": [
+    "1937",
+    "a *first*"
+   ],
+   "source": "NPS, The Pullman Story Part 2"
+  },
+  {
+   "type": "photo",
+   "say": "That contract brought higher pay, better job security, and a way to file complaints. Porters were still on the job in the nineteen forties.",
+   "item": "https://www.loc.gov/item/2017843898/",
+   "caption": "A Pullman porter, Chicago, 1943",
+   "source": "NPS, The Pullman Story Part 2"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen sixty-four, the first sleeper. |Eighteen ninety-four, the strike. |Nineteen sixty-nine, the railroads end sleeping car *service*.",
+   "title": "The Pullman story",
+   "events": [
+    {
+     "year": "1864",
+     "text": "The first sleeper"
+    },
+    {
+     "year": "1894",
+     "text": "The strike"
+    },
+    {
+     "year": "1969",
+     "text": "Sleeping car service ends"
+    }
+   ],
+   "source": "NPS, The Pullman Story Part 2"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |A perfect town still has a landlord. |When pay falls and rent doesn't, people notice. And |a company can win a strike and still *lose* the argument.",
+   "title": "Three lessons from Pullman",
+   "points": [
+    "A town still has a *landlord*",
+    "Pay falls, rent doesn't",
+    "Win the strike, *lose* the argument"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Today, the old town is a national historical park. It isn't a company town anymore, but you can still walk its streets. The brick houses, the hotel and the clock tower are still standing.",
+   "item": "https://www.loc.gov/item/il0377/",
+   "caption": "The Pullman industrial complex, Chicago",
+   "source": "NPS, A Brief Overview of the Pullman Story"
+  },
+  {
+   "type": "card",
+   "say": "He built the perfect town. |He just wouldn't cut the *rent*.",
+   "lines": [
+    "The perfect town",
+    "except the *rent*"
+   ]
+  }
+ ]
+}
