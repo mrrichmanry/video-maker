@@ -12,7 +12,6 @@ jobs:
     timeout-minutes: 300
     env:
       GH_TOKEN: ${{ github.token }}
-      RCLONE_CONF: ${{ secrets.RCLONE_CONF }}  # optional: finished episodes also go to Google Drive, see SETUP.md
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -23,7 +22,7 @@ jobs:
         with: {path: model, key: kokoro-1.0-birefnet-tiny}
       - name: Install
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg rclone
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           sudo fallocate -l 8G /more-memory && sudo chmod 600 /more-memory && sudo mkswap -q /more-memory && sudo swapon /more-memory
           pip install -q -r requirements.txt
           npm ci --no-audit --no-fund
@@ -37,7 +36,6 @@ jobs:
             gh release view "$name" >/dev/null 2>&1 && continue
             if python -u episode.py build "$f"; then
               gh release create "$name" out/"$name"/* --target "$GITHUB_SHA" --title "$(head -1 out/"$name"/upload.txt)" --notes-file out/"$name"/upload.txt
-              bash to_drive.sh "$name" || failed=1
             else
               failed=1
             fi

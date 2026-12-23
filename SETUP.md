@@ -5,26 +5,35 @@
 | 주제, 자료 조사, 대본, 팩트체크, 사진 고르기 | Claude 예약 작업 (이미 내는 구독) |
 | 사진 | 미국 의회도서관, 저작권 제한 없는 것만 |
 | 목소리, 콜라주 애니메이션, 효과음, 음악, 렌더링 | GitHub Actions |
-| 구글 드라이브로 보내기 | GitHub Actions |
+| 완성본 내려받기 | 네 컴퓨터가 한 시간마다 자동으로 |
 | 유튜브 업로드 | 너 |
 
 ## 한 번만 할 일
-1. 구글 드라이브 연결 (약 5분, 안 하면 완성본은 GitHub의 Releases에만 생긴다)
-   - 내 컴퓨터에 rclone을 깐다: https://rclone.org/downloads/
-   - 터미널에서 `rclone config create drive drive scope=drive.file`을 실행하고, 열리는 브라우저에서 구글 계정으로 허용한다. 이 권한으로는 rclone이 직접 올린 파일만 볼 수 있다.
-   - `rclone config show drive`가 보여 주는 내용을 `[drive]` 줄까지 전부 복사한다. 비밀번호와 같으니 다른 데 붙이지 않는다.
-   - GitHub 저장소의 Settings, Secrets and variables, Actions, New repository secret에 이름 `RCLONE_CONF`로 붙여 넣는다.
-   - 저장소의 Actions, `send to drive`, Run workflow를 누르면 이미 만들어 둔 영상이 드라이브의 `YouTube` 폴더로 간다. 새 영상은 알아서 간다.
+1. 자동 내려받기 (약 5분, 안 하면 GitHub의 Releases에서 직접 받는다). 로그인 정보는 네 컴퓨터 안에만 저장된다.
+   - Mac, 터미널에서 (`brew`가 없으면 https://cli.github.com 에서 설치 파일을 받는다):
+
+         brew install gh
+         gh auth login -h github.com -p https -w
+         gh api repos/mrrichmanry/video-maker/contents/download/mac.sh -H "Accept: application/vnd.github.raw" | bash
+
+   - Windows, PowerShell에서 (첫 줄을 실행한 뒤 창을 새로 연다):
+
+         winget install GitHub.cli
+         gh auth login -h github.com -p https -w
+         gh api repos/mrrichmanry/video-maker/contents/download/windows.ps1 -H "Accept: application/vnd.github.raw" | Out-String | iex
+
+   - 새 영상은 사용자 폴더 안의 `YouTube` 폴더에 들어온다. 지우거나 옮긴 영상은 다시 받지 않는다. 지우는 방법은 각 스크립트 맨 위에 있다.
+   - 구글 드라이브에도 두고 싶으면 구글의 드라이브 데스크톱 앱에서 그 `YouTube` 폴더를 동기화 폴더로 추가한다.
 2. claude.ai/code/routines에서 **New task**를 누른다.
    - Prompt: `Read WRITER.md in the repository and do exactly what it says. Push directly to main.`
    - Trigger: Schedule, 원하는 요일과 시간
    - Repository: `video-maker`
    - Cloud environment: `Default` (의회도서관 주소를 이미 허용해 둠)
-   - Advanced settings, Connectors: 전부 뺀다. 대본 쓰는 데 Gmail이나 Drive는 필요 없다.
+   - Advanced settings, Connectors: 전부 뺀다. 대본 쓰는 데 Gmail 같은 건 필요 없다.
 3. **Run now**로 한 번 돌려 본다.
 
 ## 매번 할 일 (약 5분)
-구글 드라이브의 `YouTube` 폴더에서 새 영상을 유튜브에 올린다. 제목, 설명, 태그는 `upload.txt`에서 복사한다. 썸네일은 jpg, 자막은 srt 파일이다.
+컴퓨터의 `YouTube` 폴더에 새로 들어온 영상을 유튜브에 올린다. 제목, 설명, 태그는 `upload.txt`에서 복사한다. 썸네일은 jpg, 자막은 srt 파일이다.
 
 ## 바꾸고 싶을 때
 - 주제 지정: `topics.txt`에 한 줄에 하나씩
