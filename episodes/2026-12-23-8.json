@@ -368,7 +368,7 @@
   },
   {
    "type": "stat",
-   "say": "Still, a lot of people didn't let any of that stop them. About two million people filed |some four million *claims*.",
+   "say": "Still, a lot of people didn't let any of that stop them. They wanted land of their own, and this was the only way most of them would ever get it. About two million people filed |some four million *claims*.",
    "kicker": "Homestead claims",
    "value": 4,
    "suffix": " million",
@@ -403,7 +403,7 @@
   },
   {
    "type": "card",
-   "say": "And immigrants came too. Germans, Scandinavians, Czechs and others. All you needed was to have |filed papers to become a *citizen*.",
+   "say": "And immigrants came too. Germans, Scandinavians, Czechs and others. Many of them had never owned land back home. All you needed was to have |filed papers to become a *citizen*.",
    "lines": [
     "Germans, Czechs,",
     "*Scandinavians*"
@@ -710,7 +710,7 @@
   },
   {
    "type": "photo",
-   "say": "The Homestead Act gave millions of families a real shot at owning land. It also handed speculators a gift. Both of those things are true, and that's what makes it such an American story.",
+   "say": "The Homestead Act wasn't perfect, and plenty of people gamed it. But it gave millions of families a real shot at owning land. It also handed speculators a gift. Both of those things are true, and that's what makes it such an American story.",
    "item": "https://www.loc.gov/item/2005693388/",
    "caption": "William Couhig, Custer County, 1886"
   },
