@@ -1,0 +1,696 @@
+{
+ "title": "Breaking Up Standard Oil Made Rockefeller Three Times Richer",
+ "description": "On May 15, 1911 the Supreme Court ordered Standard Oil broken into 34 companies. By one estimate John D. Rockefeller's fortune went from about $300 million to more than $900 million by the end of 1913. This is the story of the oil rush, the Cleveland squeeze of 1872, Ida Tarbell's investigation, the trust-busting case, and why the breakup made its biggest owner richer.\n\nSources\nABA Journal, May 15, 1911: High Court Dissolves Standard Oil: https://www.abajournal.com/magazine/article/may-15-1911-supreme-court-orders-standard-oil-breakup\nSupreme Court Historical Society, Standard Oil Company v. United States (1911): https://civics.supremecourthistory.org/?p=2061\nCato Institute, Regulation, Reappraising Standard Oil (2025): https://www.cato.org/regulation/summer-2025/reappraising-standard-oil\nReksulak, Shughart, Tollison and Basuchoudhary, Titan Agonistes: The Wealth Effects of the Standard Oil (N.J.) Case, Research in Law and Economics 21 (2004)\nPBS American Experience, The Rockefellers: https://www.pbs.org/wgbh/americanexperience/features/rockefellers-south\nJohn S. McGee, Predatory Price Cutting: The Standard Oil (N.J.) Case, Journal of Law and Economics (1958)",
+ "tags": [
+  "Standard Oil",
+  "John D. Rockefeller",
+  "antitrust",
+  "monopoly",
+  "economic history",
+  "Ida Tarbell",
+  "Theodore Roosevelt",
+  "1911",
+  "ExxonMobil",
+  "business history"
+ ],
+ "thumb": [
+  "Broken up,",
+  "*3x* richer"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2016647796/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "May fifteenth, nineteen eleven. The Supreme Court of the United States orders the biggest company in America |broken into *pieces*. It's the biggest antitrust case the country had ever seen.",
+   "item": "https://www.loc.gov/item/2018696890/",
+   "caption": "The Supreme Court, 1911",
+   "mood": "tense",
+   "source": "Supreme Court Historical Society, Standard Oil v. United States"
+  },
+  {
+   "type": "card",
+   "say": "The company is Standard Oil. The man who built it, John D. Rockefeller, is |the richest man in the *country*. Maybe in the world.",
+   "lines": [
+    "Standard Oil",
+    "*broken up*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And here's the strange part. Two and a half years later, Rockefeller wasn't poorer. He was about |three times *richer*.",
+   "item": "https://www.loc.gov/item/2016647796/",
+   "caption": "John D. Rockefeller, 1918"
+  },
+  {
+   "type": "bars",
+   "say": "By one estimate, his fortune was |about three hundred million dollars in May nineteen eleven. By the end of nineteen thirteen, |more than *nine hundred* million.",
+   "title": "Rockefeller's fortune, millions of dollars",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "May 1911",
+     "value": 300,
+     "tone": "gold"
+    },
+    {
+     "label": "End of 1913",
+     "value": 900,
+     "tone": "red"
+    }
+   ],
+   "source": "Cato Institute, Regulation, Reappraising Standard Oil, 2025"
+  },
+  {
+   "type": "card",
+   "say": "That's a gain of |roughly *six hundred* million dollars, in about two and a half years. After the government took his company apart.",
+   "lines": [
+    "About *$600 million*",
+    "in two and a half years"
+   ],
+   "source": "Cato Institute, Regulation, Reappraising Standard Oil, 2025. Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "So the government breaks up a monopoly, and the monopolist |*triples* his money. How does that even happen?",
+   "lines": [
+    "Broken up",
+    "and *three times* richer"
+   ],
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "To get it, you need three things. |How he won the oil business. |Why everybody came after him. And |what breaking it up *actually* did.",
+   "title": "Three questions",
+   "points": [
+    "How did he *win*?",
+    "Why did they come for him?",
+    "What did the breakup *do*?"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So let's go back to the start. |The |*oil rush*.",
+   "number": 1,
+   "title": "The oil rush",
+   "line": "Titusville, *1859*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "In eighteen fifty-nine, a man named Edwin Drake struck oil in Titusville, Pennsylvania. This is the kind of wooden rig they used. And almost overnight, people went oil crazy.",
+   "item": "https://www.loc.gov/item/2010649522/",
+   "caption": "The first oil well, drawn in 1890",
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "photo",
+   "say": "The hills filled with derricks. Anybody with a little money could drill a well. And most of them, sooner or later, went bust.",
+   "item": "https://www.loc.gov/item/96522380/",
+   "caption": "Wells on the Tarr farm, Pennsylvania, 1873"
+  },
+  {
+   "type": "card",
+   "say": "And the price was all over the place. Too many wells meant a flood of oil, and the price would crash. Then the wells ran dry, and |it shot back *up*.",
+   "lines": [
+    "Boom, bust,",
+    "*boom* again"
+   ],
+   "over": true
+  },
+  {
+   "type": "card",
+   "say": "Because oil wasn't for cars yet. There weren't any cars. It was for |*kerosene*. Lamp oil, so people could see after dark.",
+   "lines": [
+    "Not for cars",
+    "for *lamps*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Kerosene lit homes, shops and farms all over the country. It was cleaner and cheaper than whale oil or candles. Here's a page of lamp designs from eighteen eighty-one.",
+   "item": "https://www.loc.gov/item/2014648411/",
+   "caption": "Kerosene and oil lamps, 1881"
+  },
+  {
+   "type": "photo",
+   "say": "Now, about a hundred twenty miles west of Titusville, in Cleveland, Ohio, a young bookkeeper named John Rockefeller was barely twenty. He wasn't going to drill for oil. That was gambling.",
+   "item": "https://www.loc.gov/item/2005688444/",
+   "caption": "The lighthouse at Cleveland, Ohio, 1872",
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "card",
+   "say": "He wanted the part in the middle. Not the wells. The |*refineries*, where crude oil gets turned into kerosene you can sell.",
+   "lines": [
+    "Not the wells",
+    "the *refineries*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And Cleveland was a good place for it. Railroads, a lake port, and a river lined with refineries. Rockefeller later built a big house out on Euclid Avenue, where the city's rich lived.",
+   "item": "https://www.loc.gov/item/2016808266/",
+   "caption": "Euclid Avenue, Cleveland, around 1900"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen sixty-three, he became a junior partner in a refining business. And in eighteen seventy, he and his partners set up a new company. |*Standard Oil*.",
+   "lines": [
+    "1870",
+    "*Standard Oil*"
+   ],
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "card",
+   "say": "Here's what made him different. Everybody else in oil was chasing the big gusher. Rockefeller was |obsessed with *costs*. A penny saved on a barrel, times a million barrels.",
+   "lines": [
+    "Others chased gushers",
+    "he chased *costs*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the part people still argue about. |The |*squeeze*.",
+   "number": 2,
+   "title": "The squeeze",
+   "line": "Cleveland, *1872*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In oil, shipping was everything. And the railroads gave |*secret* discounts to their biggest customers. They called them rebates.",
+   "lines": [
+    "Big shippers got",
+    "*secret* rebates"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Rockefeller's argument was simple. If you ship five thousand barrels a day, |you deserve a better price than somebody who ships *fifty*.",
+   "lines": [
+    "5,000 barrels a day",
+    "vs. *50*"
+   ],
+   "source": "PBS American Experience, The Rockefellers"
+  },
+  {
+   "type": "photo",
+   "say": "Then, in late eighteen seventy-one, came a scheme called the South Improvement Company. A few big refiners and the railroads would raise freight rates for everybody else.",
+   "item": "https://www.loc.gov/item/2025674569/",
+   "caption": "Oil Creek, Titusville, around 1905",
+   "source": "PBS American Experience, The Rockefellers"
+  },
+  {
+   "type": "card",
+   "say": "And here's the nasty bit. The members would also get |a cut of what their *rivals* paid. The railroads called those payments drawbacks.",
+   "lines": [
+    "Rivals pay more",
+    "and *you* get a cut"
+   ],
+   "source": "PBS American Experience, The Rockefellers"
+  },
+  {
+   "type": "photo",
+   "say": "When it leaked, the oil region exploded. Oilmen stopped work and marched from town to town. Their banners said things like Down with the conspirators.",
+   "item": "https://www.loc.gov/item/2010649525/",
+   "caption": "An oil well in Pennsylvania, around 1910",
+   "source": "PBS American Experience, The Rockefellers"
+  },
+  {
+   "type": "card",
+   "say": "Pennsylvania killed the scheme in April eighteen seventy-two. It never completed |a single *deal*. On paper, the oil region had won.",
+   "lines": [
+    "Cancelled, April 1872",
+    "*zero* deals done"
+   ],
+   "source": "PBS American Experience, The Rockefellers"
+  },
+  {
+   "type": "stat",
+   "say": "But it didn't need to. In less than six weeks that winter, Rockefeller bought up |twenty-two of his twenty-six *Cleveland* competitors.",
+   "kicker": "Feb. to March 1872",
+   "value": 22,
+   "suffix": " of 26",
+   "label": "Cleveland refiners bought",
+   "tone": "red",
+   "source": "PBS American Experience, The Rockefellers"
+  },
+  {
+   "type": "card",
+   "say": "Some sellers said they were pushed. Sell to Standard, or get crushed by a company the railroads favored. Rockefeller said |he was doing them a *favor*. Both stories have defenders today.",
+   "lines": [
+    "A squeeze?",
+    "or a *rescue*?"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And that was just Cleveland. Over the next years, Standard bought or beat its way through refiners all over the oil country. And it was rich enough to wait people out.",
+   "item": "https://www.loc.gov/item/2015646646/",
+   "caption": "Pumping wells in western Pennsylvania, 1903"
+  },
+  {
+   "type": "share",
+   "say": "By eighteen seventy-nine, Standard owned or controlled |about ninety percent of America's oil refining and sales.",
+   "title": "Standard Oil's grip, 1879",
+   "value": 90,
+   "label": "of US refining and sales, about",
+   "tone": "red",
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "card",
+   "say": "And it kept the oil moving cheaply. Pipelines, its own railroad tank cars, and |huge *storage* tanks, so it could buy cheap and sell when the price was right.",
+   "lines": [
+    "Pipelines, tank cars",
+    "and *storage*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Then, in eighteen eighty-two, the lawyers built something new. All the Standard companies, dozens of them, were handed to |a board of nine *trustees*. One brain, controlling everything.",
+   "item": "https://www.loc.gov/item/2021630105/",
+   "caption": "Standard Oil Building, 26 Broadway, New York",
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "stat",
+   "say": "The first trust agreement covered |eighty-four *companies*. That's where the word trust, as in antitrust, comes from.",
+   "kicker": "The trust, January 1882",
+   "value": 84,
+   "label": "companies under nine trustees",
+   "tone": "gold",
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "chapter",
+   "say": "And then America started fighting back. |The |*backlash*.",
+   "number": 3,
+   "title": "The backlash",
+   "line": "1890 to *1906*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "To a lot of Americans, Standard Oil looked like a monster. Here's a famous cartoon from nineteen-oh-four. An octopus wrapped around the Capitol, the statehouses, and reaching for the White House.",
+   "item": "https://www.loc.gov/item/2001695241/",
+   "caption": "Next!, Puck, 1904"
+  },
+  {
+   "type": "card",
+   "say": "Congress had already passed a law. The Sherman Antitrust Act of eighteen ninety. It banned |deals that restrain *trade*. But for years, it barely bit.",
+   "lines": [
+    "Sherman Act, 1890",
+    "barely *bit*"
+   ],
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "stat",
+   "say": "The states tried too. Between eighteen eighty and nineteen eleven, |thirty-three state-level complaints were filed against Standard.",
+   "kicker": "1880 to 1911",
+   "value": 33,
+   "label": "state complaints against Standard",
+   "tone": "gold",
+   "source": "Cato Institute, Regulation, Reappraising Standard Oil, 2025, citing Bringhurst"
+  },
+  {
+   "type": "card",
+   "say": "Ohio's courts did order the trust dissolved. Standard's answer? It shuffled its companies around and, as one history puts it, |*pretended* to comply.",
+   "lines": [
+    "Dissolved?",
+    "*pretended* to be"
+   ],
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "photo",
+   "say": "And then came Ida Tarbell. She grew up in the oil region, right in the middle of all this. Her father made wooden oil barrels.",
+   "item": "https://www.loc.gov/item/2004670771/",
+   "look": "cut",
+   "caption": "Ida M. Tarbell, 1905",
+   "source": "Cato Institute, Regulation, Reappraising Standard Oil, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "Tarbell was a journalist at McClure's Magazine. And she spent years digging through court records, testimony, and old documents on Standard Oil.",
+   "item": "https://www.loc.gov/item/2006680031/",
+   "caption": "McClure's Magazine, 1895"
+  },
+  {
+   "type": "stat",
+   "say": "Her history of Standard Oil ran in McClure's in |*nineteen* parts. It came out as a two-volume book in nineteen-oh-four.",
+   "kicker": "Ida Tarbell, McClure's",
+   "value": 19,
+   "label": "installments on Standard Oil",
+   "tone": "teal",
+   "source": "PBS American Experience, The Rockefellers; Cato Institute"
+  },
+  {
+   "type": "quote",
+   "say": "I was not a writer, and I knew it.",
+   "text": "I was not a writer, and I knew it.",
+   "by": "Ida Tarbell",
+   "reader": "woman",
+   "source": "PBS American Experience, The Rockefellers"
+  },
+  {
+   "type": "card",
+   "say": "She was being modest. People |*devoured* it. Her series turned Standard Oil from a business story into a national scandal.",
+   "lines": [
+    "A business story",
+    "becomes a *scandal*"
+   ],
+   "source": "PBS American Experience, The Rockefellers"
+  },
+  {
+   "type": "card",
+   "say": "To be fair to Rockefeller, Tarbell wasn't neutral. Her brother worked as treasurer for |Pure Oil, a Standard *rival*. Critics say she had an axe to grind.",
+   "lines": [
+    "Her brother?",
+    "a *rival's* treasurer"
+   ],
+   "source": "Cato Institute, Regulation, Reappraising Standard Oil, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, the president was Theodore Roosevelt. And Roosevelt had made busting trusts a big part of his brand.",
+   "item": "https://www.loc.gov/item/2004682120/",
+   "look": "cut",
+   "caption": "Theodore Roosevelt, 1906"
+  },
+  {
+   "type": "photo",
+   "say": "The cartoonists loved it. Here's Roosevelt as a hunter, with a whole bunch of trusts drawn as octopuses.",
+   "item": "https://www.loc.gov/item/2010645532/",
+   "caption": "No lack of big game, 1901"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen-oh-six, his Justice Department sued. Standard Oil of New Jersey, |about seventy of its *companies*, and its top officials.",
+   "lines": [
+    "Sued in 1906",
+    "*70* companies"
+   ],
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "card",
+   "say": "The government's report ran to |about twelve thousand *pages*, covering forty years of business. In nineteen-oh-nine, a federal court ordered the trust broken up. Standard appealed.",
+   "lines": [
+    "12,000 pages",
+    "and a *lost* case"
+   ],
+   "source": "Supreme Court Historical Society, Standard Oil v. United States"
+  },
+  {
+   "type": "chapter",
+   "say": "Which brings us back to nineteen eleven. |The |*breakup*.",
+   "number": 4,
+   "title": "The breakup",
+   "line": "May 15, *1911*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "The case went all the way to the Supreme Court. The opinion was written by Chief Justice Edward White.",
+   "item": "https://www.loc.gov/item/93502577/",
+   "caption": "Edward D. White, 1905",
+   "source": "Supreme Court Historical Society, Standard Oil v. United States"
+  },
+  {
+   "type": "card",
+   "say": "White's big idea was that the antitrust law didn't ban every big company. It banned |*unreasonable* restraints of trade. People call it the rule of reason.",
+   "lines": [
+    "Not every big company",
+    "only *unreasonable* ones"
+   ],
+   "source": "Supreme Court Historical Society, Standard Oil v. United States"
+  },
+  {
+   "type": "photo",
+   "say": "And Standard Oil, the court said, |*was* unreasonable. It had to break up. The papers reported a deadline of six months.",
+   "item": "https://www.loc.gov/item/2018756683/",
+   "caption": "The Supreme Court bench, 1911",
+   "source": "Supreme Court Historical Society, Standard Oil v. United States"
+  },
+  {
+   "type": "card",
+   "say": "That idea, the rule of reason, still |guides antitrust cases *today*. Every big tech case you've read about leans on it.",
+   "lines": [
+    "The rule of reason",
+    "still used *today*"
+   ],
+   "source": "Supreme Court Historical Society, Standard Oil v. United States"
+  },
+  {
+   "type": "stat",
+   "say": "The company was split into |thirty-four *separate* companies, mostly by region.",
+   "kicker": "The breakup, 1911",
+   "value": 34,
+   "label": "separate companies",
+   "tone": "teal",
+   "source": "Supreme Court Historical Society, Standard Oil v. United States; Cato Institute"
+  },
+  {
+   "type": "photo",
+   "say": "And the cartoonists had fun with that too. This one's from nineteen eleven. A trust-busting man keeps knocking the monster down, and it keeps popping back up.",
+   "item": "https://www.loc.gov/item/2011649077/",
+   "caption": "Why doesn't it stay down?, Puck, 1911"
+  },
+  {
+   "type": "card",
+   "say": "Now notice what the breakup actually did. It didn't take shares away from anybody. |Each shareholder just got stock in *all thirty-four* new companies, in proportion to what they already owned.",
+   "lines": [
+    "Nobody lost shares",
+    "they got *34* kinds"
+   ],
+   "source": "Cato Institute, Regulation, Reappraising Standard Oil, 2025"
+  },
+  {
+   "type": "card",
+   "say": "And Rockefeller was the biggest shareholder of them all. So he simply ended up |owning a big slice of *every* piece.",
+   "lines": [
+    "Biggest shareholder",
+    "a slice of *every* piece"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So why did he get richer? |The |*twist*.",
+   "number": 5,
+   "title": "The twist",
+   "line": "1911 to *1913*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "When Standard was one giant company, nobody outside really knew what each part was worth. It didn't have to |show its *books*.",
+   "lines": [
+    "One giant company",
+    "hidden *books*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Split it up, and suddenly investors could see |*each* company on its own. Some of those pieces turned out to be worth a lot more than people had guessed.",
+   "lines": [
+    "Split it up",
+    "and see *each* piece"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And the timing was perfect. Ford's Model T came out in nineteen-oh-eight. Within a few years, America was filling up with cars.",
+   "item": "https://www.loc.gov/item/2017809339/",
+   "caption": "Oil tank cars, Wichita, Kansas, 1941"
+  },
+  {
+   "type": "stat",
+   "say": "By nineteen fifteen, there were |about two and a half *million* Model Ts on the road.",
+   "kicker": "Model Ts by 1915",
+   "value": 2.5,
+   "suffix": " million",
+   "decimals": 1,
+   "label": "on American roads",
+   "tone": "teal",
+   "source": "Cato Institute, Regulation, Reappraising Standard Oil, 2025"
+  },
+  {
+   "type": "stat",
+   "say": "Cars need gasoline. Between October nineteen eleven and January nineteen thirteen, the price of gasoline went from |nine and a half cents to *seventeen* cents a gallon.",
+   "kicker": "Gasoline, 1911 to 1913",
+   "value": 17,
+   "suffix": " cents",
+   "label": "a gallon, up from 9.5",
+   "tone": "red",
+   "source": "Cato Institute, Regulation, Reappraising Standard Oil, 2025, citing Yergin"
+  },
+  {
+   "type": "card",
+   "say": "So the breakup happened right as Standard's |main product went from lamp oil to *gasoline*. The shares took off.",
+   "lines": [
+    "From lamp oil",
+    "to *gasoline*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Economists who studied the stock prices found something even stranger. The big court dates in the case |didn't move Standard's shares in any *meaningful* way.",
+   "lines": [
+    "Big court dates",
+    "*no* real reaction"
+   ],
+   "source": "Reksulak et al., Research in Law and Economics, 2004"
+  },
+  {
+   "type": "photo",
+   "say": "Their conclusion was that investors expected the breakup to change very little. And for a while, they were right.",
+   "item": "https://www.loc.gov/item/2018704308/",
+   "caption": "John D. Rockefeller, 1918",
+   "source": "Reksulak et al., Research in Law and Economics, 2004"
+  },
+  {
+   "type": "card",
+   "say": "The same people owned all the new companies. The same managers ran a lot of them. So the pieces |didn't rush to *compete* with each other.",
+   "lines": [
+    "Same owners",
+    "same *managers*"
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "And Standard's grip had already been slipping. |About ninety percent of refining in eighteen seventy-nine. |*Under* seventy percent by nineteen eleven.",
+   "title": "Standard Oil's share of US refining, about",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "1879",
+     "value": 90,
+     "tone": "red"
+    },
+    {
+     "label": "1911, under",
+     "value": 70,
+     "tone": "gold"
+    }
+   ],
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil; Cato Institute"
+  },
+  {
+   "type": "photo",
+   "say": "Why? Because new oil was turning up far from Pennsylvania. In nineteen-oh-one, a gusher at Spindletop, in Texas, kicked off a whole new oil rush. And new rivals came with it.",
+   "item": "https://www.loc.gov/item/2010649517/",
+   "caption": "Spindletop oil field, Texas, 1901"
+  },
+  {
+   "type": "photo",
+   "say": "This is the Lucas gusher there. Oil shooting straight up out of the ground. Fields like this were way out of reach of Standard's old Pennsylvania network.",
+   "item": "https://www.loc.gov/item/2010649511/",
+   "caption": "Lucas gusher, Spindletop, Texas, 1901"
+  },
+  {
+   "type": "card",
+   "say": "So the market was already doing some of what the court was trying to do. |*Competition* was coming anyway, court order or not.",
+   "lines": [
+    "The market was",
+    "already *competing*"
+   ]
+  },
+  {
+   "type": "timeline",
+   "say": "So here it is in one line. |Eighteen fifty-nine, the first well. |Eighteen seventy, Standard Oil. |Eighteen eighty-two, the trust. |Eighteen ninety, the Sherman Act. |Nineteen eleven, the breakup.",
+   "title": "Standard Oil, 1859 to 1911",
+   "events": [
+    {
+     "year": "1859",
+     "text": "Drake strikes oil"
+    },
+    {
+     "year": "1870",
+     "text": "Standard Oil founded"
+    },
+    {
+     "year": "1882",
+     "text": "The trust is formed"
+    },
+    {
+     "year": "1890",
+     "text": "Sherman Antitrust Act"
+    },
+    {
+     "year": "1911",
+     "text": "The breakup"
+    }
+   ],
+   "source": "ABA Journal, May 15, 1911: High Court Dissolves Standard Oil"
+  },
+  {
+   "type": "photo",
+   "say": "And the pieces lived on. Several of the thirty-four companies grew into names you'd recognize. ExxonMobil and Chevron both trace their roots straight back to Standard Oil.",
+   "item": "https://www.loc.gov/item/00650341/",
+   "caption": "Standard Oil Building, New York, 1926",
+   "source": "Supreme Court Historical Society, Standard Oil v. United States"
+  },
+  {
+   "type": "card",
+   "say": "Rockefeller himself retired from running the business and gave away |*hundreds* of millions, to medicine, universities and public health.",
+   "lines": [
+    "Retired",
+    "and gave away *millions*"
+   ],
+   "source": "Supreme Court Historical Society, Standard Oil v. United States"
+  },
+  {
+   "type": "photo",
+   "say": "So was Standard Oil a villain? Historians still don't agree. Tarbell's side points to the rebates, the secret deals, and rivals pushed out.",
+   "item": "https://www.loc.gov/item/2001704019/",
+   "caption": "Ida Tarbell, 1890"
+  },
+  {
+   "type": "card",
+   "say": "The other side, led by an economist named John McGee in nineteen fifty-eight, |argued that Standard *didn't* win by predatory price cutting. It won by being cheaper.",
+   "lines": [
+    "The other side",
+    "it was just *cheaper*"
+   ],
+   "source": "McGee, Journal of Law and Economics, 1958"
+  },
+  {
+   "type": "card",
+   "say": "And kerosene got cheaper. In January eighteen ninety, New York wholesale kerosene cost |about ten and a half cents a gallon. Five years later, |under *eight*.",
+   "lines": [
+    "1890: *10.5* cents",
+    "1895: under *8*"
+   ],
+   "source": "FRED, NBER kerosene wholesale prices, New York"
+  },
+  {
+   "type": "list",
+   "say": "Either way, the story has three lessons. |Scale can beat almost anyone. |Public anger can beat scale. And |breaking something up *doesn't* always do what you'd expect.",
+   "title": "Three lessons",
+   "points": [
+    "Scale beats *almost* anyone",
+    "Anger can beat *scale*",
+    "A breakup can *surprise* you"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The government took apart the biggest company in America. And its biggest owner walked away three times richer.",
+   "item": "https://www.loc.gov/item/2018704309/",
+   "caption": "John D. Rockefeller, 1918"
+  },
+  {
+   "type": "card",
+   "say": "Sometimes, |breaking it up just shows what it was *worth*.",
+   "lines": [
+    "Breaking it up",
+    "shows what it's *worth*"
+   ],
+   "pace": "slow"
+  }
+ ]
+}
