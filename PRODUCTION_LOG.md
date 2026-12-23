@@ -23,8 +23,9 @@ Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of wh
 | episodes/2026-12-23-13.json | The Pony Express Lasted 18 Months. A Wire Killed It. | collage v2, route-state map | 51445311466 done, 10.39 min video | 18 | artifact, 2 days |
 | episodes/2026-12-23-14.json | Carnegie Sold Out for $480 Million. Then Gave His Fortune Away. | collage v2, Scotland–Pittsburgh map, more quotes | 51447368464 done, 10.45 min video | 27 | artifact, 2 days |
 | episodes/2026-12-23-15.json | 120,000 People Paid for the Statue of Liberty's Base. Most Gave $1. | collage v2, Atlantic route map | 51449334153 done, 10.30 min video | 19 | artifact, 2 days |
-| episodes/2026-12-23-16.json | The Brooklyn Bridge Cost $18 Million. Walking Across Cost a Penny. | collage v2, toll math | 51451584554 came out 9.85 min (too short), re-render 51456383950 with longer narration | 26 + | artifact, 2 days |
+| episodes/2026-12-23-16.json | The Brooklyn Bridge Cost $18 Million. Walking Across Cost a Penny. | collage v2, toll math | 51451584554 came out 9.85 min (too short), re-render 51456383950 done, 10.35 min video | 26 + 32 | artifact, 2 days |
 | episodes/2026-12-23-17.json | America Borrowed $17 Billion From Its Own People to Fight WWI | collage v2, poster-heavy | 51453602470 came out 9.92 min (too short), re-render 51457354433 | 20 + | artifact, 2 days |
 | episodes/2026-12-23-18.json | America's First Income Tax Was 1%. Fewer Than 1 in 100 Paid It. | collage v2, period cartoons | first render cancelled to lengthen, now 51457354433 | 1 + | artifact, 2 days |
 | episodes/2026-12-23-19.json | Pullman Built a Perfect Town. Then He Wouldn't Cut the Rent. | collage v2, strike newspaper pages | 51457784871 done, 10.45 min video | 17 | artifact, 2 days |
 | episodes/2026-12-23-20.json | Jay Cooke Sold a Billion in War Bonds. Then His Bank Broke Wall Street. | collage v2, 1873 newspaper engravings | 51460114546 | | artifact, 2 days |
+| episodes/2026-12-23-21.json | Only 1 in 10 Families Owned Stock in 1929. The Crash Hit Everyone. | collage v2, Dow line charts | preview | | |
