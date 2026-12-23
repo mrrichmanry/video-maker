@@ -28,11 +28,13 @@ jobs:
       - uses: actions/cache@v6
         with: {path: model, key: birefnet-tiny}
       - name: Install
+        timeout-minutes: 12
         run: |
           pip install -q numpy pillow opencv-python-headless onnxruntime
           bash get_model.sh cutout
-          if [ -n "$PREVIEW" ]; then sudo apt-get install -y -qq ffmpeg >/dev/null; npm ci --no-audit --no-fund; npx remotion browser ensure; fi
+          if [ -n "$PREVIEW" ]; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; npm ci --no-audit --no-fund; npx remotion browser ensure; fi
       - name: Run
+        timeout-minutes: 15
         run: |
           set -o pipefail; : > scout.log
           if [ -n "$FIND" ]; then IFS=';' read -ra W <<< "$FIND"; python -u episode.py find "${W[@]}" 2>&1 | tee -a scout.log || true; fi
