@@ -451,7 +451,7 @@
   },
   {
    "type": "front",
-   "say": "Meanwhile, back in France, the finished statue was taken apart and packed into crates, now that the pedestal money was coming in. A French navy ship, the Isere, |carried it across the *Atlantic*.",
+   "say": "Meanwhile, back in France, the finished statue was taken apart and packed into crates. A French navy ship, the Isere, |carried it across the *Atlantic*.",
    "title": "Liberty crosses the Atlantic, 1885",
    "bbox": [
     -80.0,
@@ -618,7 +618,7 @@
   },
   {
    "type": "card",
-   "say": "So the pedestal, the part Americans almost couldn't pay for, |is actually *taller* than the statue on top of it.",
+   "say": "So the pedestal, the part Americans almost couldn't pay for, the part that sat half built for months, |is actually *taller* than the statue on top of it.",
    "lines": [
     "The base",
     "is *taller*"
@@ -742,7 +742,7 @@
   },
   {
    "type": "card",
-   "say": "In nineteen sixty-five, Ellis Island |*joined* the same national monument. The statue and the immigrant station, side by side.",
+   "say": "In nineteen sixty-five, Ellis Island |*joined* the same national monument. The statue and the immigrant station, side by side, in the same harbor where ships came in.",
    "lines": [
     "1965",
     "Ellis Island *joins*"
