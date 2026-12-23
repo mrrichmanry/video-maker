@@ -10,3 +10,4 @@ Scout runs so far: about 50 minutes.
 | episodes/sears.json | Amazon Didn't Kill Sears. Look at the Dates. | collage v2 | 51393170469 failed (ffmpeg 8), 51396894662 built but release refused (403), 51405252723 done | 15 + 35 + 41 | artifact, 2 days |
 | episodes/2026-12-23.json | Henry Ford Didn't Double Pay So Workers Could Buy Cars | collage v2, its own colours | 51403574049 cancelled, 51405257314 done | 6 + 28 | artifact, 2 days |
 | episodes/2026-12-23-2.json | The Week One Banker Was America's Central Bank | collage v2, its own colours | | | |
+| episodes/2026-12-23-3.json | 9,000 Banks Failed. Then a Promise Stopped It. | collage v2, its own colours | | | |

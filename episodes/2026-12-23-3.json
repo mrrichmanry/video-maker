@@ -1,0 +1,766 @@
+{
+ "title": "9,000 Banks Failed. Then a Promise Stopped It.",
+ "description": "Between 1930 and 1933 more than 9,000 American banks closed, and depositors lost about 20 cents of every dollar they had in them. In 1934 only nine insured banks failed. This is the story of too many small banks, a chain reaction nobody stopped, one week in March 1933, and the promise that ended the runs.\n\nSources\nFDIC, A Brief History of Deposit Insurance in the United States: https://www.fdic.gov/resources/publications/brief-history-of-deposit-insurance/book/brief-history-deposit-insurance-3.pdf\nFederal Reserve History, Banking Panics of 1930-31: https://www.federalreservehistory.org/essays/banking-panics-1930-31\nWilliam L. Silber, Why Did FDR's Bank Holiday Succeed?, New York Fed Economic Policy Review, 2009: https://www.newyorkfed.org/medialibrary/media/research/epr/09v15n1/0907silb.html\nFranklin D. Roosevelt, Fireside Chat on Banking, March 12, 1933, American Presidency Project: https://www.presidency.ucsb.edu/documents/fireside-chat-banking",
+ "tags": [
+  "Great Depression",
+  "bank runs",
+  "FDIC",
+  "deposit insurance",
+  "economic history",
+  "Franklin Roosevelt",
+  "bank holiday 1933",
+  "financial history",
+  "1930s"
+ ],
+ "thumb": [
+  "9,000 banks",
+  "*gone*"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017809674/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "December, nineteen thirty. New York, in the rain. These people aren't waiting for a parade. They're standing outside a bank that just |*shut*, hoping to find out if their savings still exist.",
+   "item": "https://www.loc.gov/item/96521489/",
+   "caption": "Depositors outside the Bank of United States",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "Between nineteen thirty and nineteen thirty-three, more than |*nine thousand* American banks closed their doors.",
+   "kicker": "Bank closures, 1930-33",
+   "value": 9096,
+   "label": "banks closed in four years",
+   "tone": "red",
+   "source": "FDIC, A Brief History of Deposit Insurance. Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "And then, in nineteen thirty-four, it just stopped. Almost overnight. Only |*nine* insured banks failed that whole year.",
+   "lines": [
+    "1934:",
+    "*9* insured failures"
+   ],
+   "beat": true,
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "card",
+   "say": "What changed? Not the economy. Nineteen thirty-four was still the Depression. What changed was |a *promise*. That's it.",
+   "lines": [
+    "Not the economy",
+    "a *promise*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And it wasn't a cleverer banker, or a lucky break. It's something you've probably seen on the door of your own bank, and never thought twice about.",
+   "item": "https://www.loc.gov/item/2017737982/",
+   "caption": "Entrance of a closed bank, Louisiana, 1938"
+  },
+  {
+   "type": "list",
+   "say": "So here's how it went. |Way too many small banks. |A chain reaction nobody stopped. And |one week in March, when the whole system shut down and started over.",
+   "title": "How it went",
+   "points": [
+    "Too many *small* banks",
+    "A chain *reaction*",
+    "One week in *March*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, the setup. |A country with |*way* too many banks.",
+   "number": 1,
+   "title": "Too many banks",
+   "line": "About *24,000* banks",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "In the nineteen twenties, America didn't have a handful of big banks with branches everywhere. It had thousands and thousands of little ones, like this. One building, one town, one set of local farms and shops.",
+   "item": "https://www.loc.gov/item/2017730183/",
+   "caption": "Bank in Smithland, Kentucky, 1935"
+  },
+  {
+   "type": "squares",
+   "say": "At the start of the crisis, |about eight thousand commercial banks belonged to the Federal Reserve. |Nearly *sixteen* thousand didn't.",
+   "title": "US commercial banks, around 1930",
+   "unit": "Area shows number of banks",
+   "items": [
+    {
+     "label": "In the Fed",
+     "value": 8000,
+     "tone": "teal",
+     "show": "8,000+"
+    },
+    {
+     "label": "Not in the Fed",
+     "value": 16000,
+     "tone": "red",
+     "show": "nearly 16,000"
+    }
+   ],
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "card",
+   "say": "Twice as many banks |*outside* the Fed as inside it. And outside meant no direct line to the Fed when trouble hit.",
+   "lines": [
+    "2 out of 3 banks",
+    "*outside* the Fed"
+   ],
+   "source": "Federal Reserve History, Banking Panics of 1930-31. Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "And if you're a little bank in a little town, there's nobody big standing behind you. You're |*on your own*. So are your customers.",
+   "lines": [
+    "A little bank",
+    "*on its own*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "These small banks were already failing in good times. Between nineteen twenty-one and twenty-nine, the boom years, |more than six hundred went under, *every* year.",
+   "kicker": "Bank failures, 1921-29",
+   "value": 600,
+   "suffix": "+",
+   "label": "every year, during the boom",
+   "tone": "gold",
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "photo",
+   "say": "Think about a farm town. The bank lends to the farmers, because who else is there to lend to? So when crop prices fall, the farmers can't pay back the loans. And the bank goes down right along with them.",
+   "item": "https://www.loc.gov/item/2017737225/",
+   "caption": "Farmers by a bank, Steele, Missouri, 1938"
+  },
+  {
+   "type": "card",
+   "say": "And when that one bank closes, there's no other bank in town. Your savings are |*stuck* inside, and so is your neighbor's.",
+   "lines": [
+    "One town",
+    "one bank, *stuck*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And there was no deposit insurance. None. If your bank failed, your money was locked inside, and you waited, sometimes for years, while lawyers sold off what was left, to find out how much would ever come back.",
+   "item": "https://www.loc.gov/item/2017780834/",
+   "caption": "Vault in a small bank, North Dakota, 1937"
+  },
+  {
+   "type": "card",
+   "say": "So every depositor had the same incentive. If you hear a rumor, |don't wait to find out if it's *true*.",
+   "lines": [
+    "Hear a rumor?",
+    "don't *wait*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "And here's the cruel part. A run can sink a bank that was |perfectly *fine*. Because no bank keeps everybody's money in the vault. It's out on loan, in farms and houses and stores.",
+   "lines": [
+    "A run can sink",
+    "a *healthy* bank"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And then the dominoes. |A chain |*reaction*.",
+   "number": 2,
+   "title": "The dominoes",
+   "line": "November 1930 to *1932*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Now, everybody remembers the stock market crash in October nineteen twenty-nine. This cartoon is dated that week, October twenty-ninth. The title is Latin for Day of Wrath.",
+   "item": "https://www.loc.gov/item/96516489/",
+   "caption": "Oct. 29, Dies irae, 1929"
+  },
+  {
+   "type": "card",
+   "say": "But the crash alone wasn't the banking crisis. That started a year later, |in *Nashville*.",
+   "lines": [
+    "Not the crash",
+    "*Nashville*, 1930"
+   ],
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "map",
+   "say": "A big financial company called Caldwell and Company collapsed in November nineteen thirty. Its banks went down in |Tennessee, and then |Kentucky.",
+   "title": "Caldwell and Company, November 1930",
+   "highlight": {
+    "Tennessee": "red",
+    "Kentucky": "red"
+   },
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "card",
+   "say": "Small banks all over the region kept their spare cash in those bigger banks. So when they failed, |*hundreds* of banks suspended within a few weeks.",
+   "lines": [
+    "One failure",
+    "*hundreds* follow"
+   ],
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "card",
+   "say": "About a third of those banks reopened within a few months. Most of the rest |were simply *liquidated*. Sold off, piece by piece.",
+   "lines": [
+    "A third reopen",
+    "the rest *liquidated*"
+   ],
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "photo",
+   "say": "Then, on December eleventh, nineteen thirty, the Bank of United States closed in New York. Not some farm town bank. The fourth-largest bank in the biggest city in America.",
+   "item": "https://www.loc.gov/item/2002706399/",
+   "caption": "Depositors at a failed bank, New York, 1914",
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "card",
+   "say": "The name didn't help. It sounded |*official*. It wasn't. It was a private bank, and it was *gone*.",
+   "lines": [
+    "Sounded official",
+    "*wasn't*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "If a bank that size could go, what about the one down the street? You can see where this is headed. |Everybody's asking the same *question*.",
+   "lines": [
+    "If that one can go",
+    "what about *mine*?"
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "Look at the count. Nineteen thirty, |thirteen hundred fifty banks suspended. Nineteen thirty-one, |almost twenty-three *hundred*. Nineteen thirty-two, |fourteen hundred fifty-three.",
+   "title": "US commercial bank suspensions",
+   "items": [
+    {
+     "label": "1930",
+     "value": 1350,
+     "tone": "gold"
+    },
+    {
+     "label": "1931",
+     "value": 2293,
+     "tone": "red"
+    },
+    {
+     "label": "1932",
+     "value": 1453,
+     "tone": "gold"
+    }
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "photo",
+   "say": "And the Federal Reserve? Remember, after nineteen-oh-seven, the country built it for exactly this kind of moment. It existed now. But it didn't act like one system.",
+   "item": "https://www.loc.gov/item/00650146/",
+   "caption": "Wall and Broad Streets, New York, 1929"
+  },
+  {
+   "type": "list",
+   "say": "Two of its regional banks show the split. |The Atlanta Fed rushed money to towns in a panic. |The Saint Louis Fed held back. And |*hundreds* of banks failed in the Saint Louis district.",
+   "title": "Two Feds, two answers",
+   "points": [
+    "Atlanta: rush the *cash*",
+    "St. Louis: hold *back*",
+    "Hundreds more *fail*"
+   ],
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "card",
+   "say": "Economists still argue about how much the Fed could have done. But that comparison is |*hard* to ignore.",
+   "lines": [
+    "The argument",
+    "is *hard* to ignore"
+   ],
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "card",
+   "say": "Things calmed down, then blew up again. In June nineteen thirty-one, |a new crisis broke out in *Chicago*.",
+   "lines": [
+    "Calm, then",
+    "*Chicago*, June 1931"
+   ],
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "photo",
+   "say": "And every closed bank pulled money out of the economy. Checking accounts just vanished. People who still had cash hoarded it at home. Bankers who survived sat on their reserves. So prices fell, and jobs went with them.",
+   "item": "https://www.loc.gov/item/2017760112/",
+   "caption": "Breadline under the Brooklyn Bridge, 1930",
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "quote",
+   "say": "As the stock of money declined, the prices of goods necessarily followed.",
+   "text": "As the stock of money declined, the prices of goods necessarily followed.",
+   "by": "Federal Reserve History",
+   "reader": "woman",
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "photo",
+   "say": "The Fed's own historians put it this way. These bank crises turned what had been a fairly typical recession into the beginning of the Great Depression.",
+   "item": "https://www.loc.gov/item/95514429/",
+   "caption": "Police hand out food to the unemployed, 1930",
+   "source": "Federal Reserve History, Banking Panics of 1930-31"
+  },
+  {
+   "type": "chapter",
+   "say": "Which brings us to the worst part. |One week in |*March*.",
+   "number": 3,
+   "title": "One week",
+   "line": "March *1933*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "By the winter of nineteen thirty-three, a lot of people had stopped trusting banks, period. States were closing their banks one by one. And the new president, Franklin Roosevelt, was about to take over from Herbert Hoover.",
+   "item": "https://www.loc.gov/item/00650969/",
+   "caption": "Roosevelt and Hoover, March 4, 1933"
+  },
+  {
+   "type": "stat",
+   "say": "In the four weeks before Roosevelt took office, Americans pulled out |*one point seven eight* billion dollars in cash. More than thirty percent more cash in their hands than a month before.",
+   "kicker": "Feb. 8 to Mar. 8, 1933",
+   "value": 1.78,
+   "prefix": "$",
+   "suffix": " billion",
+   "decimals": 2,
+   "label": "more cash in people's hands",
+   "tone": "red",
+   "source": "Silber, New York Fed Economic Policy Review, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "And gold was flowing out too. By March third, the New York Fed's gold cover had dropped to |about twenty-four *percent*.",
+   "kicker": "New York Fed, March 3",
+   "value": 24,
+   "suffix": "%",
+   "label": "gold reserve ratio",
+   "tone": "red",
+   "source": "Silber, New York Fed Economic Policy Review, 2009"
+  },
+  {
+   "type": "photo",
+   "say": "March fourth, inauguration day. Big crowds, flags, a parade. And Roosevelt had been president for barely two days when he did something nobody had ever done. He closed every bank in the country.",
+   "item": "https://www.loc.gov/item/2016883327/",
+   "caption": "Roosevelt's inauguration, Washington, 1933"
+  },
+  {
+   "type": "card",
+   "say": "He called it a bank holiday. A nationwide holiday that started on March sixth and |was supposed to last *four* days.",
+   "lines": [
+    "A bank holiday",
+    "for *four* days"
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. No checks, no withdrawals, no deposits. For days, you couldn't get |your own money *anywhere* in the country. And people mostly went along with it.",
+   "lines": [
+    "No checks",
+    "no cash, *anywhere*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Then Congress moved at a speed it almost never moves. Congressman Henry Steagall, of Alabama, walked into the House with the emergency bill and shouted this.",
+   "item": "https://www.loc.gov/item/2016862898/",
+   "caption": "Representative Henry B. Steagall, 1936",
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "quote",
+   "say": "Here's the bill. Let's pass it.",
+   "text": "Here's the bill. Let's pass it.",
+   "by": "Rep. Henry Steagall, March 1933",
+   "reader": "man",
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "stat",
+   "say": "The House debated the Emergency Banking Act for |about *forty* minutes. The Senate passed it a few hours later.",
+   "kicker": "Emergency Banking Act",
+   "value": 40,
+   "suffix": " minutes",
+   "label": "of debate in the House",
+   "tone": "gold",
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "card",
+   "say": "The law let the Treasury check every bank, reopen the sound ones, and back them with |*unlimited* Federal Reserve cash.",
+   "lines": [
+    "Check every bank",
+    "*unlimited* cash"
+   ],
+   "source": "Silber, New York Fed Economic Policy Review, 2009"
+  },
+  {
+   "type": "photo",
+   "say": "It also let the government buy shares in weak banks, through an agency called the Reconstruction Finance Corporation. Fresh capital, from Washington, so a bank could stand back up.",
+   "item": "https://www.loc.gov/item/2016871399/",
+   "caption": "Reconstruction Finance Corporation, 1937",
+   "source": "Silber, New York Fed Economic Policy Review, 2009"
+  },
+  {
+   "type": "photo",
+   "say": "That agency wasn't brand new, by the way. It had been set up under Herbert Hoover, in nineteen thirty-two. Roosevelt just gave it a much bigger job.",
+   "item": "https://www.loc.gov/item/2003668058/",
+   "caption": "Herbert Hoover speaking, 1932"
+  },
+  {
+   "type": "card",
+   "say": "And the reopening was staged. Banks in the twelve Federal Reserve cities |first, on March thirteenth. About two hundred fifty other cities, the *next* day.",
+   "lines": [
+    "Fed cities first",
+    "then *250* more"
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "chapter",
+   "say": "But a law isn't enough. |People have to |*believe* it.",
+   "number": 4,
+   "title": "The speech",
+   "line": "March 12, *1933*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "On Sunday night, March twelfth, Roosevelt went on the radio for about fifteen minutes. No big speech. He just explained, in plain words, how a bank actually works, and why your money isn't sitting in a drawer.",
+   "item": "https://www.loc.gov/item/2016894434/",
+   "caption": "Roosevelt at a radio broadcast, 1933",
+   "source": "Silber, New York Fed Economic Policy Review, 2009"
+  },
+  {
+   "type": "quote",
+   "say": "I can assure you that it is safer to keep your money in a reopened bank than under the mattress.",
+   "text": "I can assure you that it is safer to keep your money in a reopened bank than under the mattress.",
+   "by": "Franklin D. Roosevelt, March 12, 1933",
+   "reader": "man",
+   "pace": "slow",
+   "source": "Roosevelt, fireside chat, March 12, 1933"
+  },
+  {
+   "type": "card",
+   "say": "He ended on something bigger than money. Banking, he said, depended on |something more important than currency, more important than gold. The *confidence* of the people.",
+   "lines": [
+    "More than gold",
+    "*confidence*"
+   ],
+   "source": "Roosevelt, fireside chat, March 12, 1933"
+  },
+  {
+   "type": "card",
+   "say": "Over the next days, as the Treasury certified them, |*hundreds* of banks reopened. Each one a small test of whether people believed him.",
+   "lines": [
+    "Certified sound",
+    "*hundreds* reopen"
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "timeline",
+   "say": "So here's the week. |March sixth, every bank closes. |March ninth, the emergency law. |March twelfth, the radio speech. |March thirteenth, the first banks reopen.",
+   "title": "One week in March 1933",
+   "events": [
+    {
+     "year": "Mar 6",
+     "text": "Every bank closes"
+    },
+    {
+     "year": "Mar 9",
+     "text": "Emergency Banking Act"
+    },
+    {
+     "year": "Mar 12",
+     "text": "The radio speech"
+    },
+    {
+     "year": "Mar 13",
+     "text": "First banks reopen"
+    }
+   ],
+   "source": "FDIC; Silber, New York Fed, 2009"
+  },
+  {
+   "type": "photo",
+   "say": "And here's the amazing part. When the banks reopened, people didn't storm them to get their money out. Plenty of them lined up to put money |*back* in.",
+   "item": "https://www.loc.gov/item/2017738711/",
+   "caption": "Bank corner, Laurel, Mississippi, 1939"
+  },
+  {
+   "type": "squares",
+   "say": "Remember that one point seven eight billion people had pulled out? By the end of March, |one point one eight billion had come *back*. Two thirds of it, in a few weeks.",
+   "title": "Cash pulled out, and cash put back, 1933",
+   "unit": "Area shows dollars",
+   "items": [
+    {
+     "label": "Pulled out",
+     "value": 1.78,
+     "tone": "red",
+     "show": "$1.78 billion"
+    },
+    {
+     "label": "Back by March 31",
+     "value": 1.18,
+     "tone": "teal",
+     "show": "$1.18 billion"
+    }
+   ],
+   "source": "Silber, New York Fed Economic Policy Review, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "On March fifteenth, the Dow Jones jumped |fifteen point three *percent* in a single day. Still the biggest one-day percentage gain on record.",
+   "kicker": "Dow, March 15, 1933",
+   "value": 15.34,
+   "suffix": "%",
+   "decimals": 2,
+   "label": "in one day, a record",
+   "tone": "teal",
+   "source": "Silber, New York Fed Economic Policy Review, 2009"
+  },
+  {
+   "type": "card",
+   "say": "Roosevelt even joked about it a little in the speech, saying hoarding |had become an exceedingly *unfashionable* pastime.",
+   "lines": [
+    "Hoarding?",
+    "*unfashionable*"
+   ],
+   "source": "Roosevelt, fireside chat, March 12, 1933"
+  },
+  {
+   "type": "photo",
+   "say": "But not everyone got good news. In April, more than four thousand banks were still shut. About four thousand never reopened at all.",
+   "item": "https://www.loc.gov/item/2017780577/",
+   "caption": "Former bank, now a saloon, Minnesota, 1937",
+   "note": "used to be a bank",
+   "source": "Silber, New York Fed, 2009; FDIC"
+  },
+  {
+   "type": "bars",
+   "say": "Nineteen thirty-three ended up the worst year of all. |Four *thousand* banks suspended in a single year.",
+   "title": "US commercial bank suspensions",
+   "items": [
+    {
+     "label": "1930",
+     "value": 1350,
+     "tone": "gold"
+    },
+    {
+     "label": "1931",
+     "value": 2293,
+     "tone": "gold"
+    },
+    {
+     "label": "1932",
+     "value": 1453,
+     "tone": "gold"
+    },
+    {
+     "label": "1933",
+     "value": 4000,
+     "tone": "red"
+    }
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "chapter",
+   "say": "So how do you make it stick? |The |*promise*.",
+   "number": 5,
+   "title": "The promise",
+   "line": "January 1, *1934*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "In June nineteen thirty-three, Roosevelt signed the Banking Act. Senator Carter Glass of Virginia was one of its two big names. Steagall was the other.",
+   "item": "https://www.loc.gov/item/2016879497/",
+   "caption": "Senator Carter Glass, 1932",
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "card",
+   "say": "Buried in it was something brand new. The Federal Deposit Insurance Corporation. If your bank failed, |the government would pay you *back*.",
+   "lines": [
+    "Your bank fails?",
+    "you get paid *back*"
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "blocks",
+   "say": "On January first, nineteen thirty-four, deposits were insured up to |two thousand five hundred dollars. By July, |*five* thousand.",
+   "title": "Deposit insurance limit, 1934",
+   "unit": "one box = one thousand dollars",
+   "icon": "box",
+   "items": [
+    {
+     "label": "January 1934",
+     "value": 2.5,
+     "show": "$2,500",
+     "tone": "gold"
+    },
+    {
+     "label": "July 1934",
+     "value": 5,
+     "show": "$5,000",
+     "tone": "teal"
+    }
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "stat",
+   "say": "And banks signed up fast. |More than thirteen thousand of them, about nine in ten of the country's commercial banks, joined right away.",
+   "kicker": "FDIC, January 1934",
+   "value": 13201,
+   "label": "banks insured from day one",
+   "tone": "teal",
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "card",
+   "say": "Banks outside the Fed had to apply and pass an exam. Of almost eight thousand that applied, |about eighty-three percent got *in*.",
+   "lines": [
+    "7,834 applied",
+    "*83%* got in"
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "bars",
+   "say": "Now, the result. Nineteen thirty-three, |four thousand suspensions. Nineteen thirty-four, |sixty-one in total. And only *nine* of those were insured.",
+   "title": "Bank suspensions, before and after",
+   "items": [
+    {
+     "label": "1933",
+     "value": 4000,
+     "tone": "red"
+    },
+    {
+     "label": "1934, all banks",
+     "value": 61,
+     "tone": "teal"
+    }
+   ],
+   "source": "FDIC, A Brief History of Deposit Insurance"
+  },
+  {
+   "type": "card",
+   "say": "That's the trick. Deposit insurance works mostly by |*never* being used. If you know you'll get paid, you don't run. And if nobody runs, the bank doesn't *fall*.",
+   "lines": [
+    "Nobody runs",
+    "nobody *falls*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "The limit has gone up many times since. Today, the standard coverage is |two hundred fifty *thousand* dollars per depositor, per bank.",
+   "kicker": "FDIC coverage today",
+   "value": 250000,
+   "prefix": "$",
+   "label": "per depositor, per bank",
+   "tone": "teal",
+   "source": "FDIC"
+  },
+  {
+   "type": "card",
+   "say": "And notice what isn't there anymore. Lines around the block every time there's a rumor. They didn't vanish completely, but they |stopped being *normal*.",
+   "lines": [
+    "Lines around the block",
+    "stopped being *normal*"
+   ]
+  },
+  {
+   "type": "share",
+   "say": "Here's what people lost without it. From nineteen thirty to thirty-three, depositors in failed banks lost |about twenty cents of every dollar they had in them.",
+   "title": "Lost by depositors in failed banks, 1930-33",
+   "value": 20,
+   "label": "of their money in failed banks",
+   "tone": "red",
+   "source": "FDIC, A Brief History of Deposit Insurance. Our calculation."
+  },
+  {
+   "type": "stat",
+   "say": "Add it up, and that's |more than *one point three* billion dollars, gone from ordinary people's savings.",
+   "kicker": "Depositor losses",
+   "value": 1.34,
+   "prefix": "$",
+   "suffix": " billion",
+   "decimals": 2,
+   "label": "lost by depositors",
+   "tone": "red",
+   "source": "FDIC, A Brief History of Deposit Insurance. Our calculation."
+  },
+  {
+   "type": "photo",
+   "say": "Now, to be fair, insurance isn't free. Critics have always said that if depositors never have to worry, bankers can take bigger risks with other people's money. That argument is still going, nearly a century later.",
+   "item": "https://www.loc.gov/item/2017809674/",
+   "look": "cut",
+   "caption": "Bank president, Minnesota, 1939"
+  },
+  {
+   "type": "photo",
+   "say": "But look at what it replaced. A country where your life savings could vanish because the bank next door had a bad week.",
+   "item": "https://www.loc.gov/item/2017778599/",
+   "caption": "Closed bank, Haverhill, Iowa, 1939"
+  },
+  {
+   "type": "list",
+   "say": "So why did nine thousand banks fail? |Too many small banks with nobody behind them. |A chain reaction the Fed didn't stop. And |a public with every reason to run *first*.",
+   "title": "Why 9,000 banks failed",
+   "points": [
+    "Small banks, *alone*",
+    "A chain nobody *stopped*",
+    "Every reason to *run*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And why did it stop? Not because people got braver. Because, for the first time, running made no sense.",
+   "item": "https://www.loc.gov/item/2017760425/",
+   "caption": "Bank that failed, Kansas, 1936"
+  },
+  {
+   "type": "quote",
+   "say": "It is your problem no less than it is mine. Together we cannot fail.",
+   "text": "It is your problem no less than it is mine. Together we cannot fail.",
+   "by": "Franklin D. Roosevelt, March 12, 1933",
+   "reader": "man",
+   "pace": "slow",
+   "source": "Roosevelt, fireside chat, March 12, 1933"
+  },
+  {
+   "type": "card",
+   "say": "The fix wasn't more money. |It was a *promise*.",
+   "lines": [
+    "Not more money",
+    "a *promise*"
+   ],
+   "pace": "slow"
+  }
+ ]
+}
