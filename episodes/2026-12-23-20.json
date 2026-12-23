@@ -1,0 +1,767 @@
+{
+ "title": "Jay Cooke Sold a Billion in War Bonds. Then His Bank Broke Wall Street.",
+ "description": "Jay Cooke sold the bonds that paid for the Union army. Then he bet his bank on the Northern Pacific railroad, and in September 1873 it failed, closing the New York Stock Exchange for ten days and starting a depression that lasted years. Here's how it happened.",
+ "tags": [
+  "Jay Cooke",
+  "Panic of 1873",
+  "Northern Pacific",
+  "Civil War bonds",
+  "stock market crash",
+  "Wall Street",
+  "economic history",
+  "American history"
+ ],
+ "thumb": [
+  "sold a billion",
+  "in war bonds",
+  "then crashed"
+ ],
+ "thumb_item": "https://www.loc.gov/item/90707110/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "On September eighteenth, eighteen seventy-three, the most famous bank in America shut its doors. Crowds packed the street outside. Within days, the New York Stock Exchange did something it had never done before.",
+   "item": "https://www.loc.gov/item/90707110/",
+   "caption": "Jay Cooke and Company's office, 1873",
+   "mood": "tense",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "It |*closed*. For ten days, nobody on the exchange could trade a thing.",
+   "lines": [
+    "The Stock Exchange",
+    "*closed*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "The bank belonged to Jay Cooke. And just a few years earlier, he'd been a national hero. He was the man who'd sold the bonds that paid for the Union army.",
+   "item": "https://www.loc.gov/item/2017656867/",
+   "caption": "Wall Street, about 1860",
+   "source": "Harvard Business School, Crisis of 1873"
+  },
+  {
+   "type": "card",
+   "say": "So how does the banker who helped win the Civil War end up |setting off the worst *crash* of his time? It took one railroad, and one very big bet.",
+   "lines": [
+    "One railroad",
+    "one big *bet*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The bond salesman. |The railroad. |The crash. And |the long *depression* that followed.",
+   "title": "Jay Cooke, start to finish",
+   "points": [
+    "The bond *salesman*",
+    "The *railroad*",
+    "The *crash*",
+    "The long *depression*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a war that needed money. |The bond |*salesman*.",
+   "number": 1,
+   "title": "The bond salesman",
+   "line": "1821 to *1865*",
+   "mood": "light"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's where he came from. |Eighteen twenty-one, he's born in Sandusky, Ohio, the son of a frontier lawyer. |Then Philadelphia, and a job at a banking house called E. W. Clarke and Company. |Eighteen sixty-one, his *own* firm.",
+   "title": "Jay Cooke's early years",
+   "events": [
+    {
+     "year": "1821",
+     "text": "Born in Sandusky, Ohio"
+    },
+    {
+     "year": "Then",
+     "text": "A Philadelphia bank job"
+    },
+    {
+     "year": "1861",
+     "text": "His own firm"
+    }
+   ],
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen sixty-one, the year the Civil War began, he opened his own firm, |Jay Cooke and *Company*. It dealt in gold, bank notes and foreign money, and it worked as a broker.",
+   "lines": [
+    "1861",
+    "Jay Cooke and *Company*"
+   ],
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "photo",
+   "say": "Then the war came. Union soldiers needed tents, food, rifles and pay, and somebody had to find the money for all of it, month after month.",
+   "item": "https://www.loc.gov/item/2014646386/",
+   "caption": "Union soldiers in camp, 1861"
+  },
+  {
+   "type": "photo",
+   "say": "The Union needed money badly, and it needed it fast. Treasury Secretary Salmon Chase was in charge of finding it. Cooke helped him line up loans from other big Northern banks.",
+   "item": "https://www.loc.gov/item/95507498/",
+   "caption": "Treasury Secretary Salmon P. Chase, 1861",
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "stat",
+   "say": "Early on, Cooke also arranged a loan for his home state of Pennsylvania. It was for |three million *dollars*.",
+   "kicker": "Pennsylvania's war loan",
+   "value": 3,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "arranged by Cooke, early in the war",
+   "tone": "teal",
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "card",
+   "say": "Then came the big job. The government was selling bonds called |five-*twenties*. You could cash one in after five years, and it matured in twenty.",
+   "lines": [
+    "Five-twenties",
+    "cash in after *5*, due in *20*"
+   ],
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "photo",
+   "say": "Every regiment on the march cost money every single day. Here, an Iowa regiment is on the move in eighteen sixty-two.",
+   "item": "https://www.loc.gov/item/2013645281/",
+   "caption": "The 10th Iowa Volunteers on the march, 1862"
+  },
+  {
+   "type": "stat",
+   "say": "Cooke sold |about five hundred million *dollars* of them.",
+   "kicker": "Five-twenty bonds sold",
+   "value": 500,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "about, by Jay Cooke",
+   "tone": "gold",
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "card",
+   "say": "And he didn't do it by calling up a few rich men. He used his commission to pay for |a *nationwide* sales campaign. He marketed war bonds like a product, in towns that had never seen a bond salesman before.",
+   "lines": [
+    "A nationwide",
+    "*sales* campaign"
+   ],
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "card",
+   "say": "His network went after |small *investors* all across the North. Farmers, shopkeepers, clerks. People who'd never owned a bond before.",
+   "lines": [
+    "Small investors",
+    "across the *North*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "All that money flowed out to camps like this one, home to the Second Vermont Volunteers in Virginia. Every tent and every meal had to be paid for.",
+   "item": "https://www.loc.gov/item/2005696460/",
+   "caption": "Camp of the 2nd Vermont Volunteers, 1862"
+  },
+  {
+   "type": "card",
+   "say": "That was new. Before, governments mostly borrowed from bankers and rich investors. |Cooke sold war debt to *ordinary* people, the way you'd sell any product.",
+   "lines": [
+    "War debt",
+    "for *ordinary* people"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "The Treasury came back to him again in January eighteen sixty-five, with bonds it had failed to sell on its own. This is Chase, the man Cooke had helped from the very start of the war.",
+   "item": "https://www.loc.gov/item/2017896637/",
+   "caption": "Salmon P. Chase",
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "stat",
+   "say": "And in six months, Cooke sold |nearly one billion *dollars* in bonds. That money paid and equipped the Union armies in the last months of the war.",
+   "kicker": "Sold in six months, 1865",
+   "value": 1,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "nearly, in Union war bonds",
+   "tone": "red",
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "photo",
+   "say": "A few weeks after the fighting ended, the Union armies marched through Washington in a grand review. Cooke's bonds had helped pay for those soldiers.",
+   "item": "https://www.loc.gov/item/2011661094/",
+   "caption": "Grand review of the armies, Washington, 1865",
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "stat",
+   "say": "Smithsonian puts his network's total for the whole war even higher, at |more than one point six *billion* dollars, sold to small investors.",
+   "kicker": "Network total, whole war",
+   "value": 1.6,
+   "prefix": "$",
+   "suffix": " billion",
+   "decimals": 1,
+   "label": "more than, by Smithsonian's count",
+   "tone": "gold",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "Think about what that made him. |The man the government called when it couldn't *sell* its own debt. That's a lot of trust in one banker.",
+   "lines": [
+    "When the Treasury",
+    "*couldn't* sell, he could"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Harvard's business historians call his firm |America's premier banking *house*. And Smithsonian describes it as the first investment bank in the country.",
+   "lines": [
+    "America's premier",
+    "banking *house*"
+   ],
+   "source": "Harvard Business School, Crisis of 1873"
+  },
+  {
+   "type": "chapter",
+   "say": "And then he made his big bet. |The |*railroad*.",
+   "number": 2,
+   "title": "The railroad",
+   "line": "1866 to *1873*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "After the war, America went on a railroad building spree. From eighteen sixty-six to eighteen seventy-three, |about thirty-five thousand miles of new *track* were laid.",
+   "lines": [
+    "35,000 miles",
+    "of new *track*"
+   ],
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "card",
+   "say": "Railroads were the biggest employer outside of farming. |Banks and businesses poured *money* into them.",
+   "lines": [
+    "The biggest employer",
+    "outside *farming*"
+   ],
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "photo",
+   "say": "There was a lot of easy money around, and a lot of wild speculation. In eighteen sixty-nine, Jay Gould tried to corner the gold market, and the Gold Room in New York went crazy.",
+   "item": "https://www.loc.gov/item/2004667828/",
+   "caption": "The New York Gold Room, September 1869",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen sixty-nine, the first railroad across the country was finished. |And everyone wanted the *next* one.",
+   "lines": [
+    "1869",
+    "the *first* line across"
+   ],
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "card",
+   "say": "The next one was the Northern Pacific. It would run |from Lake Superior to Puget *Sound*, across the northern edge of the country.",
+   "lines": [
+    "Lake Superior",
+    "to Puget *Sound*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "The eastern end would sit on Lake Superior. This is Duluth, a Lake Superior port, around nineteen hundred.",
+   "item": "https://www.loc.gov/item/2016801060/",
+   "caption": "Duluth, Minnesota, about 1900"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen seventy, Jay Cooke took it on. |His firm became the railroad's financial *agent*, and it invested heavily in it.",
+   "lines": [
+    "1870",
+    "Cooke takes it *on*"
+   ],
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "card",
+   "say": "Harvard's historians point out that Cooke was |a *latecomer* to railroad finance. He was brilliant at selling government bonds. Railroads were a different game.",
+   "lines": [
+    "A *latecomer*",
+    "to railroads"
+   ],
+   "source": "Harvard Business School, Crisis of 1873"
+  },
+  {
+   "type": "photo",
+   "say": "Selling a government bond was one thing. The government had taxes behind it. A railroad through empty country had only hope behind it, and hope doesn't pay interest.",
+   "item": "https://www.loc.gov/item/2006685436/",
+   "caption": "Gold Room bulletin board, 1869"
+  },
+  {
+   "type": "card",
+   "say": "And it was a hard railroad to build. Workers laid track through swamps, bogs and sinkholes. Historian Richard White said it was |probably the *riskiest* of all of Cooke's investments.",
+   "lines": [
+    "Probably his",
+    "*riskiest* bet"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "The Park Service sums up the problem simply. |Cooke *overestimated* what the project could raise. He needed more money than buyers would give him.",
+   "lines": [
+    "He *overestimated*",
+    "the money"
+   ],
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "photo",
+   "say": "And Cooke had friends in high places. President Ulysses Grant won a second term in eighteen seventy-two, and was sworn in again the next March.",
+   "item": "https://www.loc.gov/item/00650353/",
+   "caption": "Grant taking the oath of office, March 1873"
+  },
+  {
+   "type": "timeline",
+   "say": "Then the ground shifted. |In the eighteen sixties, Cooke set up a London house. |In eighteen seventy-one, a bribery scandal shook trust in railroads. And |in May eighteen seventy-three, a property *bubble* burst in central Europe.",
+   "title": "Trouble at home and abroad",
+   "events": [
+    {
+     "year": "1860s",
+     "text": "A London house"
+    },
+    {
+     "year": "1871",
+     "text": "A railroad bribery scandal"
+    },
+    {
+     "year": "1873",
+     "text": "Europe's bubble bursts"
+    }
+   ],
+   "source": "Harvard Business School, Crisis of 1873"
+  },
+  {
+   "type": "card",
+   "say": "That shut the European door, right when Cooke needed it most. And Northern Pacific bonds started to |*fall*, as investors worried about cost overruns and too much track.",
+   "lines": [
+    "Northern Pacific bonds",
+    "start to *fall*"
+   ],
+   "source": "Harvard Business School, Crisis of 1873"
+  },
+  {
+   "type": "card",
+   "say": "Someone even saw it coming. In December eighteen seventy-two, a New York firm warned that |a railroad *crash* was on the way.",
+   "lines": [
+    "A warning",
+    "a railroad *crash*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "But Wall Street had been riding high for years, and nobody likes the person who says the party's over.",
+   "item": "https://www.loc.gov/item/97519092/",
+   "caption": "A general bust up in the street, 1873"
+  },
+  {
+   "type": "card",
+   "say": "So by the late summer of eighteen seventy-three, Cooke was stuck. |He'd lent his own bank's money into a railroad that couldn't raise *more*.",
+   "lines": [
+    "Stuck",
+    "with a railroad"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And then it all came apart. |The |*crash*.",
+   "number": 3,
+   "title": "The crash",
+   "line": "September *1873*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "On Monday, September fifteenth, Cooke hosted President Ulysses Grant at his estate outside Philadelphia, called Ogontz. It had fifty-three rooms on two hundred acres. Nobody knows what the two men talked about. We can only guess.",
+   "item": "https://www.loc.gov/item/2016797558/",
+   "caption": "Jay Cooke's summer home on Gibraltar Island",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "Cooke and Grant knew each other well. Smithsonian says Cooke |gave *millions* of dollars to Grant's re-election campaign the year before.",
+   "lines": [
+    "Millions",
+    "for Grant's *campaign*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "Grant had been in the White House for more than four years by then. And he was about to face the biggest money crisis of his presidency.",
+   "item": "https://www.loc.gov/item/2016712637/",
+   "caption": "Ulysses S. Grant, 1873"
+  },
+  {
+   "type": "card",
+   "say": "Three days later, on Thursday, September eighteenth, |Jay Cooke and Company went *bankrupt*.",
+   "lines": [
+    "September 18",
+    "*bankrupt*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "The news spread fast. The New York Times reported that hundreds of people gathered outside the shut bank, and police struggled to hold back the crowds.",
+   "item": "https://www.loc.gov/item/2005694776/",
+   "caption": "The panic at Wall and Broad Streets, 1873",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "People who had money in the bank |lost it. So did the people holding Northern Pacific bonds and *stock*. Their savings were simply gone.",
+   "lines": [
+    "Depositors and investors",
+    "*wiped* out"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "Think about who those people were. A lot of them may have first bought bonds during the war. |They'd trusted bankers *before*, and it had paid off.",
+   "lines": [
+    "They'd trusted",
+    "bankers *before*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And if Jay Cooke's bank could fail, which bank was safe? People ran to pull out their money. Here's a run on the Fourth National Bank in New York.",
+   "item": "https://www.loc.gov/item/2002723398/",
+   "caption": "Run on the Fourth National Bank, 1873",
+   "source": "Harvard Business School, Crisis of 1873"
+  },
+  {
+   "type": "photo",
+   "say": "And another, on the Union Trust Company. Lines of people, all trying to get their cash out before it was gone.",
+   "item": "https://www.loc.gov/item/90707111/",
+   "caption": "Run on the Union Trust Company, 1873"
+  },
+  {
+   "type": "card",
+   "say": "Here's the problem with a run. Banks only keep a slice of their deposits as cash. |When *everyone* asks at once, even a healthy bank can run out.",
+   "lines": [
+    "Everyone at once",
+    "and the cash *runs out*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "On Saturday, September twentieth, the New York Stock Exchange suspended trading for the first time in its history. Here, the doors are being closed to its own members, while a crowd waits outside.",
+   "item": "https://www.loc.gov/item/99614016/",
+   "caption": "Closing the Stock Exchange door, 1873",
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "stat",
+   "say": "It stayed closed |for ten *days*.",
+   "kicker": "Stock Exchange shut",
+   "value": 10,
+   "label": "days, starting September 20, 1873",
+   "tone": "red",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "Newspapers filled their pages with drawings of the chaos, week after week. This one shows Broad Street, near the exchange, on that Saturday.",
+   "item": "https://www.loc.gov/item/2004678736/",
+   "caption": "Broad Street near the Stock Exchange, 1873"
+  },
+  {
+   "type": "photo",
+   "say": "And cartoonists found dark humor in it, the way they always do when money goes bad. Here, Panic is drawn as a health officer, sweeping the garbage out of Wall Street.",
+   "item": "https://www.loc.gov/item/2013650090/",
+   "caption": "Panic sweeping out Wall Street, 1873"
+  },
+  {
+   "type": "card",
+   "say": "Was there help from Washington? A Treasury rescue was discussed. |But Grant turned down any big *bailout*.",
+   "lines": [
+    "A bailout?",
+    "Grant said *no*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "Grant had run on steady leadership. This campaign cartoon from eighteen seventy-two told voters not to swap horses while crossing the stream.",
+   "item": "https://www.loc.gov/item/2021630021/",
+   "caption": "Don't swap horses crossing stream, 1872"
+  },
+  {
+   "type": "card",
+   "say": "And so the panic didn't stay on Wall Street. It couldn't. |It spread into the whole *economy*.",
+   "lines": [
+    "From Wall Street",
+    "to *everywhere*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It lasted for years. |The long |*depression*.",
+   "number": 4,
+   "title": "The depression",
+   "line": "1873 to *1879*",
+   "mood": "slow"
+  },
+  {
+   "type": "squares",
+   "say": "Railroads went down first. PBS counts |three hundred sixty-four railroads in the country. And |eighty-nine of them went *bankrupt*.",
+   "title": "U.S. railroads in the Panic of 1873",
+   "unit": "Area shows the number of railroads",
+   "items": [
+    {
+     "label": "All railroads",
+     "value": 364,
+     "show": "364",
+     "tone": "gold"
+    },
+    {
+     "label": "Went bankrupt",
+     "value": 89,
+     "show": "89",
+     "tone": "red"
+    }
+   ],
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "stat",
+   "say": "And within two years, |about eighteen thousand *businesses* failed.",
+   "kicker": "Businesses failed",
+   "value": 18000,
+   "label": "within about two years",
+   "tone": "red",
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "stat",
+   "say": "By eighteen seventy-six, unemployment reached |fourteen *percent*.",
+   "kicker": "Unemployment, 1876",
+   "value": 14,
+   "suffix": "%",
+   "label": "across the country",
+   "tone": "red",
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "bars",
+   "say": "And it was worse in some places. Smithsonian puts unemployment at |fourteen percent nationally, and |about *twenty-five* percent in New York City.",
+   "title": "Unemployment in the depression, percent",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "United States",
+     "value": 14,
+     "tone": "gold"
+    },
+    {
+     "label": "New York City",
+     "value": 25,
+     "tone": "red"
+    }
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "Many Civil War veterans, men who'd fought for the Union a few years earlier, ended up homeless and drifting from town to town. Smithsonian says that's |where the words *tramp* and bum caught on.",
+   "lines": [
+    "Tramp",
+    "and *bum*"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "One of the saddest failures was the Freedman's Savings Bank. It held the savings of many formerly enslaved Americans, and Smithsonian lists it among the first to go down.",
+   "item": "https://www.loc.gov/item/2011648663/",
+   "caption": "Freedman's Savings Bank, Washington",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "It had branches across the South, like this one in Beaufort, South Carolina, photographed during the war.",
+   "item": "https://www.loc.gov/item/2016645520/",
+   "caption": "Freedman's Bank, Beaufort, S.C., 1863"
+  },
+  {
+   "type": "card",
+   "say": "People who'd saved for years, many of them only recently free, |lost money they could never get *back*.",
+   "lines": [
+    "Savings",
+    "*gone*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't only them. All across the country, |families who'd done everything right *lost* their jobs, their savings or both.",
+   "lines": [
+    "Doing everything right",
+    "wasn't *enough*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "And the downturn wouldn't let go. It dragged on for |more than five *years*. PBS says it finally lifted in eighteen seventy-nine.",
+   "kicker": "How long it lasted",
+   "value": 5,
+   "suffix": "+ years",
+   "label": "finally lifting in 1879",
+   "tone": "red",
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "timeline",
+   "say": "|September eighteen seventy-three, Cooke's bank fails. |Eighteen seventy-six, unemployment hits fourteen percent. |Eighteen seventy-nine, the depression *lifts*.",
+   "title": "The Panic of 1873",
+   "events": [
+    {
+     "year": "1873",
+     "text": "Cooke's bank fails"
+    },
+    {
+     "year": "1876",
+     "text": "Unemployment hits 14%"
+    },
+    {
+     "year": "1879",
+     "text": "The depression lifts"
+    }
+   ],
+   "source": "PBS American Experience, The Panic of 1873"
+  },
+  {
+   "type": "card",
+   "say": "Some scholars even think the worldwide slump |lasted into the eighteen *nineties*.",
+   "lines": [
+    "Some say it lasted",
+    "into the *1890s*"
+   ],
+   "source": "Harvard Business School, Crisis of 1873"
+  },
+  {
+   "type": "chapter",
+   "say": "And Jay Cooke himself? |The |*comeback*.",
+   "number": 5,
+   "title": "The comeback",
+   "line": "1873 to *1905*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "He'd lost his bank, and he'd lost his good name. He was forced into bankruptcy. Smithsonian says that the day after the crash, |he ordered his servants to close up his *island* house on Lake Erie.",
+   "lines": [
+    "He closed up",
+    "his *island* house"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "That's this one, on Gibraltar Island, near Put-in-Bay. The stone house is still standing.",
+   "item": "https://www.loc.gov/item/oh1907/",
+   "caption": "The Jay Cooke home on Gibraltar Island, Ohio",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "card",
+   "say": "But the story doesn't end there. |Cooke paid back *everything* he owed. By eighteen eighty, he'd met all his financial obligations.",
+   "lines": [
+    "By 1880",
+    "*paid* back"
+   ],
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "card",
+   "say": "And he did it with one more bet. |A silver mine in *Utah*. This one paid off.",
+   "lines": [
+    "A silver mine",
+    "in *Utah*"
+   ],
+   "source": "NPS, Jay Cooke"
+  },
+  {
+   "type": "list",
+   "say": "It's a remarkable turn. So there are two endings to this story. |Cooke paid every debt and got *rich* again. |Many of the people who lost their savings got *nothing* back.",
+   "title": "Two endings",
+   "points": [
+    "Cooke gets *rich* again",
+    "Many savers get *nothing*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "He lived a long time after the crash. |Jay Cooke died in nineteen oh *five*, at his estate, rich all over again. Not many people get a second fortune.",
+   "lines": [
+    "Died 1905",
+    "*rich* again"
+   ],
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "And Wall Street went right on, through the next panic and the one after that. Historian John Steele Gordon has noted that big crashes tend to come around every twenty years.",
+   "item": "https://www.loc.gov/item/98518165/",
+   "caption": "A hot day in Wall Street, 1873",
+   "source": "Smithsonian Magazine, The Robber Baron's Gamble, 2023"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |A great salesman isn't always a great judge of risk. |When one big bank fails, everyone else gets nervous. And |money borrowed from far away can *leave* just as fast.",
+   "title": "Three lessons from 1873",
+   "points": [
+    "Selling isn't *judging* risk",
+    "One failure spooks *everyone*",
+    "Foreign money can *leave*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The man who sold the bonds that paid for a war. And the same man whose bank broke Wall Street, eight years later.",
+   "item": "https://www.loc.gov/item/2005676065/",
+   "caption": "The Great Financial Panic, Wall Street, 1873"
+  },
+  {
+   "type": "card",
+   "say": "He raised a billion dollars to save the Union. |He couldn't raise enough to save his own *bank*.",
+   "lines": [
+    "He saved the Union's money",
+    "not his own *bank*"
+   ]
+  }
+ ]
+}
