@@ -1,0 +1,851 @@
+{
+ "title": "Napoleon Needed Cash. America Doubled in Size.",
+ "description": "In 1803 two American diplomats went to Paris to buy New Orleans and came back with the whole Louisiana territory, 828,000 square miles for $15 million, paid largely with 6% bonds that two European banks turned into cash for Napoleon. In 1867 America did it again, buying Alaska from Russia for $7.2 million. This is the story of why both sellers sold, and how the buyer paid.\n\nSources\nUS State Department, Office of the Historian, Louisiana Purchase: https://history.state.gov/milestones/1801-1829/louisiana-purchase\nUS State Department, Office of the Historian, Purchase of Alaska: https://history.state.gov/milestones/1866-1898/alaska-purchase\nNational Archives, Louisiana Purchase Treaty: https://www.archives.gov/milestone-documents/louisiana-purchase-treaty\nNational Archives, Prologue, The Louisiana Purchase (2003): https://www.archives.gov/publications/prologue/2003/spring/louisiana-purchase\nNational Archives, Check for the Purchase of Alaska: https://archives.gov/milestone-documents/check-for-the-purchase-of-alaska\nThe Baring Archive, The Louisiana Purchase: https://baringarchive.org.uk/exhibition/the-louisiana-purchase/",
+ "tags": [
+  "Louisiana Purchase",
+  "Alaska Purchase",
+  "Napoleon",
+  "Thomas Jefferson",
+  "economic history",
+  "American history",
+  "William Seward",
+  "1803",
+  "maps",
+  "history of finance"
+ ],
+ "thumb": [
+  "$15 million",
+  "*doubled* the US"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2003691103/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Spring, eighteen-oh-three. Two American diplomats in Paris have permission to spend up to ten million dollars. They're trying to buy |one *city*.",
+   "item": "https://www.loc.gov/item/2002708517/",
+   "caption": "The levee at New Orleans, 1884",
+   "mood": "slow",
+   "source": "National Archives, Louisiana Purchase Treaty"
+  },
+  {
+   "type": "card",
+   "say": "The city is New Orleans. And then the French government |offers them *everything* else too.",
+   "lines": [
+    "Asked for a city",
+    "offered *everything*"
+   ],
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003"
+  },
+  {
+   "type": "stat",
+   "say": "The whole Louisiana territory. |Eight hundred twenty-eight thousand square *miles*. For fifteen million dollars.",
+   "kicker": "Louisiana, 1803",
+   "value": 828000,
+   "label": "square miles, for $15 million",
+   "tone": "teal",
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "card",
+   "say": "That deal |roughly *doubled* the size of the United States. Overnight, on paper. Most Americans had no idea what was even out there.",
+   "lines": [
+    "The United States",
+    "roughly *doubled*"
+   ],
+   "beat": true,
+   "source": "National Archives, Louisiana Purchase Treaty"
+  },
+  {
+   "type": "card",
+   "say": "And the man selling was Napoleon Bonaparte. The most ambitious ruler in Europe. So why would he |give up half a *continent*?",
+   "lines": [
+    "Why would Napoleon",
+    "*sell*?"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "It comes down to three things. |A slave revolt that wrecked his plans. |A war he knew was coming. And |a buyer who could pay with *borrowed* money.",
+   "title": "Why Napoleon sold",
+   "points": [
+    "A revolt in *Haiti*",
+    "A war with *Britain*",
+    "A buyer with *credit*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, the problem. |One |*city*.",
+   "number": 1,
+   "title": "One city",
+   "line": "New Orleans, *1802*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "In the early eighteen hundreds, a huge share of America's farm goods moved the same way. Down the Ohio and the Mississippi on flatboats, to one port at the bottom. New Orleans.",
+   "item": "https://www.loc.gov/item/2018646934/",
+   "caption": "Scene on the lower Mississippi, 1875"
+  },
+  {
+   "type": "photo",
+   "say": "And New Orleans itself was already a busy, crowded port. French, Spanish, African and American, all mixed together on the riverfront. Every barrel from the West passed through here.",
+   "item": "https://www.loc.gov/item/2016798500/",
+   "caption": "Steamboats along the levee, New Orleans, 1890"
+  },
+  {
+   "type": "card",
+   "say": "Whoever controlled New Orleans controlled |the *exit* for half the country's farms. That's how Jefferson saw it, and he said so in a letter.",
+   "lines": [
+    "New Orleans",
+    "the *exit*"
+   ]
+  },
+  {
+   "type": "quote",
+   "say": "There is on the globe one single spot, the possessor of which is our natural and habitual enemy. It is New Orleans.",
+   "text": "There is on the globe one single spot, the possessor of which is our natural and habitual enemy. It is New Orleans.",
+   "by": "Thomas Jefferson to Robert Livingston, 1802",
+   "reader": "man",
+   "source": "Jefferson to Robert Livingston, April 18, 1802"
+  },
+  {
+   "type": "card",
+   "say": "Spain had held Louisiana since seventeen sixty-two. In seventeen ninety-five, a treaty gave Americans |the right to ship through *New Orleans*.",
+   "lines": [
+    "The 1795 treaty",
+    "a right to *ship*"
+   ],
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "Spain was weak, and Americans could live with that. But in eighteen hundred, Spain quietly handed Louisiana back to France.",
+   "item": "https://www.loc.gov/item/2016817565/",
+   "caption": "Cotton on the levee, New Orleans, 1880",
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "card",
+   "say": "And France, under Napoleon, was the opposite of weak. In eighteen-oh-two it took possession. Now the most aggressive army in Europe |sat at the mouth of the *Mississippi*.",
+   "lines": [
+    "Napoleon's France",
+    "at the *river's mouth*"
+   ],
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "President Thomas Jefferson was worried enough to talk about something he hated. A military alliance with Britain.",
+   "item": "https://www.loc.gov/item/96522974/",
+   "caption": "Thomas Jefferson, President, 1801",
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "So he sent James Monroe to Paris, to join the American minister there, Robert Livingston. Their instructions were narrow, and pretty modest. Nobody in Washington expected a giant deal.",
+   "item": "https://www.loc.gov/item/2002706764/",
+   "caption": "James Monroe",
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "blocks",
+   "say": "Buy New Orleans and the Floridas. Spend |up to ten million dollars. Don't come back with |*more* than that.",
+   "title": "The plan vs. the deal, millions",
+   "unit": "one stack = about two million dollars",
+   "icon": "bill",
+   "items": [
+    {
+     "label": "Authorized",
+     "value": 5,
+     "show": "$10 million",
+     "tone": "gold"
+    },
+    {
+     "label": "Final price",
+     "value": 7.5,
+     "show": "$15 million",
+     "tone": "red"
+    }
+   ],
+   "source": "National Archives, Louisiana Purchase Treaty"
+  },
+  {
+   "type": "chapter",
+   "say": "So why did Napoleon fold? |The |*Haiti* problem.",
+   "number": 2,
+   "title": "Napoleon's problem",
+   "line": "Saint-Domingue, *1802*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Napoleon's dream was a French empire in the Americas. The jewel was the sugar colony of Saint-Domingue, today's Haiti. Louisiana was meant to be its granary, growing food for the island.",
+   "item": "https://www.loc.gov/item/2014645197/",
+   "caption": "Toussaint Louverture",
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "card",
+   "say": "But the enslaved people of Saint-Domingue had risen up, led for years by Toussaint Louverture. Napoleon sent an army |to take the colony *back*.",
+   "lines": [
+    "A slave revolt",
+    "an army sent *back*"
+   ],
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "card",
+   "say": "That army was |*destroyed*. By fighting, and above all by yellow fever. Thousands of French soldiers died.",
+   "lines": [
+    "The French army",
+    "*destroyed*"
+   ],
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "In eighteen-oh-four, Haiti declared its independence. It was the first nation founded by people who had freed themselves from slavery.",
+   "item": "https://www.loc.gov/item/2004669332/",
+   "caption": "Toussaint Louverture in 1801, a French print"
+  },
+  {
+   "type": "card",
+   "say": "Without Haiti, Louisiana was just |a huge, empty, *expensive* place to defend. A farm with nobody left to feed.",
+   "lines": [
+    "No Haiti?",
+    "Louisiana is a *cost*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And war with Britain was about to start again. Britain had the world's strongest navy. Louisiana |would be *impossible* to hold.",
+   "lines": [
+    "War with Britain",
+    "*impossible* to hold"
+   ],
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "So on April eleventh, eighteen-oh-three, Napoleon's foreign minister, Talleyrand, asked Livingston a question that stunned him. What would the Americans pay for all of Louisiana?",
+   "item": "https://www.loc.gov/item/2003674220/",
+   "caption": "Prince Talleyrand",
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003"
+  },
+  {
+   "type": "card",
+   "say": "Livingston and Monroe didn't have permission. There was no telegraph. A letter home took weeks. So they |made the call *themselves*.",
+   "lines": [
+    "No permission",
+    "they *decided*"
+   ],
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "After about four days of haggling, Livingston and Monroe signed the treaty in Paris. April thirtieth, eighteen-oh-three.",
+   "item": "https://www.loc.gov/item/2004671508/",
+   "caption": "James Monroe",
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003"
+  },
+  {
+   "type": "card",
+   "say": "Jefferson didn't even hear about it until July. Imagine opening that letter. |You sent them for a *city*, and they bought you half the West.",
+   "lines": [
+    "You asked for a city",
+    "you got *half the West*"
+   ],
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003"
+  },
+  {
+   "type": "front",
+   "say": "Here's what they bought. Everything from the Mississippi River |west to the Rocky Mountains, from New Orleans |north toward *Canada*.",
+   "title": "West and north from New Orleans",
+   "bbox": [
+    -116,
+    27,
+    -84,
+    50
+   ],
+   "countries": {
+    "United States of America": "ink",
+    "Canada": "gold",
+    "Mexico": "gold"
+   },
+   "points": [
+    {
+     "lon": -90.07,
+     "lat": 29.95,
+     "label": "New Orleans"
+    },
+    {
+     "lon": -90.2,
+     "lat": 38.63,
+     "label": "St. Louis"
+    },
+    {
+     "lon": -110.5,
+     "lat": 45.5,
+     "label": "Rocky Mountains"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      -90.5,
+      31
+     ],
+     "to": [
+      -104,
+      40
+     ],
+     "tone": "teal"
+    },
+    {
+     "from": [
+      -93,
+      33
+     ],
+     "to": [
+      -100,
+      47
+     ],
+     "tone": "teal"
+    }
+   ],
+   "source": "Borders are today's. US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "map",
+   "say": "Today, that land is all or part of fifteen states. From Louisiana and Arkansas up through Missouri, Iowa, Kansas and Nebraska, to the Dakotas, Montana and Minnesota.",
+   "title": "All or part of 15 states",
+   "highlight": {
+    "Louisiana": "teal",
+    "Arkansas": "teal",
+    "Missouri": "teal",
+    "Iowa": "teal",
+    "Oklahoma": "teal",
+    "Kansas": "teal",
+    "Nebraska": "teal",
+    "Minnesota": "teal",
+    "South Dakota": "teal",
+    "North Dakota": "teal",
+    "Montana": "teal",
+    "Wyoming": "teal",
+    "Colorado": "teal",
+    "New Mexico": "teal",
+    "Texas": "teal"
+   },
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "Jefferson wanted to know what he'd actually bought. So in eighteen-oh-four, he sent Meriwether Lewis and William Clark up the Missouri River, to map the new land all the way to the Pacific.",
+   "item": "https://www.loc.gov/item/2002722324/",
+   "caption": "On the banks of the Missouri, 1908"
+  },
+  {
+   "type": "card",
+   "say": "Of course, it wasn't empty land. Native nations had lived there for centuries. What America really bought was |France's *claim* to it. The rest would take decades of treaties, and wars.",
+   "lines": [
+    "Not empty land",
+    "France's *claim*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "Now, the clever part. |How do you pay |for *it*?",
+   "number": 3,
+   "title": "How to pay",
+   "line": "Bonds, *1803*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Fifteen million dollars was a fortune for a young country with a small budget and no big army. The federal government |didn't *have* it.",
+   "lines": [
+    "$15 million?",
+    "didn't *have* it"
+   ]
+  },
+  {
+   "type": "squares",
+   "say": "So the price was split. |Three point seven five million covered money France owed to American citizens. And |*eleven point two five* million was paid in government bonds.",
+   "title": "How the $15 million was paid",
+   "unit": "Area shows dollars",
+   "items": [
+    {
+     "label": "French debts",
+     "value": 3.75,
+     "tone": "gold",
+     "show": "$3.75 million"
+    },
+    {
+     "label": "US bonds",
+     "value": 11.25,
+     "tone": "teal",
+     "show": "$11.25 million"
+    }
+   ],
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003"
+  },
+  {
+   "type": "stat",
+   "say": "Those bonds paid |*six* percent a year. And France couldn't cash them in early. They weren't redeemable for fifteen years.",
+   "kicker": "The bonds",
+   "value": 6,
+   "suffix": "%",
+   "label": "interest a year, locked for 15 years",
+   "tone": "gold",
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003"
+  },
+  {
+   "type": "card",
+   "say": "Six percent of eleven and a quarter million is |about six hundred seventy-five *thousand* dollars a year, in interest alone. For fifteen years at least.",
+   "lines": [
+    "About *$675,000*",
+    "a year in interest"
+   ],
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003. Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "But Napoleon didn't want paper. He wanted |*cash*, now, to fight a war. And the United States didn't have a pile of cash to give him.",
+   "lines": [
+    "Napoleon wanted",
+    "*cash*, now"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "So two banks stepped in. Hope and Company of Amsterdam, and Barings of London. They bought the American bonds from France, and then sold them to investors.",
+   "item": "https://www.loc.gov/item/2003691103/",
+   "caption": "Napoleon Bonaparte",
+   "source": "The Baring Archive, The Louisiana Purchase"
+  },
+  {
+   "type": "share",
+   "say": "And they didn't pay full price. The bankers bought the bonds |at a discount of about thirteen *percent*.",
+   "title": "The bankers' discount",
+   "value": 13.3,
+   "label": "off the bonds' face value",
+   "tone": "red",
+   "source": "The Baring Archive, The Louisiana Purchase"
+  },
+  {
+   "type": "bars",
+   "say": "The bonds had a face value of |sixty million francs. The bankers paid France |fifty-two *million*. Then they sold every bond at face value or better. That gap was the heart of their profit.",
+   "title": "The bonds, millions of francs",
+   "items": [
+    {
+     "label": "Face value",
+     "value": 60,
+     "tone": "gold"
+    },
+    {
+     "label": "What the bankers paid",
+     "value": 52,
+     "tone": "teal"
+    }
+   ],
+   "source": "The Baring Archive, The Louisiana Purchase"
+  },
+  {
+   "type": "card",
+   "say": "Here's the wild part. Barings was a British bank. And within weeks, Britain and France were |at war *again*.",
+   "lines": [
+    "A British bank",
+    "funding *Napoleon*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "So in a way, a London bank helped hand cash to Britain's worst enemy. |Business is *business*.",
+   "lines": [
+    "London's money",
+    "Napoleon's *war chest*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "Back home, Jefferson had a different problem. He believed the Constitution should be read strictly. And it said nothing about the president buying land.",
+   "item": "https://www.loc.gov/item/2004669139/",
+   "caption": "Thomas Jefferson, 1796",
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "card",
+   "say": "He thought about asking for a constitutional amendment. Then decided |the deal was too good to *risk*. The Senate ratified it on October twentieth, just in time for the deadline in the treaty.",
+   "lines": [
+    "An amendment?",
+    "too risky, *sign it*"
+   ],
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone was thrilled. Some New England politicians hated the deal. They feared |new western states would *outvote* them in Congress one day.",
+   "lines": [
+    "New England worried",
+    "about being *outvoted*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "The vote wasn't even close. |Twenty-four to *seven*. And Congress quickly passed the laws to pay for it.",
+   "kicker": "Senate, Oct. 20, 1803",
+   "value": 24,
+   "suffix": " to 7",
+   "label": "for the Louisiana treaty",
+   "tone": "teal",
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003"
+  },
+  {
+   "type": "photo",
+   "say": "On December twentieth, eighteen-oh-three, in New Orleans, the French flag came down and the American flag went up.",
+   "item": "https://www.loc.gov/item/2016817568/",
+   "caption": "On the levee, New Orleans, 1880",
+   "source": "National Archives, Prologue, The Louisiana Purchase, 2003"
+  },
+  {
+   "type": "card",
+   "say": "So what did America pay per acre? About |five hundred thirty million acres for fifteen million dollars. That's |around *three* cents an acre.",
+   "lines": [
+    "About *3 cents*",
+    "an acre"
+   ],
+   "source": "US State Dept, Office of the Historian, Louisiana Purchase. Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "The National Archives rounds it to about four cents, so call it |*a few cents* an acre. Either way, it's the bargain of the century.",
+   "lines": [
+    "3 or 4 cents",
+    "*a few cents* an acre"
+   ],
+   "source": "National Archives, Louisiana Purchase Treaty"
+  },
+  {
+   "type": "photo",
+   "say": "And the farmland paid off. Within a few decades, Saint Louis was a booming river city, sending the West's grain and goods down the Mississippi.",
+   "item": "https://www.loc.gov/item/89706291/",
+   "caption": "The levee at St. Louis, 1860"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, sixty-four years later, |America |did it *again*.",
+   "number": 4,
+   "title": "The sequel",
+   "line": "Alaska, *1867*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "This time the seller was Russia. The tsar owned Alaska, a vast territory across the Pacific from Siberia. And he wanted out.",
+   "item": "https://www.loc.gov/item/2004672324/",
+   "caption": "Sitka, Alaska, 1906",
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "stat",
+   "say": "Russia had never really settled it. The number of permanent Russian settlers |never went above about four *hundred*.",
+   "kicker": "Russian Alaska",
+   "value": 400,
+   "label": "permanent Russian settlers, at most",
+   "tone": "gold",
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "card",
+   "say": "In fact, Russia had first offered to sell back in eighteen fifty-nine. Then America |fell into the Civil *War*, and the idea sat on a shelf.",
+   "lines": [
+    "First offered, 1859",
+    "then the *Civil War*"
+   ],
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "photo",
+   "say": "Russia was also short of money after losing the Crimean War. And it worried that Britain, next door in Canada, might simply take Alaska.",
+   "item": "https://www.loc.gov/item/2004672328/",
+   "caption": "Russian blockhouse, Alaska, 1899",
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "card",
+   "say": "Sound familiar? It's the same story as Napoleon, sixty-four years later. A ruler with |a faraway territory he couldn't *defend*.",
+   "lines": [
+    "Same story",
+    "can't *defend* it"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "On the American side was Secretary of State William Seward. On March thirtieth, eighteen sixty-seven, he agreed to the Russian minister's offer.",
+   "item": "https://www.loc.gov/item/2004672783/",
+   "look": "cut",
+   "caption": "William H. Seward",
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "stat",
+   "say": "The price was |seven point two million *dollars*. For a territory more than twice the size of Texas.",
+   "kicker": "Alaska, March 30, 1867",
+   "value": 7.2,
+   "prefix": "$",
+   "suffix": " million",
+   "decimals": 1,
+   "label": "for nearly 600,000 square miles",
+   "tone": "teal",
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "card",
+   "say": "That works out to |*under two* cents an acre. Even cheaper than Louisiana, more than sixty years earlier.",
+   "lines": [
+    "Under *2 cents*",
+    "an acre"
+   ],
+   "source": "National Archives, Check for the Purchase of Alaska"
+  },
+  {
+   "type": "front",
+   "say": "Here's how big that is. A territory stretching from the Canadian border all the way out to the islands that nearly touch *Russia*.",
+   "title": "Alaska, bought in 1867",
+   "bbox": [
+    -180,
+    50,
+    -128,
+    72
+   ],
+   "countries": {
+    "United States of America": "teal",
+    "Canada": "gold",
+    "Russia": "red"
+   },
+   "points": [
+    {
+     "lon": -135.33,
+     "lat": 57.05,
+     "label": "Sitka"
+    },
+    {
+     "lon": -168.5,
+     "lat": 65.8,
+     "label": "Bering Strait"
+    }
+   ],
+   "arrows": [],
+   "source": "Borders are today's. National Archives, Check for the Purchase of Alaska"
+  },
+  {
+   "type": "card",
+   "say": "The Senate approved the treaty on April ninth. Then, on October eighteenth, eighteen sixty-seven, |Alaska was formally handed *over*, at Sitka. President Andrew Johnson had signed the treaty in May.",
+   "lines": [
+    "October 18, 1867",
+    "handed *over*"
+   ],
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "card",
+   "say": "And as with Louisiana, the land wasn't empty. Alaska Native peoples had lived there |for *thousands* of years. Neither Russia nor America asked them.",
+   "lines": [
+    "Not empty land",
+    "*thousands* of years"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And people mocked it. A frozen wasteland, they said. They called it Seward's Folly, and Seward's Icebox.",
+   "item": "https://www.loc.gov/item/2017645532/",
+   "caption": "Columbia Glacier, Alaska, 1899",
+   "source": "National Archives, Check for the Purchase of Alaska"
+  },
+  {
+   "type": "photo",
+   "say": "Critics looked at Alaska and saw ice, mountains and very few people. What on earth would anyone do with all that land? It looked like money thrown into the snow.",
+   "item": "https://www.loc.gov/item/94506151/",
+   "caption": "Kayaks at Noatak, Alaska, 1929"
+  },
+  {
+   "type": "card",
+   "say": "Those nicknames stuck |for almost *thirty* years. For a whole generation, Alaska was a punchline.",
+   "lines": [
+    "Seward's Icebox",
+    "for *30* years"
+   ],
+   "source": "National Archives, Check for the Purchase of Alaska"
+  },
+  {
+   "type": "card",
+   "say": "For years, Washington barely bothered with it. Alaska |didn't even get a civil *government* until eighteen eighty-four.",
+   "lines": [
+    "A civil government?",
+    "not until *1884*"
+   ],
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "photo",
+   "say": "The check itself was finally cut on August first, eighteen sixty-eight. Over a year after the treaty.",
+   "item": "https://www.loc.gov/item/2005680678/",
+   "caption": "A street in Juneau, Alaska, 1897",
+   "source": "National Archives, Check for the Purchase of Alaska"
+  },
+  {
+   "type": "card",
+   "say": "Then, in eighteen ninety-six, |gold turned up in the *Klondike*. And everything changed, fast.",
+   "lines": [
+    "1896",
+    "*gold*"
+   ],
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "photo",
+   "say": "The Klondike itself was just across the border, in Canada's Yukon. But the way in ran through Alaska. Tens of thousands of fortune seekers poured through.",
+   "item": "https://www.loc.gov/item/2005680649/",
+   "caption": "The river front, Dawson City, 1897",
+   "source": "US State Dept, Office of the Historian, Purchase of Alaska"
+  },
+  {
+   "type": "card",
+   "say": "Boom towns went up almost overnight, built out of raw lumber and canvas tents, |all to serve the *miners*.",
+   "lines": [
+    "Boom towns",
+    "*overnight*"
+   ],
+   "over": true
+  },
+  {
+   "type": "photo",
+   "say": "And suddenly, Seward didn't look so foolish. Alaska was the gateway to the gold fields.",
+   "item": "https://www.loc.gov/item/2003677357/",
+   "caption": "Bound for the Klondike, Chilkoot Pass, 1898",
+   "source": "National Archives, Check for the Purchase of Alaska"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the whole run. |Eighteen-oh-three, Louisiana. |Eighteen sixty-seven, Alaska. |Eighteen ninety-six, the Klondike. |Nineteen fifty-nine, Alaska becomes a *state*.",
+   "title": "Two bargains, 1803 to 1959",
+   "events": [
+    {
+     "year": "1803",
+     "text": "Louisiana, $15 million"
+    },
+    {
+     "year": "1867",
+     "text": "Alaska, $7.2 million"
+    },
+    {
+     "year": "1896",
+     "text": "Klondike gold"
+    },
+    {
+     "year": "1959",
+     "text": "Alaska becomes a state"
+    }
+   ],
+   "source": "Office of the Historian, Louisiana and Alaska"
+  },
+  {
+   "type": "chapter",
+   "say": "So what's the lesson? |The |*seller's* problem.",
+   "number": 5,
+   "title": "The lesson",
+   "line": "Why they *sold*",
+   "mood": "slow"
+  },
+  {
+   "type": "bars",
+   "say": "Put the two deals side by side. Louisiana, |fifteen million dollars. Alaska, |seven point two *million*.",
+   "title": "Price paid, millions of dollars",
+   "prefix": "$",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Louisiana, 1803",
+     "value": 15,
+     "tone": "gold"
+    },
+    {
+     "label": "Alaska, 1867",
+     "value": 7.2,
+     "tone": "teal"
+    }
+   ],
+   "source": "Office of the Historian, Louisiana and Alaska"
+  },
+  {
+   "type": "card",
+   "say": "Together, |more than one point four million square *miles*. For about twenty-two million dollars, total. Less than many single buildings cost today.",
+   "lines": [
+    "1.4 million sq. miles",
+    "for about *$22 million*"
+   ],
+   "source": "Office of the Historian; National Archives. Our calculation."
+  },
+  {
+   "type": "photo",
+   "say": "And the gold didn't stop with the Klondike rush. Mining in Alaska went on for decades, with giant dredges like this one chewing through riverbeds.",
+   "item": "https://www.loc.gov/item/99614735/",
+   "caption": "A gold dredge, 1915"
+  },
+  {
+   "type": "card",
+   "say": "And notice the pattern. Neither seller was dumb. Both had |land they couldn't *defend*, and bigger problems closer to home.",
+   "lines": [
+    "Can't defend it?",
+    "*sell* it"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And for both buyers, the real value showed up decades later. In Louisiana, it was the farms and the river trade. In Alaska, gold, fish, and later oil.",
+   "item": "https://www.loc.gov/item/2015645101/",
+   "caption": "On the busy levee, St. Louis, 1903"
+  },
+  {
+   "type": "card",
+   "say": "Napoleon needed cash for a war in Europe. The tsar needed money after a war he'd lost. |Each one sold to the power he *feared* least.",
+   "lines": [
+    "Sell to the one",
+    "you fear *least*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And the buyer didn't need cash in the bank. In eighteen-oh-three, America paid with its credit. Its promise to pay later, at six percent.",
+   "item": "https://www.loc.gov/item/2013646141/",
+   "caption": "Mississippi steamboat, Muscatine, Iowa, 1900"
+  },
+  {
+   "type": "list",
+   "say": "So here's what it took. |A seller under pressure. |Negotiators willing to ignore their *instructions*. And |a government whose IOUs bankers would *buy*.",
+   "title": "What it took",
+   "points": [
+    "A seller under *pressure*",
+    "Ignore the *instructions*",
+    "IOUs bankers would *buy*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Look at the land today. Some of the richest farmland on Earth, and a state with gold and oil. Bought for the price of a few cents an acre.",
+   "item": "https://www.loc.gov/item/2017760678/",
+   "caption": "A sod homestead, South Dakota, 1936"
+  },
+  {
+   "type": "card",
+   "say": "Two of the best deals in history happened |because the seller *needed* to sell. And somebody on the other side was bold enough to say yes.",
+   "lines": [
+    "The best deals happen",
+    "when sellers *need* to"
+   ],
+   "pace": "slow"
+  }
+ ]
+}
