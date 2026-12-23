@@ -1,0 +1,727 @@
+{
+ "title": "America Gave Away 270 Million Acres. Here's Who Really Got It.",
+ "description": "The Homestead Act of 1862 offered 160 acres of public land for a $10 filing fee and five years of work. Over 123 years it handed out about 270 million acres, roughly 10% of the country. But in its first 40 years most federal land went to speculators, cattle owners, miners, loggers and railroads. This is the story of the sod houses, the loopholes, the Exodusters, the Dust Bowl, and the surprising second act.\n\nSources\nNational Archives, Homestead Act (1862): https://www.archives.gov/milestone-documents/homestead-act\nNational Archives, Prologue, The Homestead Act (Winter 2012): https://www.archives.gov/publications/prologue/2012/winter/homestead.pdf\nNational Park Service, Homesteading by the Numbers: https://www.nps.gov/home/learn/historyculture/bynumbers.htm\nNational Archives, Morrill Act (1862): https://www.archives.gov/milestone-documents/morrill-act",
+ "tags": [
+  "Homestead Act",
+  "American history",
+  "economic history",
+  "sod house",
+  "Nebraska",
+  "Dust Bowl",
+  "Exodusters",
+  "land policy",
+  "1862",
+  "Great Plains"
+ ],
+ "thumb": [
+  "Free land?",
+  "*not* really"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2005693378/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "This family in Nebraska, eighteen eighty-six, is living in a house made of dirt. Literally. Blocks of prairie sod, stacked like bricks. And they got the land |for *free*. Well, sort of.",
+   "item": "https://www.loc.gov/item/2005693378/",
+   "caption": "The Rawding family, Nebraska, 1886",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Well, almost free. Ten dollars to file, and five years of |*brutal* work. That's the deal people don't always hear about.",
+   "lines": [
+    "Free land",
+    "and five *brutal* years"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "stat",
+   "say": "Under the Homestead Act, the United States gave away |about two hundred seventy million *acres*.",
+   "kicker": "Homesteads, 1863 to 1986",
+   "value": 270,
+   "suffix": " million",
+   "label": "acres handed out to homesteaders",
+   "tone": "teal",
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "share",
+   "say": "That's |about *ten* percent of all the land in the country. Handed to ordinary people, a hundred sixty acres at a time.",
+   "title": "US land given out as homesteads",
+   "value": 10,
+   "label": "of all US land, about",
+   "tone": "teal",
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "card",
+   "say": "It sounds like the most generous deal in American history. And in a way it was. But |the land didn't mostly go where you'd *think*. And it didn't work the way its fans promised.",
+   "lines": [
+    "Generous?",
+    "not where you'd *think*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "So here's the story. |What the deal actually was. |Who really ended up with the land. And |why it worked better in the end than at the *start*.",
+   "title": "Free land, really?",
+   "points": [
+    "What was the deal?",
+    "Who got the *land*?",
+    "When did it *work*?"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, the deal. |One hundred sixty |*acres*.",
+   "number": 1,
+   "title": "The deal",
+   "line": "May 20, *1862*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "On May twentieth, eighteen sixty-two, in the middle of the Civil War, President Lincoln signed the Homestead Act. It took effect on New Year's Day, eighteen sixty-three. The idea was simple. Fill the West with small family farms.",
+   "item": "https://www.loc.gov/item/2003680168/",
+   "caption": "A Kansas land office, 1874",
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "The offer was simple. A quarter section of public land. |One hundred sixty *acres*. About a quarter of a square mile.",
+   "lines": [
+    "A quarter section",
+    "*160* acres"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "photo",
+   "say": "You had to be twenty-one, or the head of a family. A citizen, or someone who'd filed to become one. And you couldn't have fought against the United States.",
+   "item": "https://www.loc.gov/item/2005693379/",
+   "caption": "Coburg, Nebraska, 1884",
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "That last rule mattered a lot in eighteen sixty-two. It meant |Confederate soldiers were *shut out*, at least at first.",
+   "lines": [
+    "Confederates?",
+    "*shut out*"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "Union veterans, on the other hand, got a bonus. They could |*subtract* their time in the army from the five years they had to live on the land.",
+   "lines": [
+    "Union veterans",
+    "*subtract* army time"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "stat",
+   "say": "And the price? A filing fee of |ten *dollars*. That's it. Even in eighteen sixty-two, that wasn't a fortune.",
+   "kicker": "To file a claim",
+   "value": 10,
+   "prefix": "$",
+   "label": "filing fee, plus small charges",
+   "tone": "gold",
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "Then the catch. You had to live on the land and farm it |for *five* years. Then two witnesses had to swear you'd done it. Only then was it yours.",
+   "lines": [
+    "Live there, farm it",
+    "for *five* years"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "There were a few more rules. You could only hold |*one* quarter section under the act. And if you left the land for more than six months, it could go back to the government.",
+   "lines": [
+    "One claim each",
+    "*leave* it, lose it"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "photo",
+   "say": "People called that proving up. And in places like Nebraska, with almost no trees, you built your house from the ground itself. Sod, cut out of the prairie.",
+   "item": "https://www.loc.gov/item/2005693389/",
+   "caption": "A sod house, Loup County, Nebraska, 1886"
+  },
+  {
+   "type": "card",
+   "say": "A sod house was cheap, and it stayed cool in summer and warm in winter. But it was |basically a *dirt* house. Rain turned the roof to mud.",
+   "lines": [
+    "Cheap, warm, cool",
+    "and made of *dirt*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Here's the very first claim, or at least the one believed to be first. Daniel Freeman, near Beatrice, Nebraska, on January first, eighteen sixty-three.",
+   "item": "https://www.loc.gov/item/2012646764/",
+   "caption": "The first homestead in the United States, 1904",
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "card",
+   "say": "Today, the spot where Freeman settled is |a national *park*, the Homestead National Historical Park. You can still walk the land he farmed.",
+   "lines": [
+    "Freeman's claim",
+    "now a national *park*"
+   ],
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "card",
+   "say": "And Washington wasn't just giving away farms that year. In the same summer of eighteen sixty-two, Congress handed out land |*three* different ways.",
+   "lines": [
+    "1862",
+    "land, *three* ways"
+   ]
+  },
+  {
+   "type": "timeline",
+   "say": "|May twentieth, homesteads for families. |July first, land for the transcontinental railroad. |July second, land for new public *colleges*.",
+   "title": "Congress gives away land, 1862",
+   "events": [
+    {
+     "year": "May 20",
+     "text": "Homestead Act"
+    },
+    {
+     "year": "July 1",
+     "text": "Pacific Railway Act"
+    },
+    {
+     "year": "July 2",
+     "text": "Morrill Land-Grant Act"
+    }
+   ],
+   "source": "National Archives, Homestead Act (1862); National Archives, Morrill Act"
+  },
+  {
+   "type": "card",
+   "say": "The college law gave each state |thirty thousand acres for every member of *Congress* it had. Schools like Cornell and Nebraska grew out of it.",
+   "lines": [
+    "30,000 acres",
+    "per member of *Congress*"
+   ],
+   "source": "National Archives, Morrill Act (1862)"
+  },
+  {
+   "type": "chapter",
+   "say": "So who really got the land? |The |*catch*.",
+   "number": 2,
+   "title": "The catch",
+   "line": "1862 to *1904*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Here's a number that surprises people. Between eighteen sixty-two and nineteen-oh-four, the government's land office handed out |about five hundred million *acres*.",
+   "lines": [
+    "1862 to 1904",
+    "*500 million* acres"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "squares",
+   "say": "And of that, homesteaders got |about eighty million acres. The rest, |more than *four hundred* million, went to other buyers.",
+   "title": "Federal land handed out, 1862 to 1904",
+   "unit": "Area shows acres",
+   "items": [
+    {
+     "label": "Homesteaders",
+     "value": 80,
+     "tone": "teal",
+     "show": "about 80M"
+    },
+    {
+     "label": "Everyone else",
+     "value": 420,
+     "tone": "red",
+     "show": "about 420M"
+    }
+   ],
+   "source": "National Archives, Homestead Act (1862). Our calculation."
+  },
+  {
+   "type": "share",
+   "say": "So in that first stretch, |only about sixteen *percent* went to homesteaders. That's not what most people picture when they hear free land.",
+   "title": "Went to homesteaders, 1862 to 1904",
+   "value": 16,
+   "label": "of the land handed out, about",
+   "tone": "gold",
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "list",
+   "say": "So where did the rest go? The National Archives lists them. |Speculators. |Cattle owners. |Miners and *loggers*. And |the *railroads*.",
+   "title": "Who got most of the land",
+   "points": [
+    "Speculators",
+    "Cattle owners",
+    "Miners and *loggers*",
+    "The *railroads*"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "And speculators were really good at gaming the homestead rules themselves. The law was written so loosely, the archives say, |that it seemed to *invite* fraud.",
+   "lines": [
+    "Written so loosely",
+    "it *invited* fraud"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "The big loophole had a name. Commutation. After just |*six months* on the land, you could skip the five years and buy it outright.",
+   "lines": [
+    "Skip the five years",
+    "after *six months*"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "photo",
+   "say": "Land offices were packed with people filing claims. And not everyone in line planned to farm. Some of them didn't plan to stay a single winter.",
+   "item": "https://www.loc.gov/item/2014682280/",
+   "caption": "Land office, Oklahoma, around 1900"
+  },
+  {
+   "type": "stat",
+   "say": "The price was |one dollar and twenty-five *cents* an acre. For a hundred sixty acres, that's two hundred dollars.",
+   "kicker": "The shortcut",
+   "value": 1.25,
+   "prefix": "$",
+   "decimals": 2,
+   "label": "an acre, after six months",
+   "tone": "red",
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "So a company could pay someone to file a claim, live there six months, buy it cheap, and |hand it *over*. Do that enough times and you've got a ranch. That wasn't legal, but it was hard to catch.",
+   "lines": [
+    "File, wait, buy",
+    "and hand it *over*"
+   ],
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "stat",
+   "say": "One historian's estimate? Speculators picked up |about a hundred million *acres* before nineteen hundred. Far more than homesteaders actually got in those years.",
+   "kicker": "Speculators, to 1900",
+   "value": 100,
+   "suffix": " million",
+   "label": "acres acquired, about",
+   "tone": "red",
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "card",
+   "say": "And for honest families, a hundred sixty acres |just *wasn't* enough land, once you got out to the dry country.",
+   "lines": [
+    "160 acres?",
+    "*not* enough out west"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "In Iowa or eastern Nebraska, with good rain, a hundred sixty acres could feed a family. Further west, where it barely rained, it often couldn't.",
+   "item": "https://www.loc.gov/item/2005693384/",
+   "caption": "Dry Valley, near Comstock, Nebraska, 1887"
+  },
+  {
+   "type": "card",
+   "say": "In dry country, a family needed far more land to raise enough crops or cattle to live on. |*Ranchers* knew it. Speculators knew it. The law didn't.",
+   "lines": [
+    "Dry country",
+    "needs *more* land"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Sod houses lasted a long time out there. Even in nineteen thirty-six, a government photographer still found them standing on the plains of western Nebraska.",
+   "item": "https://www.loc.gov/item/2017761049/",
+   "caption": "Sod houses, Alliance, Nebraska, 1936"
+  },
+  {
+   "type": "chapter",
+   "say": "So who actually showed up? |The |*homesteaders*.",
+   "number": 3,
+   "title": "Who came",
+   "line": "Sod, wind and *wheat*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Still, a lot of people didn't let any of that stop them. About two million people filed |some four million *claims*.",
+   "kicker": "Homestead claims",
+   "value": 4,
+   "suffix": " million",
+   "label": "claims, by about 2 million people",
+   "tone": "teal",
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "share",
+   "say": "And it wasn't hopeless. |More than half of homesteaders *proved up*, and got their land.",
+   "title": "Homesteaders who proved up",
+   "value": 50,
+   "label": "more than half got the title",
+   "tone": "teal",
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "card",
+   "say": "Which means |close to half *didn't*. They left, gave up, sold out, or just walked away. A drought, a blizzard, or one bad harvest could do it.",
+   "lines": [
+    "About half",
+    "*didn't* make it"
+   ],
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "photo",
+   "say": "Most homesteaders didn't come from far away. They moved one state over. Iowans went to Nebraska. Minnesotans went to South Dakota.",
+   "item": "https://www.loc.gov/item/2005693386/",
+   "caption": "William Moore and family, Custer County, 1886",
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "And immigrants came too. Germans, Scandinavians, Czechs and others. All you needed was to have |filed papers to become a *citizen*.",
+   "lines": [
+    "Germans, Czechs,",
+    "*Scandinavians*"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "photo",
+   "say": "Families brought whatever they could. A plow, a few animals, seed for the first crop. Then they hoped it rained.",
+   "item": "https://www.loc.gov/item/2005693381/",
+   "caption": "Hartley Ranch, Middle Loup River, 1886"
+  },
+  {
+   "type": "card",
+   "say": "Women could file too, if they were single, widowed, or the head of a family. Before nineteen hundred, |they made up *under* ten percent of homesteaders.",
+   "lines": [
+    "Women homesteaders",
+    "*under* 10%, at first"
+   ],
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "card",
+   "say": "Later the numbers grew. In parts of southeastern Oregon, |as many as *one in six* dry-farm homesteaders were young, single women.",
+   "lines": [
+    "Southeastern Oregon",
+    "*1 in 6*"
+   ],
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "photo",
+   "say": "And in eighteen seventy-nine, thousands of Black families, many of them formerly enslaved, left the South for Kansas. They were called Exodusters.",
+   "item": "https://www.loc.gov/item/2019630693/",
+   "caption": "The Little Ida, 1879",
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "stat",
+   "say": "About six thousand arrived in that first wave. Over ten years, |Kansas gained nearly twenty-seven *thousand* Black residents.",
+   "kicker": "Kansas, 1879 to 1889",
+   "value": 27000,
+   "label": "Black residents gained, nearly",
+   "tone": "gold",
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "photo",
+   "say": "Some built entire towns. Like Nicodemus, Kansas, founded by Black settlers. It's still there today, and it's now a national historic site.",
+   "item": "https://www.loc.gov/item/ks0077/",
+   "caption": "Nicodemus, Kansas"
+  },
+  {
+   "type": "card",
+   "say": "And life on a claim was hard. Sod houses leaked when it rained. Bugs and snakes could get in through the walls. And with no trees around, |fuel was often dried *dung*.",
+   "lines": [
+    "Leaky roofs, bugs,",
+    "and *no* firewood"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Breaking the prairie was its own ordeal. The grass roots ran deep and tangled, and the first plowing could take a whole season.",
+   "item": "https://www.loc.gov/item/2016816501/",
+   "caption": "Farmer plowing with cattle, around 1900"
+  },
+  {
+   "type": "card",
+   "say": "That's the part the posters left out. The land was free. |The *life* wasn't. And nobody could promise you rain.",
+   "lines": [
+    "The land was free",
+    "the *life* wasn't"
+   ],
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "But here's where it turns. |The |*second* act.",
+   "number": 4,
+   "title": "The second act",
+   "line": "1900 to *1930s*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Now for the part almost nobody expects. Small farmers actually got |*more* land under the Homestead Act in the twentieth century than in the nineteenth.",
+   "lines": [
+    "More land after 1900",
+    "than *before*"
+   ],
+   "source": "National Archives, Homestead Act (1862)"
+  },
+  {
+   "type": "card",
+   "say": "Why? Because Congress finally admitted |a hundred sixty acres was too *small* for the dry West. It'd taken them almost fifty years.",
+   "lines": [
+    "160 acres?",
+    "too *small*"
+   ]
+  },
+  {
+   "type": "blocks",
+   "say": "In nineteen-oh-nine, the Enlarged Homestead Act doubled the claim. From |a hundred sixty acres to |three hundred *twenty*, on dry land in parts of eight western states.",
+   "title": "Homestead size, acres",
+   "unit": "one box = 40 acres",
+   "icon": "box",
+   "items": [
+    {
+     "label": "1862",
+     "value": 4,
+     "show": "160 acres",
+     "tone": "gold"
+    },
+    {
+     "label": "1909, dry land",
+     "value": 8,
+     "show": "320 acres",
+     "tone": "teal"
+    }
+   ],
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "stat",
+   "say": "And claims took off. The busiest year in the whole history of the act was nineteen thirteen, with |about eleven million *acres* claimed.",
+   "kicker": "The peak year, 1913",
+   "value": 11,
+   "suffix": " million",
+   "label": "acres claimed in one year",
+   "tone": "teal",
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "card",
+   "say": "A new wave of families headed out onto the high, dry plains. Many of them |had never farmed *dry* land before.",
+   "lines": [
+    "A new wave",
+    "onto *dry* land"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Then came World War One. Wheat prices shot up, and families plowed up the dry grasslands to grow more of it. Nobody worried much about what'd happen when the rain stopped.",
+   "item": "https://www.loc.gov/item/2016817349/",
+   "caption": "Ploughing, around 1900"
+  },
+  {
+   "type": "card",
+   "say": "After the war came drought. Prices fell, the rain stopped, and |the plowed soil started to *blow* away.",
+   "lines": [
+    "Drought",
+    "and the soil *blew* away"
+   ],
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "photo",
+   "say": "By the nineteen thirties, it had become the Dust Bowl. This is Baca County, Colorado, on April fourteenth, nineteen thirty-five.",
+   "item": "https://www.loc.gov/item/2017759522/",
+   "caption": "Dust storm, Baca County, Colorado, 1935"
+  },
+  {
+   "type": "photo",
+   "say": "And this is Elkhart, Kansas, the same spring. A wall of dirt rolling straight into town. People couldn't see across the street.",
+   "item": "https://www.loc.gov/item/2017768828/",
+   "caption": "Dust storm, Elkhart, Kansas, 1935"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty-four, the Taylor Grazing Act took a lot of the remaining land |*off* the table. Homesteading |slowed to a *trickle*.",
+   "lines": [
+    "The Taylor Grazing Act",
+    "slows it to a *trickle*"
+   ],
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "stat",
+   "say": "In the whole decade of the nineteen thirties, |only about forty *thousand* homestead patents were issued.",
+   "kicker": "The 1930s",
+   "value": 40000,
+   "label": "homestead patents, the whole decade",
+   "tone": "red",
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "photo",
+   "say": "In places, the soil simply gave out. Photographers in the nineteen thirties found farms where nothing would grow anymore.",
+   "item": "https://www.loc.gov/item/2017760666/",
+   "caption": "Dry sandy soil, Oneida County, Idaho, 1936"
+  },
+  {
+   "type": "card",
+   "say": "And a lot of the old claims were just left behind. In parts of Nebraska, homesteaders |walked away once the *timber* was cut.",
+   "lines": [
+    "Old claims",
+    "*left* behind"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So how did it end? |The |*last* claim.",
+   "number": 5,
+   "title": "The last claim",
+   "line": "1976 and *1986*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Homestead Act ran for |*a hundred twenty-three* years. From Lincoln, all the way to Reagan. It outlived almost everyone who'd voted for it.",
+   "lines": [
+    "123 years",
+    "Lincoln to *Reagan*"
+   ],
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "stat",
+   "say": "That's |twenty-four presidential *administrations*. Few laws in American history have lasted anywhere near that long.",
+   "kicker": "One law, many presidents",
+   "value": 24,
+   "label": "administrations, Lincoln to Reagan",
+   "tone": "gold",
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "card",
+   "say": "It ended in most of the country in nineteen seventy-six. But in Alaska, |people could still homestead until *nineteen eighty-six*.",
+   "lines": [
+    "Ended 1976",
+    "Alaska: *1986*"
+   ],
+   "source": "National Archives, Prologue, Homestead Act, Winter 2012"
+  },
+  {
+   "type": "map",
+   "say": "Homesteads were spread across thirty states. But no state was shaped by them more than Nebraska. |About forty-five percent of its land was *homesteaded*.",
+   "title": "Nebraska, the homestead state",
+   "highlight": {
+    "Nebraska": "teal"
+   },
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "photo",
+   "say": "Many of those old sod houses are long gone. A few survive. This one, in Custer County, Nebraska, was still standing in nineteen eighty.",
+   "item": "https://www.loc.gov/item/2011631271/",
+   "caption": "The Dowse sod house, Comstock, Nebraska, 1980"
+  },
+  {
+   "type": "stat",
+   "say": "And the people? The Park Service estimates there are |about ninety-three million descendants of homesteaders alive *today*.",
+   "kicker": "Descendants today",
+   "value": 93,
+   "suffix": " million",
+   "label": "alive today, estimated",
+   "tone": "teal",
+   "source": "National Park Service, Homesteading by the Numbers"
+  },
+  {
+   "type": "card",
+   "say": "That's roughly |*one in four* Americans alive today. Maybe including you, if your family's been here long enough.",
+   "lines": [
+    "About *1 in 4*",
+    "Americans"
+   ],
+   "source": "National Park Service, Homesteading by the Numbers. Our calculation."
+  },
+  {
+   "type": "bars",
+   "say": "So put it all together. Over the whole history, about |two hundred seventy million acres went to homesteaders. In the first forty years, others got |about *four hundred twenty* million.",
+   "title": "Who got federal land, millions of acres",
+   "items": [
+    {
+     "label": "Homesteaders, 1863 to 1986",
+     "value": 270,
+     "tone": "teal"
+    },
+    {
+     "label": "Others, 1862 to 1904 alone",
+     "value": 420,
+     "tone": "red"
+    }
+   ],
+   "source": "National Park Service, Homesteading by the Numbers; National Archives. Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "So the speculators and the railroads won the first round. But over a century, |the *families* won the long game.",
+   "lines": [
+    "First round: speculators",
+    "long game: *families*"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Free isn't the same as easy. |Loose rules get *gamed*. And |a deal can work better once you *fix* it.",
+   "title": "Three lessons",
+   "points": [
+    "Free isn't *easy*",
+    "Loose rules get *gamed*",
+    "Fix it, and it *works*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The Homestead Act gave millions of families a real shot at owning land. It also handed speculators a gift. Both of those things are true, and that's what makes it such an American story.",
+   "item": "https://www.loc.gov/item/2005693388/",
+   "caption": "William Couhig, Custer County, 1886"
+  },
+  {
+   "type": "card",
+   "say": "The land was free. |*Keeping* it was the hard part. And for a lot of families, that's the story that got passed down.",
+   "lines": [
+    "The land was free",
+    "*keeping* it wasn't"
+   ],
+   "pace": "slow"
+  }
+ ]
+}
