@@ -1,0 +1,832 @@
+{
+ "title": "120,000 People Paid for the Statue of Liberty's Base. Most Gave $1.",
+ "description": "France built the Statue of Liberty. Americans were supposed to pay for the pedestal, and by 1884 the money had run out. Then Joseph Pulitzer's newspaper raised over $100,000 in six months from about 120,000 people, most giving about a dollar or less. Here's how it worked.",
+ "tags": [
+  "Statue of Liberty",
+  "Joseph Pulitzer",
+  "crowdfunding",
+  "Bartholdi",
+  "Gustave Eiffel",
+  "New York",
+  "economic history",
+  "American history"
+ ],
+ "thumb": [
+  "120,000 people",
+  "most gave",
+  "a dollar"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2020634761/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In eighteen eighty-four, the Statue of Liberty was finished. It wasn't in New York, though. It was in France. And in New York, the money for the base it was supposed to stand on |had run *out*.",
+   "item": "https://www.loc.gov/item/2020634761/",
+   "caption": "Liberty being assembled in Paris",
+   "mood": "light",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "The statue was ready. |The pedestal *wasn't*. Work on it simply stopped, and the half-built base just sat there on the island.",
+   "lines": [
+    "The statue: ready",
+    "the base: *stopped*"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "stat",
+   "say": "So a newspaper tried something different. It asked ordinary people to chip in, whatever they could spare. And |more than a hundred twenty thousand *people* did.",
+   "kicker": "Donors to the pedestal",
+   "value": 120000,
+   "label": "people, in about six months",
+   "tone": "gold",
+   "source": "National Park Service, Pulitzer In Depth"
+  },
+  {
+   "type": "card",
+   "say": "Most of them |gave about a dollar or *less*. That's not a typo.",
+   "lines": [
+    "Most gave",
+    "*$1* or less"
+   ],
+   "source": "National Park Service, Joseph Pulitzer"
+  },
+  {
+   "type": "list",
+   "say": "So here's how America got its most famous statue. |The gift. |The money problem. |The newspaper. And |the *payoff*.",
+   "title": "The Statue of Liberty, start to finish",
+   "points": [
+    "The *gift*",
+    "The money *problem*",
+    "The *newspaper*",
+    "The *payoff*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It started as |a |*gift*.",
+   "number": 1,
+   "title": "The gift",
+   "line": "1865 to *1880*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen sixty-five, a French writer named Edouard de Laboulaye had an idea. It wasn't a small one. |France should give America a *statue*, for its hundredth birthday.",
+   "lines": [
+    "A gift",
+    "for America's *100th*"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "In eighteen seventy, a French sculptor named Auguste Bartholdi took the job. He didn't think small. The next year, he sailed to America to promote it and look for a site.",
+   "item": "https://www.loc.gov/item/2022633076/",
+   "caption": "Frederic Auguste Bartholdi",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "He picked a small island in New York Harbor, right where ships came in from Europe. |Bedloe's *Island*. Today we call it Liberty Island.",
+   "lines": [
+    "Bedloe's Island",
+    "now *Liberty* Island"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "The plan was simple. France would pay for the statue itself. In America, a committee would raise the money for the pedestal. Both sides thought that part would be easy. It wasn't.",
+   "item": "https://www.loc.gov/item/2017648580/",
+   "caption": "Liberty Enlightening the World, 1883",
+   "source": "National Park Service, Joseph Pulitzer"
+  },
+  {
+   "type": "card",
+   "say": "In France, the money came from |public fees, entertainments and a *lottery*. It wasn't fast, but it worked.",
+   "lines": [
+    "Fees, shows",
+    "and a *lottery*"
+   ],
+   "source": "Statue of Liberty-Ellis Island Foundation, Overview and History"
+  },
+  {
+   "type": "stat",
+   "say": "Between eighteen seventy-five and eighteen eighty, the French committee raised |about four hundred thousand *francs*.",
+   "kicker": "Raised in France",
+   "value": 400000,
+   "suffix": " francs",
+   "label": "from 1875 to 1880",
+   "tone": "teal",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "Bartholdi started building in eighteen seventy-six. The first piece he finished was the hand holding the torch. It went on show that year at the Centennial Exposition in Philadelphia.",
+   "item": "https://www.loc.gov/item/97502738/",
+   "caption": "The colossal hand and torch, 1876",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "It was a preview. And |a *fundraiser*. People could see a giant piece of the statue years before the rest existed. You couldn't miss it.",
+   "lines": [
+    "A preview",
+    "and a *pitch*"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "Two years later, in eighteen seventy-eight, the head went on display at the world's fair in Paris. It sat on the fairgrounds, taller than the people walking past it, years before the body was done.",
+   "item": "https://www.loc.gov/item/97502744/",
+   "caption": "The head on display in Paris, 1878",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "Each piece on display had a job. It wasn't just art. |It *kept* people interested while the money came in, slowly.",
+   "lines": [
+    "Keep them",
+    "*interested*"
+   ]
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen seventy-six, the hand and torch in Philadelphia. |Eighteen seventy-seven, Congress accepts the gift. |Eighteen seventy-eight, the head in *Paris*.",
+   "title": "Showing off Liberty, piece by piece",
+   "events": [
+    {
+     "year": "1876",
+     "text": "Hand and torch, Philadelphia"
+    },
+    {
+     "year": "1877",
+     "text": "Congress accepts the gift"
+    },
+    {
+     "year": "1878",
+     "text": "The head, Paris"
+    }
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "In February eighteen seventy-seven, Congress formally |*accepted* the statue. And President Grant signed a bill naming Bedloe's Island as the site.",
+   "lines": [
+    "Congress",
+    "says *yes*"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the hard part. |The |*money*.",
+   "number": 2,
+   "title": "The money problem",
+   "line": "1877 to *1884*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Inside, the statue needed a skeleton. Copper that thin can't hold itself up. In eighteen seventy-nine, the first engineer died, and Bartholdi hired Gustave Eiffel. Yes, that Eiffel, years before his tower in Paris.",
+   "item": "https://www.loc.gov/item/2014712901/",
+   "caption": "Gustave Eiffel, 1921",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "Eiffel designed an iron framework about ninety-eight feet tall. It let the copper skin move on its own while the frame kept it standing. The skin hangs on the frame, a bit like a coat on a hanger.",
+   "item": "https://www.loc.gov/item/2010649598/",
+   "caption": "Liberty's framework, drawings, 1881",
+   "source": "Statue of Liberty-Ellis Island Foundation, Overview and History"
+  },
+  {
+   "type": "card",
+   "say": "That framework mattered. And in a fifty mile an hour wind, |the statue *sways* about three inches. The frame doesn't mind.",
+   "lines": [
+    "In a strong wind",
+    "it *sways* 3 inches"
+   ],
+   "source": "National Park Service, Statue of Liberty history continued"
+  },
+  {
+   "type": "photo",
+   "say": "Each part was built up first in plaster over a wooden skeleton, then copied in copper. Here's the left arm and hand taking shape in the workshop. It's bigger than the men working on it.",
+   "item": "https://www.loc.gov/item/2020634757/",
+   "caption": "Building the left arm and hand, Paris",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "The copper wasn't cast. It was hammered into shape by hand, piece by piece, in a Paris workshop. The plates were done in eighteen eighty-one.",
+   "item": "https://www.loc.gov/item/97502750/",
+   "caption": "Workmen hammering Liberty's copper",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "And the copper is thin. |Three thirty-seconds of an *inch*. About as thick as two pennies stacked together.",
+   "lines": [
+    "Copper skin",
+    "*two pennies* thick"
+   ],
+   "source": "National Park Service, Statue Statistics"
+  },
+  {
+   "type": "photo",
+   "say": "Back in America, a well-known architect named Richard Morris Hunt got the job of designing the pedestal. Not everyone loved the early ideas. This cartoon called it Liberty Frightening the World.",
+   "item": "https://www.loc.gov/item/2024636017/",
+   "caption": "Liberty frightening the world, a cartoon",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "In eighteen eighty-three, work started on the foundation, fifteen feet deep. The final plan had concrete walls |up to twenty feet thick.",
+   "item": "https://www.loc.gov/item/2019630624/",
+   "caption": "A pedestal design, 1882",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "stat",
+   "say": "From eighteen seventy-seven to eighteen eighty-four, the American committee raised |a hundred twenty-five thousand *dollars* for the pedestal.",
+   "kicker": "Raised in America",
+   "value": 125000,
+   "prefix": "$",
+   "label": "for the pedestal, 1877 to 1884",
+   "tone": "gold",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "They tried everything. |Plays, art shows, auctions, even *prizefights*. None of it was enough on its own.",
+   "lines": [
+    "Plays, auctions",
+    "even *prizefights*"
+   ],
+   "source": "Statue of Liberty-Ellis Island Foundation, Overview and History"
+  },
+  {
+   "type": "photo",
+   "say": "In November eighteen eighty-three, a poet named Emma Lazarus wrote a poem for one of those auctions. It was called The New Colossus.",
+   "item": "https://www.loc.gov/item/99402695/",
+   "caption": "Emma Lazarus",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "But the money still |wasn't *enough*. Fundraising went slowly, year after year.",
+   "lines": [
+    "Still",
+    "not *enough*"
+   ],
+   "source": "Statue of Liberty-Ellis Island Foundation, Overview and History"
+  },
+  {
+   "type": "photo",
+   "say": "On July fourth, eighteen eighty-four, France formally presented the finished statue in Paris, to the American minister, Levi Morton. For a while, it stood over the rooftops of Paris.",
+   "item": "https://www.loc.gov/item/2001696501/",
+   "caption": "Presenting the statue in Paris, 1884",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "And that same year, back in New York, |the money ran *out*. Work on the pedestal stopped.",
+   "lines": [
+    "1884",
+    "the money runs *out*"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "It must have been embarrassing. France had raised its share and finished a statue over a hundred fifty feet tall. America |couldn't finish the *base*.",
+   "lines": [
+    "France: finished",
+    "America: *stuck*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And then a newspaper stepped in. |The |*World*.",
+   "number": 3,
+   "title": "The newspaper",
+   "line": "March to *August 1885*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Joseph Pulitzer owned a New York newspaper called The World. He'd come to America at nineteen, and he knew how to sell a story. This one was perfect.",
+   "item": "https://www.loc.gov/item/2004672793/",
+   "caption": "Joseph Pulitzer, 1847 to 1911",
+   "source": "National Park Service, Pulitzer In Depth"
+  },
+  {
+   "type": "card",
+   "say": "He didn't run a polite appeal. He ran |a *campaign*, day after day, in his own paper, for about six months.",
+   "lines": [
+    "Not an appeal",
+    "a *campaign*"
+   ],
+   "source": "National Park Service, Joseph Pulitzer"
+  },
+  {
+   "type": "card",
+   "say": "In March eighteen eighty-five, The World made an argument. The statue had cost France |about two hundred fifty thousand *dollars*, paid by French people of all classes.",
+   "lines": [
+    "France paid",
+    "*$250,000*"
+   ],
+   "source": "National Park Service, Joseph Pulitzer"
+  },
+  {
+   "type": "quote",
+   "say": "not a gift from the millionaires of France",
+   "text": "not a gift from the millionaires of France",
+   "by": "Joseph Pulitzer, on the statue",
+   "reader": "man",
+   "pace": "slow",
+   "source": "National Park Service, Pulitzer In Depth"
+  },
+  {
+   "type": "card",
+   "say": "His point? |Ordinary people in France paid for it. So ordinary people in America |should finish *it*. Not the rich. Not the government. Everybody.",
+   "lines": [
+    "Ordinary people",
+    "should *finish* it"
+   ],
+   "source": "National Park Service, Pulitzer In Depth"
+  },
+  {
+   "type": "card",
+   "say": "And he made them an offer they couldn't easily ignore. Give anything, a dollar, a dime, |and your *name* goes in the paper.",
+   "lines": [
+    "Give anything",
+    "get your *name* printed"
+   ],
+   "source": "Statue of Liberty-Ellis Island Foundation, Overview and History"
+  },
+  {
+   "type": "photo",
+   "say": "He wasn't kidding. The World printed nearly every donor's name on the front page, no matter how small the gift. A small gift got printed just like a big one.",
+   "item": "https://www.loc.gov/item/2007682378/",
+   "caption": "Joseph Pulitzer at forty",
+   "source": "National Park Service, Pulitzer In Depth"
+  },
+  {
+   "type": "card",
+   "say": "And it worked on both ends. It wasn't only charity. The donations rolled in, and |the newspaper's *sales* went up too.",
+   "lines": [
+    "Donations up",
+    "*sales* up"
+   ],
+   "source": "National Park Service, Joseph Pulitzer"
+  },
+  {
+   "type": "stat",
+   "say": "By August eleventh, eighteen eighty-five, about five months in, The World had collected |more than a hundred thousand *dollars*.",
+   "kicker": "Raised by August 11",
+   "value": 100000,
+   "prefix": "$",
+   "label": "by The World, 1885",
+   "tone": "red",
+   "source": "National Park Service, Joseph Pulitzer"
+  },
+  {
+   "type": "card",
+   "say": "And most of those gifts? |About a dollar or *less*.",
+   "lines": [
+    "Most gifts",
+    "about *$1* or less"
+   ],
+   "source": "National Park Service, Joseph Pulitzer"
+  },
+  {
+   "type": "bars",
+   "say": "Now compare the two efforts side by side. |Seven years of committees raised a hundred twenty-five thousand. |Six months of a newspaper raised *over* a hundred thousand.",
+   "title": "Pedestal money, dollars",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Committee, 1877 to 1884",
+     "value": 125000,
+     "tone": "teal"
+    },
+    {
+     "label": "The World, 1885, six months",
+     "value": 100000,
+     "tone": "red"
+    }
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't one rich donor. It wasn't a government grant either. Nobody had to give. It was |more than a hundred twenty thousand *small* ones.",
+   "lines": [
+    "Not one big check",
+    "*120,000* small ones"
+   ],
+   "source": "National Park Service, Pulitzer In Depth"
+  },
+  {
+   "type": "card",
+   "say": "That was more than enough to finish the pedestal. Think about what that means. The average gift was tiny. |The *crowd* was the money.",
+   "lines": [
+    "Tiny gifts",
+    "a *huge* crowd"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So how did the story end? |The |*payoff*.",
+   "number": 4,
+   "title": "The payoff",
+   "line": "1885 to *1886*",
+   "mood": "light"
+  },
+  {
+   "type": "front",
+   "say": "Meanwhile, back in France, the finished statue was taken apart and packed into crates, now that the pedestal money was coming in. A French navy ship, the Isere, |carried it across the *Atlantic*.",
+   "title": "Liberty crosses the Atlantic, 1885",
+   "bbox": [
+    -80.0,
+    30.0,
+    10.0,
+    55.0
+   ],
+   "countries": {
+    "France": "gold",
+    "United States of America": "teal"
+   },
+   "points": [
+    {
+     "lon": 2.35,
+     "lat": 48.86,
+     "label": "Paris"
+    },
+    {
+     "lon": -74.04,
+     "lat": 40.69,
+     "label": "New York"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      1.0,
+      49.0
+     ],
+     "to": [
+      -73.5,
+      40.8
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "bars",
+   "say": "The statue went over in |three hundred fifty *pieces*, packed into |two hundred fourteen crates.",
+   "title": "Shipping Liberty, 1885",
+   "items": [
+    {
+     "label": "Pieces",
+     "value": 350,
+     "tone": "gold"
+    },
+    {
+     "label": "Crates",
+     "value": 214,
+     "tone": "teal"
+    }
+   ],
+   "source": "Statue of Liberty-Ellis Island Foundation, Overview and History"
+  },
+  {
+   "type": "card",
+   "say": "The ship reached New York Harbor |on June *seventeenth*, eighteen eighty-five. There wasn't a place to put her yet.",
+   "lines": [
+    "New York Harbor",
+    "June *17*, 1885"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "But the pedestal still wasn't done. So the crates sat on the island, |in *storage*, for about a year. She waited.",
+   "lines": [
+    "A year",
+    "in *crates*"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "The pedestal was finished in April eighteen eighty-six. Then a New York contractor put the statue back together, piece by piece.",
+   "item": "https://www.loc.gov/item/2019630616/",
+   "caption": "Liberty's pedestal, 1886",
+   "source": "Statue of Liberty-Ellis Island Foundation, Overview and History"
+  },
+  {
+   "type": "card",
+   "say": "The torch was wired for electric light. And on October fifteenth, workers |installed the last *fingers* of the hand holding it.",
+   "lines": [
+    "The last fingers",
+    "*October 15*"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "On October twenty-third, eighteen eighty-six, the statue was complete. A canvas mask still covered her face.",
+   "item": "https://www.loc.gov/item/2024636155/",
+   "caption": "Liberty on Bedloe's Island, 1886",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "Five days later, on October twenty-eighth, President Grover Cleveland accepted it on behalf of the United States. Crowds packed the city that day, and the harbor filled with boats.",
+   "item": "https://www.loc.gov/item/99614119/",
+   "caption": "The unveiling, October 28, 1886",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "bars",
+   "say": "More than |*one* million people turned out for the parade in the city. And |about three hundred boats joined a parade on the water.",
+   "title": "Dedication day, October 28, 1886",
+   "items": [
+    {
+     "label": "People at the city parade, over",
+     "value": 1000000,
+     "tone": "gold"
+    },
+    {
+     "label": "Boats in the water parade, about",
+     "value": 300,
+     "tone": "teal"
+    }
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "Yes, a million people and three hundred *boats*. |The boats barely show up on the *chart*. That's how big the crowd was. It was a huge day for the city.",
+   "lines": [
+    "A million people",
+    "*300* boats"
+   ],
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "photo",
+   "say": "And for the first years, the statue had a second job. The torch was electric, and the statue was put under the Lighthouse Board until nineteen oh one. Then the War Department took over.",
+   "item": "https://www.loc.gov/item/2022633067/",
+   "caption": "The statue on Bedloe's Island, 1887",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "chapter",
+   "say": "So what did America actually get? |The |*numbers*.",
+   "number": 5,
+   "title": "The numbers",
+   "line": "Then and *now*",
+   "mood": "slow"
+  },
+  {
+   "type": "bars",
+   "say": "The statue alone stands |a hundred fifty-one feet tall. The pedestal adds |a hundred fifty-four *more*.",
+   "title": "How tall is Liberty, feet",
+   "items": [
+    {
+     "label": "The statue",
+     "value": 151,
+     "tone": "teal"
+    },
+    {
+     "label": "The pedestal, under it",
+     "value": 154,
+     "tone": "gold"
+    }
+   ],
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "card",
+   "say": "So the pedestal, the part Americans almost couldn't pay for, |is actually *taller* than the statue on top of it.",
+   "lines": [
+    "The base",
+    "is *taller*"
+   ],
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "stat",
+   "say": "From the ground to the tip of the torch, it's |three hundred five *feet*.",
+   "kicker": "Ground to torch",
+   "value": 305,
+   "suffix": " feet",
+   "label": "statue and pedestal together",
+   "tone": "red",
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "card",
+   "say": "Look closely at her feet. |Broken shackles and *chains* lie there. They stand for the end of slavery.",
+   "lines": [
+    "At her feet",
+    "broken *chains*"
+   ],
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "card",
+   "say": "In her left hand is a tablet. It's dated |July fourth, seventeen seventy-*six*, written in Roman numerals.",
+   "lines": [
+    "July IV",
+    "*MDCCLXXVI*"
+   ],
+   "source": "National Park Service, Statue Statistics"
+  },
+  {
+   "type": "photo",
+   "say": "Up top, her crown has twenty-five windows and seven rays. And the torch you see today isn't the original. It was replaced in nineteen eighty-six, and it's covered in gold leaf.",
+   "item": "https://www.loc.gov/item/2022633068/",
+   "caption": "The statue and pedestal, 1887",
+   "source": "National Park Service, Statue Statistics"
+  },
+  {
+   "type": "photo",
+   "say": "Inside, there are three hundred seventy-seven steps from the ground to the crown. And an elevator in the pedestal, even back then.",
+   "item": "https://www.loc.gov/item/2022633066/",
+   "caption": "Inside the pedestal, with the elevator, 1887",
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "bars",
+   "say": "The statue weighs |about five hundred sixty thousand *pounds*. The pedestal? |About fifty-two million.",
+   "title": "How heavy, pounds",
+   "items": [
+    {
+     "label": "The statue",
+     "value": 560000,
+     "tone": "teal"
+    },
+    {
+     "label": "The pedestal",
+     "value": 52000000,
+     "tone": "gold"
+    }
+   ],
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "card",
+   "say": "The copper alone is |about a hundred seventy-nine thousand *pounds*. And it was copper colored at first. It turned green on its own, over time.",
+   "lines": [
+    "Copper colored",
+    "then *green*"
+   ],
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "bars",
+   "say": "So what did it all cost? The National Park Service says the statue and pedestal together may have cost |three hundred to six hundred thousand dollars at the time. In today's money, |roughly seventeen to twenty-two *million*.",
+   "title": "Estimated cost, statue and pedestal",
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Then, high estimate",
+     "value": 0.6,
+     "tone": "teal"
+    },
+    {
+     "label": "Today's money, high estimate",
+     "value": 22,
+     "tone": "gold"
+    }
+   ],
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen twenty-four, President Coolidge made it a national monument. It wasn't a lighthouse anymore. It was a symbol.",
+   "item": "https://www.loc.gov/item/2016811705/",
+   "caption": "Liberty and Bedloe's Island, 1905",
+   "source": "National Park Service, Liberty Island Chronology"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty-three, |the National Park *Service* took it over. And in nineteen fifty-six, Bedloe's Island was renamed Liberty Island.",
+   "lines": [
+    "1933: Park Service",
+    "1956: *Liberty* Island"
+   ],
+   "source": "National Park Service, Statue of Liberty history continued"
+  },
+  {
+   "type": "quote",
+   "say": "We will not forget that Liberty has here made her home",
+   "text": "We will not forget that Liberty has here made her home",
+   "by": "Franklin D. Roosevelt, at the 50th anniversary, 1936",
+   "reader": "man",
+   "pace": "slow",
+   "source": "National Park Service, Statue of Liberty history continued"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixty-five, Ellis Island |*joined* the same national monument. The statue and the immigrant station, side by side.",
+   "lines": [
+    "1965",
+    "Ellis Island *joins*"
+   ],
+   "source": "National Park Service, Statue of Liberty history continued"
+  },
+  {
+   "type": "photo",
+   "say": "By the nineteen eighties, a century of salt air and weather had taken its toll. So in nineteen eighty-two, President Reagan asked car executive Lee Iacocca to lead a private effort to restore it.",
+   "item": "https://www.loc.gov/item/2016819030/",
+   "caption": "Bartholdi's Statue of Liberty, 1892",
+   "source": "National Park Service, Statue of Liberty history continued"
+  },
+  {
+   "type": "stat",
+   "say": "The restoration cost |eighty-six million *dollars*. It was paid for through a partnership between the Park Service and a private foundation.",
+   "kicker": "Restoring Liberty, 1980s",
+   "value": 86,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "paid through a public and private deal",
+   "tone": "teal",
+   "source": "National Park Service, Statue of Liberty history continued"
+  },
+  {
+   "type": "card",
+   "say": "So a hundred years after Pulitzer, |America passed the *hat* again. It reopened on July fifth, nineteen eighty-six, for her hundredth birthday.",
+   "lines": [
+    "A century later",
+    "pass the *hat* again"
+   ],
+   "source": "National Park Service, Statue of Liberty history continued"
+  },
+  {
+   "type": "card",
+   "say": "And when the restoration began, in nineteen eighty-four, the United Nations named it |a World Heritage *Site*.",
+   "lines": [
+    "1984",
+    "World Heritage *Site*"
+   ],
+   "source": "National Park Service, Statue of Liberty history continued"
+  },
+  {
+   "type": "stat",
+   "say": "And today, |about three point eight million *people* visit every year.",
+   "kicker": "Visitors every year",
+   "value": 3.8,
+   "suffix": " million",
+   "decimals": 1,
+   "label": "at the Statue of Liberty",
+   "tone": "gold",
+   "source": "National Park Service, Statue of Liberty Facts"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Small money adds up. |People give more when they're *seen*. And |a good story raises more than a committee.",
+   "title": "Three lessons from Liberty's pedestal",
+   "points": [
+    "Small money adds up",
+    "People give when *seen*",
+    "A story beats a *committee*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "A gift from France. A base from a hundred twenty thousand Americans, most of them giving a dollar or less.",
+   "item": "https://www.loc.gov/item/2016647952/",
+   "caption": "View from the torch, 1924"
+  },
+  {
+   "type": "card",
+   "say": "Pulitzer didn't invent giving. But he found something that still works today. |Ask everyone for a little, and *show* them who gave.",
+   "lines": [
+    "Ask everyone",
+    "and *show* who gave"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "The statue came from France. |The pedestal came from *everyone*.",
+   "lines": [
+    "The statue: France",
+    "the base: *everyone*"
+   ]
+  }
+ ]
+}
