@@ -1,0 +1,823 @@
+{
+ "title": "A 62-Day Army Road Trip Built America's Interstates",
+ "description": "In 1919, an Army convoy took 62 days to cross the country at about 6 miles an hour. One of the officers was Dwight Eisenhower. This is how that trip, a long fight over money, and a gas tax built the Interstate Highway System, and what it did to American cities.",
+ "tags": [
+  "Interstate Highway System",
+  "Eisenhower",
+  "1919 convoy",
+  "Highway Trust Fund",
+  "gas tax",
+  "Pennsylvania Turnpike",
+  "economic history",
+  "American history"
+ ],
+ "thumb": [
+  "62 days",
+  "in the mud"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2014648294/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "This is what driving across America looked like a little over a hundred years ago. Mud, ruts, and no real road at all. In nineteen nineteen, the Army didn't really know. So it decided to find out |just how *bad* it was.",
+   "item": "https://www.loc.gov/item/89706208/",
+   "caption": "A car on a muddy rural road, 1908",
+   "mood": "light",
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "card",
+   "say": "It sent a convoy of Army trucks and cars all the way from Washington to San Francisco. And one young officer on that trip |never *forgot* it.",
+   "lines": [
+    "One Army convoy",
+    "one officer *watching*"
+   ],
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "photo",
+   "say": "His name was Dwight Eisenhower. Thirty-seven years later, as president, he signed the law that built the Interstate highways. The National Archives says that trip helped shape what he did.",
+   "item": "https://www.loc.gov/item/2014648294/",
+   "caption": "Dwight D. Eisenhower, 1950",
+   "source": "National Archives, National Interstate and Defense Highways Act"
+  },
+  {
+   "type": "stat",
+   "say": "In the end, the system didn't come cheap. It cost |about a hundred twenty-nine billion *dollars*. And the way it got paid for is the most interesting part.",
+   "kicker": "The final estimate, 1991",
+   "value": 129,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "to build the system, about",
+   "tone": "gold",
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "list",
+   "say": "So here's the story. |The road trip that started it. |The money fight that held it up for decades. |The deal that finally paid for it. And |what it did to American *cities*.",
+   "title": "How America got the Interstate",
+   "points": [
+    "The road trip",
+    "The money *fight*",
+    "The deal",
+    "What it did to *cities*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, the trip. |The |*convoy*.",
+   "number": 1,
+   "title": "The convoy",
+   "line": "Summer, *1919*",
+   "mood": "light"
+  },
+  {
+   "type": "bars",
+   "say": "The convoy left Washington in July nineteen nineteen. It had |eighty-one Army vehicles, and |two hundred eighty-two *men*.",
+   "title": "The 1919 Army convoy",
+   "items": [
+    {
+     "label": "Army vehicles",
+     "value": 81,
+     "tone": "gold"
+    },
+    {
+     "label": "Officers and enlisted men",
+     "value": 282,
+     "tone": "teal"
+    }
+   ],
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "stat",
+   "say": "The trip was |three thousand two hundred fifty-one *miles*, all the way to San Francisco.",
+   "kicker": "Washington to S.F.",
+   "value": 3251,
+   "suffix": " miles",
+   "label": "driven by the convoy",
+   "tone": "teal",
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "stat",
+   "say": "It took |*sixty-two* days. That's about fifty-eight miles a day.",
+   "kicker": "Time on the road",
+   "value": 62,
+   "suffix": " days",
+   "label": "about 58 miles a day",
+   "tone": "red",
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "card",
+   "say": "The average speed? |About *six* miles an hour. A good bicycle rider could've kept up, and wouldn't have broken a sweat.",
+   "lines": [
+    "Average speed",
+    "about *6 mph*"
+   ],
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "card",
+   "say": "That gives you a sense of the roads. In some places, |there wasn't much of a road at *all*.",
+   "lines": [
+    "The road?",
+    "*barely* a track"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The roads weren't just bad. They were brutal. The convoy crossed the Great Plains, the Rockies, the salt desert near the Great Salt Lake, and then the Sierra Nevada. Much of it wasn't paved.",
+   "item": "https://www.loc.gov/item/2016816843/",
+   "caption": "A truck in a rutted road, 1915",
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "card",
+   "say": "Along the way, |more than two hundred thirty *road accidents* were recorded.",
+   "lines": [
+    "230 road accidents",
+    "in *62* days"
+   ],
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "photo",
+   "say": "But people didn't care about the delays. They came out to see it. About three and a quarter million of them, in three hundred fifty towns and cities along the route.",
+   "item": "https://www.loc.gov/item/ut0096/",
+   "caption": "Lincoln Highway, Great Salt Lake Desert",
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "card",
+   "say": "Eisenhower was twenty-eight, a lieutenant colonel riding along as an observer. In his report, he noted |a great deal of sentiment for the improving of *highways*.",
+   "lines": [
+    "His report",
+    "fix the *highways*"
+   ],
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "card",
+   "say": "Later, he admitted that when they left, the group was |not sure it could be accomplished at *all*.",
+   "lines": [
+    "Could it be done?",
+    "*not* sure"
+   ],
+   "source": "National Archives, Eisenhower's 1919 motor convoy"
+  },
+  {
+   "type": "photo",
+   "say": "Years later, as a general in World War Two, he saw something else. Germany's autobahns, wide fast roads built to move traffic across the whole country. He saw what an advantage they gave Germany.",
+   "item": "https://www.loc.gov/item/2001700458/",
+   "caption": "The German autobahn, 1936",
+   "source": "National Archives, National Interstate and Defense Highways Act"
+  },
+  {
+   "type": "card",
+   "say": "Put those two things together, the mud of nineteen nineteen and the autobahn, and |you get the *idea*. It wasn't hard to see what America was missing.",
+   "lines": [
+    "Mud, then autobahn",
+    "*the* idea"
+   ],
+   "source": "National Archives, National Interstate and Defense Highways Act"
+  },
+  {
+   "type": "chapter",
+   "say": "But first, everyone had to agree on who'd pay. |The |*fight*.",
+   "number": 2,
+   "title": "The fight",
+   "line": "1938 to *1955*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The idea of a national highway system wasn't new at all. People had talked about it for years. In nineteen thirty-eight, Congress ordered a study of |a network of *toll* superhighways.",
+   "lines": [
+    "1938",
+    "*toll* superhighways?"
+   ],
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "card",
+   "say": "The answer came back in nineteen thirty-nine. The engineers didn't want tolls. They proposed |a network of *free* express highways instead.",
+   "lines": [
+    "Forget the tolls",
+    "make them *free*"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "photo",
+   "say": "One state went ahead anyway. In October nineteen forty, the Pennsylvania Turnpike opened. A four-lane toll road through the mountains, and a preview of what was coming.",
+   "item": "https://www.loc.gov/item/2017834233/",
+   "caption": "Pennsylvania Turnpike, 1942",
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "card",
+   "say": "It had |no stoplights, no crossroads, and long gentle curves. Few Americans had driven anything like it. Historians call it |the *prototype* of the modern Interstate.",
+   "lines": [
+    "No stoplights",
+    "the *prototype*"
+   ],
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "photo",
+   "say": "It was a toll road, so drivers paid to use it. In return, they got mile after mile with no stoplights at all.",
+   "item": "https://www.loc.gov/item/2017834322/",
+   "caption": "Pennsylvania Turnpike, 1942"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen forty-four, with the war still on, Congress said yes to |a forty thousand mile system. But it gave it |*no* money to build it.",
+   "lines": [
+    "40,000 miles",
+    "*zero* dollars"
+   ],
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen forty-seven, the routes for |almost thirty-eight thousand miles were *approved*. On paper, at least.",
+   "lines": [
+    "The map's approved",
+    "*on paper*"
+   ],
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "bars",
+   "say": "The money trickled in. In nineteen fifty-two, |twenty-five million dollars a year. In nineteen fifty-four, |a hundred seventy-five *million*.",
+   "title": "Federal Interstate money, $M a year",
+   "items": [
+    {
+     "label": "1952 law",
+     "value": 25,
+     "tone": "red"
+    },
+    {
+     "label": "1954 law",
+     "value": 175,
+     "tone": "gold"
+    }
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "Those sounded like big numbers, but they weren't. But the whole system would cost |*billions*. The National Archives' own magazine calls the nineteen fifty-two amount a token.",
+   "lines": [
+    "Millions in",
+    "*billions* needed"
+   ],
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "stat",
+   "say": "When Eisenhower took office in January nineteen fifty-three, the states had finished |about sixty-five hundred *miles*. Nowhere near enough.",
+   "kicker": "Done by January 1953",
+   "value": 6500,
+   "suffix": " miles",
+   "label": "of the system completed",
+   "tone": "red",
+   "source": "National Archives, National Interstate and Defense Highways Act"
+  },
+  {
+   "type": "photo",
+   "say": "So Eisenhower didn't wait. He pushed. In early nineteen fifty-five, a presidential panel estimated the cost at about twenty-seven billion dollars, and suggested paying for it with bonds.",
+   "item": "https://www.loc.gov/item/2017746284/",
+   "caption": "A truck on a North Dakota highway, 1940",
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "card",
+   "say": "The bonds would've been paid off with a gas tax |over about *thirty years*. Congress ended up going a different way.",
+   "lines": [
+    "Borrow for decades?",
+    "*or* not"
+   ],
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "chapter",
+   "say": "So they'd have to find another way. |The |*deal*.",
+   "number": 3,
+   "title": "The deal",
+   "line": "June 29, *1956*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On June twenty-ninth, nineteen fifty-six, Eisenhower signed |the Federal-Aid Highway *Act*.",
+   "lines": [
+    "June 29, 1956",
+    "the Highway *Act*"
+   ],
+   "source": "National Archives, National Interstate and Defense Highways Act"
+  },
+  {
+   "type": "stat",
+   "say": "It set aside |twenty-five billion *dollars* for the next thirteen years, starting in nineteen fifty-seven.",
+   "kicker": "Fiscal 1957 to 1969",
+   "value": 25,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "authorized for the Interstates",
+   "tone": "gold",
+   "source": "National Archives, National Interstate and Defense Highways Act"
+  },
+  {
+   "type": "share",
+   "say": "And here's the key. Washington would pay |*ninety* percent of the cost. The states would pay just ten.",
+   "title": "Who pays for an Interstate mile",
+   "value": 90,
+   "label": "federal share of the cost",
+   "tone": "teal",
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "States out West with lots of federal land |could get up to *ninety-five* percent.",
+   "lines": [
+    "Out West",
+    "up to *95%*"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "So where'd the money come from? Not from borrowing. It came from |the people *using* the roads.",
+   "lines": [
+    "Not borrowing",
+    "the *drivers* pay"
+   ],
+   "source": "Federal Highway Administration, Where the Interstate came from"
+  },
+  {
+   "type": "bars",
+   "say": "The federal gas tax went |from two cents a gallon |to *three*.",
+   "title": "Federal gas tax, cents per gallon",
+   "items": [
+    {
+     "label": "Before 1956",
+     "value": 2,
+     "tone": "gold"
+    },
+    {
+     "label": "After 1956",
+     "value": 3,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone was happy about that. One senator, Russell Long, |voted *against* the bill because of the higher gas tax.",
+   "lines": [
+    "One senator says no",
+    "over the *gas tax*"
+   ],
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "photo",
+   "say": "Taxes on tires and trucks went up too. And all of it, every cent, went into a brand new Highway Trust Fund, set aside just for roads.",
+   "item": "https://www.loc.gov/item/2017849358/",
+   "caption": "A truck driver at a highway stop, 1943",
+   "source": "Federal Highway Administration, Where the Interstate came from"
+  },
+  {
+   "type": "card",
+   "say": "Pay as you go. |Build only as fast as the taxes *come in*. No bonds, no thirty-year debt.",
+   "lines": [
+    "Pay as you go",
+    "*no* bonds"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "And because of its |*primary importance to the national defense*, it got a new name. The National System of Interstate and Defense Highways.",
+   "lines": [
+    "Interstate",
+    "*and Defense* Highways"
+   ],
+   "source": "National Archives, National Interstate and Defense Highways Act"
+  },
+  {
+   "type": "list",
+   "say": "The design rules weren't loose. They were strict. |Lanes twelve feet wide. |Shoulders ten feet. |Bridges at least fourteen feet high. And |built for *seventy* miles an hour.",
+   "title": "Interstate design rules, 1956",
+   "points": [
+    "*12-foot* lanes",
+    "10-foot shoulders",
+    "14-foot bridges",
+    "built for *70 mph*"
+   ],
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the bulldozers showed up. |The |*build*.",
+   "number": 4,
+   "title": "The build",
+   "line": "1956 to *1961*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "The first contract didn't take long. It was signed just weeks later, on August second, nineteen fifty-six, in Laclede County, Missouri. Thirteen point three miles of old Route sixty-six, for one point one million dollars.",
+   "item": "https://www.loc.gov/item/2016816845/",
+   "caption": "Steam shovel at a road site, 1919",
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "card",
+   "say": "On November fourteenth, nineteen fifty-six, a stretch near Topeka, Kansas |became the first project actually *finished*.",
+   "lines": [
+    "First one done",
+    "near *Topeka*"
+   ],
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "photo",
+   "say": "Some of that early work rebuilt old routes people already knew, like Route sixty-six and Route forty, into Interstates.",
+   "item": "https://www.loc.gov/item/2017775060/",
+   "caption": "Lincoln Highway, Pennsylvania, 1941",
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "photo",
+   "say": "The next year, the Interstate got its famous red, white and blue shield. And the numbering plan came with it. Numbers ending in zero are saved for the big cross-country routes.",
+   "item": "https://www.loc.gov/item/2011633914/",
+   "caption": "Eisenhower Interstate System sign",
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "The shield itself was a mash-up. It |combined designs sent in by *Missouri* and Texas.",
+   "lines": [
+    "The shield",
+    "*Missouri* plus Texas"
+   ],
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "card",
+   "say": "That's also why there's |no Interstate *fifty*. An Interstate can't share a number with a U.S. route in the same state.",
+   "lines": [
+    "Why no I-50?",
+    "it'd *clash*"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "stat",
+   "say": "By January nineteen sixty-one, when Eisenhower left office, |about ten thousand four hundred forty *miles* were open.",
+   "kicker": "Open by January 1961",
+   "value": 10440,
+   "suffix": " miles",
+   "label": "about a quarter of the system",
+   "tone": "teal",
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "line",
+   "say": "But the price kept climbing. Twenty-seven billion in the nineteen fifty-five estimate. Thirty-seven point six by nineteen fifty-eight. |About *forty-one* billion by nineteen fifty-nine.",
+   "title": "Estimated Interstate cost, $ billion",
+   "points": [
+    [
+     1955,
+     27
+    ],
+    [
+     1958,
+     37.6
+    ],
+    [
+     1959,
+     41
+    ]
+   ],
+   "min": 20,
+   "max": 45,
+   "decimals": 0,
+   "source": "National Archives, Prologue; FHWA, The Greatest Decade"
+  },
+  {
+   "type": "card",
+   "say": "And by the end of nineteen fifty-eight, the trust fund was |spending more than it took *in*.",
+   "lines": [
+    "Spending",
+    "*more* than it took in"
+   ],
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "card",
+   "say": "So in nineteen fifty-nine, Congress |bumped the gas tax again, to *four* cents a gallon.",
+   "lines": [
+    "Gas tax again",
+    "*4 cents*"
+   ],
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen sixty, the rules changed too. Bridges over the Interstates had to clear sixteen feet now, up from fourteen.",
+   "item": "https://www.loc.gov/item/2019690947/",
+   "caption": "Interstate 279 near Pittsburgh",
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "Trucks and families both got roads with no stoplights and no crossroads. A trip a few states over |didn't seem like such a big *deal* anymore.",
+   "lines": [
+    "A few states over",
+    "*no* big deal"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And along the highways, new places popped up to serve all those drivers. Motels, gas stations and diners.",
+   "item": "https://www.loc.gov/item/2017703592/",
+   "caption": "Astro Motel sign, Fresno, California"
+  },
+  {
+   "type": "card",
+   "say": "Not every idea stuck, though. Later on, a plan to put metric signs on the Interstates |got about ninety-eight percent *opposed* in public comments, and it was dropped.",
+   "lines": [
+    "Metric signs?",
+    "*98%* said no"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "photo",
+   "say": "For a lot of families, fast roads made it easier to live farther out and still drive into the city to work.",
+   "item": "https://www.loc.gov/item/2018729983/",
+   "caption": "Levittown houses, 1958"
+  },
+  {
+   "type": "chapter",
+   "say": "But not everyone was happy. |The |*cities*.",
+   "number": 5,
+   "title": "The cities",
+   "line": "1957 to *1960*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Eisenhower had pictured highways between cities. He was reportedly |*surprised* by how many would run right through them.",
+   "lines": [
+    "Between cities",
+    "or *through* them?"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "photo",
+   "say": "And through a city meant through neighborhoods. In September nineteen fifty-seven, a conference in Hartford already brought sharp criticism of the urban routes.",
+   "item": "https://www.loc.gov/item/ca2787/",
+   "caption": "Four Level Interchange, Los Angeles",
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "card",
+   "say": "In January nineteen fifty-nine, San Francisco's Board of Supervisors |voted against new *freeways*. More than a hundred sixty opponents showed up.",
+   "lines": [
+    "San Francisco",
+    "says *no*"
+   ],
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "card",
+   "say": "And in April nineteen sixty, Daniel Patrick Moynihan, who'd later become a senator, |published a sharp *critique* of the whole program.",
+   "lines": [
+    "A young critic",
+    "*Moynihan*, 1960"
+   ],
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "quote",
+   "say": "the forced uprooting and relocation of individuals, families and business enterprises",
+   "text": "the forced uprooting and relocation of individuals, families and business enterprises",
+   "by": "San Francisco Board of Supervisors, 1959",
+   "reader": "woman",
+   "pace": "slow",
+   "source": "Federal Highway Administration, The Greatest Decade, 1956 to 1966"
+  },
+  {
+   "type": "card",
+   "say": "That was the city's complaint, and it wasn't the only one. A highway needed land. And in a city, |that land was usually *somebody's* home.",
+   "lines": [
+    "A highway needs land",
+    "*somebody's* home"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "In plenty of cities, the Interstate went right through downtown. Here's Interstate five, cutting straight through Seattle.",
+   "item": "https://www.loc.gov/item/2018698429/",
+   "caption": "Interstate 5 through Seattle"
+  },
+  {
+   "type": "card",
+   "say": "Cities all over the country would have their own fights, and they weren't quick ones. Some routes got built anyway. |Some got *stopped*.",
+   "lines": [
+    "Some got built",
+    "some got *stopped*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And in places like Tucson, you can see it from the air. The highway on one side, the neighborhood squeezed up against it.",
+   "item": "https://www.loc.gov/item/2018703717/",
+   "caption": "Interstate highways around Tucson, Arizona"
+  },
+  {
+   "type": "chapter",
+   "say": "So what did America end up with? It's bigger than anyone planned. |The |*system*.",
+   "number": 6,
+   "title": "The system",
+   "line": "46,876 *miles*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Today, the Interstate System runs |forty-six thousand eight hundred seventy-six *miles*.",
+   "kicker": "The Interstate today",
+   "value": 46876,
+   "suffix": " miles",
+   "label": "including about 2,900 of toll roads",
+   "tone": "teal",
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "Congress kept adding miles too. The cap went |from forty-one thousand to *forty-three* thousand. And the full network grew past that, once you count the toll roads that got folded in.",
+   "lines": [
+    "41,000 miles",
+    "then *43,000*"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "photo",
+   "say": "It reaches every corner of the country, from the woods of Maine to the deserts of the Southwest. And it's still being worked on, every single day.",
+   "item": "https://www.loc.gov/item/2017883329/",
+   "caption": "Interstate 95 in Maine, 2017"
+  },
+  {
+   "type": "stat",
+   "say": "Along the way, it picked up |about sixteen thousand *interchanges*. Every one of them an exit somebody uses to get home.",
+   "kicker": "On the system",
+   "value": 16000,
+   "label": "interchanges, about",
+   "tone": "gold",
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "photo",
+   "say": "The longest route is Interstate ninety, at about three thousand twenty miles.",
+   "item": "https://www.loc.gov/item/2018698931/",
+   "caption": "Interstate 90 in the Cascade Mountains",
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "card",
+   "say": "It was planned to take thirteen years. It took |*decades*. The final cost estimate didn't come until nineteen ninety-one.",
+   "lines": [
+    "Planned: 13 years",
+    "took *decades*"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "And there's one last missing piece. The final planned connection |is on Interstate ninety-five, just north of *Philadelphia*.",
+   "lines": [
+    "The last piece",
+    "near *Philadelphia*"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "squares",
+   "say": "That estimate was |a hundred twenty-eight point nine billion dollars. Washington's share was |a hundred fourteen point three *billion*.",
+   "title": "The final bill, 1991 estimate, $ billion",
+   "unit": "Area shows billions of dollars",
+   "items": [
+    {
+     "label": "Total cost",
+     "value": 128.9,
+     "show": "$128.9B",
+     "tone": "gold"
+    },
+    {
+     "label": "Federal share",
+     "value": 114.3,
+     "show": "$114.3B",
+     "tone": "teal"
+    }
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "And here's a myth worth killing. You may have heard |one mile in five has to be straight, so planes can *land*. No law ever said that. |It's a *myth*.",
+   "lines": [
+    "One mile in five?",
+    "*myth*"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "bars",
+   "say": "They also made driving safer. In two thousand four, the death rate on Interstates was |zero point eight per hundred million miles. On all roads, |one point four *six*.",
+   "title": "Deaths per 100 million miles driven, 2004",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Interstates",
+     "value": 0.8,
+     "tone": "teal"
+    },
+    {
+     "label": "All roads",
+     "value": 1.46,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fifty-six, when construction began, the rate on all roads was |about *six*. Roads, cars and rules all got better since.",
+   "lines": [
+    "1956",
+    "about *6*"
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "timeline",
+   "say": "And the speed limit kept moving. |Nineteen seventy-four, a national fifty-five to save fuel. |Nineteen eighty-seven, sixty-five on rural Interstates. |Nineteen ninety-five, the states get the say.",
+   "title": "The Interstate speed limit",
+   "events": [
+    {
+     "year": "1974",
+     "text": "55 mph nationwide"
+    },
+    {
+     "year": "1987",
+     "text": "65 on rural Interstates"
+    },
+    {
+     "year": "1995",
+     "text": "States get the say"
+    }
+   ],
+   "source": "Federal Highway Administration, Interstate FAQ"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen ninety, the whole network was renamed after the man who'd ridden that convoy. The Dwight D. Eisenhower National System of Interstate and Defense Highways.",
+   "item": "https://www.loc.gov/item/2017883452/",
+   "caption": "Interstate 85 through Atlanta, 2017",
+   "source": "National Archives, Prologue, The Interstate System, Summer 2006"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Big projects need a way to pay, not just a map. |Users paying can beat borrowing. And |every road *goes* through somebody's backyard.",
+   "title": "Three lessons from the Interstate",
+   "points": [
+    "A map isn't a plan",
+    "*Users* can pay",
+    "Every road hits *someone*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "It all started with eighty-one trucks crawling across the country at six miles an hour, and one young officer taking notes.",
+   "item": "https://www.loc.gov/item/2013631697/",
+   "caption": "Los Angeles from above, at night"
+  },
+  {
+   "type": "card",
+   "say": "Sixty-two days in the mud. |Then *forty-seven* thousand miles of road.",
+   "lines": [
+    "62 days in the mud",
+    "*47,000* miles of road"
+   ]
+  }
+ ]
+}
