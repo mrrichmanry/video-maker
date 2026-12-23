@@ -26,4 +26,5 @@ Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of wh
 | episodes/2026-12-23-16.json | The Brooklyn Bridge Cost $18 Million. Walking Across Cost a Penny. | collage v2, toll math | 51451584554 came out 9.85 min (too short), re-render 51456383950 with longer narration | 26 + | artifact, 2 days |
 | episodes/2026-12-23-17.json | America Borrowed $17 Billion From Its Own People to Fight WWI | collage v2, poster-heavy | 51453602470 came out 9.92 min (too short), re-render 51457354433 | 20 + | artifact, 2 days |
 | episodes/2026-12-23-18.json | America's First Income Tax Was 1%. Fewer Than 1 in 100 Paid It. | collage v2, period cartoons | first render cancelled to lengthen, now 51457354433 | 1 + | artifact, 2 days |
-| episodes/2026-12-23-19.json | Pullman Built a Perfect Town. Then He Wouldn't Cut the Rent. | collage v2, strike newspaper pages | preview | | |
+| episodes/2026-12-23-19.json | Pullman Built a Perfect Town. Then He Wouldn't Cut the Rent. | collage v2, strike newspaper pages | 51457784871 done, 10.45 min video | 17 | artifact, 2 days |
+| episodes/2026-12-23-20.json | Jay Cooke Sold a Billion in War Bonds. Then His Bank Broke Wall Street. | collage v2, 1873 newspaper engravings | 51460114546 | | artifact, 2 days |
