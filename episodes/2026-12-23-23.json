@@ -279,7 +279,7 @@
   },
   {
    "type": "photo",
-   "say": "It was small-town Vermont, with farms, stone walls and old frame houses like this one in Cavendish, not far from Ludlow. People there didn't expect much from Washington.",
+   "say": "This is a survey sheet for an old house in Cavendish, Vermont, not far from Ludlow, where she was born. It's a quiet corner of New England, a long way from Washington.",
    "item": "https://www.loc.gov/item/vt0062/",
    "caption": "An old house in Cavendish, Vermont"
   },
@@ -575,10 +575,6 @@
     [
      1937,
      0.05
-    ],
-    [
-     1940,
-     0.22
     ],
     [
      1950,
