@@ -1,0 +1,856 @@
+{
+ "title": "Henry Ford Didn't Double Pay So Workers Could Buy Cars",
+ "description": "Everyone knows Henry Ford paid five dollars a day so his workers could afford a Model T. His own numbers say otherwise. In 1913 Ford hired 50,448 men to keep about 13,600 on the job, and more than half of the famous five dollars was a bonus you had to pass a home inspection to get. This is the story of a line that worked too well, men who wouldn't stay, and a raise that paid for itself.\n\nSources\nDaniel M. G. Raff and Lawrence H. Summers, Did Henry Ford Pay Efficiency Wages?, NBER Working Paper 2101, 1987: https://www.nber.org/papers/w2101\nThe Henry Ford, Ford's Five-Dollar Day: https://www.thehenryford.org/collections/explore/articles/fords-five-dollar-day\nThe Saturday Evening Post, Why Did Henry Ford Double His Minimum Wage?, 2014: https://www.saturdayeveningpost.com/2014/01/ford-doubles-minimum-wage\nHenry Ford, My Life and Work, 1922, Project Gutenberg: https://www.gutenberg.org/ebooks/7213\nHenry Ford, Today and Tomorrow, 1926",
+ "tags": [
+  "Henry Ford",
+  "five dollar day",
+  "Model T",
+  "economic history",
+  "business history",
+  "assembly line",
+  "Ford Motor Company",
+  "labor history",
+  "Detroit history"
+ ],
+ "thumb": [
+  "Not to buy",
+  "the *car*"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2011660900/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "January, nineteen fourteen. Detroit. It's bitterly cold, and men are streaming up Woodward Avenue, all headed for the same |factory.",
+   "item": "https://www.loc.gov/item/2016816051/",
+   "caption": "Woodward Avenue, Detroit, 1917",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "This one. The Ford plant in Highland Park. A few days earlier, Ford had announced it would pay its men five dollars a day. Roughly *double* the old rate.",
+   "item": "https://www.loc.gov/item/2016816218/",
+   "caption": "Ford plant, Highland Park, Michigan",
+   "note": "five dollars a day"
+  },
+  {
+   "type": "stat",
+   "say": "One newspaper counted |twelve thousand men at the gates. And when the crowd wouldn't leave, somebody turned a fire hose on it. In January.",
+   "kicker": "Highland Park, 1914",
+   "value": 12000,
+   "label": "men at the gates, by one count",
+   "tone": "red",
+   "source": "New York Times, January 13, 1914, via Raff and Summers, NBER, 1987",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "So why would a company do that? You've probably heard the answer. |So the workers could afford the *cars* they were building.",
+   "lines": [
+    "Pay them enough",
+    "to buy the *car*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "It's a lovely story. Ford himself said something like it, later on. But when you look at the company's own numbers, they point somewhere |*else*.",
+   "lines": [
+    "A *lovely* story",
+    "the numbers disagree"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Here's the number that kept Ford up at night. In nineteen thirteen, just to keep about thirteen and a half thousand men on the job, the company had to hire |more than *fifty* thousand.",
+   "kicker": "Ford hiring, 1913",
+   "value": 50448,
+   "label": "men hired to keep about 13,600",
+   "tone": "red",
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "card",
+   "say": "That's not a workforce. |That's a *revolving door*.",
+   "lines": [
+    "Not a workforce",
+    "a *revolving door*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "So this is really a story about three things. |A line that worked almost *too* well. |Men who wouldn't stay on it. And |a fix that was a lot stranger than the headline.",
+   "title": "Three things",
+   "points": [
+    "A line that worked *too* well",
+    "Men who wouldn't *stay*",
+    "A *strange* fix"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "Let's start with the |line. How Ford got so |*fast*.",
+   "number": 1,
+   "title": "The line",
+   "line": "How Ford got *fast*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen-oh-three, Ford was a small shop on Mack Avenue in Detroit. Men built cars more or less by hand, a few at a time, like a big workshop.",
+   "item": "https://www.loc.gov/item/2016816958/",
+   "caption": "Ford's first factory, Mack Avenue, Detroit"
+  },
+  {
+   "type": "photo",
+   "say": "And remember, this is a Detroit that still mostly moves by horse, streetcar and bicycle. The car is a toy for people with money. Ford wants to change exactly that.",
+   "item": "https://www.loc.gov/item/2016815263/",
+   "caption": "Woodward Avenue, Detroit, around 1900"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the short version. |Nineteen-oh-three, the company starts. |Nineteen-oh-eight, the Model T, built on Piquette Avenue. |Nineteen ten, a huge new plant opens in Highland Park. |Nineteen thirteen, the moving line.",
+   "title": "Ford, the fast years",
+   "events": [
+    {
+     "year": "1903",
+     "text": "Ford Motor Company starts"
+    },
+    {
+     "year": "1908",
+     "text": "The Model T, on Piquette Avenue"
+    },
+    {
+     "year": "1910",
+     "text": "Highland Park plant opens"
+    },
+    {
+     "year": "1913",
+     "text": "The moving assembly line"
+    }
+   ],
+   "source": "Detroit Historical Society"
+  },
+  {
+   "type": "photo",
+   "say": "Then, in nineteen-oh-eight, came the Model T. Simple, tough, high off the ground for bad country roads, and cheap to fix in a barn.",
+   "item": "https://www.loc.gov/item/97512745/",
+   "look": "cut",
+   "caption": "Model T, 1908"
+  },
+  {
+   "type": "photo",
+   "say": "How tough? Here's a Model T being hauled out of a ditch in nineteen fourteen. The caption on the photo makes a point of it. Undamaged.",
+   "item": "https://www.loc.gov/item/2013647248/",
+   "caption": "Hoisting a Model T out of a ditch, 1914",
+   "note": "undamaged!"
+  },
+  {
+   "type": "bars",
+   "say": "And look at what happened to output. In nineteen-oh-eight, Ford made |about ten thousand cars. Five years later? |Almost two hundred fifty *thousand*.",
+   "title": "Ford cars made in a year",
+   "items": [
+    {
+     "label": "1908",
+     "value": 10607,
+     "tone": "ink"
+    },
+    {
+     "label": "1913",
+     "value": 248307,
+     "tone": "red"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "photo",
+   "say": "Here's how. In nineteen thirteen, Ford's engineers started moving the car |past the men, instead of walking the men around the car. Each man stays put and does his one job as it rolls by.",
+   "item": "https://www.loc.gov/item/2011661021/",
+   "caption": "Assembly line, Highland Park, 1913",
+   "mark": [
+    30,
+    45,
+    68,
+    35
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Putting a chassis together used to take twelve and a half hours. On the moving line, it took |ninety-three *minutes*.",
+   "kicker": "Building one chassis",
+   "value": 93,
+   "suffix": " minutes",
+   "label": "down from twelve and a half hours",
+   "tone": "gold",
+   "source": "The Henry Ford museum"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. Same building. Mostly the same men. |About *eight* times as fast.",
+   "lines": [
+    "Same building",
+    "*8 times* as fast"
+   ],
+   "beat": true,
+   "source": "The Henry Ford museum. Our calculation."
+  },
+  {
+   "type": "line",
+   "say": "And Ford poured that speed straight into the price. A Model T cost nine hundred fifty dollars in nineteen ten. Six hundred in nineteen thirteen. By nineteen sixteen, four hundred forty.",
+   "title": "Price of a Model T, dollars",
+   "points": [
+    [
+     1910,
+     950
+    ],
+    [
+     1913,
+     600
+    ],
+    [
+     1914,
+     550
+    ],
+    [
+     1915,
+     490
+    ],
+    [
+     1916,
+     440
+    ]
+   ],
+   "min": 300,
+   "max": 1000,
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "photo",
+   "say": "Cheaper cars, more buyers, more cars off the line. It was a machine that fed itself.",
+   "item": "https://www.loc.gov/item/2011661047/",
+   "caption": "Model Ts leaving the line, Highland Park"
+  },
+  {
+   "type": "stat",
+   "say": "And it threw off unbelievable money. In a normal year before nineteen thirteen, Ford's profit was |bigger than the value of everything it owned. Buildings, machines, all of it.",
+   "kicker": "Ford, before 1913",
+   "value": 118,
+   "suffix": "%",
+   "label": "yearly profit, vs. everything it owned",
+   "tone": "gold",
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "card",
+   "say": "Or look at it this way. Out of every dollar Ford took in, |about thirty-one cents was pure *profit*.",
+   "lines": [
+    "Every sales dollar",
+    "*31 cents* profit"
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "card",
+   "say": "So what's the problem? You've built the best machine on earth. The trouble is the people |*inside* it.",
+   "lines": [
+    "Best machine on earth",
+    "the people *inside* it"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "Problem two. Men who wouldn't |stay. The |revolving door.",
+   "number": 2,
+   "title": "Revolving door",
+   "line": "1913: *370%* turnover",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Before the line, building an engine took skilled men. Each one did a whole range of jobs, and he could see the thing he was making come together.",
+   "item": "https://www.loc.gov/item/2016816767/",
+   "caption": "Engine shop, Detroit, early 1900s"
+  },
+  {
+   "type": "photo",
+   "say": "On a line, you might tighten the same few bolts, hundreds of times a day. And you don't set the pace. The line does.",
+   "item": "https://www.loc.gov/item/2016817039/",
+   "caption": "Assembly line for bearings, 1924"
+  },
+  {
+   "type": "card",
+   "say": "The pay wasn't bad for the time. Roughly two thirty-four for a nine-hour day. But an awful lot of men took one look and |*left*.",
+   "lines": [
+    "About *$2.34* a day",
+    "and men *left*"
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "stat",
+   "say": "Ford's turnover in nineteen thirteen hit |three hundred seventy *percent*. In plain English, the company replaced its whole workforce almost four times in one year.",
+   "kicker": "Ford turnover, 1913",
+   "value": 370,
+   "suffix": "%",
+   "label": "of the average workforce, in one year",
+   "tone": "red",
+   "source": "Raff and Summers, NBER, 1987; The Henry Ford"
+  },
+  {
+   "type": "picto",
+   "say": "And the men who stayed didn't always show up. On a typical day, |about one in ten was just *absent*.",
+   "title": "Ford workers absent on a typical day, 1913",
+   "count": 10,
+   "total": 100,
+   "label": "absent on a typical day",
+   "icon": "person",
+   "tone": "red",
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "photo",
+   "say": "Now, Ford wasn't short of people willing to try. Plenty of men needed work in those years. That was never the issue.",
+   "item": "https://www.loc.gov/item/98502779/",
+   "caption": "Free coffee for the unemployed, New York, 1908"
+  },
+  {
+   "type": "card",
+   "say": "The issue was what each new face cost. Every man had to be found, hired and |*taught*. And one beginner on a moving line slows down |*everybody*.",
+   "lines": [
+    "Every new man",
+    "slows *everybody*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Ford tried a fifteen percent raise in October nineteen thirteen. It |wasn't *nearly* enough.",
+   "lines": [
+    "October 1913: *+15%*",
+    "not *nearly* enough"
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "photo",
+   "say": "So Henry Ford, that's him on the right, sitting with Thomas Edison and Luther Burbank, decided to try something his fellow Detroit carmakers would call a disaster in the making.",
+   "item": "https://www.loc.gov/item/2005685705/",
+   "look": "cut",
+   "caption": "Edison, Burbank and Henry Ford",
+   "note": "Ford, on the right"
+  },
+  {
+   "type": "chapter",
+   "say": "Which brings us to the |fix. Five |*dollars*.",
+   "number": 3,
+   "title": "Five dollars",
+   "line": "January 5, *1914*",
+   "mood": "light"
+  },
+  {
+   "type": "bars",
+   "say": "On January fifth, nineteen fourteen, Ford announced it. The lowest pay in the plant went from |about two thirty-four a day, to |*five* dollars.",
+   "title": "Lowest daily pay at Ford",
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "1913, nine-hour day",
+     "value": 2.34,
+     "tone": "ink"
+    },
+    {
+     "label": "1914, eight-hour day",
+     "value": 5,
+     "tone": "red"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987; The Henry Ford"
+  },
+  {
+   "type": "card",
+   "say": "And look at the hours. Nine, down to eight. |More money, for |*less* time. That's the version everybody remembers.",
+   "lines": [
+    "More money",
+    "*less* time"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And the shorter day hid something clever. Two nine-hour shifts became |*three* eight-hour shifts. That meant about four thousand brand new jobs.",
+   "lines": [
+    "Two shifts",
+    "became *three*"
+   ],
+   "source": "United Press, January 6, 1914"
+  },
+  {
+   "type": "stat",
+   "say": "The morning after the news broke, men started lining up at three a.m. By the time the gates opened, there were |about *ten* thousand of them, and fifty police officers trying to keep order.",
+   "kicker": "January 6, 1914",
+   "value": 10000,
+   "label": "men in line before the gates opened",
+   "tone": "red",
+   "source": "United Press, January 6, 1914"
+  },
+  {
+   "type": "photo",
+   "say": "And who pays for all this? Ford's treasurer, James Couzens, told reporters the customers wouldn't. Prices weren't going up. Then he said this.",
+   "item": "https://www.loc.gov/item/2017844532/",
+   "caption": "Ford workers bending metal, River Rouge, 1941"
+  },
+  {
+   "type": "quote",
+   "say": "We believe social justice begins at home.",
+   "text": "We believe social justice begins at home.",
+   "by": "James Couzens, Ford treasurer, 1914",
+   "reader": "man",
+   "source": "United Press, January 6, 1914"
+  },
+  {
+   "type": "card",
+   "say": "But here's the part that usually gets left out. More than half of that five dollars wasn't really a wage at all. |It was *profit sharing*.",
+   "lines": [
+    "Not a wage",
+    "*profit sharing*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "squares",
+   "say": "Out of five dollars, |roughly two thirty-four was pay. |The other two sixty-six or so was a bonus, and you had to *earn* the right to get it.",
+   "title": "What made up the five dollars",
+   "unit": "Area shows dollars per day",
+   "items": [
+    {
+     "label": "Pay",
+     "value": 2.34,
+     "tone": "ink",
+     "show": "$2.34"
+    },
+    {
+     "label": "Bonus, if approved",
+     "value": 2.66,
+     "tone": "gold",
+     "show": "$2.66"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987. Our calculation."
+  },
+  {
+   "type": "list",
+   "say": "To qualify, you had to be |over twenty-two, and |with the company for six months. And then you had to pass a |*check*, by something called the Sociological Department.",
+   "title": "Who got the bonus",
+   "points": [
+    "Over *22*",
+    "Six months at Ford",
+    "Passed a home *check*"
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "stat",
+   "say": "That department sent inspectors out to the men's homes. |About a hundred fifty of them, knocking on doors all over Detroit.",
+   "kicker": "Sociological Department",
+   "value": 150,
+   "label": "inspectors visiting workers' homes",
+   "tone": "teal",
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "list",
+   "say": "And the rules were personal. |No drinking. |No abusing your family. |No taking in boarders. And |keep putting money in the *bank*.",
+   "title": "The fine print",
+   "points": [
+    "No *drinking*",
+    "No abusing your family",
+    "No *boarders*",
+    "Save money, regularly"
+   ],
+   "source": "The Henry Ford museum"
+  },
+  {
+   "type": "card",
+   "say": "Yeah. Your boss, |standing in your *kitchen*, checking whether it's clean. In nineteen fourteen, that was the deal.",
+   "lines": [
+    "Your boss",
+    "in your *kitchen*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "And still, most men got the money. Within six months, |sixty-nine percent of the workforce had qualified. After a year, eighty-seven.",
+   "kicker": "Ford, six months in",
+   "value": 69,
+   "suffix": "%",
+   "label": "of workers qualified for the bonus",
+   "tone": "teal",
+   "source": "Raff and Summers, NBER, 1987, citing Lee"
+  },
+  {
+   "type": "stat",
+   "say": "Now, the bill. Ford expected the plan to cost about |ten *million* dollars in nineteen fourteen. That's roughly half the profit it expected to make.",
+   "kicker": "Expected cost, 1914",
+   "value": 10,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "about half of the expected profit",
+   "tone": "red",
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "card",
+   "say": "Half. |On *purpose*.",
+   "lines": [
+    "Half the profit",
+    "on *purpose*"
+   ],
+   "beat": true,
+   "pace": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Oh, and that crowd at the gate? After the fire hose, Ford started hiring only men who'd already lived in Detroit for six months.",
+   "item": "https://www.loc.gov/item/98508108/",
+   "caption": "Finished cars, Detroit, 1917",
+   "source": "The Henry Ford museum"
+  },
+  {
+   "type": "chapter",
+   "say": "So Ford handed out half its profit. |Did it |*work*?",
+   "number": 4,
+   "title": "Did it pay?",
+   "line": "The *numbers*, 1913 to 1915",
+   "mood": "tense"
+  },
+  {
+   "type": "bars",
+   "say": "Turnover first. |Three hundred seventy percent in nineteen thirteen. |Fifty-four the next year. And the year after that, |*sixteen*.",
+   "title": "Ford worker turnover, per year",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "1913",
+     "value": 370,
+     "tone": "red"
+    },
+    {
+     "label": "1914",
+     "value": 54,
+     "tone": "gold"
+    },
+    {
+     "label": "1915",
+     "value": 16,
+     "tone": "teal"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "card",
+   "say": "And that's while the plant was growing. By nineteen fifteen, Ford had about |*eighteen* thousand men. And barely one in six left all year.",
+   "lines": [
+    "18,000 men by 1915",
+    "barely 1 in 6 *left*"
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "bars",
+   "say": "Absences. On October sixth, nineteen thirteen, |about ten percent of the men stayed home. Same day, one year later? |Two and a *half*.",
+   "title": "Workers absent on October 6",
+   "suffix": "%",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "1913",
+     "value": 10,
+     "tone": "red"
+    },
+    {
+     "label": "1914",
+     "value": 2.5,
+     "tone": "teal"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "photo",
+   "say": "And the line ran faster. Ford told one investigator his plant turned out about fifteen percent more cars a day in nineteen fourteen, with about two thousand *fewer* men.",
+   "item": "https://www.loc.gov/item/2016797152/",
+   "caption": "Assembly work, 1923",
+   "source": "Raff and Summers, NBER, 1987, citing Abell"
+  },
+  {
+   "type": "card",
+   "say": "When two economists went through Ford's records much later, they figured output per worker jumped by |*forty* to *seventy* percent.",
+   "lines": [
+    "Output per worker",
+    "up *40 to 70%*"
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "card",
+   "say": "One Ford manager, John Lee, ran his own numbers. Wages had gone up a hundred five percent. But the cost of labor? |Only thirty-five.",
+   "lines": [
+    "Wages: *+105%*",
+    "labor cost: +35%"
+   ],
+   "source": "Raff and Summers, NBER, 1987, citing Lee"
+  },
+  {
+   "type": "bars",
+   "say": "And the profit? Nineteen thirteen, |twenty-seven million. Nineteen fourteen, the first five-dollar year, |thirty-one point eight. Nineteen fifteen, |forty point three.",
+   "title": "Ford net income, millions of dollars",
+   "prefix": "$",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "1913",
+     "value": 27.1,
+     "tone": "ink"
+    },
+    {
+     "label": "1914",
+     "value": 31.8,
+     "tone": "gold"
+    },
+    {
+     "label": "1915",
+     "value": 40.3,
+     "tone": "red"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987, Table 2"
+  },
+  {
+   "type": "card",
+   "say": "And while all of that was happening, the steel and parts in each chassis got cheaper, too. From |about a hundred twenty-two dollars, down to *ninety-nine*.",
+   "lines": [
+    "Parts in one chassis",
+    "$122 down to *$99*"
+   ],
+   "source": "Raff and Summers, NBER, 1987, Table 3"
+  },
+  {
+   "type": "blocks",
+   "say": "Here's the bit I love. On one Model T chassis, labor went from about |seventeen dollars to |about *twenty-four*. Seven dollars more per car. Meanwhile, the price of a Model T got cut by sixty.",
+   "title": "Labor cost in one Model T chassis",
+   "unit": "one box = about three dollars",
+   "icon": "box",
+   "items": [
+    {
+     "label": "Dec 1913",
+     "value": 6,
+     "show": "$17.03",
+     "tone": "ink"
+    },
+    {
+     "label": "Dec 1914",
+     "value": 8,
+     "show": "$24.39",
+     "tone": "red"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987, Table 3. Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "Ford paid *double*, and made |*more*. And Henry Ford put it pretty bluntly himself, a few years later.",
+   "lines": [
+    "Paid *double*",
+    "earned *more*"
+   ]
+  },
+  {
+   "type": "quote",
+   "say": "The payment of five dollars a day for an eight-hour day was one of the finest cost-cutting moves we ever made.",
+   "text": "The payment of five dollars a day for an eight-hour day was one of the finest cost-cutting moves we ever made.",
+   "by": "Henry Ford, My Life and Work, 1922",
+   "reader": "man",
+   "pace": "slow",
+   "source": "Henry Ford, My Life and Work, 1922"
+  },
+  {
+   "type": "card",
+   "say": "Cost-*cutting*. Not generosity. Not charity. |A *bargain*.",
+   "lines": [
+    "Not charity",
+    "a *bargain*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "But wait. Was it really the turnover, then? Only partly. The same economists worked out that cheaper hiring alone covers |maybe six percent of the bill.",
+   "kicker": "Cheaper hiring alone",
+   "value": 6,
+   "suffix": "%",
+   "label": "of the cost of the five-dollar day",
+   "tone": "gold",
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "card",
+   "say": "The rest came from men who showed up, stayed, learned the line and |kept *up* with it. Because now, losing this job really *hurt*.",
+   "lines": [
+    "The rest",
+    "men who kept *up*"
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "chapter",
+   "say": "Which leaves the famous version. |Didn't he want his own workers to |*buy* the cars?",
+   "number": 5,
+   "title": "The car myth",
+   "line": "Workers as *customers*?",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "To be fair, Ford did say it. In a book he put out in nineteen twenty-six, he wrote this.",
+   "item": "https://www.loc.gov/item/2011661039/",
+   "caption": "Ford display room, 1925"
+  },
+  {
+   "type": "quote",
+   "say": "One's own employees ought to be one's own best customers.",
+   "text": "One's own employees ought to be one's own best customers.",
+   "by": "Henry Ford, Today and Tomorrow, 1926",
+   "reader": "man",
+   "source": "Henry Ford, Today and Tomorrow, 1926"
+  },
+  {
+   "type": "bars",
+   "say": "But let's actually do the math. In nineteen thirteen, Ford had |about thirteen thousand six hundred workers on average. That year it made |two hundred forty-eight *thousand* cars.",
+   "title": "Ford in 1913",
+   "items": [
+    {
+     "label": "Workers, on average",
+     "value": 13623,
+     "tone": "ink"
+    },
+    {
+     "label": "Cars made",
+     "value": 248307,
+     "tone": "red"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987"
+  },
+  {
+   "type": "share",
+   "say": "So even if every single worker bought a Model T, that's |about five and a half percent of one year's cars. One car in eighteen.",
+   "title": "Ford workers as Ford customers",
+   "value": 5.5,
+   "label": "of 1913 cars, if each worker bought one",
+   "tone": "red",
+   "source": "Raff and Summers, NBER, 1987. Our calculation."
+  },
+  {
+   "type": "card",
+   "say": "You don't double your biggest bill to sell |five percent more cars. You do it because something else is |*bleeding*.",
+   "lines": [
+    "Not for 5% more sales",
+    "to stop the *bleeding*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "bars",
+   "say": "Now, the other side. At the old wage, a five-hundred-fifty-dollar Model T cost |about two hundred thirty-five days of pay. At five dollars? |A hundred *ten*.",
+   "title": "Days of pay for a $550 Model T, 1914",
+   "items": [
+    {
+     "label": "At $2.34 a day",
+     "value": 235,
+     "tone": "ink"
+    },
+    {
+     "label": "At $5 a day",
+     "value": 110,
+     "tone": "teal"
+    }
+   ],
+   "source": "Raff and Summers, NBER, 1987 (prices, wages). Our calculation."
+  },
+  {
+   "type": "photo",
+   "say": "So yes, it put the car within reach of Ford's own men. That part is real. It just wasn't the |*reason*. It was a side effect.",
+   "item": "https://www.loc.gov/item/2011660904/",
+   "look": "cut",
+   "caption": "A 1910 Ford"
+  },
+  {
+   "type": "photo",
+   "say": "And the car really did go everywhere. By nineteen twenty-seven, Ford had built fifteen *million* Model Ts, and plenty of them, like this one in Minnesota, kept running for years.",
+   "item": "https://www.loc.gov/item/2017735819/",
+   "look": "cut",
+   "caption": "Model T, Minnesota, 1937",
+   "source": "Detroit Historical Society"
+  },
+  {
+   "type": "timeline",
+   "say": "As for the rest of the story. |Ford bumped the minimum up to six dollars in nineteen nineteen. |The home inspectors were mostly gone by twenty-one. |And in twenty-nine, right after the crash, he tried seven dollars.",
+   "title": "After the five-dollar day",
+   "events": [
+    {
+     "year": "1919",
+     "text": "Minimum pay: $6 a day"
+    },
+    {
+     "year": "1921",
+     "text": "Home inspectors mostly gone"
+    },
+    {
+     "year": "1929",
+     "text": "After the crash: $7 a day"
+    }
+   ],
+   "source": "Saturday Evening Post, 2014; The Henry Ford; Detroit Historical Society"
+  },
+  {
+   "type": "photo",
+   "say": "And Ford's next giant, the River Rouge plant, took the idea even further. Raw materials went in one end. Finished cars came out the other.",
+   "item": "https://www.loc.gov/item/2016800582/",
+   "caption": "Ford River Rouge plant from the air, 1927"
+  },
+  {
+   "type": "photo",
+   "say": "And the man on the line? He still did one job, over and over. He was just paid enough that walking away cost him more than staying.",
+   "item": "https://www.loc.gov/item/2017844533/",
+   "look": "cut",
+   "caption": "Worker at the River Rouge plant, 1941",
+   "note": "same job, all day"
+  },
+  {
+   "type": "list",
+   "say": "So why five dollars? |Because the line made every man worth far more than he was paid. |Because quitting was costing Ford a fortune. And |because a man who stays, learns the line.",
+   "title": "Why five dollars",
+   "points": [
+    "Each man was worth *more*",
+    "Quitting cost a *fortune*",
+    "Men who stay, *learn*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Henry Ford didn't double his workers' pay because he was soft. He did it because his amazing machine was only as good as the people willing to stand inside it.",
+   "item": "https://www.loc.gov/item/2011660900/",
+   "caption": "An early Ford automobile"
+  },
+  {
+   "type": "card",
+   "say": "He didn't pay them so they'd buy the car. |He paid them to *stay*.",
+   "lines": [
+    "Not to buy the car",
+    "to *stay*"
+   ],
+   "pace": "slow"
+  }
+ ]
+}
