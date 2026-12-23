@@ -1,0 +1,45 @@
+name: render
+on:
+  push:
+    paths: ["episodes/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: render
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RCLONE_CONF: ${{ secrets.RCLONE_CONF }}  # optional: finished episodes also go to Google Drive, see SETUP.md
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - uses: actions/setup-node@v7
+        with: {node-version: "22", cache: npm}
+      - uses: actions/cache@v6
+        with: {path: model, key: kokoro-1.0-birefnet-tiny}
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg rclone
+          sudo fallocate -l 8G /more-memory && sudo chmod 600 /more-memory && sudo mkswap -q /more-memory && sudo swapon /more-memory
+          pip install -q -r requirements.txt
+          npm ci --no-audit --no-fund
+          npx remotion browser ensure
+          bash get_model.sh
+      - name: Build every episode that has no release yet
+        run: |
+          failed=0
+          for f in episodes/*.json; do
+            name=$(basename "$f" .json)
+            gh release view "$name" >/dev/null 2>&1 && continue
+            if python -u episode.py build "$f"; then
+              gh release create "$name" out/"$name"/* --target "$GITHUB_SHA" --title "$(head -1 out/"$name"/upload.txt)" --notes-file out/"$name"/upload.txt
+              bash to_drive.sh "$name" || failed=1
+            else
+              failed=1
+            fi
+          done
+          exit $failed

@@ -1,0 +1,976 @@
+{
+ "title": "Amazon Didn't Kill Sears. Look at the Dates.",
+ "description": "Everybody says Amazon killed Sears. The dates say otherwise. Sears lost its crown in 1991 and closed a $3.3 billion catalog in 1993, and Amazon didn't sell that much until 2002. This is the story of three decisions that all made sense at the time.\n\nSources\nSmithsonian National Postal Museum, parcel post in use: https://postalmuseum.si.edu/research-article/100-years-of-parcels-packages-and-packets-oh-my/the-service-in-use\nUPI, January 25, 1993: https://www.upi.com/Archives/1993/01/25/Sears-Roebuck-and-Co-which-started-with-a-small/5348727938000/\nTime, February 1991, Mr. Sam Stuns Goliath: https://content.time.com/time/subscriber/article/0,33009,972405-1,00.html\nRoanoke Times, January and February 1993: https://scholar.lib.vt.edu/VA-news/ROA-Times/\nAmazon 10-K, fiscal 2002: https://www.sec.gov/Archives/edgar/data/1018724/000095014903000355/v87419ore10vk.htm\nSears Holdings 10-K, fiscal 2005: https://www.sec.gov/Archives/edgar/data/1310067/000104746906003414/a2168332z10-k.htm\nSears Holdings 10-K, fiscal 2008: https://www.sec.gov/Archives/edgar/data/1310067/000119312509055685/d10k.htm\nEncyclopedia of Chicago: https://encyclopedia.chicagohistory.org/pages/2840.html\nEncyclopedia.com, Sears, Roebuck catalogue: https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/sears-roebuck-catalogue\nCBS News, The Mail-Order House: https://www.cbsnews.com/news/the-mail-order-house/\nAmazon, A Holiday of Play lookbook, 2018: https://www.aboutamazon.com/news/retail/a-holiday-of-play-lookbook\nCNBC, November 6, 2018: https://www.cnbc.com/2018/11/06/amazon-begins-mailing-printed-holiday-toy-catalog.html\nThe Washington Post, November 7, 2018: https://www.washingtonpost.com/business/2018/11/07/its-first-print-toy-catalog-amazon-bets-classics/\nBureau of Economic Analysis: https://www.bea.gov/data/gdp/gross-domestic-product",
+ "tags": [
+  "Sears",
+  "economic history",
+  "business history",
+  "Amazon",
+  "retail history",
+  "Sears catalog",
+  "Walmart"
+ ],
+ "thumb": [
+  "Amazon *didn't*",
+  "kill Sears"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017813410/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "It's nineteen forty, in a tiny town in New Mexico. Two women are sitting at a table, going through a |book.",
+   "item": "https://www.loc.gov/item/2017787115/",
+   "caption": "Pie Town, New Mexico, 1940",
+   "mark": [
+    40,
+    76,
+    42,
+    21
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Not the Bible. Not a novel, either. |It's a *store*. A whole store, |in a book.",
+   "lines": [
+    "It's a *store*",
+    "in a book"
+   ],
+   "over": true
+  },
+  {
+   "type": "photo",
+   "say": "That store was Sears. And if you ask people |who killed it, you'll hear the same name, over and over. *Amazon*.",
+   "item": "https://www.loc.gov/item/2024640591/",
+   "caption": "Sears Days sale, 1967",
+   "note": "so who killed it?",
+   "mark": [
+    52,
+    27,
+    39,
+    20
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "It's a great story. Tiny problem, though. |The dates don't *work*.",
+   "lines": [
+    "~Amazon did it~",
+    "The dates don't work"
+   ],
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen ninety-three, Sears shut down a mail-order business that was still selling |three point three *billion* dollars' worth of stuff a year.",
+   "kicker": "Sears catalog, 1992",
+   "value": 3.3,
+   "prefix": "$",
+   "suffix": " billion",
+   "decimals": 1,
+   "label": "in one year. Then they shut it down.",
+   "tone": "red",
+   "source": "UPI, January 25, 1993"
+  },
+  {
+   "type": "card",
+   "say": "Want to guess when Amazon got that big? |Two thousand *two*. |Nine years later.",
+   "lines": [
+    "Amazon: *2002*",
+    "Nine years later"
+   ],
+   "source": "Amazon 10-K, fiscal 2002"
+  },
+  {
+   "type": "list",
+   "say": "The real story is three decisions. |One in nineteen eighty-one, |one in nineteen ninety-three, |and one after two thousand five. And you know what bugs me? At the time, every single one of them made *sense*.",
+   "title": "Three decisions",
+   "points": [
+    "1981: look *away*",
+    "1993: close the *book*",
+    "2005: starve the *stores*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Okay, but first. |How did Sears get so |*big*?",
+   "title": "The big book",
+   "line": "How Sears got *huge*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "Picture a farm in the eighteen nineties. You need boots. There's one place to get boots, and it's the general store.",
+   "item": "https://www.loc.gov/item/2017780830/",
+   "caption": "General store, North Dakota, 1937"
+  },
+  {
+   "type": "list",
+   "say": "There's one owner, so he |sets the price. He also |decides who gets credit. And if you don't like it, well, the |next store could be hours away. By *wagon*.",
+   "title": "The general store problem",
+   "points": [
+    "He sets the price",
+    "He decides who gets *credit*",
+    "Next store? Hours away"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Then, in eighteen ninety-six, the post office starts bringing the mail straight out to the farm. And all of a sudden, a store doesn't have to be a *place*.",
+   "item": "https://www.loc.gov/item/2016865323/",
+   "look": "cut",
+   "caption": "Rural free delivery, 1914"
+  },
+  {
+   "type": "photo",
+   "say": "Sears wasn't even the first to spot this. Montgomery Ward, also in Chicago, had been selling by |mail since eighteen seventy-two.",
+   "item": "https://www.loc.gov/item/2016802179/",
+   "look": "cut",
+   "caption": "Montgomery Ward, about 1900",
+   "note": "the competition"
+  },
+  {
+   "type": "card",
+   "say": "The story goes that Richard Sears made his catalog a little |*smaller* than Ward's. Why? So when you tidied up the house, |his would end up on top.",
+   "lines": [
+    "A *smaller* catalog",
+    "ends up on *top*"
+   ],
+   "beat": true,
+   "source": "Encyclopedia.com: Sears, Roebuck catalogue"
+  },
+  {
+   "type": "stat",
+   "say": "Smaller, but thick. By eighteen ninety-five, it ran to |five hundred thirty-two pages.",
+   "kicker": "Sears catalog, 1895",
+   "value": 532,
+   "suffix": " pages",
+   "label": "a shopping mall you could lift",
+   "tone": "red",
+   "source": "Encyclopedia.com; Chicago company histories"
+  },
+  {
+   "type": "photo",
+   "say": "Hats. Stoves. Violins. Plows. And next to every single thing, a |*printed* price. The same price, for everybody.",
+   "item": "https://www.loc.gov/item/2004682038/",
+   "caption": "Hats in the 1899 catalog",
+   "mark": [
+    31,
+    16,
+    10,
+    7
+   ],
+   "note": "same for everybody"
+  },
+  {
+   "type": "photo",
+   "say": "Now, for Black families in the Jim Crow South, that meant a whole lot more than a fair deal on a hat. The historian Louis Hyman put it in one line.",
+   "item": "https://www.loc.gov/item/2023630286/",
+   "caption": "Sears catalog desk, 1958",
+   "mark": [
+    33,
+    27,
+    31,
+    8
+   ]
+  },
+  {
+   "type": "quote",
+   "say": "Black families could buy without asking permission.",
+   "text": "Black families could buy without asking permission.",
+   "by": "Louis Hyman, historian",
+   "reader": "man",
+   "pace": "slow",
+   "source": "Louis Hyman, October 2018"
+  },
+  {
+   "type": "photo",
+   "say": "Then comes January first, nineteen thirteen. The post office starts carrying *packages*. And in the first five days, it counts |more than four million of them.",
+   "item": "https://www.loc.gov/item/2016865321/",
+   "look": "cut",
+   "caption": "Parcel post, 1914",
+   "note": "4 million in 5 days!",
+   "source": "Smithsonian National Postal Museum"
+  },
+  {
+   "type": "stat",
+   "say": "And Sears? That year, it handled |*five* times as many orders as the year before.",
+   "kicker": "Sears orders, 1913",
+   "value": 5,
+   "suffix": "x",
+   "label": "compared with the year before",
+   "tone": "red",
+   "source": "Smithsonian National Postal Museum"
+  },
+  {
+   "type": "photo",
+   "say": "So take a look at this machine. Giant warehouses. One product list the whole country can read. And a delivery network that somebody else paid for.",
+   "item": "https://www.loc.gov/item/2023630498/",
+   "caption": "Sears mail-order branch, Chicago, 1958"
+  },
+  {
+   "type": "card",
+   "say": "Sound familiar? It should. |It's the same machine. |They just ran it on paper.",
+   "lines": [
+    "The same machine",
+    "run on *paper*"
+   ],
+   "over": true,
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "You could even order a |*house*. I'm not kidding. From nineteen oh eight to nineteen forty, they sold an estimated seventy to seventy-five thousand of them. As kits.",
+   "item": "https://www.loc.gov/item/93503831/",
+   "caption": "Sears home catalog, 1928",
+   "mark": [
+    19,
+    45,
+    48,
+    26
+   ],
+   "note": "yes, this",
+   "source": "Estimate: Sears Archives"
+  },
+  {
+   "type": "stat",
+   "say": "There were |four hundred forty-seven designs. The parts came by train, along with a seventy-five page instruction book. Good luck!",
+   "kicker": "Pick a house",
+   "value": 447,
+   "label": "designs, delivered by train",
+   "tone": "gold",
+   "source": "Sears Archives; CBS News"
+  },
+  {
+   "type": "photo",
+   "say": "The man running all this was Julius Rosenwald. And after he'd built it, he did the |hardest thing there is in business. He let it *change*.",
+   "item": "https://www.loc.gov/item/2016827305/",
+   "look": "cut",
+   "caption": "Julius Rosenwald, 1919",
+   "note": "president of Sears"
+  },
+  {
+   "type": "photo",
+   "say": "Farmers were buying cars, see, and driving into town. So in nineteen twenty-five, Sears opened a department store. An actual one. With a roof.",
+   "item": "https://www.loc.gov/item/2017821217/",
+   "look": "full",
+   "caption": "Sears, Syracuse, New York, 1941"
+  },
+  {
+   "type": "timeline",
+   "say": "See the pattern? |The mail reaches the farm, and Sears is *in* the mail. |Packages reach the farm, and orders go up five times. |Cars reach the farm, and Sears is in town. |By nineteen thirty-one, it'll even insure the car.",
+   "title": "Sears follows its customers",
+   "events": [
+    {
+     "year": "1896",
+     "text": "Mail reaches the farm"
+    },
+    {
+     "year": "1913",
+     "text": "Parcel post: orders x5"
+    },
+    {
+     "year": "1925",
+     "text": "First department store"
+    },
+    {
+     "year": "1931",
+     "text": "Allstate car insurance"
+    }
+   ],
+   "source": "History.com; Smithsonian National Postal Museum"
+  },
+  {
+   "type": "photo",
+   "say": "It sold you the |washing machine, and later the dryer to go with it.",
+   "item": "https://www.loc.gov/item/2017821216/",
+   "caption": "Washer for sale, Syracuse, 1941",
+   "mark": [
+    50,
+    28,
+    16,
+    10
+   ],
+   "note": "$64.95"
+  },
+  {
+   "type": "photo",
+   "say": "It sold you the winter coat, and the work boots, and the wrench. For millions of families, Sears was just where you *went*.",
+   "item": "https://www.loc.gov/item/2017820950/",
+   "look": "cut",
+   "caption": "A farmer and his wife at Sears, 1941"
+  },
+  {
+   "type": "card",
+   "say": "And then Sears did what winners do. |It built a *monument*. |To itself.",
+   "lines": [
+    "Then came",
+    "the *monument*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Nineteen seventy-three. Chicago. A hundred and ten stories, the |tallest building in the world.",
+   "item": "https://www.loc.gov/item/2021636627/",
+   "caption": "Sears Tower, Chicago, 1974",
+   "mark": [
+    63,
+    10,
+    14,
+    62
+   ],
+   "note": "tallest on Earth"
+  },
+  {
+   "type": "share",
+   "say": "Around that time, Sears sales came to almost |one percent of the entire American economy. Which sounds tiny, right?",
+   "title": "Sears sales, around 1970",
+   "value": 0.9,
+   "label": "of the whole US economy",
+   "tone": "red",
+   "source": "Encyclopedia of Chicago ($10 billion in sales); BEA. Our calculation."
+  },
+  {
+   "type": "bars",
+   "say": "It's |not. |Walmart, the biggest retailer on the planet, is at about one point six. And that's *today*.",
+   "title": "Sales as a share of the US economy",
+   "suffix": "%",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Sears, around 1970",
+     "value": 0.9,
+     "tone": "red"
+    },
+    {
+     "label": "Walmart US, 2025",
+     "value": 1.6,
+     "tone": "ink"
+    }
+   ],
+   "source": "Walmart 10-K, fiscal 2026; BEA; Encyclopedia of Chicago. Our calculation."
+  },
+  {
+   "type": "photo",
+   "say": "A tower like that says one thing. We won. And that's usually a pretty good time to start worrying.",
+   "item": "https://www.loc.gov/item/2021636626/",
+   "look": "cut",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Decision one. |Look |away from the store.",
+   "number": 1,
+   "title": "Look away",
+   "line": "1981: money over *shelves*"
+  },
+  {
+   "type": "picto",
+   "say": "Sears had something its rivals would've loved to have. In nineteen eighty-four, sixty-three million people carried its credit card. That's |more than one in *four* Americans.",
+   "title": "Americans with a Sears card, 1984",
+   "count": 27,
+   "total": 100,
+   "label": "had a Sears card",
+   "icon": "person",
+   "tone": "red",
+   "source": "Time, August 1984; Census Bureau. Our calculation."
+  },
+  {
+   "type": "photo",
+   "say": "So the bosses asked a pretty reasonable question. If people trust us with their money, what *else* can we sell them?",
+   "item": "https://www.loc.gov/item/2021637299/",
+   "look": "cut",
+   "caption": "A Sears store, 1979"
+  },
+  {
+   "type": "list",
+   "say": "In nineteen eighty-one, they bought a |stockbroker, Dean Witter. And a |real estate company, Coldwell Banker. A few years later, they launched a |credit card of their own. You might even have one. It's called *Discover*.",
+   "title": "The Sears shopping list",
+   "points": [
+    "Dean Witter, *stocks*",
+    "Coldwell Banker, *homes*",
+    "*Discover*, a credit card"
+   ],
+   "source": "American Banker; Encyclopedia.com"
+  },
+  {
+   "type": "photo",
+   "say": "The idea was a financial supermarket. You come in for a |refrigerator, and you leave with a house, a credit card, and some shares.",
+   "item": "https://www.loc.gov/item/2021637300/",
+   "caption": "Refrigerators at Sears, 1979",
+   "note": "and a house, please"
+  },
+  {
+   "type": "card",
+   "say": "And while Sears was busy studying finance, |somebody else was studying *shelves*.",
+   "lines": [
+    "Sears studied finance",
+    "They studied *shelves*"
+   ],
+   "over": true
+  },
+  {
+   "type": "bars",
+   "say": "Walmart's big advantage was, honestly, kind of *boring*. It sold more, with fewer people. |Ninety-five thousand dollars a year for every worker. |Sears got eighty-five.",
+   "title": "Sales per worker, per year",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Walmart",
+     "value": 95000,
+     "tone": "ink"
+    },
+    {
+     "label": "Sears",
+     "value": 85000,
+     "tone": "red"
+    }
+   ],
+   "source": "Time, February 1991"
+  },
+  {
+   "type": "bars",
+   "say": "And early in nineteen ninety-one, the numbers for the year came in. |Walmart, thirty-two point six billion. |Kmart, thirty-two point one. |The Sears stores, about thirty-two.",
+   "title": "US sales, fiscal 1990",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Walmart",
+     "value": 32.6,
+     "tone": "ink"
+    },
+    {
+     "label": "Kmart",
+     "value": 32.1,
+     "tone": "gold"
+    },
+    {
+     "label": "Sears stores",
+     "value": 32.0,
+     "tone": "red"
+    }
+   ],
+   "source": "Time, February 1991"
+  },
+  {
+   "type": "photo",
+   "say": "That's close. That's *really* close. But the crown was gone, and Sears never got it back.",
+   "item": "https://www.loc.gov/item/2011635601/",
+   "caption": "An American shopping mall"
+  },
+  {
+   "type": "timeline",
+   "say": "Now look at the calendar. |Ninety-one, Sears loses the crown. |Ninety-three, the catalog closes. And Amazon? Amazon opens for business in July of |ninety-*five*.",
+   "title": "So who came first?",
+   "events": [
+    {
+     "year": "1991",
+     "text": "Walmart passes Sears"
+    },
+    {
+     "year": "1993",
+     "text": "Sears closes the catalog"
+    },
+    {
+     "year": "1995",
+     "text": "Amazon opens"
+    }
+   ],
+   "source": "Time, 1991; UPI, 1993; Amazon SEC filing, 1997"
+  },
+  {
+   "type": "card",
+   "say": "So whatever knocked Sears off the top, |it wasn't a *website*.",
+   "lines": [
+    "Whatever it was,",
+    "it wasn't a *website*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "Then came the worst year in the company's history. In nineteen ninety-two, Sears lost |three point nine *billion* dollars.",
+   "kicker": "Sears in 1992",
+   "value": 3.9,
+   "prefix": "-$",
+   "suffix": " billion",
+   "decimals": 1,
+   "label": "the worst year it ever had",
+   "tone": "red",
+   "source": "Roanoke Times, February 1993"
+  },
+  {
+   "type": "map",
+   "say": "Part of that was accounting. And part of it was a hurricane. Andrew hit |Florida, then |Louisiana, and guess who owned the insurance company. Yep. Allstate was a Sears business.",
+   "title": "Hurricane Andrew, August 1992",
+   "highlight": {
+    "Florida": "red",
+    "Louisiana": "red"
+   },
+   "source": "Roanoke Times, February 1993"
+  },
+  {
+   "type": "chapter",
+   "say": "A loss that size needs an answer. So, decision two. |Close the |book.",
+   "number": 2,
+   "title": "Close the book",
+   "line": "January 25, *1993*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "That morning, Sears announced the end of the big catalog. After about a century, the book that *built* the company was done.",
+   "item": "https://www.loc.gov/item/il0737/",
+   "caption": "The Sears mail-order plant, Chicago",
+   "look": "full",
+   "source": "UPI, January 25, 1993"
+  },
+  {
+   "type": "stat",
+   "say": "Same day, same announcement. A hundred and thirteen stores, closing. And |fifty *thousand* jobs, gone.",
+   "kicker": "Announced in one day",
+   "value": 50000,
+   "label": "jobs cut, plus 113 stores",
+   "tone": "red",
+   "source": "UPI, January 25, 1993"
+  },
+  {
+   "type": "bars",
+   "say": "Now, let's be fair to the people in that room. The catalog really was bleeding. It was losing somewhere between |a hundred thirty-five and |a hundred seventy-five million dollars a year.",
+   "title": "Catalog losses per year, after tax",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "In a good year",
+     "value": 135,
+     "tone": "gold"
+    },
+    {
+     "label": "In a bad year",
+     "value": 175,
+     "tone": "red"
+    }
+   ],
+   "source": "Roanoke Times, January 26, 1993"
+  },
+  {
+   "type": "card",
+   "say": "So on paper, it's easy. Stop the bleeding, save the stores. |I'd probably have voted for it.",
+   "lines": [
+    "Stop the bleeding,",
+    "save the *stores*"
+   ]
+  },
+  {
+   "type": "squares",
+   "say": "But look at the *size* of the thing they cut. |Three point three billion dollars in sales. Four years later, Amazon's entire year came to |a hundred forty-eight *million*.",
+   "title": "One year of sales, to scale",
+   "unit": "Area shows sales, not adjusted for inflation",
+   "items": [
+    {
+     "label": "Sears catalog, 1992",
+     "value": 3300,
+     "tone": "red",
+     "show": "$3.3 billion"
+    },
+    {
+     "label": "Amazon, 1997",
+     "value": 148,
+     "tone": "ink",
+     "show": "$148 million"
+    }
+   ],
+   "source": "UPI, 1993; Amazon 10-K"
+  },
+  {
+   "type": "line",
+   "say": "After that, Amazon grew like crazy. And it *still* didn't pass the old catalog until two thousand two.",
+   "title": "Amazon sales, billions of dollars",
+   "points": [
+    [
+     1997,
+     0.148
+    ],
+    [
+     1998,
+     0.61
+    ],
+    [
+     1999,
+     1.64
+    ],
+    [
+     2000,
+     2.762
+    ],
+    [
+     2001,
+     3.122
+    ],
+    [
+     2002,
+     3.933
+    ]
+   ],
+   "min": 0,
+   "max": 4,
+   "decimals": 1,
+   "source": "Amazon 10-K, 2001 and 2002"
+  },
+  {
+   "type": "card",
+   "say": "Nine years. That's how long the future needed |to catch up with something Sears had already *thrown out*.",
+   "lines": [
+    "The future needed",
+    "*nine years* to catch up"
+   ],
+   "beat": true,
+   "source": "UPI, 1993; Amazon 10-K, 2002. Not adjusted for inflation."
+  },
+  {
+   "type": "bars",
+   "say": "And don't let anybody tell you catalogs were dead. In nineteen ninety-three, |J. C. Penney sold three and a half *billion* dollars through its catalog. |Fingerhut and |Spiegel did around one and a half each.",
+   "title": "Catalog sales, 1993",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "J.C. Penney",
+     "value": 3.5,
+     "tone": "red"
+    },
+    {
+     "label": "Fingerhut",
+     "value": 1.6,
+     "tone": "gold"
+    },
+    {
+     "label": "Spiegel",
+     "value": 1.5,
+     "tone": "ink"
+    }
+   ],
+   "source": "Southeast Missourian, 1994"
+  },
+  {
+   "type": "photo",
+   "say": "The thing is, Sears didn't just lose a book. It lost a habit. Take an order from somebody far away, find it, pack it, and get it to their door.",
+   "item": "https://www.loc.gov/item/2016865322/",
+   "look": "cut",
+   "caption": "Parcel post truck, 1914"
+  },
+  {
+   "type": "card",
+   "say": "Thirty months later, a brand-new bookseller put up a website, and started learning that exact habit. |From *zero*.",
+   "lines": [
+    "30 months later:",
+    "starting from *zero*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Would Sears have turned into Amazon? Honestly, probably not. Big companies almost never reinvent themselves. But it was holding the best ticket anybody had, and it tore it up.",
+   "item": "https://www.loc.gov/item/2017813410/",
+   "look": "cut",
+   "caption": "Rural mail carrier, Wisconsin, 1941"
+  },
+  {
+   "type": "list",
+   "say": "Oh, and the financial supermarket? Gone almost as fast as it came. |Dean Witter and Discover, spun off in ninety-three. |Allstate, in ninety-five.",
+   "title": "The empire, given back",
+   "points": [
+    "Dean Witter + Discover: *1993*",
+    "Allstate: *1995*"
+   ],
+   "source": "American Banker; Roanoke Times, 1995"
+  },
+  {
+   "type": "card",
+   "say": "So by the middle of the nineties, no brokers, and no book. |Sears had *stores*. That was it.",
+   "lines": [
+    "No brokers. No book.",
+    "Just *stores*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Which is what makes decision three so weird. |Stop |*feeding* the stores.",
+   "number": 3,
+   "title": "Starve the stores",
+   "line": "After *2005*"
+  },
+  {
+   "type": "stat",
+   "say": "In two thousand five, Sears merges with Kmart. Together, they're running almost |thirty-eight hundred stores in the U.S. and Canada.",
+   "kicker": "In early 2006",
+   "value": 3770,
+   "label": "stores in the US and Canada",
+   "tone": "ink",
+   "source": "Sears Holdings 10-K, fiscal 2005"
+  },
+  {
+   "type": "card",
+   "say": "Quick vocabulary word. |*Buyback*. That's when a company takes its cash and |buys its own shares. There are fewer shares after that, so everybody who's left owns a bigger slice.",
+   "lines": [
+    "*Buyback:*",
+    "buying your own shares"
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "Okay. Now follow the cash. In fiscal two thousand seven, the company spent |two point nine *billion* dollars on its own shares. And on stores and equipment? |Five hundred seventy million.",
+   "title": "Where the cash went, fiscal 2007",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "Buying its own shares",
+     "value": 2900,
+     "tone": "red"
+    },
+    {
+     "label": "Stores and equipment",
+     "value": 570,
+     "tone": "ink"
+    }
+   ],
+   "source": "Sears Holdings 10-K, fiscal 2008"
+  },
+  {
+   "type": "blocks",
+   "say": "That's |*five* dollars for buybacks, for every |*one* dollar that went into the actual business.",
+   "title": "For every dollar put into the stores",
+   "unit": "one bill = one dollar",
+   "icon": "bill",
+   "items": [
+    {
+     "label": "Buybacks",
+     "value": 5,
+     "tone": "red",
+     "show": "$5"
+    },
+    {
+     "label": "The stores",
+     "value": 1,
+     "tone": "teal",
+     "show": "$1"
+    }
+   ],
+   "source": "Sears Holdings 10-K, fiscal 2008. Our calculation."
+  },
+  {
+   "type": "stat",
+   "say": "And it wasn't a one-time thing. In about three years, the buybacks added up to |four point nine *billion*.",
+   "kicker": "Buybacks, 2005 to 2008",
+   "value": 4.9,
+   "prefix": "$",
+   "suffix": " billion",
+   "decimals": 1,
+   "label": "spent on its own shares",
+   "tone": "red",
+   "source": "Sears Holdings 8-K, December 2008"
+  },
+  {
+   "type": "card",
+   "say": "Now, a buyback can be a perfectly smart move, if the business underneath is healthy. |You get a bigger slice. |But a bigger slice of *what*?",
+   "lines": [
+    "A bigger slice",
+    "of *what?*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "And you didn't need a finance degree to see it. You could see it in the lights, and the floors, and the shelves.",
+   "item": "https://www.loc.gov/item/2018700049/",
+   "look": "full",
+   "caption": "A nearly abandoned mall, New York, 2018"
+  },
+  {
+   "type": "blocks",
+   "say": "One Morgan Stanley analyst figured Sears was putting |about two dollars a year into each square foot. Its rivals? |Six to *eight*.",
+   "title": "Yearly spending per square foot",
+   "unit": "one bill = one dollar, rivals at the midpoint",
+   "icon": "bill",
+   "items": [
+    {
+     "label": "Sears",
+     "value": 2,
+     "tone": "red",
+     "show": "about $2"
+    },
+    {
+     "label": "Target, Walmart",
+     "value": 7,
+     "tone": "teal",
+     "show": "$6 to $8"
+    }
+   ],
+   "source": "Morgan Stanley estimate, reported by Reuters, 2009"
+  },
+  {
+   "type": "bars",
+   "say": "And by the last full year before the end, |Best Buy was spending more than fifteen dollars. Sears was down to |ninety-one *cents*.",
+   "title": "Spending per square foot, per year",
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Best Buy",
+     "value": 15.36,
+     "tone": "ink"
+    },
+    {
+     "label": "Sears and Kmart",
+     "value": 0.91,
+     "tone": "red"
+    }
+   ],
+   "source": "USA Today, June 2018"
+  },
+  {
+   "type": "stat",
+   "say": "After two thousand ten, the company lost money every single year. All together, |more than ten *billion* dollars.",
+   "kicker": "Losses, 2011 to 2018",
+   "value": 10,
+   "prefix": "$",
+   "suffix": " billion+",
+   "label": "and not one good year",
+   "tone": "red",
+   "source": "Associated Press, October 2018"
+  },
+  {
+   "type": "photo",
+   "say": "October fifteenth, two thousand eighteen. Bankruptcy. This company once had three hundred fifty thousand workers. Now it had sixty-eight thousand.",
+   "item": "https://www.loc.gov/item/2021636625/",
+   "caption": "Sears Tower, 1974",
+   "pace": "slow",
+   "source": "Associated Press, October 2018"
+  },
+  {
+   "type": "picto",
+   "say": "Out of every hundred jobs, |*nineteen* were left.",
+   "title": "Sears jobs left at the bankruptcy",
+   "count": 19,
+   "total": 100,
+   "label": "jobs were left",
+   "icon": "person",
+   "tone": "red",
+   "source": "Associated Press, October 2018. Our calculation."
+  },
+  {
+   "type": "stat",
+   "say": "And today? In the whole United States, there are |*five*. Five Sears department stores.",
+   "kicker": "Still open today",
+   "value": 5,
+   "label": "Sears stores in the entire US",
+   "tone": "ink",
+   "beat": true,
+   "source": "Yahoo Finance, 2026"
+  },
+  {
+   "type": "chapter",
+   "say": "So. |Who |*did* it?",
+   "title": "Who did it?",
+   "line": "The whole case, one *line*",
+   "mood": "slow"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighty-one, Sears goes shopping for a stockbroker. |Ninety-one, Walmart takes the crown. |Ninety-three, the catalog closes. |Ninety-five, Amazon opens. |Two thousand two, Amazon finally passes the old catalog. |And by two thousand seven, it's five dollars for buybacks, and one for the stores.",
+   "title": "The whole case",
+   "events": [
+    {
+     "year": "1981",
+     "text": "Sears buys a stockbroker"
+    },
+    {
+     "year": "1991",
+     "text": "Walmart takes the crown"
+    },
+    {
+     "year": "1993",
+     "text": "The catalog closes"
+    },
+    {
+     "year": "1995",
+     "text": "Amazon opens"
+    },
+    {
+     "year": "2002",
+     "text": "Amazon passes the old catalog"
+    },
+    {
+     "year": "2007",
+     "text": "$5 to buybacks, $1 to stores"
+    }
+   ],
+   "source": "Time; UPI; Amazon and Sears Holdings SEC filings"
+  },
+  {
+   "type": "photo",
+   "say": "Amazon didn't break into this house. The door was wide open, and the place was already half empty.",
+   "item": "https://www.loc.gov/item/2017821220/",
+   "look": "full",
+   "caption": "Sears, Syracuse, New York, 1941"
+  },
+  {
+   "type": "list",
+   "say": "And I keep coming back to this. None of those three decisions looked *stupid*. |Finance was booming. |The catalog was losing money. |Buybacks were normal.",
+   "title": "Why nobody said stop",
+   "points": [
+    "Finance was *booming*",
+    "The catalog lost money",
+    "Buybacks were *normal*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Each one was good for that year. |And none of them was any good for the next *twenty*.",
+   "lines": [
+    "Good for the year",
+    "bad for the next *twenty*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "The old Sears did the exact opposite. Twice, in nineteen thirteen and again in nineteen twenty-five, it went where its customers were headed, *before* it had to.",
+   "item": "https://www.loc.gov/item/il0736/",
+   "caption": "The Sears mail-order plant, Chicago"
+  },
+  {
+   "type": "photo",
+   "say": "So, remember those two women in New Mexico? They never had to go to Sears. |Sears came to *them*.",
+   "item": "https://www.loc.gov/item/2016865324/",
+   "look": "cut",
+   "caption": "Rural free delivery, 1914"
+  },
+  {
+   "type": "card",
+   "say": "One last thing. In November of two thousand eighteen, a few weeks after that bankruptcy, |Amazon mailed something new to millions of homes. |A toy catalog. On *paper*.",
+   "lines": [
+    "Amazon mailed out",
+    "a *paper* catalog"
+   ],
+   "beat": true,
+   "pace": "slow",
+   "source": "CNBC and The Washington Post, November 2018"
+  },
+  {
+   "type": "card",
+   "say": "The future didn't kill Sears. |Sears already *had* the future. |It just canceled it.",
+   "lines": [
+    "Sears *had* the future",
+    "then *canceled* it"
+   ],
+   "pace": "slow"
+  }
+ ]
+}

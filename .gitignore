@@ -1,0 +1,9 @@
+node_modules/
+model/
+out/
+public/*
+!public/art/
+!public/sfx/
+.voice/
+.photos/
+__pycache__/
