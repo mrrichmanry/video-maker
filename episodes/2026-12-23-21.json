@@ -177,7 +177,7 @@
   },
   {
    "type": "card",
-   "say": "And here's an awkward detail. Mitchell was also |a director of the New York *Fed*, the bank that was supposed to keep things steady.",
+   "say": "And here's an awkward detail. Mitchell wasn't just any banker. He was also |a director of the New York *Fed*, the bank that was supposed to keep things steady.",
    "lines": [
     "Also a director",
     "of the New York *Fed*"
@@ -501,7 +501,7 @@
   },
   {
    "type": "stat",
-   "say": "By the middle of November, the Dow had lost |almost *half* its value.",
+   "say": "And it didn't stop there. By the middle of November, the Dow had lost |almost *half* its value.",
    "kicker": "By mid-November 1929",
    "value": 50,
    "suffix": "%",
@@ -681,7 +681,7 @@
   },
   {
    "type": "card",
-   "say": "Economists still argue about it. Some, like Allan Meltzer, say the crash was |a *symptom* of a slowdown that had already started that summer, not the cause of it.",
+   "say": "Economists still argue about it, nearly a hundred years later. Some, like Allan Meltzer, say the crash was |a *symptom* of a slowdown that had already started that summer, not the cause of it.",
    "lines": [
     "A symptom",
     "not the *cause*"
@@ -689,27 +689,8 @@
    "source": "Federal Reserve History, Stock Market Crash of 1929"
   },
   {
-   "type": "list",
-   "say": "The Fed's historians draw two lessons. |Central banks should be careful about chasing stock prices, because bubbles are hard to *spot*. And |the damage can be contained, by making sure banks have the cash they need.",
-   "title": "The Fed's two lessons",
-   "points": [
-    "Bubbles are hard to *spot*",
-    "Keep the banks *supplied*"
-   ],
-   "source": "Federal Reserve History, Stock Market Crash of 1929"
-  },
-  {
-   "type": "quote",
-   "say": "irrational exuberance",
-   "text": "irrational exuberance",
-   "by": "Fed Chairman Alan Greenspan, December 5, 1996",
-   "reader": "man",
-   "pace": "slow",
-   "source": "Federal Reserve History, Stock Market Crash of 1929"
-  },
-  {
    "type": "card",
-   "say": "Those two words came from Alan Greenspan in nineteen ninety-six. |Sixty-seven years after the crash, the Fed was still asking the same *question*. How do you tell when prices have gone too far?",
+   "say": "In nineteen ninety-six, Fed Chairman Alan Greenspan wondered aloud about irrational exuberance in the markets. |Sixty-seven years after the crash, the Fed was still asking the same *question*. How do you tell when prices have gone too far?",
    "lines": [
     "Still asking",
     "the same *question*"
@@ -718,7 +699,7 @@
   },
   {
    "type": "photo",
-   "say": "Every crash ends the same way, with somebody sweeping up the floor. And crashes keep coming. In October nineteen eighty-seven, the Dow fell twenty-two point six percent in a single day, more than either day in nineteen twenty-nine.",
+   "say": "Every crash ends the same way, with somebody sweeping up the floor and everybody wondering what happened. And crashes keep coming. In October nineteen eighty-seven, the Dow fell twenty-two point six percent in a single day, more than either day in nineteen twenty-nine.",
    "item": "https://www.loc.gov/item/2013646362/",
    "caption": "Sweeping up the Stock Exchange floor, 1908",
    "source": "Federal Reserve History, Stock Market Crash of 1929"
