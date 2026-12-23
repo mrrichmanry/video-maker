@@ -413,7 +413,7 @@
   },
   {
    "type": "stat",
-   "say": "One example comes from a magazine in August eighteen ninety-four. A two-room apartment in an attic was listed at |seven dollars and fifty *cents* a month.",
+   "say": "One example comes from a magazine in August eighteen ninety-four. A two-room apartment in an attic was listed at |seven dollars and fifty *cents* in rent.",
    "kicker": "A two-room attic flat",
    "value": 7.5,
    "prefix": "$",
@@ -779,9 +779,9 @@
   },
   {
    "type": "photo",
-   "say": "Today, the old town is a national historical park. It isn't a company town anymore, but you can still walk its streets. The brick houses, the hotel and the clock tower are still standing.",
+   "say": "Today, the old town is a national historical park. It isn't a company town anymore, but you can still walk its streets. And old photos like this one show the shops where the cars were actually built. The brick houses, the hotel and the clock tower are still standing.",
    "item": "https://www.loc.gov/item/il0377/",
-   "caption": "The Pullman industrial complex, Chicago",
+   "caption": "The tin shop at the Pullman works",
    "source": "NPS, A Brief Overview of the Pullman Story"
   },
   {
