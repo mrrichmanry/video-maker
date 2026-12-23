@@ -78,7 +78,7 @@
   },
   {
    "type": "card",
-   "say": "Ferries worked, mostly. But they |depended on the *river*. You waited for the boat, you crowded on, and you hoped the water cooperated.",
+   "say": "Ferries worked, mostly. But they |depended on the *river*. You waited for the boat, you crowded on, and you hoped the water cooperated. And when the weather turned bad, so did the trip.",
    "lines": [
     "Ferries",
     "at the river's *mercy*"
@@ -104,7 +104,7 @@
   },
   {
    "type": "card",
-   "say": "And there was real money at stake. Two growing cities, |one river, and nothing *fixed* connecting them. Every trip across was a delay for workers and for business.",
+   "say": "And there was real money at stake. Two growing cities, |one river, and nothing *fixed* connecting them. Every trip across was a delay for workers and for business. A bridge would change that for good.",
    "lines": [
     "Two cities",
     "*no* bridge"
@@ -206,7 +206,7 @@
   },
   {
    "type": "card",
-   "say": "In the summer of eighteen seventy-two, Washington Roebling got it himself. |He was left *permanently* paralyzed. The chief engineer couldn't walk to his own job site.",
+   "say": "In the summer of eighteen seventy-two, Washington Roebling got it himself. |He was left *permanently* paralyzed. The chief engineer couldn't walk to his own job site. It was a brutal turn for the family.",
    "lines": [
     "Summer 1872",
     "*paralyzed*"
@@ -513,6 +513,14 @@
   },
   {
    "type": "card",
+   "say": "Think about it the way a city does. |The return isn't in the toll *booth*. It's in the trips, the jobs and the businesses on both sides of the river.",
+   "lines": [
+    "The return isn't",
+    "in the toll *booth*"
+   ]
+  },
+  {
+   "type": "card",
    "say": "The deck was split up. There were |two elevated railroad tracks, two trolley tracks, a single-lane road, and a fifteen-foot *walkway* up the middle.",
    "lines": [
     "Rails, trolleys",
@@ -561,7 +569,7 @@
   },
   {
    "type": "photo",
-   "say": "The promenade was a busy place. Photographers kept coming back to shoot the crowds walking between the cables, high over the river.",
+   "say": "The promenade was a busy place. Photographers kept coming back to shoot the crowds walking between the cables, high over the river. Above them, the two stone towers rose at each end.",
    "item": "https://www.loc.gov/item/2002706694/",
    "caption": "On the promenade, 1898"
   },
@@ -675,6 +683,14 @@
    ]
   },
   {
+   "type": "card",
+   "say": "So the real price of the Brooklyn Bridge isn't one number. |It's a bill that keeps *coming*, one generation after another.",
+   "lines": [
+    "Not one number",
+    "a bill that keeps *coming*"
+   ]
+  },
+  {
    "type": "photo",
    "say": "And the work hasn't stopped. In twenty nineteen, the city started another big job, strengthening the stone towers and the old arches underneath. A hundred forty years later, the towers still need care.",
    "item": "https://www.loc.gov/item/2021644133/",
@@ -683,7 +699,7 @@
   },
   {
    "type": "photo",
-   "say": "And from the top of a tower, the view still makes people stop. Then the honors started coming in.",
+   "say": "And from the top of a tower, the view over the river still makes people stop and stare. Then the honors started coming in.",
    "item": "https://www.loc.gov/item/2004673010/",
    "caption": "New York from the bridge tower, 1907",
    "source": "NYC Department of Transportation, Brooklyn Bridge"
@@ -726,7 +742,7 @@
   },
   {
    "type": "card",
-   "say": "It never paid itself back. |It didn't *have* to.",
+   "say": "It never paid itself back in pennies. |It didn't *have* to. It paid back in everything else.",
    "lines": [
     "It never paid back",
     "it didn't *have* to"
