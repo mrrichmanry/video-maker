@@ -160,15 +160,10 @@
     37.6
    ],
    "countries": {
-    "United States of America": "ink",
-    "Mexico": "gold"
+    "United States of America": "gold",
+    "Mexico": "teal"
    },
    "points": [
-    {
-     "lon": -115.14,
-     "lat": 36.17,
-     "label": "Las Vegas"
-    },
     {
      "lon": -114.74,
      "lat": 36.02,
@@ -516,13 +511,11 @@
    "source": "Bureau of Reclamation, Hoover Dam fatalities"
   },
   {
-   "type": "picto",
+   "type": "stat",
    "say": "But that doesn't mean nobody died. The official count is |ninety-six *industrial* deaths. Drownings, blasting, falling rock.",
-   "title": "Official deaths building the dam",
-   "count": 96,
-   "total": 100,
-   "label": "industrial deaths, official count",
-   "icon": "person",
+   "kicker": "Official count",
+   "value": 96,
+   "label": "industrial deaths building the dam",
    "tone": "red",
    "source": "Bureau of Reclamation, Hoover Dam fatalities"
   },
@@ -669,15 +662,8 @@
    "source": "Bureau of Reclamation, Hoover Dam power FAQs"
   },
   {
-   "type": "photo",
-   "say": "By nineteen thirty-nine, the plant could make about seven hundred five thousand kilowatts. That made it the biggest hydroelectric plant in the world.",
-   "item": "https://www.loc.gov/item/2011633448/",
-   "caption": "Aerial view of Hoover Dam, 1980",
-   "source": "Bureau of Reclamation, The Boulder Canyon Project"
-  },
-  {
    "type": "card",
-   "say": "It held that title |until nineteen forty-nine, when |Grand Coulee Dam in Washington *passed* it.",
+   "say": "By nineteen thirty-nine, it was |the biggest hydroelectric plant in the world. It held that title |until nineteen forty-nine, when Grand Coulee Dam in Washington *passed* it.",
    "lines": [
     "World's biggest",
     "until *1949*"
