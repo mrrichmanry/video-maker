@@ -310,7 +310,7 @@
   },
   {
    "type": "card",
-   "say": "The final version came back to the House on December twenty-second, and the House accepted it that day. |The Senate voted the next *morning*. Senators wanted to get home for Christmas, and they almost made it.",
+   "say": "The final version came back to the House on December twenty-second, and the House accepted it that day. |The Senate voted the next *day*. Senators wanted to get home for Christmas, and they almost made it.",
    "lines": [
     "December 22",
     "the *House* agrees"
@@ -425,7 +425,7 @@
    "title": "Cities chosen, April 2, 1914",
    "count": 12,
    "total": 37,
-   "label": "out of 37 that applied",
+   "label": "that applied",
    "icon": "store",
    "tone": "teal",
    "source": "Federal Reserve History, The Fed's Formative Years"
@@ -697,7 +697,7 @@
   },
   {
    "type": "card",
-   "say": "The man who pushed the law through was the Fed's chairman, |Marriner *Eccles*. He was a banker from Utah, and he'd run the Fed until nineteen forty-eight.",
+   "say": "The man who pushed the law through was the head of the Fed, |Marriner *Eccles*. He was a banker from Utah, and he'd run the Fed until nineteen forty-eight.",
    "lines": [
     "Pushed by",
     "*Marriner Eccles*"
