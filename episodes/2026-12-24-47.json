@@ -1,0 +1,633 @@
+{
+ "title": "Gold or Silver? In 1896, America Fought an Election Over Its Money.",
+ "description": "Falling prices squeezed farmers, and the free silver movement wanted more silver coined. The 1890 Sherman Silver Purchase Act drained the Treasury's gold, and the Panic of 1893 followed, with unemployment above 11% for years. In 1896, William Jennings Bryan's Cross of Gold speech won him the Democratic nomination, but William McKinley won the White House. Then new gold from Canada, South Africa and Alaska settled the fight, and the Gold Standard Act passed in 1900.\n\nSources: Federal Reserve Bank of Richmond; Federal Reserve Bank of New York, Liberty Street Economics; Library of Congress.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "1896 election",
+  "William Jennings Bryan",
+  "Cross of Gold",
+  "free silver",
+  "Panic of 1893",
+  "William McKinley",
+  "gold standard",
+  "American history"
+ ],
+ "thumb": [
+  "Gold or silver?",
+  "1896"
+ ],
+ "thumb_item": "https://www.loc.gov/item/93500896/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In eighteen ninety-six, Americans went to the polls over a question that sounds strange today. What should our money be made of? Gold, or silver? It wasn't a small question. It decided who'd win and who'd lose.",
+   "item": "https://www.loc.gov/item/93500896/",
+   "caption": "16 to 1, the speech that won the nomination",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On one side was a young speaker from the Democratic Party. |On the other, a Republican who swore by *gold*. It got loud, and it split families, towns and even the parties themselves.",
+   "lines": [
+    "Gold or",
+    "*silver?*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "card",
+   "say": "Behind it all was a brutal depression, |and a run on the government's *gold*. Jobs disappeared, and nobody in Washington seemed to know what to do.",
+   "lines": [
+    "Panic",
+    "*first*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "photo",
+   "say": "And at the center of it was a speech so famous that people still quote it. It came from this man, William Jennings Bryan. He was young, he was loud, and he could hold a crowd for hours.",
+   "item": "https://www.loc.gov/item/2018757413/",
+   "caption": "William Jennings Bryan, 1896"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The money. |The panic. |The speech. And |the *vote*.",
+   "title": "Gold vs. silver, start to finish",
+   "points": [
+    "The *money*",
+    "The *panic*",
+    "The *speech*",
+    "The *vote*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, a quick lesson in how American money used to work. |The |*money*.",
+   "number": 1,
+   "title": "The money",
+   "line": "1792 to *1890*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Back in seventeen ninety-two, the first Mint Act tied the dollar to *both* metals, gold and silver. That's called bimetallism.",
+   "lines": [
+    "Two",
+    "*metals*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "card",
+   "say": "Here's the idea. |Paper money was a promise. |You could take it to the Treasury and swap it for a fixed amount of *metal*. As long as people trusted that promise, the paper worked just like gold or silver.",
+   "lines": [
+    "Paper is",
+    "*a promise*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "bars",
+   "say": "It set a ratio. |Fifteen grains of silver were worth one grain of gold. In eighteen thirty-four, Congress changed it to |about sixteen to *one*. It's a small change, but it mattered.",
+   "title": "Silver per unit of gold",
+   "items": [
+    {
+     "label": "1792",
+     "value": 15,
+     "tone": "teal"
+    },
+    {
+     "label": "1834",
+     "value": 16,
+     "tone": "gold"
+    }
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "card",
+   "say": "That number, sixteen to one, |would become a rallying cry sixty years *later*. Remember it.",
+   "lines": [
+    "Sixteen",
+    "*to one*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "card",
+   "say": "Then came the Coinage Act of eighteen seventy-three. |It made no provision for minting silver *coins*. That would matter later.",
+   "lines": [
+    "Silver",
+    "*dropped*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "Silver miners and their friends never forgot it. Cartoonists had fun with them, too. This one from eighteen ninety-five is called The free silver Moses. They wanted silver back.",
+   "item": "https://www.loc.gov/item/2016679867/",
+   "caption": "The free silver Moses, 1895"
+  },
+  {
+   "type": "card",
+   "say": "Mining had built whole towns in the West. |And the people who lived there wanted silver to be money *again*. For them, it wasn't a theory. It was their living.",
+   "lines": [
+    "Silver",
+    "*country*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "This view from eighteen ninety-three shows gold and silver mining in Colorado, following a vein deep into the rock. It's hard, dangerous work, and it doesn't pay if nobody wants the metal.",
+   "item": "https://www.loc.gov/item/2018696608/",
+   "caption": "Gold and silver mining, Colorado, 1893"
+  },
+  {
+   "type": "card",
+   "say": "Prices were falling for years. |Economists call that deflation, |and it was hard on anyone who owed *money*. Your debt stayed the same. But the money to pay it got harder to earn.",
+   "lines": [
+    "Falling",
+    "*prices*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "card",
+   "say": "Farmers were hit hardest. |Many had borrowed money, and now their crops sold for *less*. That's a bad spot to be in, because every year the same debt took more and more crops to pay off.",
+   "lines": [
+    "Squeezed",
+    "*farmers*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "And farmers weren't the only ones angry. Silver miners out west wanted more silver bought. These are the silver mines at Aspen, Colorado. Out in the mining states and on the plains, free silver was more than an idea. It was hope.",
+   "item": "https://www.loc.gov/item/2008678057/",
+   "caption": "Aspen silver mines, Colorado"
+  },
+  {
+   "type": "card",
+   "say": "So the free silver movement had a simple idea. |Coin more silver, put more money out there, and prices would rise. |Debts would be easier to *pay*. That's inflation, on purpose.",
+   "lines": [
+    "Free",
+    "*silver*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "Its critics thought it was a trick. This cartoon from eighteen ninety-five is called The financial fakir fooling the farmers. Both sides thought the other was lying.",
+   "item": "https://www.loc.gov/item/2012648634/",
+   "caption": "The financial fakir fooling the farmers, 1895"
+  },
+  {
+   "type": "stat",
+   "say": "In eighteen ninety, Congress passed the Sherman Silver Purchase Act. It made the government buy an extra |four and a half million ounces of silver every *month*. That's a lot of silver.",
+   "kicker": "Silver bought a month",
+   "value": 4.5,
+   "suffix": " million",
+   "decimals": 1,
+   "label": "ounces of silver a month",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "card",
+   "say": "And here's the catch. |The government paid for that silver with paper money, |and people could turn that paper in for silver, or for *gold*. Guess which metal people asked for.",
+   "lines": [
+    "The",
+    "*catch*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "chapter",
+   "say": "Guess which one people wanted. |The |*panic*.",
+   "number": 2,
+   "title": "The panic",
+   "line": "1893 to *1894*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "In March eighteen ninety-three, Grover Cleveland was sworn in for his second term as president. Huge crowds filled the Capitol grounds. He didn't know what was coming.",
+   "item": "https://www.loc.gov/item/00650948/",
+   "caption": "Cleveland's second inauguration, 1893"
+  },
+  {
+   "type": "card",
+   "say": "Just weeks later, on April twenty-second, |the Treasury secretary, John Carlisle, announced that the government's gold had dwindled to unusually low *levels*. That's not what you want to hear.",
+   "lines": [
+    "Gold",
+    "*running low*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "card",
+   "say": "Why did that matter so much? |If the gold ran out, the government couldn't keep its promise to swap paper for *gold*. People rushed to get theirs while they still could. It's the same thing that happens in a bank run, just with a whole country.",
+   "lines": [
+    "Why gold",
+    "*mattered*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "photo",
+   "say": "The Treasury kept its gold and silver in vaults like this one, photographed years later, in nineteen fourteen. When the vaults ran low, everybody noticed.",
+   "item": "https://www.loc.gov/item/2016852687/",
+   "caption": "A Treasury gold and silver vault, 1914"
+  },
+  {
+   "type": "photo",
+   "say": "Two days later, President Cleveland issued a statement. The Treasury's notes, he said, would be paid in nothing but gold. He wanted to calm everyone down.",
+   "item": "https://www.loc.gov/item/2001696910/",
+   "caption": "President Grover Cleveland"
+  },
+  {
+   "type": "card",
+   "say": "It didn't calm anyone down. |Less than two weeks after the Treasury's announcement, |the stock market *crashed*. Panic spread fast, from Washington to Wall Street and then out to the rest of the country.",
+   "lines": [
+    "The",
+    "*crash*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "photo",
+   "say": "This is the New York Stock Exchange on the morning of Friday, May fifth, eighteen ninety-three. The papers called it the recent panic. Look at that crowd. Everyone's trying to sell at once.",
+   "item": "https://www.loc.gov/item/2003688493/",
+   "caption": "Panic at the Stock Exchange, May 1893"
+  },
+  {
+   "type": "card",
+   "say": "One big company, the National Cordage Company, had tried to corner the rope *market*. It failed, and so did plenty of railroads. It made things much worse, because nobody knew which company would be the next to go under.",
+   "lines": [
+    "Rope and",
+    "*rails*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "card",
+   "say": "Then came a wave of failures, |at banks and businesses all over the *country*. It was a hard time to be looking for work.",
+   "lines": [
+    "Banks",
+    "*fail*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "photo",
+   "say": "People blamed the president. This card, Cleveland Soup, eighteen ninety-three, says strikes, lockouts, no work. That's a rough way to be remembered.",
+   "item": "https://www.loc.gov/item/2008680546/",
+   "caption": "Cleveland Soup, 1893"
+  },
+  {
+   "type": "card",
+   "say": "Railroads went bankrupt. Businesses failed. |And families who'd never been out of work before suddenly couldn't find a *job*. It wasn't just Wall Street's problem anymore.",
+   "lines": [
+    "Hard",
+    "*times*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "card",
+   "say": "In August eighteen ninety-three, Cleveland called Congress back into a special session. |And Congress repealed the silver purchase law by a surprisingly lopsided *vote*. Silver fans were furious.",
+   "lines": [
+    "Repeal",
+    "*1893*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "photo",
+   "say": "To the gold side, that was a rescue. This Puck cartoon from eighteen ninety-three is called Out of the silver flood. To the silver side, it was a betrayal.",
+   "item": "https://www.loc.gov/item/2012648766/",
+   "caption": "Out of the silver flood!, 1893"
+  },
+  {
+   "type": "stat",
+   "say": "But the damage was done. From eighteen ninety-four to eighteen ninety-eight, unemployment stayed |above eleven *percent*. That's more than one in ten workers, for years.",
+   "kicker": "Unemployment, 1894-98",
+   "value": 11,
+   "suffix": "%",
+   "label": "or more, by one estimate",
+   "tone": "red",
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "photo",
+   "say": "In eighteen ninety-four, a march of jobless men called Coxey's Army headed for Washington. Here it is approaching the city, on April thirtieth. They wanted the government to help, at a time when it almost never did.",
+   "item": "https://www.loc.gov/item/91483119/",
+   "caption": "Coxey's Army approaching Washington, 1894"
+  },
+  {
+   "type": "photo",
+   "say": "Along the way, school children came out to watch the procession go by. It was quite a sight.",
+   "item": "https://www.loc.gov/item/93508608/",
+   "caption": "Children watch Coxey's Army, 1894"
+  },
+  {
+   "type": "chapter",
+   "say": "Two years later, the money fight took over a whole election. |The |*speech*.",
+   "number": 3,
+   "title": "The speech",
+   "line": "1896",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "In the summer of eighteen ninety-six, the Democrats met in Chicago to pick a candidate for *president*.",
+   "lines": [
+    "Chicago",
+    "*1896*"
+   ],
+   "source": "Library of Congress, photo and print records"
+  },
+  {
+   "type": "photo",
+   "say": "A young speaker from Nebraska got up to talk. William Jennings Bryan was just thirty-six years old.",
+   "item": "https://www.loc.gov/item/2005691030/",
+   "caption": "William Jennings Bryan speaking, 1896"
+  },
+  {
+   "type": "card",
+   "say": "He spoke for bimetallism, |which meant money backed by both gold and silver. |And he ended with a line people still *remember*.",
+   "lines": [
+    "The big",
+    "*speech*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "quote",
+   "say": "You shall not crucify mankind upon a cross of gold.",
+   "text": "You shall not crucify mankind upon a cross of gold.",
+   "by": "William Jennings Bryan, 1896",
+   "reader": "man",
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "card",
+   "say": "It became known as the Cross of Gold *speech*. And it won Bryan the Democratic nomination. Not bad for one speech.",
+   "lines": [
+    "Cross of",
+    "*Gold*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "quote",
+   "say": "When we have restored the money of the constitution all other necessary reforms will be possible.",
+   "text": "When we have restored the money of the constitution all other necessary reforms will be possible.",
+   "by": "William Jennings Bryan, Cross of Gold speech",
+   "reader": "man",
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "card",
+   "say": "But not every Democrat was on board. |Some broke away as Gold Democrats and named their own candidate. |Others joined the *Populists*. The party was coming apart, and gold Democrats in the cities felt they had no home.",
+   "lines": [
+    "A split",
+    "*party*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "card",
+   "say": "The Populist Party, and a Silver Party, ended up backing Bryan *too*. He was the free silver candidate, whatever the label. It was a strange coalition.",
+   "lines": [
+    "Everyone's",
+    "*candidate*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "His opponent was the Republican, William McKinley, a firm believer in the gold standard. He'd run a very different campaign.",
+   "item": "https://www.loc.gov/item/2018697360/",
+   "caption": "William McKinley, 1896"
+  },
+  {
+   "type": "photo",
+   "say": "The Republicans picked him in June. Puck marked the moment with this cartoon, Coronation of the autocrat of protection, June sixteenth, eighteen ninety-six. Cartoonists on both sides were having the time of their lives.",
+   "item": "https://www.loc.gov/item/2012648538/",
+   "caption": "Coronation of the autocrat of protection, 1896"
+  },
+  {
+   "type": "bars",
+   "say": "By then, the old ratio was way off. Bryan wanted |sixteen to one. But in the market, gold was worth |thirty-two times as much as *silver*. That's double. Silver had gotten a lot cheaper.",
+   "title": "Silver per unit of gold",
+   "items": [
+    {
+     "label": "Bryan's ratio",
+     "value": 16,
+     "tone": "teal"
+    },
+    {
+     "label": "Market, 1896",
+     "value": 32,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "McKinley's running mate was Garret Hobart. Posters like this one put the two men side by side. They looked like steady men.",
+   "item": "https://www.loc.gov/item/2005691981/",
+   "caption": "McKinley and Hobart, 1896"
+  },
+  {
+   "type": "photo",
+   "say": "The gold side's cartoonists went after Bryan hard. This one is called The free silver jabberwock. They didn't hold back.",
+   "item": "https://www.loc.gov/item/2012648547/",
+   "caption": "The free silver jabberwock, 1896"
+  },
+  {
+   "type": "card",
+   "say": "That gap is what scared the gold side. |They said free silver would flood the country with cheap *dollars*. Savers and lenders didn't want to be paid back in weaker money.",
+   "lines": [
+    "Cheap",
+    "*dollars*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "Puck even joked that Bryan was the ablest worker for sound money, because he scared so many voters toward gold. Sound money was what gold supporters called their side. It's a backhanded compliment, and it's a good joke.",
+   "item": "https://www.loc.gov/item/2012648481/",
+   "caption": "The ablest worker for sound money, 1896"
+  },
+  {
+   "type": "photo",
+   "say": "And this one, The silver candle and the moths, shows voters flying toward a flame. You can guess what happens to the moths.",
+   "item": "https://www.loc.gov/item/96506406/",
+   "caption": "The silver candle and the moths, 1896"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the country went to the polls. |The |*vote*.",
+   "number": 4,
+   "title": "The vote",
+   "line": "1896 to *1900*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Bryan campaigned like nobody before him. In just three months, he traveled more than |eighteen thousand *miles*. That's a staggering pace for eighteen ninety-six.",
+   "kicker": "Bryan's campaign trail",
+   "value": 18000,
+   "label": "miles in three months",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "stat",
+   "say": "Along the way, he gave |six hundred *speeches*. That's more than six speeches a day.",
+   "kicker": "Speeches given",
+   "value": 600,
+   "label": "in three months",
+   "tone": "teal",
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "His opponents mocked the tour. This cartoon is called Blowing himself around the country. He kept going anyway. He couldn't afford not to.",
+   "item": "https://www.loc.gov/item/91482121/",
+   "caption": "Blowing himself around the country, 1896"
+  },
+  {
+   "type": "photo",
+   "say": "The Republicans called McKinley the advance agent of prosperity. This cartoon shows him on the road. He promised that good times would come back, and that a sound dollar would bring the jobs with it.",
+   "item": "https://www.loc.gov/item/2012648544/",
+   "caption": "The advance-agent of prosperity, 1896"
+  },
+  {
+   "type": "card",
+   "say": "And on election day, |McKinley *won*. The Democrats were held responsible for the depression. Bryan's crusade had fallen short.",
+   "lines": [
+    "McKinley",
+    "*wins*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "photo",
+   "say": "To the gold side, McKinley and Hobart were the nation's defenders. This poster is called Our home defenders. Gold had won. For now.",
+   "item": "https://www.loc.gov/item/94513583/",
+   "caption": "Our home defenders, 1896"
+  },
+  {
+   "type": "photo",
+   "say": "The gold side's slogan was blunt. This eighteen ninety-six cartoon says it all in its title. We are not a nation of swindlers. To them, paying debts in cheaper silver dollars was a kind of cheating.",
+   "item": "https://www.loc.gov/item/97515646/",
+   "caption": "We are not a nation of swindlers!, 1896"
+  },
+  {
+   "type": "card",
+   "say": "But then something surprising happened. |New gold started pouring into the world *market*. Nobody planned it. Nobody could've.",
+   "lines": [
+    "New",
+    "*gold*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "photo",
+   "say": "There were big gold finds in Canada and South Africa. This is gold dust being loaded at Dawson City, in Canada's Klondike. The world's supply of gold started growing fast.",
+   "item": "https://www.loc.gov/item/2023635533/",
+   "caption": "Loading gold dust, Dawson City, Klondike"
+  },
+  {
+   "type": "photo",
+   "say": "Thousands headed north to dig. These prospectors are climbing the Chilkoot Pass in Alaska, bound for the Klondike gold fields. It was a brutal climb.",
+   "item": "https://www.loc.gov/item/2003677357/",
+   "caption": "Bound for the Klondike, Chilkoot Pass, 1898"
+  },
+  {
+   "type": "card",
+   "say": "And a new way of pulling gold out of rock, the cyanide process, |kept adding to the world's *supply*. The supply kept growing.",
+   "lines": [
+    "The cyanide",
+    "*process*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "photo",
+   "say": "Whole hillsides in the Klondike were stripped bare, as miners washed the dirt for gold.",
+   "item": "https://www.loc.gov/item/2023635416/",
+   "caption": "Land stripped for gold washing, Klondike"
+  },
+  {
+   "type": "card",
+   "say": "More gold meant more money. |By the election of nineteen hundred, the gold standard itself was pushing prices *up*. The thing silver was supposed to do, gold did. It's one of history's great ironies, and it took the steam out of the free silver movement.",
+   "lines": [
+    "Gold",
+    "*did it*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics, Panic of 1893"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen hundred, Congress passed the Gold Standard Act. |It locked in the gold standard by law, and gave the Treasury more ways to defend *it*. The fight was over.",
+   "lines": [
+    "Gold",
+    "*wins*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "timeline",
+   "say": "|Seventeen ninety-two, the dollar is tied to gold and silver. |Eighteen ninety-three, the panic. |Eighteen ninety-six, the Cross of Gold. And |nineteen hundred, the Gold Standard *Act*.",
+   "title": "Gold vs. silver, start to finish",
+   "events": [
+    {
+     "year": "1792",
+     "text": "Gold and silver"
+    },
+    {
+     "year": "1893",
+     "text": "The panic"
+    },
+    {
+     "year": "1896",
+     "text": "Cross of Gold"
+    },
+    {
+     "year": "1900",
+     "text": "Gold Standard Act"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "say": "The free silver dream faded after that. |But the questions Bryan raised, about debt, prices and who money is really for, |never went *away*. They still come up every time prices rise or fall too fast.",
+   "lines": [
+    "The questions",
+    "*stayed*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, Economic Brief on the 1896 election"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Falling prices can crush people in debt. |A run on reserves can start a panic. And |sometimes luck settles what politics can't, like a gold *rush*. Eighteen ninety-six taught all three.",
+   "title": "Three lessons from 1896",
+   "points": [
+    "Deflation *hurts*",
+    "Reserves *matter*",
+    "Luck *counts*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Bryan lost in eighteen ninety-six. But his Cross of Gold speech is still one of the most famous in American history.",
+   "item": "https://www.loc.gov/item/2001697076/",
+   "caption": "Bryan, the Democratic candidate, 1896"
+  }
+ ]
+}
