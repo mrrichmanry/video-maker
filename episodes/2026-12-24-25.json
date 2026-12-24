@@ -1,0 +1,775 @@
+{
+ "title": "TVA Made Electricity Cheap. Then It Cost 5 Times More.",
+ "description": "In 1933 most farms in the Tennessee Valley had no electricity. The Tennessee Valley Authority built dams like Norris and Fontana and cut power bills by up to 55%. Then coal, nuclear bets and the 1970s fuel crisis sent valley power costs up fivefold. Here's the whole story.",
+ "tags": [
+  "TVA",
+  "Tennessee Valley Authority",
+  "New Deal",
+  "Franklin Roosevelt",
+  "George Norris",
+  "Norris Dam",
+  "Fontana Dam",
+  "economic history"
+ ],
+ "thumb": [
+  "cheap power",
+  "then 5x the cost",
+  "TVA"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017775157/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In nineteen thirty-three, a lot of farms in the Tennessee Valley had no electricity at all. In Georgia, about one farm in thirty-six had power. People read by oil lamps and pumped water by hand.",
+   "item": "https://www.loc.gov/item/2010650604/",
+   "caption": "Farm work, a Rural Electrification poster",
+   "mood": "light",
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "photo",
+   "say": "So the government built its own power company. And in one Alabama town, people paid almost forty-two percent less for its electricity than for private power. It was one of the boldest experiments of the New Deal.",
+   "item": "https://www.loc.gov/item/2017878446/",
+   "caption": "TVA power lines, 1939",
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "card",
+   "say": "Decades later, the average cost of electricity in that same valley |went up *five* times over, in about ten years. So what happened in between?",
+   "lines": [
+    "Then it rose",
+    "*fivefold*"
+   ],
+   "source": "TVA, Our History, The 1970s and 80s"
+  },
+  {
+   "type": "card",
+   "say": "That's the story of the Tennessee Valley Authority. |How cheap public power got *expensive*.",
+   "lines": [
+    "How cheap power",
+    "got *expensive*"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "Let's follow it. |The shoals. |The act. |Cheap power. |The war. And |coal and *atoms*.",
+   "title": "The TVA, start to finish",
+   "points": [
+    "The *shoals*",
+    "The *act*",
+    "Cheap *power*",
+    "The *war*",
+    "Coal and *atoms*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a river that wouldn't behave. |The |*shoals*.",
+   "number": 1,
+   "title": "The shoals",
+   "line": "1916 to *1933*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On the Tennessee River in Alabama, there's a stretch called Muscle Shoals. |A series of rocks made the water shallow and *rough*. It's one of the hardest stretches of river in the South.",
+   "lines": [
+    "Muscle Shoals",
+    "*Alabama*"
+   ],
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "photo",
+   "say": "For more than a century, it blocked boats. People tried a canal and locks, and neither one really worked.",
+   "item": "https://www.loc.gov/item/2017652912/",
+   "caption": "A lock gate at Wilson Dam, 1928",
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "card",
+   "say": "Then came the First World War. America got its nitrates for explosives from Chile, |and German *submarines* could cut that off. If those ships stopped, America couldn't make enough ammunition.",
+   "lines": [
+    "Nitrates from",
+    "*Chile*"
+   ],
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "photo",
+   "say": "So the government decided to build nitrate plants at Muscle Shoals, powered by a big new dam. Construction started in nineteen eighteen. Surveys said the site had the most water power potential east of the Rockies.",
+   "item": "https://www.loc.gov/item/2007661300/",
+   "caption": "Wilson Dam, Muscle Shoals, April 1926",
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "card",
+   "say": "But the war ended before the plants made anything. |That left the government holding a hundred thirty million dollar *asset* it didn't need. It's one of the most expensive leftovers of the war.",
+   "lines": [
+    "A $130 million",
+    "*leftover*"
+   ],
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "photo",
+   "say": "The dam itself was finished in nineteen twenty-five. They named it Wilson Dam.",
+   "item": "https://www.loc.gov/item/2017652911/",
+   "caption": "The great Wilson Dam, Muscle Shoals, 1928",
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "card",
+   "say": "Then a famous buyer showed up. |Henry *Ford* wanted the whole thing. He was the richest carmaker in the world, and he had a plan.",
+   "lines": [
+    "The buyer",
+    "*Henry Ford*"
+   ],
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "bars",
+   "say": "He offered |five million dollars, for the nitrate plants and the dam's power. That's against |a hundred thirty million the government had put *in*. That's not a typo. Five.",
+   "title": "Muscle Shoals, millions of dollars",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Ford's offer",
+     "value": 5,
+     "tone": "red"
+    },
+    {
+     "label": "Government's cost",
+     "value": 130,
+     "tone": "gold"
+    }
+   ],
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "stat",
+   "say": "And Ford had big dreams for it. He pictured an industrial city at Muscle Shoals |with a million *workers*. That's bigger than almost any city in the South at the time.",
+   "kicker": "Ford's dream city",
+   "value": 1,
+   "suffix": " million",
+   "label": "workers",
+   "tone": "teal",
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "photo",
+   "say": "One senator thought Ford's price was laughable. George Norris of Nebraska. He wasn't wrong.",
+   "item": "https://www.loc.gov/item/2014693008/",
+   "caption": "Senator George W. Norris, 1913",
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "card",
+   "say": "Norris wanted the government to keep the dam and |run the power for the *public*. And he fought for it for years. He didn't think a private company should profit from a dam the public had paid for.",
+   "lines": [
+    "Keep it",
+    "*public*"
+   ],
+   "source": "TVA, Built for the People, Wilson Dam"
+  },
+  {
+   "type": "card",
+   "say": "All through the nineteen twenties, |politicians and private companies fought over Muscle *Shoals*. In the end, the politicians won. It'd take a new president to end it.",
+   "lines": [
+    "A long fight over",
+    "*Muscle Shoals*"
+   ],
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the New Deal. |The |*act*.",
+   "number": 2,
+   "title": "The act",
+   "line": "*1933*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On May eighteenth, nineteen thirty-three, Congress passed the Tennessee Valley Authority Act. |President Franklin Roosevelt signed it the same *day*. It was one of his first big New Deal laws.",
+   "lines": [
+    "May 18, 1933",
+    "the *TVA* is born"
+   ],
+   "source": "TVA, Our History, The 1930s"
+  },
+  {
+   "type": "quote",
+   "say": "A corporation clothed with the power of government.",
+   "text": "A corporation clothed with the power of government.",
+   "by": "Franklin Roosevelt",
+   "reader": "man",
+   "source": "TVA, Our History, The 1930s"
+  },
+  {
+   "type": "card",
+   "say": "And Senator Norris stood right at Roosevelt's |left *shoulder* when he signed it. He'd fought for this for years.",
+   "lines": [
+    "At FDR's",
+    "left *shoulder*"
+   ],
+   "source": "TVA, Our History, The 1930s"
+  },
+  {
+   "type": "list",
+   "say": "The law's job list was long. |Control floods. |Make the river safe for boats. |Replant forests. And |help the valley's farms and *industry*. No federal agency had ever been handed a whole river valley before.",
+   "title": "What the TVA Act asked for",
+   "points": [
+    "Control *floods*",
+    "Safe for *boats*",
+    "Replant *forests*",
+    "Help farms and *industry*"
+   ],
+   "source": "TVA, Our History, The TVA Act"
+  },
+  {
+   "type": "card",
+   "say": "And the electricity it made had to reach the valley |at rates as low as *feasible*.",
+   "lines": [
+    "Rates as low",
+    "as *feasible*"
+   ],
+   "source": "TVA, Our History, The TVA Act"
+  },
+  {
+   "type": "map",
+   "say": "The Tennessee Valley spreads across seven states. Tennessee, Alabama, Mississippi, Kentucky, Georgia, North Carolina and Virginia. That's a huge area for one agency to manage.",
+   "title": "The seven Tennessee Valley states",
+   "highlight": {
+    "Tennessee": "red",
+    "Alabama": "gold",
+    "Mississippi": "gold",
+    "Kentucky": "gold",
+    "Georgia": "gold",
+    "North Carolina": "gold",
+    "Virginia": "gold"
+   },
+   "source": "TVA, TVA History"
+  },
+  {
+   "type": "card",
+   "say": "On July thirtieth, nineteen thirty-three, the TVA board named its first big project after the senator. |Norris *Dam*.",
+   "lines": [
+    "The first big dam",
+    "*Norris* Dam"
+   ],
+   "source": "TVA, Built for the People, Norris Dam"
+  },
+  {
+   "type": "photo",
+   "say": "Work started on October first, nineteen thirty-three, on the Clinch River north of Knoxville. It was done in nineteen thirty-six. That's just a few months after the act was signed.",
+   "item": "https://www.loc.gov/item/2017775157/",
+   "caption": "Norris Dam, Tennessee",
+   "source": "TVA, Built for the People, Norris Dam"
+  },
+  {
+   "type": "stat",
+   "say": "More than five thousand people worked on it over those years. At the peak, |two thousand seven hundred fifty were on the job at once.",
+   "kicker": "Norris Dam at its peak",
+   "value": 2750,
+   "label": "workers on the job at once",
+   "tone": "gold",
+   "source": "TVA, Built for the People, Norris Dam"
+  },
+  {
+   "type": "card",
+   "say": "It's about |twenty-four *stories* tall, and more than a third of a mile across the river.",
+   "lines": [
+    "24 stories",
+    "*tall*"
+   ],
+   "source": "TVA, Built for the People, Norris Dam"
+  },
+  {
+   "type": "card",
+   "say": "And TVA built a whole town for the workers. |Norris, *Tennessee*. Not a camp to be torn down later. A real town. It's still there today.",
+   "lines": [
+    "A whole town",
+    "*Norris*, Tennessee"
+   ],
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "stat",
+   "say": "It had a school for four hundred pupils, a cafeteria, a store, and |three hundred nine permanent *houses*.",
+   "kicker": "The town of Norris",
+   "value": 309,
+   "label": "permanent houses",
+   "tone": "teal",
+   "source": "TVA, Built for the People, Norris Dam"
+  },
+  {
+   "type": "card",
+   "say": "A young newspaper columnist named Ernie Pyle came to see it in nineteen thirty-five. |He wrote seven columns in a *row* about TVA. He'd later become the most famous war reporter of the Second World War.",
+   "lines": [
+    "Ernie Pyle",
+    "*seven* columns"
+   ],
+   "source": "TVA, Built for the People, Norris Dam"
+  },
+  {
+   "type": "photo",
+   "say": "By early nineteen thirty-seven, Pyle wrote that Norris Dam was finished, unromantic and working.",
+   "item": "https://www.loc.gov/item/2017832549/",
+   "caption": "Norris Dam holds back the river, 1942",
+   "source": "TVA, Built for the People, Norris Dam"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the lights came on. |Cheap |*power*.",
+   "number": 3,
+   "title": "Cheap power",
+   "line": "1934 to *1944*",
+   "mood": "light"
+  },
+  {
+   "type": "bars",
+   "say": "Before TVA, power on the farm was rare. About one farm in ten had it in Mississippi. |One in twenty-five in Tennessee and Alabama. And |just one in thirty-*six* in Georgia.",
+   "title": "Farms with electricity, about 1934, percent",
+   "suffix": "%",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Mississippi",
+     "value": 10,
+     "tone": "teal"
+    },
+    {
+     "label": "Tennessee and Alabama",
+     "value": 4,
+     "tone": "gold"
+    },
+    {
+     "label": "Georgia",
+     "value": 2.8,
+     "tone": "red"
+    }
+   ],
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "card",
+   "say": "The first town to get TVA power was |Tupelo, *Mississippi*. It'd become a showcase for what public power could do.",
+   "lines": [
+    "The first town",
+    "*Tupelo*"
+   ],
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "stat",
+   "say": "Tupelo lit up its streets, public buildings and homes |at fifty-five percent less *cost*. That's more than half off.",
+   "kicker": "Tupelo's power bill",
+   "value": 55,
+   "suffix": "%",
+   "label": "lower cost",
+   "tone": "teal",
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "stat",
+   "say": "And the number of customers there |went up a hundred twenty-six *percent*. People couldn't sign up fast enough.",
+   "kicker": "Tupelo's customers",
+   "value": 126,
+   "suffix": "%",
+   "label": "more customers",
+   "tone": "gold",
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "share",
+   "say": "In Athens, Alabama, a sample bill showed a customer paying |almost forty-two percent *less* for TVA power than for private power.",
+   "title": "An Athens, Alabama power bill",
+   "value": 42,
+   "label": "less than private power, almost",
+   "tone": "red",
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "photo",
+   "say": "Cheap power changed what a farm could do. It ran pumps and tools, and lights in the barn. It's the same kind of change that was spreading through rural America in those years.",
+   "item": "https://www.loc.gov/item/2017770971/",
+   "caption": "Rural electrification, 1938"
+  },
+  {
+   "type": "card",
+   "say": "TVA also sent about two hundred experts across the valley |to advise *farmers*.",
+   "lines": [
+    "About 200",
+    "farm *experts*"
+   ],
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "card",
+   "say": "It set up thousands of test demonstration farms. |The deal was simple. Farmers had to show their *neighbors* what worked. By nineteen forty-three, nineteen other states had demonstration farms teaching soil conservation.",
+   "lines": [
+    "Show your",
+    "*neighbors*"
+   ],
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "stat",
+   "say": "And the power kept spreading. By nineteen forty-four, |more than eighty-five thousand valley farms had *electricity*.",
+   "kicker": "Farms with power, 1944",
+   "value": 85000,
+   "label": "farmsteads, more than",
+   "tone": "teal",
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "photo",
+   "say": "Not everyone was happy. Private power companies were losing customers to the government. And TVA's own leaders were called before a joint committee of Congress in nineteen thirty-eight. It wasn't going to be an easy fight.",
+   "item": "https://www.loc.gov/item/2016873644/",
+   "caption": "Testifying before the TVA committee, 1938"
+  },
+  {
+   "type": "photo",
+   "say": "One of the men in the middle of it was David Lilienthal, a TVA director, seen here testifying in nineteen thirty-seven.",
+   "item": "https://www.loc.gov/item/2016871927/",
+   "caption": "TVA director David Lilienthal testifies, 1937",
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the country went to war. |The |*war*.",
+   "number": 4,
+   "title": "The war",
+   "line": "1941 to *1945*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "World War Two needed power, for factories making bombs and airplanes. |And the country turned to *TVA*. Making aluminum for airplanes takes enormous amounts of electricity.",
+   "lines": [
+    "Power for",
+    "the *war*"
+   ],
+   "source": "TVA, Our History, The 1940s"
+  },
+  {
+   "type": "card",
+   "say": "It launched one of the biggest hydropower building programs in American history. In early nineteen forty-two, |twelve dam projects and a steam plant were under *way*.",
+   "lines": [
+    "12 dams",
+    "and a *steam* plant"
+   ],
+   "source": "TVA, Our History, The 1940s"
+  },
+  {
+   "type": "stat",
+   "say": "At the peak, TVA's engineering and construction work |employed twenty-eight thousand *people*.",
+   "kicker": "TVA builders at the peak",
+   "value": 28000,
+   "label": "people",
+   "tone": "gold",
+   "source": "TVA, Our History, The 1940s"
+  },
+  {
+   "type": "photo",
+   "say": "Here's one of them, a foreman at Douglas Dam in Tennessee in nineteen forty-two. He's one of twenty-eight thousand.",
+   "item": "https://www.loc.gov/item/2017831744/",
+   "caption": "A foreman at Douglas Dam, 1942"
+  },
+  {
+   "type": "card",
+   "say": "Congress approved Douglas Dam at the start of the war. And the dam was done |in just over a *year*. That's incredibly fast for a dam.",
+   "lines": [
+    "Douglas Dam",
+    "just over a *year*"
+   ],
+   "source": "TVA, Built for the People"
+  },
+  {
+   "type": "photo",
+   "say": "Up in the Smoky Mountains of North Carolina, there was an even bigger job. Fontana Dam. It was reached by a dead end dirt road, sixty-five miles from Knoxville.",
+   "item": "https://www.loc.gov/item/2025673020/",
+   "caption": "Fontana Dam, North Carolina, 1948",
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "card",
+   "say": "TVA had wanted a dam there for years. But the land belonged to Alcoa, the Aluminum Company of America. |And the deal kept falling *through*. It didn't look like it'd ever happen.",
+   "lines": [
+    "The land owner",
+    "*Alcoa*"
+   ],
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "card",
+   "say": "The war changed that. Alcoa's plants were making aluminum for the military, |and a top secret lab was going up at Oak *Ridge*.",
+   "lines": [
+    "A secret lab",
+    "at *Oak Ridge*"
+   ],
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "photo",
+   "say": "The deal came together in the four months before Pearl Harbor. Three weeks after the attack, the first TVA trucks rolled into Fontana.",
+   "item": "https://www.loc.gov/item/2025673014/",
+   "caption": "Fontana Dam and its overlook, 1948",
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "stat",
+   "say": "The finished dam stands |four hundred eighty feet *tall*. It's the tallest dam east of the Rockies. It's huge.",
+   "kicker": "Fontana Dam",
+   "value": 480,
+   "suffix": " feet",
+   "label": "tall, tallest east of the Rockies",
+   "tone": "red",
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "squares",
+   "say": "Look at the concrete. Norris Dam used |about one million cubic yards. Fontana used |almost *three* million.",
+   "title": "Concrete, millions of cubic yards",
+   "unit": "Area shows cubic yards of concrete",
+   "items": [
+    {
+     "label": "Norris Dam",
+     "value": 1,
+     "show": "about 1M",
+     "tone": "teal"
+    },
+    {
+     "label": "Fontana Dam",
+     "value": 2.9,
+     "show": "almost 3M",
+     "tone": "gold"
+    }
+   ],
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "card",
+   "say": "Workers put in seven days a week, on three shifts. A sign at the site said it plainly. |Work or *fight*. Nobody was going to forget that there was a war on.",
+   "lines": [
+    "Work",
+    "or *fight*"
+   ],
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "stat",
+   "say": "And they set a national record. |Eleven thousand four hundred nineteen cubic yards of concrete, poured in a single *day*. That's a lot of concrete.",
+   "kicker": "A national record",
+   "value": 11419,
+   "label": "cubic yards of concrete in 24 hours",
+   "tone": "gold",
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "picto",
+   "say": "About five thousand people lived in the camp town by nineteen forty-three. And |more than ninety out of every hundred were *men*.",
+   "title": "Fontana's town, 1943",
+   "count": 90,
+   "total": 100,
+   "label": "per 100 residents were men, over",
+   "icon": "person",
+   "tone": "teal",
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "card",
+   "say": "It was finished in November nineteen forty-four. |And most of its power went to Alcoa's aluminum *plants*, about forty-five miles away. Today, about two million people visit Fontana every year.",
+   "lines": [
+    "Power for",
+    "*aluminum*"
+   ],
+   "source": "TVA, Built for the People, Fontana Dam"
+  },
+  {
+   "type": "share",
+   "say": "TVA helped the war in other ways too. It made |more than sixty percent of the elemental phosphorus the armed forces needed for *munitions*. Its mapmakers even mapped nearly half a million square miles of foreign land for the Army.",
+   "title": "Phosphorus for the armed forces",
+   "value": 60,
+   "label": "from TVA, more than",
+   "tone": "red",
+   "source": "TVA, Our History, The 1940s"
+  },
+  {
+   "type": "photo",
+   "say": "Senator Norris saw all of it. He said he'd been everlastingly proud of what TVA had done.",
+   "item": "https://www.loc.gov/item/2016874651/",
+   "caption": "Senator George Norris, 1938",
+   "source": "TVA, Our History, The 1940s"
+  },
+  {
+   "type": "quote",
+   "say": "Everlastingly proud of the great contributions TVA has made.",
+   "text": "Everlastingly proud of the great contributions TVA has made.",
+   "by": "Sen. George W. Norris",
+   "reader": "man",
+   "source": "TVA, Our History, The 1940s"
+  },
+  {
+   "type": "chapter",
+   "say": "And after the war, it kept growing. |Coal and |*atoms*.",
+   "number": 5,
+   "title": "Coal and atoms",
+   "line": "1945 to *1990*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "By the end of the war, TVA had finished a navigation channel |six hundred fifty-two *miles* long. The river finally worked for boats. Grain, coal and military vehicles moved up and down it.",
+   "lines": [
+    "652 miles",
+    "of *channel*"
+   ],
+   "source": "TVA, Our History, The 1950s"
+  },
+  {
+   "type": "photo",
+   "say": "And TVA had become the nation's largest electricity supplier.",
+   "item": "https://www.loc.gov/item/2017878449/",
+   "caption": "Towers at Chickamauga Dam's switchyard, 1939",
+   "source": "TVA, Our History, The 1950s"
+  },
+  {
+   "type": "card",
+   "say": "But the demand kept climbing, past what the dams could make. So TVA started building coal plants. |By nineteen fifty-five, coal had passed *water* power. TVA was turning into a very different kind of power company.",
+   "lines": [
+    "By 1955",
+    "*coal* wins"
+   ],
+   "source": "TVA, Our History, The 1950s"
+  },
+  {
+   "type": "photo",
+   "say": "Coal plants cost a lot, though. TVA needed more money from Congress every time. These switchyards show how big the power system had grown. They didn't come cheap.",
+   "item": "https://www.loc.gov/item/2017878462/",
+   "caption": "Wilson Dam's switchyard, 1939",
+   "source": "TVA, Our History, The 1950s"
+  },
+  {
+   "type": "card",
+   "say": "So in nineteen fifty-nine, Congress made TVA's power system |*self*-financing. It'd pay for itself, by selling bonds. That meant it didn't have to go back to Congress for money to build power plants.",
+   "lines": [
+    "1959",
+    "*self*-financing"
+   ],
+   "source": "TVA, Our History, The 1950s"
+  },
+  {
+   "type": "card",
+   "say": "Then came the next big bet. In nineteen sixty-six, in north Alabama, TVA started building |its first nuclear plant, Browns *Ferry*. Nuclear looked like the answer to rising demand and coal's problems.",
+   "lines": [
+    "1966",
+    "*Browns Ferry*"
+   ],
+   "source": "TVA, Our History, The 1960s"
+  },
+  {
+   "type": "photo",
+   "say": "For a while, it looked brilliant. The valley boomed, and TVA's rates were among the lowest in the country.",
+   "item": "https://www.loc.gov/item/2017835046/",
+   "caption": "Generators at Chickamauga Dam, 1942",
+   "source": "TVA, Our History, The 1960s"
+  },
+  {
+   "type": "card",
+   "say": "And then the bills came in. |The oil embargo hit in nineteen seventy-*three*. Fuel costs kept climbing through the decade.",
+   "lines": [
+    "1973",
+    "the oil *embargo*"
+   ],
+   "source": "TVA, Our History, The 1970s and 80s"
+  },
+  {
+   "type": "stat",
+   "say": "From the early nineteen seventies to the early eighties, the average cost of electricity in the valley |rose *fivefold*. For families in the valley, that's a painful change in just one decade.",
+   "kicker": "Valley power costs",
+   "value": 5,
+   "suffix": "x",
+   "label": "from early 1970s to early 1980s",
+   "tone": "red",
+   "source": "TVA, Our History, The 1970s and 80s"
+  },
+  {
+   "type": "card",
+   "say": "Demand was dropping, and building costs were rising. |So TVA put off, and then *canceled*, several nuclear units. Lots of other utilities across the country did the same thing.",
+   "lines": [
+    "Nuclear units",
+    "*canceled*"
+   ],
+   "source": "TVA, Our History, The 1970s and 80s"
+  },
+  {
+   "type": "card",
+   "say": "By the late nineteen eighties, TVA was cutting costs and acting more like a corporation. Its chairman was Marvin Runyon, who'd been an executive at Ford and Nissan. |He stopped the rise in power *rates*. A decade of steady prices followed.",
+   "lines": [
+    "Rates",
+    "*stop* rising"
+   ],
+   "source": "TVA, Our History, The 1970s and 80s"
+  },
+  {
+   "type": "photo",
+   "say": "And the dams are still working. TVA calls itself the largest public power company in the United States today. It's a long way from that leftover dam at Muscle Shoals.",
+   "item": "https://www.loc.gov/item/2017831883/",
+   "caption": "Boating on Norris Lake, 1942",
+   "source": "TVA, TVA History"
+  },
+  {
+   "type": "card",
+   "say": "It works with |more than a hundred fifty local power *companies*, and manages the fifth largest river system in the country.",
+   "lines": [
+    "153 local",
+    "power *companies*"
+   ],
+   "source": "National Archives, The Unwritten Record, Working for the TVA"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen thirty-three, the act. |Nineteen thirty-six, Norris Dam is done. |Nineteen forty-four, Fontana. And |nineteen fifty-nine, TVA pays its own *way*.",
+   "title": "The TVA, start to finish",
+   "events": [
+    {
+     "year": "1933",
+     "text": "The act is signed"
+    },
+    {
+     "year": "1936",
+     "text": "Norris Dam is done"
+    },
+    {
+     "year": "1944",
+     "text": "Fontana is finished"
+    },
+    {
+     "year": "1959",
+     "text": "Self-financing"
+    }
+   ],
+   "source": "TVA, Our History, The 1950s"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Cheap power can change a whole region. |Big projects need a reason, like a war. And |every big bet has a *bill*. And it isn't over.",
+   "title": "Three lessons from the TVA",
+   "points": [
+    "Cheap power changes a *region*",
+    "Wars speed things *up*",
+    "Every big bet has a *bill*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "A dam nobody needed after one war |became the start of America's biggest public power *company*. It's quite a ride for one river.",
+   "lines": [
+    "From a leftover dam",
+    "to a *power* giant"
+   ]
+  }
+ ]
+}
