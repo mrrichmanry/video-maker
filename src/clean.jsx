@@ -154,14 +154,14 @@ export const Title = ({text, line, frames, n, cues}) => {
   );
 };
 export const Chapter = ({number, title, line, frames, n, cues}) => {
-  const t = useTime(), cam = useCam(n, frames, 1.3), at = useCues(cues, 2, frames, 0.35), solo = number == null, s = fit(title, solo ? 150 : 128, solo ? 1500 : 1020, SERIF, 400);
+  const t = useTime(), cam = useCam(n, frames, 0.9), at = useCues(cues, 2, frames, 0.35), solo = number == null, s = fit(title, solo ? 150 : 124, solo ? 1500 : 980, SERIF, 400);
   return (
     <Room cam={cam} floor>
-      {!solo && <At x={390} y={540} z={-60} w={560} h={560} ry={14}><Rise t={t} at={0.05} dur={0.9} dy={0} dz={-300}><Extrude text={String(number).padStart(2, "0")} size={430} color={GOLD} depth={22} style={{marginTop: 40}} /></Rise></At>}
-      <At x={solo ? 960 : 1310} y={500} w={solo ? 1600 : 1080} h={s * 1.1} z={60}>
+      {!solo && <At x={520} y={540} z={-60} w={600} h={560} ry={10}><Rise t={t} at={0.05} dur={0.9} dy={0} dz={-300}><Extrude text={String(number).padStart(2, "0")} size={430} color={GOLD} depth={22} style={{marginTop: 40}} /></Rise></At>}
+      <At x={solo ? 960 : 1380} y={500} w={solo ? 1600 : 1040} h={s * 1.1} z={60}>
         <Rise t={t} at={at[0]} dur={0.8}><div style={{font: `400 ${s}px/1.1 ${SERIF}`, color: TEXT, textAlign: solo ? "center" : "left", whiteSpace: "nowrap", textShadow: "0 10px 40px rgba(0,0,0,.5)"}}>{title}</div></Rise>
       </At>
-      <At x={solo ? 960 : 1310} y={500 + s * 0.55 + 70} w={solo ? 1600 : 1080} h={50} z={60}>
+      <At x={solo ? 960 : 1380} y={500 + s * 0.55 + 70} w={solo ? 1600 : 1040} h={50} z={60}>
         <Rise t={t} at={at[1]} dy={20}><div style={{font: `600 ${fit(line.replace(/[*~]/g, ""), 50, solo ? 1400 : 1040, SANS, 600)}px/1.2 ${SANS}`, color: DIM, textAlign: solo ? "center" : "left"}}><Rich text={line} t={t} at={at[1]} /></div></Rise>
       </At>
       <Sfx id="impact-medium-soft" at={0.15} vol={0.3} /><Sfx id="whoosh-fast-soft" at={0.02} vol={0.2} />

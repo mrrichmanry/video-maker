@@ -5,6 +5,21 @@ Writers without access to the Library of Congress use the `scout` workflow: it r
 
 Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of which scout runs about 300. Note: render.yml now deletes each episode's frames before the next one (a two-episode run filled the runner disk on Dec 23). Quotes need 4+ words or the voice check fails. Narration now needs about 1,930+ words to clear 10 minutes safely (Brooklyn Bridge at 1,823 words came out 9:51, Liberty Bonds at 1,826 came out 9:55). Free limit 2,000 a month; stop new renders near 1,850.
 
+## Clean style and hooks (from 2026-12-24, Ryan's ask)
+
+Episodes with `"style": "clean"` use src/clean.jsx: a dark studio, photos as lit planes in 3D space, a camera that glides at 24 frames a second, extruded numbers, 3D columns, Inter and DM Serif type. Real Blender was ruled out: no GPU on free runners, and CPU renders of 15,000 frames per episode would take hours. The look is built with CSS 3D inside Remotion instead.
+
+Every clean episode opens with a hook of under 95 words before its `title` scene, and names it in `"hook"`. The hooks rotate in this order, one per episode:
+
+1. number: a shocking figure in the first sentence
+2. scene: drop the viewer into one moment, then say why it matters
+3. question: an open question the episode promises to answer
+4. myth: what most people believe, then that it's wrong
+5. stakes: why it matters to the viewer's money or life today
+6. flashforward: the most dramatic moment first, then back to the start
+
+Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at once, make the topic clear early, tease what's coming, no long branded intro. Industry guides add: aim for an intro of about 8 to 10 seconds, and most viewers who leave do so in the first 30.
+
 | Episode file | Title | Look | Render run | Minutes | Release |
 |---|---|---|---|---|---|
 | episodes/sears.json | Amazon Didn't Kill Sears. Look at the Dates. | collage v2 | 51393170469 failed (ffmpeg 8), 51396894662 built but release refused (403), 51405252723 done | 15 + 35 + 41 | artifact, 2 days |
@@ -35,7 +50,7 @@ Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of wh
 | episodes/2026-12-24-25.json | TVA Made Electricity Cheap. Then It Cost 5 Times More. | collage v2, FSA dam photos, Valley states map | 51469404569 done, 11.12 min video | 35 | artifact, 2 days |
 | episodes/2026-12-24-26.json | Woolworth Paid Cash for the World's Tallest Building. Then the Stores Vanished. | collage v2, store-count line chart, abroad map | 51470983005 done, 10.50 min video | 32 | artifact, 2 days |
 | episodes/2026-12-24-27.json | Prohibition Swamped the Federal Courts. 2 of Every 3 Cases Were About Liquor. | collage v2, court-share pies, prisoner squares | 51475103622 done, 11.12 min video | 34 | artifact, 2 days |
-| episodes/2026-12-24-28.json | The Empire State Building Opened 75% Empty. $1 Tickets Kept It Alive. | collage v2, sky-race bars, visitor squares | rendering 51476756091 | | artifact, 2 days |
+| episodes/2026-12-24-28.json | The Empire State Building Opened 75% Empty. $1 Tickets Kept It Alive. | collage v2, sky-race bars, visitor squares | 51476756091 done | | artifact, 2 days |
 | episodes/2026-12-24-29.json | The Golden Gate Bridge Cost $35 Million. Tolls Paid Back $74 Million. | collage v2, toll bars, ferry fare war | 51488908126 done, 10.52 min video (first try 51479802571 cancelled at the minutes cap) | 11 | artifact, 2 days |
 | episodes/2026-12-24-30.json | In 1935, 9 of 10 Farms Had No Electricity. Cheap Loans Fixed It. | collage v2, REA posters, farm power line chart | 51488918890 done, 10.54 min video (first try 51481529018 cancelled at the minutes cap) | 11 | artifact, 2 days |
 | episodes/2026-12-24-31.json | Montgomery Ward Saved Cash for a Depression That Never Came | collage v2, catalog page bars, anti mail order cartoons | 51497216310 done, 11.06 min video | 16 | artifact, 2 days |
@@ -63,5 +78,6 @@ Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of wh
 | episodes/2026-12-24-53.json | In 1932, 20,000 Veterans Camped in Washington for Their Bonus. The Army Burned Them Out. | collage v2, Bonus Army camps and marches 1932, Coolidge 1924, Patman, MacArthur, Senate vote bars, Anacostia fire | 51560103990 done, 10.2 min video | 16 | artifact, 2 days |
 | episodes/2026-12-24-54.json | In 1943, Americans Needed Coupons to Buy Sugar, Shoes and Gas | collage v2, FSA/OWI photos 1942-43, ration boards, shoe store lines, gas stickers, points bars | 51562591438 done, 11.0 min video | 16 | artifact, 2 days |
 | episodes/2026-12-24-55.json | In 1920, a Horse-Drawn Wagon Exploded on Wall Street. It's Still Unsolved. | collage v2, Bain news photos 1919-20, Palmer Raids, Morgan building, blast bars, flyers | 51565979926 done, 10.2 min video | 16 | artifact, 2 days |
-| episodes/2026-12-24-56.json | A Bank for Freed Slaves Took In $57 Million. Then It Collapsed in 1874. | collage v2, Freedman's Bank building, Douglass portraits, Freedmen's Bureau engravings, 1873 panic, Treasury Annex | rendering | | artifact, 2 days |
-| episodes/2026-12-24-57.json | America Built 2,700 Liberty Ships in 4 Years. Some Took Just Days. | collage v2, OWI shipyard photos 1943, Kaiser Richmond women welders, ship size bars, merchant marine | rendering | | artifact, 2 days |
+| episodes/2026-12-24-56.json | A Bank for Freed Slaves Took In $57 Million. Then It Collapsed in 1874. | collage v2, Freedman's Bank building, Douglass portraits, Freedmen's Bureau engravings, 1873 panic, Treasury Annex | 51569032080 done, 10.8 min video | 16 | artifact, 2 days |
+| episodes/2026-12-24-57.json | America Built 2,700 Liberty Ships in 4 Years. Some Took Just Days. | collage v2, OWI shipyard photos 1943, Kaiser Richmond women welders, ship size bars, merchant marine | 51570584366 done, 10.7 min video | 16 | artifact, 2 days |
+| episodes/2026-12-24-58.json | America's 1930 Tariff Hit 59%. Here's What Happened Next. | clean v1 (first), hook: number | rendering | | artifact, 2 days |
