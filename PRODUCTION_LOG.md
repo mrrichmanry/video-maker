@@ -82,3 +82,4 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-24-57.json | America Built 2,700 Liberty Ships in 4 Years. Some Took Just Days. | collage v2, OWI shipyard photos 1943, Kaiser Richmond women welders, ship size bars, merchant marine | 51570584366 done, 10.7 min video | 16 | artifact, 2 days |
 | episodes/2026-12-24-58.json | America's 1930 Tariff Hit 59%. Here's What Happened Next. | clean v1 (first), hook: number | 51587920593 done, 10.3 min video (43 min build, every frame drawn) | 44 | artifact, 2 days |
 | episodes/2026-12-24-59.json | Before 1934, You Needed 50% Down. Here's How the Modern Mortgage Was Born. | clean v1, hook: scene | rendering | | artifact, 2 days |
+| episodes/2026-12-24-60.json | Why Do Americans Retire at 65? It Wasn't Bismarck. | clean v1, hook: question | rendering | | artifact, 2 days |
