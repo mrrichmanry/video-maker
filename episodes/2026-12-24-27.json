@@ -1,0 +1,676 @@
+{
+ "title": "Prohibition Swamped the Federal Courts. 2 of Every 3 Cases Were About Liquor.",
+ "description": "From 1920 to 1933, national Prohibition filled America's federal courts and prisons. New criminal cases jumped from about 17,000 a year to about 75,000, and liquor cases made up nearly two thirds of them. Here's how the dry movement won, how enforcement overloaded the system, and how repeal emptied the courts.",
+ "tags": [
+  "Prohibition",
+  "Volstead Act",
+  "18th Amendment",
+  "21st Amendment",
+  "Al Capone",
+  "federal courts",
+  "economic history",
+  "American history"
+ ],
+ "thumb": [
+  "2 of 3 cases",
+  "were about booze",
+  "Prohibition"
+ ],
+ "thumb_item": "https://www.loc.gov/item/99405169/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In nineteen twenty-one, New York police watched federal agents pour seized liquor straight into the sewer. It's one of the classic pictures of the era. And it's a lot of liquor going to waste.",
+   "item": "https://www.loc.gov/item/99405169/",
+   "caption": "Agents pour liquor into a sewer, New York",
+   "mood": "light",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "Scenes like that were everywhere in the nineteen twenties. But the biggest effect of Prohibition wasn't in the streets. |It was in the *courts*. That's the part most people don't hear about.",
+   "lines": [
+    "The real flood",
+    "in the *courts*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "share",
+   "say": "From nineteen twenty-one to nineteen thirty-three, liquor cases made up |nearly two thirds of all federal criminal *cases*. That's two out of every three. For thirteen years.",
+   "title": "Federal criminal cases about liquor",
+   "value": 67,
+   "label": "nearly two thirds",
+   "tone": "red",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "So how did one law swamp the whole federal justice system? |And how did it finally *end*? It's a story about what happens when a country passes a law it can't really enforce.",
+   "lines": [
+    "How one law",
+    "*swamped* the courts"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "Let's follow it. |The dry push. |The law. |The flood. |The crackdown. And |*repeal*.",
+   "title": "Prohibition, start to finish",
+   "points": [
+    "The dry *push*",
+    "The *law*",
+    "The *flood*",
+    "The *crackdown*",
+    "*Repeal*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It took almost a century to get there. |The dry |*push*.",
+   "number": 1,
+   "title": "The dry push",
+   "line": "1826 to *1919*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen twenty-six, the American Temperance Society was founded. |Its goal was to get people to stop *drinking*. It didn't ask for a law at first. It asked people to give up drinking on their own.",
+   "lines": [
+    "1826",
+    "*temperance*"
+   ],
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "photo",
+   "say": "Later, the Woman's Christian Temperance Union took up the fight too. This is Ella Boole, who led it in the nineteen twenties. It didn't just want to ban alcohol. It wanted to clean up public morals too.",
+   "item": "https://www.loc.gov/item/93504223/",
+   "caption": "Ella A. Boole, president of the WCTU",
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "card",
+   "say": "Then in eighteen ninety-three, the Anti-Saloon League was formed. |And it turned into a powerful political *machine*. It didn't care which party you were in. It cared how you voted on liquor.",
+   "lines": [
+    "1893",
+    "the *Anti-Saloon* League"
+   ],
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "photo",
+   "say": "Here are the league's national officers, meeting in nineteen twenty-one. The man who'd become its best known leader was Wayne Wheeler. It knew exactly how to pressure lawmakers.",
+   "item": "https://www.loc.gov/item/2016887060/",
+   "caption": "Anti-Saloon League officers, 1921"
+  },
+  {
+   "type": "card",
+   "say": "States started going dry first. Between nineteen oh five and nineteen seventeen, |many *states* passed their own laws banning the making and selling of liquor. By the time Congress acted, a lot of the country was already dry.",
+   "lines": [
+    "State by state",
+    "going *dry*"
+   ],
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "photo",
+   "say": "And local dry laws were nothing new. Back in eighteen seventy-seven, a magazine was already showing people in Colorado Springs getting around one.",
+   "item": "https://www.loc.gov/item/97519109/",
+   "caption": "Evading the liquor law, Colorado Springs, 1877"
+  },
+  {
+   "type": "card",
+   "say": "Then came the big one. On December twenty-second, nineteen seventeen, Congress passed |the Eighteenth *Amendment*. It'd make Prohibition part of the Constitution itself.",
+   "lines": [
+    "December 1917",
+    "the *18th* Amendment"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "It banned the making, selling and moving of alcoholic drinks. |And it needed three quarters of the states to *ratify* it. That's a high bar for any amendment.",
+   "lines": [
+    "Needs",
+    "*three quarters*"
+   ],
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "stat",
+   "say": "The amendment gave the states seven years to do it. They did it in just |thirteen *months*. That's how strong the dry movement had gotten.",
+   "kicker": "Time to ratify",
+   "value": 13,
+   "suffix": " months",
+   "label": "out of seven years allowed",
+   "tone": "teal",
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "card",
+   "say": "On January sixteenth, nineteen nineteen, |Nebraska became the thirty-sixth state to *ratify*. That was enough. Prohibition was now going to be the law of the land.",
+   "lines": [
+    "Nebraska",
+    "state *36*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "picto",
+   "say": "In the end, |forty-six of the forty-eight states *ratified* it.",
+   "title": "States that ratified the 18th Amendment",
+   "count": 46,
+   "total": 48,
+   "label": "states",
+   "icon": "house",
+   "tone": "teal",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "chapter",
+   "say": "Now it needed teeth. |The |*law*.",
+   "number": 2,
+   "title": "The law",
+   "line": "1919 to *1920*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "The law that spelled out the rules was written by Congressman Andrew Volstead of Minnesota. People called it the Volstead Act. He hadn't been a big name before. After this, everyone knew it.",
+   "item": "https://www.loc.gov/item/2016822506/",
+   "caption": "Andrew J. Volstead of Minnesota, 1921",
+   "source": "ATF, The Prohibition Unit, 1920 to 1926"
+  },
+  {
+   "type": "photo",
+   "say": "Here's Wayne Wheeler of the Anti-Saloon League. Groups like his had pushed for years to get this law passed.",
+   "item": "https://www.loc.gov/item/2003669755/",
+   "caption": "Wayne B. Wheeler, Anti-Saloon League",
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "card",
+   "say": "President Woodrow Wilson vetoed it. |Congress passed it over his veto on October twenty-eighth, nineteen *nineteen*. It didn't matter. The dry vote in Congress was too big.",
+   "lines": [
+    "Over Wilson's",
+    "*veto*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "stat",
+   "say": "And it set a very low bar. Anything with more than |half of one percent *alcohol* counted as an intoxicating drink.",
+   "kicker": "The legal line",
+   "value": 0.5,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "alcohol, anything over was banned",
+   "tone": "red",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "That meant regular beer was out. |Not just hard *liquor*. That's a very strict line. Wine was out too.",
+   "lines": [
+    "Beer",
+    "*too*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The job of enforcing it went to the Treasury's Bureau of Internal Revenue. That's the same office that collected taxes. This cartoon from nineteen twenty is called You Do It. It wasn't an obvious fit.",
+   "item": "https://www.loc.gov/item/2016678720/",
+   "caption": "You do it!, a 1920 cartoon",
+   "source": "ATF, The Prohibition Unit, 1920 to 1926"
+  },
+  {
+   "type": "card",
+   "say": "Something else had already arrived first. A wartime Prohibition law, signed in November nineteen eighteen, |took effect on June thirtieth, nineteen *nineteen*. So the country was technically dry months before the amendment kicked in.",
+   "lines": [
+    "Wartime",
+    "*Prohibition*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "And on January seventeenth, nineteen twenty, |national Prohibition took *effect*. From then on, almost every drink in America was illegal.",
+   "lines": [
+    "January 17, 1920",
+    "the country goes *dry*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "photo",
+   "say": "Volstead didn't stay in Congress long after. By nineteen twenty-three, he was a former congressman. But his name was stuck to the law for good.",
+   "item": "https://www.loc.gov/item/2016892233/",
+   "caption": "Andrew J. Volstead, 1923"
+  },
+  {
+   "type": "stat",
+   "say": "Drinking did drop at first. Alcohol consumption |fell by about thirty *percent*. So in one sense, it worked.",
+   "kicker": "Alcohol consumption",
+   "value": 30,
+   "suffix": "%",
+   "label": "drop, about",
+   "tone": "teal",
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "card",
+   "say": "Even the brewers' trade group admitted |hard liquor drinking was off fifty *percent*. And they'd have had every reason not to admit it.",
+   "lines": [
+    "Hard liquor",
+    "off *50%*"
+   ],
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "card",
+   "say": "And illegal liquor got expensive. |More than an average worker could *afford*. And arrests for drunkenness fell.",
+   "lines": [
+    "Too expensive",
+    "for *workers*"
+   ],
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "chapter",
+   "say": "But then the cases piled up. |The |*flood*.",
+   "number": 3,
+   "title": "The flood",
+   "line": "1920 to *1929*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The problem was enforcement. The government didn't have |the means or the will to guard every *border*, lake, river and speakeasy. And it's a very big country.",
+   "lines": [
+    "Too much",
+    "to *guard*"
+   ],
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "photo",
+   "say": "The Coast Guard chased boats bringing in liquor from the sea. These agents are checking barrels on a captured rum runner in nineteen twenty-four. They couldn't catch them all. Not even close.",
+   "item": "https://www.loc.gov/item/2006675962/",
+   "caption": "Agents check barrels on a captured boat, 1924"
+  },
+  {
+   "type": "photo",
+   "say": "Some boats were packed with cases of Scotch whisky. One boat could carry a fortune in liquor.",
+   "item": "https://www.loc.gov/item/2006675963/",
+   "caption": "Cases of Scotch on a captured rum runner"
+  },
+  {
+   "type": "stat",
+   "say": "And on land, illegal bars were everywhere. By nineteen twenty-five, New York City alone had |anywhere from thirty thousand to a hundred thousand *speakeasies*. That's a huge number for one city.",
+   "kicker": "NYC speakeasies, 1925",
+   "value": 100000,
+   "label": "up to, from 30,000",
+   "tone": "red",
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "card",
+   "say": "Some states barely helped. |Maryland never passed any enforcement law of its *own*. It left the job to the federal government.",
+   "lines": [
+    "Maryland",
+    "*opts out*"
+   ],
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "card",
+   "say": "In August nineteen twenty-six, a young agent named Eliot Ness was sworn in |with the Prohibition Unit in *Chicago*. He'd later become the most famous Prohibition agent of all.",
+   "lines": [
+    "Agent",
+    "*Eliot Ness*"
+   ],
+   "source": "ATF, The Prohibition Unit, 1920 to 1926"
+  },
+  {
+   "type": "photo",
+   "say": "Agents tried everything. In nineteen twenty-two, one even suggested a dog trained to sniff out liquor. People called it the Hooch Hound. It's one of the stranger ideas of the era.",
+   "item": "https://www.loc.gov/item/89707464/",
+   "caption": "The Hooch Hound, 1922"
+  },
+  {
+   "type": "bars",
+   "say": "And every arrest became a court case. Before Prohibition, federal courts got about |seventeen thousand new criminal cases a year. During Prohibition, |about seventy-five *thousand*. The courts weren't built for that.",
+   "title": "New federal criminal cases a year",
+   "items": [
+    {
+     "label": "1904 to 1917",
+     "value": 17269,
+     "tone": "teal"
+    },
+    {
+     "label": "1921 to 1933",
+     "value": 75400,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "That's more than four times as many cases. |And most of them were about *liquor*. Judges, clerks and prosecutors couldn't keep up.",
+   "lines": [
+    "More than",
+    "*4 times* the cases"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "stat",
+   "say": "Some cases were huge. In a whiskey trial in Indianapolis that began in December nineteen twenty-five, more than thirty people were charged and |twenty-four were *convicted*. That trial was about Jack Daniel's whiskey.",
+   "kicker": "One whiskey case, 1925",
+   "value": 24,
+   "label": "people convicted, over 30,000 gallons",
+   "tone": "red",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "stat",
+   "say": "Congress kept adding judges to keep up. The number of district judgeships |rose forty-six *percent*, from ninety-eight to a hundred forty-three. That's a lot of new courtrooms in ten years.",
+   "kicker": "Judgeships, 1921 to 1931",
+   "value": 46,
+   "suffix": "%",
+   "label": "more, from 98 to 143",
+   "tone": "gold",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "share",
+   "say": "Most cases never went to trial. In nineteen thirty, |more than eight out of every nine liquor convictions came from guilty *pleas*. It was the only way the courts could get through them all.",
+   "title": "Liquor convictions by guilty plea, 1930",
+   "value": 89,
+   "label": "more than eight in nine",
+   "tone": "teal",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "photo",
+   "say": "Some cases changed American law for good. In one, a man named Lambert sued this official, E. C. Yellowley, the chief of Prohibition agents. And it wasn't the only one.",
+   "item": "https://www.loc.gov/item/2016840404/",
+   "caption": "E. C. Yellowley, Prohibition agents chief",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "stat",
+   "say": "It was about medicinal liquor. In nineteen twenty-six, the Supreme Court upheld a limit of |one pint of spirits every ten *days*, by five votes to four. Doctors could still prescribe alcohol, but only so much.",
+   "kicker": "Medicinal liquor limit",
+   "value": 1,
+   "suffix": " pint",
+   "label": "every ten days",
+   "tone": "gold",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty-five, the Court said police could search a car without a warrant, |if they had probable *cause*. That idea is still part of American law. It's a rule that started with bootleggers and their cars.",
+   "lines": [
+    "Car searches",
+    "*without* a warrant"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen twenty-eight, it allowed wiretapping, five to four, in the case of a bootlegger named Roy Olmstead. |That ruling wasn't overturned until nineteen sixty-*seven*. He got four years in prison and an eight thousand dollar fine.",
+   "lines": [
+    "Wiretaps",
+    "*allowed*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "chapter",
+   "say": "So the government got tougher. |The |*crackdown*.",
+   "number": 4,
+   "title": "The crackdown",
+   "line": "1929 to *1932*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On March second, nineteen twenty-nine, Congress passed the Increased Penalties Act. |Even a first offense became a *felony*. Congress didn't want to give up on the law. It wanted to make it hurt more.",
+   "lines": [
+    "First offense",
+    "a *felony*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "The penalties went way up. Fines of up to ten thousand dollars. |And prison terms of up to five *years*. For a first offense, that's a long way from a small fine.",
+   "lines": [
+    "Up to $10,000",
+    "and *5 years*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "photo",
+   "say": "That same year, President Herbert Hoover set up a commission to study law enforcement. It was led by George Wickersham. He wanted to know why the law wasn't working.",
+   "item": "https://www.loc.gov/item/2016889308/",
+   "caption": "Hoover meets his enforcement commission, 1929",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "quote",
+   "say": "The great social and economic experiment, noble in motive and far reaching in purpose.",
+   "text": "The great social and economic experiment, noble in motive and far reaching in purpose.",
+   "by": "Herbert Hoover",
+   "reader": "man",
+   "source": "National Archives, The Volstead Act"
+  },
+  {
+   "type": "squares",
+   "say": "Meanwhile, federal prisons filled up. The average daily number of federal prisoners went from |about thirty-seven hundred in nineteen twenty to |more than thirteen thousand in nineteen thirty-*three*. That's more than three and a half times as many.",
+   "title": "Federal prisoners on an average day",
+   "unit": "Area shows prisoners",
+   "items": [
+    {
+     "label": "1920",
+     "value": 3720,
+     "show": "3,720",
+     "tone": "teal"
+    },
+    {
+     "label": "1933",
+     "value": 13352,
+     "show": "13,352",
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "So many people were locked up that on May fourteenth, nineteen thirty, |Congress created the Federal Bureau of *Prisons*. It's still running today.",
+   "lines": [
+    "1930",
+    "Bureau of *Prisons*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen thirty, the Bureau of Prohibition even had its own insignia plate for agents' cars. Drivers were told to stop when they saw it. It's a sign of how big the enforcement effort had grown.",
+   "item": "https://www.loc.gov/item/2016878927/",
+   "caption": "The Bureau of Prohibition's car plate, 1930"
+  },
+  {
+   "type": "card",
+   "say": "Later, Congress tried to ease the load. In late nineteen thirty and early nineteen thirty-one, it defined petty offenses, |and slight violations involving a gallon or *less*. The courts needed a way to handle the small stuff faster.",
+   "lines": [
+    "Petty",
+    "*offenses*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "photo",
+   "say": "The Wickersham Commission's final report came out on January seventh, nineteen thirty-one. Here it leaves the White House for Congress. It's a thick document, and it didn't give anyone a simple answer.",
+   "item": "https://www.loc.gov/item/2016879034/",
+   "caption": "The Wickersham report goes to Congress, 1931",
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "It said the federal courts were ill adapted to enforcing Prohibition. |And that the flood of cases had hurt their *dignity*. That's a remarkable thing for a government commission to say.",
+   "lines": [
+    "Ill adapted",
+    "for *Prohibition*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "photo",
+   "say": "Senators had a lot of reading to do. The report didn't make the debate any easier.",
+   "item": "https://www.loc.gov/item/2016879043/",
+   "caption": "Senators study the Wickersham report, 1931"
+  },
+  {
+   "type": "card",
+   "say": "The most famous Prohibition case was really about taxes. In nineteen twenty-seven, the Supreme Court ruled that illegal income still had to go on a tax return. |That set up the case against Al *Capone*. If you couldn't prove bootlegging, you could prove unpaid taxes.",
+   "lines": [
+    "Illegal income",
+    "is still *taxed*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "Capone's trial began on October sixth, nineteen thirty-one. On October eighteenth, |he was convicted of tax *evasion*, and sentenced to eleven years. He wasn't brought down by liquor charges. It was his taxes.",
+   "lines": [
+    "Al Capone",
+    "*tax* evasion"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the country changed its mind. |*Repeal*.",
+   "number": 5,
+   "title": "Repeal",
+   "line": "1932 to *1934*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On July second, nineteen thirty-two, Franklin Roosevelt accepted the Democratic nomination. |And his party backed *repeal*. By then, the country was deep in the Depression.",
+   "lines": [
+    "1932",
+    "FDR backs *repeal*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "bars",
+   "say": "In February nineteen thirty-three, Congress voted on the Twenty-First Amendment. The Senate passed it |sixty-three to twenty-three. The House, |two eighty-nine to one twenty-*one*. That's not close at all.",
+   "title": "Votes to repeal, February 1933",
+   "items": [
+    {
+     "label": "Senate, yes",
+     "value": 63,
+     "tone": "teal"
+    },
+    {
+     "label": "House, yes",
+     "value": 289,
+     "tone": "gold"
+    }
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "photo",
+   "say": "Signs like this one, in Albuquerque, still survive from the fight. It's a reminder that repeal was a real political fight.",
+   "item": "https://www.loc.gov/item/2020743102/",
+   "caption": "A Vote Against Prohibition sign, Albuquerque"
+  },
+  {
+   "type": "card",
+   "say": "On December fifth, nineteen thirty-three, Utah became the thirty-sixth state to ratify. |National Prohibition was *over*. It's the only time an amendment to the Constitution has ever been repealed.",
+   "lines": [
+    "December 5, 1933",
+    "Prohibition *ends*"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "bars",
+   "say": "And the courts emptied out fast. Federal criminal cases went from |eighty-two thousand six hundred seventy-five in nineteen thirty-three to |thirty-four thousand one hundred fifty-two the next *year*. That's less than half in a single year.",
+   "title": "Federal criminal cases",
+   "items": [
+    {
+     "label": "1933",
+     "value": 82675,
+     "tone": "red"
+    },
+    {
+     "label": "1934",
+     "value": 34152,
+     "tone": "teal"
+    }
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "card",
+   "say": "After that, new federal criminal cases |passed forty thousand only once before nineteen seventy-*one*. That shows how much of the caseload had been liquor.",
+   "lines": [
+    "Over 40,000",
+    "only *once* more"
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen seventeen, Congress passes the amendment. |Nineteen twenty, the country goes dry. |Nineteen twenty-nine, tougher penalties. And |nineteen thirty-three, *repeal*.",
+   "title": "Prohibition, start to finish",
+   "events": [
+    {
+     "year": "1917",
+     "text": "Congress passes it"
+    },
+    {
+     "year": "1920",
+     "text": "The country goes dry"
+    },
+    {
+     "year": "1929",
+     "text": "Tougher penalties"
+    },
+    {
+     "year": "1933",
+     "text": "Repeal"
+    }
+   ],
+   "source": "Federal Judicial Center, Prohibition in the Federal Courts"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |A law is only as strong as its enforcement. |Enforcement has a cost. And |some changes outlast the law *itself*. It's a story that still comes up whenever people argue about banning something.",
+   "title": "Three lessons from Prohibition",
+   "points": [
+    "Laws need *enforcement*",
+    "Enforcement has a *cost*",
+    "Some changes *outlast* it"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Prohibition lasted thirteen years. |The car searches and the tax cases are still *with* us. That's the strange legacy of the dry years.",
+   "lines": [
+    "13 years dry",
+    "some rules *stayed*"
+   ]
+  }
+ ]
+}
