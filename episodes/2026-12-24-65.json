@@ -1,0 +1,1360 @@
+{
+ "title": "How a Few Trees in Ohio Blacked Out 50 Million People",
+ "style": "clean",
+ "hook": "question",
+ "description": "On August 14, 2003, a few minutes after 4 p.m., the power went out for about 50 million people in eight U.S. states and Ontario. Animated maps follow the afternoon in northern Ohio: a generator trips at Eastlake, FirstEnergy's alarm system fails, three 345-kV lines sag into trees, and at 4:05:57 the Sammis-Star line trips and the cascade spreads in about seven minutes. Plus the science of why hot lines sag, what it cost, and how the rules changed.",
+ "tags": [
+  "2003 blackout",
+  "Northeast blackout",
+  "power grid",
+  "electric grid",
+  "blackout",
+  "FirstEnergy",
+  "NERC",
+  "how the grid works",
+  "science explained",
+  "Ontario",
+  "New York City blackout"
+ ],
+ "thumb": [
+  "50 Million",
+  "in the Dark"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:2003_North_American_Blackout_After.jpg",
+ "links": [
+  {
+   "name": "U.S.-Canada Power System Outage Task Force: Final Report (2004)",
+   "url": "https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/BlackoutFinal-Web.pdf"
+  },
+  {
+   "name": "U.S. Department of Energy: the August 2003 blackout",
+   "url": "https://www.energy.gov/oe/services/electricity-policy-coordination-and-implementation/august-2003-blackout"
+  },
+  {
+   "name": "FERC: interim report briefing on the blackout (Nov. 2003)",
+   "url": "https://ferc.gov/sites/default/files/2020-08/blackout-presentation.pdf"
+  },
+  {
+   "name": "Ontario IESO: Blackout 2003",
+   "url": "https://ieso.ca/Corporate-IESO/Media/Also-of-Interest/Blackout-2003"
+  },
+  {
+   "name": "FERC: reliability explainer",
+   "url": "https://www.ferc.gov/reliability-explainer"
+  },
+  {
+   "name": "FERC: tree trimming and vegetation management FAQ",
+   "url": "https://ferc.gov/frequently-asked-questions-faqs-0/tree-trimming-and-vegetation-management-landowners-faq"
+  },
+  {
+   "name": "Natural Earth map data (public domain)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "How do you turn off the lights for fifty million people at once? It sounds like a riddle. But on one summer afternoon, it really happened, and the answer is stranger than you'd think.",
+   "item": "https://www.loc.gov/item/2018699964/",
+   "caption": "Times Square at night",
+   "mood": "tense",
+   "source": "U.S. Department of Energy"
+  },
+  {
+   "type": "atlas",
+   "say": "On August fourteenth, two thousand three, a few minutes after four in the afternoon, |the power went out across |eight American states |and the Canadian province of *Ontario*.",
+   "base": "us",
+   "view": [
+    -90,
+    37.5,
+    -67,
+    48
+   ],
+   "held": [],
+   "steps": [
+    {
+     "date": "Aug. 14, 2003",
+     "text": [
+      -78,
+      47.2
+     ],
+     "label": "4:10 p.m.",
+     "size": 54
+    },
+    {
+     "fill": [
+      "Ohio",
+      "Michigan",
+      "Pennsylvania",
+      "New York",
+      "Vermont",
+      "Massachusetts",
+      "Connecticut",
+      "New Jersey"
+     ],
+     "tone": "ink",
+     "from": [
+      -81.6,
+      41.3
+     ]
+    },
+    {
+     "area": [
+      [
+       -83.1,
+       42.05
+      ],
+      [
+       -82.4,
+       43.0
+      ],
+      [
+       -81.7,
+       45.3
+      ],
+      [
+       -80.2,
+       46.3
+      ],
+      [
+       -77.5,
+       46.2
+      ],
+      [
+       -74.5,
+       45.2
+      ],
+      [
+       -75.8,
+       44.4
+      ],
+      [
+       -79.1,
+       43.25
+      ],
+      [
+       -79.0,
+       42.85
+      ],
+      [
+       -82.5,
+       41.95
+      ]
+     ],
+     "tone": "ink"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Ontario approximate. U.S.-Canada Power System Outage "
+  },
+  {
+   "type": "card",
+   "say": "It wasn't a storm. It wasn't an attack. |It started with a few power lines in northern Ohio, and some trees that hadn't been *trimmed*.",
+   "lines": [
+    "It wasn't a storm.",
+    "*It was trees.*"
+   ],
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "title",
+   "say": "So how did a few trees black out most of the Northeast in about seven minutes? Let's walk through it, minute by minute.",
+   "text": "The Day 50 Million Lost Power",
+   "line": "August 14, 2003"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand that, you need to know how the grid works. |Chapter one. |The *grid*.",
+   "number": 1,
+   "title": "The Grid",
+   "line": "*How power moves*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Big power lines carry electricity from power plants to cities, often hundreds of miles away. Tens of thousands of miles of them are tied together into one huge machine. When you flip a switch at home, you're pulling on that machine.",
+   "item": "https://commons.wikimedia.org/wiki/File:High_voltage_transmission_towers_and_lines.jpg",
+   "caption": "High-voltage transmission towers"
+  },
+  {
+   "type": "atlas",
+   "say": "Most of North America runs on three big grids that barely connect. |There's one in the West, |one in Texas, |and the Eastern grid, which covers everything else from the Great Plains to the Atlantic, and reaches into eastern *Canada*.",
+   "base": "us",
+   "view": [
+    -125,
+    25,
+    -65,
+    50
+   ],
+   "held": [],
+   "steps": [
+    {
+     "text": [
+      -115,
+      41
+     ],
+     "label": "Western",
+     "tone": "teal",
+     "size": 50
+    },
+    {
+     "fill": [
+      "Texas"
+     ],
+     "tone": "gold"
+    },
+    {
+     "text": [
+      -86,
+      38
+     ],
+     "label": "Eastern",
+     "tone": "red",
+     "size": 58
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. grid areas simplified. U.S.-Canada Power System Outag"
+  },
+  {
+   "type": "card",
+   "say": "On August fourteenth, only the Eastern grid had trouble. |The other two weren't *affected*. Quebec stayed lit too, apart from a small amount of load tied straight into Ontario.",
+   "lines": [
+    "Only the East",
+    "*went down*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the strange part about a grid. Electricity doesn't follow a contract, or a route that somebody picks on a map.",
+   "item": "https://www.loc.gov/item/2014631796/",
+   "caption": "Power towers near Snyder, Texas"
+  },
+  {
+   "type": "card",
+   "say": "It flows through every connected path at once, by the laws of physics. |And when one line drops out, its share instantly shifts onto the lines *nearby*.",
+   "lines": [
+    "Lose one line,",
+    "*load the rest*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "card",
+   "say": "And the grid has no real storage. |Power plants have to make exactly as much as everyone's using, every single *second*.",
+   "lines": [
+    "Supply = demand,",
+    "*every second*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The task force put it plainly. Problems on a grid can spread and escalate very quickly if the right safeguards aren't in place.",
+   "item": "https://www.loc.gov/item/2015631228/",
+   "caption": "Power towers near Italy, Texas",
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "card",
+   "say": "Now, the science of the trees. Every line can only carry so much. |Push more power through it, and the wire heats up, a bit like a toaster *element*.",
+   "lines": [
+    "More power,",
+    "*more heat*"
+   ],
+   "source": "Federal Energy Regulatory Commission"
+  },
+  {
+   "type": "card",
+   "say": "And hot metal expands. |So a line that's carrying a lot of power on a hot day gets longer, and hangs lower between its *towers*.",
+   "lines": [
+    "Hot lines",
+    "*sag*"
+   ],
+   "source": "Federal Energy Regulatory Commission"
+  },
+  {
+   "type": "photo",
+   "say": "That's why utilities have to keep trees cut back under their lines. A gap that looks safe on a cool morning might not be enough on a hot afternoon.",
+   "item": "https://commons.wikimedia.org/wiki/File:Phase2_HVDC_Transmission_Line.jpg",
+   "caption": "A transmission line corridor",
+   "source": "Federal Energy Regulatory Commission"
+  },
+  {
+   "type": "card",
+   "say": "If a sagging line gets too close to a tree, the electricity jumps to it. |Then the line's protection shuts it off in a fraction of a *second*.",
+   "lines": [
+    "Touch a tree,",
+    "*trip the line*"
+   ],
+   "source": "Federal Energy Regulatory Commission"
+  },
+  {
+   "type": "photo",
+   "say": "Federal regulators say contact with trees was the leading cause of the two thousand three blackout.",
+   "item": "https://www.loc.gov/item/2021756375/",
+   "caption": "Power lines in Douglas County, South Dakota",
+   "source": "Federal Energy Regulatory Commission"
+  },
+  {
+   "type": "list",
+   "say": "So here's the risk in general. |A hot day. |Lines carrying a lot of power. |And trees growing a little taller every summer. Now add one more *thing*.",
+   "title": "The setup",
+   "points": [
+    "A hot day",
+    "Heavy power on the lines",
+    "Trees growing taller"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And this wasn't the first giant blackout. |After a huge one hit the Northeast in nineteen sixty five, the industry set up a group called NERC in nineteen sixty *eight*.",
+   "lines": [
+    "1965 blackout,",
+    "*NERC in 1968*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "card",
+   "say": "But for decades, most of its rules were voluntary. Nobody could be fined for breaking them. |Keep that in mind for later.",
+   "lines": [
+    "The rules were",
+    "*voluntary*"
+   ],
+   "source": "Ontario Independent Electricity System Operator"
+  },
+  {
+   "type": "chapter",
+   "say": "Now let's go to northern Ohio, on that August afternoon. |Chapter two. |The *afternoon*.",
+   "number": 2,
+   "title": "The Afternoon",
+   "line": "*1:31 to 4:05 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The utility in charge of the Cleveland and Akron area was FirstEnergy. That afternoon, the Cleveland and Akron area was using about |six thousand seven hundred megawatts of *power*.",
+   "kicker": "Cleveland-Akron load",
+   "value": 6715,
+   "suffix": " MW",
+   "label": "that afternoon",
+   "tone": "gold",
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "atlas",
+   "say": "At one thirty one, |a big generator at the Eastlake plant, near Cleveland, shut down. It was rated at |five hundred ninety seven megawatts. With it gone, |more of the area's power had to come in over the *lines*.",
+   "base": "us",
+   "view": [
+    -82.6,
+    40.7,
+    -80.4,
+    42.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "Ohio"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -81.69,
+      41.5
+     ],
+     "label": "Cleveland"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -81.45,
+      41.67
+     ],
+     "label": "Eastlake 5",
+     "sub": "Trips at 1:31 p.m.",
+     "date": "1:31 p.m."
+    },
+    {
+     "text": [
+      -81.5,
+      41.9
+     ],
+     "label": "597 MW",
+     "tone": "red",
+     "size": 54
+    },
+    {
+     "arrow": [
+      [
+       -83.4,
+       40.2
+      ],
+      [
+       -82.4,
+       40.9
+      ],
+      [
+       -81.7,
+       41.4
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. U.S.-Canada Power System Outage Task Force, Final Rep"
+  },
+  {
+   "type": "atlas",
+   "say": "Half an hour later, |at two oh two, a line in southwestern Ohio called Stuart Atlanta touched a tree and tripped. That one was out of FirstEnergy's area, and the task force says it didn't cause what came next. But it mattered in another *way*.",
+   "base": "us",
+   "view": [
+    -85.8,
+    38.4,
+    -80.2,
+    42.1
+   ],
+   "held": [
+    {
+     "fill": [
+      "Ohio"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -81.69,
+      41.5
+     ],
+     "label": "Cleveland"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -83.7,
+      39.1
+     ],
+     "label": "Stuart-Atlanta",
+     "sub": "Tree contact, 2:02 p.m.",
+     "date": "2:02 p.m."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. line position approximate. U.S.-Canada Power System O"
+  },
+  {
+   "type": "card",
+   "say": "The regional coordinator, called MISO, used a computer model to watch the grid. |That model didn't get live data about the Stuart Atlanta line, and it failed because of a data *error*.",
+   "lines": [
+    "The watchdog's model",
+    "*went down*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "card",
+   "say": "Then, around two fourteen, something went wrong inside FirstEnergy's own control room. |Its alarm system *failed*.",
+   "lines": [
+    "The alarms",
+    "*went silent*"
+   ],
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "photo",
+   "say": "The operators didn't know. The tool that should've warned them about trouble on their lines simply wasn't working anymore, and nothing told them so. So as trouble built up on their lines, the warnings they'd normally get just didn't come.",
+   "item": "https://commons.wikimedia.org/wiki/File:Altbach_Power_Plant_Control_Room.JPG",
+   "caption": "A power plant control room (not FirstEnergy's)",
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "card",
+   "say": "So the people who were supposed to watch over the whole region |weren't seeing a clear picture *either*. Two sets of eyes were supposed to be on this grid. That afternoon, both were partly blind.",
+   "lines": [
+    "Nobody had",
+    "*the whole picture*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "card",
+   "say": "The task force found that FirstEnergy |didn't have procedures to make sure its operators knew whether their key monitoring tools were *working*.",
+   "lines": [
+    "Flying",
+    "*blind*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "stat",
+   "say": "And here's what makes this so frustrating. At three oh five, the grid was still in good shape. It could have survived |any one of more than eight hundred possible failures.",
+   "kicker": "Still secure at 3:05",
+   "value": 800,
+   "suffix": "+",
+   "label": "single failures it could survive",
+   "tone": "teal",
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "atlas",
+   "say": "Then the lines started to go. Starting at three oh five, |three big three hundred forty five kilovolt lines in northern Ohio touched trees and |tripped off, |one after another. Each time, their power shifted onto the lines that were *left*.",
+   "base": "us",
+   "view": [
+    -82.8,
+    40.4,
+    -80.3,
+    41.9
+   ],
+   "held": [
+    {
+     "fill": [
+      "Ohio"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -81.69,
+      41.5
+     ],
+     "label": "Cleveland"
+    },
+    {
+     "pin": [
+      -81.52,
+      41.08
+     ],
+     "label": "Akron"
+    }
+   ],
+   "steps": [
+    {
+     "date": "3:05 p.m."
+    },
+    {
+     "line": [
+      [
+       -82.3,
+       41.2
+      ],
+      [
+       -81.9,
+       41.0
+      ],
+      [
+       -81.5,
+       40.95
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "line": [
+      [
+       -81.3,
+       41.45
+      ],
+      [
+       -81.15,
+       41.15
+      ],
+      [
+       -80.9,
+       40.85
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "line": [
+      [
+       -81.9,
+       40.7
+      ],
+      [
+       -81.5,
+       40.8
+      ],
+      [
+       -81.1,
+       40.7
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. line positions approximate. U.S.-Canada Task Force in"
+  },
+  {
+   "type": "card",
+   "say": "Here's the part that surprises people. Those three lines weren't overloaded. |They were carrying power within their normal limits. |The trees were just too *tall*. The task force calls that failure to keep trees in check the common cause of all three line outages.",
+   "lines": [
+    "Not overloaded.",
+    "*Too-tall trees.*"
+   ],
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "card",
+   "say": "But with every line that dropped, the ones still standing had to carry more. |And now they really were getting *overloaded*.",
+   "lines": [
+    "Fewer lines,",
+    "*more load each*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "stat",
+   "say": "Then the smaller lines gave way. Between three thirty nine and four oh six, |sixteen lines of one hundred thirty eight kilovolts tripped in the *area*. Every trip pushed more power onto fewer and fewer wires.",
+   "kicker": "3:39 to 4:06 p.m.",
+   "value": 16,
+   "label": "138-kV lines tripped",
+   "tone": "red",
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the seven minutes. |Chapter three. |The *cascade*.",
+   "number": 3,
+   "title": "The Cascade",
+   "line": "*4:06 to 4:13 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "At four oh five and fifty seven seconds, |a key line called Sammis Star tripped from severe overload. That cut northern Ohio off from its usual sources of power. |Power swung north toward Michigan, |east into Pennsylvania and New York, |and into *Ontario*.",
+   "base": "us",
+   "view": [
+    -88,
+    38.5,
+    -70,
+    47.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "Ohio"
+     ],
+     "tone": "ink"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -80.9,
+      40.9
+     ],
+     "label": "Sammis-Star",
+     "sub": "4:05:57 p.m.",
+     "date": "4:05 p.m."
+    },
+    {
+     "arrow": [
+      [
+       -81.2,
+       41.2
+      ],
+      [
+       -82.5,
+       42.0
+      ],
+      [
+       -83.4,
+       42.8
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "arrow": [
+      [
+       -80.7,
+       41.0
+      ],
+      [
+       -78.5,
+       41.8
+      ],
+      [
+       -75.5,
+       42.6
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "arrow": [
+      [
+       -81.4,
+       41.6
+      ],
+      [
+       -80.6,
+       42.6
+      ],
+      [
+       -79.5,
+       43.5
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. U.S.-Canada Task Force interim findings, FERC, Nov. 2"
+  },
+  {
+   "type": "card",
+   "say": "Ontario's grid operator says power swings of two thousand to four thousand megawatts surged through New York, Ontario and Michigan, |overloading the *system*.",
+   "lines": [
+    "Swings of",
+    "*4,000 MW*"
+   ],
+   "source": "Ontario Independent Electricity System Operator"
+  },
+  {
+   "type": "card",
+   "say": "The task force explains that stability problems on a grid can develop very quickly. |And that's exactly what *happened*.",
+   "lines": [
+    "Stability lost",
+    "*in seconds*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "atlas",
+   "say": "One after another, automatic protection shut down lines and power plants. |Cleveland went dark. |Toronto. |Ottawa. |New York City. |By four thirteen, the blackout covered most of the *Northeast*.",
+   "base": "us",
+   "view": [
+    -86,
+    38.8,
+    -69,
+    47.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "Ohio"
+     ],
+     "tone": "ink"
+    },
+    {
+     "area": [
+      [
+       -83.1,
+       42.05
+      ],
+      [
+       -82.4,
+       43.0
+      ],
+      [
+       -81.7,
+       45.3
+      ],
+      [
+       -80.2,
+       46.3
+      ],
+      [
+       -77.5,
+       46.2
+      ],
+      [
+       -74.5,
+       45.2
+      ],
+      [
+       -75.8,
+       44.4
+      ],
+      [
+       -79.1,
+       43.25
+      ],
+      [
+       -79.0,
+       42.85
+      ],
+      [
+       -82.5,
+       41.95
+      ]
+     ],
+     "tone": "ink"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -81.69,
+      41.5
+     ],
+     "label": "Cleveland",
+     "date": "4:10 p.m."
+    },
+    {
+     "pin": [
+      -79.38,
+      43.65
+     ],
+     "label": "Toronto"
+    },
+    {
+     "pin": [
+      -75.7,
+      45.42
+     ],
+     "label": "Ottawa"
+    },
+    {
+     "pin": [
+      -73.99,
+      40.75
+     ],
+     "label": "New York"
+    },
+    {
+     "fill": [
+      "Ohio",
+      "Michigan",
+      "Pennsylvania",
+      "New York",
+      "Vermont",
+      "Massachusetts",
+      "Connecticut",
+      "New Jersey"
+     ],
+     "tone": "ink",
+     "from": [
+      -80.9,
+      40.9
+     ],
+     "date": "4:13 p.m."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Ontario approximate. U.S.-Canada Task Force interim f"
+  },
+  {
+   "type": "card",
+   "say": "The federal timeline lists eight key moments between four oh six and four thirteen. |Five of them come within eight seconds, from four ten and thirty seven to four ten and forty *five*.",
+   "lines": [
+    "Five moments in",
+    "*eight seconds*"
+   ],
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. People hundreds of miles from Ohio, in Toronto and Manhattan, lost power because of trees beside lines they'd never *seen*.",
+   "lines": [
+    "Hundreds of miles",
+    "*from the trees*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "stat",
+   "say": "When it was over, |two hundred sixty three power plants had shut down, with five hundred thirty one generating *units*.",
+   "kicker": "Plants offline",
+   "value": 263,
+   "label": "power plants, 531 units",
+   "tone": "red",
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "card",
+   "say": "Most of them dropped after four ten and forty four seconds. |And here's the good news. None of them suffered serious *damage*.",
+   "lines": [
+    "No serious",
+    "*damage*"
+   ],
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "stat",
+   "say": "In all, about |sixty one thousand eight hundred megawatts of customer demand was cut *off*.",
+   "kicker": "Load lost",
+   "value": 61800,
+   "suffix": " MW",
+   "label": "of customer demand",
+   "tone": "red",
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "bars",
+   "say": "Compare that to where it started. The first generator lost that afternoon was |five hundred ninety seven megawatts. The total blackout was |sixty one thousand eight hundred, more than a hundred times *bigger*.",
+   "title": "One plant vs. the blackout",
+   "suffix": " MW",
+   "items": [
+    {
+     "label": "Eastlake 5",
+     "value": 597,
+     "tone": "gold"
+    },
+    {
+     "label": "Total lost",
+     "value": 61800,
+     "tone": "red"
+    }
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "photo",
+   "say": "From space, you could see the difference. This is a satellite picture of the region at night, before the blackout. Take a good look at the bright cities along the Great Lakes and the coast.",
+   "item": "https://commons.wikimedia.org/wiki/File:2003_North_American_Blackout_Before.jpg",
+   "caption": "The Northeast at night, before the blackout"
+  },
+  {
+   "type": "photo",
+   "say": "And this is after. Cities that had been glowing the night before were gone.",
+   "item": "https://commons.wikimedia.org/wiki/File:2003_North_American_Blackout_After.jpg",
+   "caption": "The same view, after the blackout"
+  },
+  {
+   "type": "chapter",
+   "say": "So why didn't it take down the whole continent? |Chapter four. |Where it *stopped*.",
+   "number": 4,
+   "title": "Where It Stopped",
+   "line": "*The islands*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "A cascade doesn't stop on its own. |It stops where the grid is strong enough to hold, or where an area cuts itself loose in *time*.",
+   "lines": [
+    "Hold firm,",
+    "*or cut loose*"
+   ],
+   "source": "U.S.-Canada Task Force interim findings, FERC, Nov. 2003"
+  },
+  {
+   "type": "atlas",
+   "say": "Federal regulators found a few reasons. |Some early line trips cut southern Ohio away and protected it. |Big high voltage lines in Pennsylvania soaked up the swings. And |parts of upstate New York and Ontario had enough power plants of their own to break away and keep *running*.",
+   "base": "us",
+   "view": [
+    -84.5,
+    38.6,
+    -72,
+    45.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "Ohio"
+     ],
+     "tone": "ink"
+    }
+   ],
+   "steps": [
+    {
+     "text": [
+      -82.6,
+      39.3
+     ],
+     "label": "Southern Ohio cut off",
+     "tone": "teal",
+     "size": 40
+    },
+    {
+     "text": [
+      -77.6,
+      40.4
+     ],
+     "label": "Big lines absorbed swings",
+     "tone": "teal",
+     "size": 40
+    },
+    {
+     "text": [
+      -75.8,
+      43.4
+     ],
+     "label": "Upstate islands",
+     "tone": "teal",
+     "size": 40
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. U.S.-Canada Task Force interim findings, FERC, Nov. 2"
+  },
+  {
+   "type": "atlas",
+   "say": "In Ontario, |protective equipment split the grid at a town called Wawa, so the northwest kept its *power*. |Cornwall, on the Saint Lawrence, kept getting power from *Quebec*. |And the Niagara area cut itself off, then its big hydro plants helped restart the *system*.",
+   "base": "world",
+   "view": [
+    -90,
+    41.5,
+    -72,
+    50
+   ],
+   "held": [
+    {
+     "area": [
+      [
+       -83.1,
+       42.05
+      ],
+      [
+       -82.4,
+       43.0
+      ],
+      [
+       -81.7,
+       45.3
+      ],
+      [
+       -80.2,
+       46.3
+      ],
+      [
+       -77.5,
+       46.2
+      ],
+      [
+       -74.5,
+       45.2
+      ],
+      [
+       -75.8,
+       44.4
+      ],
+      [
+       -79.1,
+       43.25
+      ],
+      [
+       -79.0,
+       42.85
+      ],
+      [
+       -82.5,
+       41.95
+      ]
+     ],
+     "tone": "ink"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -84.77,
+      47.99
+     ],
+     "label": "Wawa",
+     "sub": "Northwest stays lit"
+    },
+    {
+     "arrow": [
+      [
+       -73.5,
+       45.6
+      ],
+      [
+       -74.2,
+       45.2
+      ],
+      [
+       -74.73,
+       45.02
+      ]
+     ],
+     "tone": "teal"
+    },
+    {
+     "pin": [
+      -79.07,
+      43.1
+     ],
+     "label": "Niagara",
+     "sub": "Islands, helps restart"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Ontario approximate. Ontario Independent Electricity "
+  },
+  {
+   "type": "card",
+   "say": "Restoring power took three stages. First the power plants, then the high voltage lines and critical customers. |Then the local utilities and everyone *else*. Ontario's grid operator directed it, working with the power plants, the line owners and the local utilities.",
+   "lines": [
+    "Plants and lines,",
+    "*then homes*"
+   ],
+   "source": "Ontario Independent Electricity System Operator"
+  },
+  {
+   "type": "stat",
+   "say": "In some parts of the United States, it took |up to four days to get power *back*. Ontario had rolling blackouts for more than a week before full power came back.",
+   "kicker": "Longest U.S. outages",
+   "value": 4,
+   "suffix": " days",
+   "label": "in some parts of the U.S.",
+   "tone": "red",
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "card",
+   "say": "Ontario got its system back within about thirty hours. |But it stayed under a state of emergency until eight o'clock at night on August twenty *second*.",
+   "lines": [
+    "Emergency until",
+    "*Aug. 22*"
+   ],
+   "source": "Ontario Independent Electricity System Operator"
+  },
+  {
+   "type": "share",
+   "say": "Ontario asked everyone to save power while the plants came back. Homes and businesses cut their peak use by |about fifteen to twenty percent every *day*. Every day that first week, the grid operator put out a public appeal to conserve.",
+   "title": "Peak demand cut in Ontario",
+   "value": 20,
+   "label": "up to, each day",
+   "tone": "teal",
+   "source": "Ontario Independent Electricity System Operator"
+  },
+  {
+   "type": "photo",
+   "say": "This picture was taken in the Deer Park area of Toronto, during the blackout.",
+   "item": "https://commons.wikimedia.org/wiki/File:Powercut-deerpark-01.JPG",
+   "caption": "Deer Park, Toronto, during the blackout"
+  },
+  {
+   "type": "bars",
+   "say": "And the cost? In the United States alone, estimates ran from |about four billion dollars |to about ten billion.",
+   "title": "Estimated U.S. cost",
+   "prefix": "$",
+   "suffix": "B",
+   "items": [
+    {
+     "label": "Low estimate",
+     "value": 4,
+     "tone": "gold"
+    },
+    {
+     "label": "High estimate",
+     "value": 10,
+     "tone": "red"
+    }
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "list",
+   "say": "The task force found four groups of causes. FirstEnergy |didn't understand how weak its system was. Its operators |couldn't see what was happening. It |didn't keep trees trimmed. And the regional coordinators |didn't help spot the *trouble*.",
+   "title": "The four causes",
+   "points": [
+    "Weak system, not understood",
+    "Operators couldn't see",
+    "Trees not trimmed",
+    "Coordinators missed it"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "stat",
+   "say": "It made |forty six recommendations, from clearing space under lines to better training for *operators*. Clearer rules for trimming trees were part of it too.",
+   "kicker": "Recommendations",
+   "value": 46,
+   "label": "from the task force",
+   "tone": "teal",
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "card",
+   "say": "Before the blackout, Ontario's grid operator says, mandatory reliability standards existed only in *Ontario*. |Across the border, they were still *voluntary*. That's the gap the blackout exposed.",
+   "lines": [
+    "Mandatory only",
+    "*in Ontario*"
+   ],
+   "source": "Ontario Independent Electricity System Operator"
+  },
+  {
+   "type": "card",
+   "say": "The top one was simple. |Make the reliability rules mandatory, and put real penalties behind *them*.",
+   "lines": [
+    "Make the rules",
+    "*mandatory*"
+   ],
+   "source": "Ontario Independent Electricity System Operator"
+  },
+  {
+   "type": "timeline",
+   "say": "|In nineteen sixty five, a blackout hit the Northeast. |In sixty eight, NERC was set up. |Two thousand three, this one. |Two thousand five, Congress made the rules mandatory. |And in two thousand six, NERC was certified to enforce *them*.",
+   "title": "From voluntary to mandatory",
+   "events": [
+    {
+     "year": "1965",
+     "text": "Northeast blackout"
+    },
+    {
+     "year": "1968",
+     "text": "NERC set up"
+    },
+    {
+     "year": "2003",
+     "text": "Aug. 14 blackout"
+    },
+    {
+     "year": "2005",
+     "text": "Energy Policy Act"
+    },
+    {
+     "year": "2006",
+     "text": "NERC certified to enforce rules"
+    }
+   ],
+   "source": "Federal Energy Regulatory Commission; U.S.-Canada Power System Outage Task For"
+  },
+  {
+   "type": "stat",
+   "say": "Breaking them can now cost |more than one million dollars a day, per *violation*.",
+   "kicker": "Possible penalties",
+   "value": 1,
+   "prefix": "$",
+   "suffix": "M+",
+   "label": "per day, per violation",
+   "tone": "red",
+   "source": "Federal Energy Regulatory Commission"
+  },
+  {
+   "type": "card",
+   "say": "There's even a federal rule just for trees now. |It sets how close vegetation can get to transmission lines of two hundred kilovolts and *up*.",
+   "lines": [
+    "A rule",
+    "*for trees*"
+   ],
+   "source": "Federal Energy Regulatory Commission"
+  },
+  {
+   "type": "atlas",
+   "say": "So here's the whole story on one map. |A plant trips near Cleveland. |The alarms go quiet. |Three lines touch trees. |And in about seven minutes, fifty million people are in the *dark*.",
+   "base": "us",
+   "view": [
+    -88,
+    38.5,
+    -69,
+    47.5
+   ],
+   "held": [
+    {
+     "area": [
+      [
+       -83.1,
+       42.05
+      ],
+      [
+       -82.4,
+       43.0
+      ],
+      [
+       -81.7,
+       45.3
+      ],
+      [
+       -80.2,
+       46.3
+      ],
+      [
+       -77.5,
+       46.2
+      ],
+      [
+       -74.5,
+       45.2
+      ],
+      [
+       -75.8,
+       44.4
+      ],
+      [
+       -79.1,
+       43.25
+      ],
+      [
+       -79.0,
+       42.85
+      ],
+      [
+       -82.5,
+       41.95
+      ]
+     ],
+     "tone": "ink"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -81.45,
+      41.67
+     ],
+     "label": "Eastlake 5",
+     "sub": "1:31 p.m."
+    },
+    {
+     "pin": [
+      -81.6,
+      41.1
+     ],
+     "label": "Alarms fail",
+     "sub": "about 2:14 p.m."
+    },
+    {
+     "line": [
+      [
+       -82.3,
+       41.2
+      ],
+      [
+       -81.5,
+       40.95
+      ],
+      [
+       -80.9,
+       40.85
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Ohio",
+      "Michigan",
+      "Pennsylvania",
+      "New York",
+      "Vermont",
+      "Massachusetts",
+      "Connecticut",
+      "New Jersey"
+     ],
+     "tone": "ink",
+     "from": [
+      -80.9,
+      40.9
+     ]
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. positions approximate. U.S.-Canada Power System Outag"
+  },
+  {
+   "type": "card",
+   "say": "Grid operators now plan for what they call high impact, low frequency events. |The rare day when everything goes wrong at *once*.",
+   "lines": [
+    "Plan for",
+    "*the rare day*"
+   ],
+   "source": "Ontario Independent Electricity System Operator"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't one giant failure. |It was a chain of small ones that nobody caught in *time*. The task force wrote its recommendations to break each link in that chain.",
+   "lines": [
+    "A chain of",
+    "*small failures*"
+   ],
+   "source": "U.S.-Canada Power System Outage Task Force, Final Report, 2004"
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more where this came from.",
+   "text": "Thanks for watching",
+   "line": "Subscribe for more"
+  }
+ ]
+}
