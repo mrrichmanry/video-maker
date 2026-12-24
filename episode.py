@@ -6,6 +6,7 @@ python episode.py look 2017787115 il0737      photos with a grid (for "mark") an
 python episode.py check   episodes/x.json     is the script valid, does it sound like a person?
 python episode.py preview episodes/x.json     one small picture of every scene in out/check/
 python episode.py build   episodes/x.json     finished video, thumbnail, subtitles and upload text in out/x/
+python episode.py extras  episodes/x.json     the source links and disclosure lines for a description
 """
 import http.client, io, json, random, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -50,7 +51,8 @@ ATLAS_KEYS = set(ATLAS_MAIN) | {"tone", "from", "label", "sub", "kind", "count",
 ATLAS_TONES = ["red", "gold", "teal", "ink", "blue", "gray", "green", "white"]
 VALUES = {"hook": list(HOOKS), "tone": ["red", "gold", "teal", "ink"], "icon": ["person", "house", "store", "factory", "truck"], "look": ["print", "cut", "full"], "reader": ["man", "woman"], "pile": ["bill", "box"], "mood": ["light", "tense", "slow"]}
 COMMON = ("type", "say", "source", "beat", "pace", "mood")
-NOTES = """Every scene has "type" and "say". Optional: "source" (needed for figures and quotations), "beat": true (a pause after this line, for a joke or a hard fact), "pace": "slow" or "fast", "mood": "light", "tense" or "slow" (the music from this scene on, set it on the first scene and wherever the story turns, usually on a chapter).
+NOTES = """Hard rules for YouTube: pictures are only real archive photos from the Library of Congress and maps drawn from Natural Earth, never an AI-generated picture of the past. Every fact is checked against a page listed in "links" ({name, url}, at least 3 for a clean episode), and anything that can't be checked is cut. Each clean episode changes its hook, its opening and its shape from the ones before (python episode.py check tells you). The description ends with the sources, the photo credits and "Narration: synthetic voice." on its own.
+Every scene has "type" and "say". Optional: "source" (needed for figures and quotations), "beat": true (a pause after this line, for a joke or a hard fact), "pace": "slow" or "fast", "mood": "light", "tense" or "slow" (the music from this scene on, set it on the first scene and wherever the story turns, usually on a chapter).
 In say: *word* is stressed. | marks the moment something appears, right before the word that names it: one per bar, event, point, stack or second card line, in the same order.
 In lines, title and points: *word* gets a highlighter, ~word~ is crossed out with a marker.
 photo: item is an address found with "episode.py find". look: cut = scissored figure on coloured paper (one clear person, building or thing), print = taped photo (default), full = two-colour poster that fills the screen (rare).
@@ -241,6 +243,11 @@ def check_episode(ep):
               {"title": "s90", "description": "s3500", "tags": ["s40", 3, 15], "thumb": ["s16", 1, 3], "thumb_item": "s80"}, "episode")
     sc = ep["scenes"]
     out += [e for i, s in enumerate(sc) for e in check_scene(s, i)]
+    links = ep.get("links", [])  # the pages the facts were checked against, listed in the description
+    if not isinstance(links, list) or len(links) > 30 or any(not isinstance(x, dict) or not isinstance(x.get("name"), str) or not 0 < len(x["name"]) <= 90 or not re.fullmatch(r"https://[^\s<>\"]{4,300}", str(x.get("url"))) for x in links):
+        out.append("links is up to 30 of {name, url}, each url https")
+    if ep.get("style") == "clean" and len(links) < 3:
+        out.append("a clean episode lists at least 3 source links, the pages its facts were checked against")
     if ep.get("style") not in (None, "collage", "clean"):
         out.append("style is collage or clean")
     if ep.get("style") == "clean":
@@ -466,7 +473,26 @@ def load(path):
     errs = check_episode(ep)
     if errs:
         raise SystemExit("NOT VALID\n- " + "\n- ".join(errs))
-    return ep | {"speed": CFG["speed"], "pronounce": CFG.get("pronounce", {}) | ep.get("pronounce", {})}, Path(path).stem
+    lilt = 1 - (sum(map(ord, Path(path).stem)) % 4) / 100 if ep.get("style") == "clean" else 1  # each clean episode reads up to 3% slower, never faster, so no two sound timed alike
+    return ep | {"speed": CFG["speed"] * lilt, "pronounce": CFG.get("pronounce", {}) | ep.get("pronounce", {})}, Path(path).stem
+
+
+def variety(path):
+    """A new clean episode must not look like the ones just before it: another hook, another opening, another shape."""
+    me, here = json.loads(Path(path).read_text(encoding="utf-8")), Path(path).resolve()
+    if me.get("style") != "clean":
+        return []
+    shape = lambda e: [s["type"] for s in e["scenes"][:6]]
+    before = [json.loads(q.read_text(encoding="utf-8")) for q in sorted((ROOT / "episodes").glob("*.json")) if q.resolve() != here and q.name < here.name]
+    before = [e for e in before if e.get("style") == "clean"][-3:]
+    out = []
+    if before and before[-1].get("hook") == me.get("hook"):
+        out.append(f"the episode before also used the {me['hook']} hook, pick another")
+    if any(shape(e) == shape(me) for e in before):
+        out.append("the first six scenes repeat the shape of a recent episode, open differently")
+    if before and abs(len(me["scenes"]) - len(before[-1]["scenes"])) < 2 and [s["type"] for s in me["scenes"]].count("chapter") == [s["type"] for s in before[-1]["scenes"]].count("chapter"):
+        out.append("same number of scenes and chapters as the episode before, change the structure")
+    return out
 
 
 def for_film(scenes):
@@ -511,7 +537,10 @@ def papers(ep, name, d):
     shown = list(dict.fromkeys(p.strip(" .") for s in ep["scenes"] for p in re.split(r";|\. (?=Our |Not |Area )", s.get("source") or "")))
     shown = list(dict.fromkeys(re.sub(r"^Estimate: ", "", p) for p in shown if p and not re.match(r"Our calc|Not adj|Area shows", p)))
     shown = "; ".join(p for p in shown if not any(q != p and q.startswith(p) for q in shown))  # "Time" adds nothing next to "Time, August 1984"
-    text = f"{ep['title']}\n\n{ep['description']}\n\n{times}\n\nSources shown in the video: {shown}\n\nPhotos: Library of Congress\n{credits}\n\n{MUSIC}"
+    links = "\n".join(f"{x['name']}: {x['url']}" for x in ep.get("links", []))
+    maps = "Maps: Natural Earth, public domain (naturalearthdata.com). Borders are today's unless the video says otherwise.\n" if any(s["type"] in ("atlas", "front", "map") for s in ep["scenes"]) else ""
+    text = (f"{ep['title']}\n\n{ep['description']}\n\n{times}\n\nSources shown in the video: {shown}\n" + (f"\nSources:\n{links}\n" if links else "")
+            + f"\nPhotos: Library of Congress, real archive images with no known restrictions. No AI-generated pictures are used.\n{credits}\n\n{maps}{MUSIC}\nNarration: synthetic voice.")
     if len(text) - len(ep["title"]) > 5000:
         raise SystemExit("description and credits are over the 5,000 characters YouTube allows")
     (d / "upload.txt").write_text(f"{text}\n\n----- tags -----\n{', '.join(ep['tags'])}\n", encoding="utf-8")
@@ -533,8 +562,14 @@ if __name__ == "__main__":
         print(f"{json.dumps(SPEC, indent=1)}\n\ns40 = text up to 40 characters, n = number, i = integer, b = true or false, ? = optional, [x, 2, 5] = list of 2 to 5 x\n{NOTES}\n{VALUES}")
     elif cmd in ("find", "look") and args:
         {"find": find, "look": look}[cmd](args)
+    elif cmd == "extras" and args:  # the sources and the disclosure line, to paste under a description already uploaded
+        ep = json.loads(Path(args[0]).read_text(encoding="utf-8")); links = "\n".join(f"{x['name']}: {x['url']}" for x in ep.get("links", []))
+        print(f"Sources:\n{links}\n\nPhotos: Library of Congress, real archive images with no known restrictions. No AI-generated pictures are used.\nNarration: synthetic voice.")
     elif cmd == "check" and args:
-        load(args[0]); print("valid")
+        load(args[0]); errs = variety(args[0])
+        if errs:
+            raise SystemExit("NOT VALID\n- " + "\n- ".join(errs))
+        print("valid")
     elif cmd in ("preview", "build") and args:
         {"preview": preview, "build": build}[cmd](*load(args[0]))
     else:

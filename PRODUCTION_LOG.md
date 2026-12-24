@@ -5,6 +5,16 @@ Writers without access to the Library of Congress use the `scout` workflow: it r
 
 Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of which scout runs about 300. Note: render.yml now deletes each episode's frames before the next one (a two-episode run filled the runner disk on Dec 23). Quotes need 4+ words or the voice check fails. Narration now needs about 1,930+ words to clear 10 minutes safely (Brooklyn Bridge at 1,823 words came out 9:51, Liberty Bonds at 1,826 came out 9:55). Free limit 2,000 a month; stop new renders near 1,850.
 
+## YouTube policy safeguards (Dec 24)
+Ryan worries about anti-AI callout channels and YouTube's July 2026 rule on mass-produced, templated videos. From now on:
+- upload.txt ends with a Sources list (the pages each fact was checked against, from the episode's `links`), the Library of Congress photo links, the Natural Earth map credit, and the line "Narration: synthetic voice."
+- No AI-generated "historical" pictures, ever. Photos come only from the Library of Congress (the checker refuses anything else) and maps from Natural Earth.
+- `python episode.py check` refuses a clean episode that repeats the previous episode's hook, repeats the first six scenes of any of the last three, or has the same number of scenes and chapters as the one before.
+- Narration speed varies by episode, up to 3% slower, never faster, so episodes don't sound timed alike.
+- Music is still the Scott Joplin set, shuffled per episode and changed at every chapter and mood. Recordings with unclear terms (for example the Marine Band site) were not added.
+- For episodes already rendered, uploads/<episode>-extra.txt has the lines to paste at the end of the description.
+- Facts are still checked against primary or institutional pages, and anything unchecked is cut.
+
 ## Animated maps (atlas scenes)
 Ryan asked for more animation and real maps for war topics (Dec 24). New clean scene type `atlas` (src/atlas.jsx): the map is a relief model lying on a table (CSS 3D tilt of 30 degrees, land slabs with depth), the camera eases between views, territory fills spread out from a point and rise, arrows draw themselves, toy soldiers, ships and cannons stand up on the map and march along routes, battles flash with a shockwave, dates change in the corner. Geography is Natural Earth (public domain): countries and US states through world-atlas and us-atlas, rivers and lakes in src/geo. Borders are today's, and the source line says so. The same scene serves economic topics (trade routes, cotton to Egypt and India). Labels that would sit on top of a newer label fade out.
 
