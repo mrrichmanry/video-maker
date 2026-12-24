@@ -1,0 +1,938 @@
+{
+ "title": "Total Solar Eclipses Are a Cosmic Coincidence, and They're Running Out",
+ "style": "clean",
+ "hook": "myth",
+ "description": "The Sun is about 400 times wider than the Moon and about 400 times farther away, so the Moon can cover it almost perfectly. Animated maps follow the shadow across America in 2017 and 2024, the 1919 eclipse that tested Einstein, how to watch safely, and why the Moon, drifting away about 3.8 centimeters a year, will one day be too small to cause a total eclipse at all.",
+ "tags": [
+  "solar eclipse",
+  "total solar eclipse",
+  "2024 eclipse",
+  "2017 eclipse",
+  "NASA",
+  "Einstein 1919",
+  "science explained",
+  "moon",
+  "astronomy",
+  "path of totality",
+  "2044 eclipse"
+ ],
+ "thumb": [
+  "Eclipses Are",
+  "Running Out"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080212).jpg",
+ "links": [
+  {
+   "name": "NASA SVS: 2017's All American Solar Eclipse",
+   "url": "https://svs.gsfc.nasa.gov/12481/"
+  },
+  {
+   "name": "National Park Service: Cosmic Coincidence",
+   "url": "https://www.nps.gov/articles/cosmiccoincidence.htm"
+  },
+  {
+   "name": "NASA: Total Solar Eclipse of 2017 August 21",
+   "url": "https://eclipse.gsfc.nasa.gov/SEmono/TSE2017/TSE2017.html"
+  },
+  {
+   "name": "NASA Science: 2024 eclipse, where and when",
+   "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/where-when/"
+  },
+  {
+   "name": "NASA Science: Eclipses",
+   "url": "https://science.nasa.gov/eclipses/"
+  },
+  {
+   "name": "NASA Science: Eclipse safety",
+   "url": "https://science.nasa.gov/eclipses/safety/"
+  },
+  {
+   "name": "NASA: What's the very last solar eclipse?",
+   "url": "https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what's-very-last-solar-eclipse.html"
+  },
+  {
+   "name": "NASA Goddard Cosmic Times: the 1919 eclipse",
+   "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/online_edition/1919/eclipse.html"
+  },
+  {
+   "name": "Natural Earth map data (public domain)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "You've probably heard that a total solar eclipse is a once in a lifetime event. |For one town, maybe. For the planet, *no*.",
+   "lines": [
+    "Once in a lifetime?",
+    "*Not quite*"
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says a total solar eclipse happens somewhere on Earth |once every twelve to eighteen *months*.",
+   "kicker": "Total eclipse somewhere",
+   "value": 18,
+   "suffix": " months",
+   "label": "or less, between them",
+   "tone": "gold",
+   "source": "NASA Scientific Visualization Studio"
+  },
+  {
+   "type": "photo",
+   "say": "The catch is where. The National Park Service says that on average, the same spot on Earth sees one for a few minutes only about every three hundred seventy five years.",
+   "item": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-008).jpg",
+   "caption": "Totality, Aug. 21, 2017",
+   "source": "National Park Service, Cosmic Coincidence"
+  },
+  {
+   "type": "card",
+   "say": "And here's the part almost nobody knows. |Total eclipses won't last forever. Someday, the Moon simply won't be big enough to cover the *Sun*.",
+   "lines": [
+    "Someday,",
+    "*no more eclipses*"
+   ],
+   "source": "NASA, What's the very last solar eclipse"
+  },
+  {
+   "type": "title",
+   "say": "So why does this perfect fit happen at all, what did it do for Einstein, and why is it running out?",
+   "text": "The Cosmic Coincidence That's Running Out",
+   "line": "Total eclipses, explained"
+  },
+  {
+   "type": "chapter",
+   "say": "Let's start with the fit itself. |Chapter one. |The *coincidence*.",
+   "number": 1,
+   "title": "The Coincidence",
+   "line": "*400 and 400*",
+   "mood": "slow"
+  },
+  {
+   "type": "bars",
+   "say": "Here's the strange number at the heart of it. NASA says the Sun is |about four hundred times wider than the Moon. |And it's also about four hundred times farther *away*.",
+   "title": "Sun compared with the Moon",
+   "suffix": "x",
+   "items": [
+    {
+     "label": "Wider",
+     "value": 400,
+     "tone": "gold"
+    },
+    {
+     "label": "Farther away",
+     "value": 400,
+     "tone": "teal"
+    }
+   ],
+   "source": "NASA Scientific Visualization Studio"
+  },
+  {
+   "type": "card",
+   "say": "Those two numbers cancel out. |So from Earth, the Sun and the Moon look almost exactly the same size in the *sky*. It's a coincidence. Nothing in physics says it had to work out that way.",
+   "lines": [
+    "Same size",
+    "*in the sky*"
+   ],
+   "source": "NASA Scientific Visualization Studio"
+  },
+  {
+   "type": "photo",
+   "say": "That's why the Moon can slide in front of the Sun and cover it almost perfectly. If it were a little smaller, or a little farther away, it couldn't.",
+   "item": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-006).jpg",
+   "caption": "A perfect fit, 2017",
+   "source": "National Park Service, Cosmic Coincidence"
+  },
+  {
+   "type": "card",
+   "say": "But the Moon's distance from us isn't fixed. Its orbit isn't a perfect circle. |So the National Park Service says how big it looks changes with how far away it *is*. Sometimes it's a little closer, sometimes a little farther.",
+   "lines": [
+    "Closer looks bigger,",
+    "*farther looks smaller*"
+   ],
+   "source": "National Park Service, Cosmic Coincidence"
+  },
+  {
+   "type": "photo",
+   "say": "When the Moon's at its farthest, NASA says it looks too small to cover the whole Sun. You get a bright ring of fire around the edge. This picture's from Texas, during a ring of fire in October two thousand twenty three.",
+   "item": "https://commons.wikimedia.org/wiki/File:Oct-14-23-solar-eclipse-texas.jpg",
+   "caption": "Glasses up for the 2023 ring of fire",
+   "source": "NASA, What's the very last solar eclipse; NASA Science, "
+  },
+  {
+   "type": "list",
+   "say": "So NASA counts four kinds of solar eclipse. |Total. |Partial. |Annular, the ring of fire. |And hybrid, which looks total from some places and annular from *others*.",
+   "title": "Four kinds of solar eclipse",
+   "points": [
+    "Total",
+    "Partial",
+    "Annular, the ring of fire",
+    "Hybrid, total or annular"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "card",
+   "say": "And they only happen at one point in the Moon's cycle. |Solar eclipses come at the new Moon, when it sits between us and the *Sun*. That's the phase when we can't see the Moon at all, because its sunlit side faces away from us.",
+   "lines": [
+    "Only at",
+    "*the new Moon*"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "card",
+   "say": "Lunar eclipses are the flip side. |They come at the full Moon, when Earth's shadow falls on the Moon. And NASA says it's always safe to look at one with your bare *eyes*.",
+   "lines": [
+    "Lunar eclipses:",
+    "*safe to watch*"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "stat",
+   "say": "So why not every month? Because the Moon's path is tilted. NASA says eclipses can only happen in two windows a year, called eclipse seasons, each about |thirty five days *long*.",
+   "kicker": "Each eclipse season",
+   "value": 35,
+   "suffix": " days",
+   "label": "about two a year",
+   "tone": "teal",
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "card",
+   "say": "Each eclipse season comes back just short of six months after the last one. |So over the years, eclipse dates slowly drift through the *calendar*.",
+   "lines": [
+    "Just short of",
+    "*six months*"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "chapter",
+   "say": "Now let's follow the shadow across America. |Chapter two. |The *shadow*.",
+   "number": 2,
+   "title": "The Shadow",
+   "line": "*Aug. 21, 2017*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "The darkest part of the Moon's shadow is small. |The Park Service says the path of totality averages about sixty to seventy miles *wide*. Step outside that strip, and you only get a partial eclipse.",
+   "lines": [
+    "60 to 70",
+    "*miles wide*"
+   ],
+   "source": "National Park Service, Cosmic Coincidence"
+  },
+  {
+   "type": "card",
+   "say": "Around that dark core is a much bigger, fainter shadow. |NASA says that outer shadow gives a partial eclipse to a much larger *region*.",
+   "lines": [
+    "The outer shadow,",
+    "*a partial eclipse*"
+   ],
+   "source": "NASA eclipse page, 2017 August 21"
+  },
+  {
+   "type": "atlas",
+   "say": "On Monday, August twenty first, two thousand seventeen, |that shadow touched the coast near Lincoln City, Oregon. |Then it raced across the country, |and left near Charleston, South *Carolina*.",
+   "base": "us",
+   "view": [
+    -126,
+    30,
+    -76,
+    49
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -124.01,
+      44.96
+     ],
+     "label": "Lincoln City",
+     "date": "Aug. 21, 2017"
+    },
+    {
+     "line": [
+      [
+       -124.01,
+       44.96
+      ],
+      [
+       -121,
+       44.6
+      ],
+      [
+       -114,
+       44.1
+      ],
+      [
+       -108,
+       43.2
+      ],
+      [
+       -100,
+       41.6
+      ],
+      [
+       -94.5,
+       39.4
+      ],
+      [
+       -89.2,
+       37.6
+      ],
+      [
+       -87.3,
+       36.8
+      ],
+      [
+       -85.5,
+       36.0
+      ],
+      [
+       -82.5,
+       34.8
+      ],
+      [
+       -79.93,
+       32.78
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "fill": [
+      "Oregon",
+      "Idaho",
+      "Wyoming",
+      "Nebraska",
+      "Kansas",
+      "Missouri",
+      "Illinois",
+      "Kentucky",
+      "Tennessee",
+      "Georgia",
+      "North Carolina",
+      "South Carolina"
+     ],
+     "tone": "gold",
+     "from": [
+      -121,
+      44.6
+     ]
+    },
+    {
+     "pin": [
+      -79.93,
+      32.78
+     ],
+     "label": "Charleston"
+    }
+   ],
+   "source": "Map: Natural Earth. Paths approximate. NASA Scientific Visualization Studio"
+  },
+  {
+   "type": "card",
+   "say": "NASA called it the first time since nineteen eighteen that a total eclipse crossed America from the Pacific to the *Atlantic*.",
+   "lines": [
+    "Coast to coast,",
+    "*first since 1918*"
+   ],
+   "source": "NASA Scientific Visualization Studio"
+  },
+  {
+   "type": "stat",
+   "say": "The path crossed |fourteen states. Only tiny corners of Montana and Iowa got *totality*.",
+   "kicker": "States in the path",
+   "value": 14,
+   "label": "two of them only at the corners",
+   "tone": "gold",
+   "source": "NASA eclipse page, 2017 August 21"
+  },
+  {
+   "type": "card",
+   "say": "That narrow path is also why one spot waits so long. |A strip about sixty to seventy miles wide only covers a small slice of the planet each *time*.",
+   "lines": [
+    "A narrow strip,",
+    "*a long wait*"
+   ],
+   "source": "National Park Service, Cosmic Coincidence"
+  },
+  {
+   "type": "photo",
+   "say": "Outside the path, people still saw a partial eclipse. NASA says that covered most of North America.",
+   "item": "https://commons.wikimedia.org/wiki/File:ISS_Transit_during_8-21-17_Total_Solar_Eclipse_from_Ross_Lake.jpg",
+   "caption": "Partial eclipse, Ross Lake, Wash., 2017",
+   "source": "NASA eclipse page, 2017 August 21"
+  },
+  {
+   "type": "photo",
+   "say": "This NASA picture puts the whole thing in one frame, from the first bite out of the Sun, to totality, and back again. Most of what you see there is the partial eclipse. Totality itself only lasts a few minutes.",
+   "item": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(NHQ201708210105).jpg",
+   "caption": "The 2017 eclipse, start to finish"
+  },
+  {
+   "type": "card",
+   "say": "Even the ground changes the show. |NASA says mountains and valleys can make totality one to three seconds longer or *shorter*.",
+   "lines": [
+    "Mountains change it",
+    "*by seconds*"
+   ],
+   "source": "NASA eclipse page, 2017 August 21"
+  },
+  {
+   "type": "chapter",
+   "say": "Eclipses aren't just pretty. They've tested big ideas. |Chapter three. |The *test*.",
+   "number": 3,
+   "title": "The Test",
+   "line": "*May 29, 1919*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "In the early nineteen hundreds, Albert Einstein made a bold prediction about gravity and light.",
+   "item": "https://www.loc.gov/item/2004671908/",
+   "caption": "Albert Einstein, later in life"
+  },
+  {
+   "type": "card",
+   "say": "His theory said the Sun's gravity should bend starlight passing close to it. |So stars near the Sun would look a little farther from it than they really *are*.",
+   "lines": [
+    "Gravity",
+    "*bends light*"
+   ],
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "bars",
+   "say": "Isaac Newton's ideas predicted some bending too. |But NASA says Einstein's theory predicted |about twice as *much*.",
+   "title": "Predicted bending of starlight",
+   "suffix": "x",
+   "items": [
+    {
+     "label": "Newton",
+     "value": 1,
+     "tone": "gold"
+    },
+    {
+     "label": "Einstein",
+     "value": 2,
+     "tone": "teal"
+    }
+   ],
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "card",
+   "say": "The problem is, you can't see stars next to the Sun. |It's far too bright. Unless the Moon blocks it *out*. That's what made a total eclipse the perfect laboratory.",
+   "lines": [
+    "Block the Sun,",
+    "*see the stars*"
+   ],
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "photo",
+   "say": "On May twenty ninth, nineteen nineteen, a long total eclipse gave astronomers their chance. NASA says it lasted nearly seven minutes at its longest.",
+   "item": "https://commons.wikimedia.org/wiki/File:1919_eclipse_positive.jpg",
+   "caption": "The 1919 eclipse",
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "card",
+   "say": "Two expeditions went to photograph it. |One was led by Doctor Crommelin for the Royal Greenwich Observatory, and one by Professor Eddington for Cambridge *University*. Both were after the same thing, the exact positions of stars right next to the darkened Sun.",
+   "lines": [
+    "Two teams,",
+    "*one eclipse*"
+   ],
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "photo",
+   "say": "NASA's history puts it simply. That eclipse allowed Einstein's prediction to be accurately tested. This is one of the original glass plates from nineteen nineteen.",
+   "item": "https://commons.wikimedia.org/wiki/File:1919_eclipse_negative.jpg",
+   "caption": "A 1919 eclipse plate, negative",
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "card",
+   "say": "Old eclipses still help science today. |NASA says its Jet Propulsion Laboratory used eclipses from more than three thousand years ago to measure how Earth's spin has *changed*. The oldest one on that list dates back to twelve twenty six B C.",
+   "lines": [
+    "Ancient eclipses,",
+    "*modern science*"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "chapter",
+   "say": "Then America got a second chance. |Chapter four. |The *encore*.",
+   "number": 4,
+   "title": "The Encore",
+   "line": "*April 8, 2024*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "say": "On April eighth, two thousand twenty four, totality reached Mexico's Pacific coast at around eleven oh seven in the morning, Pacific time. |Then it crossed into Texas, |and swept northeast, all the way to Newfoundland in *Canada*.",
+   "base": "world",
+   "view": [
+    -112,
+    20,
+    -50,
+    52
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -106.4,
+      23.2
+     ],
+     "label": "Mexico's Pacific coast",
+     "date": "Apr. 8, 2024"
+    },
+    {
+     "line": [
+      [
+       -106.4,
+       23.2
+      ],
+      [
+       -100.5,
+       28.5
+      ],
+      [
+       -96.8,
+       32.78
+      ],
+      [
+       -92.29,
+       34.75
+      ],
+      [
+       -89.22,
+       37.73
+      ],
+      [
+       -86.2,
+       39.5
+      ],
+      [
+       -81.69,
+       41.5
+      ],
+      [
+       -78.88,
+       42.89
+      ],
+      [
+       -73.21,
+       44.48
+      ],
+      [
+       -68.01,
+       46.86
+      ],
+      [
+       -53.0,
+       47.6
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -53.0,
+      47.6
+     ],
+     "label": "Newfoundland",
+     "sub": "5:16 p.m. NDT"
+    }
+   ],
+   "source": "Map: Natural Earth. Paths approximate. today's borders. NASA Science, 2024 eclipse where a"
+  },
+  {
+   "type": "card",
+   "say": "In Canada, it crossed southern Ontario, Quebec, New Brunswick and Prince Edward Island, |before leaving North America on the Atlantic coast of *Newfoundland*.",
+   "lines": [
+    "Then across",
+    "*Canada*"
+   ],
+   "source": "NASA Science, 2024 eclipse where and when"
+  },
+  {
+   "type": "atlas",
+   "say": "In the United States, |the path crossed thirteen states, from Texas to Maine, |plus small parts of Tennessee and *Michigan*.",
+   "base": "us",
+   "view": [
+    -106,
+    25,
+    -66,
+    49
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Texas",
+      "Oklahoma",
+      "Arkansas",
+      "Missouri",
+      "Illinois",
+      "Kentucky",
+      "Indiana",
+      "Ohio",
+      "Pennsylvania",
+      "New York",
+      "Vermont",
+      "New Hampshire",
+      "Maine"
+     ],
+     "tone": "teal",
+     "from": [
+      -96.8,
+      32.78
+     ]
+    },
+    {
+     "pin": [
+      -68.01,
+      46.86
+     ],
+     "label": "Caribou, Maine"
+    },
+    {
+     "text": [
+      -85.5,
+      44.2
+     ],
+     "label": "Small parts of TN and MI",
+     "tone": "white",
+     "size": 26
+    }
+   ],
+   "source": "Map: Natural Earth. Paths approximate. NASA Science, 2024 eclipse where and when"
+  },
+  {
+   "type": "card",
+   "say": "That shadow moved fast. NASA's table has totality starting in Dallas at one forty in the afternoon, Central time, |and in Caribou, Maine, at three thirty two, Eastern. That's about fifty two minutes, from Texas to *Maine*.",
+   "lines": [
+    "Texas to Maine",
+    "*in 52 minutes*"
+   ],
+   "source": "NASA Science, 2024 eclipse where and when"
+  },
+  {
+   "type": "card",
+   "say": "Along the way, the times stack up like train stops. |Little Rock, Arkansas, at one fifty one. Carbondale, Illinois, at one fifty nine. |Buffalo, New York, at three eighteen, Eastern *time*.",
+   "lines": [
+    "Little Rock, Carbondale,",
+    "*Buffalo*"
+   ],
+   "source": "NASA Science, 2024 eclipse where and when"
+  },
+  {
+   "type": "atlas",
+   "say": "And here's a twist. |Three states were in the path both times, in two thousand seventeen |and in two thousand twenty four. Missouri, Illinois and *Kentucky*.",
+   "base": "us",
+   "view": [
+    -106,
+    28,
+    -66,
+    49
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Oregon",
+      "Idaho",
+      "Wyoming",
+      "Nebraska",
+      "Kansas",
+      "Missouri",
+      "Illinois",
+      "Kentucky",
+      "Tennessee",
+      "Georgia",
+      "North Carolina",
+      "South Carolina"
+     ],
+     "tone": "gold"
+    },
+    {
+     "fill": [
+      "Texas",
+      "Oklahoma",
+      "Arkansas",
+      "Missouri",
+      "Illinois",
+      "Kentucky",
+      "Indiana",
+      "Ohio",
+      "Pennsylvania",
+      "New York",
+      "Vermont",
+      "New Hampshire",
+      "Maine"
+     ],
+     "tone": "teal"
+    },
+    {
+     "fill": [
+      "Missouri",
+      "Illinois",
+      "Kentucky"
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth. Paths approximate. NASA eclipse; NASA Science, 2024 eclipse where and ",
+   "legend": [
+    {
+     "tone": "gold",
+     "label": "2017"
+    },
+    {
+     "tone": "teal",
+     "label": "2024"
+    },
+    {
+     "tone": "red",
+     "label": "Both"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "How long did it last? NASA's times show about |four minutes of totality in Dallas, |about four in Cleveland, |and about two in Caribou, *Maine*.",
+   "title": "Totality, about how long",
+   "suffix": " min",
+   "items": [
+    {
+     "label": "Dallas",
+     "value": 4,
+     "tone": "gold"
+    },
+    {
+     "label": "Cleveland",
+     "value": 4,
+     "tone": "gold"
+    },
+    {
+     "label": "Caribou",
+     "value": 2,
+     "tone": "teal"
+    }
+   ],
+   "source": "NASA Science, 2024 eclipse where and when"
+  },
+  {
+   "type": "card",
+   "say": "And outside the path, NASA says a partial eclipse was visible across the entire North American *continent*.",
+   "lines": [
+    "Partial, everywhere",
+    "*in North America*"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "photo",
+   "say": "All across the path, people stopped what they were doing and looked up.",
+   "item": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080106).jpg",
+   "caption": "Watching the 2024 eclipse"
+  },
+  {
+   "type": "card",
+   "say": "Which brings up the one rule you really can't break. |NASA says you must never look straight at the Sun without proper eye protection, except during *totality*. Even when most of the Sun is covered, the bit that's left can hurt your eyes.",
+   "lines": [
+    "Never look",
+    "*without protection*"
+   ],
+   "source": "NASA Science, eclipse safety"
+  },
+  {
+   "type": "card",
+   "say": "Regular sunglasses won't do it, no matter how dark. |Safe viewers are thousands of times darker, and NASA says they ought to meet the international standard I S O one two three one two dash *two*.",
+   "lines": [
+    "Sunglasses",
+    "*aren't enough*"
+   ],
+   "source": "NASA Science, eclipse safety"
+  },
+  {
+   "type": "photo",
+   "say": "People have been using special viewers for a long time. This one was made for an eclipse in nineteen thirty two.",
+   "item": "https://commons.wikimedia.org/wiki/File:1932_Solar_Eclipse_Glasses.jpg",
+   "caption": "Eclipse viewer from 1932"
+  },
+  {
+   "type": "photo",
+   "say": "You can only take the glasses off when the Moon completely covers the Sun's bright face. And NASA says to put them right back on when any sunlight returns.",
+   "item": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080212).jpg",
+   "caption": "Eclipse glasses on, 2024",
+   "source": "NASA Science, eclipse safety"
+  },
+  {
+   "type": "card",
+   "say": "No glasses? NASA says a pinhole in an index card works. |Let the Sun's image fall on a surface nearby, and never look at the Sun through the *hole*.",
+   "lines": [
+    "Try a",
+    "*pinhole*"
+   ],
+   "source": "NASA Science, eclipse safety"
+  },
+  {
+   "type": "list",
+   "say": "So here's the short checklist. |Viewers that meet the I S O standard. |No sunglasses. |A pinhole projector if you don't have viewers. |And real solar filters on any camera or telescope. NASA doesn't approve any one *brand*.",
+   "title": "Eclipse safety, in short",
+   "points": [
+    "Viewers that meet ISO 12312-2",
+    "No sunglasses",
+    "A pinhole projector",
+    "Solar filters on optics"
+   ],
+   "source": "NASA Science, eclipse safety"
+  },
+  {
+   "type": "card",
+   "say": "Cameras, binoculars and telescopes need their own solar filters on the front. |And regular eclipse glasses aren't a substitute. NASA warns that looking through them without a proper filter will instantly cause severe eye *injury*.",
+   "lines": [
+    "Filters on",
+    "*the front*"
+   ],
+   "source": "NASA Science, eclipse safety"
+  },
+  {
+   "type": "chapter",
+   "say": "And now, the ending nobody talks about. |Chapter five. |The last *eclipse*.",
+   "number": 5,
+   "title": "The Last Eclipse",
+   "line": "*Millions of years away*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "When astronauts walked on the Moon, they left mirrors behind. Scientists on Earth still fire lasers at them to measure exactly how far away the Moon is.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Laser_Ranging_Experiment.jpg",
+   "caption": "Apollo 11's laser reflector on the Moon",
+   "source": "NASA, What's the very last solar eclipse"
+  },
+  {
+   "type": "stat",
+   "say": "And those measurements show the Moon is drifting away from us, |about three point eight centimeters every *year*.",
+   "kicker": "The Moon drifts away",
+   "value": 3.8,
+   "decimals": 1,
+   "suffix": " cm",
+   "label": "every year",
+   "tone": "red",
+   "source": "NASA, What's the very last solar eclipse"
+  },
+  {
+   "type": "photo",
+   "say": "That sounds like nothing. But over millions of years, it adds up. This is an Apollo laser reflector kept at the Smithsonian. The ones on the Moon are still up there, still working.",
+   "item": "https://commons.wikimedia.org/wiki/File:Laser_Ranging_Retro-Reflector,_Apollo_(NASM2020-00365).jpg",
+   "caption": "An Apollo laser reflector, Smithsonian"
+  },
+  {
+   "type": "card",
+   "say": "NASA explains that Earth's spin is tugging the Moon outward. |In return, Earth's day gets a tiny bit *longer*. We'd never notice it in a lifetime. But over millions of years, it changes the sky.",
+   "lines": [
+    "The Moon moves out,",
+    "*the day gets longer*"
+   ],
+   "source": "NASA, What's the very last solar eclipse"
+  },
+  {
+   "type": "card",
+   "say": "It's a kind of cosmic balancing act. |Physicists call it conservation of angular momentum. As Earth slows down, the Moon has to move farther *out*. Earth gives up a little of its spin, and the Moon takes it.",
+   "lines": [
+    "A cosmic",
+    "*balancing act*"
+   ],
+   "source": "NASA, What's the very last solar eclipse"
+  },
+  {
+   "type": "stat",
+   "say": "As the Moon gets farther, it looks smaller. And NASA estimates that in |about six hundred fifty million years, it won't be able to cover the Sun *at all*.",
+   "kicker": "Last total eclipse",
+   "value": 650,
+   "suffix": "M years",
+   "label": "from now, NASA estimates",
+   "tone": "gold",
+   "source": "NASA, What's the very last solar eclipse"
+  },
+  {
+   "type": "card",
+   "say": "After that, every solar eclipse will be a ring of fire. |No more sudden darkness in the middle of the day. No more *totality*.",
+   "lines": [
+    "Only rings",
+    "*of fire*"
+   ],
+   "source": "NASA, What's the very last solar eclipse"
+  },
+  {
+   "type": "photo",
+   "say": "So in a way, we live in a lucky window. The Moon is just the right size, at just the right distance, for now. People have been chasing that moment for a long time.",
+   "item": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(NHQ201708210306).jpg",
+   "caption": "The 2017 eclipse over the mountains"
+  },
+  {
+   "type": "card",
+   "say": "Eclipses haven't stopped in the meantime. |This past August twelfth, NASA streamed a solar eclipse online for anyone who wanted to *watch*.",
+   "lines": [
+    "Aug. 12, 2026:",
+    "*another one*"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "card",
+   "say": "If you missed two thousand twenty four, you'll have to wait a while. |NASA says the next total solar eclipse visible in the lower forty eight states comes on August twenty third, two thousand forty *four*.",
+   "lines": [
+    "Next in the U.S.:",
+    "*Aug. 23, 2044*"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "photo",
+   "say": "And one Texas town got both kinds. NASA staff watched a ring of fire from Kerrville, Texas, in October two thousand twenty three. Six months later, this is what Kerrville saw.",
+   "item": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_Imagery_(SVS14572_-_Kerrville_KatTroche).jpg",
+   "caption": "Totality, Kerrville, Texas, 2024",
+   "source": "NASA Science, Eclipses; NASA Scientific Visu"
+  },
+  {
+   "type": "card",
+   "say": "Until two thousand forty four, you can still catch one somewhere else in the world, if you're willing to travel. |Remember, there's one every year and a half or *so*. It might be the best trip you ever take.",
+   "lines": [
+    "Or go",
+    "*find one*"
+   ],
+   "source": "NASA Scientific Visualization Studio"
+  },
+  {
+   "type": "list",
+   "say": "So here's the whole story. |The Sun is four hundred times wider and four hundred times farther than the Moon. |The shadow is only about sixty to seventy miles wide. |One eclipse tested Einstein. |And the Moon is slowly drifting out of *range*.",
+   "title": "The whole story",
+   "points": [
+    "400 times wider, 400 times farther",
+    "A shadow 60 to 70 miles wide",
+    "1919: Einstein tested",
+    "The Moon is drifting away"
+   ],
+   "source": "NASA Scientific Visualization Studio; National Park Servic"
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more where this came from.",
+   "text": "Thanks for watching",
+   "line": "Subscribe for more"
+  }
+ ]
+}
