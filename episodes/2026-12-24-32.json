@@ -46,7 +46,7 @@
   },
   {
    "type": "bars",
-   "say": "Within about three years, his yearly sales went from |a hundred seventy thousand dollars to |more than three *million*. That's more than seventeen times bigger.",
+   "say": "Within about three years, his yearly sales went from |a hundred seventy thousand dollars to |more than three *million*. That's more than seventeen times bigger. And it took him only about three years to get there.",
    "title": "Wrigley's yearly sales",
    "prefix": "$",
    "items": [
@@ -119,7 +119,7 @@
   },
   {
    "type": "card",
-   "say": "In eighteen ninety-one, at twenty-nine, he moved to Chicago to sell his father's soap out west. |He had thirty-two dollars to his *name*. That's not much to start a business with. He didn't care.",
+   "say": "In eighteen ninety-one, at twenty-nine, he moved to Chicago to sell his father's soap out west. |He had thirty-two dollars to his *name*. That's not much to start a business with. He didn't care. He'd start small and build from there.",
    "lines": [
     "Chicago",
     "with *$32*"
@@ -170,7 +170,7 @@
   },
   {
    "type": "card",
-   "say": "And then something funny happened. |People cared more about the gum than the baking *powder*. The free gift was the real product.",
+   "say": "And then something funny happened. |People cared more about the gum than the baking *powder*. The free gift was the real product. So he paid close attention.",
    "lines": [
     "The gift",
     "*wins*"
@@ -223,7 +223,7 @@
   },
   {
    "type": "stat",
-   "say": "Each pack had |five *sticks*. Simple, cheap, and easy to share.",
+   "say": "Each pack had |five *sticks*. Simple, cheap, and easy to share. A pack was easy to grab on a whim.",
    "kicker": "One pack",
    "value": 5,
    "label": "sticks of gum",
@@ -247,7 +247,7 @@
   },
   {
    "type": "card",
-   "say": "He gave store owners free display cases, coffee grinders, even cash *registers*. If you put a Wrigley case on your counter, you sold Wrigley gum.",
+   "say": "He gave store owners free display cases, coffee grinders, even cash *registers*. If you put a Wrigley case on your counter, you sold Wrigley gum. It made his gum the easy choice for a busy store owner.",
    "lines": [
     "Free",
     "*cash registers*"
@@ -300,7 +300,7 @@
   },
   {
    "type": "card",
-   "say": "But the business was still small. |By the mid nineteen hundreds, it sold about a hundred seventy thousand dollars a *year*. It was regional, not national.",
+   "say": "But the business was still small. |By the mid nineteen hundreds, it sold about a hundred seventy thousand dollars a *year*. It was regional, not national. At that point, he was still a small player.",
    "lines": [
     "Still",
     "*small*"
@@ -338,7 +338,7 @@
   },
   {
    "type": "card",
-   "say": "With so few buyers, ad space got *cheap*. Newspapers and billboards still had space to sell.",
+   "say": "With so few buyers, ad space got *cheap*. Newspapers and billboards still had space to sell. He was betting that the panic wouldn't last forever.",
    "lines": [
     "Ads got",
     "*cheap*"
@@ -375,7 +375,7 @@
   },
   {
    "type": "card",
-   "say": "That's six dollars of advertising |for every dollar he *spent*. It's the deal of a lifetime, if it works.",
+   "say": "That's six dollars of advertising |for every dollar he *spent*. It's the deal of a lifetime, if it works. He'd turned a quarter of a million dollars into a million and a half dollars' worth of ads.",
    "lines": [
     "$6 of ads",
     "for every *$1*"
@@ -407,7 +407,7 @@
   },
   {
    "type": "card",
-   "say": "With those cheap ads, Wrigley's reach grew |*enormously*. He'd bought his way to the front of the line.",
+   "say": "With those cheap ads, Wrigley's reach grew |*enormously*. He'd bought his way to the front of the line. His name was the one people kept seeing.",
    "lines": [
     "His reach",
     "*explodes*"
@@ -427,7 +427,7 @@
   },
   {
    "type": "card",
-   "say": "And Wrigley's Spearmint became |the best selling gum in the *country*. From free gift to number one.",
+   "say": "And Wrigley's Spearmint became |the best selling gum in the *country*. From free gift to number one. That's quite a climb for a gum that started out as a free gift.",
    "lines": [
     "Number one",
     "in *America*"
@@ -453,7 +453,7 @@
   },
   {
    "type": "timeline",
-   "say": "He opened factories abroad. |Canada in nineteen ten. |Australia in nineteen fifteen. And |Britain in nineteen twenty-*seven*. Gum was going global.",
+   "say": "He opened factories abroad. |Canada in nineteen ten. |Australia in nineteen fifteen. And |Britain in nineteen twenty-*seven*. Gum was going global. His gum would be sold far beyond America.",
    "title": "Wrigley goes abroad",
    "events": [
     {
@@ -542,7 +542,7 @@
   },
   {
    "type": "card",
-   "say": "He built two thousand five hundred little cottages there |for *visitors*. Each one held two or three people.",
+   "say": "He built two thousand five hundred little cottages there |for *visitors*. Each one held two or three people. That's a lot of new room for visitors.",
    "lines": [
     "2,500",
     "*cottages*"
@@ -624,7 +624,7 @@
   },
   {
    "type": "stat",
-   "say": "By the time Wrigley died, in January nineteen thirty-two, the company's profits topped |twelve million dollars a *year*. Not bad for a man who started with thirty-two dollars.",
+   "say": "By the time Wrigley died, in January nineteen thirty-two, the company's profits topped |twelve million dollars a *year*. Not bad for a man who started with thirty-two dollars. That's a long way from a dollar fifty a week.",
    "kicker": "Profits by 1932",
    "value": 12,
    "prefix": "$",
@@ -650,7 +650,7 @@
   },
   {
    "type": "card",
-   "say": "Then came another test. In World War Two, shipping dried up |and the good ingredients got *scarce*. It was hard to make good gum.",
+   "say": "Then came another test. In World War Two, shipping dried up |and the good ingredients got *scarce*. It was hard to make good gum. For a while, the war made gum hard to come by.",
    "lines": [
     "The war",
     "*shortages*"
