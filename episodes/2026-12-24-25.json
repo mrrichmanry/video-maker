@@ -573,7 +573,7 @@
    "title": "Fontana's town, 1943",
    "count": 90,
    "total": 100,
-   "label": "per 100 residents were men, over",
+   "label": "residents were men, over",
    "icon": "person",
    "tone": "teal",
    "source": "TVA, Built for the People, Fontana Dam"
@@ -724,7 +724,7 @@
    "type": "card",
    "say": "It works with |more than a hundred fifty local power *companies*, and manages the fifth largest river system in the country.",
    "lines": [
-    "153 local",
+    "Over 153 local",
     "power *companies*"
    ],
    "source": "National Archives, The Unwritten Record, Working for the TVA"
