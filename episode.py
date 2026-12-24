@@ -351,7 +351,10 @@ def find(words):
             print(f"\n{w}")
             try:
                 q = urllib.parse.urlencode({"action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 20, "srsearch": w[8:].strip() + " filetype:bitmap"})
-                titles = [x["title"].replace(" ", "_") for x in json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=1.5)).get("query", {}).get("search", [])]
+                ans = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=1.5))
+                if "query" not in ans:
+                    print(f"  Commons said: {str(ans)[:300]}")
+                titles = [x["title"].replace(" ", "_") for x in ans.get("query", {}).get("search", [])]
                 info = commons_info(titles)
             except (urllib.error.HTTPError, urllib.error.URLError) as e:
                 print(f"  skipped, Commons answered {e}"); continue
