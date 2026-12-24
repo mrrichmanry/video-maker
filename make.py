@@ -256,6 +256,9 @@ def node(*a):
 def camera(scenes, notes, total):
     """For every frame: zoom, the point that stays still, shift and tilt. Slow push, hand-held drift, a knock when something heavy lands."""
     cam = {q["start"]: q for q in notes if q["kind"] == "cam"}; t = np.arange(total) / FPS; out = np.zeros((total, 6))
+    if scenes and scenes[0].get("clean"):  # the clean look moves its own camera inside the picture
+        out[:, 0], out[:, 1], out[:, 2] = 1, W / 2, H / 2
+        return out
     starts = [2 * round(s["start"] * FPS / 2) for s in scenes] + [total]
     for i, (a, b) in enumerate(zip(starts, starts[1:])):
         q, u, p = cam.get(a, {"x": 960, "y": 540, "push": 0.03}), np.linspace(0, 1, max(1, b - a), endpoint=False), i * 3.7
@@ -292,7 +295,7 @@ def develop(d, film, scenes, sound, dest):
     def frame(f):
         z, x, y, dx, dy, deg = cam[f]; a = np.deg2rad(deg); c, s = z * np.cos(a), z * np.sin(a)
         tx, ty = x - c * x + s * y + dx, y - s * x - c * y + dy
-        return cv2.warpAffine(get(show[f // 2]), np.array([[c, -s, tx], [s, c, ty]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).data
+        return cv2.warpAffine(get(show[f // film.get("step", 2)]), np.array([[c, -s, tx], [s, c, ty]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).data
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(sound), "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-g", "48", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(dest)], stdin=subprocess.PIPE)
     with ThreadPoolExecutor(os.cpu_count()) as pool:
@@ -308,5 +311,5 @@ def develop(d, film, scenes, sound, dest):
 
 def thumbnail(ep, dest):
     p = ep["thumb_photo"]; keep = ("img", "iw", "ih", "cut", "cw", "ch", "touch")
-    props = OUT / "thumb.json"; OUT.mkdir(exist_ok=True); props.write_text(json.dumps({"thumb": ep["thumb"], "bg": ep["scenes"][0]["main"]} | {k: p[k] for k in keep if k in p}))
+    props = OUT / "thumb.json"; OUT.mkdir(exist_ok=True); props.write_text(json.dumps({"thumb": ep["thumb"], "bg": ep["scenes"][0]["main"], "clean": ep.get("style") == "clean"} | {k: p[k] for k in keep + ("blur",) if k in p}))
     node("stills.mjs", props, dest.parent, 1, "thumb"); (dest.parent / "thumb.png").replace(dest); props.unlink()

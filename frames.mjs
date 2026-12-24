@@ -14,12 +14,12 @@ const parts = await Promise.all(Array.from({length: cores}, async (_, i) => {
   let found; await renderStill({...base, composition, inputProps, frame: 0, output: null, timeoutInMilliseconds: 300000, onArtifact: (a) => { found = JSON.parse(a.content); }});
   return found;
 }));
-const seen = new Map(), pick = [], show = parts.flatMap((p) => p.looks).map((h, i) => { if (!seen.has(h)) { seen.set(h, pick.length); pick.push(i * 2); } return seen.get(h); });
+const stepOf = scenes[0]?.clean ? 1 : 2, seen = new Map(), pick = [], show = parts.flatMap((p) => p.looks).map((h, i) => { if (!seen.has(h)) { seen.set(h, pick.length); pick.push(i * stepOf); } return seen.get(h); });
 console.log(`${total} frames, ${pick.length} different pictures (${since()})`);
 const inputProps = {scenes, pick}, composition = await selectComposition({...base, id: "Episode", inputProps});
 let last = 0;
 await renderFrames({...base, composition, inputProps, frameRange: [0, pick.length - 1], outputDir: dir, imageFormat: "jpeg", jpegQuality: 93, concurrency: cores, muted: true, imageSequencePattern: "[frame].[ext]", onStart: () => {}, onFrameUpdate: (n) => { if (n - last >= 500) { last = n; console.log(`${n} pictures (${since()})`); } }});
 const notes = new Map(parts.flatMap((p) => p.notes).map((x) => [JSON.stringify(x), x]));
-writeFileSync(path.join(dir, "film.json"), JSON.stringify({total, show, notes: [...notes.values()]}));
+writeFileSync(path.join(dir, "film.json"), JSON.stringify({total, step: stepOf, show, notes: [...notes.values()]}));
 console.log(`pictures done (${since()})`);
 await new Promise((ok) => setTimeout(ok, 300)); await base.puppeteerInstance.close({silent: true}).catch(() => {}); process.exit(0);

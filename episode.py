@@ -24,6 +24,7 @@ FREE = re.compile(r"no known (copyright )?restrictions|public domain", re.I)
 SPEC = {
     "photo": {"item": "s80", "look": "look?", "caption": "s46?", "note": "s26?", "mark": ["n", 4, 4]},
     "card": {"lines": ["s26", 1, 2], "over": "b?"},
+    "title": {"text": "s90", "line": "s30?"},
     "chapter": {"number": "i?", "title": "s18", "line": "s26"},
     "quote": {"text": "s180", "by": "s60", "reader": "reader"},
     "stat": {"kicker": "s24", "value": "n", "prefix": "s3?", "suffix": "s10?", "decimals": "i?", "label": "s40", "tone": "tone"},
@@ -39,7 +40,11 @@ SPEC = {
     "front": {"title": "s40", "bbox": ["n", 4, 4], "countries": "countries", "points": [{"lon": "n", "lat": "n", "label": "s18"}, 0, 7],
               "arrows": [{"from": ["n", 2, 2], "to": ["n", 2, 2], "tone": "tone"}, 0, 6]},
 }
-VALUES = {"tone": ["red", "gold", "teal", "ink"], "icon": ["person", "house", "store", "factory", "truck"], "look": ["print", "cut", "full"], "reader": ["man", "woman"], "pile": ["bill", "box"], "mood": ["light", "tense", "slow"]}
+HOOKS = {"number": "a shocking figure, said plainly, in the first sentence", "scene": "drops the viewer into one moment, in medias res, before saying why it matters",
+         "question": "an open question the episode promises to answer", "myth": "what most people believe, then that it's wrong", "stakes": "why this matters to the viewer's money or life today",
+         "flashforward": "shows the most dramatic moment first, then rewinds to how it began"}
+CLEAN_TYPES = {"photo", "card", "title", "chapter", "quote", "stat", "bars", "share", "line", "list", "timeline"}
+VALUES = {"hook": list(HOOKS), "tone": ["red", "gold", "teal", "ink"], "icon": ["person", "house", "store", "factory", "truck"], "look": ["print", "cut", "full"], "reader": ["man", "woman"], "pile": ["bill", "box"], "mood": ["light", "tense", "slow"]}
 COMMON = ("type", "say", "source", "beat", "pace", "mood")
 NOTES = """Every scene has "type" and "say". Optional: "source" (needed for figures and quotations), "beat": true (a pause after this line, for a joke or a hard fact), "pace": "slow" or "fast", "mood": "light", "tense" or "slow" (the music from this scene on, set it on the first scene and wherever the story turns, usually on a chapter).
 In say: *word* is stressed. | marks the moment something appears, right before the word that names it: one per bar, event, point, stack or second card line, in the same order.
@@ -51,7 +56,8 @@ quote: say is the quotation itself, word for word, read by another voice. Introd
 front: bbox is [west, south, east, north] in degrees, borders are today's, so say so in source when it matters. Arrows show movement.
 map: US states, highlight is {"Ohio": "red"}. line: points are [year, value] in ascending order, min < every value < max.
 blocks: one bill or box is one unit, at most 8. squares: areas to scale, show is the text for the value. picto: count out of total, total at most 100.
-Episode level: title, description, tags, thumb (up to 3 short lines), thumb_item (photo with one clear figure), pronounce (optional, {"Spiegel": "spˈiɡᵊl"} in IPA)."""
+title: the episode's title on screen, right after the hook (clean style only).
+Episode level: "style": "clean" (dark studio, 3D camera; only photo, card, title, chapter, quote, stat, bars, share, line, list, timeline) and "hook": one of number, scene, question, myth, stakes, flashforward. title, description, tags, thumb (up to 3 short lines), thumb_item (photo with one clear figure), pronounce (optional, {"Spiegel": "spˈiɡᵊl"} in IPA)."""
 # phrases that make people think of a chatbot, and stiff forms nobody says out loud
 STALE = r"here'?s the (thing|kicker|twist)|let that sink in|game.?changer|the rest is history|little did (they|he|she|anyone) know|in a world|delve|testament to|(it'?s|was|is) not just|more than just|changed everything|buckle up|dive in|at the end of the day|tapestry|landscape of|navigat(e|ing) the|unprecedented|pivotal|crucial|moreover|furthermore|additionally|in conclusion"
 STIFF = r"\b(it is|that is|there is|he is|she is|they are|we are|you are|do not|does not|did not|is not|was not|were not|are not|cannot|could not|would not|will not|had not|has not|have not|what is|who is|let us|i am|you will|they will|it will)\b"
@@ -167,6 +173,19 @@ def check_episode(ep):
               {"title": "s90", "description": "s3500", "tags": ["s40", 3, 15], "thumb": ["s16", 1, 3], "thumb_item": "s80"}, "episode")
     sc = ep["scenes"]
     out += [e for i, s in enumerate(sc) for e in check_scene(s, i)]
+    if ep.get("style") not in (None, "collage", "clean"):
+        out.append("style is collage or clean")
+    if ep.get("style") == "clean":
+        out += [f"scene {i}: the clean style has no {s.get('type')} scenes" for i, s in enumerate(sc) if s.get("type") not in CLEAN_TYPES]
+        if ep.get("hook") not in HOOKS:
+            out.append(f"a clean episode names its hook, one of {list(HOOKS)}")
+        firsts = [s.get("type") for s in sc[:8]]
+        if "title" not in firsts:
+            out.append("the title scene comes after the hook, within the first 8 scenes")
+        if sum(len(s.get("say", "").split()) for s in sc[:firsts.index("title")] if "title" in firsts) > 95:
+            out.append("the hook before the title is over 95 words, keep it under about 30 seconds")
+    elif any(s.get("type") == "title" for s in sc):
+        out.append("title scenes are for the clean style")
     if out:
         return out
     text = " ".join(make.bare(s["say"])[0] for s in sc if s["type"] != "quote")
@@ -330,6 +349,18 @@ def design(ep, name):
             p = ep["scenes"][i - 1]; s["under"] = {q: v for q, v in p.items() if q not in ("say", "source", "enter")} | {"n": i - 1}
 
 
+def clean_design(ep):
+    """The clean look: no colours drawn by lot, mostly cuts, a dissolve into chapters, photos lie behind photos."""
+    piles = []
+    for i, s in enumerate(ep["scenes"]):
+        s["clean"], s["main"], s["bg"] = True, "ink", "ink"
+        s["enter"] = "fade" if i and (s["type"] in ("chapter", "title") or i % 5 == 0) else "cut"
+        if s["type"] == "photo":
+            s["pile"] = piles[-2:][::-1]; piles.append({q: s[q] for q in ("img", "iw", "ih")})
+        if s.get("over"):
+            p = ep["scenes"][i - 1]; s["under"] = {q: v for q, v in p.items() if q not in ("say", "source", "enter", "pile")} | {"n": i - 1}
+
+
 def photos(ep, name):
     """Fetches and prepares every photo: print, cut-out or poster."""
     import pictures
@@ -340,6 +371,9 @@ def photos(ep, name):
     for i, s in jobs + [("thumbnail", ep["thumb_photo"])]:
         key = s["item"].rstrip("/").split("/")[-1]; im = pictures.clean(fetch(key, known, i)); s["look"] = s.get("look", "print")
         im.save(pub / f"{key}.jpg", quality=90); s |= {"img": f"{name}/{key}.jpg", "iw": im.width, "ih": im.height}
+        if ep.get("style") == "clean":  # the soft background of the clean look, blurred once here and not on every frame
+            from PIL import ImageFilter
+            b = im.convert("RGB"); b.thumbnail((640, 640)); b.filter(ImageFilter.GaussianBlur(14)).save(pub / f"{key}.b.jpg", quality=85); s["blur"] = f"{name}/{key}.b.jpg"
         if s["look"] == "cut":
             got = scissors(key, im)
             if got:
@@ -347,6 +381,8 @@ def photos(ep, name):
             else:
                 print(f"scene {i}: no clear figure in {key}, shown as a print"); s["look"] = "print"
     pictures.cutter.cache_clear()  # gives the memory back before the browser starts
+    if ep.get("style") == "clean":
+        return clean_design(ep)
     design(ep, name)
     for i, s in jobs:
         if s["look"] == "full":
