@@ -5,6 +5,9 @@ Writers without access to the Library of Congress use the `scout` workflow: it r
 
 Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of which scout runs about 300. Note: render.yml now deletes each episode's frames before the next one (a two-episode run filled the runner disk on Dec 23). Quotes need 4+ words or the voice check fails. Narration now needs about 1,930+ words to clear 10 minutes safely (Brooklyn Bridge at 1,823 words came out 9:51, Liberty Bonds at 1,826 came out 9:55). Free limit 2,000 a month; stop new renders near 1,850.
 
+## Animated maps (atlas scenes)
+Ryan asked for more animation and real maps for war topics (Dec 24). New clean scene type `atlas` (src/atlas.jsx): the map is a relief model lying on a table (CSS 3D tilt of 30 degrees, land slabs with depth), the camera eases between views, territory fills spread out from a point and rise, arrows draw themselves, toy soldiers, ships and cannons stand up on the map and march along routes, battles flash with a shockwave, dates change in the corner. Geography is Natural Earth (public domain): countries and US states through world-atlas and us-atlas, rivers and lakes in src/geo. Borders are today's, and the source line says so. The same scene serves economic topics (trade routes, cotton to Egypt and India). Labels that would sit on top of a newer label fade out.
+
 ## Clean style and hooks (from 2026-12-24, Ryan's ask)
 
 Episodes with `"style": "clean"` use src/clean.jsx: a dark studio, photos as lit planes in 3D space, a camera that glides at 24 frames a second, extruded numbers, 3D columns, Inter and DM Serif type. Real Blender was ruled out: no GPU on free runners, and CPU renders of 15,000 frames per episode would take hours. The look is built with CSS 3D inside Remotion instead.
@@ -81,6 +84,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-24-56.json | A Bank for Freed Slaves Took In $57 Million. Then It Collapsed in 1874. | collage v2, Freedman's Bank building, Douglass portraits, Freedmen's Bureau engravings, 1873 panic, Treasury Annex | 51569032080 done, 10.8 min video | 16 | artifact, 2 days |
 | episodes/2026-12-24-57.json | America Built 2,700 Liberty Ships in 4 Years. Some Took Just Days. | collage v2, OWI shipyard photos 1943, Kaiser Richmond women welders, ship size bars, merchant marine | 51570584366 done, 10.7 min video | 16 | artifact, 2 days |
 | episodes/2026-12-24-58.json | America's 1930 Tariff Hit 59%. Here's What Happened Next. | clean v1 (first), hook: number | 51587920593 done, 10.3 min video (43 min build, every frame drawn) | 44 | artifact, 2 days |
-| episodes/2026-12-24-59.json | Before 1934, You Needed 50% Down. Here's How the Modern Mortgage Was Born. | clean v1, hook: scene | rendering | | artifact, 2 days |
-| episodes/2026-12-24-60.json | Why Do Americans Retire at 65? It Wasn't Bismarck. | clean v1, hook: question | rendering | | artifact, 2 days |
+| episodes/2026-12-24-59.json | Before 1934, You Needed 50% Down. Here's How the Modern Mortgage Was Born. | clean v1, hook: scene | 51595035652 done, 10.3 min video (34 min build) | 35 | artifact, 2 days |
+| episodes/2026-12-24-60.json | Why Do Americans Retire at 65? It Wasn't Bismarck. | clean v1, hook: question | 51595910920 done, 10.3 min video (29 min build) | 30 | artifact, 2 days |
 | episodes/2026-12-24-61.json | Tipping Was Once Illegal in America. Here's How It Took Over. | clean v1, hook: myth | rendering | | artifact, 2 days |
+| episodes/2026-12-24-62.json | A 74-Year-Old General Drew the Plan That Won the Civil War | clean v1 + atlas maps (first, 18 map scenes), hook: flashforward | rendering | | artifact, 2 days |

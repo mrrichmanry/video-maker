@@ -43,7 +43,11 @@ SPEC = {
 HOOKS = {"number": "a shocking figure, said plainly, in the first sentence", "scene": "drops the viewer into one moment, in medias res, before saying why it matters",
          "question": "an open question the episode promises to answer", "myth": "what most people believe, then that it's wrong", "stakes": "why this matters to the viewer's money or life today",
          "flashforward": "shows the most dramatic moment first, then rewinds to how it began"}
-CLEAN_TYPES = {"photo", "card", "title", "chapter", "quote", "stat", "bars", "share", "line", "list", "timeline"}
+CLEAN_TYPES = {"photo", "card", "title", "chapter", "quote", "stat", "bars", "share", "line", "list", "timeline", "atlas"}
+SPEC["atlas"] = "atlas"  # checked by check_atlas
+ATLAS_MAIN = ("fill", "area", "arrow", "line", "unit", "battle", "pin", "text", "view", "date")
+ATLAS_KEYS = set(ATLAS_MAIN) | {"tone", "from", "label", "sub", "kind", "count", "dash", "size", "trail", "fade"}
+ATLAS_TONES = ["red", "gold", "teal", "ink", "blue", "gray", "green", "white"]
 VALUES = {"hook": list(HOOKS), "tone": ["red", "gold", "teal", "ink"], "icon": ["person", "house", "store", "factory", "truck"], "look": ["print", "cut", "full"], "reader": ["man", "woman"], "pile": ["bill", "box"], "mood": ["light", "tense", "slow"]}
 COMMON = ("type", "say", "source", "beat", "pace", "mood")
 NOTES = """Every scene has "type" and "say". Optional: "source" (needed for figures and quotations), "beat": true (a pause after this line, for a joke or a hard fact), "pace": "slow" or "fast", "mood": "light", "tense" or "slow" (the music from this scene on, set it on the first scene and wherever the story turns, usually on a chapter).
@@ -57,6 +61,12 @@ front: bbox is [west, south, east, north] in degrees, borders are today's, so sa
 map: US states, highlight is {"Ohio": "red"}. line: points are [year, value] in ascending order, min < every value < max.
 blocks: one bill or box is one unit, at most 8. squares: areas to scale, show is the text for the value. picto: count out of total, total at most 100.
 title: the episode's title on screen, right after the hook (clean style only).
+atlas (clean style): an animated map on a table, the camera glides between views. base "us" (US states) or "world" (countries, today's borders, so say so in source). view [west, south, east, north].
+  steps (1 to 8) appear at the | marks: {"view": bbox} moves the camera, {"fill": [names], "tone", "from": [lon, lat]} colours regions spreading from a point,
+  {"area": [[lon, lat], ...], "tone"} a drawn territory, {"arrow": [[lon, lat], ...], "tone"} an advance, {"line": [...], "tone", "dash": true} a front or route,
+  {"unit": [[lon, lat], ...], "kind": soldier/ship/cannon, "tone", "count", "label"} figures marching, {"battle": [lon, lat], "label", "sub"}, {"pin": [lon, lat], "label"},
+  {"text": [lon, lat], "label"} a big name on the map, {"date": "July 1863"}. A step can combine view or date with one other thing. held: steps already on the map at the start.
+  Optional: title (kicker), date, legend [{"tone", "label"}], rivers ["Mississippi"] to light up. say may run to 80 words. tones: red gold teal ink blue gray green white.
 Episode level: "style": "clean" (dark studio, 3D camera; only photo, card, title, chapter, quote, stat, bars, share, line, list, timeline) and "hook": one of number, scene, question, myth, stakes, flashforward. title, description, tags, thumb (up to 3 short lines), thumb_item (photo with one clear figure), pronounce (optional, {"Spiegel": "spˈiɡᵊl"} in IPA)."""
 # phrases that make people think of a chatbot, and stiff forms nobody says out loud
 STALE = r"here'?s the (thing|kicker|twist)|let that sink in|game.?changer|the rest is history|little did (they|he|she|anyone) know|in a world|delve|testament to|(it'?s|was|is) not just|more than just|changed everything|buckle up|dive in|at the end of the day|tapestry|landscape of|navigat(e|ing) the|unprecedented|pivotal|crucial|moreover|furthermore|additionally|in conclusion"
@@ -107,7 +117,65 @@ def bad(v, spec, at):
 def slots(s):
     """how many things appear one by one in a scene"""
     many = {"bars": "items", "blocks": "items", "squares": "items", "timeline": "events", "list": "points", "card": "lines", "front": "arrows"}.get(s["type"])
-    return len(s[many]) if many else len(s["highlight"]) if s["type"] == "map" else 2 if s["type"] == "chapter" else 1
+    return len(s[many]) if many else len(s["highlight"]) if s["type"] == "map" else len(s.get("steps") or [1]) if s["type"] == "atlas" else 2 if s["type"] == "chapter" else 1
+
+
+def lonlat(v):
+    return isinstance(v, list) and len(v) == 2 and all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in v) and -180 <= v[0] <= 180 and -85 <= v[1] <= 85
+
+
+def bbox_ok(v):
+    return isinstance(v, list) and len(v) == 4 and all(isinstance(x, (int, float)) for x in v) and -180 <= v[0] < v[2] <= 180 and -85 <= v[1] < v[3] <= 85
+
+
+def check_atlas(s, at):
+    out, base = [], s.get("base", "us")
+    if base not in ("us", "world"):
+        return [f"{at}: base is us or world"]
+    known = names("states" if base == "us" else "countries")
+    extra = set(s) - set(COMMON) - {"base", "view", "extent", "held", "steps", "title", "date", "legend", "rivers"}
+    out += [f"{at}: unknown field {k}" for k in extra]
+    if not bbox_ok(s.get("view")) or (s.get("extent") is not None and not bbox_ok(s["extent"])):
+        out.append(f"{at}: view (and extent) are [west, south, east, north]")
+    if s.get("title") is not None and not (isinstance(s["title"], str) and 0 < len(s["title"]) <= 40):
+        out.append(f"{at}: title of 1 to 40 characters")
+    if s.get("date") is not None and not (isinstance(s["date"], str) and 0 < len(s["date"]) <= 20):
+        out.append(f"{at}: date of 1 to 20 characters")
+    lg = s.get("legend", [])
+    if not isinstance(lg, list) or len(lg) > 4 or any(not isinstance(x, dict) or x.get("tone") not in ATLAS_TONES or not isinstance(x.get("label"), str) or not 0 < len(x["label"]) <= 20 for x in lg):
+        out.append(f"{at}: legend is up to 4 of {{tone, label up to 20 characters}}")
+    steps, held = s.get("steps"), s.get("held", [])
+    if not isinstance(steps, list) or not 1 <= len(steps) <= 8 or not isinstance(held, list) or len(held) > 12:
+        return out + [f"{at}: steps is a list of 1 to 8, held up to 12"]
+    for k, st in [(f"step {j}", x) for j, x in enumerate(steps)] + [(f"held {j}", x) for j, x in enumerate(held)]:
+        w = f"{at} {k}"
+        if not isinstance(st, dict):
+            out.append(f"{w}: needs an object"); continue
+        main = [x for x in ATLAS_MAIN if x in st]
+        if not main or len([x for x in main if x not in ("view", "date")]) > 1:
+            out.append(f"{w}: needs one of {ATLAS_MAIN}, view or date may come with one other")
+        out += [f"{w}: unknown field {x}" for x in st if x not in ATLAS_KEYS]
+        if st.get("tone") is not None and st["tone"] not in ATLAS_TONES:
+            out.append(f"{w}: tone is one of {ATLAS_TONES}")
+        if "fill" in st and (not isinstance(st["fill"], list) or not st["fill"] or any(x not in known for x in st["fill"])):
+            out.append(f"{w}: fill names must be known {'states' if base == 'us' else 'countries'}: {[x for x in st.get('fill') or [] if x not in known]}")
+        for key in ("area", "arrow", "line", "unit"):
+            if key in st and (not isinstance(st[key], list) or not (1 if key == "unit" else 2) <= len(st[key]) <= 40 or not all(lonlat(p) for p in st[key])):
+                out.append(f"{w}: {key} is a list of [lon, lat]")
+        for key in ("battle", "pin", "text", "from"):
+            if key in st and not lonlat(st[key]):
+                out.append(f"{w}: {key} is [lon, lat]")
+        if "view" in st and not bbox_ok(st["view"]):
+            out.append(f"{w}: view is [west, south, east, north]")
+        if any(x in st for x in ("pin", "text")) and not st.get("label"):
+            out.append(f"{w}: needs a label")
+        if st.get("label") is not None and not (isinstance(st["label"], str) and 0 < len(st["label"]) <= 24) or st.get("sub") is not None and not (isinstance(st["sub"], str) and len(st["sub"]) <= 30):
+            out.append(f"{w}: label up to 24 characters, sub up to 30")
+        if st.get("date") is not None and not (isinstance(st["date"], str) and 0 < len(st["date"]) <= 20):
+            out.append(f"{w}: date of 1 to 20 characters")
+        if st.get("kind") not in (None, "soldier", "ship", "cannon") or st.get("count") not in (None, 1, 2, 3, 4):
+            out.append(f"{w}: kind is soldier, ship or cannon, count 1 to 4")
+    return out
 
 
 def check_scene(s, i):
@@ -115,10 +183,10 @@ def check_scene(s, i):
     if not isinstance(s, dict) or s.get("type") not in SPEC:
         return [f"{at}: unknown type"]
     t, body = s["type"], {k: v for k, v in s.items() if k not in COMMON}
-    out = bad(body, SPEC[t], f"{at} ({t})")
-    say = s.get("say")
-    if not isinstance(say, str) or not 2 <= len(say.split()) <= 46:
-        return out + [f"{at}: say needs 2 to 46 words"]
+    out = check_atlas(s, f"{at} (atlas)") if t == "atlas" else bad(body, SPEC[t], f"{at} ({t})")
+    say, most = s.get("say"), 80 if t == "atlas" else 46
+    if not isinstance(say, str) or not 2 <= len(say.split()) <= most:
+        return out + [f"{at}: say needs 2 to {most} words"]
     if re.search(r"\d", say):
         out.append(f"{at}: write numbers in say as words, exactly as they should be spoken")
     if re.search(r"[—–;:()\[\]]", say):
@@ -127,7 +195,7 @@ def check_scene(s, i):
         out.append(f"{at}: a * is not closed")
     if s.get("pace") not in (None, "slow", "fast") or s.get("beat") not in (None, True, False) or s.get("mood") not in (None, *VALUES["mood"]):
         out.append(f"{at}: pace is slow or fast, beat is true or false, mood is one of {VALUES['mood']}")
-    if t in ("stat", "blocks", "line", "bars", "squares", "picto", "share", "quote") and not s.get("source"):
+    if t in ("stat", "blocks", "line", "bars", "squares", "picto", "share", "quote", "atlas") and not s.get("source"):
         out.append(f"{at}: needs a source")
     if len(str(s.get("source") or "")) > 90:
         out.append(f"{at}: source over 90 characters")

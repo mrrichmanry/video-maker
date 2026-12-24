@@ -5,20 +5,20 @@ import {AbsoluteFill, FPS, Img, Sfx, fmt, rnd, staticFile, useCues, useCurrentFr
 
 export const SANS = '"Inter Variable"', SERIF = '"DM Serif Display"';
 export const CLEAN_FONTS = ['700 40px "Inter Variable"', '400 40px "DM Serif Display"'];
-const BG = "#0E1015", TEXT = "#F3EFE6", DIM = "rgba(243,239,230,.62)", GOLD = "#E9B44C", RED = "#E4572E";
-const TONES = {red: RED, gold: GOLD, teal: "#4FB3A9", ink: "#6C93F0"};
+export const BG = "#0E1015", TEXT = "#F3EFE6", DIM = "rgba(243,239,230,.62)", GOLD = "#E9B44C", RED = "#E4572E";
+export const TONES = {red: RED, gold: GOLD, teal: "#4FB3A9", ink: "#6C93F0"};
 
 // ---------- time ----------
-const clamp = (x) => Math.max(0, Math.min(1, x));
-const easeOut = (x) => 1 - (1 - clamp(x)) ** 3;
-const easeInOut = (x) => { const k = clamp(x); return k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2; };
-const lerp = (a, b, p) => a + (b - a) * p;
-const useTime = () => useCurrentFrame() / FPS;
-const shade = (hex, k) => { const n = parseInt(hex.slice(1), 16), c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(Math.max(0, Math.min(255, v * k)))); return `rgb(${c.join(",")})`; };
-const fit = (text, max, box, font = SANS, weight = 800) => Math.min(max, box / Math.max(0.1, wide(text, font, weight)));
+export const clamp = (x) => Math.max(0, Math.min(1, x));
+export const easeOut = (x) => 1 - (1 - clamp(x)) ** 3;
+export const easeInOut = (x) => { const k = clamp(x); return k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2; };
+export const lerp = (a, b, p) => a + (b - a) * p;
+export const useTime = () => useCurrentFrame() / FPS;
+export const shade = (hex, k) => { const n = parseInt(hex.slice(1), 16), c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(Math.max(0, Math.min(255, v * k)))); return `rgb(${c.join(",")})`; };
+export const fit = (text, max, box, font = SANS, weight = 800) => Math.min(max, box / Math.max(0.1, wide(text, font, weight)));
 
 // *word* is gold, ~word~ is struck through in red
-const Rich = ({text, t = 9, at = 0}) => {
+export const Rich = ({text, t = 9, at = 0}) => {
   const parts = text.split(/(\*[^*]+\*|~[^~]+~)/).filter(Boolean);
   return parts.map((p, i) => {
     if (p[0] === "*") return <span key={i} style={{color: GOLD}}>{p.slice(1, -1)}</span>;
@@ -33,7 +33,7 @@ const useCam = (n, frames, strength = 1) => {
   const t = useTime(), r = rnd(n * 1.37 + 0.11), dir = r() < 0.5 ? -1 : 1, p = easeInOut(t / Math.max(1, frames / FPS));
   return {ry: lerp(-5.5 * dir, 4 * dir, p) * strength, rx: lerp(r(2, 5), r(-1, 1.5), p) * strength, z: lerp(r(-30, 0), r(80, 130), p) * strength, x: lerp(r(-30, 30), r(-30, 30), p) * strength, p};
 };
-const Room = ({children, cam, back, floor = false, overlay}) => (
+export const Room = ({children, cam, back, floor = false, overlay}) => (
   <AbsoluteFill style={{background: BG, overflow: "hidden"}}>
     {back || <div style={{position: "absolute", inset: 0, background: "radial-gradient(ellipse 70% 60% at 50% 38%, #2B303C 0%, #171A22 55%, #0B0C10 100%)"}} />}
     <div style={{position: "absolute", inset: 0, perspective: 1700, perspectiveOrigin: "50% 44%"}}>
@@ -51,8 +51,8 @@ const At = ({x = 960, y = 540, z = 0, w, h, rx = 0, ry = 0, style, children}) =>
   <div style={{position: "absolute", left: x - (w || 0) / 2, top: y - (h || 0) / 2, width: w, height: h, transformStyle: "preserve-3d", transform: `translateZ(${z}px) rotateX(${rx}deg) rotateY(${ry}deg)`, ...style}}>{children}</div>
 );
 // fades and rises into place
-const Rise = ({t, at = 0, dur = 0.6, dy = 36, dz = 0, children, style}) => { const q = easeOut((t - at) / dur); return <div style={{opacity: q, transform: `translate3d(0, ${(1 - q) * dy}px, ${(1 - q) * dz}px)`, transformStyle: "preserve-3d", ...style}}>{children}</div>; };
-const Kicker = ({text, t, at = 0.05, style}) => (
+export const Rise = ({t, at = 0, dur = 0.6, dy = 36, dz = 0, children, style}) => { const q = easeOut((t - at) / dur); return <div style={{opacity: q, transform: `translate3d(0, ${(1 - q) * dy}px, ${(1 - q) * dz}px)`, transformStyle: "preserve-3d", ...style}}>{children}</div>; };
+export const Kicker = ({text, t, at = 0.05, style}) => (
   <Rise t={t} at={at} style={{position: "absolute", display: "flex", alignItems: "center", gap: 22, ...style}}>
     <div style={{width: 58 * easeOut((t - at) / 0.7), height: 5, background: GOLD, borderRadius: 3}} />
     <div style={{font: `700 40px/1 ${SANS}`, letterSpacing: "0.16em", textTransform: "uppercase", color: TEXT}}>{text}</div>

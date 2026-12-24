@@ -17,6 +17,8 @@ import "@fontsource/dm-serif-display/400.css";
 import {FONTS, FPS, INK, Probe, Sfx, Strip, TYPE} from "./kit";
 import {SCENES, Thumb} from "./scenes";
 import {CLEAN, CLEAN_FONTS, CleanThumb, SANS} from "./clean";
+import {Atlas} from "./atlas";
+const CLEAN_VIEWS = {...CLEAN, atlas: Atlas};
 
 // texts are measured, so nothing is laid out before the fonts are there
 const loaded = Promise.all([...FONTS, ...CLEAN_FONTS].map((f) => document.fonts.load(f)));
@@ -39,7 +41,7 @@ const Enter = ({how, children}) => {
 const Film = ({scenes}) => (
   <AbsoluteFill style={{background: INK}}>
     {scenes.map((s, i) => {
-      const View = (s.clean ? CLEAN : SCENES)[s.type], next = scenes[i + 1], from = even(s.start), frames = even(next ? next.start : s.start + s.dur) - from;
+      const View = (s.clean ? CLEAN_VIEWS : SCENES)[s.type], next = scenes[i + 1], from = even(s.start), frames = even(next ? next.start : s.start + s.dur) - from;
       if (!View) throw new Error(`Unknown scene type: ${s.type}`);
       return (
         <Sequence key={i} from={from} durationInFrames={frames + (next && (next.enter || "cut") !== "cut" ? OVER : 0)}>
