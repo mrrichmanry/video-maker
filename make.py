@@ -292,7 +292,11 @@ def develop(d, film, scenes, sound, dest):
     files = {int(f.stem): f for f in d.glob("*.jpeg")}
     get = lru_cache(24)(lambda k: cv2.imread(str(files[k])))
 
+    still = bool(np.all(cam[:, 0] == 1) and not cam[:, 3:].any())  # the clean look moves its own camera, so the pictures go out as they are
+
     def frame(f):
+        if still:
+            return get(show[f // film.get("step", 2)]).data
         z, x, y, dx, dy, deg = cam[f]; a = np.deg2rad(deg); c, s = z * np.cos(a), z * np.sin(a)
         tx, ty = x - c * x + s * y + dx, y - s * x - c * y + dy
         return cv2.warpAffine(get(show[f // film.get("step", 2)]), np.array([[c, -s, tx], [s, c, ty]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).data
