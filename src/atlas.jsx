@@ -95,7 +95,7 @@ export const Atlas = ({title, base = "us", view, extent, held = [], steps = [], 
     const lands = COUNTRIES.filter((x) => near(x, pad)).map((x) => ({name: x.name, d: path(x.f)})).filter((x) => x.d);
     const states = base === "us" ? STATES.filter((x) => near(x, pad)).map((x) => ({name: x.name, d: path(x.f)})).filter((x) => x.d) : [];
     const names = (base === "us" ? STATES : COUNTRIES).filter((x) => near(x, pad)).map((x) => { const b = path.bounds(x.f); return {name: x.name, c: path.centroid(x.f), w: b[1][0] - b[0][0]}; }).filter((x) => isFinite(x.c[0]) && x.w > 0);
-    const byName = Object.fromEntries((base === "us" ? STATES : COUNTRIES).map((x) => [x.name, x.f]));
+    const byName = Object.fromEntries((base === "us" ? [...COUNTRIES, ...STATES] : [...STATES, ...COUNTRIES]).map((x) => [x.name, x.f])); // the base wins a shared name, like Georgia
     const border = base === "us" ? path(mesh(us, us.objects.states, (a, b) => a !== b)) : path(mesh(world, world.objects.countries, (a, b) => a !== b));
     const water = RIVERS.filter((x) => near(x, pad)).map((x) => ({name: x.name, d: path(x.f), hot: rivers.includes(x.name)})).filter((x) => x.d);
     const lakes = LAKES.filter((x) => near(x, pad)).map((x) => path(x.f)).filter(Boolean);

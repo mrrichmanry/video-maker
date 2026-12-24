@@ -132,7 +132,7 @@ def check_atlas(s, at):
     out, base = [], s.get("base", "us")
     if base not in ("us", "world"):
         return [f"{at}: base is us or world"]
-    known = names("states" if base == "us" else "countries")
+    known = names("states") | names("countries")
     extra = set(s) - set(COMMON) - {"base", "view", "extent", "held", "steps", "title", "date", "legend", "rivers"}
     out += [f"{at}: unknown field {k}" for k in extra]
     if not bbox_ok(s.get("view")) or (s.get("extent") is not None and not bbox_ok(s["extent"])):
@@ -158,7 +158,7 @@ def check_atlas(s, at):
         if st.get("tone") is not None and st["tone"] not in ATLAS_TONES:
             out.append(f"{w}: tone is one of {ATLAS_TONES}")
         if "fill" in st and (not isinstance(st["fill"], list) or not st["fill"] or any(x not in known for x in st["fill"])):
-            out.append(f"{w}: fill names must be known {'states' if base == 'us' else 'countries'}: {[x for x in st.get('fill') or [] if x not in known]}")
+            out.append(f"{w}: fill names must be known states or countries: {[x for x in st.get('fill') or [] if x not in known]}")
         for key in ("area", "arrow", "line", "unit"):
             if key in st and (not isinstance(st[key], list) or not (1 if key == "unit" else 2) <= len(st[key]) <= 40 or not all(lonlat(p) for p in st[key])):
                 out.append(f"{w}: {key} is a list of [lon, lat]")
