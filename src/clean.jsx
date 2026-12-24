@@ -31,9 +31,9 @@ const Rich = ({text, t = 9, at = 0}) => {
 // one camera path per scene, chosen by the scene number, so no two scenes move alike
 const useCam = (n, frames, strength = 1) => {
   const t = useTime(), r = rnd(n * 1.37 + 0.11), dir = r() < 0.5 ? -1 : 1, p = easeInOut(t / Math.max(1, frames / FPS));
-  return {ry: lerp(-5.5 * dir, 4 * dir, p) * strength, rx: lerp(r(2, 5), r(-1, 1.5), p) * strength, z: lerp(r(-40, 0), r(110, 190), p) * strength, x: lerp(r(-30, 30), r(-30, 30), p) * strength, p};
+  return {ry: lerp(-5.5 * dir, 4 * dir, p) * strength, rx: lerp(r(2, 5), r(-1, 1.5), p) * strength, z: lerp(r(-30, 0), r(80, 130), p) * strength, x: lerp(r(-30, 30), r(-30, 30), p) * strength, p};
 };
-const Room = ({children, cam, back, floor = false}) => (
+const Room = ({children, cam, back, floor = false, overlay}) => (
   <AbsoluteFill style={{background: BG, overflow: "hidden"}}>
     {back || <div style={{position: "absolute", inset: 0, background: "radial-gradient(ellipse 70% 60% at 50% 38%, #2B303C 0%, #171A22 55%, #0B0C10 100%)"}} />}
     <div style={{position: "absolute", inset: 0, perspective: 1700, perspectiveOrigin: "50% 44%"}}>
@@ -42,6 +42,7 @@ const Room = ({children, cam, back, floor = false}) => (
         {children}
       </div>
     </div>
+    {overlay}
     <div style={{position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(ellipse 85% 80% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%)"}} />
     <div style={{position: "absolute", inset: 0, pointerEvents: "none", opacity: 0.07, backgroundImage: `url(${staticFile("art/grain.png")})`, backgroundPosition: `${(useCurrentFrame() * 97) % 256}px ${(useCurrentFrame() * 53) % 256}px`}} />
   </AbsoluteFill>
@@ -95,10 +96,9 @@ export const Photo = ({img, iw, ih, blur, cut, cw, ch, look = "print", caption, 
   if (look === "cut" && cut) {
     const [w, h] = box(cw, ch, 1150, 960), left = r() < 0.5;
     return (
-      <Room cam={cam} back={<Blurred src={blur} o={0.55} cam={cam} />}>
+      <Room cam={cam} back={<Blurred src={blur} o={0.55} cam={cam} />} overlay={caption && <Lower text={caption} t={t} style={left ? {left: "auto", right: 120} : {}} />}>
         <At x={left ? 640 : 1280} y={1080 - h / 2 + 20} z={140} w={w} h={h}><Img src={staticFile(cut)} style={{width: w, height: h, filter: "drop-shadow(0 30px 50px rgba(0,0,0,.7))"}} /></At>
         {note && <At x={left ? 1380 : 540} y={420} z={60} w={700} h={300}><Rise t={t} at={late} style={{font: `700 64px/1.1 ${SANS}`, color: TEXT, textAlign: "center"}}><Rich text={note} /></Rise></At>}
-        {caption && <Lower text={caption} t={t} style={left ? {left: "auto", right: 120} : {}} />}
         <Sfx id="whoosh-fast-soft" at={0} vol={0.12} />
       </Room>
     );
@@ -107,7 +107,7 @@ export const Photo = ({img, iw, ih, blur, cut, cw, ch, look = "print", caption, 
   const spot = mark ? [x - w / 2 + ((mark[0] + mark[2] / 2) / 100) * w, y - h / 2 + ((mark[1] + mark[3] / 2) / 100) * h] : [x + (x < 960 ? w / 2 : -w / 2), y - h * 0.2];
   const nx = x < 960 ? Math.min(1500, x + w / 2 + 290) : Math.max(420, x - w / 2 - 290);
   return (
-    <Room cam={cam} back={<Blurred src={blur} o={0.5} cam={cam} />}>
+    <Room cam={cam} back={<Blurred src={blur} o={0.5} cam={cam} />} overlay={caption && <Lower text={caption} t={t} />}>
       {pile.slice(0, 2).map((q, i) => { const [pw, ph] = box(q.iw, q.ih, 900, 620); return <At key={i} x={960 + (i ? 1 : -1) * 620} y={470 + (i ? 60 : -40)} z={-650} w={pw} h={ph} ry={(i ? -1 : 1) * 14}><div style={{position: "absolute", inset: 0, opacity: 0.5, filter: "brightness(.55)"}}><Plane img={q.img} iw={q.iw} ih={q.ih} w={pw} h={ph} t={0} frames={frames} sweep={false} /></div></At>; })}
       <At x={x} y={y} w={w} h={h}>
         <Rise t={t} at={0} dur={0.5} dy={0} dz={-120}><div style={{position: "relative", width: w, height: h}}><Plane img={img} iw={iw} ih={ih} w={w} h={h} t={t} frames={frames} mark={mark} />{mark && <Ring mark={mark} w={w} h={h} t={t} at={late} />}</div></Rise>
@@ -116,7 +116,6 @@ export const Photo = ({img, iw, ih, blur, cut, cw, ch, look = "print", caption, 
         <Rise t={t} at={late + 0.2}><div style={{position: "absolute", left: 0, top: -60, width: 520, textAlign: "center", font: `750 ${note.length > 18 ? 56 : 66}px/1.08 ${SANS}`, color: TEXT, textShadow: "0 4px 24px rgba(0,0,0,.8)"}}><Rich text={note} /></div></Rise>
       </At>}
       {note && <svg width={1920} height={1080} style={{position: "absolute", left: 0, top: 0, overflow: "visible", transform: "translateZ(80px)"}}>{(() => { const a = [nx + (nx > x ? -270 : 270), Math.max(200, Math.min(820, spot[1] - 40))], q = easeOut((t - late - 0.3) / 0.5); return <><line x1={a[0]} y1={a[1]} x2={lerp(a[0], spot[0], q)} y2={lerp(a[1], spot[1], q)} stroke={GOLD} strokeWidth={4} /><circle cx={spot[0]} cy={spot[1]} r={12 * q} fill={GOLD} /></>; })()}</svg>}
-      {caption && <Lower text={caption} t={t} />}
       <Sfx id="whoosh-fast-soft" at={0} vol={0.1} />{mark && <Sfx id="tone-step-2" at={late} vol={0.18} />}
     </Room>
   );
@@ -137,7 +136,7 @@ export const Card = ({lines, under, frames, n, cues}) => {
   );
 };
 export const Title = ({text, line, frames, n, cues}) => {
-  const t = useTime(), cam = useCam(n, frames, 0.5), s = Math.min(fit(text, 118, 1500, SERIF, 400), 118), rows = Math.ceil((wide(text, SERIF, 400) * s) / 1500), q = easeOut((t - 0.2) / 1.1);
+  const t = useTime(), cam = useCam(n, frames, 0.5), s = Math.min(fit(text, 140, 2700, SERIF, 400), 140), rows = Math.ceil((wide(text, SERIF, 400) * s) / 1450), q = easeOut((t - 0.2) / 1.1);
   return (
     <Room cam={cam} floor>
       <At x={960} y={500} w={1600} h={rows * s * 1.12} z={40}>
@@ -155,14 +154,14 @@ export const Title = ({text, line, frames, n, cues}) => {
   );
 };
 export const Chapter = ({number, title, line, frames, n, cues}) => {
-  const t = useTime(), cam = useCam(n, frames, 1.3), at = useCues(cues, 2, frames, 0.35), solo = number == null, s = fit(title, solo ? 150 : 132, solo ? 1500 : 1000, SERIF, 400);
+  const t = useTime(), cam = useCam(n, frames, 1.3), at = useCues(cues, 2, frames, 0.35), solo = number == null, s = fit(title, solo ? 150 : 128, solo ? 1500 : 1020, SERIF, 400);
   return (
     <Room cam={cam} floor>
-      {!solo && <At x={470} y={540} z={-60} w={520} h={560} ry={14}><Rise t={t} at={0.05} dur={0.9} dy={0} dz={-300}><Extrude text={String(number).padStart(2, "0")} size={430} color={GOLD} depth={22} style={{marginTop: 40}} /></Rise></At>}
-      <At x={solo ? 960 : 1250} y={500} w={solo ? 1600 : 1080} h={s * 1.1} z={60}>
+      {!solo && <At x={390} y={540} z={-60} w={560} h={560} ry={14}><Rise t={t} at={0.05} dur={0.9} dy={0} dz={-300}><Extrude text={String(number).padStart(2, "0")} size={430} color={GOLD} depth={22} style={{marginTop: 40}} /></Rise></At>}
+      <At x={solo ? 960 : 1310} y={500} w={solo ? 1600 : 1080} h={s * 1.1} z={60}>
         <Rise t={t} at={at[0]} dur={0.8}><div style={{font: `400 ${s}px/1.1 ${SERIF}`, color: TEXT, textAlign: solo ? "center" : "left", whiteSpace: "nowrap", textShadow: "0 10px 40px rgba(0,0,0,.5)"}}>{title}</div></Rise>
       </At>
-      <At x={solo ? 960 : 1250} y={500 + s * 0.55 + 70} w={solo ? 1600 : 1080} h={50} z={60}>
+      <At x={solo ? 960 : 1310} y={500 + s * 0.55 + 70} w={solo ? 1600 : 1080} h={50} z={60}>
         <Rise t={t} at={at[1]} dy={20}><div style={{font: `600 ${fit(line.replace(/[*~]/g, ""), 50, solo ? 1400 : 1040, SANS, 600)}px/1.2 ${SANS}`, color: DIM, textAlign: solo ? "center" : "left"}}><Rich text={line} t={t} at={at[1]} /></div></Rise>
       </At>
       <Sfx id="impact-medium-soft" at={0.15} vol={0.3} /><Sfx id="whoosh-fast-soft" at={0.02} vol={0.2} />
@@ -170,11 +169,11 @@ export const Chapter = ({number, title, line, frames, n, cues}) => {
   );
 };
 export const Quote = ({text, by, frames, n, cues}) => {
-  const t = useTime(), cam = useCam(n, frames, 0.5), words = text.split(" "), t0 = cues?.[0] ?? 0.5, len = Math.max(0.8, frames / FPS - t0 - 0.7), size = text.length > 120 ? 64 : text.length > 70 ? 78 : 96;
+  const t = useTime(), cam = useCam(n, frames, 0.5), words = text.split(" "), t0 = cues?.[0] ?? 0.5, len = Math.max(0.8, frames / FPS - t0 - 0.7), size = text.length > 120 ? 64 : text.length > 70 ? 80 : text.length > 34 ? 100 : 132;
   return (
     <Room cam={cam}>
       <At x={960} y={520} w={1440} h={600} z={30}>
-        <div style={{position: "absolute", left: -40, top: -150, font: `400 300px/1 ${SERIF}`, color: GOLD, opacity: 0.85 * easeOut(t / 0.6)}}>“</div>
+        <div style={{position: "absolute", left: -40, top: -40, font: `400 300px/1 ${SERIF}`, color: GOLD, opacity: 0.85 * easeOut(t / 0.6)}}>“</div>
         <div style={{position: "absolute", left: 0, right: 0, top: 0, bottom: 0, display: "flex", flexDirection: "column", justifyContent: "center"}}>
           <div style={{font: `400 ${size}px/1.25 ${SERIF}`, color: TEXT}}>{words.map((w, i) => { const a = t0 + (len * words.slice(0, i).join(" ").length) / text.length; return <span key={i} style={{opacity: lerp(0.22, 1, easeOut((t - a) / 0.3))}}>{w} </span>; })}</div>
           <Rise t={t} at={0.4} style={{marginTop: 44, font: `600 36px/1.2 ${SANS}`, letterSpacing: "0.08em", textTransform: "uppercase", color: DIM}}>{by}</Rise>
@@ -186,11 +185,10 @@ export const Quote = ({text, by, frames, n, cues}) => {
 
 // ---------- numbers ----------
 export const Stat = ({kicker, value, prefix = "", suffix = "", decimals = 0, label, tone = "gold", frames, n, cues}) => {
-  const t = useTime(), cam = useCam(n, frames, 1.2), hit = cues?.[0] ?? Math.min(1, (frames / FPS) * 0.3), go = easeOut((t - hit + 0.6) / 1.1), full = `${prefix}${fmt(value, decimals)}${suffix}`;
+  const t = useTime(), cam = useCam(n, frames, 0.7), hit = cues?.[0] ?? Math.min(1, (frames / FPS) * 0.3), go = easeOut((t - hit + 0.6) / 1.1), full = `${prefix}${fmt(value, decimals)}${suffix}`;
   const shown = `${prefix}${fmt(go >= 1 ? value : value * go, decimals)}${suffix}`, size = fit(full, full.length < 5 ? 400 : 330, 1600, SANS, 850);
   return (
-    <Room cam={cam} floor>
-      <Kicker text={kicker} t={t} style={{left: 150, top: 120, transform: "translateZ(40px)"}} />
+    <Room cam={cam} floor overlay={<Kicker text={kicker} t={t} style={{left: 150, top: 110}} />}>
       <At x={960} y={480} w={1800} h={size} z={20}><div style={{display: "flex", justifyContent: "center", opacity: easeOut((t - hit + 0.6) / 0.4)}}><Extrude text={shown} size={size} color={TONES[tone] || GOLD} depth={18} /></div></At>
       <At x={960} y={480 + size * 0.62 + 60} w={1600} h={70} z={50}><Rise t={t} at={hit + 0.5}><div style={{textAlign: "center", font: `600 ${fit(label, 62, 1500, SANS, 600)}px/1.2 ${SANS}`, color: DIM}}><Rich text={label} /></div></Rise></At>
       <Sfx id={/\$/.test(prefix) ? "money-register" : "data-number-land"} at={hit + 0.45} vol={0.22} /><Sfx id="whoosh-fast-soft" at={hit - 0.6} vol={0.12} />
@@ -212,8 +210,7 @@ const Column = ({x, w, h, d = 120, color, label, value, t, at, base = 820}) => {
 export const Bars = ({title, items, prefix = "", suffix = "", decimals = 0, frames, n, cues}) => {
   const t = useTime(), cam = useCam(n, frames, 0.8), at = useCues(cues, items.length, frames, 0.4), N = items.length, max = Math.max(...items.map((i) => i.value)), w = Math.min(230, 1100 / N), gap = Math.min(360, (1500 - w * N) / Math.max(1, N - 1)), x0 = 960 - (N * w + (N - 1) * gap) / 2;
   return (
-    <Room cam={{...cam, rx: cam.rx - 8, ry: cam.ry - 10}} floor>
-      <Kicker text={title} t={t} style={{left: 150, top: 110, transform: "translateZ(60px) rotateY(10deg)"}} />
+    <Room cam={{...cam, rx: cam.rx - 8, ry: cam.ry - 10}} floor overlay={<Kicker text={title} t={t} style={{left: 150, top: 110}} />}>
       {items.map((it, i) => <React.Fragment key={i}>
         <Column x={x0 + i * (w + gap)} w={w} h={Math.max(30, (it.value / max) * 520)} color={TONES[it.tone] || GOLD} value={`${prefix}${fmt(it.value * Math.min(1, easeOut((t - at[i]) / 0.9)), decimals)}${suffix}`} t={t} at={at[i]} />
         <div style={{position: "absolute", left: x0 + i * (w + gap) - gap / 2 + 10, width: w + gap - 20, top: 850, textAlign: "center", font: `600 ${Math.min(40, 1500 / N / 9)}px/1.2 ${SANS}`, color: DIM, opacity: easeOut((t - at[i]) / 0.5), transform: "translateZ(10px)"}}>{it.label}</div>
@@ -225,8 +222,7 @@ export const Bars = ({title, items, prefix = "", suffix = "", decimals = 0, fram
 export const Share = ({title, value, label, tone = "gold", frames, n, cues}) => {
   const t = useTime(), cam = useCam(n, frames, 1), hit = cues?.[0] ?? (frames / FPS) * 0.3, q = easeOut((t - hit + 0.4) / 1.2), R = 250, C = 2 * Math.PI * R, c = TONES[tone] || GOLD;
   return (
-    <Room cam={cam} floor>
-      <Kicker text={title} t={t} style={{left: 150, top: 110}} />
+    <Room cam={cam} floor overlay={<Kicker text={title} t={t} style={{left: 150, top: 110}} />}>
       <At x={620} y={560} w={640} h={640} ry={18} z={20}>
         <svg width={640} height={640}><circle cx={320} cy={320} r={R} fill="none" stroke="rgba(255,255,255,.1)" strokeWidth={64} /><circle cx={320} cy={320} r={R} fill="none" stroke={c} strokeWidth={64} strokeDasharray={`${C * (value / 100) * q} ${C}`} transform="rotate(-90 320 320)" style={{filter: `drop-shadow(0 0 18px ${c})`}} /></svg>
         <div style={{position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", font: `850 150px/1 ${SANS}`, color: TEXT, transform: "translateZ(40px)"}}>{fmt(value * q, value % 1 ? 1 : 0)}%</div>
@@ -240,8 +236,7 @@ export const Line = ({title, points, min = 0, max, decimals = 1, suffix = "", fr
   const t = useTime(), cam = useCam(n, frames, 0.8), L = 120, R = 1480, top = 40, bot = 560, x0 = points[0][0], x1 = points.at(-1)[0], X = (v) => L + ((v - x0) / (x1 - x0)) * (R - L), Y = (v) => bot - ((v - min) / (max - min)) * (bot - top);
   const d = points.map(([a, b], i) => `${i ? "L" : "M"}${X(a)} ${Y(b)}`).join(""), len = points.reduce((s, p, i) => (i ? s + Math.hypot(X(p[0]) - X(points[i - 1][0]), Y(p[1]) - Y(points[i - 1][1])) : 0), 0), p = easeInOut((t - 0.4) / Math.min(3.2, (frames / FPS) * 0.55));
   return (
-    <Room cam={cam} floor>
-      <Kicker text={title} t={t} style={{left: 150, top: 110}} />
+    <Room cam={cam} floor overlay={<Kicker text={title} t={t} style={{left: 150, top: 110}} />}>
       <At x={960} y={590} w={1600} h={680} rx={8} z={0}>
         <div style={{position: "absolute", inset: 0, borderRadius: 18, background: "linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.02))", boxShadow: "0 0 0 1.5px rgba(255,255,255,.1), 0 40px 120px rgba(0,0,0,.5)"}} />
         <svg width={1600} height={680} style={{position: "absolute", overflow: "visible"}}>
@@ -259,8 +254,7 @@ export const Line = ({title, points, min = 0, max, decimals = 1, suffix = "", fr
 export const List = ({title, points, frames, n, cues}) => {
   const t = useTime(), cam = useCam(n, frames, 0.8), N = points.length, at = useCues(cues, N, frames, 0.4), row = Math.min(150, 700 / N), size = Math.min(54, row * 0.42), y0 = 600 - (N * row) / 2 + 40;
   return (
-    <Room cam={{...cam, ry: cam.ry + 7}} floor>
-      <Kicker text={title} t={t} style={{left: 230, top: 120}} />
+    <Room cam={{...cam, ry: cam.ry + 7}} floor overlay={<Kicker text={title} t={t} style={{left: 230, top: 120}} />}>
       {points.map((p, i) => (
         <At key={i} x={960} y={y0 + i * row + row / 2} w={1480} h={row - 22} z={-i * 6}>
           <Rise t={t} at={at[i]} dy={0} dz={-160} style={{position: "absolute", inset: 0}}>
@@ -279,8 +273,7 @@ export const Timeline = ({title, events, frames, n, cues}) => {
   let cam = 0; at.forEach((a, i) => { const goal = (k) => Math.max(0, Math.min(world - 1920, x0 + k * gap - 1100)); cam += (goal(i) - (i ? goal(i - 1) : 0)) * easeInOut((t - a + 0.3) / 0.9); });
   const base = useCam(n, frames, 0.5);
   return (
-    <Room cam={{...base, x: -cam, rx: base.rx - 6, ry: base.ry * 0.5}} floor>
-      <Kicker text={title} t={t} style={{left: 150 + cam, top: 110}} />
+    <Room cam={{...base, x: -cam, rx: base.rx - 6, ry: base.ry * 0.5}} floor overlay={<Kicker text={title} t={t} style={{left: 150, top: 110, maxWidth: 1500}} />}>
       <div style={{position: "absolute", left: 0, top: 640, width: world * easeOut(t / 0.8), height: 4, background: "linear-gradient(90deg, rgba(233,180,76,.2), rgba(233,180,76,.9))", borderRadius: 2}} />
       {events.map((e, i) => { const x = x0 + i * gap, q = easeOut((t - at[i]) / 0.7); return (
         <React.Fragment key={i}>

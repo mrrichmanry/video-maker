@@ -44,7 +44,7 @@ const Film = ({scenes}) => (
       return (
         <Sequence key={i} from={from} durationInFrames={frames + (next && (next.enter || "cut") !== "cut" ? OVER : 0)}>
           <Enter how={s.enter || "cut"}><View {...s} n={i} frames={frames} />
-            {s.source && s.clean && <div style={{position: "absolute", left: 120, bottom: 52, font: `500 24px/1 ${SANS}`, letterSpacing: "0.02em", color: "rgba(243,239,230,.55)"}}>Source: {s.source}</div>}
+            {s.source && s.clean && <div style={{position: "absolute", right: 120, bottom: 46, font: `500 22px/1 ${SANS}`, letterSpacing: "0.02em", color: "rgba(243,239,230,.55)"}}>Source: {s.source}</div>}
             {s.source && !s.clean && <Strip text={s.source} font={TYPE} size={25} rot={-0.5} seed={i + 9} at={0} style={{left: 118, bottom: 62}} shadow={4} pad="7px 16px 5px" wave={false} />}</Enter>
           {s.enter && s.enter !== "cut" && s.enter !== "fade" && <Sfx id="whoosh-fast-soft" at={0.1} vol={0.3} />}
         </Sequence>
