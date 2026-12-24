@@ -1,0 +1,707 @@
+{
+ "title": "In 1971, Nixon Cut the Dollar Loose From Gold. By 1980, Inflation Hit 14%.",
+ "description": "At Bretton Woods in 1944, 44 nations tied their money to the dollar, and the dollar to gold at $35 an ounce. By the 1960s, foreign-held dollars outnumbered America's gold. On August 15, 1971, after a weekend at Camp David, Richard Nixon closed the gold window, froze wages and prices for 90 days and added a 10% import surcharge. Two oil shocks followed, inflation passed 14% in 1980, and Paul Volcker's Fed finally broke it by 1982.\n\nSources: Federal Reserve History essays on Bretton Woods, the end of gold convertibility and the Great Inflation.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Nixon shock",
+  "gold standard",
+  "Bretton Woods",
+  "Great Inflation",
+  "Paul Volcker",
+  "1970s inflation",
+  "economic history",
+  "Federal Reserve"
+ ],
+ "thumb": [
+  "Dollar vs gold",
+  "1971"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2022648607/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In August nineteen seventy-one, a small group of men spent a weekend at Camp David. When they came back, the dollar was no longer tied to gold. It hasn't been since. What happened that weekend still shapes the money in your pocket.",
+   "item": "https://www.loc.gov/item/2022648607/",
+   "caption": "Pouring gold into ingot molds",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "For years, foreign governments could trade their dollars for American *gold*. Thirty-five dollars bought one ounce. That promise held the world's money together.",
+   "lines": [
+    "$35",
+    "*an ounce*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "card",
+   "say": "Then, on a Sunday night, |President Richard Nixon went on television and shut the gold window for *good*. It surprised almost everyone.",
+   "lines": [
+    "Closing the",
+    "*gold window*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "photo",
+   "say": "Earlier that year, Nixon had walked his daughter Tricia down the aisle at the White House. By August, he had a much harder job on his hands. It's quite a contrast.",
+   "item": "https://www.loc.gov/item/2003673979/",
+   "caption": "President Nixon with Tricia, 1971"
+  },
+  {
+   "type": "card",
+   "say": "What came next was more than a decade of rising prices. |Economists call it the Great *Inflation*. And it took a brutal cure to end it.",
+   "lines": [
+    "The Great",
+    "*Inflation*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The deal. |The strain. |The weekend. And |the *inflation*.",
+   "title": "The gold shock, start to finish",
+   "points": [
+    "The *deal*",
+    "The *strain*",
+    "The *weekend*",
+    "The *inflation*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts at the end of a world war, at a grand old hotel in the mountains. |The |*deal*.",
+   "number": 1,
+   "title": "The deal",
+   "line": "1944 to *1958*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "In July nineteen forty-four, delegates from all over the world arrived at the Mount Washington Hotel, in Bretton Woods, New Hampshire. It was a quiet spot for a very big meeting.",
+   "item": "https://www.loc.gov/item/2016806273/",
+   "caption": "Mount Washington Hotel, New Hampshire"
+  },
+  {
+   "type": "stat",
+   "say": "They came from |forty-four *nations*. The war wasn't even over yet. They were already planning the peace.",
+   "kicker": "Nations at the table",
+   "value": 44,
+   "label": "in July 1944",
+   "tone": "gold",
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "stat",
+   "say": "In all, there were |seven hundred thirty *delegates*. It was a huge gathering.",
+   "kicker": "Delegates",
+   "value": 730,
+   "label": "at Bretton Woods",
+   "tone": "teal",
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "photo",
+   "say": "They worked in rooms like this one, still part of the hotel decades later. Tables like this one shaped the money of the whole world.",
+   "item": "https://www.loc.gov/item/2011631558/",
+   "caption": "Meeting room, Mount Washington Hotel"
+  },
+  {
+   "type": "card",
+   "say": "Two men led the design. |John Maynard Keynes, adviser to the British Treasury, |and Harry Dexter White, the chief international economist at the US Treasury *Department*. They didn't always agree.",
+   "lines": [
+    "Keynes",
+    "*and White*"
+   ],
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "card",
+   "say": "They agreed to set up two new institutions. |The International Monetary Fund, and the bank that became the World *Bank*. Both are still around today.",
+   "lines": [
+    "Two new",
+    "*institutions*"
+   ],
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "stat",
+   "say": "And they agreed on one simple anchor. The dollar was fixed to gold, at |thirty-five dollars an *ounce*. That number would last for twenty-seven years.",
+   "kicker": "The dollar's anchor",
+   "value": 35,
+   "prefix": "$",
+   "label": "per ounce of gold",
+   "tone": "gold",
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "card",
+   "say": "Every other currency would be fixed to the dollar, |within a one percent *band*. The dollar became the center of the world's money. If you wanted gold, you went through America.",
+   "lines": [
+    "Everything",
+    "*to the dollar*"
+   ],
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "card",
+   "say": "The thinking was simple. |After the chaos of the nineteen thirties, countries wanted exchange rates they could count on, |so trade could grow again after the *war*.",
+   "lines": [
+    "Rates you could",
+    "*count on*"
+   ],
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "photo",
+   "say": "The hotel itself became famous for it. Here it is decades later, still standing in the White Mountains. It became a symbol of the deal.",
+   "item": "https://www.loc.gov/item/2011635594/",
+   "caption": "Mount Washington Hotel, Bretton Woods"
+  },
+  {
+   "type": "card",
+   "say": "Here's how it worked. |A foreign central bank holding dollars could hand them to the US Treasury, and get gold back, at thirty-five dollars an *ounce*. That's what made the dollar as good as gold, at least on paper.",
+   "lines": [
+    "Dollars",
+    "*for gold*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "stat",
+   "say": "The IMF formally came into being in December nineteen forty-five, with |twenty-nine member *countries*. It's grown a lot since then.",
+   "kicker": "First IMF members",
+   "value": 29,
+   "label": "in December 1945",
+   "tone": "teal",
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "share",
+   "say": "And America was holding most of the cards. It had about |three quarters of the world's official gold *reserves*. That's a lot of gold, and it gave America enormous power over the world's money.",
+   "title": "World's official gold reserves",
+   "value": 75,
+   "label": "held by the United States",
+   "tone": "gold",
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "photo",
+   "say": "Much of it ended up in places like Fort Knox. Here, in nineteen thirty-seven, gold was being readied to move from the mint to the new vault there. It's the most famous vault in America.",
+   "item": "https://www.loc.gov/item/2016871112/",
+   "caption": "Gold heading for Fort Knox, 1937"
+  },
+  {
+   "type": "card",
+   "say": "The system took years to get going. |It became fully operational in nineteen fifty-*eight*. Then the trouble started.",
+   "lines": [
+    "Up and",
+    "*running*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "chapter",
+   "say": "But there was a problem built into the whole thing. |The |*strain*.",
+   "number": 2,
+   "title": "The strain",
+   "line": "1958 to *1970*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "America kept running deficits with the rest of the world. |Dollars piled up overseas, |and soon foreign-held dollars were greater than America's gold *stock*. That's a problem.",
+   "lines": [
+    "Too many",
+    "*dollars*"
+   ],
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "card",
+   "say": "If everyone showed up at once to swap dollars for gold, |there simply wouldn't be enough to go *around*. It's like a bank run, but for a whole country, and everybody knew the math didn't add up.",
+   "lines": [
+    "Not enough",
+    "*gold*"
+   ],
+   "source": "Federal Reserve History, Creation of the Bretton Woods System"
+  },
+  {
+   "type": "bars",
+   "say": "The first scare came early. On October twentieth, nineteen sixty, a run in London pushed gold from |thirty-five dollars to |forty an *ounce*. The market didn't believe the price.",
+   "title": "Gold price, October 1960",
+   "items": [
+    {
+     "label": "Official price",
+     "value": 35,
+     "tone": "gold"
+    },
+    {
+     "label": "London, Oct. 20",
+     "value": 40,
+     "tone": "red"
+    }
+   ],
+   "prefix": "$",
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "card",
+   "say": "In March nineteen sixty-one, |the Treasury stepped into currency markets for the first time since World War Two, with the New York Fed acting as its *agent*. They were trying to hold the line, and they kept inventing new tools to do it.",
+   "lines": [
+    "Fighting",
+    "*back*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "stat",
+   "say": "In November nineteen sixty-one, |eight central banks joined forces in the London Gold *Pool*, to hold the price down. It worked, for a while.",
+   "kicker": "Banks in the Gold Pool",
+   "value": 8,
+   "label": "from November 1961",
+   "tone": "teal",
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "stat",
+   "say": "The Fed also set up swap lines with other central banks. By the end of nineteen sixty-two, nine of them had lines worth up to |nine hundred million *dollars*. It was a lot of patching.",
+   "kicker": "Swap lines, 1962",
+   "value": 900,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "with nine central banks",
+   "tone": "gold",
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "photo",
+   "say": "The Fed worked out of this building in Washington, dedicated back in nineteen thirty-seven by President Franklin Roosevelt. It's still the Fed's home.",
+   "item": "https://www.loc.gov/item/2016883773/",
+   "caption": "Roosevelt dedicates the Fed's building, 1937"
+  },
+  {
+   "type": "card",
+   "say": "But it was a losing fight. |In March nineteen sixty-eight, the London Gold Pool *collapsed*. The cracks were getting bigger.",
+   "lines": [
+    "The pool",
+    "*breaks*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "photo",
+   "say": "Richard Nixon became president in nineteen sixty-nine. Here he is tossing out a baseball, in his first year in office. He'd soon face the biggest money decision of his presidency.",
+   "item": "https://www.loc.gov/item/93500527/",
+   "caption": "President Nixon tosses a baseball, 1969"
+  },
+  {
+   "type": "card",
+   "say": "All through the nineteen sixties, Washington pushed for growth and jobs. |Policymakers were willing to accept unemployment of up to about four and a half *percent*, and no more. That kind of push can heat up prices, and slowly, it did.",
+   "lines": [
+    "Jobs",
+    "*first*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "bars",
+   "say": "By the end of the nineteen sixty-nine to seventy recession, |unemployment had hit six percent. And inflation was |five point four *percent*. That's not a good mix.",
+   "title": "End of the 1969-70 recession",
+   "items": [
+    {
+     "label": "Unemployment",
+     "value": 6,
+     "tone": "gold"
+    },
+    {
+     "label": "Inflation",
+     "value": 5.4,
+     "tone": "red"
+    }
+   ],
+   "suffix": "%",
+   "decimals": 1,
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventy, Arthur Burns became chairman of the Federal *Reserve*. And the pressure on the dollar kept building. Something had to give.",
+   "lines": [
+    "A new",
+    "*Fed chair*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, in the summer of nineteen seventy-one, Nixon decided to act. |The |*weekend*.",
+   "number": 3,
+   "title": "The weekend",
+   "line": "August *1971*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "From August thirteenth to fifteenth, nineteen seventy-one, |Nixon and fifteen advisers met at Camp David, the presidential retreat in *Maryland*. It was a big weekend.",
+   "lines": [
+    "Camp",
+    "*David*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "photo",
+   "say": "One of them was his Treasury secretary, John Connally. Here he is that same year, in front of the Senate Banking Committee. He was the man in charge of the nation's money.",
+   "item": "https://www.loc.gov/item/2017646327/",
+   "caption": "Treasury Secretary John Connally, 1971"
+  },
+  {
+   "type": "card",
+   "say": "Arthur Burns was there too. |So was a Treasury official named Paul Volcker, |the undersecretary for international monetary *affairs*. Remember that name. Volcker.",
+   "lines": [
+    "Burns and",
+    "*Volcker*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "card",
+   "say": "On the evening of Sunday, August fifteenth, Nixon went on television. |He announced what he called a new economic *policy*. It was a big moment.",
+   "lines": [
+    "Sunday",
+    "*night*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "list",
+   "say": "It came in three parts. |Close the gold window. |Freeze wages and prices for ninety days. And |put a ten percent surcharge on *imports*. Each one was a shock.",
+   "title": "Nixon's three moves",
+   "points": [
+    "Shut *gold*",
+    "Freeze *prices*",
+    "Tax *imports*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Closing the gold window meant foreign governments could no longer trade their dollars for *gold*. The promise from Bretton Woods was over. Just like that.",
+   "lines": [
+    "No more",
+    "*gold*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "stat",
+   "say": "And the wage and price freeze lasted |ninety *days*. It was the first time wage and price controls had ever been used outside of wartime. That's a big deal.",
+   "kicker": "Wage and price freeze",
+   "value": 90,
+   "label": "days",
+   "tone": "red",
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "card",
+   "say": "For three months, |businesses couldn't raise their prices, and workers couldn't get *raises*. The idea was to break the cycle. Nobody had tried anything like it in peacetime.",
+   "lines": [
+    "Nothing",
+    "*moves*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "photo",
+   "say": "Connally was everywhere that year, explaining the plan. Here he is before Congress's Joint Economic Committee. His job was to sell it, at home and abroad.",
+   "item": "https://www.loc.gov/item/2017646259/",
+   "caption": "Connally before the Joint Economic Committee"
+  },
+  {
+   "type": "card",
+   "say": "At first, the freeze seemed to work. |Inflation practically *stopped*. But only while the freeze lasted. Then it came back.",
+   "lines": [
+    "It",
+    "*worked*"
+   ],
+   "source": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold"
+  },
+  {
+   "type": "card",
+   "say": "A few months later, a deal called the Smithsonian Agreement tried to save the system. |It was short-lived. The Bretton Woods system ended soon *after*. It couldn't hold.",
+   "lines": [
+    "The Smithsonian",
+    "*Agreement*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "photo",
+   "say": "And that same year, Nixon and Connally presented a brand new coin, the Eisenhower dollar, with Mamie Eisenhower and the director of the Mint. It was a new dollar, at a time when the old one was changing fast.",
+   "item": "https://www.loc.gov/item/2017646350/",
+   "caption": "Presenting the Eisenhower dollar, 1971"
+  },
+  {
+   "type": "card",
+   "say": "After that, the world's major currencies were left unanchored from gold, |floating against each *other*. They still float today.",
+   "lines": [
+    "Cut",
+    "*loose*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the prices started climbing. |The |*inflation*.",
+   "number": 4,
+   "title": "The inflation",
+   "line": "1971 to *1982*",
+   "mood": "slow"
+  },
+  {
+   "type": "bars",
+   "say": "Back in nineteen sixty-four, inflation had been |about one *percent*. Ten years later, it was |over twelve *percent*. That's a huge jump in just ten years.",
+   "title": "Inflation rate",
+   "items": [
+    {
+     "label": "1964",
+     "value": 1,
+     "tone": "teal"
+    },
+    {
+     "label": "1974",
+     "value": 12,
+     "tone": "red"
+    }
+   ],
+   "suffix": "%",
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "card",
+   "say": "In October nineteen seventy-three, an Arab oil embargo began. |It lasted about five *months*. It hit America hard.",
+   "lines": [
+    "Oil",
+    "*embargo*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "stat",
+   "say": "The price of crude oil |*quadrupled*. Everything got more expensive, from gasoline to groceries to the cost of heating a home.",
+   "kicker": "Oil price, 1973-74",
+   "value": 4,
+   "suffix": "x",
+   "label": "higher",
+   "tone": "red",
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "photo",
+   "say": "Gerald Ford had become president in August nineteen seventy-four. He inherited a country with prices climbing and jobs disappearing. He'd taken over from Nixon, who'd resigned that summer.",
+   "item": "https://www.loc.gov/item/2005678576/",
+   "caption": "President Gerald Ford, 1974"
+  },
+  {
+   "type": "photo",
+   "say": "President Gerald Ford took the problem straight to Congress, with an inflation message to a joint session in nineteen seventy-four. But speeches couldn't fix it.",
+   "item": "https://www.loc.gov/item/2019631425/",
+   "caption": "President Ford, inflation fight, 1974"
+  },
+  {
+   "type": "card",
+   "say": "Unemployment was rising too. |By nineteen seventy-four, it was above seven percent, at the same time prices were *soaring*. That's a painful combination.",
+   "lines": [
+    "Both at",
+    "*once*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "photo",
+   "say": "Cartoonists drew inflation as a monster. This one from nineteen seventy-eight is simply called Inflation. It felt like one.",
+   "item": "https://www.loc.gov/item/2010646073/",
+   "caption": "Inflation, a 1978 cartoon"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen seventy-seven, President Carter's new economic team held a briefing on inflation. Years later, the problem still hadn't gone away. It's a sign of how stubborn inflation had become.",
+   "item": "https://www.loc.gov/item/2017658414/",
+   "caption": "Carter's economic team, inflation briefing"
+  },
+  {
+   "type": "card",
+   "say": "Then, in nineteen seventy-nine, the Iranian revolution set off a second oil *crisis*. Here we go again.",
+   "lines": [
+    "Oil shock",
+    "*two*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "stat",
+   "say": "This time, the cost of oil |*tripled*. It was brutal.",
+   "kicker": "Oil price, 1979",
+   "value": 3,
+   "suffix": "x",
+   "label": "higher",
+   "tone": "red",
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "photo",
+   "say": "Americans waited in long lines just to fill up their cars. It's one of the defining pictures of the decade.",
+   "item": "https://www.loc.gov/item/2003673999/",
+   "caption": "Gasoline lines, 1979"
+  },
+  {
+   "type": "photo",
+   "say": "President Jimmy Carter had to deal with all of it. It wasn't a good time to be president.",
+   "item": "https://www.loc.gov/item/2021637301/",
+   "caption": "President Jimmy Carter, 1979"
+  },
+  {
+   "type": "card",
+   "say": "In August nineteen seventy-nine, Paul Volcker, the same man who'd been at Camp David, |became chairman of the Federal *Reserve*. He'd seen the whole thing from the start.",
+   "lines": [
+    "Volcker",
+    "*takes over*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "stat",
+   "say": "When he took office, inflation was |above eleven *percent*. And joblessness was just a shade under six percent.",
+   "kicker": "Inflation, August 1979",
+   "value": 11,
+   "suffix": "%",
+   "label": "and climbing",
+   "tone": "red",
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "card",
+   "say": "In October nineteen seventy-nine, the Fed changed course. |Instead of aiming at interest rates, |it started targeting the growth of bank *reserves*. It sounds technical. It wasn't.",
+   "lines": [
+    "A new",
+    "*approach*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "stat",
+   "say": "Interest rates shot up. And by the summer of nineteen eighty, inflation hit |about fourteen and a half *percent*. That's the peak of the Great Inflation.",
+   "kicker": "Inflation, summer 1980",
+   "value": 14.5,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "the peak",
+   "tone": "red",
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "stat",
+   "say": "And unemployment was over |seven and a half *percent*. Prices and jobs were both going the wrong way.",
+   "kicker": "Jobless, summer 1980",
+   "value": 7.5,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "and rising",
+   "tone": "red",
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "photo",
+   "say": "Volcker had to defend his medicine in front of Congress again and again. Here he is testifying before the Senate Banking Committee. He didn't back down.",
+   "item": "https://www.loc.gov/item/2024630612/",
+   "caption": "Paul Volcker testifying, 1983"
+  },
+  {
+   "type": "card",
+   "say": "The cure hurt. |There was a short recession in nineteen eighty, and then a much worse one, from July nineteen eighty-one to November nineteen eighty-*two*. It hurt a lot, especially for factory towns and farmers with big loans.",
+   "lines": [
+    "Two",
+    "*recessions*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "stat",
+   "say": "Unemployment peaked at |nearly eleven *percent*. That's more than one in ten workers.",
+   "kicker": "Peak unemployment",
+   "value": 11,
+   "suffix": "%",
+   "label": "nearly",
+   "tone": "red",
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "card",
+   "say": "But it worked. |By the end of that recession, inflation was back under five *percent*. Finally.",
+   "lines": [
+    "Under",
+    "*5%*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "stat",
+   "say": "And in the second half of the nineteen eighties, inflation averaged only |three and a half *percent*. The Great Inflation was over, and it hasn't come back on that scale since.",
+   "kicker": "Inflation, late 1980s",
+   "value": 3.5,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "on average",
+   "tone": "teal",
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "card",
+   "say": "The man who helped close the gold window in nineteen seventy-one |was the same man who finally tamed the inflation that followed. |That's Paul *Volcker*.",
+   "lines": [
+    "Full",
+    "*circle*"
+   ],
+   "source": "Federal Reserve History, The Great Inflation"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen forty-four, Bretton Woods. |Nineteen seventy-one, the gold window closes. |Nineteen eighty, inflation peaks. And |nineteen eighty-two, the Great Inflation *ends*.",
+   "title": "The gold shock, start to finish",
+   "events": [
+    {
+     "year": "1944",
+     "text": "Bretton Woods"
+    },
+    {
+     "year": "1971",
+     "text": "Gold window shut"
+    },
+    {
+     "year": "1980",
+     "text": "Inflation peaks"
+    },
+    {
+     "year": "1982",
+     "text": "It ends"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |A promise is only as good as the reserves behind it. |Freezing prices doesn't fix inflation. And |beating inflation can take real *pain*. Nineteen seventy-one taught all three.",
+   "title": "Three lessons from 1971",
+   "points": [
+    "Promises need *reserves*",
+    "Freezes don't *fix it*",
+    "The cure *hurts*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The dollar has floated ever since that Sunday night in nineteen seventy-one. Today it's backed by trust in the Federal Reserve, not by gold.",
+   "item": "https://www.loc.gov/item/2016878077/",
+   "caption": "View from the new Federal Reserve building"
+  }
+ ]
+}
