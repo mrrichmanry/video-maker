@@ -351,7 +351,7 @@ def find(words):
             print(f"\n{w}")
             try:
                 q = urllib.parse.urlencode({"action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 20, "srsearch": w[8:].strip() + " filetype:bitmap"})
-                titles = [x["title"].replace(" ", "_") for x in json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=0.6))["query"]["search"]]
+                titles = [x["title"].replace(" ", "_") for x in json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=0.6)).get("query", {}).get("search", [])]
                 info = commons_info(titles)
             except (urllib.error.HTTPError, urllib.error.URLError) as e:
                 print(f"  skipped, Commons answered {e}"); continue
@@ -359,7 +359,7 @@ def find(words):
                 h = info.get(t)
                 if not h or not h["ok"] or not h["url"]:
                     continue
-                item = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(t); key = keyof(item)
+                item = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(t, safe=":/()_,'"); key = keyof(item)
                 known[key] = {k: h[k] for k in ("title", "rights", "url", "page", "credit")} | {"file": t}
                 cells.append((len(cells), h["url"].replace("2200px", "320px"))); print(f"  [{cells[-1][0]}] {item}  {h['credit'][:60]}  {h['title'][:60]}")
             continue
