@@ -1,0 +1,682 @@
+{
+ "title": "Two Men Tried to Corner America's Gold in 1869. It Collapsed in Minutes.",
+ "description": "Jay Gould and Jim Fisk took the Erie Railroad from Cornelius Vanderbilt, then tried to corner the gold market in 1869 with help from President Grant's brother-in-law. Gold rose 30%, hitting $160 on Friday, September 24. Then Grant ordered $4 million in Treasury gold sold, and the price crashed within minutes. Stocks fell 20%, grain prices fell 50%, and neither man went to jail.\n\nSources: Federal Reserve Bank of New York, Liberty Street Economics; PBS American Experience; EBSCO Research Starters; Library of Congress.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Black Friday 1869",
+  "Jay Gould",
+  "Jim Fisk",
+  "gold corner",
+  "Ulysses S. Grant",
+  "Gilded Age",
+  "Wall Street history",
+  "American history"
+ ],
+ "thumb": [
+  "Cornering gold",
+  "Black Friday"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2004667828/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "On Friday, September twenty-fourth, eighteen sixty-nine, this room in New York went completely wild. Men shouted, shoved and waved their arms, all trying to buy or sell one thing. Gold.",
+   "item": "https://www.loc.gov/item/2004667828/",
+   "caption": "The New York Gold Room, September 24, 1869",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Two men had tried to buy up so much gold that they'd control its *price*. It's called a corner. It's one of the oldest tricks in finance.",
+   "lines": [
+    "Cornering",
+    "*gold*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "card",
+   "say": "Here's how a corner works. |If you own most of something, anyone who's promised to deliver it has to buy it from you, at whatever price you *name*. You'd have them trapped. And they'd have to pay up.",
+   "lines": [
+    "How a corner",
+    "*works*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "photo",
+   "say": "And right in the middle of it sat the new president, Ulysses S. Grant, seen here in eighteen sixty-nine. He'd been in office for only a few months, and he'd soon be pulled into the mess.",
+   "item": "https://www.loc.gov/item/96522384/",
+   "caption": "Ulysses S. Grant, 1869"
+  },
+  {
+   "type": "card",
+   "say": "For a few days, it looked like it might work. |Then the government stepped in, |and the whole thing fell apart in *minutes*. Prices kept climbing, and plenty of people got rich on paper.",
+   "lines": [
+    "Gone in",
+    "*minutes*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "card",
+   "say": "That day became known as Black *Friday*. And it dragged the president of the United States right into the middle of it. It wasn't the last Black Friday. But it was the first.",
+   "lines": [
+    "Black",
+    "*Friday*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The players. |The plan. |The panic. And |the *fallout*.",
+   "title": "Black Friday, start to finish",
+   "points": [
+    "The *players*",
+    "The *plan*",
+    "The *panic*",
+    "The *fallout*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "First, meet the two men behind it. |The |*players*.",
+   "number": 1,
+   "title": "The players",
+   "line": "1835 to *1869*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Jay Gould was born on May twenty-seventh, eighteen thirty-six, in Roxbury, New *York*. He worked with his father in hardware, then in lumber, leather tanning and banking. He'd learn fast.",
+   "lines": [
+    "Jay",
+    "*Gould*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "His partner was James Fisk, known as Jim. He was born in eighteen thirty-five in Pownal, Vermont, and he'd been a circus hand, a waiter and a peddler. People called him Jubilee Jim. He and Gould would soon be partners.",
+   "item": "https://www.loc.gov/item/2007681631/",
+   "caption": "James Fisk Jr., 1869"
+  },
+  {
+   "type": "card",
+   "say": "During the Civil War, Fisk did very well on Army contracts in *Washington*. Then he became a stockbroker. It made him money.",
+   "lines": [
+    "War",
+    "*contracts*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "And both men ended up on Wall Street, which looked like this in the eighteen sixties. It was a rough place.",
+   "item": "https://www.loc.gov/item/2017645325/",
+   "caption": "Wall Street, New York, 1860s"
+  },
+  {
+   "type": "card",
+   "say": "Their big prize was a railroad. |The *Erie*. It ran across New York State, and plenty of powerful men wanted it. Railroads were the biggest businesses of the day.",
+   "lines": [
+    "The Erie",
+    "*Railroad*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "One of them was Cornelius Vanderbilt, one of the most powerful railroad men in New York. He wanted the Erie for himself. He didn't like to lose.",
+   "item": "https://www.loc.gov/item/96509882/",
+   "caption": "Cornelius Vanderbilt"
+  },
+  {
+   "type": "card",
+   "say": "So Gould and Fisk, along with a speculator named Daniel Drew, came up with a scheme. |They issued fraudulent stock in the company, to weaken Vanderbilt's *grip*. It was a dirty fight.",
+   "lines": [
+    "Fake",
+    "*stock*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "Cartoonists loved it. This one from eighteen sixty-nine turned the fight into a board game called Erie, or the greased pole. Everyone was watching.",
+   "item": "https://www.loc.gov/item/2008661709/",
+   "caption": "Erie, or the greased pole, 1869"
+  },
+  {
+   "type": "card",
+   "say": "People called the fight the Erie *War*. And in the end, Vanderbilt gave up control of the railroad. Gould and Fisk had won.",
+   "lines": [
+    "The Erie",
+    "*War*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "Gould and Fisk then made New York's most powerful political boss, William Tweed, a director of the company. It's a sign of how they did business.",
+   "item": "https://www.loc.gov/item/2004672769/",
+   "caption": "William \"Boss\" Tweed"
+  },
+  {
+   "type": "card",
+   "say": "Later, they forced Daniel Drew out too. |Gould became president of the Erie, and Fisk became vice *president*. Now the Erie was theirs.",
+   "lines": [
+    "Gould",
+    "*on top*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "photo",
+   "say": "These are stations along the Erie Railway, later recorded for the national historic archive. This one stood in Corning, New York. It was a big railroad, and they ran it.",
+   "item": "https://www.loc.gov/item/ny1198/",
+   "caption": "Erie Railway station, Corning, New York"
+  },
+  {
+   "type": "chapter",
+   "say": "Now they had a railroad. Next, they wanted the gold market. |The |*plan*.",
+   "number": 2,
+   "title": "The plan",
+   "line": "1869",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "To pay for the Civil War, the Union had printed paper money that wasn't backed by gold. |People called it the *greenback*. It wasn't worth as much as gold.",
+   "lines": [
+    "The",
+    "*greenback*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "card",
+   "say": "Gold still mattered, though. |And every week, the Treasury sold some of its gold in exchange for *greenbacks*. Those sales helped keep the gold price in check.",
+   "lines": [
+    "Weekly",
+    "*gold sales*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "photo",
+   "say": "Those sales came from here, the Treasury Department in Washington. If the sales stopped, gold could climb.",
+   "item": "https://www.loc.gov/item/2017645157/",
+   "caption": "The Treasury Building, Washington"
+  },
+  {
+   "type": "stat",
+   "say": "And the gold market wasn't that big. By one estimate, the whole market was |about fifteen million *dollars*. That's small enough for two rich men to push around.",
+   "kicker": "Size of the gold market",
+   "value": 15,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "about this much",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "card",
+   "say": "So here was the plan. |Buy huge amounts of gold cheaply, then sell once the price *rose*. They also wanted the president to stop the Treasury's gold sales. Simple. And risky.",
+   "lines": [
+    "The",
+    "*plan*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "card",
+   "say": "They even had a story about farmers. |Higher gold prices, they argued, would lift wheat prices and get Western farmers shipping grain east, |on the *Erie*. More freight meant more money for their railroad.",
+   "lines": [
+    "Wheat",
+    "*on the Erie*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "photo",
+   "say": "The president was Ulysses S. Grant. He'd taken office in March, eighteen sixty-nine, just a few months before. He was a war hero, not a money man.",
+   "item": "https://www.loc.gov/item/2008676788/",
+   "caption": "Grant's inauguration, March 4, 1869"
+  },
+  {
+   "type": "card",
+   "say": "Gould needed a way in. |He found a financier named Abel Corbin, who'd married Grant's sister, *Virginia*. That's about as close to the president as you could get.",
+   "lines": [
+    "The brother-",
+    "*in-law*"
+   ],
+   "source": "PBS American Experience, Grant and Black Friday"
+  },
+  {
+   "type": "photo",
+   "say": "Corbin convinced Grant to name General Daniel Butterfield as assistant treasurer of the United States. It was a key job for anyone watching gold.",
+   "item": "https://www.loc.gov/item/2018666401/",
+   "caption": "General Daniel Butterfield"
+  },
+  {
+   "type": "card",
+   "say": "And Butterfield reportedly offered inside knowledge, |about when the government would sell its *gold*. That's a huge advantage.",
+   "lines": [
+    "Inside",
+    "*knowledge*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "card",
+   "say": "That summer, the market dipped. |Gould and Fisk bought heavily, and other investors followed them in, pushing prices *up*. The price kept climbing.",
+   "lines": [
+    "Buying",
+    "*heavily*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "stat",
+   "say": "By September, gold had risen |thirty *percent*, partly because Gould and Fisk refused to sell what they had. Not bad for a few weeks of buying.",
+   "kicker": "Rise in gold price",
+   "value": 30,
+   "suffix": "%",
+   "label": "by September 1869",
+   "tone": "gold",
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "photo",
+   "say": "But Grant was growing uneasy. He'd grown suspicious of the rising price. Something didn't feel right.",
+   "item": "https://www.loc.gov/item/96522531/",
+   "caption": "President Ulysses S. Grant"
+  },
+  {
+   "type": "card",
+   "say": "He wrote to his Treasury secretary, George Boutwell, |and for a while, the gold sales were put on *hold*. That's exactly what Gould wanted. But it wouldn't last.",
+   "lines": [
+    "Sales",
+    "*paused*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "card",
+   "say": "Then Grant learned what his brother-in-law was up to, |through a letter in his own *family*. The message to the Corbins was clear. Get out. Corbin didn't get out in time.",
+   "lines": [
+    "A family",
+    "*letter*"
+   ],
+   "source": "PBS American Experience, Grant and Black Friday"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the day nobody on Wall Street would forget. |The |*panic*.",
+   "number": 3,
+   "title": "The panic",
+   "line": "September *1869*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On the evening of Thursday, September twenty-third, |Grant met with Boutwell and authorized the sale of four million dollars in *gold*. Gould and Fisk didn't know yet.",
+   "lines": [
+    "Thursday",
+    "*night*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "stat",
+   "say": "That was |four million dollars, against a market of about fifteen *million*. That's more than a quarter of the whole market.",
+   "kicker": "Treasury gold sold",
+   "value": 4,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "dumped on the market",
+   "tone": "red",
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "card",
+   "say": "The next morning, traders packed the floor |an hour before the *opening*. Everyone could feel something big was coming. Nobody wanted to miss it.",
+   "lines": [
+    "An hour",
+    "*early*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "bars",
+   "say": "Gold opened at |a hundred forty-five dollars, and spiked to |a hundred *sixty*. Fortunes were being made by the minute.",
+   "title": "Gold price, September 24",
+   "items": [
+    {
+     "label": "At the opening",
+     "value": 145,
+     "tone": "gold"
+    },
+    {
+     "label": "At the peak",
+     "value": 160,
+     "tone": "red"
+    }
+   ],
+   "prefix": "$",
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "photo",
+   "say": "The board in the Gold Room kept track of every move. This one was marked Black Friday. Look at those numbers.",
+   "item": "https://www.loc.gov/item/2006685436/",
+   "caption": "The Gold Room board on Black Friday, 1869"
+  },
+  {
+   "type": "card",
+   "say": "At its peak, an ounce of gold cost more than thirty dollars above where it had been when Grant took *office*. That's a huge jump.",
+   "lines": [
+    "The",
+    "*peak*"
+   ],
+   "source": "PBS American Experience, Grant and Black Friday"
+  },
+  {
+   "type": "card",
+   "say": "Then word of the Treasury's sale reached the floor. |And when the government gold hit the market, so did *panic*. It was over.",
+   "lines": [
+    "Panic",
+    "*hits*"
+   ],
+   "source": "PBS American Experience, Grant and Black Friday"
+  },
+  {
+   "type": "stat",
+   "say": "Within minutes, the price collapsed. By one account, it fell from a hundred sixty to |a hundred thirty-three *dollars*. People who'd bought near the top were wiped out in a single morning. It happened that fast.",
+   "kicker": "Gold after the sale",
+   "value": 133,
+   "prefix": "$",
+   "label": "down from $160",
+   "tone": "red",
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "card",
+   "say": "And Gould? |He escaped disaster by selling his gold *before* the market began to fall. Not everyone was so quick.",
+   "lines": [
+    "Gould",
+    "*sells first*"
+   ],
+   "source": "PBS American Experience, Grant and Black Friday"
+  },
+  {
+   "type": "share",
+   "say": "The stock market fell |twenty *percent*, as people who'd bet against gold were forced to sell other stocks to cover their losses. The panic spread fast.",
+   "title": "Drop in stock prices",
+   "value": 20,
+   "label": "after Black Friday",
+   "tone": "red",
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "photo",
+   "say": "It was chaos. This cartoon from that year, called The Boy of the period stirring up the animals, shows the kind of trouble one man could stir up. Wall Street hadn't seen a day like it.",
+   "item": "https://www.loc.gov/item/90712364/",
+   "caption": "The Boy of the period stirring up the animals"
+  },
+  {
+   "type": "card",
+   "say": "Several old and respected brokerage houses went *bankrupt*. And the Gold Room shut down for several days, while clerks sorted out the week's trades. It took a while to figure out who owed what.",
+   "lines": [
+    "Brokers",
+    "*broke*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "share",
+   "say": "It hit far beyond Wall Street. Grain prices fell |fifty *percent*, and foreign trade came to a halt. Farmers felt it too, the same farmers whose wheat was supposed to fill Gould's trains.",
+   "title": "Drop in grain prices",
+   "value": 50,
+   "label": "after the crash",
+   "tone": "red",
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "photo",
+   "say": "A few weeks later, the cartoonist Thomas Nast drew Wall Street in ruins, with dead animals in the street and a sign hanging over it. Here's what it said.",
+   "item": "https://www.loc.gov/item/97519098/",
+   "caption": "What a fall was there, Thomas Nast, 1869"
+  },
+  {
+   "type": "quote",
+   "say": "This street is closed for repairs.",
+   "text": "This street is closed for repairs.",
+   "by": "Sign in Thomas Nast's cartoon",
+   "reader": "man",
+   "source": "Library of Congress, catalog record for the cartoon"
+  },
+  {
+   "type": "chapter",
+   "say": "So who paid for all of this? |The |*fallout*.",
+   "number": 4,
+   "title": "The fallout",
+   "line": "1869 to *1892*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Gould paid off Boss Tweed and some New York judges, |to delay settling the trades that went against *him*. He kept his fortune. Money talked. Loudly.",
+   "lines": [
+    "Paying",
+    "*judges*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "card",
+   "say": "Fisk simply backed out of what he owed. |Neither man spent a single day in *jail*. It's hard to believe, but it's true.",
+   "lines": [
+    "No",
+    "*jail*"
+   ],
+   "source": "Federal Reserve Bank of New York, Liberty Street Economics"
+  },
+  {
+   "type": "photo",
+   "say": "Gould's name never really recovered. Years later, the humor magazine Puck was still making fun of him, in cartoons like this one, Jay Gould's private bowling alley. The cartoonists never let up.",
+   "item": "https://www.loc.gov/item/2012645634/",
+   "caption": "Jay Gould's private bowling alley, 1882"
+  },
+  {
+   "type": "card",
+   "say": "Abel Corbin, the president's brother-in-law, was one of the people who lost big on Black *Friday*. He'd bet on the scheme, and he lost.",
+   "lines": [
+    "Corbin",
+    "*loses*"
+   ],
+   "source": "PBS American Experience, Grant and Black Friday"
+  },
+  {
+   "type": "photo",
+   "say": "Congress investigated. General Butterfield lost his post. And loyal Republicans blocked testimony from Virginia Corbin and from the first lady, Julia Grant. The full story never really came out.",
+   "item": "https://www.loc.gov/item/2017893311/",
+   "caption": "Treasury Secretary George S. Boutwell, 1870"
+  },
+  {
+   "type": "card",
+   "say": "Grant was harshly criticized, |for seeming to tolerate the scheme in its early *days*. Scandals would keep hurting his presidency. It was a rough start to his time in office.",
+   "lines": [
+    "Grant",
+    "*blamed*"
+   ],
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "stat",
+   "say": "And the damage dragged on. The gold market slid for about |two *weeks*, and the downturn lasted into the next year. Lots of ordinary people paid for it.",
+   "kicker": "Gold market slide",
+   "value": 2,
+   "label": "weeks",
+   "tone": "red",
+   "source": "EBSCO Research Starters, Black Friday 1869"
+  },
+  {
+   "type": "card",
+   "say": "Gould and Fisk had other fights going, too. |They went after another railroad, the Albany and Susquehanna, and the battle went all the way to New York's Supreme *Court*. They didn't win them all.",
+   "lines": [
+    "Another",
+    "*railroad*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "card",
+   "say": "The court sided with a young banker named J. P. Morgan. |By eighteen seventy, Morgan controlled that *railroad*. It wouldn't be the last time people heard that name.",
+   "lines": [
+    "Morgan",
+    "*wins*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "Fisk lived large. In eighteen seventy-one, architects drew up plans for a grand house for him and his wife, Lucy, on Fifth Avenue at Seventieth Street. He liked fancy things.",
+   "item": "https://www.loc.gov/item/2024636151/",
+   "caption": "Plans for the Fisk house, Fifth Avenue, 1871"
+  },
+  {
+   "type": "card",
+   "say": "Jim Fisk didn't have long to enjoy his escape. |In January eighteen seventy-two, a man named Edward Stokes shot and killed *him*. Stokes and Fisk's mistress had tried to blackmail him. He was just thirty-six.",
+   "lines": [
+    "Fisk",
+    "*shot*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "This monument to Colonel James Fisk Junior was photographed around nineteen hundred.",
+   "item": "https://www.loc.gov/item/2016817990/",
+   "caption": "Monument to James Fisk Jr."
+  },
+  {
+   "type": "stat",
+   "say": "Gould kept going. But even he got fooled. A man calling himself Lord Gordon-Gordon swindled him out of |a million dollars in *stock*. He'd fooled plenty of people himself.",
+   "kicker": "Lost to a swindler",
+   "value": 1,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "in stock",
+   "tone": "red",
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "card",
+   "say": "Gordon-Gordon fled to Canada. |A failed attempt to kidnap him back to the United States caused a small international *incident*. You can't make this stuff up.",
+   "lines": [
+    "Trouble with",
+    "*Canada*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen seventy-nine, Gould was forced out of the Erie |*altogether*. But he wasn't done.",
+   "lines": [
+    "Out of",
+    "*the Erie*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "So he went west, and took control of several railroads, including the Union Pacific. He'd become one of the most powerful railroad men in America.",
+   "item": "https://www.loc.gov/item/2015649859/",
+   "caption": "Union Pacific, Dale Creek viaduct, 1876"
+  },
+  {
+   "type": "photo",
+   "say": "Cartoonists kept drawing the railroad barons. This one, from eighteen seventy-nine, is called The modern colossus of rail roads. They weren't flattering.",
+   "item": "https://www.loc.gov/item/2014645351/",
+   "caption": "The modern colossus of (rail) roads, 1879"
+  },
+  {
+   "type": "card",
+   "say": "Not bad for a man who'd started out in his father's hardware business, |back in Roxbury, New *York*. He'd climbed a long way.",
+   "lines": [
+    "From",
+    "*hardware*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "photo",
+   "say": "And by eighteen eighty-two, prints like this one, Kings of Wall Street, showed the biggest money men of the age. Wall Street had a new kind of royalty.",
+   "item": "https://www.loc.gov/item/2003680814/",
+   "caption": "Kings of Wall Street, 1882"
+  },
+  {
+   "type": "photo",
+   "say": "Gould's country home was Lyndhurst, in Tarrytown, New York. Today it's also known as the Jay Gould Estate. It's a castle on the Hudson River.",
+   "item": "https://www.loc.gov/item/2010630683/",
+   "caption": "Lyndhurst, the Jay Gould Estate"
+  },
+  {
+   "type": "card",
+   "say": "Jay Gould died in December, eighteen ninety-two, |twenty years after *Fisk*. He'd never paid for Black Friday.",
+   "lines": [
+    "Gould",
+    "*dies*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "card",
+   "say": "Even then, the drama didn't stop. |A fight over his estate, with talk of a secret marriage and a hidden heir, stayed in the news until at least eighteen ninety-*seven*. It was a messy end to a messy life.",
+   "lines": [
+    "The estate",
+    "*fight*"
+   ],
+   "source": "Library of Congress, Inside Adams blog"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen thirty-six, Gould is born. |Eighteen sixty-nine, Black Friday. |Eighteen seventy-two, Fisk is killed. And |eighteen ninety-two, Gould *dies*.",
+   "title": "Black Friday, start to finish",
+   "events": [
+    {
+     "year": "1836",
+     "text": "Gould is born"
+    },
+    {
+     "year": "1869",
+     "text": "Black Friday"
+    },
+    {
+     "year": "1872",
+     "text": "Fisk killed"
+    },
+    {
+     "year": "1892",
+     "text": "Gould dies"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |A small market is easy to push around. |Insiders can make a bad bet look safe. And |when the government moves, it can move *fast*. Gould and Fisk learned the last one the hard way.",
+   "title": "Three lessons from Black Friday",
+   "points": [
+    "Small markets *break*",
+    "Beware *insiders*",
+    "Washington can *move*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "On Black Friday, a few men tried to make all of America's gold theirs. It took one government order, and a few minutes, to bring it all down.",
+   "item": "https://www.loc.gov/item/2010630866/",
+   "caption": "Inside Lyndhurst, Tarrytown, New York"
+  }
+ ]
+}
