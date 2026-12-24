@@ -112,3 +112,8 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 - Stop after the next video, restart at 8 PM HKT Dec 25. Quality over quantity.
 - Wanted: addictive, doomscroll-style retention. Strong hook, constant open loops and curiosity gaps, a reveal or turn every 60 to 90 seconds, a cliffhanger line before each chapter, no slow stretches, tight pacing. Self-review every script for retention before rendering and cut what drags.
 - Waiting for that pass: Flight 1549 (2026-12-24-67) and eclipses (2026-12-24-68), both already fact-checked.
+
+## Cleanup (Dec 25, 2:20 AM HKT, on Ryan's word after he downloaded bundles 1-4)
+- Deleted artifacts: bundle-1 to bundle-4 (run 51565590332) and the 58 episodes-* artifacts that held only those 54 episodes, older re-renders included (Wrigley, Brooklyn Bridge and two others).
+- Removed the 54 scripts from episodes/; their records (title, topic, key points, opening, sources, length, render run) are in archive/episodes-1-54.md. Git history still has the full scripts.
+- Kept: Wall St bomb, WWII rationing, Freedman's Bank, Liberty ships, and every clean-style episode from the Smoot-Hawley tariff on.
