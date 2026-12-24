@@ -1,0 +1,748 @@
+{
+ "title": "A Cabinet Secretary Took $100,000 in a Satchel. It Became the Teapot Dome Scandal.",
+ "description": "In 1921, Interior Secretary Albert Fall got control of the Navy's oil reserves. Within months he'd received $100,000 in cash from oilman Edward Doheny and, after a no-bid Teapot Dome lease, $269,000 in bonds and cash from Harry Sinclair. Senator Thomas Walsh's hearings exposed it in 1924, the Supreme Court cancelled the leases in 1927, Sinclair went to jail for contempt after detectives shadowed his jury, and in 1929 Fall became the first former cabinet officer convicted of a felony.\n\nSources: Federal Judicial Center, The Teapot Dome Trials; U.S. Senate Historical Office, One Hundred Years Since Teapot Dome.\nPhotos and cartoons: Library of Congress, no known restrictions.",
+ "tags": [
+  "Teapot Dome",
+  "Albert Fall",
+  "Harry Sinclair",
+  "Edward Doheny",
+  "Harding administration",
+  "1920s scandal",
+  "oil history",
+  "American history"
+ ],
+ "thumb": [
+  "$100,000",
+  "in a satchel"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2016830028/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In January nineteen twenty-four, an oil millionaire sat down in front of a Senate committee and admitted something remarkable.",
+   "item": "https://www.loc.gov/item/2002695650/",
+   "caption": "Edward Doheny testifies, 1924",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "He'd sent a member of the president's cabinet |one hundred thousand dollars in cash. In a little brown *satchel*. It became one of the biggest scandals in American history.",
+   "lines": [
+    "$100,000",
+    "*in a satchel*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "photo",
+   "say": "The man who got the money was Albert Fall, the secretary of the interior. He'd been a senator. Now he ran America's public lands.",
+   "item": "https://www.loc.gov/item/2016830028/",
+   "caption": "Albert B. Fall, 1921"
+  },
+  {
+   "type": "card",
+   "say": "And the scandal it set off was named after a rock in Wyoming that looks like a *teapot*. It's a strange name for a scandal.",
+   "lines": [
+    "Teapot",
+    "*Dome*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The oil. |The deal. |The hearings. And |the *verdicts*.",
+   "title": "The Teapot Dome scandal",
+   "points": [
+    "The *oil*",
+    "The *deal*",
+    "The *hearings*",
+    "The *verdicts*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with oil that the government decided to keep in the ground. |The |*oil*.",
+   "number": 1,
+   "title": "The oil",
+   "line": "1909 to *1920*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen oh nine, President William Howard Taft pulled more than |three million acres of oil land in California and Wyoming off the *market*. He wanted to keep it out of private hands.",
+   "kicker": "Acres withdrawn, 1909",
+   "value": 3,
+   "suffix": " million",
+   "label": "more than",
+   "tone": "gold",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twelve, Taft turned two California oil fields, Elk Hills and Buena Vista, |into naval oil *reserves*. The idea was to keep oil in the ground for the Navy's future.",
+   "lines": [
+    "Oil for",
+    "*the Navy*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fifteen, President Woodrow Wilson added a third, in Wyoming. |It was called Teapot *Dome*. It was the only one the government owned outright.",
+   "lines": [
+    "Reserve",
+    "*number three*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "It took its name from this rock formation, which really does look like a teapot. This picture was taken almost a century later.",
+   "item": "https://www.loc.gov/item/2017688060/",
+   "caption": "Teapot Rock, Natrona County, Wyoming"
+  },
+  {
+   "type": "photo",
+   "say": "Elsewhere in Wyoming, the oil business was already booming. This field at Grass Creek was pumping by nineteen sixteen. There was money to be made in the ground.",
+   "item": "https://www.loc.gov/item/2007663083/",
+   "caption": "Oil field, Grass Creek, Wyoming, 1916"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty, Congress put the Secretary of the Navy in charge of all three *reserves*. That should have settled it.",
+   "lines": [
+    "Navy in",
+    "*charge*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "stat",
+   "say": "Surveys estimated the three reserves held about |four hundred thirty-five million barrels of *oil*. That's a lot of oil, and a lot of money.",
+   "kicker": "Oil in the reserves",
+   "value": 435,
+   "suffix": " million",
+   "label": "barrels, estimated",
+   "tone": "gold",
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "photo",
+   "say": "The man running the Navy when it all went wrong was Edwin Denby. He'd sign off on what came next.",
+   "item": "https://www.loc.gov/item/2016829838/",
+   "caption": "Navy Secretary Edwin Denby, 1921"
+  },
+  {
+   "type": "chapter",
+   "say": "Then a new administration came to town. |The |*deal*.",
+   "number": 2,
+   "title": "The deal",
+   "line": "1921 to *1922*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "Warren Harding became president in nineteen twenty-one. He brought a lot of old friends to Washington.",
+   "item": "https://www.loc.gov/item/2016828252/",
+   "caption": "Warren G. Harding, 1920"
+  },
+  {
+   "type": "photo",
+   "say": "He picked Albert Fall, a senator from New Mexico, to run the Interior Department. Here's Fall being sworn in. It put him in charge of the nation's public lands.",
+   "item": "https://www.loc.gov/item/2016829860/",
+   "caption": "Albert Fall sworn in, 1921"
+  },
+  {
+   "type": "card",
+   "say": "On May thirty-first, nineteen twenty-one, |at Fall's urging, Harding signed an order moving the naval reserves from the Navy over to *Interior*. It was a quiet move.",
+   "lines": [
+    "Moved to",
+    "*Interior*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "Now Albert Fall controlled the *oil*. And he'd soon decide who got to pump it.",
+   "lines": [
+    "Fall",
+    "*in control*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "Doheny was one of the richest oilmen in the country, with his company, Pan American. He'd be back in this story soon.",
+   "item": "https://www.loc.gov/item/2002695652/",
+   "caption": "Edward Doheny and his lawyer, 1924"
+  },
+  {
+   "type": "card",
+   "say": "In July nineteen twenty-one, |Fall gave Edward Doheny a lease to drill twenty-two wells at Elk *Hills*. It was just the start.",
+   "lines": [
+    "22",
+    "*wells*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "That November, Fall made Doheny a bigger promise. |Build oil storage tanks for the Navy at Pearl Harbor, |and you'll get a lease at Elk *Hills*. It sounded patriotic. It was also very good business for Doheny.",
+   "lines": [
+    "A Pearl Harbor",
+    "*deal*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "stat",
+   "say": "Then, in late November, Doheny's son Ned delivered |one hundred thousand dollars in cash to *Fall*. Cash. Not a check.",
+   "kicker": "Cash to Fall, 1921",
+   "value": 100000,
+   "prefix": "$",
+   "label": "from Doheny",
+   "tone": "red",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "Fall used the money to buy a neighboring ranch in New *Mexico*. His ranch got a lot bigger.",
+   "lines": [
+    "A new",
+    "*ranch*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, another oil man was circling. Harry Sinclair. He wanted Teapot Dome.",
+   "item": "https://www.loc.gov/item/2016847149/",
+   "caption": "Harry F. Sinclair, 1923"
+  },
+  {
+   "type": "card",
+   "say": "On December thirtieth, nineteen twenty-one, |Sinclair paid Fall a visit at his ranch in New *Mexico*. It was a friendly visit. Or that's how it looked.",
+   "lines": [
+    "A ranch",
+    "*visit*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "In February nineteen twenty-two, Sinclair set up a new company. |He called it Mammoth *Oil*. It was built for one job.",
+   "lines": [
+    "Mammoth",
+    "*Oil*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "And the prize was Teapot Dome, the oil field named for this rock. It was a small field, but it was all government land.",
+   "item": "https://www.loc.gov/item/2017688061/",
+   "caption": "Teapot Rock, Wyoming"
+  },
+  {
+   "type": "card",
+   "say": "And in April, Mammoth Oil got the lease to Teapot Dome. |There was no competitive bidding at *all*. Nobody else got a chance to bid, and nobody outside a small circle even knew it was happening.",
+   "lines": [
+    "No",
+    "*bidding*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "bars",
+   "say": "Sinclair had other deals going too. Through a company called Continental Trading, oil was bought for |a dollar fifty a barrel, and sold for |a dollar seventy-*five*. It sounds small, a quarter on each barrel.",
+   "title": "Continental Trading, per barrel",
+   "items": [
+    {
+     "label": "Bought at",
+     "value": 1.5,
+     "tone": "teal"
+    },
+    {
+     "label": "Sold at",
+     "value": 1.75,
+     "tone": "gold"
+    }
+   ],
+   "prefix": "$",
+   "decimals": 2,
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "stat",
+   "say": "Across more than thirty-three million barrels, that deal made about |eight million dollars for four oil *executives*. That's real money for doing very little.",
+   "kicker": "Profit, Continental",
+   "value": 8,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "for four oilmen",
+   "tone": "red",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "bars",
+   "say": "About a month after the lease, Sinclair handed Fall's son-in-law |one hundred ninety-eight thousand dollars in Liberty Bonds. In all, the bonds and cash came to |two hundred sixty-nine *thousand*.",
+   "title": "Sinclair's money for Fall, thousands",
+   "items": [
+    {
+     "label": "Bonds, May 8, 1922",
+     "value": 198,
+     "tone": "gold"
+    },
+    {
+     "label": "All bonds and cash",
+     "value": 269,
+     "tone": "red"
+    }
+   ],
+   "prefix": "$",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "Then, in December nineteen twenty-two, Doheny got his prize. |A lease on the entire eastern half of Elk *Hills*. Both men had what they wanted, and Fall had a much bigger ranch.",
+   "lines": [
+    "Half of",
+    "*Elk Hills*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "chapter",
+   "say": "But word was already getting out. |The |*hearings*.",
+   "number": 3,
+   "title": "The hearings",
+   "line": "1922 to *1924*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In mid-April nineteen twenty-two, the Wall Street Journal put the Teapot Dome lease on its front *page*. The secret didn't last a week.",
+   "lines": [
+    "Front",
+    "*page*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "quote",
+   "say": "One of the baldest public land-grabs in history.",
+   "text": "One of the baldest public land-grabs in history.",
+   "reader": "man",
+   "by": "The Denver Post",
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "card",
+   "say": "The day after the story broke, |Wyoming senator John Kendrick asked the Senate for the details of the lease *talks*. The Senate wanted answers, and it wanted them quickly.",
+   "lines": [
+    "Kendrick",
+    "*asks*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "photo",
+   "say": "Senator Robert La Follette of Wisconsin demanded the Interior Department's papers on the leases. He didn't trust the deal at all.",
+   "item": "https://www.loc.gov/item/2002695727/",
+   "caption": "Senator Robert La Follette"
+  },
+  {
+   "type": "stat",
+   "say": "His resolution passed the Senate |fifty-eight to *nothing*. Nobody voted against it.",
+   "kicker": "La Follette's resolution",
+   "value": 58,
+   "label": "votes to zero",
+   "tone": "teal",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "The investigation went to a quiet Democrat from Montana, Senator Thomas Walsh. He was patient, and he was thorough, and he didn't give up when the trail went cold.",
+   "item": "https://www.loc.gov/item/2016887126/",
+   "caption": "Senator Thomas J. Walsh of Montana"
+  },
+  {
+   "type": "card",
+   "say": "He spent more than a year digging through the records. |The hearings finally opened on October twenty-third, nineteen twenty-*three*. At first, nobody paid much attention.",
+   "lines": [
+    "The hearings",
+    "*open*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "A newspaper editor named Carl Magee testified that Fall had suddenly paid his back taxes, |bought neighboring land, and fixed up his *ranch*. Where was all that money coming from?",
+   "lines": [
+    "Where did",
+    "*it come from*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "photo",
+   "say": "Then Doheny took the stand. Everyone in Washington wanted to hear what he'd say.",
+   "item": "https://www.loc.gov/item/2005680254/",
+   "caption": "Before the oil lease committee, 1924"
+  },
+  {
+   "type": "card",
+   "say": "On January twenty-fourth, nineteen twenty-four, |Doheny admitted he'd sent Fall a hundred thousand dollars in *cash*. It was the moment everything changed.",
+   "lines": [
+    "The",
+    "*confession*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "card",
+   "say": "Fall had called it a loan. |And he'd tried to hide *it*. That didn't look good.",
+   "lines": [
+    "Just a",
+    "*loan*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "stat",
+   "say": "A week later, the Senate voted |eighty-nine to nothing to bring in special lawyers and take the oilmen to *court*. Now it was serious.",
+   "kicker": "Senate vote, Jan. 1924",
+   "value": 89,
+   "label": "to zero",
+   "tone": "teal",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "The two special lawyers were Owen Roberts and former senator Atlee Pomerene. They'd spend about six years on the cases. Roberts would later sit on the Supreme Court.",
+   "item": "https://www.loc.gov/item/2016893616/",
+   "caption": "Owen Roberts and Atlee Pomerene, 1924"
+  },
+  {
+   "type": "photo",
+   "say": "In early February, Fall came before the committee, and refused to answer any more questions. He wouldn't say another word.",
+   "item": "https://www.loc.gov/item/2016848662/",
+   "caption": "Albert B. Fall at the Senate, 1924"
+  },
+  {
+   "type": "card",
+   "say": "He cited the Fifth Amendment, |his right not to say anything that could incriminate *him*. It's a right every American has, but it didn't look good for a former cabinet secretary.",
+   "lines": [
+    "The Fifth",
+    "*Amendment*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "photo",
+   "say": "In March, Sinclair came too, with his lawyers. And he refused to answer as well. He was defiant.",
+   "item": "https://www.loc.gov/item/2016893278/",
+   "caption": "Sinclair and his counsel, March 1924"
+  },
+  {
+   "type": "quote",
+   "say": "There is nothing in any of the facts or circumstances of the lease of Teapot Dome which does or can incriminate me.",
+   "text": "There is nothing in any of the facts or circumstances of the lease of Teapot Dome which does or can incriminate me.",
+   "reader": "man",
+   "by": "Harry Sinclair, March 1924",
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "photo",
+   "say": "The cartoonists had a field day. In this one, the Capitol itself is a teapot, boiling over. Teapots were everywhere that year.",
+   "item": "https://www.loc.gov/item/2003654798/",
+   "caption": "Who says a watched pot never boils?"
+  },
+  {
+   "type": "photo",
+   "say": "In another, a giant teapot rolls right over everyone in its path. It's called Juggernaut.",
+   "item": "https://www.loc.gov/item/2016678796/",
+   "caption": "Juggernaut, 1924"
+  },
+  {
+   "type": "stat",
+   "say": "The committee's report later said Sinclair paid about |one million dollars to newspaper publishers to keep *quiet*. That's a claim from the committee, and it shows how far the cover-up went.",
+   "kicker": "Paid for silence",
+   "value": 1,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "the committee said",
+   "tone": "red",
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "bars",
+   "say": "And how much oil was even down there? The Bureau of Mines guessed |a hundred thirty-five million barrels at Teapot Dome. The committee's geologists said |twenty-six million at *most*. That's a big gap.",
+   "title": "Teapot Dome oil, million barrels",
+   "items": [
+    {
+     "label": "Bureau of Mines",
+     "value": 135,
+     "tone": "gold"
+    },
+    {
+     "label": "Committee, high end",
+     "value": 26,
+     "tone": "teal"
+    }
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone agreed with the committee. |In January nineteen twenty-five, a group of Republican senators put out their own report, |defending the Harding *administration*. Even in a scandal this big, politics still split along party lines.",
+   "lines": [
+    "The other",
+    "*side*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "chapter",
+   "say": "Then it was up to the courts. |The |*verdicts*.",
+   "number": 4,
+   "title": "The verdicts",
+   "line": "1924 to *1932*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In June nineteen twenty-four, |a grand jury handed down four *indictments*. Fall, Doheny and Sinclair were all in serious legal trouble.",
+   "lines": [
+    "Four",
+    "*indictments*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "The Senate kept arguing about the scandal for months. This drawing shows senators Walsh and Lenroot right in the middle of it.",
+   "item": "https://www.loc.gov/item/90713816/",
+   "caption": "The Senate discusses the oil scandal, 1924"
+  },
+  {
+   "type": "card",
+   "say": "First, the leases. |In nineteen twenty-seven, the Supreme Court unanimously threw out both the Teapot Dome lease and the Elk Hills *contracts*. It was a total win for the government, and the end of the oil deals.",
+   "lines": [
+    "Leases",
+    "*cancelled*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "The Navy got its oil *back*. The deals were dead.",
+   "lines": [
+    "Back to",
+    "*the Navy*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "quote",
+   "say": "An essential and appropriate auxiliary of the legislative function.",
+   "text": "An essential and appropriate auxiliary of the legislative function.",
+   "reader": "man",
+   "by": "Supreme Court, McGrain v. Daugherty, 1927",
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "card",
+   "say": "That same year, the court also said Congress had the power to investigate, |and to force people to *testify*. That ruling still matters today.",
+   "lines": [
+    "The power",
+    "*to ask*"
+   ],
+   "source": "U.S. Senate Historical Office, One Hundred Years Since Teapot Dome"
+  },
+  {
+   "type": "card",
+   "say": "The criminal cases were messier. |In December nineteen twenty-six, a jury acquitted Fall and Doheny of *conspiracy*. It was a shock, and a lot of people were furious.",
+   "lines": [
+    "Not",
+    "*guilty*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "stat",
+   "say": "In November nineteen twenty-seven, Sinclair's trial blew up. It came out that |sixteen private detectives had been following nearly every *juror*. They'd been hired from a famous detective agency.",
+   "kicker": "Detectives on jurors",
+   "value": 16,
+   "label": "shadowing the jury",
+   "tone": "red",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "The detectives reported to a Sinclair employee. |The judge declared a *mistrial*. Sinclair was in even more trouble now.",
+   "lines": [
+    "Mistrial",
+    "*declared*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "A newspaper photo from nineteen twenty-seven called this jail Sinclair's possible future home. It turned out to be right.",
+   "item": "https://www.loc.gov/item/2016888338/",
+   "caption": "Sinclair's possible future home, 1927"
+  },
+  {
+   "type": "bars",
+   "say": "Sinclair was sentenced to |three months for contempt of Congress, and |six months for contempt of court, for the jury *spying*. He'd end up serving both, which is more than most people expected.",
+   "title": "Sinclair's sentences, months",
+   "items": [
+    {
+     "label": "Contempt of Congress",
+     "value": 3,
+     "tone": "gold"
+    },
+    {
+     "label": "Contempt of court",
+     "value": 6,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "But in April nineteen twenty-eight, |a new jury acquitted him of conspiracy, after deliberating for less than two *hours*. He was free on the main charge.",
+   "lines": [
+    "Under two",
+    "*hours*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "His appeal on the contempt of Congress charge went all the way up. |In April nineteen twenty-nine, the Supreme Court said the sentence would *stand*. That decision also made it clear that you can't just ignore Congress.",
+   "lines": [
+    "Upheld",
+    "*1929*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "Sinclair served nearly seven months behind bars, and walked out in November nineteen twenty-nine. This photo is dated that same month. He'd been out of reach for years. Now he'd done real time.",
+   "item": "https://www.loc.gov/item/2016843934/",
+   "caption": "Harry F. Sinclair, November 1929"
+  },
+  {
+   "type": "card",
+   "say": "And Fall? |On October twenty-fifth, nineteen twenty-nine, a jury found him guilty of accepting a *bribe*. After all those years, a jury finally reached a verdict against him.",
+   "lines": [
+    "Guilty",
+    "*of bribery*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "stat",
+   "say": "He got one year in prison, and a fine of |one hundred thousand *dollars*. The maximum would have been three years and three hundred thousand dollars.",
+   "kicker": "Fall's fine",
+   "value": 100000,
+   "prefix": "$",
+   "label": "plus a year in prison",
+   "tone": "red",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "He was the first former cabinet officer ever convicted of a felony in the United *States*. He'd made history, the wrong way.",
+   "lines": [
+    "A",
+    "*first*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "He appealed. |In April nineteen thirty-one, the court of appeals upheld the *conviction*. There was nowhere left to go.",
+   "lines": [
+    "Appeal",
+    "*denied*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "photo",
+   "say": "The cartoonists never let Fall forget it. His name became a punchline.",
+   "item": "https://www.loc.gov/item/2016682733/",
+   "caption": "His little tea party"
+  },
+  {
+   "type": "card",
+   "say": "Then, in March nineteen thirty, Doheny went on trial for paying that bribe. |And he was *acquitted*. So one man was guilty of taking a bribe that the other wasn't guilty of paying.",
+   "lines": [
+    "Doheny",
+    "*walks*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "card",
+   "say": "In July nineteen thirty-one, Fall walked into the New Mexico State Penitentiary as convict number six nine nine *one*. He was the first cabinet officer ever to go to prison.",
+   "lines": [
+    "Convict",
+    "*No. 6991*"
+   ],
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "stat",
+   "say": "He was paroled in May nineteen thirty-two, after less than |ten months *inside*. It was a quiet end to a very loud story.",
+   "kicker": "Time Fall served",
+   "value": 10,
+   "label": "months, less than",
+   "tone": "teal",
+   "source": "Federal Judicial Center, The Teapot Dome Trials"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen fifteen, Teapot Dome becomes a reserve. |Nineteen twenty-two, the leases. |Nineteen twenty-four, the hearings. And |nineteen twenty-nine, Fall is *convicted*.",
+   "title": "The Teapot Dome scandal",
+   "events": [
+    {
+     "year": "1915",
+     "text": "Reserve created"
+    },
+    {
+     "year": "1922",
+     "text": "Secret leases"
+    },
+    {
+     "year": "1924",
+     "text": "Hearings"
+    },
+    {
+     "year": "1929",
+     "text": "Fall convicted"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |No-bid deals invite trouble. |Money always leaves a trail. And |Congress can make people *talk*. Teapot Dome taught all three.",
+   "title": "Three lessons from Teapot Dome",
+   "points": [
+    "No-bid deals *invite trouble*",
+    "Follow *the money*",
+    "Congress *can ask*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Teapot Rock is still standing in Wyoming. And for a hundred years, its name has meant one thing. Corruption.",
+   "item": "https://www.loc.gov/item/2017688156/",
+   "caption": "Teapot Ranch and Teapot Rock, Wyoming"
+  }
+ ]
+}
