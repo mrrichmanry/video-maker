@@ -102,3 +102,4 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-24-61.json | Tipping Was Once Illegal in America. Here's How It Took Over. | clean v1, hook: myth | 51597961982 done, 10.3 min video (35 min build) | 37 | artifact, 2 days |
 | episodes/2026-12-24-62.json | A 74-Year-Old General Drew the Plan That Won the Civil War | clean v1 + atlas maps (first, 16 map scenes), hook: flashforward | 51603270134 done, 10.7 min video (28 min build) | 29 | artifact, 2 days |
 | episodes/2026-12-24-63.json | In 1946, America Secretly Offered $100 Million in Gold for Greenland | clean v1 + atlas maps (12 map scenes), hook: number | 51608195570 done, 10.7 min video (44 min build) | 45 | artifact, 2 days |
+| episodes/2026-12-24-64.json | He Faked $64.8 Billion for Years. Here's How Bernie Madoff Got Away With It. | clean v1 + atlas maps (4), person-centred, first with Commons photos, hook: scene | rendering | | artifact, 2 days |

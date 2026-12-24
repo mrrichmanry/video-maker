@@ -51,7 +51,7 @@ def commons_info(titles):
 # ---------- scene rules: read by the writer (python episode.py rules) and enforced here ----------
 # s40 = text up to 40 chars, n = number, i = integer, "?" = optional, [spec, min, max] = list
 SPEC = {
-    "photo": {"item": "s80", "look": "look?", "caption": "s46?", "note": "s26?", "mark": ["n", 4, 4]},
+    "photo": {"item": "s250", "look": "look?", "caption": "s46?", "note": "s26?", "mark": ["n", 4, 4]},
     "card": {"lines": ["s26", 1, 2], "over": "b?"},
     "title": {"text": "s90", "line": "s30?"},
     "chapter": {"number": "i?", "title": "s18", "line": "s26"},
