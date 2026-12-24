@@ -104,5 +104,11 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-24-63.json | In 1946, America Secretly Offered $100 Million in Gold for Greenland | clean v1 + atlas maps (12 map scenes), hook: number | 51608195570 done, 10.7 min video (44 min build) | 45 | artifact, 2 days |
 | episodes/2026-12-24-64.json | He Faked $64.8 Billion for Years. Here's How Bernie Madoff Got Away With It. | clean v1 + atlas maps (4), person-centred, first with Commons photos, hook: scene | 51626426216 done, 10.5 min video (40 min build) | 41 | artifact, 2 days |
 | episodes/2026-12-24-65.json | How a Few Trees in Ohio Blacked Out 50 Million People | clean v1 + atlas maps (6), event + science (grid, line sag), 2000s, hook: question | 51631848934 done, 10.5 min video (27 min build) | 27 | artifact, 2 days |
-| episodes/2026-12-24-66.json | America Stopped Making the Penny. Here's What Changes When You Pay Cash. | clean v1 + atlas maps (2), recent news + money history, hook: stakes | 51633924246 rendering | | artifact, 2 days |
-| episodes/2026-12-24-67.json | Both Engines Died Over New York. All 155 People Survived. Here's How. | clean v1 + atlas maps (6), person + event + science (bird strike, glide, ditching), hook: scene | 51636846275 rendering | | artifact, 2 days |
+| episodes/2026-12-24-66.json | America Stopped Making the Penny. Here's What Changes When You Pay Cash. | clean v1 + atlas maps (2), recent news + money history, hook: stakes | 51633924246 done, 10.2 min video (39 min build) | 39 | artifact, 2 days |
+| episodes/2026-12-24-67.json | Both Engines Died Over New York. All 155 People Survived. Here's How. | clean v1 + atlas maps (6), person + event + science (bird strike, glide, ditching), hook: scene | 51636846275 cancelled (Ryan paused production Dec 25 2:07 AM HKT; script kept, retention rework before render) | | artifact, 2 days |
+| episodes/2026-12-24-68.json | Total Solar Eclipses Are a Cosmic Coincidence, and They're Running Out | clean v1 + atlas maps (5), science, hook: myth | 51640709956 cancelled (paused; script kept, retention rework before render) | | |
+
+## Pause and new direction (Dec 25, 2:07 AM HKT, Ryan)
+- Stop after the next video, restart at 8 PM HKT Dec 25. Quality over quantity.
+- Wanted: addictive, doomscroll-style retention. Strong hook, constant open loops and curiosity gaps, a reveal or turn every 60 to 90 seconds, a cliffhanger line before each chapter, no slow stretches, tight pacing. Self-review every script for retention before rendering and cut what drags.
+- Waiting for that pass: Flight 1549 (2026-12-24-67) and eclipses (2026-12-24-68), both already fact-checked.
