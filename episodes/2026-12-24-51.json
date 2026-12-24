@@ -1,0 +1,667 @@
+{
+ "title": "In 1933, America Paid Young Men $30 a Month to Plant Trees. 2.5 Million Signed Up.",
+ "description": "In the spring of 1933, Franklin Roosevelt offered unemployed young men $30 a month, with $25 sent home to their families, to work on America's land. The Civilian Conservation Corps had 275,000 recruits in camps within three months. Over nine years, about 2.5 million men planted billions of trees, built some 122,000 miles of road and about six million erosion check dams, and worked across more than 800 public lands, until the program ended in 1942.\n\nSources: National Archives, Prologue magazine; National Park Service; U.S. Forest Service history.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Civilian Conservation Corps",
+  "CCC",
+  "New Deal",
+  "Great Depression",
+  "Franklin Roosevelt",
+  "jobs program",
+  "economic history",
+  "national parks"
+ ],
+ "thumb": [
+  "$30 a month",
+  "2.5 million men"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017713884/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In the spring of nineteen thirty-three, millions of young American men had no job, no money and nowhere to go.",
+   "item": "https://www.loc.gov/item/2017760788/",
+   "caption": "Hooverville, Portland, Oregon, 1936",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Then the government made them an offer. |Thirty dollars a month, three meals a day, and a bed. In exchange, |they'd go out and work on the *land*. It sounds simple. But for millions of families, it meant the difference between eating and going hungry.",
+   "lines": [
+    "$30",
+    "*a month*"
+   ],
+   "source": "National Park Service, The Civilian Conservation Corps"
+  },
+  {
+   "type": "stat",
+   "say": "By the time it ended, about |two and a half million men had signed *up*. That's a lot of young men, and almost all of them had been out of work.",
+   "kicker": "Men who served",
+   "value": 2.5,
+   "suffix": " million",
+   "decimals": 1,
+   "label": "about",
+   "tone": "gold",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "It was called the Civilian Conservation Corps. |People just called it the *CCC*. Or just the C's. Simple.",
+   "lines": [
+    "The",
+    "*CCC*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it worked. |The idea. |The camps. |The work. And |the *end*.",
+   "title": "The CCC, start to finish",
+   "points": [
+    "The *idea*",
+    "The *camps*",
+    "The *work*",
+    "The *end*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a new president, and a big idea. |The |*idea*.",
+   "number": 1,
+   "title": "The idea",
+   "line": "March and April *1933*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Franklin Roosevelt took office in March nineteen thirty-three, in the depths of the Great Depression. The country was desperate for help, and he knew he didn't have much time.",
+   "item": "https://www.loc.gov/item/2016883342/",
+   "caption": "Roosevelt's inauguration, 1933"
+  },
+  {
+   "type": "card",
+   "say": "He'd tried something like it before. |As governor of New York, he'd run a smaller program putting men to work in the *woods*. Now he wanted to do the same thing for the whole country, on a scale nobody had tried before.",
+   "lines": [
+    "Tried",
+    "*before*"
+   ],
+   "source": "National Park Service, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "On March ninth, just days into his presidency, |Roosevelt ordered up a *plan*. He wanted men in the woods by summer.",
+   "lines": [
+    "March",
+    "*9th*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "Across the country, families were living in shacks like this. People called these camps Hoovervilles, after the president who came before Roosevelt. It was the face of the Depression.",
+   "item": "https://www.loc.gov/item/2017760783/",
+   "caption": "Hooverville, Portland, Oregon, 1936"
+  },
+  {
+   "type": "card",
+   "say": "Congress moved fast. |The bill was signed into law on March thirty-first, nineteen thirty-*three*. That's less than a month from idea to law. Fast.",
+   "lines": [
+    "Signed",
+    "*March 31*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "Less than two weeks later, Roosevelt was throwing out the first pitch at a baseball game in Washington. The whole country was watching everything he did in those first weeks.",
+   "item": "https://www.loc.gov/item/2004666476/",
+   "caption": "Roosevelt opens the ball game, April 1933"
+  },
+  {
+   "type": "card",
+   "say": "Officially, it wasn't even called the CCC at first. |Its legal name was Emergency Conservation *Work*. The CCC name became official in nineteen thirty-seven. Nobody really used that name, though, and it didn't last.",
+   "lines": [
+    "Emergency",
+    "*Conservation Work*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "quote",
+   "say": "To relieve stress, to build men, to accomplish constructive results in our vast Federal, State, and private forest properties.",
+   "text": "To relieve stress, to build men, to accomplish constructive results in our vast Federal, State, and private forest properties.",
+   "by": "Franklin Roosevelt, 1933",
+   "reader": "man",
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "list",
+   "say": "Four parts of the government shared the job. |The Labor Department picked the men. |The Army ran the camps. |The Forest Service ran most of the work. And |the Park Service took on the *parks*. It was a strange arrangement, and it worked.",
+   "title": "Who did what",
+   "points": [
+    "Labor *picks*",
+    "Army *houses*",
+    "Forest Service *works*",
+    "Parks *too*"
+   ]
+  },
+  {
+   "type": "share",
+   "say": "In the first summer, the Forest Service ran about |eighty-two percent of all the *camps*. Most of the work was in the national forests.",
+   "title": "Camps run by the Forest Service",
+   "value": 82,
+   "label": "mid-1933",
+   "tone": "gold",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "To run it all, Roosevelt picked Robert Fechner, |a longtime official with the machinists' *union*. That was a smart move, because it brought organized labor on board.",
+   "lines": [
+    "Robert",
+    "*Fechner*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "That choice helped win over labor leaders. Here's Fechner a few years later, checking out a new CCC uniform.",
+   "item": "https://www.loc.gov/item/2016874936/",
+   "caption": "Director Robert Fechner, 1939"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the men started showing up. |The |*camps*.",
+   "number": 2,
+   "title": "The camps",
+   "line": "1933 to *1941*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "The rules were simple. |You had to be a single man, between eighteen and twenty-five. Most came from families on *relief*. Those were the young men the Depression had hit the hardest, and the ones most likely to drift.",
+   "lines": [
+    "18 to",
+    "*25*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "The Labor Department worked with state relief agencies to find them. |Then the Army took over, and got them to *camp*. The whole thing moved at a speed that's hard to imagine today.",
+   "lines": [
+    "Picked and",
+    "*shipped*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "bars",
+   "say": "Every enrollee earned thirty dollars a month. But |twenty-five of it went straight home to his family. He kept |*five*. That money kept a lot of families fed, and it went out every single month.",
+   "title": "Monthly pay, dollars",
+   "items": [
+    {
+     "label": "Sent home",
+     "value": 25,
+     "tone": "gold"
+    },
+    {
+     "label": "Kept",
+     "value": 5,
+     "tone": "teal"
+    }
+   ],
+   "prefix": "$",
+   "source": "National Park Service, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "The first enrollee signed up on April seventh, nineteen thirty-*three*. It had been less than a month since the plan was ordered.",
+   "lines": [
+    "April",
+    "*7th*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "Ten days later, the first camp opened near Luray, Virginia, in what's now the George Washington National Forest. |They named it Camp *Roosevelt*. It was the first of many, and it set the pattern for all the rest.",
+   "lines": [
+    "Camp",
+    "*Roosevelt*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "Camps popped up all over the country. This one, Camp Ogemaw, was in Michigan, that same first year. Each one housed about two hundred men, give or take.",
+   "item": "https://www.loc.gov/item/2017659828/",
+   "caption": "CCC Camp Ogemaw, Michigan, 1933"
+  },
+  {
+   "type": "bars",
+   "say": "Roosevelt wanted |two hundred fifty thousand men at work by early summer. By July first, he had about |two hundred seventy-five thousand, in more than fourteen hundred *camps*. It was a very ambitious goal, and they beat it.",
+   "title": "Men at work, thousands",
+   "items": [
+    {
+     "label": "Roosevelt's goal",
+     "value": 250,
+     "tone": "teal"
+    },
+    {
+     "label": "July 1, 1933",
+     "value": 275,
+     "tone": "gold"
+    }
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "stat",
+   "say": "And by late July, enrollment hit |three hundred one thousand, two hundred *thirty*. All in about four months, which is an astonishing pace for any government program.",
+   "kicker": "Enrolled, late July 1933",
+   "value": 301230,
+   "label": "men",
+   "tone": "gold",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "stat",
+   "say": "City boys didn't know much about the woods. So the program hired about |thirty-five thousand local experienced men that first summer to *teach* them. They knew the land, and they knew how to work it.",
+   "kicker": "Local experienced men",
+   "value": 35000,
+   "label": "first summer",
+   "tone": "teal",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "The Army had to build the camps, and fast. This one was photographed in nineteen thirty-four.",
+   "item": "https://www.loc.gov/item/musftpphotoprints.200224868/",
+   "caption": "CCC camp, 1934"
+  },
+  {
+   "type": "stat",
+   "say": "Money was tight from the start. One Army memo estimated the cost at |a dollar ninety-two per man, per *day*. The president didn't like that number one bit.",
+   "kicker": "Army cost estimate",
+   "value": 1.92,
+   "prefix": "$",
+   "decimals": 2,
+   "label": "per man, per day",
+   "tone": "red",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "quote",
+   "say": "Absurdly high.",
+   "text": "Absurdly high.",
+   "by": "Franklin Roosevelt, on the Army estimate",
+   "reader": "man",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "In fact, the camps were called the biggest housing project in history at the *time*. Nobody had ever built that much housing that quickly.",
+   "lines": [
+    "Biggest",
+    "*ever*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "Life in camp was run Army style. |Meals, clothes and a cot were all *provided*. Discipline came with the paycheck. Up early. Work hard.",
+   "lines": [
+    "Army",
+    "*style*"
+   ],
+   "source": "National Park Service, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a CCC enrollee in nineteen thirty-four. He's young, and he's got a job.",
+   "item": "https://www.loc.gov/item/musftpnegatives.12080050/",
+   "caption": "Civilian Conservation Corps, 1934"
+  },
+  {
+   "type": "card",
+   "say": "For a lot of these young men, it was the first real job they'd ever *had*. The promise of three meals and a bed was enough to bring many of them in.",
+   "lines": [
+    "A first",
+    "*job*"
+   ],
+   "source": "National Park Service, The Civilian Conservation Corps"
+  },
+  {
+   "type": "stat",
+   "say": "Many finished high school in camp. And |fifty-seven thousand men who couldn't read or write learned how. That's a skill they'd carry for the rest of their lives, long after the camps were gone.",
+   "kicker": "Learned to read",
+   "value": 57000,
+   "label": "enrollees",
+   "tone": "teal",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "Here are CCC boys at work at a homestead project in West Virginia, in nineteen thirty-nine. They worked wherever there was work to be done.",
+   "item": "https://www.loc.gov/item/2017718058/",
+   "caption": "CCC boys, Tygart Valley, West Virginia"
+  },
+  {
+   "type": "stat",
+   "say": "The program also hired about |two hundred twenty-five thousand veterans of the First World *War*. It wasn't just for the young.",
+   "kicker": "World War One veterans",
+   "value": 225000,
+   "label": "hired over nine years",
+   "tone": "gold",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "stat",
+   "say": "And about |eighty-eight thousand Native *Americans*.",
+   "kicker": "Native Americans",
+   "value": 88000,
+   "label": "employed",
+   "tone": "teal",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "But the CCC had real limits. |Women weren't allowed in at all. And Black enrollees lived and worked in separate *camps*. It was very much a product of its time, and it didn't treat everyone the same.",
+   "lines": [
+    "Not for",
+    "*everyone*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "card",
+   "say": "Minority men were also enrolled at far lower rates than the law *allowed*.",
+   "lines": [
+    "Left",
+    "*out*"
+   ],
+   "source": "National Park Service, The Civilian Conservation Corps"
+  },
+  {
+   "type": "chapter",
+   "say": "And then there was the work itself. |The |*work*.",
+   "number": 3,
+   "title": "The work",
+   "line": "Forests, farms *and parks*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "The work was hard, and it was outdoors. Here are CCC boys at work in Maryland in nineteen thirty-five. Picks, shovels, axes and a lot of sweat.",
+   "item": "https://www.loc.gov/item/2017713884/",
+   "caption": "CCC boys at work, Beltsville, Maryland"
+  },
+  {
+   "type": "photo",
+   "say": "Here's another crew in Prince George's County, Maryland, the same year. It's hard, dirty work, but it's paying the rent back home.",
+   "item": "https://www.loc.gov/item/2017713888/",
+   "caption": "CCC boys working, Maryland, 1935"
+  },
+  {
+   "type": "card",
+   "say": "Enrollees fought soil erosion and forest fires. |They also turned out for hurricanes, floods and *droughts*. When disaster struck, they were already on the ground.",
+   "lines": [
+    "Fighting",
+    "*nature*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "A lot of it was about saving soil. America's farmland was washing away and blowing away. Bad farming and drought had left a lot of the country's land in terrible shape.",
+   "item": "https://www.loc.gov/item/2017727641/",
+   "caption": "Gullied hillside, Maryland, 1935"
+  },
+  {
+   "type": "photo",
+   "say": "On the Great Plains, dust storms like this one were swallowing whole towns. People called it the Dust Bowl. It was terrifying.",
+   "item": "https://www.loc.gov/item/2017760354/",
+   "caption": "Dust storm, Oklahoma, 1936"
+  },
+  {
+   "type": "stat",
+   "say": "To fight erosion, CCC crews built about |six million check *dams*. They're small walls that slow the water down. That's a staggering number, and they didn't have any heavy machinery to speak of.",
+   "kicker": "Erosion check dams",
+   "value": 6,
+   "suffix": " million",
+   "label": "built",
+   "tone": "gold",
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a crew building one in Iowa, working with the Soil Conservation Service. Every one of them was built by hand.",
+   "item": "https://www.loc.gov/item/2017810273/",
+   "caption": "CCC erosion dam, Monona County, Iowa"
+  },
+  {
+   "type": "photo",
+   "say": "Gullies like this one in Indiana showed how fast good land could wash away. Once the topsoil's gone, it doesn't come back for a very long time.",
+   "item": "https://www.loc.gov/item/2017726944/",
+   "caption": "Gully erosion, Parke County, Indiana"
+  },
+  {
+   "type": "stat",
+   "say": "And they planted trees. A lot of trees. More than |three billion of *them*. That's billions with a b.",
+   "kicker": "Trees planted",
+   "value": 3,
+   "suffix": " billion",
+   "label": "more than",
+   "tone": "teal",
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "In Alabama, CCC boys weeded rows of young pine seedlings. Those seedlings would become forests. Real ones.",
+   "item": "https://www.loc.gov/item/2017833033/",
+   "caption": "Weeding pine seedlings, Alabama"
+  },
+  {
+   "type": "photo",
+   "say": "In one county, they even planted trees on an old strip mine that had been leveled. They were trying to heal damaged land.",
+   "item": "https://www.loc.gov/item/2017760370/",
+   "caption": "Strip mine planted with trees by the CCC"
+  },
+  {
+   "type": "stat",
+   "say": "Out on the Plains, the Forest Service ran a separate tree project. It planted |two hundred seventeen million trees, on more than thirty thousand farms and *ranches*. The idea was to break the wind and hold the soil.",
+   "kicker": "Prairie windbreak trees",
+   "value": 217,
+   "suffix": " million",
+   "label": "North Dakota to Texas",
+   "tone": "gold",
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "stat",
+   "say": "CCC crews built about |one hundred twenty-two thousand miles of *road*. That's enough to circle the earth about five times.",
+   "kicker": "Miles of road",
+   "value": 122000,
+   "label": "built",
+   "tone": "gold",
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "card",
+   "say": "They built fire towers, campgrounds, ranger offices and trails. |They fought forest fires, floods and *droughts*. If it needed doing outdoors, the CCC did it.",
+   "lines": [
+    "Towers and",
+    "*trails*"
+   ],
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "photo",
+   "say": "They built picnic grounds, like these steps at a park in Ohio. People still use places like this one, more than eighty years later.",
+   "item": "https://www.loc.gov/item/2017810859/",
+   "caption": "Building steps, Ross County, Ohio, 1940"
+  },
+  {
+   "type": "photo",
+   "say": "And they put up fences on farms in Georgia. Nothing was too small, and nothing was too far away.",
+   "item": "https://www.loc.gov/item/2017794584/",
+   "caption": "CCC boys building a fence, Georgia, 1941"
+  },
+  {
+   "type": "card",
+   "say": "In all, the work reached more than eight hundred public lands across the *country*. From the Atlantic to the Pacific. Everywhere.",
+   "lines": [
+    "800",
+    "*places*"
+   ],
+   "source": "National Park Service, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "Many of the parks you can visit today still have trails, cabins and roads the CCC built. If you've been to a national park, you've probably walked on their work.",
+   "item": "https://www.loc.gov/item/2017727185/",
+   "caption": "Skyline Drive, Shenandoah National Park"
+  },
+  {
+   "type": "card",
+   "say": "Not all of it aged well. |Later science showed that some of the projects actually harmed the landscapes they were meant to *help*.",
+   "lines": [
+    "Not always",
+    "*right*"
+   ],
+   "source": "National Park Service, The Civilian Conservation Corps"
+  },
+  {
+   "type": "chapter",
+   "say": "But nothing lasts forever. |The |*end*.",
+   "number": 4,
+   "title": "The end",
+   "line": "1937 to *1942*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen thirty-seven, the program was settling in. Here, Fechner welcomes the first CCC man appointed to the federal civil service rolls. It was starting to look less like an emergency and more like a fixture.",
+   "item": "https://www.loc.gov/item/2016871269/",
+   "caption": "Fechner and a new civil servant, 1937"
+  },
+  {
+   "type": "card",
+   "say": "That same year, Congress gave the program its own name at last. |The Civilian Conservation *Corps*. Four years in, it finally had its real name.",
+   "lines": [
+    "Officially",
+    "*the CCC*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen thirty-eight, Fechner went before Congress and urged that the CCC be made permanent. He wanted it to last. Forever.",
+   "item": "https://www.loc.gov/item/2016873209/",
+   "caption": "Fechner urges a permanent CCC, 1938"
+  },
+  {
+   "type": "card",
+   "say": "It never was. |Each man could serve six months at a time, and two years at the *most*. The CCC was always meant to be temporary, even though it lasted nine years.",
+   "lines": [
+    "Two years",
+    "*max*"
+   ],
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen forty, a new director, James McEntee, was sworn in. The program was changing. So was the country.",
+   "item": "https://www.loc.gov/item/2016877235/",
+   "caption": "New CCC director sworn in, 1940"
+  },
+  {
+   "type": "card",
+   "say": "By then, private jobs were coming back. |And war was coming, so there were fewer young men to *enroll*. The CCC wasn't needed the way it had been in nineteen thirty-three.",
+   "lines": [
+    "Jobs",
+    "*return*"
+   ],
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "card",
+   "say": "There was even an idea to open the CCC to young women. |But the growing economy undercut *it*. It never happened, and the CCC stayed a program for men only.",
+   "lines": [
+    "What about",
+    "*women*"
+   ],
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a camp in Granite County, Montana. This picture was taken in nineteen forty-two, near the very end.",
+   "item": "https://www.loc.gov/item/2017814782/",
+   "caption": "CCC camp, Granite County, Montana"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen forty-two, as America went to war, the money ran out. |The last enrollees left their camps that *year*.",
+   "lines": [
+    "The end",
+    "*1942*"
+   ],
+   "source": "National Archives, Prologue, The Civilian Conservation Corps"
+  },
+  {
+   "type": "photo",
+   "say": "Some of the empty camps found new uses. This former CCC camp in Idaho was taken over by the Farm Security Administration. The buildings didn't go to waste.",
+   "item": "https://www.loc.gov/item/2017819592/",
+   "caption": "Former CCC camp, Rupert, Idaho, 1942"
+  },
+  {
+   "type": "card",
+   "say": "The idea came back later. |The Job Corps started in nineteen sixty-four, and the Young Adult Conservation Corps in nineteen seventy-*seven*. It never really went away. Not completely.",
+   "lines": [
+    "The idea",
+    "*lives on*"
+   ],
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen thirty-three, the CCC begins. |Nineteen thirty-seven, it gets its name. |Nineteen forty, a new director. And |nineteen forty-two, it *ends*.",
+   "title": "The CCC, start to finish",
+   "events": [
+    {
+     "year": "1933",
+     "text": "It begins"
+    },
+    {
+     "year": "1937",
+     "text": "The name"
+    },
+    {
+     "year": "1940",
+     "text": "New director"
+    },
+    {
+     "year": "1942",
+     "text": "It ends"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |A paycheck can feed a whole family. |Work can build skills, not just roads. And |the land itself can be a job *site*. The CCC proved all three.",
+   "title": "Three lessons from the CCC",
+   "points": [
+    "Pay *helps*",
+    "Skills *last*",
+    "Land *as work*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Today, this statue in a Kentucky state park honors the men who served. It's called simply The Worker.",
+   "item": "https://www.loc.gov/item/2020722245/",
+   "caption": "The Worker, Audubon State Park, Kentucky"
+  }
+ ]
+}
