@@ -3,7 +3,7 @@
 One line per episode. Minutes are GitHub Actions minutes, read from the run times (the billing page needs the owner's login).
 Writers without access to the Library of Congress use the `scout` workflow: it runs `find`, `look` and `preview` on GitHub and leaves the results on the branch `scout-results`.
 
-Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of which scout runs about 300. Note: quotes need 4+ words or the voice check fails. Narration now needs about 1,930+ words to clear 10 minutes safely (Brooklyn Bridge at 1,823 words came out 9:51, Liberty Bonds at 1,826 came out 9:55). Free limit 2,000 a month; stop new renders near 1,850.
+Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of which scout runs about 300. Note: render.yml now deletes each episode's frames before the next one (a two-episode run filled the runner disk on Dec 23). Quotes need 4+ words or the voice check fails. Narration now needs about 1,930+ words to clear 10 minutes safely (Brooklyn Bridge at 1,823 words came out 9:51, Liberty Bonds at 1,826 came out 9:55). Free limit 2,000 a month; stop new renders near 1,850.
 
 | Episode file | Title | Look | Render run | Minutes | Release |
 |---|---|---|---|---|---|
@@ -24,10 +24,13 @@ Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of wh
 | episodes/2026-12-23-14.json | Carnegie Sold Out for $480 Million. Then Gave His Fortune Away. | collage v2, Scotland–Pittsburgh map, more quotes | 51447368464 done, 10.45 min video | 27 | artifact, 2 days |
 | episodes/2026-12-23-15.json | 120,000 People Paid for the Statue of Liberty's Base. Most Gave $1. | collage v2, Atlantic route map | 51449334153 done, 10.30 min video | 19 | artifact, 2 days |
 | episodes/2026-12-23-16.json | The Brooklyn Bridge Cost $18 Million. Walking Across Cost a Penny. | collage v2, toll math | 51451584554 came out 9.85 min (too short), re-render 51456383950 done, 10.35 min video | 26 + 32 | artifact, 2 days |
-| episodes/2026-12-23-17.json | America Borrowed $17 Billion From Its Own People to Fight WWI | collage v2, poster-heavy | 51453602470 came out 9.92 min (too short), re-render 51457354433 | 20 + | artifact, 2 days |
-| episodes/2026-12-23-18.json | America's First Income Tax Was 1%. Fewer Than 1 in 100 Paid It. | collage v2, period cartoons | first render cancelled to lengthen, now 51457354433 | 1 + | artifact, 2 days |
+| episodes/2026-12-23-17.json | America Borrowed $17 Billion From Its Own People to Fight WWI | collage v2, poster-heavy | 51453602470 came out 9.92 min (too short), re-render 51457354433 failed (runner disk filled, two episodes in one run), rendering alone in 51468957646 | 20 + 68 lost + | artifact, 2 days |
+| episodes/2026-12-23-18.json | America's First Income Tax Was 1%. Fewer Than 1 in 100 Paid It. | collage v2, period cartoons | first render cancelled to lengthen, 51457354433 failed (runner disk filled), rendering alone in 51468966463 | 1 + | artifact, 2 days |
 | episodes/2026-12-23-19.json | Pullman Built a Perfect Town. Then He Wouldn't Cut the Rent. | collage v2, strike newspaper pages | 51457784871 done, 10.45 min video | 17 | artifact, 2 days |
 | episodes/2026-12-23-20.json | Jay Cooke Sold a Billion in War Bonds. Then His Bank Broke Wall Street. | collage v2, 1873 newspaper engravings | 51460114546 done, 10.87 min video | 34 | artifact, 2 days |
 | episodes/2026-12-23-21.json | Only 1 in 10 Families Owned Stock in 1929. The Crash Hit Everyone. | collage v2, Dow line charts | first render failed (2-word quote failed the voice check), fixed and re-rendering | | artifact, 2 days |
-| episodes/2026-12-23-22.json | Gold Rush Miners Went From $20 a Day to $8. Shopkeepers Got Rich. | collage v2, output line chart | rendering | | artifact, 2 days |
+| episodes/2026-12-23-22.json | Gold Rush Miners Went From $20 a Day to $8. Shopkeepers Got Rich. | collage v2, output line chart | 51464313297 done, 11.36 min video | 35 | artifact, 2 days |
 | episodes/2026-12-23-23.json | Social Security's First Retiree Paid $24.75. She Collected $22,888. | collage v2, 1930s-70s posters | rendering | | artifact, 2 days |
+| episodes/2026-12-23-24.json | America Didn't Want a Central Bank. So It Built Twelve. | collage v2, Reserve Bank map, Senate vote pie | rendering | | artifact, 2 days |
+| episodes/2026-12-24-25.json | TVA Made Electricity Cheap. Then It Cost 5 Times More. | collage v2, FSA dam photos, Valley states map | rendering | | artifact, 2 days |
+| episodes/2026-12-24-26.json | Woolworth Paid Cash for the World's Tallest Building. Then the Stores Vanished. | collage v2, store-count line chart, abroad map | rendering | | artifact, 2 days |
