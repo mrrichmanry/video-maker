@@ -21,7 +21,7 @@ FREE = re.compile(r"no known (copyright )?restrictions|public domain", re.I)
 # Wikimedia Commons: only public domain, CC0 and plain CC BY (credited in the description), never share-alike, non-commercial or no-derivatives
 OPEN = re.compile(r"^(public domain|pd\b.*|cc0( 1\.0)?|cc[ -]by[ -](1\.0|2\.0|2\.5|3\.0|4\.0)( [a-z]{2,3})?)$", re.I)
 COMMONS = re.compile(r"https://commons\.wikimedia\.org/wiki/(File:[^\s?#]{3,200})")
-UA = {"User-Agent": "video-maker-bot/1.0 (educational history videos)"}
+UA = {"User-Agent": "video-maker-bot/1.0 (educational history videos; low volume)", "Api-User-Agent": "video-maker-bot/1.0"}
 
 
 def keyof(item):
@@ -37,8 +37,8 @@ def commons_info(titles):
     """license, author and a large image address for Commons files, straight from Commons"""
     out = {}
     for k in range(0, len(titles), 40):
-        q = urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2200, "titles": "|".join(titles[k:k + 40])})
-        d = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=0.6))
+        q = urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1920, "titles": "|".join(titles[k:k + 40])})
+        d = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=1.5))
         for pg in d.get("query", {}).get("pages", {}).values():
             ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {}); val = lambda f: re.sub(r"<[^>]+>", "", str(md.get(f, {}).get("value", ""))).strip()
             lic, restr = val("LicenseShortName"), val("Restrictions")
@@ -323,7 +323,7 @@ def get(url, tries=4, wait=1.5):
     for k in range(tries):
         try:
             time.sleep(wait)  # stay well under the library's limits
-            return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "econ-video-builder/1.0"}), timeout=60).read()
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA if "wikimedia.org" in url else {"User-Agent": "econ-video-builder/1.0"}), timeout=60).read()
         except urllib.error.HTTPError as e:
             if (e.code != 429 and e.code < 500) or k == tries - 1:
                 raise
@@ -351,7 +351,7 @@ def find(words):
             print(f"\n{w}")
             try:
                 q = urllib.parse.urlencode({"action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 20, "srsearch": w[8:].strip() + " filetype:bitmap"})
-                titles = [x["title"].replace(" ", "_") for x in json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=0.6)).get("query", {}).get("search", [])]
+                titles = [x["title"].replace(" ", "_") for x in json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=1.5)).get("query", {}).get("search", [])]
                 info = commons_info(titles)
             except (urllib.error.HTTPError, urllib.error.URLError) as e:
                 print(f"  skipped, Commons answered {e}"); continue
@@ -361,7 +361,7 @@ def find(words):
                     continue
                 item = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(t, safe=":/()_,'"); key = keyof(item)
                 known[key] = {k: h[k] for k in ("title", "rights", "url", "page", "credit")} | {"file": t}
-                cells.append((len(cells), h["url"].replace("2200px", "320px"))); print(f"  [{cells[-1][0]}] {item}  {h['credit'][:60]}  {h['title'][:60]}")
+                cells.append((len(cells), h["url"].replace("/1920px-", "/250px-"))); print(f"  [{cells[-1][0]}] {item}  {h['credit'][:60]}  {h['title'][:60]}")
             continue
         url = "https://www.loc.gov/photos/?" + urllib.parse.urlencode({"q": w, "fo": "json", "c": 15, "at": "results"})
         print(f"\n{w}")
@@ -380,10 +380,15 @@ def find(words):
             known[m[1]] = {"title": x.get("title", "")[:120], "rights": rights(x["item"])[:200], "url": max(pics, key=size).split("#")[0]}
             print(f"  [{cells[-1][0]}] https://www.loc.gov/item/{m[1]}/  {str(x.get('date'))[:4]}  {x.get('title', '')[:90]}")
     sheet = Image.new("RGB", (6 * 260, max(1, -(-len(cells) // 6)) * 220), "white")
-    with ThreadPoolExecutor(4) as pool:
-        thumbs = list(pool.map(lambda c: get(c[1], wait=0.5), cells))
+    def thumb(c):
+        try:
+            return get(c[1], wait=1.2 if "wikimedia" in c[1] else 0.5)
+        except Exception as e:  # a missing thumbnail leaves a grey cell, not a lost search
+            print(f"  [{c[0]}] no thumbnail: {e}"); return None
+    with ThreadPoolExecutor(2) as pool:
+        thumbs = list(pool.map(thumb, cells))
     for (n, _), raw in zip(cells, thumbs):
-        im = Image.open(io.BytesIO(raw)).convert("RGB"); im.thumbnail((250, 190))
+        im = Image.open(io.BytesIO(raw)).convert("RGB") if raw else Image.new("RGB", (250, 190), "#999"); im.thumbnail((250, 190))
         x, y = n % 6 * 260, n // 6 * 220
         sheet.paste(im, (x + 5, y + 25)); ImageDraw.Draw(sheet).text((x + 5, y + 5), str(n), fill="black", font_size=16)
     (ROOT / "out").mkdir(exist_ok=True); sheet.save(ROOT / "out/find.jpg")
