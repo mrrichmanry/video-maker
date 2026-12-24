@@ -55,7 +55,7 @@
   },
   {
    "type": "list",
-   "say": "Here's how it happened. |The failures. |The caramels. |The chocolate. And |the *gift*. It's a story about failure, timing, and a very stubborn lawyer.",
+   "say": "Here's how it happened. |The failures. |The caramels. |The chocolate. And |the *gift*. It's a story about failure, timing, and a very stubborn lawyer. And it ends with one of the biggest gifts in American history.",
    "title": "Milton Hershey, start to finish",
    "points": [
     "The *failures*",
@@ -124,7 +124,7 @@
   },
   {
    "type": "card",
-   "say": "He headed west, to Denver. The city was in the middle of a three year depression. |But he learned something there that mattered a *lot*. Bad timing again.",
+   "say": "He headed west, to Denver. The city was in the middle of a three year depression. |But he learned something there that mattered a *lot*. Mining had slowed down there. Bad timing again.",
    "lines": [
     "Off to",
     "*Denver*"
@@ -155,7 +155,7 @@
   },
   {
    "type": "card",
-   "say": "By eighteen eighty-six, |the New York business had failed *too*. Two tries. Two failures.",
+   "say": "By eighteen eighty-six, |the New York business had failed *too*. Two tries. Two failures. Most people would've gone looking for a regular job by then.",
    "lines": [
     "Failure",
     "number *two*"
@@ -199,7 +199,7 @@
   },
   {
    "type": "card",
-   "say": "Then a big order came in from an importer in Britain. |But Hershey had bad credit, and nothing to put up for a *loan*. That's a real problem.",
+   "say": "Then a big order came in from an importer in Britain. |But Hershey had bad credit, and nothing to put up for a *loan*. That's a real problem. The importer was known only by its cable address, DECIES.",
    "lines": [
     "A big order",
     "no *credit*"
@@ -231,7 +231,7 @@
   },
   {
    "type": "card",
-   "say": "The cheapest kind, called McGintys, |sold ten for a *penny*. Kids could afford those.",
+   "say": "The cheapest kind, called McGintys, |sold ten for a *penny*. They were shaped like little beans. Kids could afford those.",
    "lines": [
     "Ten for",
     "a *penny*"
@@ -285,6 +285,16 @@
    "source": "Hershey Community Archives, Lancaster Caramel Co."
   },
   {
+   "type": "stat",
+   "say": "And the capital stock was |six hundred thousand dollars, all paid *up*.",
+   "kicker": "Capital stock, 1894",
+   "value": 600000,
+   "prefix": "$",
+   "label": "all paid up",
+   "tone": "gold",
+   "source": "Hershey Community Archives, Lancaster Caramel Co."
+  },
+  {
    "type": "photo",
    "say": "Then, in eighteen ninety-three, he went to the World's Columbian Exposition in Chicago. It was a giant world's fair.",
    "item": "https://www.loc.gov/item/92514561/",
@@ -314,7 +324,7 @@
   },
   {
    "type": "card",
-   "say": "In February eighteen ninety-four, |he set up the Hershey Chocolate Company, as a side part of the caramel *business*. Chocolate was just a sideline, for now.",
+   "say": "In February eighteen ninety-four, |he set up the Hershey Chocolate Company, as a side part of the caramel *business*. Chocolate was just a sideline, for now. The caramels still paid the bills.",
    "lines": [
     "Hershey",
     "*Chocolate*"
@@ -329,7 +339,7 @@
   },
   {
    "type": "card",
-   "say": "In eighteen ninety-eight, a big caramel company called American Caramel was formed out of three smaller ones. |It saw Hershey as its only serious *rival*. Hershey was in their way.",
+   "say": "In eighteen ninety-eight, a big caramel company called American Caramel was formed out of three smaller ones. |It saw Hershey as its only serious *rival*. It had offices in Philadelphia and New York. And Hershey was in their way.",
    "lines": [
     "A big",
     "*rival*"
@@ -347,7 +357,7 @@
   },
   {
    "type": "card",
-   "say": "Hershey refused to merge. |They threatened to put him out of business. He didn't *budge*. He'd been broke before. He wasn't scared.",
+   "say": "Hershey refused to merge. |They threatened to put him out of business. He didn't *budge*. He'd been broke before. He wasn't scared. And his company was the one they needed.",
    "lines": [
     "He doesn't",
     "*budge*"
@@ -409,10 +419,22 @@
   },
   {
    "type": "card",
-   "say": "And he got it. The sale closed on August tenth, |nineteen *hundred*. That's a million dollars in nineteen hundred.",
+   "say": "And he got it. The sale closed on August tenth, |nineteen *hundred*. That's a million dollars in nineteen hundred. Fourteen years after he came home broke.",
    "lines": [
     "August 10",
     "*1900*"
+   ],
+   "source": "Hershey Community Archives, selling the caramel company"
+  },
+  {
+   "type": "list",
+   "say": "In return, he gave up |the caramel factory. |His formulas. |The Crystal A name. And he promised not to make caramels in |*Lancaster*.",
+   "title": "What Hershey gave up",
+   "points": [
+    "The caramel *factory*",
+    "His *formulas*",
+    "The *Crystal A* name",
+    "Caramels in *Lancaster*"
    ],
    "source": "Hershey Community Archives, selling the caramel company"
   },
@@ -450,7 +472,7 @@
   },
   {
    "type": "card",
-   "say": "In late nineteen hundred, |he brought out milk *chocolate*. He'd been working on the formula since eighteen ninety-eight.",
+   "say": "In late nineteen hundred, |he brought out milk *chocolate*. He'd been working on the formula since eighteen ninety-eight, the same year he married Kitty.",
    "lines": [
     "1900",
     "*milk chocolate*"
@@ -469,7 +491,7 @@
   },
   {
    "type": "photo",
-   "say": "In eighteen ninety-seven, he'd bought back the farm where he was born, and he ran his milk experiments there. Lancaster County is still dairy and farm country. Good milk was the secret.",
+   "say": "In eighteen ninety-seven, he'd bought back the farm where he was born, and he ran his milk experiments there. Lancaster County is still dairy and farm country. Good milk was the secret. And there were dairy farms all around.",
    "item": "https://www.loc.gov/item/2025674757/",
    "caption": "Children of Lancaster County, 1909",
    "source": "Hershey Community Archives, Milton S. Hershey"
@@ -556,7 +578,7 @@
   },
   {
    "type": "stat",
-   "say": "Three years later, Hershey gave his entire fortune, chocolate company and all, to the school's trust. It was worth |about sixty million *dollars*. That's everything.",
+   "say": "Three years later, Hershey gave his entire fortune, chocolate company and all, to the school's trust. It was worth |about sixty million *dollars*. That's everything. The company, the money, all of it, went to a school for boys who had lost their parents.",
    "kicker": "The gift, 1918",
    "value": 60,
    "prefix": "$",
@@ -597,7 +619,7 @@
   },
   {
    "type": "card",
-   "say": "It wasn't all smooth. |In nineteen thirty-seven, the factory had a sit-down *strike*. Times were hard, even in Hershey.",
+   "say": "It wasn't all smooth. |In nineteen thirty-seven, the factory had a sit-down *strike*. New federal wage rules had shrunk a lot of paychecks.",
    "lines": [
     "1937",
     "a *strike*"
@@ -653,8 +675,17 @@
    "caption": "Army ration lab, Chicago, 1943"
   },
   {
+   "type": "card",
+   "say": "By nineteen thirty-nine, Hershey was making |a hundred thousand ration units a *day*.",
+   "lines": [
+    "100,000",
+    "a *day*"
+   ],
+   "source": "Hershey Community Archives, Ration D bars"
+  },
+  {
    "type": "stat",
-   "say": "During the war, Hershey made |more than three billion ration *units*. That's an incredible number.",
+   "say": "During the war, Hershey made |more than three billion ration *units*. That's an incredible number, from a factory in a small Pennsylvania town.",
    "kicker": "Ration units, WWII",
    "value": 3,
    "suffix": " billion",
@@ -682,7 +713,7 @@
   },
   {
    "type": "stat",
-   "say": "The company won the Army-Navy E award |five times by the end of nineteen forty-*five*. Each worker got a pin.",
+   "say": "The company won the Army-Navy E award |five times by the end of nineteen forty-*five*. Each award meant a flag to fly above the plant. And every worker got a pin.",
    "kicker": "Army-Navy E awards",
    "value": 5,
    "label": "by the end of 1945",
@@ -691,7 +722,7 @@
   },
   {
    "type": "card",
-   "say": "Milton Hershey died on October thirteenth, nineteen forty-five. |He was eighty-*eight*. Just a few weeks after the war ended.",
+   "say": "Milton Hershey died on October thirteenth, nineteen forty-five. |He was eighty-*eight*. Just a few weeks after the war ended. The school he started with Kitty still runs today.",
    "lines": [
     "1945",
     "at *88*"
@@ -728,7 +759,7 @@
   },
   {
    "type": "photo",
-   "say": "Today, the town of Hershey has a park with more than a dozen roller coasters. The park dates back to nineteen oh six.",
+   "say": "Today, the town of Hershey has a park with more than a dozen roller coasters. The park dates back to nineteen oh six. Not bad for a kid who couldn't stay in school.",
    "item": "https://www.loc.gov/item/2019690695/",
    "caption": "Hersheypark, 2019"
   },
@@ -767,7 +798,7 @@
   },
   {
    "type": "photo",
-   "say": "He went broke twice. Then he sold the caramels, bet on chocolate, and gave the whole fortune to a school. Not bad for a kid who couldn't stay in school.",
+   "say": "He went broke twice. Then he sold the caramels, bet on chocolate, and gave the whole fortune to a school. He failed in Philadelphia, and he failed in New York. But each time, he kept what he'd learned.",
    "item": "https://www.loc.gov/item/2019690682/",
    "caption": "Hershey Gardens, 2019"
   }
