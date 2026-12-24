@@ -37,7 +37,7 @@ def commons_info(titles):
     """license, author and a large image address for Commons files, straight from Commons"""
     out = {}
     for k in range(0, len(titles), 40):
-        q = urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1920, "titles": "|".join(titles[k:k + 40])})
+        q = urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1280, "titles": "|".join(titles[k:k + 40])})
         d = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=1.5))
         for pg in d.get("query", {}).get("pages", {}).values():
             ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {}); val = lambda f: re.sub(r"<[^>]+>", "", str(md.get(f, {}).get("value", ""))).strip()
@@ -367,7 +367,7 @@ def find(words):
                     continue
                 item = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(t, safe=":/()_,'"); key = keyof(item)
                 known[key] = {k: h[k] for k in ("title", "rights", "url", "page", "credit")} | {"file": t}
-                cells.append((len(cells), h["url"].replace("/1920px-", "/250px-"))); print(f"  [{cells[-1][0]}] {item}  {h['credit'][:60]}  {h['title'][:60]}")
+                cells.append((len(cells), h["url"].replace("/1280px-", "/330px-"))); print(f"  [{cells[-1][0]}] {item}  {h['credit'][:60]}  {h['title'][:60]}")
             continue
         url = "https://www.loc.gov/photos/?" + urllib.parse.urlencode({"q": w, "fo": "json", "c": 15, "at": "results"})
         print(f"\n{w}")
@@ -388,7 +388,7 @@ def find(words):
     sheet = Image.new("RGB", (6 * 260, max(1, -(-len(cells) // 6)) * 220), "white")
     def thumb(c):
         try:
-            return get(c[1], wait=1.2 if "wikimedia" in c[1] else 0.5)
+            return get(c[1], tries=1 if "wikimedia" in c[1] else 4, wait=1.5 if "wikimedia" in c[1] else 0.5)
         except Exception as e:  # a missing thumbnail leaves a grey cell, not a lost search
             print(f"  [{c[0]}] no thumbnail: {e}"); return None
     with ThreadPoolExecutor(2) as pool:
