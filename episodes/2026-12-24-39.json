@@ -1,0 +1,765 @@
+{
+ "title": "Studebaker Closed Its Big Plant in 1963. Thousands of Workers Lost Their Pensions.",
+ "description": "Studebaker began as a South Bend blacksmith shop in 1852, built wagons for the Union Army and a carriage Lincoln rode to Ford's Theatre, and made cars from 1902 to 1966. When it closed its South Bend plant in December 1963, its underfunded pension plan left thousands of workers with little or nothing. That loss helped lead to ERISA in 1974 and the Pension Benefit Guaranty Corporation.\n\nSources: Smithsonian Libraries, From Horses to Horsepower; encyclopedia.com; WBND ABC57; Jalopnik; PBGC; US Department of Labor.\nPhotos: Library of Congress, no known restrictions (including the Carol M. Highsmith Archive).",
+ "tags": [
+  "Studebaker",
+  "South Bend",
+  "car history",
+  "pensions",
+  "ERISA",
+  "PBGC",
+  "business history",
+  "American history"
+ ],
+ "thumb": [
+  "Pensions",
+  "gone"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2016632200/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In December nineteen sixty-three, one of the oldest names in American business shut down its main factory. After more than a hundred years in South Bend.",
+   "item": "https://www.loc.gov/item/2016632204/",
+   "caption": "A Studebaker neon sign, South Bend",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The company was Studebaker. |And it had been building vehicles in South Bend, Indiana, for more than a hundred *years*. It started before the Civil War.",
+   "lines": [
+    "South Bend",
+    "*Indiana*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "When the plant closed, thousands of workers learned their pensions were mostly gone. |About seven thousand of them got no more than fifteen percent of what they were *owed*. That's not a typo.",
+   "kicker": "Workers short changed",
+   "value": 7000,
+   "label": "about",
+   "tone": "red",
+   "source": "US Department of Labor, ERISA timeline, Studebaker plant closes"
+  },
+  {
+   "type": "card",
+   "say": "It took Congress eleven years to answer. |But the law it wrote still protects |millions of Americans *today*. And it started with a car company that ran out of road.",
+   "lines": [
+    "The law it",
+    "*started*"
+   ],
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The wagons. |The cars. |The slide. And |the *pensions*. It's a story about craftsmanship, bad luck and a promise that couldn't be kept.",
+   "title": "Studebaker, start to finish",
+   "points": [
+    "The *wagons*",
+    "The *cars*",
+    "The *slide*",
+    "The *pensions*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with two brothers and a blacksmith shop. |The |*wagons*.",
+   "number": 1,
+   "title": "The wagons",
+   "line": "1852 to *1901*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On February sixteenth, eighteen fifty-two, Henry and Clement Studebaker opened a blacksmith shop |in South *Bend*. Henry and Clement were brothers. And they were good with iron and wood.",
+   "lines": [
+    "H and C",
+    "*Studebaker*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "They started with |sixty-eight *dollars*. That's not much money, even back then, to start a company that would last more than a century.",
+   "kicker": "Starting money",
+   "value": 68,
+   "prefix": "$",
+   "label": "that's all",
+   "tone": "gold",
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "And that first year, they built and sold |two *wagons*. Everyone starts somewhere, and for Studebaker, it was two wagons and a lot of hard work.",
+   "kicker": "Wagons sold, year one",
+   "value": 2,
+   "label": "just two",
+   "tone": "teal",
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Wagons like these were the trucks of their day. They hauled crops, goods and families. And in a country moving west, somebody had to build a whole lot of them.",
+   "item": "https://www.loc.gov/item/2012645747/",
+   "caption": "A Conestoga wagon, 1862"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen fifty-eight, their brother John Mohler Studebaker came home from California. |And he bought out Henry's *share*. And he had money to put into the business.",
+   "lines": [
+    "Enter",
+    "*John*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "When the Civil War came, |the Union Army started ordering Studebaker *wagons*. Wagons, gun caissons and other war materials.",
+   "lines": [
+    "Wagons for",
+    "the *Union*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Studebaker built carriages for presidents. This one, now in the Studebaker museum, is known as McKinley's Phaeton. Grant, Hayes and Harrison all rode in Studebakers too.",
+   "item": "https://www.loc.gov/item/2016632078/",
+   "caption": "McKinley's Phaeton, Studebaker Museum"
+  },
+  {
+   "type": "card",
+   "say": "And on April fourteenth, eighteen sixty-five, |Abraham Lincoln rode to Ford's Theatre in a Studebaker *carriage*. It was a White House carriage. It's now in the Studebaker museum.",
+   "lines": [
+    "Lincoln's",
+    "*carriage*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "In March eighteen sixty-eight, the brothers made it official. John, Clement and Peter Studebaker each put in |twenty-five thousand *dollars*.",
+   "kicker": "Each brother put in",
+   "value": 25000,
+   "prefix": "$",
+   "label": "in 1868",
+   "tone": "gold",
+   "source": "Encyclopedia of American History, Studebaker (encyclopedia.com)"
+  },
+  {
+   "type": "bars",
+   "say": "And the business kept growing. Studebaker made |six thousand vehicles in eighteen sixty-seven. By eighteen eighty-five, it was making |seventy-five *thousand*. That's more than twelve times as many, in less than twenty years.",
+   "title": "Studebaker vehicles a year",
+   "items": [
+    {
+     "label": "1867",
+     "value": 6000,
+     "tone": "gold"
+    },
+    {
+     "label": "1885",
+     "value": 75000,
+     "tone": "teal"
+    }
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "By eighteen seventy-two, it called itself the largest vehicle builder |in the *world*. That's quite a claim for a shop in South Bend.",
+   "lines": [
+    "Largest in",
+    "the *world*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "Fires nearly wiped it out three times, in eighteen seventy-two, eighteen seventy-four and eighteen eighty-five. |Each time, it *rebuilt*. The second fire destroyed two thirds of the factory.",
+   "lines": [
+    "Three",
+    "*fires*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "By eighteen eighty-seven, sales passed |two million *dollars*. That's a big company for the eighteen eighties.",
+   "kicker": "Sales by 1887",
+   "value": 2,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "and more",
+   "tone": "gold",
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Studebaker wagons were built to last. This old one was still around in nineteen seventy-nine. Some of them are still around, more than a century after they left the factory.",
+   "item": "https://www.loc.gov/item/ncr000784/",
+   "caption": "An old Studebaker wagon, 1979"
+  },
+  {
+   "type": "stat",
+   "say": "In eighteen ninety-eight, during the Spanish American War, Studebaker delivered |five hundred wagons in thirty-six *hours*. And every one of those wagons came specially painted and decorated.",
+   "kicker": "Wagons in 36 hours",
+   "value": 500,
+   "label": "painted and ready",
+   "tone": "teal",
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came something that would replace the wagon. |The |*cars*.",
+   "number": 2,
+   "title": "The cars",
+   "line": "1902 to *1950*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen oh two, Studebaker started making cars. |And the first ones were *electric*. That's right. Electric cars, more than a hundred years ago.",
+   "lines": [
+    "Electric",
+    "*first*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "By then, Studebaker had been in business for |fifty *years*.",
+   "kicker": "Years before a car",
+   "value": 50,
+   "label": "building wagons",
+   "tone": "teal",
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "They didn't sell well. |By nineteen twelve, the electric car was *gone*. People wanted something else.",
+   "lines": [
+    "Unplugged by",
+    "*1912*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "But in nineteen oh four, it started making cars that ran on |*gasoline*. And that's the kind of car people would end up wanting for the next hundred years.",
+   "lines": [
+    "Gasoline",
+    "*cars*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Studebaker cars kept getting bigger and better. This one was photographed in nineteen twenty-two.",
+   "item": "https://www.loc.gov/item/2016846543/",
+   "caption": "A Studebaker car, 1922"
+  },
+  {
+   "type": "card",
+   "say": "But wagons still mattered. When World War One broke out, Britain ordered three thousand Studebaker wagons. |Other allies followed, and finally the US *Army*.",
+   "lines": [
+    "Wagons for",
+    "*the war*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "By the nineteen twenties, Studebakers were all over the streets. This one was photographed in Washington in nineteen twenty-one. The company was a carmaker now.",
+   "item": "https://www.loc.gov/item/2016823789/",
+   "caption": "A Studebaker car, 1921"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen twenty, after sixty-eight years, |Studebaker built its last horse-drawn *wagon*. The company that built wagons for Lincoln's army was done with horses.",
+   "lines": [
+    "Last",
+    "*wagon*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "A Studebaker showroom window in nineteen twenty-one. The cars were the business now. Wagons were history, and the future was on four rubber tires.",
+   "item": "https://www.loc.gov/item/2016823830/",
+   "caption": "A Studebaker window, 1921"
+  },
+  {
+   "type": "card",
+   "say": "Car making moved home to South Bend. |And the company had a new president, Albert *Erskine*. He'd been running it since nineteen fifteen.",
+   "lines": [
+    "Albert",
+    "*Erskine*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a Studebaker Light Six from nineteen twenty-four, the kind of car the company sold in the good years. A year later, Studebaker brought out four wheel hydraulic brakes. Many people thought they weren't safe.",
+   "item": "https://www.loc.gov/item/2016632076/",
+   "caption": "A 1924 Studebaker Light Six"
+  },
+  {
+   "type": "card",
+   "say": "That same year, Studebaker tried to buy the Maxwell Motor company. |It lost to Walter *Chrysler*. Chrysler would go on to become one of the big three. Studebaker wouldn't.",
+   "lines": [
+    "Beaten by",
+    "*Chrysler*"
+   ],
+   "source": "Encyclopedia of American History, Studebaker (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "And here's a nineteen twenty-eight Studebaker President, a big touring car. Studebaker wanted to sell a car at every price.",
+   "item": "https://www.loc.gov/item/2016632030/",
+   "caption": "A 1928 Studebaker President"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty-eight, Studebaker bought Pierce Arrow, |a luxury car *brand*. Now it could sell a car at every price, from a cheap one to a fancy one.",
+   "lines": [
+    "Plus Pierce",
+    "*Arrow*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "Erskine liked to pay shareholders big dividends. |Even as the Depression *hit*. Money that went to shareholders didn't stay in the company.",
+   "lines": [
+    "Big",
+    "*dividends*"
+   ],
+   "source": "Encyclopedia of American History, Studebaker (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "The cars stayed beautiful, like this nineteen thirty-one roadster. But the money was running out. And the Depression was getting worse.",
+   "item": "https://www.loc.gov/item/2016632075/",
+   "caption": "A 1931 Studebaker Six Roadster"
+  },
+  {
+   "type": "card",
+   "say": "By March nineteen thirty-three, Studebaker couldn't pay its creditors. |It went into *receivership*. That's a court-run bankruptcy.",
+   "lines": [
+    "Out of",
+    "*money*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "That July, Albert Erskine took his own *life*.",
+   "lines": [
+    "July",
+    "*1933*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Two of his vice presidents took over, and pulled the company through. Here's what it was selling by nineteen thirty-five. It was a remarkable comeback.",
+   "item": "https://www.loc.gov/item/2016632071/",
+   "caption": "A 1935 Studebaker President"
+  },
+  {
+   "type": "card",
+   "say": "In March nineteen thirty-five, |Studebaker came out of *receivership*. Just two years after it went broke, it was back on its own.",
+   "lines": [
+    "Back on",
+    "its *feet*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "The next year, it hired the designer Raymond Loewy. His firm would shape Studebakers for almost twenty years. And some of them are still famous today.",
+   "item": "https://www.loc.gov/item/2018723869/",
+   "caption": "Raymond Loewy's New York office, 1950"
+  },
+  {
+   "type": "share",
+   "say": "By nineteen forty, Studebaker was the biggest of the independent carmakers, with almost |two and a half percent of the *market*. That's small next to the giants of Detroit, but it was something.",
+   "title": "Studebaker's share, 1940",
+   "value": 2.5,
+   "label": "almost",
+   "tone": "gold",
+   "source": "Encyclopedia of American History, Studebaker (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "In World War Two, it built military trucks, engines for B seventeen bombers, |and a little snow tractor called the *Weasel*. It ran on tracks, like a tiny tank.",
+   "lines": [
+    "The",
+    "*Weasel*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "It started even before America joined the war. In November nineteen thirty-nine, France ordered |two thousand Studebaker *trucks*. Its last passenger car until after the war came off the line on January thirty-first, nineteen forty-two.",
+   "lines": [
+    "Trucks for",
+    "*France*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "In the nineteen forties, Studebaker employed as many as |twenty-six thousand *people*. Including women and minorities.",
+   "kicker": "Studebaker workers",
+   "value": 26000,
+   "label": "as many as",
+   "tone": "teal",
+   "source": "WBND ABC57 South Bend, The rise and fall of Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "And after the war, it came out swinging, with cars like this nineteen fifty Commander Starlight. With its wraparound rear window, it looked ahead of its time.",
+   "item": "https://www.loc.gov/item/2016632208/",
+   "caption": "A 1950 Studebaker Commander"
+  },
+  {
+   "type": "stat",
+   "say": "Nineteen fifty was the best year in Studebaker history. It sold |four hundred thousand cars and *trucks*. It was never that good again, and nobody at the time knew how fast things would turn.",
+   "kicker": "Sold in 1950",
+   "value": 400000,
+   "label": "cars and trucks",
+   "tone": "gold",
+   "source": "WBND ABC57 South Bend, The rise and fall of Studebaker"
+  },
+  {
+   "type": "share",
+   "say": "That gave it about |four percent of the American car *market*. It was a record.",
+   "title": "Studebaker's share, 1950",
+   "value": 4,
+   "label": "about",
+   "tone": "teal",
+   "source": "Encyclopedia of American History, Studebaker (encyclopedia.com)"
+  },
+  {
+   "type": "chapter",
+   "say": "But the best year was also the top. |The |*slide*.",
+   "number": 3,
+   "title": "The slide",
+   "line": "1951 to *1966*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fifty-two, Studebaker celebrated |its first hundred *years*. It had come a long way from a blacksmith shop.",
+   "lines": [
+    "A hundred",
+    "*years*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fifty-four, Studebaker merged with another independent, |*Packard*. Two smaller carmakers, hoping they'd be strong enough together to take on the giants of Detroit.",
+   "lines": [
+    "Plus",
+    "*Packard*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Packard was famous for its fine cars, like this one from nineteen twelve. Now the two were one company.",
+   "item": "https://www.loc.gov/item/2016800427/",
+   "caption": "A Packard six, 1912"
+  },
+  {
+   "type": "stat",
+   "say": "Two years later, Studebaker Packard lost |forty-three million *dollars*. That's a staggering loss for a company that size.",
+   "kicker": "Loss in 1956",
+   "value": 43,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "in one year",
+   "tone": "red",
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "It survived only by making a deal with the aircraft company |Curtiss *Wright*. It was barely hanging on.",
+   "lines": [
+    "Curtiss",
+    "*Wright*"
+   ],
+   "source": "Encyclopedia of American History, Studebaker (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen fifty-eight, |the last Packard was *built*. The famous old name was gone.",
+   "lines": [
+    "Goodbye",
+    "*Packard*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Studebaker still had style. This is the tail of a nineteen sixty-one Hawk. But style doesn't pay the bills.",
+   "item": "https://www.loc.gov/item/2016632210/",
+   "caption": "A 1961 Studebaker Hawk"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fifty-nine, it brought out a smaller car, |the *Lark*. It sold well at first.",
+   "lines": [
+    "The",
+    "*Lark*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "But by nineteen sixty-one, |the losses were *back*. The comeback didn't last.",
+   "lines": [
+    "Losses",
+    "*return*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "In May nineteen sixty-two, Studebaker showed off the Avanti at the Indianapolis five hundred. It looked like nothing else on the road. People still love its shape.",
+   "item": "https://www.loc.gov/item/2016632067/",
+   "caption": "A 1963 Studebaker Avanti"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't *enough*.",
+   "lines": [
+    "Not",
+    "*enough*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "In December nineteen sixty-three, |Studebaker closed its South Bend *plant*. After more than a hundred years in South Bend.",
+   "lines": [
+    "December",
+    "*1963*"
+   ],
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "South Bend had been a factory town for generations, with workers like these heading out at noon in nineteen fourteen. And Studebaker was at the heart of it.",
+   "item": "https://www.loc.gov/item/2018673861/",
+   "caption": "Factory workers, South Bend, 1914"
+  },
+  {
+   "type": "card",
+   "say": "Thousands lost their jobs. |One local report says the closing had a devastating effect on South *Bend*. And it wasn't just the jobs.",
+   "lines": [
+    "A town",
+    "*hurt*"
+   ],
+   "source": "WBND ABC57 South Bend, The rise and fall of Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Studebaker kept making some cars in Hamilton, Ontario, in Canada. Here's one of its nineteen sixty-four models. But it was a small operation now.",
+   "item": "https://www.loc.gov/item/2016632201/",
+   "caption": "A 1964 Studebaker Daytona"
+  },
+  {
+   "type": "stat",
+   "say": "In its last year, it built just |eight thousand nine hundred forty-seven *cars*. Back in nineteen fifty, it sold four hundred thousand. Management wanted about twenty thousand a year, and buyers just weren't there.",
+   "kicker": "Cars built, 1966",
+   "value": 8947,
+   "label": "the last year",
+   "tone": "red",
+   "source": "Jalopnik, the last Studebaker, 1966"
+  },
+  {
+   "type": "photo",
+   "say": "And on March sixteenth, nineteen sixty-six, the very last one rolled off the line. A turquoise and white Cruiser. It's in the Studebaker museum now.",
+   "item": "https://www.loc.gov/item/2016632200/",
+   "caption": "The last Studebaker, a 1966 Cruiser"
+  },
+  {
+   "type": "stat",
+   "say": "That ended a story that had run for |a hundred fourteen *years*. That's from a blacksmith shop before the Civil War, all the way to the jet age.",
+   "kicker": "Studebaker's run",
+   "value": 114,
+   "label": "years",
+   "tone": "gold",
+   "source": "Smithsonian Libraries, From Horses to Horsepower: Studebaker"
+  },
+  {
+   "type": "chapter",
+   "say": "But for the workers, the worst part came with the closing in South Bend. |The |*pensions*. Here's where the story turns from a company's troubles to its workers' troubles.",
+   "number": 4,
+   "title": "The pensions",
+   "line": "1963 to *1974*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "When Studebaker shut the South Bend plant, |it also ended its pension *plan*. Now came the question of who'd get paid.",
+   "lines": [
+    "Plan",
+    "*ended*"
+   ],
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "And the plan didn't have enough money |to pay everyone what they'd been *promised*. Somebody was going to lose.",
+   "lines": [
+    "Too",
+    "*little*"
+   ],
+   "source": "US Department of Labor, ERISA timeline, Studebaker plant closes"
+  },
+  {
+   "type": "stat",
+   "say": "Workers who had reached the retirement age of sixty were paid first. About |three thousand six hundred of them got their full *pensions*. That was the good news.",
+   "kicker": "Retirees paid in full",
+   "value": 3600,
+   "label": "age sixty and up",
+   "tone": "teal",
+   "source": "US Department of Labor, ERISA timeline, Studebaker plant closes"
+  },
+  {
+   "type": "share",
+   "say": "Workers still on the job, many with decades of service, got only about |fifteen percent of what they'd *expected*. Imagine working thirty years and getting fifteen cents on the dollar.",
+   "title": "What active workers got",
+   "value": 15,
+   "label": "about, of what they expected",
+   "tone": "red",
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "And nearly |three thousand workers got nothing at *all*. Nothing.",
+   "kicker": "Workers who got nothing",
+   "value": 3000,
+   "label": "nearly",
+   "tone": "red",
+   "source": "US Department of Labor, ERISA timeline, Studebaker plant closes"
+  },
+  {
+   "type": "card",
+   "say": "Many of them were under forty. |Their pensions were simply *gone*. Years of work on the line, and nothing to show for it when they retired.",
+   "lines": [
+    "Simply",
+    "*gone*"
+   ],
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "In Washington, a senator from New York named Jacob Javits took up their cause. He'd spend years pushing for pension reform, long after the Studebaker plant had gone quiet.",
+   "item": "https://www.loc.gov/item/2006685064/",
+   "caption": "Jacob Javits at his desk"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixty-seven, he introduced a bill |to protect workers' *pensions*. It didn't pass. Not then.",
+   "lines": [
+    "The Javits",
+    "*bill*"
+   ],
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "It took years. |But in nineteen seventy-four, Congress passed the Employee Retirement Income Security *Act*. People call it ERISA.",
+   "lines": [
+    "ERISA",
+    "*1974*"
+   ],
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Javits was still in the Senate that year, when this picture was taken. The fight had taken more than a decade.",
+   "item": "https://www.loc.gov/item/2020731365/",
+   "caption": "Senator Jacob Javits, 1974"
+  },
+  {
+   "type": "card",
+   "say": "The law set rules for how private pensions are run. |And it created a new government agency to back them *up*. So if a company's pension plan fails, workers aren't left with nothing.",
+   "lines": [
+    "A pension",
+    "*backstop*"
+   ],
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "card",
+   "say": "It's called the Pension Benefit Guaranty *Corporation*. It's been around for more than fifty years, and it still takes over pension plans that fail.",
+   "lines": [
+    "The",
+    "*PBGC*"
+   ],
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "stat",
+   "say": "Today it protects the pensions of about |thirty million *Americans*. In plans run by single companies, and in plans shared by many employers.",
+   "kicker": "People it protects",
+   "value": 30,
+   "suffix": " million",
+   "label": "workers, retirees, families",
+   "tone": "teal",
+   "source": "Pension Benefit Guaranty Corporation, Studebaker"
+  },
+  {
+   "type": "photo",
+   "say": "Studebaker's old cars now sit in a museum in South Bend. Wagons, carriages and cars, all in one place.",
+   "item": "https://www.loc.gov/item/2016632203/",
+   "caption": "The Studebaker Museum, South Bend"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen fifty-two, the blacksmith shop. |Nineteen oh two, the first car. |Nineteen sixty-three, the plant closes. And |nineteen seventy-four, the pension *law*.",
+   "title": "Studebaker, start to finish",
+   "events": [
+    {
+     "year": "1852",
+     "text": "Blacksmith shop"
+    },
+    {
+     "year": "1902",
+     "text": "First car"
+    },
+    {
+     "year": "1963",
+     "text": "Plant closes"
+    },
+    {
+     "year": "1974",
+     "text": "Pension law"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |A great past doesn't guarantee a future. |Small makers fight a tough fight. And |a promise is only as good as the money behind *it*. Studebaker's workers learned the last one the hard way.",
+   "title": "Three lessons from Studebaker",
+   "points": [
+    "The past is no *guarantee*",
+    "Small makers, *tough fight*",
+    "Promises need *money*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Studebaker built wagons for Lincoln's time and cars for the jet age. Its biggest legacy may be the law its workers' loss inspired. Not bad for a company that started with sixty-eight dollars.",
+   "item": "https://www.loc.gov/item/2016632081/",
+   "caption": "The Centennial Wagon, Studebaker Museum"
+  }
+ ]
+}
