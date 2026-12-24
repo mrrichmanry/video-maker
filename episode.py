@@ -18,6 +18,34 @@ ROOT = Path(__file__).resolve().parent
 CFG = json.loads((ROOT / "channel.json").read_text(encoding="utf-8"))
 MUSIC = (ROOT / "music/CREDITS.txt").read_text(encoding="utf-8").strip() if (ROOT / "music/CREDITS.txt").exists() else ""
 FREE = re.compile(r"no known (copyright )?restrictions|public domain", re.I)
+# Wikimedia Commons: only public domain, CC0 and plain CC BY (credited in the description), never share-alike, non-commercial or no-derivatives
+OPEN = re.compile(r"^(public domain|pd\b.*|cc0( 1\.0)?|cc[ -]by[ -](1\.0|2\.0|2\.5|3\.0|4\.0)( [a-z]{2,3})?)$", re.I)
+COMMONS = re.compile(r"https://commons\.wikimedia\.org/wiki/(File:[^\s?#]{3,200})")
+UA = {"User-Agent": "video-maker-bot/1.0 (educational history videos)"}
+
+
+def keyof(item):
+    """the short name a photo goes by on disk: the library's number, or wc- and a hash of the Commons file name"""
+    m = COMMONS.match(item or "")
+    if m:
+        import hashlib
+        return "wc-" + hashlib.sha1(urllib.parse.unquote(m[1]).replace(" ", "_").encode()).hexdigest()[:14]
+    return (item or "").rstrip("/").split("/")[-1]
+
+
+def commons_info(titles):
+    """license, author and a large image address for Commons files, straight from Commons"""
+    out = {}
+    for k in range(0, len(titles), 40):
+        q = urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 2200, "titles": "|".join(titles[k:k + 40])})
+        d = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=0.6))
+        for pg in d.get("query", {}).get("pages", {}).values():
+            ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {}); val = lambda f: re.sub(r"<[^>]+>", "", str(md.get(f, {}).get("value", ""))).strip()
+            lic, restr = val("LicenseShortName"), val("Restrictions")
+            ok = bool(OPEN.match(lic)) and not re.search(r"trademark|insignia", restr, re.I) and ii.get("mime") in ("image/jpeg", "image/png", "image/tiff")
+            out[pg["title"].replace(" ", "_")] = {"title": (val("ObjectName") or pg["title"][5:])[:120], "rights": f"Commons: {lic}" + (" (ok)" if ok else " (not usable)"),
+                "url": ii.get("thumburl") or ii.get("url"), "page": ii.get("descriptionurl", ""), "credit": f"{val('Artist')[:80] or 'unknown author'}, {lic}", "ok": ok}
+    return out
 
 
 # ---------- scene rules: read by the writer (python episode.py rules) and enforced here ----------
@@ -51,7 +79,7 @@ ATLAS_KEYS = set(ATLAS_MAIN) | {"tone", "from", "label", "sub", "kind", "count",
 ATLAS_TONES = ["red", "gold", "teal", "ink", "blue", "gray", "green", "white"]
 VALUES = {"hook": list(HOOKS), "tone": ["red", "gold", "teal", "ink"], "icon": ["person", "house", "store", "factory", "truck"], "look": ["print", "cut", "full"], "reader": ["man", "woman"], "pile": ["bill", "box"], "mood": ["light", "tense", "slow"]}
 COMMON = ("type", "say", "source", "beat", "pace", "mood")
-NOTES = """Hard rules for YouTube: pictures are only real archive photos from the Library of Congress and maps drawn from Natural Earth, never an AI-generated picture of the past. Every fact is checked against a page listed in "links" ({name, url}, at least 3 for a clean episode), and anything that can't be checked is cut. Each clean episode changes its hook, its opening and its shape from the ones before (python episode.py check tells you). The description ends with the sources, the photo credits and "Narration: synthetic voice." on its own.
+NOTES = """Hard rules for YouTube: pictures are only real photos: the Library of Congress, or Wikimedia Commons files that are public domain (U.S. government works such as NASA, NOAA, USGS, NIH, FBI, DOJ), CC0 or plain CC BY, checked against Commons at build time and credited in the description; maps come from Natural Earth; science can be explained with drawn diagrams. Never an AI-generated picture of a real place, event or person. For living people: only well-documented facts with a source, no guessing at motives or crimes that a court or official record does not state, no made-up likeness. Commons searches: "commons:words" in find. Every fact is checked against a page listed in "links" ({name, url}, at least 3 for a clean episode), and anything that can't be checked is cut. Each clean episode changes its hook, its opening and its shape from the ones before (python episode.py check tells you). The description ends with the sources, the photo credits and "Narration: synthetic voice." on its own.
 Every scene has "type" and "say". Optional: "source" (needed for figures and quotations), "beat": true (a pause after this line, for a joke or a hard fact), "pace": "slow" or "fast", "mood": "light", "tense" or "slow" (the music from this scene on, set it on the first scene and wherever the story turns, usually on a chapter).
 In say: *word* is stressed. | marks the moment something appears, right before the word that names it: one per bar, event, point, stack or second card line, in the same order.
 In lines, title and points: *word* gets a highlighter, ~word~ is crossed out with a marker.
@@ -201,8 +229,8 @@ def check_scene(s, i):
         out.append(f"{at}: needs a source")
     if len(str(s.get("source") or "")) > 90:
         out.append(f"{at}: source over 90 characters")
-    if t == "photo" and not re.fullmatch(r"https://www\.loc\.gov/item/[\w.-]+/?", str(s.get("item"))):
-        out.append(f"{at}: item must look like https://www.loc.gov/item/2017745678/")
+    if t == "photo" and not (re.fullmatch(r"https://www\.loc\.gov/item/[\w.-]+/?", str(s.get("item"))) or COMMONS.fullmatch(str(s.get("item")))):
+        out.append(f"{at}: item must look like https://www.loc.gov/item/2017745678/ or https://commons.wikimedia.org/wiki/File:Name.jpg")
     if out:
         return out
     if t != "quote":
@@ -240,7 +268,7 @@ def check_episode(ep):
     if not isinstance(ep, dict) or not isinstance(ep.get("scenes"), list):
         return ["needs an object with a scenes list"]
     out = bad({k: ep.get(k) for k in ("title", "description", "tags", "thumb", "thumb_item")},
-              {"title": "s90", "description": "s3500", "tags": ["s40", 3, 15], "thumb": ["s16", 1, 3], "thumb_item": "s80"}, "episode")
+              {"title": "s90", "description": "s3500", "tags": ["s40", 3, 15], "thumb": ["s16", 1, 3], "thumb_item": "s250"}, "episode")
     sc = ep["scenes"]
     out += [e for i, s in enumerate(sc) for e in check_scene(s, i)]
     links = ep.get("links", [])  # the pages the facts were checked against, listed in the description
@@ -319,6 +347,22 @@ def index():
 def find(words):
     cells, known = [], index()
     for w in words:
+        if w.startswith("commons:"):  # Wikimedia Commons, for recent and science topics the library doesn't cover
+            print(f"\n{w}")
+            try:
+                q = urllib.parse.urlencode({"action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 20, "srsearch": w[8:].strip() + " filetype:bitmap"})
+                titles = [x["title"].replace(" ", "_") for x in json.loads(get("https://commons.wikimedia.org/w/api.php?" + q, wait=0.6))["query"]["search"]]
+                info = commons_info(titles)
+            except (urllib.error.HTTPError, urllib.error.URLError) as e:
+                print(f"  skipped, Commons answered {e}"); continue
+            for t in titles:
+                h = info.get(t)
+                if not h or not h["ok"] or not h["url"]:
+                    continue
+                item = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(t); key = keyof(item)
+                known[key] = {k: h[k] for k in ("title", "rights", "url", "page", "credit")} | {"file": t}
+                cells.append((len(cells), h["url"].replace("2200px", "320px"))); print(f"  [{cells[-1][0]}] {item}  {h['credit'][:60]}  {h['title'][:60]}")
+            continue
         url = "https://www.loc.gov/photos/?" + urllib.parse.urlencode({"q": w, "fo": "json", "c": 15, "at": "results"})
         print(f"\n{w}")
         try:
@@ -346,9 +390,16 @@ def find(words):
     INDEX.write_text(json.dumps(known, indent=0, ensure_ascii=False), encoding="utf-8")
 
 
-def fetch(key, known, i="?"):
-    """the photo itself, from the cache or from the library, and only if it is free to use"""
-    f = ROOT / f".photos/{key}.jpg"; f.parent.mkdir(exist_ok=True)
+def fetch(item, known, i="?"):
+    """the photo itself, from the cache, the library or Commons, and only if it is free to use"""
+    key = keyof(item); f = ROOT / f".photos/{key}.jpg"; f.parent.mkdir(exist_ok=True)
+    m = COMMONS.match(item)
+    if m and not f.exists():  # Commons licenses are read again at build time, never trusted from the index alone
+        t = urllib.parse.unquote(m[1]).replace(" ", "_"); h = commons_info([t]).get(t)
+        if not h or not h["ok"] or not h["url"]:
+            raise SystemExit(f"scene {i}: {item} is not free to use here: {h and h['rights']}")
+        known[key] = {k: h[k] for k in ("title", "rights", "url", "page", "credit")} | {"file": t}; INDEX.write_text(json.dumps(known, indent=0, ensure_ascii=False), encoding="utf-8")
+        f.write_bytes(get(h["url"], wait=0.5)); return f
     if not f.exists():
         hit = known.get(key)
         if not hit:
@@ -381,7 +432,7 @@ def look(keys):
     import pictures
     known, sheet = index(), Image.new("RGB", (1240, 470 * len(keys)), "#FFC72C")
     for n, key in enumerate(keys):
-        key = key.rstrip("/").split("/")[-1]; im = pictures.clean(fetch(key, known)); cut = scissors(key, im)
+        item = key if key.startswith("https://") else f"https://www.loc.gov/item/{key.rstrip('/').split('/')[-1]}/"; key = keyof(item); im = pictures.clean(fetch(item, known)); cut = scissors(key, im)
         im = im.convert("RGB"); d = ImageDraw.Draw(im)
         for k in range(1, 10):
             c = "#FF3C28" if k == 5 else "#FFC828"
@@ -444,7 +495,7 @@ def photos(ep, name):
     jobs = [(i, s) for i, s in enumerate(ep["scenes"]) if s["type"] == "photo"]
     ep["thumb_photo"] = {"type": "photo", "item": ep["thumb_item"], "look": "cut"}
     for i, s in jobs + [("thumbnail", ep["thumb_photo"])]:
-        key = s["item"].rstrip("/").split("/")[-1]; im = pictures.clean(fetch(key, known, i)); s["look"] = s.get("look", "print")
+        key = keyof(s["item"]); im = pictures.clean(fetch(s["item"], known, i)); s["look"] = s.get("look", "print")
         im.save(pub / f"{key}.jpg", quality=90); s |= {"img": f"{name}/{key}.jpg", "iw": im.width, "ih": im.height}
         if ep.get("style") == "clean":  # the soft background of the clean look, blurred once here and not on every frame
             from PIL import ImageFilter
@@ -461,7 +512,7 @@ def photos(ep, name):
     design(ep, name)
     for i, s in jobs:
         if s["look"] == "full":
-            key = s["item"].rstrip("/").split("/")[-1]; pictures.poster(Image.open(pub / f"{key}.jpg"), *INKS[s["main"]]).save(pub / f"{key}.p.jpg", quality=88); s["poster"] = f"{name}/{key}.p.jpg"
+            key = keyof(s["item"]); pictures.poster(Image.open(pub / f"{key}.jpg"), *INKS[s["main"]]).save(pub / f"{key}.p.jpg", quality=88); s["poster"] = f"{name}/{key}.p.jpg"
     for i, s in enumerate(ep["scenes"]):
         if s.get("over"):
             s["under"] |= {q: v for q, v in ep["scenes"][i - 1].items() if q in ("poster",)}
@@ -533,14 +584,16 @@ def papers(ep, name, d):
     """thumbnail and upload text"""
     make.thumbnail(ep, d / "t.png"); Image.open(d / "t.png").convert("RGB").save(d / f"{name}.jpg", quality=92); (d / "t.png").unlink()  # YouTube takes thumbnails up to 2 MB
     times = "\n".join(["0:00 Intro"] + [f"{int(s['start'] // 60)}:{int(s['start'] % 60):02} {s['title']}" for s in ep["scenes"] if s["type"] == "chapter"])
-    credits = "\n".join(sorted({s["item"] for s in ep["scenes"] if s["type"] == "photo"}))
+    known = index(); items = list(dict.fromkeys([s["item"] for s in ep["scenes"] if s["type"] == "photo"] + [ep["thumb_item"]]))
+    credits = "\n".join(sorted(i for i in items if not COMMONS.match(i))) + "".join(f"\n{known.get(keyof(i), {}).get('title', '')}: {known.get(keyof(i), {}).get('credit', '')}, via Wikimedia Commons, {i}" for i in items if COMMONS.match(i))
+    where = "Library of Congress" + (" and Wikimedia Commons (public domain or CC BY, credited below)" if any(COMMONS.match(i) for i in items) else "")
     shown = list(dict.fromkeys(p.strip(" .") for s in ep["scenes"] for p in re.split(r";|\. (?=Our |Not |Area )", s.get("source") or "")))
     shown = list(dict.fromkeys(re.sub(r"^Estimate: ", "", p) for p in shown if p and not re.match(r"Our calc|Not adj|Area shows", p)))
     shown = "; ".join(p for p in shown if not any(q != p and q.startswith(p) for q in shown))  # "Time" adds nothing next to "Time, August 1984"
     links = "\n".join(f"{x['name']}: {x['url']}" for x in ep.get("links", []))
     maps = "Maps: Natural Earth, public domain (naturalearthdata.com). Borders are today's unless the video says otherwise.\n" if any(s["type"] in ("atlas", "front", "map") for s in ep["scenes"]) else ""
     text = (f"{ep['title']}\n\n{ep['description']}\n\n{times}\n\nSources shown in the video: {shown}\n" + (f"\nSources:\n{links}\n" if links else "")
-            + f"\nPhotos: Library of Congress, real archive images with no known restrictions. No AI-generated pictures are used.\n{credits}\n\n{maps}{MUSIC}\nNarration: synthetic voice.")
+            + f"\nPhotos: {where}, real images free to use. No AI-generated pictures are used.\n{credits.strip()}\n\n{maps}{MUSIC}\nNarration: synthetic voice.")
     if len(text) - len(ep["title"]) > 5000:
         raise SystemExit("description and credits are over the 5,000 characters YouTube allows")
     (d / "upload.txt").write_text(f"{text}\n\n----- tags -----\n{', '.join(ep['tags'])}\n", encoding="utf-8")

@@ -5,6 +5,9 @@ Writers without access to the Library of Congress use the `scout` workflow: it r
 
 Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of which scout runs about 300. Note: render.yml now deletes each episode's frames before the next one (a two-episode run filled the runner disk on Dec 23). Quotes need 4+ words or the voice check fails. Narration now needs about 1,930+ words to clear 10 minutes safely (Brooklyn Bridge at 1,823 words came out 9:51, Liberty Bonds at 1,826 came out 9:55). Free limit 2,000 a month; stop new renders near 1,850.
 
+## New topic families (Dec 24, Ryan)
+Mixed in with the history episodes: stories from 2000 to now that people talked about, told as a mystery (what happened, why, what came next); episodes built around one person; events; science explained. Pictures for these can also come from Wikimedia Commons, but only public domain (U.S. government works: NASA, NOAA, USGS, NIH, DOJ and others), CC0 or plain CC BY. Commons licenses are read from the Commons API when searching and again at build time, and each Commons picture is credited (title, author, license, link) in the description. Share-alike, non-commercial and no-derivatives files are refused. Living people: documented facts with sources only, no speculation, no fake likeness.
+
 ## YouTube policy safeguards (Dec 24)
 Ryan worries about anti-AI callout channels and YouTube's July 2026 rule on mass-produced, templated videos. From now on:
 - upload.txt ends with a Sources list (the pages each fact was checked against, from the episode's `links`), the Library of Congress photo links, the Natural Earth map credit, and the line "Narration: synthetic voice."
