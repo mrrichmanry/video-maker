@@ -1,0 +1,691 @@
+{
+ "title": "Western Union Sent 200 Million Telegrams in 1929. In 2005, It Sent 20,000.",
+ "description": "Western Union began in 1851 as the New York and Mississippi Valley Printing Telegraph Company, finished the first coast-to-coast telegraph line in 1861, and handled about 200 million telegrams at its 1929 peak. Phones, radio and cheap long distance calls slowly killed the telegram, and Western Union sent its last one in January 2006. What saved the company was a side business it started in 1871: sending money.\n\nSources: Smithsonian Western Union Telegraph Company Records; Live Science; Computerworld; ANSI; encyclopedia.com.\nPhotos: Library of Congress, no known restrictions (including Lewis Hine's National Child Labor Committee photos).",
+ "tags": [
+  "Western Union",
+  "telegraph",
+  "telegram",
+  "Samuel Morse",
+  "Jay Gould",
+  "business history",
+  "American history",
+  "money transfer"
+ ],
+ "thumb": [
+  "200 million",
+  "to 20,000"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2018676555/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "For more than a hundred years, if you had urgent news, you sent it through Western Union. A birth, a death, a job offer, a deal. It'd come as a telegram.",
+   "item": "https://www.loc.gov/item/2017760260/",
+   "caption": "A Western Union telegram, 1935",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen twenty-nine, Western Union handled |two hundred million *telegrams*. That's more than one and a half for every American alive at the time.",
+   "kicker": "Telegrams in 1929",
+   "value": 200,
+   "suffix": " million",
+   "label": "at the peak",
+   "tone": "gold",
+   "source": "Computerworld, Western Union sends its last telegram, 2006"
+  },
+  {
+   "type": "stat",
+   "say": "By two thousand five, it was down to |twenty *thousand*. That's one telegram for every ten thousand it used to send.",
+   "kicker": "Telegrams in 2005",
+   "value": 20000,
+   "label": "that's all",
+   "tone": "red",
+   "source": "Computerworld, Western Union sends its last telegram, 2006"
+  },
+  {
+   "type": "card",
+   "say": "And on January twenty-seventh, two thousand six, |Western Union stopped sending telegrams for *good*. The age of the telegram was over, and it wasn't coming back.",
+   "lines": [
+    "The last",
+    "*telegram*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "card",
+   "say": "But the company didn't die. |It found something else to *send*. And that's why you've still heard of it today.",
+   "lines": [
+    "Something",
+    "*else*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The wire. |The giant. |The messengers. And |the *money*. It's the story of a company that wired a whole country, and then had to figure out what to do when nobody needed the wire anymore.",
+   "title": "Western Union, start to finish",
+   "points": [
+    "The *wire*",
+    "The *giant*",
+    "The *messengers*",
+    "The *money*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a painter who became an inventor. |The |*wire*.",
+   "number": 1,
+   "title": "The wire",
+   "line": "1844 to *1866*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "This is Samuel Morse, photographed in eighteen forty-four. Before the telegraph, he was a painter. And in eighteen forty-four, he sent a famous message.",
+   "item": "https://www.loc.gov/item/2004664135/",
+   "caption": "Samuel Morse, 1844"
+  },
+  {
+   "type": "quote",
+   "say": "What hath God wrought.",
+   "text": "What hath God wrought.",
+   "by": "Samuel Morse's first telegram, May 24, 1844",
+   "reader": "man",
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "photo",
+   "say": "Morse lived to see his invention spread across the world. Here he is later in life, wearing the medals he'd been given.",
+   "item": "https://www.loc.gov/item/2016647518/",
+   "caption": "Samuel Morse, 1872"
+  },
+  {
+   "type": "card",
+   "say": "He sent it from Washington to Baltimore, on May twenty-fourth, eighteen forty-*four*. About forty miles, in an instant.",
+   "lines": [
+    "Washington to",
+    "*Baltimore*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "photo",
+   "say": "Messages went out as dots and dashes. This chart from eighteen seventy-seven shows Morse's alphabet and his machine. Skilled operators could tap them out very fast.",
+   "item": "https://www.loc.gov/item/2006691784/",
+   "caption": "Morse apparatus and alphabet, 1877"
+  },
+  {
+   "type": "card",
+   "say": "Soon, telegraph companies were popping up everywhere. |And in April eighteen fifty-one, one more was organized in Albany, New *York*. Lots of small companies, each with its own lines.",
+   "lines": [
+    "Albany",
+    "*1851*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "card",
+   "say": "It had a long name. |The New York and Mississippi Valley Printing Telegraph *Company*. Try saying that three times fast. You can't.",
+   "lines": [
+    "Quite a",
+    "*name*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "photo",
+   "say": "Printing telegraphs typed messages out as letters, so nobody had to decode the dots and dashes. This one's from nineteen oh eight.",
+   "item": "https://www.loc.gov/item/96515694/",
+   "caption": "A printing telegraph, 1908"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen fifty-six, it changed that name to something shorter. |Western Union Telegraph *Company*. That's much better.",
+   "lines": [
+    "Western",
+    "*Union*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "card",
+   "say": "And in December eighteen fifty-seven, |it paid its stockholders their first *dividend*. The business was working, and investors were starting to see the telegraph as a real business.",
+   "lines": [
+    "First",
+    "*dividend*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "photo",
+   "say": "The new name meant just what it said. The union of western telegraph lines into one system. This envelope is from around eighteen sixty-one.",
+   "item": "https://www.loc.gov/item/2013645798/",
+   "caption": "A Western Union envelope, 1861"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen sixty, Congress passed the Pacific Telegraph Act, |to string a line all the way to *California*. Back then, news from the East Coast could take days or weeks to reach the West.",
+   "lines": [
+    "Coast to",
+    "*coast*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "card",
+   "say": "Western Union's Hiram Sibley was the only bidder left. |So he won the contract by *default*. His Pacific Telegraph company built west from Omaha.",
+   "lines": [
+    "By",
+    "*default*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "photo",
+   "say": "The line was finished in October eighteen sixty-one, in the first year of the Civil War. For the first time, a message could cross the continent in minutes. And the war ran on telegraph wires too.",
+   "item": "https://www.loc.gov/item/94510098/",
+   "caption": "The Army telegraph, 1863"
+  },
+  {
+   "type": "photo",
+   "say": "Army operators sent orders and news from the front, like these two young men at Petersburg in eighteen sixty-four. The telegraph had gone to war.",
+   "item": "https://www.loc.gov/item/2018666660/",
+   "caption": "Telegraph operators, Petersburg, 1864"
+  },
+  {
+   "type": "stat",
+   "say": "By eighteen sixty-one, most American telegraph lines had been merged into just |six *systems*. And the mergers weren't done.",
+   "kicker": "Telegraph systems, 1861",
+   "value": 6,
+   "label": "big ones",
+   "tone": "teal",
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "card",
+   "say": "And in eighteen sixty-six came the final merger. |Western Union was the *one*. It'd become the biggest telegraph company in the country, and it wasn't close.",
+   "lines": [
+    "The last one",
+    "*standing*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "chapter",
+   "say": "Now Western Union had the country wired. |The |*giant*.",
+   "number": 2,
+   "title": "The giant",
+   "line": "1866 to *1929*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "It moved its main office from Rochester to New York City. And in eighteen seventy-five, it moved into this building on Broadway. It was a grand building for a grand company.",
+   "item": "https://www.loc.gov/item/2018646901/",
+   "caption": "Western Union building, New York, 1875"
+  },
+  {
+   "type": "photo",
+   "say": "Inside, rows and rows of operators sent and received messages from all over the country. This was the nerve center of American communication.",
+   "item": "https://www.loc.gov/item/2002706683/",
+   "caption": "The operating room, New York, 1875"
+  },
+  {
+   "type": "card",
+   "say": "Western Union also sent stock prices. |It brought out the first successful stock *ticker*. Prices from the exchange could reach brokers' offices almost as fast as trades were made.",
+   "lines": [
+    "The stock",
+    "*ticker*"
+   ],
+   "source": "ANSI blog, Western Union's last telegram"
+  },
+  {
+   "type": "card",
+   "say": "And the young man who invented it worked for Western Union. |His name was Thomas *Edison*. He'd go on to invent a lot of other things too.",
+   "lines": [
+    "Thomas",
+    "*Edison*"
+   ],
+   "source": "ANSI blog, Western Union's last telegram"
+  },
+  {
+   "type": "photo",
+   "say": "Ticker machines like these, at the New York Stock Exchange in nineteen twenty-two, would print prices on long paper tape. That's where the ticker tape parade got its name.",
+   "item": "https://www.loc.gov/item/2013647238/",
+   "caption": "Ticker machines, New York Stock Exchange, 1922"
+  },
+  {
+   "type": "photo",
+   "say": "Decades later, brokers still read prices off ticker tape, like these two men in nineteen sixty-one. That tape started with a Western Union machine.",
+   "item": "https://www.loc.gov/item/2026165522/",
+   "caption": "Reading ticker tape, 1961"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen seventy-one, Western Union started something else. |You could send *money*. Wire money to someone, and they could pick it up at an office far away. Remember that. It matters later.",
+   "lines": [
+    "Send",
+    "*money*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen seventy-three, it went overseas. |It bought most of the International Ocean Telegraph *Company*. Now Western Union wasn't just American anymore.",
+   "lines": [
+    "Going",
+    "*overseas*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "photo",
+   "say": "Telegraph poles like these, strung with wire, lined railroads and roads across the country. They carried messages day and night.",
+   "item": "https://www.loc.gov/item/90710538/",
+   "caption": "Telegraph poles, 1916"
+  },
+  {
+   "type": "photo",
+   "say": "Then came a man who knew how to scare a stock. Jay Gould. This cartoon from eighteen eighty-three jokes about what he'd do if he ran the underworld. Gould was one of the most feared financiers of his time, and he wanted Western Union.",
+   "item": "https://www.loc.gov/item/96500423/",
+   "caption": "Monopoly in Hades, Puck, 1883"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen seventy-nine, Gould bought the New York World newspaper. |And he used it to cast doubt on Western Union's *finances*. It's a ruthless plan, and it worked.",
+   "lines": [
+    "Gould's",
+    "*newspaper*"
+   ],
+   "source": "Encyclopedia of World Biography, Jay Gould (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "When the stock fell, |Gould moved in and took *control*. Now Gould controlled America's biggest telegraph company.",
+   "lines": [
+    "Gould takes",
+    "*control*"
+   ],
+   "source": "Encyclopedia of World Biography, Jay Gould (encyclopedia.com)"
+  },
+  {
+   "type": "stat",
+   "say": "In eighteen eighty-four, Western Union was one of the |eleven stocks in the very first Dow Jones *average*. That's how important it was.",
+   "kicker": "The first Dow stocks",
+   "value": 11,
+   "label": "Western Union was one",
+   "tone": "gold",
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "photo",
+   "say": "Its offices were everywhere, on busy corners in town after town, like this one in nineteen thirteen. If you needed to send news fast, you walked in and filled out a form.",
+   "item": "https://www.loc.gov/item/2016853146/",
+   "caption": "A Western Union office, 1913"
+  },
+  {
+   "type": "card",
+   "say": "But a new invention was ringing. |The *telephone*. And this one let you hear the other person's voice.",
+   "lines": [
+    "Ring",
+    "*ring*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "In nineteen oh eight, the phone company, AT and T, |actually took control of Western *Union*. The new business had bought the old one.",
+   "lines": [
+    "AT and T",
+    "*takes over*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "photo",
+   "say": "Telegrams kept flowing anyway. Operators like this woman, photographed in nineteen twenty-three, typed them out on machines.",
+   "item": "https://www.loc.gov/item/2016892061/",
+   "caption": "Sending a telegram, 1923"
+  },
+  {
+   "type": "card",
+   "say": "It let go again in nineteen *thirteen*. Western Union was on its own again, and it'd have to fight the phone by itself.",
+   "lines": [
+    "Let go",
+    "*1913*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fourteen, Western Union came up with something new again. |The first consumer charge *card*. That's decades before the credit cards we use today.",
+   "lines": [
+    "A charge",
+    "*card*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "photo",
+   "say": "And the business kept growing. Its New York headquarters moved again in nineteen thirty, to this tower in lower Manhattan.",
+   "item": "https://www.loc.gov/item/00652423/",
+   "caption": "Western Union building, New York, 1931"
+  },
+  {
+   "type": "chapter",
+   "say": "Every one of those telegrams had to reach somebody's door. |The |*messengers*.",
+   "number": 3,
+   "title": "The messengers",
+   "line": "1900 to *1945*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Telegrams were carried the last mile by messengers. Often on bicycles. Often very young. You'd hear a knock, and there'd be a kid in a cap, holding an envelope.",
+   "item": "https://www.loc.gov/item/2018676555/",
+   "caption": "Western Union messengers, Norfolk, 1911"
+  },
+  {
+   "type": "photo",
+   "say": "The photographer Lewis Hine took this picture in Cincinnati in nineteen oh eight. A Western Union messenger boy, leaving the office. He photographed messenger boys in city after city.",
+   "item": "https://www.loc.gov/item/2018673660/",
+   "caption": "A messenger boy, Cincinnati, 1908"
+  },
+  {
+   "type": "stat",
+   "say": "Hine was documenting child labor. One of the boys he photographed in nineteen thirteen was just |fourteen years *old*.",
+   "kicker": "Messenger 43's age",
+   "value": 14,
+   "label": "years old",
+   "tone": "red",
+   "source": "Library of Congress, Lewis Hine photo captions"
+  },
+  {
+   "type": "photo",
+   "say": "Hine's notes say that boy worked until ten thirty at night. That's a long day for a fourteen year old.",
+   "item": "https://www.loc.gov/item/2018677591/",
+   "caption": "Messenger number 43, 1913"
+  },
+  {
+   "type": "stat",
+   "say": "And some were even younger. In Danville, Virginia, Hine noted that the smallest boy, Western Union number five, was only |ten years *old*.",
+   "kicker": "Messenger 5's age",
+   "value": 10,
+   "label": "years old",
+   "tone": "red",
+   "source": "Library of Congress, Lewis Hine photo captions"
+  },
+  {
+   "type": "photo",
+   "say": "These are messenger boys in Indianapolis in nineteen oh eight, with the bicycles they rode all over town, in all kinds of weather.",
+   "item": "https://www.loc.gov/item/2018673688/",
+   "caption": "Messenger boys, Indianapolis, 1908"
+  },
+  {
+   "type": "photo",
+   "say": "Western Union also had messenger girls, like these at the Capitol in nineteen twenty-five. Right at the center of power.",
+   "item": "https://www.loc.gov/item/2016841537/",
+   "caption": "Messenger girls at the Capitol, 1925"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty-nine, the telegram hit its *peak*. Two hundred million of them, carrying birthday wishes, business deals and bad news. Nobody knew it then, but it'd never be that big again.",
+   "lines": [
+    "The",
+    "*peak*"
+   ],
+   "source": "Computerworld, Western Union sends its last telegram, 2006"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty-three, it even brought out |the singing *telegram*. A messenger would show up and sing your message. You couldn't make that up.",
+   "lines": [
+    "A singing",
+    "*telegram*"
+   ],
+   "source": "Computerworld, Western Union sends its last telegram, 2006"
+  },
+  {
+   "type": "photo",
+   "say": "Singing telegrams lasted for decades. This one was delivered in Providence, Rhode Island, in nineteen seventy-nine, and somebody grabbed a camera.",
+   "item": "https://www.loc.gov/item/afc1991022_mb_020/",
+   "caption": "A singing telegram, 1979"
+  },
+  {
+   "type": "photo",
+   "say": "During World War Two, Western Union messengers included women like Dorothy Lutz, photographed in Washington in nineteen forty-three. In wartime, a lot of telegrams were sent.",
+   "item": "https://www.loc.gov/item/2017857380/",
+   "caption": "Dorothy Lutz, messenger, 1943"
+  },
+  {
+   "type": "card",
+   "say": "In wartime, a telegram at the door |could mean the worst news a family ever *got*. Many families learned of a son's death that way.",
+   "lines": [
+    "Bad",
+    "*news*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "These Western Union messengers in Washington were photographed that same year, waiting for the next envelope. Each one could hold good news or bad.",
+   "item": "https://www.loc.gov/item/2017857426/",
+   "caption": "Western Union messengers, Washington, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "Western Union had a rival for decades, the Postal Telegraph company. Here's one of its offices in nineteen hundred. The two fought over customers in city after city.",
+   "item": "https://www.loc.gov/item/2016816725/",
+   "caption": "A Postal Telegraph office, 1900"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen forty-five, |Western Union finally merged with its old rival, Postal *Telegraph*. Now there wasn't really any other telegraph company left.",
+   "lines": [
+    "Rivals",
+    "*merge*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "chapter",
+   "say": "But the world was finding faster ways to talk. |The |*money*.",
+   "number": 4,
+   "title": "The money",
+   "line": "1945 to *2006*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Telephones and radio were taking over. |And they were replacing the telegraph for most *Americans*. Why write a telegram when you can just pick up the phone?",
+   "lines": [
+    "Phones",
+    "*win*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "photo",
+   "say": "By the nineteen forties, even the telegraph office had telephone operators. These women worked at one in Washington in nineteen forty-three. The writing was on the wall.",
+   "item": "https://www.loc.gov/item/2017857433/",
+   "caption": "Phone operators at a telegraph office, 1943"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixty-three, it also set up Western Union International |as a separate *company*, to handle overseas messages.",
+   "lines": [
+    "Going",
+    "*global*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "card",
+   "say": "Western Union tried to keep up. |In nineteen sixty-four, it started using a microwave beam across the country |instead of land *lines*. It's hard to say they didn't try.",
+   "lines": [
+    "Microwave",
+    "*beam*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "stat",
+   "say": "And in nineteen seventy-four, it launched |Westar *one*. The first American satellite built just for communications.",
+   "kicker": "Westar satellite",
+   "value": 1,
+   "label": "the first of its kind in the US",
+   "tone": "teal",
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen eighty-two, |it even launched an email service, called *EasyLink*. Western Union was early to the internet age. But that wasn't enough.",
+   "lines": [
+    "Email in",
+    "*1982*"
+   ],
+   "source": "ANSI blog, Western Union's last telegram"
+  },
+  {
+   "type": "card",
+   "say": "But from the nineteen eighties on, long distance calls got cheap. |And telegram use kept *falling*. Fax machines and email didn't help either.",
+   "lines": [
+    "Cheap",
+    "*calls*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "photo",
+   "say": "But Western Union's offices had something a phone didn't. A counter, where you could hand over cash and have it picked up far away. That turned out to be worth more than the telegram itself.",
+   "item": "https://www.loc.gov/item/2016853148/",
+   "caption": "A Western Union office, 1913"
+  },
+  {
+   "type": "card",
+   "say": "What kept Western Union alive was that other business, |sending *money*. The money business it had started way back in eighteen seventy-one, long before anybody had heard of a telephone.",
+   "lines": [
+    "Money",
+    "*transfers*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety-four, Western Union's money business was bought by First Financial Management. |A year later, that company merged with First *Data*. Western Union was a part of a bigger company now.",
+   "lines": [
+    "Enter",
+    "*First Data*"
+   ],
+   "source": "Smithsonian, Western Union Telegraph Company Records"
+  },
+  {
+   "type": "stat",
+   "say": "By two thousand six, money transfers were bringing in about |three billion dollars a *year*. That's real money, a lot more than telegrams were ever going to bring in again.",
+   "kicker": "Money transfer revenue",
+   "value": 3,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "a year, about",
+   "tone": "gold",
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "bars",
+   "say": "The telegram had gone from |two hundred million a year, to just |twenty *thousand*. It's easy to see where this was going.",
+   "title": "Telegrams sent, thousands",
+   "items": [
+    {
+     "label": "1929",
+     "value": 200000,
+     "tone": "gold"
+    },
+    {
+     "label": "2005",
+     "value": 20,
+     "tone": "red"
+    }
+   ],
+   "source": "Computerworld, Western Union sends its last telegram, 2006"
+  },
+  {
+   "type": "card",
+   "say": "The last day to send a telegram was January twenty-sixth, two thousand *six*. After that, you couldn't send one anymore.",
+   "lines": [
+    "January",
+    "*2006*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "card",
+   "say": "One report says the last ten telegrams included birthday wishes, |and condolences on the death of a loved *one*. The same kind of messages people had been sending for a hundred and fifty years.",
+   "lines": [
+    "The last",
+    "*ten*"
+   ],
+   "source": "ANSI blog, Western Union's last telegram"
+  },
+  {
+   "type": "quote",
+   "say": "Dropping the telegram services was the last step in becoming a full-time financial services business.",
+   "text": "Dropping the telegram services was the last step in becoming a full-time financial services business.",
+   "by": "Colin Wheeler, Western Union spokesman",
+   "reader": "man",
+   "source": "Computerworld, Western Union sends its last telegram, 2006"
+  },
+  {
+   "type": "card",
+   "say": "And that same month, First Data said it would spin Western Union off, |as its own company again, on the stock *market*. Western Union was back on its own, as a company that moves money, not words.",
+   "lines": [
+    "On its",
+    "*own*"
+   ],
+   "source": "Live Science, Western Union stops sending telegrams, 2006"
+  },
+  {
+   "type": "photo",
+   "say": "This was Western Union's ocean cable building in New York, in nineteen twenty-one. Its wires once tied America to the world.",
+   "item": "https://www.loc.gov/item/00652683/",
+   "caption": "Western Union's ocean cable building, 1921"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen fifty-one, a telegraph company in Albany. |Eighteen sixty-one, coast to coast. |Nineteen twenty-nine, two hundred million telegrams. And |two thousand six, the *last*.",
+   "title": "Western Union, start to finish",
+   "events": [
+    {
+     "year": "1851",
+     "text": "Founded"
+    },
+    {
+     "year": "1861",
+     "text": "Coast to coast"
+    },
+    {
+     "year": "1929",
+     "text": "200M telegrams"
+    },
+    {
+     "year": "2006",
+     "text": "Last telegram"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Owning the wire isn't the same as owning the future. |A side business can save you. And |sometimes the smartest move is letting go of what you're famous *for*. Western Union did all three.",
+   "title": "Three lessons from Western Union",
+   "points": [
+    "The wire isn't *the future*",
+    "Side business, *lifeline*",
+    "Let go *in time*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Western Union started by sending words. It survived by sending money. And it's still sending money today.",
+   "item": "https://www.loc.gov/item/2016853147/",
+   "caption": "A Western Union office, 1913"
+  }
+ ]
+}
