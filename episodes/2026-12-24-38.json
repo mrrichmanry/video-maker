@@ -1,0 +1,851 @@
+{
+ "title": "Penn Central Was America's Sixth Biggest Company. It Went Broke in 871 Days.",
+ "description": "In 1968 the Pennsylvania Railroad and the New York Central merged into Penn Central, the sixth largest company in the United States. It lasted 871 days. Its 1970 bankruptcy, then the biggest in American history, set off a run on commercial paper that the Federal Reserve had to calm. Out of the wreck came Conrail, which by 1987 was sold in the largest IPO of its time.\n\nSources: Federal Reserve History, Penn Central Commercial Paper Crisis, 1970; Goldman Sachs history (1970, 1987); City Journal; Federal Railroad Administration.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Penn Central",
+  "Pennsylvania Railroad",
+  "New York Central",
+  "railroad history",
+  "commercial paper",
+  "Federal Reserve",
+  "Conrail",
+  "business history"
+ ],
+ "thumb": [
+  "871 days",
+  "then bankrupt"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2025169164/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "For more than a hundred years, the Pennsylvania Railroad was one of the mightiest companies in America. This is one of its freight trains, in nineteen thirty-two. It and its rival ruled the trains of the whole Northeast.",
+   "item": "https://www.loc.gov/item/2025169164/",
+   "caption": "A Pennsylvania Railroad freight train, 1932",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixty-eight, it merged with its old rival, the New York Central. |The new company was called Penn *Central*. Two of the oldest names in American railroading, together at last.",
+   "lines": [
+    "Penn",
+    "*Central*"
+   ],
+   "source": "Goldman Sachs, 1970 Penn Central bankruptcy"
+  },
+  {
+   "type": "card",
+   "say": "It was the sixth biggest company |in the *country*. Only five American companies were bigger.",
+   "lines": [
+    "Number",
+    "*six*"
+   ],
+   "source": "Goldman Sachs, 1970 Penn Central bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "And it lasted just |eight hundred seventy-one *days*. That's less than two and a half years.",
+   "kicker": "Penn Central's life",
+   "value": 871,
+   "label": "days",
+   "tone": "red",
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "When it went broke, it nearly took |a big part of Wall Street down with *it*. It's a story about trains, but it's really about money.",
+   "lines": [
+    "Wall Street",
+    "*shakes*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The giants. |The merger. |The crash. And |the *rescue*. It's about two proud railroads, a merger nobody could make work, and a panic over a kind of IOU most people had never heard of.",
+   "title": "Penn Central, start to finish",
+   "points": [
+    "The *giants*",
+    "The *merger*",
+    "The *crash*",
+    "The *rescue*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with two old rivals. |The |*giants*.",
+   "number": 1,
+   "title": "The giants",
+   "line": "Before *1962*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "The Pennsylvania Railroad ran its trains over the Allegheny Mountains, around the famous Horseshoe Curve near Altoona. It's a long, sweeping bend high in the mountains.",
+   "item": "https://www.loc.gov/item/2018652578/",
+   "caption": "Horseshoe Curve, Pennsylvania, 1903"
+  },
+  {
+   "type": "photo",
+   "say": "Fast mail trains climbed the steep grade around the curve, like this one in nineteen oh three.",
+   "item": "https://www.loc.gov/item/2018652580/",
+   "caption": "A fast mail train on the curve, 1903"
+  },
+  {
+   "type": "card",
+   "say": "Its main line ran from Philadelphia to Pittsburgh, |right across the Allegheny *Mountains*.",
+   "lines": [
+    "Over the",
+    "*mountains*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And it fixed its engines in huge shops in Altoona, like this one in nineteen oh three. It took a lot of people to keep a railroad that big running.",
+   "item": "https://www.loc.gov/item/93508144/",
+   "caption": "Repairing locomotives, Altoona, 1903"
+  },
+  {
+   "type": "photo",
+   "say": "In New York City, the Pennsylvania Railroad built its own giant station. This is Pennsylvania Station, in nineteen ten.",
+   "item": "https://www.loc.gov/item/2018757378/",
+   "caption": "Pennsylvania Station, New York, 1910"
+  },
+  {
+   "type": "card",
+   "say": "Between them, the two railroads ruled freight and passenger travel |in the whole northeast quarter of the *country*. If you shipped something there, odds are it rode on one of them.",
+   "lines": [
+    "Ruling the",
+    "*Northeast*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "photo",
+   "say": "Its rival was the New York Central, which ran up the Hudson River and out across New York State. And the two had been rivals for a very long time.",
+   "item": "https://www.loc.gov/item/94507604/",
+   "caption": "A New York Central poster, 1940"
+  },
+  {
+   "type": "photo",
+   "say": "And its home in New York City was Grand Central, seen here from above in nineteen fifty-eight. It's still one of the most famous train stations in the world.",
+   "item": "https://www.loc.gov/item/2020636592/",
+   "caption": "Grand Central and Park Avenue, 1958"
+  },
+  {
+   "type": "card",
+   "say": "But by the nineteen fifties, both railroads were in *trouble*. And it wasn't just because of how they were run.",
+   "lines": [
+    "Both in",
+    "*trouble*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "list",
+   "say": "Here's why. |Their equipment was worn out from the war. |Trucks and new highways took away freight. And |airplanes took away *passengers*. The country was changing, and the railroads weren't built for it.",
+   "title": "What hurt the railroads",
+   "points": [
+    "Worn-out *equipment*",
+    "Trucks and *highways*",
+    "*Airplanes*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "Then, in the nineteen sixties, a lot of the factories in the Northeast |*closed*. Fewer factories meant less freight to haul.",
+   "lines": [
+    "Factories",
+    "*close*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "photo",
+   "say": "Every factory that closed meant fewer freight cars like these to fill.",
+   "item": "https://www.loc.gov/item/2017849261/",
+   "caption": "Freight cars from above, Detroit, 1943"
+  },
+  {
+   "type": "card",
+   "say": "And railroads couldn't just raise their prices. |The government set the rates, and the rates were too *low*. They were stuck charging less than it really cost to run the trains.",
+   "lines": [
+    "Rates set by",
+    "the *government*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "Railroading was one of the most heavily regulated businesses |in the *country*. Almost every big move needed the government's blessing.",
+   "lines": [
+    "Heavily",
+    "*regulated*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "chapter",
+   "say": "So the two old rivals decided to join forces. |The |*merger*.",
+   "number": 2,
+   "title": "The merger",
+   "line": "1962 to *1970*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixty-two, the two companies decided to *merge*. The idea was simple. Put them together, cut the waste, and save money.",
+   "lines": [
+    "Let's",
+    "*merge*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "stat",
+   "say": "Getting it approved took |six *years*. That's how long the government reviews took.",
+   "kicker": "Time to approve it",
+   "value": 6,
+   "label": "years",
+   "tone": "red",
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "Finally, in February nineteen sixty-eight, |Penn Central was *born*. It was the biggest railroad in the country.",
+   "lines": [
+    "February",
+    "*1968*"
+   ],
+   "source": "Goldman Sachs, 1970 Penn Central bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "Together, they had more than |six and a half billion dollars in *assets*. That's a huge company.",
+   "kicker": "Combined assets",
+   "value": 6.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "and more",
+   "tone": "gold",
+   "source": "Goldman Sachs, 1970 Penn Central bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "It brought in about |one and a half billion dollars a *year*.",
+   "kicker": "Revenue a year",
+   "value": 1.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "about",
+   "tone": "gold",
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "To win approval, Penn Central also promised to take on the New Haven railroad. |And the New Haven was always going *broke*.",
+   "lines": [
+    "Plus the",
+    "*New Haven*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "stat",
+   "say": "They ran on |nearly twenty-one thousand miles of *track*. Across the whole northeast quarter of the country.",
+   "kicker": "Miles of track",
+   "value": 21000,
+   "label": "nearly",
+   "tone": "teal",
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "share",
+   "say": "And they carried about |one eighth of all the freight in the *country*. That's a lot of the country's goods, riding on one company's rails.",
+   "title": "Penn Central's share of US freight",
+   "value": 12.5,
+   "label": "about one eighth",
+   "tone": "gold",
+   "source": "Goldman Sachs, 1970 Penn Central bankruptcy"
+  },
+  {
+   "type": "bars",
+   "say": "It was a monster. |A hundred thousand workers. |A hundred thousand shareholders. And |a hundred thousand *creditors*. That's a lot of people depending on one company.",
+   "title": "Penn Central, by the numbers",
+   "items": [
+    {
+     "label": "Workers",
+     "value": 100000,
+     "tone": "teal"
+    },
+    {
+     "label": "Shareholders",
+     "value": 100000,
+     "tone": "gold"
+    },
+    {
+     "label": "Creditors",
+     "value": 100000,
+     "tone": "red"
+    }
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "photo",
+   "say": "But putting the two railroads together was a mess, out in the yards where the freight cars were sorted. The two companies did things very differently.",
+   "item": "https://www.loc.gov/item/2020636610/",
+   "caption": "New York Central tracks, Mott Haven, 1958"
+  },
+  {
+   "type": "card",
+   "say": "Their computer systems didn't work together. |And that threw the rail yards into *chaos*. Shipments got stuck. Customers got angry. Very angry.",
+   "lines": [
+    "Yards in",
+    "*chaos*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "photo",
+   "say": "Freight cars full of goods could sit in the wrong place, in yards that looked a lot like this one. And every car that sat still was money lost.",
+   "item": "https://www.loc.gov/item/2017746654/",
+   "caption": "Freight cars, Chicago, 1941"
+  },
+  {
+   "type": "card",
+   "say": "At the top, things weren't much better. |The three top officials barely spoke to one *another*.",
+   "lines": [
+    "Barely",
+    "*speaking*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "The company also took on passenger trains around New York |that lost *money*.",
+   "lines": [
+    "Passenger",
+    "*losses*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "photo",
+   "say": "People still crowded the big stations, like Grand Central, in nineteen fifty-eight. But the trains weren't paying for themselves. Passenger service was a drain on the whole company.",
+   "item": "https://www.loc.gov/item/2020636612/",
+   "caption": "Waiting at Grand Central, 1958"
+  },
+  {
+   "type": "stat",
+   "say": "Meanwhile, its finance chief, David Bevan, had bought into |a hundred eighty-six different *companies*. One writer said nobody could even name them all.",
+   "kicker": "Companies it bought into",
+   "value": 186,
+   "label": "that nobody could name",
+   "tone": "red",
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "To pay its bills, the railroad borrowed. |And a lot of that borrowing was short-term *IOUs*. And that turned out to be dangerous.",
+   "lines": [
+    "Short term",
+    "*IOUs*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "They're called commercial paper. |Big companies sell them to investors, and pay them back in a few *months*. It's a quick, cheap way for a big company to borrow.",
+   "lines": [
+    "Commercial",
+    "*paper*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "quote",
+   "say": "A vast new unregulated banking system.",
+   "text": "A vast new unregulated banking system.",
+   "by": "Arthur Burns, on commercial paper",
+   "reader": "man",
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "bars",
+   "say": "And that market had exploded. Commercial paper went from |nine billion dollars in nineteen sixty-five, to |forty billion by nineteen *seventy*. That's more than four times bigger in five years.",
+   "title": "Commercial paper outstanding, billions",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "1965",
+     "value": 9,
+     "tone": "gold"
+    },
+    {
+     "label": "1970",
+     "value": 40,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "Penn Central borrowed more than a hundred million dollars that way. |Money that was supposed to cover short gaps, not years of *losses*. That's not what commercial paper was for.",
+   "lines": [
+    "More than",
+    "*$100 million*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "stat",
+   "say": "One bank, First National City, |lent it three hundred million *more*. The debts were piling up fast.",
+   "kicker": "One bank's loans",
+   "value": 300,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "First National City",
+   "tone": "red",
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "The bank's chief, Walter Wriston, was furious. |His own loan officers had gotten the bank in that *deep*. And he wouldn't be the only banker with regrets.",
+   "lines": [
+    "Wriston is",
+    "*furious*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the money ran out. |The |*crash*.",
+   "number": 3,
+   "title": "The crash",
+   "line": "June *1970*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "In June nineteen seventy, Penn Central asked Washington for help. |Two hundred million dollars in loans, backed by the *government*. It was desperate.",
+   "kicker": "Loan guarantee it wanted",
+   "value": 200,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "backed by Washington",
+   "tone": "gold",
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "card",
+   "say": "The plan was to have the Defense Department guarantee them. |On June nineteenth, it said *no*. Two days earlier, the New York Fed had told the Treasury it wouldn't recommend the loan either.",
+   "lines": [
+    "The answer",
+    "*no*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "President Nixon went back and forth. |But in the end, he said no too. He said Congress would have to *agree*. There would be no rescue.",
+   "lines": [
+    "Nixon says",
+    "*no*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "photo",
+   "say": "The company's home was Philadelphia, where the old Pennsylvania Railroad had kept its engines for generations.",
+   "item": "https://www.loc.gov/item/2025169169/",
+   "caption": "Philadelphia engine terminal, 1900"
+  },
+  {
+   "type": "card",
+   "say": "On June twenty-first, nineteen seventy, |Penn Central filed for *bankruptcy*. It was a Sunday, right after the loan fell through.",
+   "lines": [
+    "June 21",
+    "*1970*"
+   ],
+   "source": "Goldman Sachs, 1970 Penn Central bankruptcy"
+  },
+  {
+   "type": "card",
+   "say": "It was the biggest bankruptcy |in American history up to that *time*. One writer called it the most monumental business failure in American history.",
+   "lines": [
+    "The biggest",
+    "*ever*"
+   ],
+   "source": "City Journal, on the Penn Central failure"
+  },
+  {
+   "type": "photo",
+   "say": "Even Grand Central, the New York Central's grand old home, now belonged to a bankrupt company.",
+   "item": "https://www.loc.gov/item/2017820721/",
+   "caption": "Grand Central Terminal, 1941"
+  },
+  {
+   "type": "card",
+   "say": "The head of the Federal Reserve, Arthur Burns, |said what a lot of people were *thinking*. Here's how he described Penn Central the day after.",
+   "lines": [
+    "Arthur",
+    "*Burns*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "quote",
+   "say": "Been for years a symbol to many people throughout the country of financial and industrial strength.",
+   "text": "Been for years a symbol to many people throughout the country of financial and industrial strength.",
+   "by": "Arthur Burns, June 22, 1970",
+   "reader": "man",
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "stat",
+   "say": "Penn Central couldn't pay back |eighty-seven million dollars of its commercial *paper*. The people who'd bought it were stuck.",
+   "kicker": "Paper in default",
+   "value": 87,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "unpaid",
+   "tone": "red",
+   "source": "Goldman Sachs, 1970 Penn Central bankruptcy"
+  },
+  {
+   "type": "share",
+   "say": "That was only about |half a percent of all the commercial paper out *there*. That's tiny, in a forty billion dollar market.",
+   "title": "Penn Central's share of the market",
+   "value": 0.5,
+   "label": "of all commercial paper",
+   "tone": "gold",
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "But it scared everyone. |If Penn Central could fail, who else *might*? That's how a panic starts.",
+   "lines": [
+    "Who's",
+    "*next*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "Investors started pulling their money out. |The Fed called it a major run on commercial *paper*. Nobody wanted to be the last one holding paper from a company that might fail.",
+   "lines": [
+    "A run",
+    "on *paper*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "stat",
+   "say": "Over the next few weeks, the market for other companies' commercial paper |shrank by ten *percent*. That's a lot of money disappearing fast.",
+   "kicker": "Commercial paper shrank",
+   "value": 10,
+   "suffix": "%",
+   "label": "in a few weeks",
+   "tone": "red",
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "bars",
+   "say": "And some companies were badly exposed. Chrysler's finance arm had |one point four billion dollars of commercial paper out, but only |six hundred million in bank credit *lines*. That left an eight hundred million dollar gap if buyers walked away.",
+   "title": "Chrysler Acceptance, 1970, billions",
+   "prefix": "$",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Commercial paper",
+     "value": 1.4,
+     "tone": "red"
+    },
+    {
+     "label": "Bank lines",
+     "value": 0.6,
+     "tone": "gold"
+    }
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "Even Goldman Sachs was in danger. |It had sold Penn Central's paper, and its possible losses were bigger than all its *capital*. The firm survived. But it was close.",
+   "lines": [
+    "Goldman",
+    "*at risk*"
+   ],
+   "source": "Goldman Sachs, 1970 Penn Central bankruptcy"
+  },
+  {
+   "type": "chapter",
+   "say": "So the Fed stepped in, and later, so did Congress. |The |*rescue*.",
+   "number": 4,
+   "title": "The rescue",
+   "line": "1970 to *1987*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "The New York Fed called |the eight biggest banks in New York City. And it told them the Fed would lend to them if they needed it. It was a message to calm everyone down.",
+   "kicker": "Banks the Fed called",
+   "value": 8,
+   "label": "biggest in New York",
+   "tone": "teal",
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "Then, on June twenty-third, the Fed lifted its limit on the interest banks could pay |on big certificates of *deposit*. Those limits on big certificates of deposit were never put back.",
+   "lines": [
+    "The limit",
+    "*lifted*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "That let banks raise money fast, |so they could lend to companies that couldn't sell their paper *anymore*. The banks became the backup for the whole market.",
+   "lines": [
+    "Money",
+    "*fast*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "bars",
+   "say": "In the next three or four weeks, banks borrowed |about one billion dollars from the Fed, and raised |about three billion more from those *deposits*. That's a lot of money, very fast.",
+   "title": "Bank money raised, billions",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "From the Fed",
+     "value": 1,
+     "tone": "gold"
+    },
+    {
+     "label": "From CDs",
+     "value": 3,
+     "tone": "teal"
+    }
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone at the Fed agreed. |Governor Robertson voted no. He didn't think it was an *emergency*.",
+   "lines": [
+    "One vote",
+    "*against*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "And the Fed's limits on deposit rates? |They were finally repealed altogether in nineteen *eighty*.",
+   "lines": [
+    "Gone by",
+    "*1980*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "quote",
+   "say": "The glory days of commercial paper may be ending.",
+   "text": "The glory days of commercial paper may be ending.",
+   "by": "TIME magazine, 1970",
+   "reader": "woman",
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "card",
+   "say": "And it worked. |The panic *passed*. The banks did the lending, with the Fed standing behind them. It turned out to be a bump in the road.",
+   "lines": [
+    "The panic",
+    "*passes*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "photo",
+   "say": "But trains still had to run, bankrupt or not, over bridges like this one in New Jersey.",
+   "item": "https://www.loc.gov/item/nj0966/",
+   "caption": "A rail bridge, Kearny, New Jersey"
+  },
+  {
+   "type": "card",
+   "say": "But the railroad was still broke. |And so were other railroads in the *Northeast*. Trains still had to run, bankrupt or not.",
+   "lines": [
+    "Still",
+    "*broke*"
+   ],
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventy-four, President Nixon signed the Regional Rail Reorganization Act, |to keep the trains *running*. It set up a plan to rebuild the broken railroads of the Northeast.",
+   "lines": [
+    "The 3R",
+    "*Act*"
+   ],
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "photo",
+   "say": "A new railroad would soon run over bridges like this one, near Pittsburgh. But first, Congress had to build it.",
+   "item": "https://www.loc.gov/item/pa2947/",
+   "caption": "Port Perry Bridge, Pennsylvania"
+  },
+  {
+   "type": "card",
+   "say": "And in April nineteen seventy-six, a new government railroad took over. |*Conrail*. It was stitched together from six bankrupt railroads, Penn Central among them.",
+   "lines": [
+    "Enter",
+    "*Conrail*"
+   ],
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "stat",
+   "say": "It ran on |seventeen thousand miles of line in fifteen *states*. It was the second biggest railroad in the country.",
+   "kicker": "Conrail, 1976",
+   "value": 17000,
+   "label": "miles of line",
+   "tone": "teal",
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "share",
+   "say": "The government owned |eighty-five percent of it. Its workers owned the *rest*. So the government was in the railroad business.",
+   "title": "Conrail ownership",
+   "value": 85,
+   "label": "the government",
+   "tone": "gold",
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "card",
+   "say": "At first, Conrail lost huge amounts of money, |even with billions of dollars in *improvements*. It looked like Penn Central all over again.",
+   "lines": [
+    "Huge",
+    "*losses*"
+   ],
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "card",
+   "say": "Then, in nineteen eighty, Congress passed the Staggers Act. |And it loosened the rules on *railroads*. Railroads finally had more room to set their own prices.",
+   "lines": [
+    "The Staggers",
+    "*Act*"
+   ],
+   "source": "Federal Railroad Administration, Privatization of Conrail"
+  },
+  {
+   "type": "photo",
+   "say": "Slowly, the freight business started to pay again. Railroads could finally charge closer to what it cost to haul things.",
+   "item": "https://www.loc.gov/item/2017812402/",
+   "caption": "Railroad, Pittsburgh, 1941"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen eighty-one, |Conrail was making *money*. That's a big turnaround.",
+   "lines": [
+    "In the",
+    "*black*"
+   ],
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "stat",
+   "say": "On March twenty-sixth, nineteen eighty-seven, Conrail went public. Its shares sold for |twenty-eight dollars *each*. The government was getting out.",
+   "kicker": "Conrail IPO price",
+   "value": 28,
+   "prefix": "$",
+   "label": "a share",
+   "tone": "gold",
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "stat",
+   "say": "All in, the government got |one point eight seven five billion *dollars*. The government's own stake sold for one point six five billion. The rest was Conrail's cash. And it all went to cut the federal deficit.",
+   "kicker": "What the government got",
+   "value": 1.875,
+   "decimals": 3,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "including cash",
+   "tone": "teal",
+   "source": "Goldman Sachs, 1987 Conrail IPO"
+  },
+  {
+   "type": "card",
+   "say": "It was the largest initial public offering of an American industrial company |up to that *time*. From the biggest bankruptcy to the biggest stock sale.",
+   "lines": [
+    "The largest",
+    "*IPO*"
+   ],
+   "source": "Federal Railroad Administration, Privatization of Conrail"
+  },
+  {
+   "type": "photo",
+   "say": "The old Pennsylvania Railroad locomotive shops are still standing, though they're used for other things now. They're a reminder of how big the old railroad was.",
+   "item": "https://www.loc.gov/item/2019690744/",
+   "caption": "The old railroad shops, 2019"
+  },
+  {
+   "type": "card",
+   "say": "The Fed would face this same kind of panic again, |in two thousand eight, and in twenty *twenty*.",
+   "lines": [
+    "2008 and",
+    "*2020*"
+   ],
+   "source": "Federal Reserve History, Penn Central Commercial Paper Crisis, 1970"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen sixty-two, the merger plan. |Nineteen sixty-eight, Penn Central. |Nineteen seventy, bankrupt. And |nineteen seventy-six, *Conrail*.",
+   "title": "Penn Central, start to finish",
+   "events": [
+    {
+     "year": "1962",
+     "text": "Merger plan"
+    },
+    {
+     "year": "1968",
+     "text": "Penn Central"
+    },
+    {
+     "year": "1970",
+     "text": "Bankrupt"
+    },
+    {
+     "year": "1976",
+     "text": "Conrail"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Two weak giants don't make a strong one. |Short-term money can't fix long-term losses. And |one failure can scare a whole *market*. Penn Central taught all three at once.",
+   "title": "Three lessons from Penn Central",
+   "points": [
+    "Two weak giants *stay weak*",
+    "Short money, long *losses*",
+    "Fear *spreads*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Penn Central was supposed to save two great railroads. Instead, it became one of the biggest business failures in American history. And it nearly took Wall Street down with it.",
+   "item": "https://www.loc.gov/item/2025169155/",
+   "caption": "A Pennsylvania Railroad locomotive, 1918"
+  }
+ ]
+}
