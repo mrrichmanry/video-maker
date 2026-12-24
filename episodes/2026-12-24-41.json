@@ -1,0 +1,764 @@
+{
+ "title": "Bethlehem Steel Helped Build America. In 2001, It Went Bankrupt.",
+ "description": "Bethlehem Steel began as the Saucona Iron Company in 1857. Under Charles Schwab and Eugene Grace it became the world's second largest steelmaker, rolled the wide-flange beams that made skyscrapers possible, and built more than 1,100 ships in World War Two. Imports, old mills and huge pension promises brought it down. It went bankrupt in 2001, the government's pension insurer took over its plan, and its assets were sold in 2003.\n\nSources: International Directory of Company Histories (encyclopedia.com); ExplorePAhistory.com; Workforce; The Motley Fool.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Bethlehem Steel",
+  "steel industry",
+  "Charles Schwab",
+  "pensions",
+  "PBGC",
+  "Pennsylvania history",
+  "business history",
+  "American history"
+ ],
+ "thumb": [
+  "Built America",
+  "then bankrupt"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017759355/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "This is Bethlehem, Pennsylvania, in nineteen thirty-five. A graveyard, rows of houses, and behind them, the smokestacks of one of the biggest steel companies in the world. It shows just how close the mill was to everyday life.",
+   "item": "https://www.loc.gov/item/2017759355/",
+   "caption": "Bethlehem graveyard and steel mill, 1935",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "At its wartime peak, Bethlehem Steel employed |three hundred thousand *people*. That's more people than lived in most American cities.",
+   "kicker": "Workers, wartime peak",
+   "value": 300000,
+   "label": "in 1941",
+   "tone": "gold",
+   "source": "ExplorePAhistory.com, Bethlehem Steel timeline"
+  },
+  {
+   "type": "card",
+   "say": "Its steel went into the Golden Gate Bridge, |and into skyscrapers all over *America*. If you've walked under a big old skyscraper, there's a good chance some of its steel came from Bethlehem.",
+   "lines": [
+    "Steel for",
+    "*America*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "This was its general office in Bethlehem, right next to the mills.",
+   "item": "https://www.loc.gov/item/pa4239/",
+   "caption": "Bethlehem Steel general office"
+  },
+  {
+   "type": "card",
+   "say": "But in two thousand one, |Bethlehem Steel went *bankrupt*. It was one of the biggest falls in American industry.",
+   "lines": [
+    "Bankrupt",
+    "*2001*"
+   ],
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "card",
+   "say": "And it left behind a pension fund that was billions of dollars short. |The government had to step in to pay *retirees*. Tens of thousands of families had been counting on that money.",
+   "lines": [
+    "Billions",
+    "*short*"
+   ],
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The iron. |The beams. |The war. And |the *fall*. It's a story about a brilliant salesman, a beam that changed cities, two world wars, and a promise that got too big to keep.",
+   "title": "Bethlehem Steel, start to finish",
+   "points": [
+    "The *iron*",
+    "The *beams*",
+    "The *war*",
+    "The *fall*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a small iron company on the Lehigh River. |The |*iron*.",
+   "number": 1,
+   "title": "The iron",
+   "line": "1857 to *1903*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen fifty-seven, the Saucona Iron Company was founded |in South Bethlehem, *Pennsylvania*. It was a small operation in a small town.",
+   "lines": [
+    "Saucona",
+    "*Iron*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "A few years later, the Lehigh Valley Railroad backed a company called Bethlehem Iron. |And it hired a famous ironmaster, John *Fritz*, to run the works. Fritz was one of the best iron men in the country.",
+   "lines": [
+    "John",
+    "*Fritz*"
+   ],
+   "source": "ExplorePAhistory.com, Bethlehem Steel timeline"
+  },
+  {
+   "type": "photo",
+   "say": "Here's an artist's view of the Bethlehem works in eighteen eighty-one. Smoke, fire and the river right beside it. Iron towns like this one were growing fast all over Pennsylvania.",
+   "item": "https://www.loc.gov/item/97517130/",
+   "caption": "The Bethlehem works, 1881"
+  },
+  {
+   "type": "card",
+   "say": "It was the railroad age. |And railroads ran on *iron*. And whoever could make iron and steel could get rich.",
+   "lines": [
+    "The railroad",
+    "*age*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "By eighteen ninety-six, the works had grown into a long line of mills and furnaces along the Lehigh. It was big. But it wasn't anywhere near the top yet.",
+   "item": "https://www.loc.gov/item/2007661540/",
+   "caption": "Bethlehem Steel Works, 1896"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen ninety-nine, the company took a new name. |Bethlehem Steel *Company*. Steel was stronger than iron, and it was the future.",
+   "lines": [
+    "Bethlehem",
+    "*Steel*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the plant in nineteen oh four, on a postcard. That's the year everything changed for it.",
+   "item": "https://www.loc.gov/item/2025673879/",
+   "caption": "Bethlehem Steel plant, 1904"
+  },
+  {
+   "type": "card",
+   "say": "Because in December nineteen oh four, |a man named Charles Schwab took *charge*. And he had big plans.",
+   "lines": [
+    "Enter",
+    "*Schwab*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "chapter",
+   "say": "Schwab had a big idea, and it was shaped like the letter I. |The |*beams*.",
+   "number": 2,
+   "title": "The beams",
+   "line": "1904 to *1939*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "Charles Schwab had learned the steel business from Andrew Carnegie. And he'd been the very first president of US Steel. He'd already made a fortune. He wanted to build something of his own.",
+   "item": "https://www.loc.gov/item/2002715784/",
+   "caption": "Charles M. Schwab"
+  },
+  {
+   "type": "card",
+   "say": "He merged Bethlehem with a shipbuilding company, |and formed the Bethlehem Steel *Corporation*. It was a small player in a giant's world.",
+   "lines": [
+    "The new",
+    "*corporation*"
+   ],
+   "source": "ExplorePAhistory.com, Bethlehem Steel timeline"
+  },
+  {
+   "type": "share",
+   "say": "Back then, Bethlehem made less than |one percent of America's *steel*. US Steel was the giant. Bethlehem was a gnat.",
+   "title": "Bethlehem's share of US steel, 1905",
+   "value": 1,
+   "label": "less than",
+   "tone": "teal",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen oh eight, Schwab bet the company on a new kind of mill, |invented by a man named Henry *Grey*. It was a big gamble, and he knew it.",
+   "lines": [
+    "Henry",
+    "*Grey*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "It rolled steel beams with wide flanges, |strong enough to hold up something *tall*. With beams like that, builders could go higher than they'd ever gone.",
+   "lines": [
+    "Wide flange",
+    "*beams*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "quote",
+   "say": "The wide-flange section made it possible to build skyscrapers and modern cities.",
+   "text": "The wide-flange section made it possible to build skyscrapers and modern cities.",
+   "by": "International Directory of Company Histories",
+   "reader": "woman",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "Workers like these, high above the street in nineteen twenty-nine, bolted steel frames together, one beam at a time. It's dangerous work, and it built the skylines of America.",
+   "item": "https://www.loc.gov/item/2017657019/",
+   "caption": "Building a skyscraper's steel frame, 1929"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen twelve, the Bethlehem works stretched far along the river. This panorama barely fits it in. Schwab's bet had paid off.",
+   "item": "https://www.loc.gov/item/2013646274/",
+   "caption": "Bethlehem Steel Works, 1912"
+  },
+  {
+   "type": "card",
+   "say": "When World War One began, Bethlehem built warships for Britain, |and supplied munitions to Britain and *France*. The war made Bethlehem rich.",
+   "lines": [
+    "War",
+    "*orders*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "When America joined the war, Schwab rallied the shipbuilders himself. Here he is greeting ship workers in nineteen eighteen. His job was to get ships built, fast.",
+   "item": "https://www.loc.gov/item/2014707849/",
+   "caption": "Schwab greets ship workers, 1918"
+  },
+  {
+   "type": "photo",
+   "say": "Schwab even put his name on posters like this one, urging workers to build ships faster.",
+   "item": "https://www.loc.gov/item/2002722576/",
+   "caption": "A Schwab shipbuilding poster, 1917"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixteen, Eugene Grace became president. |And Bethlehem kept buying, Pennsylvania Steel, Maryland Steel, and *more*. He'd be Schwab's partner for years.",
+   "lines": [
+    "Buying",
+    "*spree*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty-two, Bethlehem bought Lackawanna Steel and Ordnance. |And in nineteen twenty-three, Midvale Steel and Cambria *Steel*.",
+   "lines": [
+    "Even",
+    "*bigger*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "One of those buys, in nineteen twenty-three, was the Cambria works in Johnstown, Pennsylvania. Johnstown had been making iron and steel for decades.",
+   "item": "https://www.loc.gov/item/2003665266/",
+   "caption": "Cambria steel works, Johnstown, 1917"
+  },
+  {
+   "type": "stat",
+   "say": "By the late nineteen twenties, Bethlehem could make |eight and a half million tons of steel a *year*. That's a huge jump, and it didn't take long.",
+   "kicker": "Capacity, late 1920s",
+   "value": 8.5,
+   "decimals": 1,
+   "suffix": " million",
+   "label": "tons",
+   "tone": "gold",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "stat",
+   "say": "And it had more than |sixty thousand *workers*. Whole towns depended on Bethlehem paychecks.",
+   "kicker": "Workers, late 1920s",
+   "value": 60000,
+   "label": "more than",
+   "tone": "teal",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "Bethlehem held a yearly first aid contest for its workers. This one's from nineteen nineteen. Steelmaking could be dangerous.",
+   "item": "https://www.loc.gov/item/2017671035/",
+   "caption": "Bethlehem first aid contest, 1919"
+  },
+  {
+   "type": "photo",
+   "say": "Grace and Schwab, photographed together in September nineteen twenty-nine, a month before the crash. Neither of them knew what was coming. Nobody did.",
+   "item": "https://www.loc.gov/item/2016843884/",
+   "caption": "Eugene Grace and Charles Schwab, 1929"
+  },
+  {
+   "type": "card",
+   "say": "Its building arm helped put up the Golden Gate Bridge, the Waldorf Astoria, |and the Supreme Court *building*. Bethlehem steel was holding up some of the most famous structures in the country.",
+   "lines": [
+    "Famous",
+    "*buildings*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty-five, Bethlehem's Fore River shipyard in Quincy, Massachusetts, |launched the USS Lexington, America's first aircraft *carrier*.",
+   "lines": [
+    "USS",
+    "*Lexington*"
+   ],
+   "source": "ExplorePAhistory.com, Bethlehem Steel timeline"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen thirty-nine, Grace told a monopoly committee in Washington that his firm had quoted the government one price, and sold below it to private industry.",
+   "item": "https://www.loc.gov/item/2016876579/",
+   "caption": "Eugene Grace in Washington, 1939"
+  },
+  {
+   "type": "card",
+   "say": "In less than thirty-five years, Schwab and Grace took Bethlehem |from under one percent of the market to number two in the *world*. Only US Steel was bigger.",
+   "lines": [
+    "Number two",
+    "*worldwide*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came a war that needed all the steel it could get. |The |*war*.",
+   "number": 3,
+   "title": "The war",
+   "line": "1939 to *1957*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "This is Bethlehem's mill at Sparrows Point, Maryland, in nineteen forty, just as the war in Europe was heating up. It sat right on the water, and that's no accident.",
+   "item": "https://www.loc.gov/item/2017810760/",
+   "caption": "Bethlehem steel mill, Sparrows Point, 1940"
+  },
+  {
+   "type": "photo",
+   "say": "Ships brought iron ore right to the docks. This one came from overseas. Ore went in one end. Steel came out the other.",
+   "item": "https://www.loc.gov/item/2017810764/",
+   "caption": "Unloading iron ore, Sparrows Point, 1940"
+  },
+  {
+   "type": "card",
+   "say": "At its wartime peak in nineteen forty-one, Bethlehem had |three hundred thousand people on the *payroll*. That's a small city's worth of people.",
+   "lines": [
+    "300,000",
+    "*workers*"
+   ],
+   "source": "ExplorePAhistory.com, Bethlehem Steel timeline"
+  },
+  {
+   "type": "stat",
+   "say": "During World War Two, its shipyards built more than |eleven hundred *ships*. From fifteen shipyards.",
+   "kicker": "Ships built in the war",
+   "value": 1100,
+   "label": "more than",
+   "tone": "teal",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen forty-three alone, they built |three hundred eighty *ships*. That's more than one a day.",
+   "kicker": "Ships built in 1943",
+   "value": 380,
+   "label": "in one year",
+   "tone": "red",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "This is a worker at Bethlehem Fairfield, a shipyard in Baltimore, in nineteen forty-three. The yard was building ships for the war, and it couldn't build them fast enough.",
+   "item": "https://www.loc.gov/item/2017851181/",
+   "caption": "Bethlehem-Fairfield shipyard, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "Each one of them helped turn steel into ships, at a pace nobody had ever seen.",
+   "item": "https://www.loc.gov/item/2017851777/",
+   "caption": "A shipyard worker, Baltimore, 1943"
+  },
+  {
+   "type": "bars",
+   "say": "And the money came pouring in. Sales went from |a hundred thirty-five million dollars before America joined the war, to |one point three three billion in nineteen forty-*five*. That's almost ten times as much.",
+   "title": "Bethlehem sales, millions",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Before the war",
+     "value": 135,
+     "tone": "gold"
+    },
+    {
+     "label": "1945",
+     "value": 1330,
+     "tone": "teal"
+    }
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "stat",
+   "say": "From nineteen forty to nineteen forty-five, it made more than |seventy-three million tons of *steel*. Steel for tanks, ships and guns.",
+   "kicker": "Steel made, 1940 to 1945",
+   "value": 73,
+   "suffix": " million",
+   "label": "tons",
+   "tone": "gold",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "And after the war, the good times kept *rolling*. America was building highways, cars and suburbs. And all of them needed steel.",
+   "lines": [
+    "Good",
+    "*times*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "stat",
+   "say": "By the end of the nineteen fifties, Bethlehem's workforce had grown to |a hundred sixty-five thousand *people*.",
+   "kicker": "Workers, late 1950s",
+   "value": 165000,
+   "label": "after the war",
+   "tone": "teal",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen fifty-seven, Bethlehem made more than |nineteen million tons of *steel*. It was the most it would ever make.",
+   "kicker": "Steel made in 1957",
+   "value": 19,
+   "suffix": " million",
+   "label": "tons, the peak",
+   "tone": "gold",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "That year, it earned |a hundred ninety million dollars, on two point six billion in *sales*. Bethlehem looked unstoppable.",
+   "lines": [
+    "$190 million",
+    "*profit*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "chapter",
+   "say": "But nineteen fifty-seven was the top of the mountain. |The |*fall*.",
+   "number": 4,
+   "title": "The fall",
+   "line": "1957 to *2003*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixty, for the first time, |America imported more steel than it *exported*. Something had shifted, and it wouldn't shift back.",
+   "lines": [
+    "More",
+    "*imports*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "Steel from Japan and Europe kept pouring in. |By nineteen sixty-nine, the government was pressing those countries to send *less*. But that only slowed things down.",
+   "lines": [
+    "Imports",
+    "*pour in*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "share",
+   "say": "That push cut steel imports from Japan and Europe by about |twenty-five *percent*.",
+   "title": "Cut in imports, 1969",
+   "value": 25,
+   "label": "from Japan and Europe",
+   "tone": "gold",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "Bethlehem fought back with a giant new blast furnace at Sparrows Point, called Big L. |It cost two hundred seventy-five million *dollars*.",
+   "lines": [
+    "Big",
+    "*L*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "stat",
+   "say": "Between nineteen eighty-two and nineteen eighty-five, Bethlehem lost |one point nine billion *dollars*. That's a staggering amount of money to lose.",
+   "kicker": "Losses, 1982 to 1985",
+   "value": 1.9,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "in four years",
+   "tone": "red",
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen eighty-four, its workforce had shrunk by almost *half*. |And it sold off eleven different operations during the nineteen eighties.",
+   "lines": [
+    "Cut in",
+    "*half*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen eighty-three, it stopped making steel at its Lackawanna plant, |on Lake Erie near *Buffalo*. Thousands of jobs went with it.",
+   "lines": [
+    "Lackawanna",
+    "*closes*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "photo",
+   "say": "Parts of the old Lackawanna plant were later photographed for the national historic record. It's a reminder of how big the company once was.",
+   "item": "https://www.loc.gov/item/ny1584/",
+   "caption": "Bethlehem's Lackawanna plant, New York"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety-two, it shut down the Cambria plant in Johnstown. |And in nineteen ninety-five, it started shutting down the flagship plant in *Bethlehem*. After almost a hundred and forty years, the fires in Bethlehem were going out.",
+   "lines": [
+    "The flagship",
+    "*closes*"
+   ],
+   "source": "ExplorePAhistory.com, Bethlehem Steel timeline"
+  },
+  {
+   "type": "photo",
+   "say": "These are the old works along the Lehigh River, where it all began. The furnaces stand quiet now.",
+   "item": "https://www.loc.gov/item/pa2030/",
+   "caption": "Bethlehem Steel works, Lehigh River"
+  },
+  {
+   "type": "card",
+   "say": "There was one last good run. |In nineteen eighty-eight, Bethlehem earned more than four hundred million dollars, a *record*. But it didn't last.",
+   "lines": [
+    "One last",
+    "*boom*"
+   ],
+   "source": "International Directory of Company Histories, Bethlehem Steel (encyclopedia.com)"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety-seven, Bethlehem Steel was dropped from the Dow Jones Industrial *Average*. And in two thousand, it was dropped from the S and P five hundred too. It had once been one of the biggest names on both lists. Now it wasn't big enough.",
+   "lines": [
+    "Off the",
+    "*Dow*"
+   ],
+   "source": "ExplorePAhistory.com, Bethlehem Steel timeline"
+  },
+  {
+   "type": "bars",
+   "say": "The company had shrunk from |ninety thousand workers in nineteen eighty, to |thirteen thousand by two thousand *two*. That's a loss of more than three out of every four jobs.",
+   "title": "Bethlehem workers",
+   "items": [
+    {
+     "label": "1980",
+     "value": 90000,
+     "tone": "gold"
+    },
+    {
+     "label": "2002",
+     "value": 13000,
+     "tone": "red"
+    }
+   ],
+   "source": "Workforce, Punting to the PBGC"
+  },
+  {
+   "type": "card",
+   "say": "But it still owed pensions to about a hundred twenty thousand retirees and their *families*. And every one of those retirees had been promised a check.",
+   "lines": [
+    "120,000",
+    "*retirees*"
+   ],
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "stat",
+   "say": "For every worker on the job, there were |seven *retirees*. There just weren't enough workers left to carry the load.",
+   "kicker": "Retirees per worker",
+   "value": 7,
+   "label": "for every one",
+   "tone": "red",
+   "source": "Workforce, Punting to the PBGC"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand one, a new chief, Steve Miller, came in to save the company. |Instead, he took it into *bankruptcy*. It wasn't the rescue anyone had hoped for.",
+   "lines": [
+    "Into",
+    "*bankruptcy*"
+   ],
+   "source": "Workforce, Punting to the PBGC"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand two, Miller told Congress the company was |two billion dollars short of what it needed to pay the pensions it *owed*.",
+   "lines": [
+    "Two billion",
+    "*short*"
+   ],
+   "source": "Workforce, Punting to the PBGC"
+  },
+  {
+   "type": "quote",
+   "say": "We do not have the money to make good on all the promises made by this corporation over the last fifty years.",
+   "text": "We do not have the money to make good on all the promises made by this corporation over the last fifty years.",
+   "by": "Steve Miller, Bethlehem Steel",
+   "reader": "man",
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "stat",
+   "say": "The pension fund turned out to be |four point three billion dollars *short*. That's billions of dollars in promises with no money behind them.",
+   "kicker": "Pension fund shortfall",
+   "value": 4.3,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "short",
+   "tone": "red",
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "card",
+   "say": "In December two thousand two, the government's pension insurer, the PBGC, |took over the *plan*. It's the federal agency that steps in when a pension plan fails.",
+   "lines": [
+    "The PBGC",
+    "*steps in*"
+   ],
+   "source": "Workforce, Punting to the PBGC"
+  },
+  {
+   "type": "stat",
+   "say": "It put in |three point seven billion *dollars*. That's a huge bill for the government, and it wasn't even the whole bill.",
+   "kicker": "What the PBGC paid in",
+   "value": 3.7,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "to cover pensions",
+   "tone": "teal",
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "card",
+   "say": "And the agency ended Bethlehem's deal that let workers retire on full pensions after thirty years. |Now most would have to wait until sixty-*two*.",
+   "lines": [
+    "Wait until",
+    "*62*"
+   ],
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "card",
+   "say": "But retirees' health coverage, worth an estimated three point one billion dollars, |wasn't covered at *all*. Bethlehem ended those benefits in two thousand three.",
+   "lines": [
+    "Health care",
+    "*gone*"
+   ],
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "quote",
+   "say": "You knew if you worked for a place like that, you were set for life.",
+   "text": "You knew if you worked for a place like that, you were set for life.",
+   "by": "Wife of a Bethlehem Steel worker",
+   "reader": "woman",
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "quote",
+   "say": "The human tragedy is the many, many people who were dependent on benefits which they thought were guaranteed.",
+   "text": "The human tragedy is the many, many people who were dependent on benefits which they thought were guaranteed.",
+   "by": "Lance Metz, historian",
+   "reader": "man",
+   "source": "The Motley Fool, Your Incredible Vanishing Pension, 2006"
+  },
+  {
+   "type": "stat",
+   "say": "In two thousand three, the International Steel Group bought what was left, for |one and a half billion *dollars*. That's a fraction of what the company was once worth.",
+   "kicker": "What ISG paid",
+   "value": 1.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "in 2003",
+   "tone": "gold",
+   "source": "Workforce, Punting to the PBGC"
+  },
+  {
+   "type": "card",
+   "say": "And after almost a hundred fifty years, |Bethlehem Steel was *gone*. Its name lives on in history books, and in the town.",
+   "lines": [
+    "The",
+    "*end*"
+   ],
+   "source": "ExplorePAhistory.com, Bethlehem Steel timeline"
+  },
+  {
+   "type": "photo",
+   "say": "The town of Bethlehem is still there, long after the steel company that made it famous. Its old steel buildings still tower over the river.",
+   "item": "https://www.loc.gov/item/2017759352/",
+   "caption": "Bethlehem houses and steel mill, 1935"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen fifty-seven, Saucona Iron. |Nineteen oh four, Charles Schwab. |Nineteen forty-one, three hundred thousand workers. And |two thousand one, *bankrupt*.",
+   "title": "Bethlehem Steel, start to finish",
+   "events": [
+    {
+     "year": "1857",
+     "text": "Saucona Iron"
+    },
+    {
+     "year": "1904",
+     "text": "Schwab"
+    },
+    {
+     "year": "1941",
+     "text": "300,000 workers"
+    },
+    {
+     "year": "2001",
+     "text": "Bankrupt"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Being the biggest doesn't last forever. |Rivals can catch up fast. And |a pension is only a promise until it's paid *for*. Bethlehem Steel learned all three the hard way.",
+   "title": "Three lessons from Bethlehem Steel",
+   "points": [
+    "Biggest isn't *forever*",
+    "Rivals *catch up*",
+    "Promises need *funding*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Bethlehem Steel built the frames of modern America. In the end, it couldn't keep the promises it made to the people who built it. And that's the hardest part of the story.",
+   "item": "https://www.loc.gov/item/2017810772/",
+   "caption": "Bethlehem steel workers, Sparrows Point, 1940"
+  }
+ ]
+}
