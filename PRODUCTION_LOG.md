@@ -32,5 +32,9 @@ Actions minutes used so far (rounded up, 2026-12-23 22:55 UTC): about 890, of wh
 | episodes/2026-12-23-22.json | Gold Rush Miners Went From $20 a Day to $8. Shopkeepers Got Rich. | collage v2, output line chart | 51464313297 done, 11.36 min video | 35 | artifact, 2 days |
 | episodes/2026-12-23-23.json | Social Security's First Retiree Paid $24.75. She Collected $22,888. | collage v2, 1930s-70s posters | 51465911069 done, 11.30 min video | 32 | artifact, 2 days |
 | episodes/2026-12-23-24.json | America Didn't Want a Central Bank. So It Built Twelve. | collage v2, Reserve Bank map, Senate vote pie | 51467714117 done, 10.75 min video | 34 | artifact, 2 days |
-| episodes/2026-12-24-25.json | TVA Made Electricity Cheap. Then It Cost 5 Times More. | collage v2, FSA dam photos, Valley states map | rendering | | artifact, 2 days |
-| episodes/2026-12-24-26.json | Woolworth Paid Cash for the World's Tallest Building. Then the Stores Vanished. | collage v2, store-count line chart, abroad map | rendering | | artifact, 2 days |
+| episodes/2026-12-24-25.json | TVA Made Electricity Cheap. Then It Cost 5 Times More. | collage v2, FSA dam photos, Valley states map | 51469404569 done, 11.12 min video | 35 | artifact, 2 days |
+| episodes/2026-12-24-26.json | Woolworth Paid Cash for the World's Tallest Building. Then the Stores Vanished. | collage v2, store-count line chart, abroad map | 51470983005 done, 10.50 min video | 32 | artifact, 2 days |
+| episodes/2026-12-24-27.json | Prohibition Swamped the Federal Courts. 2 of Every 3 Cases Were About Liquor. | collage v2, court-share pies, prisoner squares | 51475103622 done, 11.12 min video | 34 | artifact, 2 days |
+| episodes/2026-12-24-28.json | The Empire State Building Opened 75% Empty. $1 Tickets Kept It Alive. | collage v2, sky-race bars, visitor squares | rendering 51476756091 | | artifact, 2 days |
+| episodes/2026-12-24-29.json | The Golden Gate Bridge Cost $35 Million. Tolls Paid Back $74 Million. | collage v2, toll bars, ferry fare war | rendering 51479802571 | | artifact, 2 days |
+| episodes/2026-12-24-30.json | In 1935, 9 of 10 Farms Had No Electricity. Cheap Loans Fixed It. | collage v2, REA posters, farm power line chart | rendering | | artifact, 2 days |
