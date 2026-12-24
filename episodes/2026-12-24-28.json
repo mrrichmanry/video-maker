@@ -1,0 +1,674 @@
+{
+ "title": "The Empire State Building Opened 75% Empty. $1 Tickets Kept It Alive.",
+ "description": "The Empire State Building opened on May 1, 1931, as the tallest building in the world, in the middle of the Great Depression. Most of it was empty, and people called it the Empty State Building. Here's how the race for the sky, a $1 observation deck and a du Pont insurance policy kept it alive.",
+ "tags": [
+  "Empire State Building",
+  "John J. Raskob",
+  "Al Smith",
+  "Chrysler Building",
+  "Great Depression",
+  "skyscrapers",
+  "economic history",
+  "New York history"
+ ],
+ "thumb": [
+  "75% empty",
+  "$1 tickets",
+  "saved it"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2003668086/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "On May first, nineteen thirty-one, the tallest building in the world opened in New York. Thirteen hundred feet, near enough, of brand new office space. It was the first building to rise more than twelve hundred fifty feet.",
+   "item": "https://www.loc.gov/item/2003668086/",
+   "caption": "The Empire State Building, 1931",
+   "mood": "light",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "share",
+   "say": "And when it opened, |about seventy-five percent of it was *empty*.",
+   "title": "The Empire State Building, opening day",
+   "value": 75,
+   "label": "of the space empty",
+   "tone": "red",
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "card",
+   "say": "People started calling it the |Empty State *Building*. It's not a nickname anyone wants for a skyscraper.",
+   "lines": [
+    "The Empty",
+    "State *Building*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "And what kept it going in those first years wasn't the offices. |It was tourists paying a *dollar* to ride to the top. That's the part of the story most people don't know.",
+   "lines": [
+    "Saved by",
+    "*$1* tickets"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The race. |The build. |The empty years. And |the *rescue*. It's a story about bad timing, and a very lucky side business.",
+   "title": "The Empire State Building, start to finish",
+   "points": [
+    "The *race*",
+    "The *build*",
+    "The *empty* years",
+    "The *rescue*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a contest in the sky. |The |*race*.",
+   "number": 1,
+   "title": "The race",
+   "line": "*1929*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "The man behind it was John Jakob Raskob. He was an executive at General Motors, born in Lockport, New York. He'd made a fortune in the car business, and he wanted to put it somewhere big.",
+   "item": "https://www.loc.gov/item/2016862596/",
+   "caption": "John J. Raskob",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "He'd started out working for Pierre du Pont, |who later became the chairman of General *Motors*. That friendship would matter a lot later on.",
+   "lines": [
+    "His mentor",
+    "*Pierre du Pont*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "Raskob planned the building as a speculative office tower. |Build it big, and rent it *out*. That's a big bet. You build first and hope the tenants come. Lots of them.",
+   "lines": [
+    "Build it big",
+    "rent it *out*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "To be the face of it, he brought in a famous partner. Al Smith, four times governor of New York, and the Democrats' candidate for president in nineteen twenty-eight. Everyone in New York knew his name.",
+   "item": "https://www.loc.gov/item/2017645094/",
+   "caption": "Alfred E. Smith, 1928",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "Smith had just lost the nineteen twenty-eight election to Herbert Hoover. This cartoon from that year shows the two of them. Running a skyscraper was his next big job.",
+   "item": "https://www.loc.gov/item/2016678864/",
+   "caption": "Au revoir!, a 1928 cartoon",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "Smith became president of the Empire State company. |But his role was mostly *ceremonial*. He gave speeches and posed for photos.",
+   "lines": [
+    "The famous face",
+    "*Al Smith*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "According to a friend of Smith's, Raskob offered him |fifty thousand dollars a *year*. That's a lot of money for a job that was mostly about showing up.",
+   "lines": [
+    "Reportedly",
+    "*$50,000* a year"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "The site was on Fifth Avenue at Thirty-Fourth Street. For years it had been home to one of the most famous hotels in the country, the Waldorf-Astoria. It wasn't just any lot. It was one of the best known corners in Manhattan.",
+   "item": "https://www.loc.gov/item/2017658274/",
+   "caption": "The Waldorf-Astoria on Fifth Avenue, 1903",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "The land had once been part of a farm. |The Astor family bought it in eighteen twenty-*seven*, and held it for more than a century. It's hard to imagine farmland in Midtown now.",
+   "lines": [
+    "Astor land",
+    "since *1827*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "The Waldorf Hotel opened in eighteen ninety-three. The Astoria followed in eighteen ninety-seven. Together they became the Waldorf-Astoria.",
+   "item": "https://www.loc.gov/item/2007666147/",
+   "caption": "The Waldorf-Astoria, Fifth Avenue",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty-nine, Raskob's group bought the site. |And in nineteen thirty, the old hotel was torn *down*. One of New York's great hotels was gone, to make way for something bigger.",
+   "lines": [
+    "1930",
+    "the hotel *comes down*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, the race for the sky was on. Walter Chrysler was building his own tower a few blocks away. Raskob and Chrysler were car men, and they were rivals.",
+   "item": "https://www.loc.gov/item/96512752/",
+   "caption": "The Chrysler Building, 1930",
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "bars",
+   "say": "Here were the rivals in nineteen twenty-nine. The Bank of Manhattan, |nine hundred twenty-seven feet. The Chrysler Building, |one thousand fifty. And the Empire State, |twelve hundred *fifty*.",
+   "title": "The race for the sky, feet",
+   "items": [
+    {
+     "label": "Bank of Manhattan",
+     "value": 927,
+     "tone": "teal"
+    },
+    {
+     "label": "Chrysler Building",
+     "value": 1050,
+     "tone": "gold"
+    },
+    {
+     "label": "Empire State Building",
+     "value": 1250,
+     "tone": "red"
+    }
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "Chrysler had a trick. It built its spire in secret inside the tower, |and raised it into place at the last *minute*. It's one of the sneakiest moves in the history of architecture. Nobody saw it coming.",
+   "lines": [
+    "A secret",
+    "*spire*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "So the Empire State's planners added height of their own. |Including a mast on top, built to dock *airships*. They weren't going to lose that race.",
+   "lines": [
+    "A mast",
+    "for *airships*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "For a short time, Chrysler's tower was the tallest building in the world. You can see it here, rising over its neighbors. It wouldn't last long.",
+   "item": "https://www.loc.gov/item/2015647627/",
+   "caption": "The Chrysler Building and its neighbors, 1930",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "The company launched a big publicity campaign, run by Belle Moskowitz's firm. |It played up Smith, the height, and the famous old *site*. They needed tenants, and they needed people talking about the building.",
+   "lines": [
+    "A big",
+    "*publicity* push"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "Here's Smith in nineteen twenty-nine, the year the project was announced. He was still one of the most famous men in the country. Everyone knew that face.",
+   "item": "https://www.loc.gov/item/2016889546/",
+   "caption": "Al Smith in Washington, 1929"
+  },
+  {
+   "type": "card",
+   "say": "And then, about two weeks after the building was announced, |the stock market *crashed*. It's hard to think of worse timing. Really hard.",
+   "lines": [
+    "Two weeks later",
+    "the *crash*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "chapter",
+   "say": "They built it anyway, and fast. |The |*build*.",
+   "number": 2,
+   "title": "The build",
+   "line": "1930 to *1931*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "The plan came with hard rules. A fixed budget. A limestone outside. No office more than twenty-eight feet from a window. |And it had to be done by May first, nineteen thirty-*one*. They meant it.",
+   "lines": [
+    "Done by",
+    "*May 1, 1931*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "The planning was quick too. The early studies took about four weeks. From the first sketches to the finished building took about a year and a half. That's incredibly fast for a building this size.",
+   "item": "https://www.loc.gov/item/2003678139/",
+   "caption": "The Empire State Building rising, 1930",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "The elevator company and the builders, Starrett Brothers and Eken, each worked out a limit on their own. |Eighty stories, plus five for the *executives*.",
+   "lines": [
+    "80 stories",
+    "plus *5*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "Why May first? |That was the traditional day for signing office *leases* in New York. It's the day tenants were used to moving in.",
+   "lines": [
+    "Lease day",
+    "*May 1*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "Construction began in January nineteen thirty. Here's the steel frame climbing over Midtown. It went up fast. Very fast.",
+   "item": "https://www.loc.gov/item/2003678138/",
+   "caption": "The Empire State Building going up, 1930",
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "stat",
+   "say": "The money came as a loan from Metropolitan Life. And the job employed |three thousand four hundred thirty-nine *workers*. That's a small army of ironworkers, masons and electricians.",
+   "kicker": "Workers on the job",
+   "value": 3439,
+   "label": "people",
+   "tone": "gold",
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "stat",
+   "say": "From start to finish, it took |one year and forty-five *days*. That's about thirteen and a half months for the tallest building in the world.",
+   "kicker": "Time to build",
+   "value": 410,
+   "suffix": " days",
+   "label": "one year and 45 days",
+   "tone": "teal",
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "photo",
+   "say": "The workers were photographed as they worked, high above the street. The photographer Lewis Hine was hired to document them. Those pictures are still some of the most famous photos of construction ever taken.",
+   "item": "https://www.loc.gov/item/2025166574/",
+   "caption": "A flag goes up atop the tower, 1930",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "The design came from the architects Shreve, Lamb and Harmon. |William Lamb was the chief *designer*.",
+   "lines": [
+    "Chief designer",
+    "*William Lamb*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "People call it a hundred two stories. The landmark report says that's not quite accurate. |It's eighty office floors, five executive floors, and an observatory on the eighty-*sixth*. It's a little more complicated than the brochure.",
+   "lines": [
+    "80 office floors",
+    "+ *observatory*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "And the outside was covered in limestone, just as the plan said. It's still the same stone you see today.",
+   "item": "https://www.loc.gov/item/00650110/",
+   "caption": "The Empire State Building, 1930",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "The mast on top counts for about fourteen more stories. And there are two levels in the basement. |Over four thousand windows went into the tower *walls*.",
+   "lines": [
+    "Over 4,000",
+    "*windows*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen thirty-one, it stood finished over Fifth Avenue. It was done on time. Right on schedule.",
+   "item": "https://www.loc.gov/item/00650111/",
+   "caption": "The Empire State Building, 1931"
+  },
+  {
+   "type": "photo",
+   "say": "On opening day, May first, President Herbert Hoover pressed a button in Washington, and the building's lights came on. He didn't even have to be in New York.",
+   "item": "https://www.loc.gov/item/2016879228/",
+   "caption": "President Herbert Hoover, 1931",
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "card",
+   "say": "Governor Franklin Roosevelt spoke at the ribbon cutting in New York. |He called the building a symbol of vision and *faith*. Two years later, he'd be president himself.",
+   "lines": [
+    "Vision",
+    "and *faith*"
+   ],
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "photo",
+   "say": "And from the top, you could see for miles. This is the view to the northeast, in nineteen thirty-one. That view is what people would pay for.",
+   "item": "https://www.loc.gov/item/98501175/",
+   "caption": "Looking northeast from the top, 1931"
+  },
+  {
+   "type": "chapter",
+   "say": "But the timing was awful. |The empty |*years*.",
+   "number": 3,
+   "title": "The empty years",
+   "line": "1931 to *1938*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The building opened in the depths of the Great Depression. |Companies weren't looking for new *offices*. It's hard to fill an office tower when businesses are closing all around it.",
+   "lines": [
+    "The Depression",
+    "no *tenants*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "When it opened, |everything above the forty-first floor was *vacant*. That's more than half the building with nobody in it. And it'd stay that way for years.",
+   "lines": [
+    "Empty above",
+    "the *41st* floor"
+   ],
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "photo",
+   "say": "There it was, the tallest building on Earth, and most of it had nobody inside. Floor after floor. Empty.",
+   "item": "https://www.loc.gov/item/90712231/",
+   "caption": "The Empire State Building, 1931"
+  },
+  {
+   "type": "card",
+   "say": "People had nicknames for it. |Smith's Folly. And the Empty State *Building*. Neither one was kind.",
+   "lines": [
+    "Smith's",
+    "*Folly*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "That airship mast didn't help either. Landing passengers that high up |turned out to be *impractical*. It sounded great on paper. It didn't work in real life.",
+   "lines": [
+    "The airship mast",
+    "*impractical*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "stat",
+   "say": "But one part of the building did make money. The observation deck on the eighty-sixth floor. A ticket to the top cost |one *dollar*. And everybody wanted to see the view.",
+   "kicker": "Observatory ticket",
+   "value": 1,
+   "prefix": "$",
+   "label": "admission",
+   "tone": "gold",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "stat",
+   "say": "And those dollars added up. By nineteen thirty-eight, the observatory was bringing in |about a million dollars a *year*. That's a lot of one dollar tickets.",
+   "kicker": "Observatory income, 1938",
+   "value": 1,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "a year",
+   "tone": "teal",
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "card",
+   "say": "The landmark report says the observatory admissions |helped save the building from *bankruptcy*. The tourists were doing what the tenants couldn't. Day after day, a dollar at a time.",
+   "lines": [
+    "Saved from",
+    "*bankruptcy*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "But it was close. The costs and the losses |strained even Raskob's huge *fortune*. He'd put a great deal of his own money into it. And it nearly ruined him.",
+   "lines": [
+    "Raskob",
+    "*strained*"
+   ],
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "photo",
+   "say": "From the street, it still looked like a winner. Inside, the books told a different story.",
+   "item": "https://www.loc.gov/item/96508627/",
+   "caption": "The Empire State Building, New York City"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen thirty-eight, the company that owned the building, Empire State Incorporated, |was on the verge of *bankruptcy*.",
+   "lines": [
+    "1938",
+    "on the *edge*"
+   ],
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "chapter",
+   "say": "And then help came from an old friend. |The |*rescue*.",
+   "number": 4,
+   "title": "The rescue",
+   "line": "1938 to *1961*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Raskob turned to Pierre du Pont, his former boss, friend, and one of the building's original investors. |And du Pont had an unusual *offer*. He'd been there at the start. He wasn't going to let it fail. Not now.",
+   "lines": [
+    "The rescuer",
+    "*Pierre du Pont*"
+   ],
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "card",
+   "say": "He sold the company a large life insurance policy that paid out an annuity, |held by him and his wife, Alice Belin du *Pont*. It's not how most people would think of saving a skyscraper.",
+   "lines": [
+    "A life insurance",
+    "*policy*"
+   ],
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "photo",
+   "say": "It's one of the stranger rescues in business history. A skyscraper saved by a life insurance policy. It's the kind of deal you don't see every day.",
+   "item": "https://www.loc.gov/item/90707108/",
+   "caption": "The Empire State Building, 1931",
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "card",
+   "say": "The Hagley Library puts it simply. |That policy saved the *business*. Without it, the story could've ended very differently.",
+   "lines": [
+    "That policy",
+    "saved the *business*"
+   ],
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "photo",
+   "say": "The tenants came slowly. Many came from the nearby garment district. Shoe, shirt and hosiery firms, along with banks and big companies. It took years, but the floors filled up, one company at a time.",
+   "item": "https://www.loc.gov/item/94504765/",
+   "caption": "The Empire State Building, 1931",
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "According to TIME, the building |didn't become profitable until after the Second World *War*. That's well over a decade of struggling.",
+   "lines": [
+    "Profitable",
+    "after the *war*"
+   ],
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "squares",
+   "say": "And the tourists never stopped coming. The four millionth visitor came in March nineteen forty. |By May nineteen seventy-one, the count reached |forty *million*. That's ten times as many in about thirty years.",
+   "title": "Observatory visitors",
+   "unit": "Area shows visitors",
+   "items": [
+    {
+     "label": "March 1940",
+     "value": 4,
+     "show": "4 million",
+     "tone": "teal"
+    },
+    {
+     "label": "May 1971",
+     "value": 40,
+     "show": "40 million",
+     "tone": "gold"
+    }
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fifty-three, |a two hundred foot television antenna went up on *top*. That antenna made the building useful in a whole new way, for television.",
+   "lines": [
+    "1953",
+    "a *TV* antenna"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "stat",
+   "say": "And in nineteen sixty-one, the building sold for |sixty-five million *dollars*. TIME calls it the most ever paid for a building back then. Not bad for the Empty State Building. Not bad at all.",
+   "kicker": "Sold in 1961",
+   "value": 65,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "the most ever paid then",
+   "tone": "red",
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "card",
+   "say": "It stayed the tallest building in the world |until the nineteen *seventies*, when the World Trade Center and the Sears Tower passed it. That's about forty years at the top.",
+   "lines": [
+    "The tallest",
+    "until the *1970s*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen eighty-one, New York City named it an official |*landmark*. That's fifty years after it opened half empty.",
+   "lines": [
+    "1981",
+    "a city *landmark*"
+   ],
+   "source": "NYC Landmarks Preservation Commission, Empire State Building, 1981"
+  },
+  {
+   "type": "photo",
+   "say": "Inside, the lobby still has its art deco details, like this painted glass.",
+   "item": "https://www.loc.gov/item/2011630659/",
+   "caption": "Painted glass in the lobby, 1980"
+  },
+  {
+   "type": "photo",
+   "say": "And the elevator lobby still looks a lot like it did in the nineteen thirties. It's a reminder of how grand the whole thing was meant to be.",
+   "item": "https://www.loc.gov/item/2018699948/",
+   "caption": "The elevator lobby, 2018"
+  },
+  {
+   "type": "card",
+   "say": "Hagley says the building became one of the world's most profitable commercial buildings, |and the core of Raskob's wealth in his last *years*. It's a long way from Smith's Folly.",
+   "lines": [
+    "The core of",
+    "Raskob's *fortune*"
+   ],
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "card",
+   "say": "And today, its owners say |it's more than ninety percent *leased*. The Empty State Building isn't empty anymore.",
+   "lines": [
+    "Today",
+    "over *90%* leased"
+   ],
+   "source": "TIME, Empire State Building history, 2021"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen twenty-nine, the crash. |Nineteen thirty-one, the building opens. |Nineteen thirty-eight, near bankruptcy. |Nineteen sixty-one, sold for sixty-five *million*.",
+   "title": "The Empire State Building, start to finish",
+   "events": [
+    {
+     "year": "1929",
+     "text": "The crash"
+    },
+    {
+     "year": "1931",
+     "text": "It opens"
+    },
+    {
+     "year": "1938",
+     "text": "Near bankruptcy"
+    },
+    {
+     "year": "1961",
+     "text": "Sold for $65M"
+    }
+   ],
+   "source": "Hagley Museum and Library, Empire State Building"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Timing can sink a great project. |A side business can keep you alive. And |patience can turn a folly into a *fortune*. And sometimes, the view is worth more than the office.",
+   "title": "Three lessons from the Empire State",
+   "points": [
+    "Timing can *sink* you",
+    "A side business can *save* you",
+    "A folly can become a *fortune*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "It opened as the Empty State Building. |Tourists with dollar tickets kept it *standing*.",
+   "lines": [
+    "Dollar tickets",
+    "kept it *standing*"
+   ]
+  }
+ ]
+}
