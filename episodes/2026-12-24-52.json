@@ -1,0 +1,717 @@
+{
+ "title": "On Black Sunday, 1935, a Wall of Dust Hit the Plains at 60 MPH. Then 2.5 Million Left.",
+ "description": "After World War I, farmers plowed up the southern Plains' native grass for wheat. When drought ruined the crop in 1931, the wind took the soil. On April 14, 1935, Black Sunday, a dust cloud moving 50 to 60 mph swept from Kansas to Texas, turning day into night and giving the Dust Bowl its name. Congress passed the Soil Conservation Act that year, farmers learned contour plowing and terracing, and by 1940 about 2.5 million people had left the Plains.\n\nSources: National Weather Service Norman; Encyclopedia of the Great Plains; PBS American Experience; U.S. Forest Service history.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Dust Bowl",
+  "Black Sunday",
+  "Great Depression",
+  "1930s drought",
+  "Soil Conservation Service",
+  "Hugh Bennett",
+  "farm history",
+  "economic history"
+ ],
+ "thumb": [
+  "Black Sunday",
+  "60 mph dust"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017768829/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "On a Sunday afternoon in April nineteen thirty-five, a black wall of dirt rolled across the southern Great Plains.",
+   "item": "https://www.loc.gov/item/2017768829/",
+   "caption": "Dust storm, Elkhart, Kansas",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "It moved at |fifty to sixty miles an *hour*. That's as fast as a car on a highway, and it didn't slow down for hours.",
+   "kicker": "Speed of the dust cloud",
+   "value": 60,
+   "suffix": " mph",
+   "label": "up to",
+   "tone": "red",
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "For a few minutes, people couldn't see *anything*. Day turned into night. It was pitch black in the middle of the afternoon.",
+   "lines": [
+    "Day into",
+    "*night*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "It's remembered as Black *Sunday*. And it gave a name to a disaster. Here's how a wheat boom turned into a wall of dirt.",
+   "lines": [
+    "Black",
+    "*Sunday*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The plow. |The dust. |The storm. And |the *fix*.",
+   "title": "The Dust Bowl",
+   "points": [
+    "The *plow*",
+    "The *dust*",
+    "The *storm*",
+    "The *fix*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a wheat boom. |The |*plow*.",
+   "number": 1,
+   "title": "The plow",
+   "line": "1918 to *1931*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The southern Plains had always been grassland. |Deep roots held the soil in place, through wet years and dry *ones*.",
+   "lines": [
+    "Grass held",
+    "*the soil*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Then, after the First World War, farmers plowed up the grass to grow wheat. Lots of wheat.",
+   "item": "https://www.loc.gov/item/2012646378/",
+   "caption": "Harvesting wheat in Kansas, 1920"
+  },
+  {
+   "type": "card",
+   "say": "The rapid expansion of wheat destroyed the native grasses |that had held the soil *down*. Nobody thought much about what would happen if the rain didn't come.",
+   "lines": [
+    "The grass",
+    "*is gone*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "And dry spells weren't anything new out there. |They come around roughly every twenty-five *years*. That's the part people forgot, or didn't want to think about.",
+   "lines": [
+    "Every",
+    "*25 years*"
+   ],
+   "source": "PBS American Experience, The Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Out here, a family farm meant everything. This Kansas farmer was photographed in the middle of the Dust Bowl, in nineteen thirty-six. Every year without rain made it harder to hang on.",
+   "item": "https://www.loc.gov/item/2017759848/",
+   "caption": "Kansas dust bowl farmer, 1936"
+  },
+  {
+   "type": "card",
+   "say": "Then the rain stopped. |In the fall of nineteen thirty-one, drought ruined the wheat *crop*. Month after month, the sky stayed clear, and the wheat just withered in the ground.",
+   "lines": [
+    "The rain",
+    "*stops*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "With no crop and no grass, there was nothing holding the dirt to the *ground*. It was just sitting there, waiting for the wind.",
+   "lines": [
+    "Bare",
+    "*ground*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Within a few years, some fields looked like this. Sand dunes, right on the farm. You couldn't plant anything in that.",
+   "item": "https://www.loc.gov/item/2017760322/",
+   "caption": "Sand dunes on a farm, Cimarron County"
+  },
+  {
+   "type": "card",
+   "say": "Years later, people still argued about who was to blame. |When the painter Alexandre Hogue showed the Dust Bowl in Life magazine in nineteen thirty-seven, |some critics said he was blaming tractors and combines instead of the *drought*.",
+   "lines": [
+    "Who was",
+    "*to blame*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the wind picked it up. |The |*dust*.",
+   "number": 2,
+   "title": "The dust",
+   "line": "1932 to *1935*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "By late January nineteen thirty-two, |the winds were lifting the soil and bringing dust storms across the *region*. And they kept coming, year after year, and they didn't let up.",
+   "lines": [
+    "The storms",
+    "*begin*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "stat",
+   "say": "The hardest-hit area stretched about |four hundred miles from north to south, and about three hundred from east to *west*. That's a huge piece of the country, bigger than a lot of whole states.",
+   "kicker": "North to south",
+   "value": 400,
+   "suffix": " miles",
+   "label": "about",
+   "tone": "gold",
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "And its edges moved from year to year, |depending on how much rain *fell*. Wet years shrank it. Dry years made it grow.",
+   "lines": [
+    "A moving",
+    "*target*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "list",
+   "say": "It covered |southwestern Kansas, |southeastern Colorado, |northeastern New Mexico, and |the Oklahoma and Texas *panhandles*. Five states, one disaster, and millions of acres that couldn't hold their soil.",
+   "title": "The heart of the Dust Bowl",
+   "points": [
+    "Kansas",
+    "Colorado",
+    "New Mexico",
+    "Oklahoma and *Texas*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "People had a whole vocabulary for the storms. Dusters. Black rollers. Black blizzards. Out there, nobody had to ask what any of them meant.",
+   "item": "https://www.loc.gov/item/2017760354/",
+   "caption": "Dust storm, Oklahoma, 1936"
+  },
+  {
+   "type": "quote",
+   "say": "The impact is like a shovelful of fine sand flung against the face.",
+   "text": "The impact is like a shovelful of fine sand flung against the face.",
+   "by": "Avis D. Carlson, The New Republic",
+   "reader": "woman",
+   "source": "PBS American Experience, The Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "The dirt piled up in drifts, like snow. This farm was near Liberal, Kansas.",
+   "item": "https://www.loc.gov/item/2012647036/",
+   "caption": "Soil drifts near Liberal, Kansas"
+  },
+  {
+   "type": "photo",
+   "say": "It buried farm machinery. Plows, tractors, whole wagons. Gone, buried under the dirt.",
+   "item": "https://www.loc.gov/item/2017760327/",
+   "caption": "Buried machinery, Cimarron County, Oklahoma"
+  },
+  {
+   "type": "card",
+   "say": "Drought and dust storms are a natural part of life on the Plains. |But this time, there was no grass left to stop *them*. That's what made the nineteen thirties so different.",
+   "lines": [
+    "Nothing to",
+    "*stop it*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "It covered whole orchards in sand. Trees that had taken years to grow just disappeared.",
+   "item": "https://www.loc.gov/item/2017760357/",
+   "caption": "Sand covering an orchard, Oklahoma, 1936"
+  },
+  {
+   "type": "photo",
+   "say": "And it swallowed plows that had been left out in the field. You'd have to dig your tools out before you could even start.",
+   "item": "https://www.loc.gov/item/2017760328/",
+   "caption": "Plow covered by sand, Cimarron County"
+  },
+  {
+   "type": "card",
+   "say": "One Oklahoma woman wrote that the dust inside her house left ripples on the kitchen *floor*. Imagine sweeping that up every single day, and knowing it'd be back tomorrow.",
+   "lines": [
+    "Ripples on",
+    "*the floor*"
+   ],
+   "source": "PBS American Experience, The Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Even the chickens had to take shelter. Nothing out there was safe from it, not even the animals.",
+   "item": "https://www.loc.gov/item/2017760336/",
+   "caption": "Chickens shelter from sand, Oklahoma, 1936"
+  },
+  {
+   "type": "stat",
+   "say": "In late March nineteen thirty-five, a single dust storm destroyed |five million acres of *wheat*. That's a whole year's work, gone in a single day.",
+   "kicker": "Wheat destroyed",
+   "value": 5,
+   "suffix": " million",
+   "label": "acres, one storm",
+   "tone": "red",
+   "source": "PBS American Experience, The Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "That same month, a soil scientist named Hugh Bennett |went before Congress to warn about the land *itself*.",
+   "lines": [
+    "Hugh",
+    "*Bennett*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "Dust from the Plains blew all the way to the East Coast. |It blotted out the sun in *Washington*. Now Washington could see it for itself, right outside the window.",
+   "lines": [
+    "Dust over",
+    "*Washington*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "photo",
+   "say": "Back on the Plains, the damage kept piling up. Houses, barns and fields all took a beating.",
+   "item": "https://www.loc.gov/item/2017760345/",
+   "caption": "Results of a dust storm, Cimarron County"
+  },
+  {
+   "type": "card",
+   "say": "In Kenton, Oklahoma, the weather observer wrote that April nineteen thirty-five was the driest April in the history of the Weather *Bureau*. And it was about to get much, much worse.",
+   "lines": [
+    "The driest",
+    "*April*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the worst one of all. |The |*storm*.",
+   "number": 3,
+   "title": "The storm",
+   "line": "April 14, *1935*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "April fourteenth, nineteen thirty-five, was Palm Sunday. |And the weather that weekend was *strange*.",
+   "lines": [
+    "Palm",
+    "*Sunday*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "stat",
+   "say": "The morning before had been the coldest of the month. About |thirty-six hours later, it was the *hottest*. Something big was building, and nobody knew it yet.",
+   "kicker": "Coldest to hottest",
+   "value": 36,
+   "suffix": " hours",
+   "label": "apart",
+   "tone": "gold",
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "Then, around four in the afternoon, |the wall of dust hit the Oklahoma *panhandle*.",
+   "lines": [
+    "4 PM",
+    "*it hits*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "bars",
+   "say": "The winds reached |forty miles an hour across most of Oklahoma, and |sixty in the *panhandles*. And the cloud behind them was enormous. It looked like a mountain moving.",
+   "title": "Wind speed, mph",
+   "items": [
+    {
+     "label": "Most of Oklahoma",
+     "value": 40,
+     "tone": "gold"
+    },
+    {
+     "label": "The panhandles",
+     "value": 60,
+     "tone": "red"
+    }
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "quote",
+   "say": "Sixty miles an hour.",
+   "text": "Sixty miles an hour.",
+   "by": "U.S. Weather Bureau report, Dodge City",
+   "reader": "man",
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "In the panhandles, the storm pushed toward the south-southwest. |Across the rest of Oklahoma, it moved south and *southeast*. It was big enough to cover several states at once.",
+   "lines": [
+    "Heading",
+    "*south*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "quote",
+   "say": "A thousand or more feet into the air.",
+   "text": "A thousand or more feet into the air.",
+   "by": "An eyewitness, on the dust cloud",
+   "reader": "man",
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "timeline",
+   "say": "It swept south. |Liberal, Kansas, at four. |Boise City, Oklahoma, around five fifteen. |Oklahoma City at seven fifteen. And |Amarillo, Texas, at seven *twenty*.",
+   "title": "Black Sunday, April 14, 1935",
+   "events": [
+    {
+     "year": "4:00",
+     "text": "Liberal, Kansas"
+    },
+    {
+     "year": "5:15",
+     "text": "Boise City"
+    },
+    {
+     "year": "7:15",
+     "text": "Oklahoma City"
+    },
+    {
+     "year": "7:20",
+     "text": "Amarillo"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "say": "It was still going hours later. |It reached Wichita Falls, Texas, at nine forty-five that *night*. That's almost six hours of storm, rolling across three states.",
+   "lines": [
+    "Still",
+    "*going*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "stat",
+   "say": "In Amarillo, visibility dropped to zero for |twelve *minutes*. Not just dim. Zero. You couldn't see a thing.",
+   "kicker": "Blind in Amarillo",
+   "value": 12,
+   "label": "minutes",
+   "tone": "red",
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "Everywhere it hit, total darkness lasted less than an hour. |In Stratford, Texas, one observer counted about twenty *minutes*. It felt a lot longer than that to the people caught outside in it.",
+   "lines": [
+    "Less than",
+    "*an hour*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "bars",
+   "say": "In Dodge City, Kansas, it was |zero for twenty minutes. Then you could see ten feet or less for |another forty-five *minutes*.",
+   "title": "Dodge City, minutes",
+   "items": [
+    {
+     "label": "Zero visibility",
+     "value": 20,
+     "tone": "red"
+    },
+    {
+     "label": "Ten feet or less",
+     "value": 45,
+     "tone": "gold"
+    }
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "The static electricity in the dust was so strong |it knocked out the ignition on *cars*. Cars just died on the road, and drivers were stuck where they stopped.",
+   "lines": [
+    "Cars",
+    "*stall*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "photo",
+   "say": "When the storms finally passed, orchards and farmyards looked like this. Whole seasons of work were just buried, and there wasn't much anyone could do about it.",
+   "item": "https://www.loc.gov/item/2017760346/",
+   "caption": "Orchard destroyed by sand, Oklahoma, 1936"
+  },
+  {
+   "type": "card",
+   "say": "Near Boise City, Ed and Ada Phillips and their six-year-old daughter |crowded into an abandoned adobe hut with ten other people. They stayed for four *hours*. That's thirteen people in one small hut.",
+   "lines": [
+    "Four hours",
+    "*in a hut*"
+   ],
+   "source": "PBS American Experience, The Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "An Associated Press reporter named Robert Geiger got caught in it too, six miles outside Boise City. He waited two hours before he could drive back to town.",
+   "item": "https://www.loc.gov/item/2017760352/",
+   "caption": "Dust storm damage, Cimarron County, 1936"
+  },
+  {
+   "type": "quote",
+   "say": "Residents of the southwestern dust bowl marked up another black duster today.",
+   "text": "Residents of the southwestern dust bowl marked up another black duster today.",
+   "by": "Robert Geiger, Associated Press, April 1935",
+   "reader": "man",
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "That was the first time anyone used the words |dust *bowl*. And they stuck. It's how we still talk about it today, almost a century later.",
+   "lines": [
+    "The name",
+    "*sticks*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "quote",
+   "say": "If it rains.",
+   "text": "If it rains.",
+   "by": "Robert Geiger, on the three words that ruled the dust bowl",
+   "reader": "man",
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "card",
+   "say": "A singer named Woody Guthrie was living in Pampa, Texas. |His song Dusty Old Dust is believed to have been inspired by that *storm*. He'd go on to write a whole set of Dust Bowl songs, and they're still sung today.",
+   "lines": [
+    "Woody",
+    "*Guthrie*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "chapter",
+   "say": "After Black Sunday, Washington finally moved. |The |*fix*.",
+   "number": 4,
+   "title": "The fix",
+   "line": "1935 to *1940*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Before the end of nineteen thirty-five, Congress passed the Soil Conservation *Act*. Black Sunday had made the case better than any speech could, and nobody in Congress could ignore it.",
+   "lines": [
+    "Soil",
+    "*Conservation Act*"
+   ],
+   "source": "National Weather Service Norman, The Black Sunday Dust Storm of April 14, 1935"
+  },
+  {
+   "type": "photo",
+   "say": "Hugh Bennett became chief of the new Soil Conservation Service. The man who'd warned Congress was now in charge of fixing it.",
+   "item": "https://www.loc.gov/item/2017761061/",
+   "caption": "H. H. Bennett, Soil Conservation Service"
+  },
+  {
+   "type": "photo",
+   "say": "Here he is in Springfield, Colorado, in nineteen thirty-six, as part of a drought committee touring the region. Farmers listened closely. They didn't have much choice.",
+   "item": "https://www.loc.gov/item/2017761041/",
+   "caption": "Bennett meets farmers, Colorado, 1936"
+  },
+  {
+   "type": "list",
+   "say": "The service taught farmers |terracing, |strip cropping, and |planting grass again. And it helped pay for *it*. It was a whole new way of farming, and a lot of farmers weren't sure about it at first.",
+   "title": "New ways to farm",
+   "points": [
+    "*Terracing*",
+    "Strip *cropping*",
+    "Grass *seeding*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Contour plowing, following the shape of the land, helped hold the water and the soil. It's still used today.",
+   "item": "https://www.loc.gov/item/2017760402/",
+   "caption": "Contour plowing, Douglas County, Kansas"
+  },
+  {
+   "type": "photo",
+   "say": "On big mechanized farms in the Texas Panhandle, tractors plowed along the contour too.",
+   "item": "https://www.loc.gov/item/2017770662/",
+   "caption": "Mechanized farm, Texas Panhandle"
+  },
+  {
+   "type": "card",
+   "say": "The government also paid farmers who agreed to grow less wheat and *cotton*. And it offered loans that propped up crop prices. Fewer acres plowed meant less bare ground.",
+   "lines": [
+    "Paid to",
+    "*grow less*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "stat",
+   "say": "Out on the Plains, the Forest Service planted |two hundred seventeen million trees as windbreaks, from North Dakota to *Texas*. Rows and rows of trees, planted to slow the wind down before it could reach the fields.",
+   "kicker": "Windbreak trees",
+   "value": 217,
+   "suffix": " million",
+   "label": "planted",
+   "tone": "teal",
+   "source": "U.S. Forest Service, Centennial Mini-Histories, the CCC"
+  },
+  {
+   "type": "card",
+   "say": "For the poorest farmers, who couldn't get credit anywhere else, |the Resettlement Administration and the Farm Security Administration made *loans*. For some, it was the only lifeline they had left.",
+   "lines": [
+    "Loans of",
+    "*last resort*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "But for a lot of families, it was too late. Farms like this one near Dalhart, Texas, were surrounded by abandoned ones. They just packed up what they could carry and left.",
+   "item": "https://www.loc.gov/item/2017770642/",
+   "caption": "Dust Bowl farm near Dalhart, Texas, 1938"
+  },
+  {
+   "type": "stat",
+   "say": "By nineteen forty, about |two and a half million people had left the Plains *states*. It's been called the largest migration in American history.",
+   "kicker": "People who left",
+   "value": 2.5,
+   "suffix": " million",
+   "decimals": 1,
+   "label": "by 1940",
+   "tone": "red",
+   "source": "PBS American Experience, The Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Many headed west on Route Eighty, crossing the Colorado River into California. Many of them hoped they'd find steady work out there.",
+   "item": "https://www.loc.gov/item/2007683523/",
+   "caption": "Drought refugees cross into California"
+  },
+  {
+   "type": "photo",
+   "say": "This family from McAlester, Oklahoma, arrived in October nineteen thirty-six to pick cotton. They'd come a long way to find work.",
+   "item": "https://www.loc.gov/item/2017763220/",
+   "caption": "Refugee family from McAlester, Oklahoma"
+  },
+  {
+   "type": "card",
+   "say": "In California, many of them ended up in the fields, |picking cotton and peas for whoever would hire *them*. It wasn't the life they'd hoped for, but it was work.",
+   "lines": [
+    "In the",
+    "*fields*"
+   ],
+   "source": "PBS American Experience, The Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "This refugee came from Chickasaw, Oklahoma, and ended up in California's Imperial Valley. She'd come a very long way, and she didn't have much to show for it.",
+   "item": "https://www.loc.gov/item/2017769808/",
+   "caption": "Refugee from Chickasaw, Oklahoma, 1937"
+  },
+  {
+   "type": "photo",
+   "say": "Migrant families like this one filled camps across California. They'd lost almost everything.",
+   "item": "https://www.loc.gov/item/93506674/",
+   "caption": "Migrant mother and children, California, 1936"
+  },
+  {
+   "type": "card",
+   "say": "The government also bought up the worst land and turned it back into *grassland*. Today, those places are national grasslands. You can still visit them, and they're still covered in grass.",
+   "lines": [
+    "Back to",
+    "*grass*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty-five, the Resettlement Administration even made a film about it, The Plow That Broke the *Plains*. In nineteen forty, Congress ordered it pulled from circulation.",
+   "lines": [
+    "The Plow That",
+    "*Broke the Plains*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Near Dalhart, Texas, whole districts emptied out. House after house, left behind, with nobody coming back for them.",
+   "item": "https://www.loc.gov/item/2017770640/",
+   "caption": "Abandoned farm near Dalhart, Texas, 1938"
+  },
+  {
+   "type": "photo",
+   "say": "Across the region, farms went up for sale. This one was in Kansas, in nineteen thirty-eight. Not many people were buying, because nobody wanted land that might blow away.",
+   "item": "https://www.loc.gov/item/2017762650/",
+   "caption": "Farm for sale, Jefferson County, Kansas"
+  },
+  {
+   "type": "card",
+   "say": "Then, slowly, the rain came back. |By nineteen thirty-eight, the wind erosion was easing. And by nineteen forty, the drought on the southern Plains was *over*. It had been almost a decade, and the Plains would never be quite the same.",
+   "lines": [
+    "The rain",
+    "*returns*"
+   ],
+   "source": "Encyclopedia of the Great Plains, Dust Bowl"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen thirty-one, the wheat fails. |Nineteen thirty-two, the dust storms begin. |Nineteen thirty-five, Black Sunday. And |nineteen forty, the drought *ends*.",
+   "title": "The Dust Bowl, start to finish",
+   "events": [
+    {
+     "year": "1931",
+     "text": "Wheat fails"
+    },
+    {
+     "year": "1932",
+     "text": "Storms begin"
+    },
+    {
+     "year": "1935",
+     "text": "Black Sunday"
+    },
+    {
+     "year": "1940",
+     "text": "Drought ends"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |The land has limits. |A boom can plant the next bust. And |fixing it takes years, not *months*. The Dust Bowl taught all three, the hard way.",
+   "title": "Three lessons from the Dust Bowl",
+   "points": [
+    "The land has *limits*",
+    "Booms plant *busts*",
+    "Fixes take *years*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Some farms never came back. This windmill near Syracuse, Kansas, was still standing on an empty farm in nineteen thirty-nine.",
+   "item": "https://www.loc.gov/item/2017784226/",
+   "caption": "Abandoned farm near Syracuse, Kansas, 1939"
+  }
+ ]
+}
