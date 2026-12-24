@@ -1,0 +1,708 @@
+{
+ "title": "America's Savings and Loans Collapsed in the 1980s. Taxpayers Paid Up to $124 Billion.",
+ "description": "For 150 years the savings and loan was America's sleepiest business: take in savings, lend them out as long, fixed-rate home mortgages. Then interest rates soared after 1979, savers left, and the industry's net worth was largely wiped out. Regulators kept insolvent \"zombie\" thrifts open, rules were loosened in 1980 and 1982, and many thrifts went for broke, with Texas at the center. The 1989 cleanup law created the Resolution Trust Corporation, which closed 747 savings and loans with over $407 billion in assets. The estimated cost to taxpayers: as high as $124 billion.\n\nSources: Federal Reserve History essays on the Savings and Loan Crisis, the Garn-St Germain Act of 1982 and the Monetary Control Act of 1980.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "savings and loan crisis",
+  "S&L crisis",
+  "thrifts",
+  "1980s banking",
+  "Resolution Trust Corporation",
+  "FSLIC",
+  "economic history",
+  "bank failures"
+ ],
+ "thumb": [
+  "747 S&Ls shut",
+  "$124 billion"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2018736646/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "For a hundred and fifty years, the savings and loan was the most boring business in America. You put your savings in. They lent it out for houses.",
+   "item": "https://www.loc.gov/item/2018736646/",
+   "caption": "Mamaroneck Federal Savings and Loan, 1939",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Then, in the nineteen eighties, |hundreds of them collapsed at *once*. It was one of the biggest financial messes in American history.",
+   "lines": [
+    "Hundreds",
+    "*collapsed*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "stat",
+   "say": "By the time it was over, a federal agency had closed |seven hundred forty-seven of *them*. That's a lot of failed businesses, and each one had been somebody's neighborhood bank.",
+   "kicker": "Savings and loans closed",
+   "value": 747,
+   "label": "by the cleanup agency",
+   "tone": "red",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "stat",
+   "say": "And the bill for taxpayers ran as high as |one hundred twenty-four billion *dollars*. So how did a boring business blow up like that?",
+   "kicker": "Cost to taxpayers",
+   "value": 124,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "up to",
+   "tone": "red",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The thrifts. |The squeeze. |The gamble. And |the *cleanup*.",
+   "title": "The savings and loan crisis",
+   "points": [
+    "The *thrifts*",
+    "The *squeeze*",
+    "The *gamble*",
+    "The *cleanup*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a very simple idea. |The |*thrifts*.",
+   "number": 1,
+   "title": "The thrifts",
+   "line": "1831 to *1979*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The first savings and loan in America opened in Pennsylvania, |back in eighteen thirty-*one*. It was a way for working families to save up and buy a home.",
+   "lines": [
+    "Since",
+    "*1831*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "People called them thrifts. |The deal was simple. Take in people's savings, |and lend that money out as home *mortgages*. It's about as simple as banking gets, and for a very long time, it worked just fine.",
+   "lines": [
+    "Savings in,",
+    "*mortgages out*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a savings and loan in Queens, New York, in nineteen sixty-eight. Branches like this were everywhere. They were part of every neighborhood.",
+   "item": "https://www.loc.gov/item/2018733783/",
+   "caption": "Edison Savings and Loan, Queens, 1968"
+  },
+  {
+   "type": "card",
+   "say": "Most of those mortgages were long-term loans, |at a fixed interest rate. Thirty years at the same rate was *normal*. That detail matters a lot, and it's going to come back to bite them later on.",
+   "lines": [
+    "Long and",
+    "*fixed*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "Washington had been propping up home lending for decades. In nineteen thirty-three, President Franklin Roosevelt signed a bill for two billion dollars to refinance home loans. Home ownership was a national goal.",
+   "item": "https://www.loc.gov/item/2016883401/",
+   "caption": "Roosevelt signs a home loan bill, 1933"
+  },
+  {
+   "type": "card",
+   "say": "And the government set a limit on how much interest thrifts could pay their *savers*. So thrifts couldn't compete on price, but they didn't really need to back then.",
+   "lines": [
+    "A cap on",
+    "*interest*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "The thrifts were watched over by the Federal Home Loan Bank Board. This was its building in Washington in nineteen thirty-seven. It was their main regulator for over fifty years.",
+   "item": "https://www.loc.gov/item/2016872258/",
+   "caption": "Federal Home Loan Bank Board building, 1937"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the board's chairman that year, John Fahey. He ran it under Franklin Roosevelt.",
+   "item": "https://www.loc.gov/item/2016871980/",
+   "caption": "Board chairman John Fahey, 1937"
+  },
+  {
+   "type": "card",
+   "say": "For decades, the model worked. |Low rates on savings, a little more on mortgages, |and a small, steady *profit*. People joked about it.",
+   "lines": [
+    "Slow and",
+    "*steady*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "It was the kind of business where nothing much ever happened. |And for a long time, that was exactly the *point*. Bankers even had a joke about it. Borrow at three, lend at six, and be on the golf course by three.",
+   "lines": [
+    "Nothing",
+    "*happens*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "By the nineteen forties, some thrifts had grand offices. This one was in Rockefeller Center, in New York City. They'd come a long way.",
+   "item": "https://www.loc.gov/item/2018744067/",
+   "caption": "First Federal Savings, Rockefeller Center"
+  },
+  {
+   "type": "card",
+   "say": "But the whole business rested on one quiet bet. |That interest rates would stay *low*. It didn't.",
+   "lines": [
+    "One quiet",
+    "*bet*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "chapter",
+   "say": "And then that bet went very wrong. |The |*squeeze*.",
+   "number": 2,
+   "title": "The squeeze",
+   "line": "1979 to *1982*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "In October nineteen seventy-nine, the Federal Reserve, under Paul Volcker, |moved hard to fight *inflation*. You may remember him from the Great Inflation.",
+   "lines": [
+    "Volcker",
+    "*moves*"
+   ],
+   "source": "Federal Reserve History, Garn-St Germain Act of 1982"
+  },
+  {
+   "type": "card",
+   "say": "Interest rates across the economy shot *up*. And thrifts were stuck in the middle. Fast, and further than almost anyone expected.",
+   "lines": [
+    "Rates",
+    "*soar*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "bars",
+   "say": "By early nineteen eighty, a bank savings account paid |five and a quarter percent. Short-term Treasury bills paid |over twelve *percent*. That's a huge gap.",
+   "title": "What savers could earn, 1980",
+   "items": [
+    {
+     "label": "Bank savings account",
+     "value": 5.25,
+     "tone": "teal"
+    },
+    {
+     "label": "Short-term Treasuries",
+     "value": 12,
+     "tone": "gold"
+    }
+   ],
+   "suffix": "%",
+   "decimals": 2,
+   "source": "Federal Reserve History, Monetary Control Act of 1980"
+  },
+  {
+   "type": "card",
+   "say": "So savers did the obvious thing. |They pulled their money out and put it where it earned *more*. Who could blame them? If you're earning five percent in one place and twelve somewhere else, you move.",
+   "lines": [
+    "The money",
+    "*leaves*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "stat",
+   "say": "At that point, there were |almost four thousand *thrifts* in America. That's a big industry.",
+   "kicker": "Thrifts in 1980",
+   "value": 4000,
+   "label": "almost",
+   "tone": "teal",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "stat",
+   "say": "Together, they held about |six hundred billion dollars in *assets*. That's a lot of money, and most of it was tied up in loans that wouldn't be paid off for decades.",
+   "kicker": "Thrift assets, 1980",
+   "value": 600,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "in total",
+   "tone": "gold",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "bars",
+   "say": "About |four hundred eighty billion of that was home mortgages. All the home mortgages in America added up to about |nine hundred sixty *billion*. Thrifts were America's home lenders.",
+   "title": "Home mortgages, 1980, billions",
+   "items": [
+    {
+     "label": "Held by thrifts",
+     "value": 480,
+     "tone": "gold"
+    },
+    {
+     "label": "All US mortgages",
+     "value": 960,
+     "tone": "teal"
+    }
+   ],
+   "prefix": "$",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "share",
+   "say": "In other words, thrifts held about |*half* of all of them. So when thrifts got sick, the housing market felt it.",
+   "title": "US home mortgages, 1980",
+   "value": 50,
+   "label": "held by thrifts",
+   "tone": "teal",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "Here was the trap. |Those old mortgages paid low fixed rates. |But to keep savers, thrifts now had to pay *more*. They were losing money on every old loan, and they couldn't just raise the rate on a mortgage they'd already made.",
+   "lines": [
+    "The",
+    "*trap*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "When rates went up, those old loans lost value. |And the industry's net worth was largely wiped *out*. On paper, much of the industry was broke.",
+   "lines": [
+    "Net worth",
+    "*gone*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "President Jimmy Carter was in the White House as the squeeze began. He'd soon sign a law that was supposed to help.",
+   "item": "https://www.loc.gov/item/2021637302/",
+   "caption": "President Jimmy Carter, 1979"
+  },
+  {
+   "type": "card",
+   "say": "Think about what that meant. |Short-term rates were now higher than what many old mortgages paid. |So a thrift could lose money just by staying *open*. That's what happens when you borrow short and lend long, and the rates move against you.",
+   "lines": [
+    "Losing by",
+    "*standing still*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "On March thirty-first, nineteen eighty, Carter signed a big new banking law, |the Monetary Control *Act*. It changed the rules for every bank and thrift.",
+   "lines": [
+    "A new",
+    "*law*"
+   ],
+   "source": "Federal Reserve History, Monetary Control Act of 1980"
+  },
+  {
+   "type": "list",
+   "say": "It did two big things for savers. |It phased out the caps on interest rates over six years. And |it raised deposit insurance a lot. Both sounded good, and on their own, they weren't crazy ideas.",
+   "title": "The 1980 law",
+   "points": [
+    "Ends the *rate caps*",
+    "Bigger *insurance*"
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "Federal insurance on a deposit went from |forty thousand dollars to |one hundred thousand *dollars*. It was more than double.",
+   "title": "Deposit insurance limit",
+   "items": [
+    {
+     "label": "Before",
+     "value": 40,
+     "tone": "teal"
+    },
+    {
+     "label": "After 1980",
+     "value": 100,
+     "tone": "gold"
+    }
+   ],
+   "prefix": "$",
+   "suffix": "K",
+   "source": "Federal Reserve History, Monetary Control Act of 1980"
+  },
+  {
+   "type": "card",
+   "say": "That sounds safe. |But it also meant savers had less reason to care what their thrift did with the *money*. Remember that, because it's going to matter a lot.",
+   "lines": [
+    "Safe for",
+    "*whom*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "Some thrifts kept opening new branches anyway. Here's one in Winchester, Virginia, in nineteen eighty-two. From the outside, everything looked normal.",
+   "item": "https://www.loc.gov/item/2017706125/",
+   "caption": "Heritage Savings and Loan, Virginia, 1982"
+  },
+  {
+   "type": "chapter",
+   "say": "Regulators had a choice to make. And they made a risky one. |The |*gamble*.",
+   "number": 3,
+   "title": "The gamble",
+   "line": "1982 to *1988*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The fund that insured thrift deposits was called the *FSLIC*. And it didn't have nearly enough money. That's a problem.",
+   "lines": [
+    "Not enough",
+    "*money*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "bars",
+   "say": "By one estimate in nineteen eighty-three, covering the depositors of failed thrifts would take about |twenty-five billion dollars. The fund had only |six *billion*. The math didn't work. There wasn't enough money to close everyone who deserved to be closed.",
+   "title": "Insurance gap, 1983",
+   "items": [
+    {
+     "label": "Needed",
+     "value": 25,
+     "tone": "red"
+    },
+    {
+     "label": "In the fund",
+     "value": 6,
+     "tone": "teal"
+    }
+   ],
+   "prefix": "$",
+   "suffix": "B",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "So instead of closing broken thrifts, |regulators let many of them stay *open*. They hoped the thrifts could grow their way out.",
+   "lines": [
+    "Stay",
+    "*open*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "People had a name for them. |*Zombies*. They were dead on paper, but still taking deposits. It's not a nice name, but it's a pretty accurate one.",
+   "lines": [
+    "The",
+    "*zombies*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "President Ronald Reagan, here addressing Congress in nineteen eighty-one, backed a big push to loosen the rules. The idea was to let the market work, and to let thrifts earn their way back to health.",
+   "item": "https://www.loc.gov/item/2026160404/",
+   "caption": "President Reagan before Congress, 1981"
+  },
+  {
+   "type": "card",
+   "say": "In October nineteen eighty-two, Reagan signed the Garn St Germain *Act*. It was named for its two main sponsors in Congress.",
+   "lines": [
+    "Garn",
+    "*St Germain*"
+   ],
+   "source": "Federal Reserve History, Garn-St Germain Act of 1982"
+  },
+  {
+   "type": "list",
+   "say": "It let thrifts |make loans on offices and shopping centers, not just homes. And |it let them offer new money market accounts, which turned out to be very *popular*. Thrifts weren't just home lenders anymore.",
+   "title": "New powers for thrifts",
+   "points": [
+    "*Commercial* loans",
+    "Money market *accounts*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Thrifts had also been allowed to pay savers a quarter of a percent more than banks. |The nineteen eighty-two law took that edge *away*. Now they'd have to compete head to head with the banks.",
+   "lines": [
+    "The edge",
+    "*is gone*"
+   ],
+   "source": "Federal Reserve History, Garn-St Germain Act of 1982"
+  },
+  {
+   "type": "card",
+   "say": "At the same time, the rules on how much capital thrifts had to hold were *lowered*. That cushion is what protects a lender when loans go bad.",
+   "lines": [
+    "Less",
+    "*cushion*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "bars",
+   "say": "And the thrifts grew fast. From nineteen eighty-two to eighty-five, thrift assets grew |fifty-six percent. Bank assets grew |twenty-four *percent*. That's more than twice as fast, and a lot of that growth came from the weakest thrifts.",
+   "title": "Asset growth, 1982-85",
+   "items": [
+    {
+     "label": "Thrifts",
+     "value": 56,
+     "tone": "red"
+    },
+    {
+     "label": "Banks",
+     "value": 24,
+     "tone": "teal"
+    }
+   ],
+   "suffix": "%",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "The zombies paid high rates to pull in deposits. |Then they put that money into riskier and riskier *bets*. They had nothing left to lose, so they didn't mind taking big risks with other people's money.",
+   "lines": [
+    "Go for",
+    "*broke*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "It's called going for broke. |If the bets paid off, the thrift was saved. |If they didn't, the insurance fund would pay the *bill*. That's a terrible deal for the fund.",
+   "lines": [
+    "Heads they win,",
+    "*tails you pay*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "A lot of that money went into real estate. These condos were rising in Washington in nineteen eighty. Some of it made sense. A lot of it didn't, and a lot of buildings went up that nobody really needed.",
+   "item": "https://www.loc.gov/item/2011632307/",
+   "caption": "Condos under construction, Washington, 1980"
+  },
+  {
+   "type": "photo",
+   "say": "But the center of it all was Texas. Texas had boomed on oil, and when oil prices fell in the mid nineteen eighties, the boom turned to bust.",
+   "item": "https://www.loc.gov/item/2011630523/",
+   "caption": "Houston skyline, 1980"
+  },
+  {
+   "type": "share",
+   "say": "In nineteen eighty-eight, the worst year for failures, |more than forty percent of all the thrifts that failed were in *Texas*. Texas was ground zero.",
+   "title": "Thrift failures in 1988",
+   "value": 40,
+   "label": "in Texas",
+   "tone": "red",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "This is downtown Houston at the start of the decade, when oil money seemed endless. It wasn't going to last.",
+   "item": "https://www.loc.gov/item/2011633620/",
+   "caption": "Skyline of Houston, 1980"
+  },
+  {
+   "type": "photo",
+   "say": "Texas skylines kept growing through the boom. But plenty of those towers were built with borrowed money.",
+   "item": "https://www.loc.gov/item/2011630054/",
+   "caption": "Houston, Texas, 1980"
+  },
+  {
+   "type": "card",
+   "say": "And there's one story that sums it all up. |In nineteen eighty-seven, the insurance fund burned down a group of unfinished condos in *Texas*. That's not a typo.",
+   "lines": [
+    "Burn",
+    "*it down*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "A bankrupt Texas thrift had financed them. |And burning them was cheaper than trying to sell *them*. That tells you how bad things had gotten.",
+   "lines": [
+    "Cheaper",
+    "*to burn*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "The fund was now deep in trouble. Its old promise of safety was starting to look hollow. It was out of money, and the hole was still getting deeper every month.",
+   "item": "https://www.loc.gov/item/2016880397/",
+   "caption": "Home Loan Bank Board staffer, 1935"
+  },
+  {
+   "type": "chapter",
+   "say": "Somebody finally had to clean up the mess. |The |*cleanup*.",
+   "number": 4,
+   "title": "The cleanup",
+   "line": "1989 to *1995*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In January nineteen eighty-nine, |George H W Bush became *president*. The mess landed on his desk, and it couldn't wait much longer.",
+   "lines": [
+    "A new",
+    "*president*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Here he is in a portrait from that same year. Cleaning up the thrifts would be one of the first big jobs of his presidency.",
+   "item": "https://www.loc.gov/item/89715763/",
+   "caption": "President George H W Bush, 1989"
+  },
+  {
+   "type": "card",
+   "say": "That same year, Congress passed a law with a very long name. |The Financial Institutions Reform, Recovery and Enforcement *Act*. People just called it FIRREA.",
+   "lines": [
+    "The 1989",
+    "*cleanup law*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "list",
+   "say": "It |shut down the Home Loan Bank Board. It |shut down the insurance fund. And it |moved thrift insurance over to the *FDIC*. It was a clean sweep of the old system that had let things get this bad.",
+   "title": "What the 1989 law did",
+   "points": [
+    "Bank Board, *gone*",
+    "FSLIC, *gone*",
+    "FDIC *takes over*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "It also set up a new thrift regulator, the Office of Thrift *Supervision*. It was the fresh start Washington wanted.",
+   "lines": [
+    "A new",
+    "*regulator*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "card",
+   "say": "And it created a new agency with one job. |The Resolution Trust *Corporation*. Its job was to close failed thrifts and sell what they owned. It had a lot to sell.",
+   "lines": [
+    "Resolution",
+    "*Trust*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "stat",
+   "say": "Over the next few years, it closed |seven hundred forty-seven savings and *loans*. That's the number we started with.",
+   "kicker": "Closed by the RTC",
+   "value": 747,
+   "label": "savings and loans",
+   "tone": "red",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "stat",
+   "say": "Together, they held more than |four hundred seven billion dollars in *assets*. Most of it was hard to sell, and some of it wasn't worth much at all.",
+   "kicker": "Assets of closed thrifts",
+   "value": 407,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "more than",
+   "tone": "gold",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "Office buildings, empty lots and half-built houses all had to be sold off, one by one. It took years, and a lot of it sold for far less than the loans behind it.",
+   "item": "https://www.loc.gov/item/2011632288/",
+   "caption": "Construction site, Washington, 1980"
+  },
+  {
+   "type": "card",
+   "say": "The Resolution Trust Corporation finished its work and closed its own doors |on December thirty-first, nineteen ninety-*five*. It was built to disappear once the job was done, and it did.",
+   "lines": [
+    "Closed",
+    "*1995*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "stat",
+   "say": "And the final cost to taxpayers was estimated at |as much as one hundred twenty-four billion *dollars*. That's what it cost to clean up.",
+   "kicker": "Taxpayers' bill",
+   "value": 124,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "as much as",
+   "tone": "red",
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "It wasn't the first time Americans had seen banks fail. Here's a crowd outside a failed bank in New York in nineteen thirty-one. Back then, there was no federal deposit insurance.",
+   "item": "https://www.loc.gov/item/96521489/",
+   "caption": "Depositors outside a failed bank, 1931"
+  },
+  {
+   "type": "card",
+   "say": "This time, the government stood behind insured savers. |And the bill landed on *taxpayers*. That's the difference insurance makes.",
+   "lines": [
+    "Who",
+    "*paid*"
+   ],
+   "source": "Federal Reserve History, Savings and Loan Crisis"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen thirty-one, the first thrift. |Nineteen eighty, the rate caps start to go. |Nineteen eighty-two, the rules loosen. And |nineteen eighty-nine, the cleanup *begins*.",
+   "title": "The savings and loan crisis",
+   "events": [
+    {
+     "year": "1831",
+     "text": "First thrift"
+    },
+    {
+     "year": "1980",
+     "text": "Caps phased out"
+    },
+    {
+     "year": "1982",
+     "text": "Rules loosen"
+    },
+    {
+     "year": "1989",
+     "text": "Cleanup begins"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Borrowing short to lend long is risky. |Keeping a broken lender open makes the hole bigger. And |when someone else pays for your losses, you take bigger *bets*. The thrifts learned all three the hard way.",
+   "title": "Three lessons from the thrifts",
+   "points": [
+    "Short money, *long loans*",
+    "Zombies *cost more*",
+    "Insurance *invites risk*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Thrifts are still around today. But there are far fewer of them, and nobody thinks of them as boring anymore.",
+   "item": "https://www.loc.gov/item/2017706126/",
+   "caption": "Heritage Savings and Loan, 1982"
+  }
+ ]
+}
