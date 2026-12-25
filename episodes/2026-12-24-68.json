@@ -193,6 +193,15 @@
   },
   {
    "type": "card",
+   "say": "Each eclipse season comes back just short of six months after the last one. |So over the years, eclipse dates slowly drift through the *calendar*.",
+   "lines": [
+    "Just short of",
+    "*six months*"
+   ],
+   "source": "NASA Science, Eclipses"
+  },
+  {
+   "type": "card",
    "say": "That perfect fit gave scientists more than a pretty show. |Once, it was the only way to test an idea about how the whole universe *works*.",
    "lines": [
     "More than",
@@ -764,9 +773,24 @@
   },
   {
    "type": "photo",
+   "say": "People have been using special viewers for a long time. This one was made for an eclipse in nineteen thirty two.",
+   "item": "https://commons.wikimedia.org/wiki/File:1932_Solar_Eclipse_Glasses.jpg",
+   "caption": "Eclipse viewer from 1932"
+  },
+  {
+   "type": "photo",
    "say": "You can only take the glasses off when the Moon completely covers the Sun's bright face. And NASA says to put them right back on when any sunlight returns.",
    "item": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080212).jpg",
    "caption": "Eclipse glasses on, 2024",
+   "source": "NASA Science, eclipse safety"
+  },
+  {
+   "type": "card",
+   "say": "No glasses? NASA says a pinhole in an index card works. |Let the Sun's image fall on a surface nearby, and never look at the Sun through the *hole*.",
+   "lines": [
+    "Try a",
+    "*pinhole*"
+   ],
    "source": "NASA Science, eclipse safety"
   },
   {
