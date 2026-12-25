@@ -122,6 +122,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-25-71.json | Voyager 1 Went Silent 4 Days Before Making History. Here's How NASA Fixed It. | clean v1 + atlas maps (2), 2026 science + engineering, written retention-first, hook: question | 51805449777 done, 11.0 min video (39 min build) | 39 | artifact, 2 days |
 | episodes/2026-12-25-72.json | Everyone Gets His Name Wrong. Nobody Knows Where He Landed. The D.B. Cooper Mystery. | clean v1 + atlas maps (3, US base), first of Ryan's mystery series, FBI records, deceased suspects only, hook: myth | 51807395768 done, 10.5 min video (28 min build) | 28 | artifact, 2 days |
 | episodes/2026-12-25-73.json | 10 People Vanished From This Ship. It Kept Sailing Without Them. | clean v1 + atlas maps (5), mystery series #2 (1872), hook: number | 51808918114 rendering | | |
+| episodes/2026-12-26-74.json | 115 People Vanished From America's First English Colony. They Left One Word. | clean v1 + atlas maps (5), mystery series #3 (Roanoke 1587-90), NPS records, hook: scene | 51812757783 rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
