@@ -97,15 +97,15 @@
   },
   {
    "type": "title",
-   "say": "So why does this perfect fit happen at all, what did it do for Einstein, and why is it running out?",
+   "say": "So why does this perfect fit happen at all, how did it put Einstein to the test, and when is the very last one? Stay for that last answer. It's not what you'd guess.",
    "text": "The Cosmic Coincidence That's Running Out",
    "line": "Total eclipses, explained"
   },
   {
    "type": "chapter",
-   "say": "Let's start with the fit itself. |Chapter one. |The *coincidence*.",
+   "say": "It starts with a number that shouldn't work. |Chapter one. |The *fit*.",
    "number": 1,
-   "title": "The Coincidence",
+   "title": "The Fit",
    "line": "*400 and 400*",
    "mood": "slow"
   },
@@ -182,15 +182,6 @@
    "source": "NASA Science, Eclipses"
   },
   {
-   "type": "card",
-   "say": "Lunar eclipses are the flip side. |They come at the full Moon, when Earth's shadow falls on the Moon. And NASA says it's always safe to look at one with your bare *eyes*.",
-   "lines": [
-    "Lunar eclipses:",
-    "*safe to watch*"
-   ],
-   "source": "NASA Science, Eclipses"
-  },
-  {
    "type": "stat",
    "say": "So why not every month? Because the Moon's path is tilted. NASA says eclipses can only happen in two windows a year, called eclipse seasons, each about |thirty five days *long*.",
    "kicker": "Each eclipse season",
@@ -202,19 +193,109 @@
   },
   {
    "type": "card",
-   "say": "Each eclipse season comes back just short of six months after the last one. |So over the years, eclipse dates slowly drift through the *calendar*.",
+   "say": "That perfect fit gave scientists more than a pretty show. |Once, it was the only way to test an idea about how the whole universe *works*.",
    "lines": [
-    "Just short of",
-    "*six months*"
+    "More than",
+    "*a show*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So go back to nineteen nineteen. |Chapter two. |The *test*.",
+   "number": 2,
+   "title": "The Test",
+   "line": "*May 29, 1919*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "In the early nineteen hundreds, Albert Einstein made a bold prediction about gravity and light.",
+   "item": "https://www.loc.gov/item/2004671908/",
+   "caption": "Albert Einstein, later in life"
+  },
+  {
+   "type": "card",
+   "say": "His theory said the Sun's gravity should bend starlight passing close to it. |So stars near the Sun would look a little farther from it than they really *are*.",
+   "lines": [
+    "Gravity",
+    "*bends light*"
+   ],
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "bars",
+   "say": "Isaac Newton's ideas predicted some bending too. |But NASA says Einstein's theory predicted |about twice as *much*.",
+   "title": "Predicted bending of starlight",
+   "suffix": "x",
+   "items": [
+    {
+     "label": "Newton",
+     "value": 1,
+     "tone": "gold"
+    },
+    {
+     "label": "Einstein",
+     "value": 2,
+     "tone": "teal"
+    }
+   ],
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "card",
+   "say": "The problem is, you can't see stars next to the Sun. |It's far too bright. Unless the Moon blocks it *out*. That's what made a total eclipse the perfect laboratory.",
+   "lines": [
+    "Block the Sun,",
+    "*see the stars*"
+   ],
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "photo",
+   "say": "On May twenty ninth, nineteen nineteen, a long total eclipse gave astronomers their chance. NASA says it lasted nearly seven minutes at its longest.",
+   "item": "https://commons.wikimedia.org/wiki/File:1919_eclipse_positive.jpg",
+   "caption": "The 1919 eclipse",
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "card",
+   "say": "Two expeditions went to photograph it. |One was led by Doctor Crommelin for the Royal Greenwich Observatory, and one by Professor Eddington for Cambridge *University*. Both were after the same thing, the exact positions of stars right next to the darkened Sun.",
+   "lines": [
+    "Two teams,",
+    "*one eclipse*"
+   ],
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "photo",
+   "say": "NASA's history puts it simply. That eclipse allowed Einstein's prediction to be accurately tested. This is one of the original glass plates from nineteen nineteen.",
+   "item": "https://commons.wikimedia.org/wiki/File:1919_eclipse_negative.jpg",
+   "caption": "A 1919 eclipse plate, negative",
+   "source": "NASA Goddard, Cosmic Times 1919"
+  },
+  {
+   "type": "card",
+   "say": "Old eclipses still help science today. |NASA says its Jet Propulsion Laboratory used eclipses from more than three thousand years ago to measure how Earth's spin has *changed*. The oldest one on that list dates back to twelve twenty six B C.",
+   "lines": [
+    "Ancient eclipses,",
+    "*modern science*"
    ],
    "source": "NASA Science, Eclipses"
   },
   {
+   "type": "card",
+   "say": "That was more than a century ago. |In two thousand seventeen, that same kind of shadow came for America, from one coast to the *other*.",
+   "lines": [
+    "Next stop:",
+    "*America*"
+   ]
+  },
+  {
    "type": "chapter",
-   "say": "Now let's follow the shadow across America. |Chapter two. |The *shadow*.",
-   "number": 2,
-   "title": "The Shadow",
-   "line": "*Aug. 21, 2017*",
+   "say": "Now follow the shadow. |Chapter three. |Coast to *coast*.",
+   "number": 3,
+   "title": "Coast to Coast",
+   "line": "*2017 and 2024*",
    "mood": "light"
   },
   {
@@ -385,95 +466,12 @@
    "source": "NASA eclipse page, 2017 August 21"
   },
   {
-   "type": "chapter",
-   "say": "Eclipses aren't just pretty. They've tested big ideas. |Chapter three. |The *test*.",
-   "number": 3,
-   "title": "The Test",
-   "line": "*May 29, 1919*",
-   "mood": "slow"
-  },
-  {
-   "type": "photo",
-   "say": "In the early nineteen hundreds, Albert Einstein made a bold prediction about gravity and light.",
-   "item": "https://www.loc.gov/item/2004671908/",
-   "caption": "Albert Einstein, later in life"
-  },
-  {
    "type": "card",
-   "say": "His theory said the Sun's gravity should bend starlight passing close to it. |So stars near the Sun would look a little farther from it than they really *are*.",
+   "say": "Seven years later, America got a second shot. |And this time, the shadow took a completely different road, with three states getting lucky *twice*.",
    "lines": [
-    "Gravity",
-    "*bends light*"
-   ],
-   "source": "NASA Goddard, Cosmic Times 1919"
-  },
-  {
-   "type": "bars",
-   "say": "Isaac Newton's ideas predicted some bending too. |But NASA says Einstein's theory predicted |about twice as *much*.",
-   "title": "Predicted bending of starlight",
-   "suffix": "x",
-   "items": [
-    {
-     "label": "Newton",
-     "value": 1,
-     "tone": "gold"
-    },
-    {
-     "label": "Einstein",
-     "value": 2,
-     "tone": "teal"
-    }
-   ],
-   "source": "NASA Goddard, Cosmic Times 1919"
-  },
-  {
-   "type": "card",
-   "say": "The problem is, you can't see stars next to the Sun. |It's far too bright. Unless the Moon blocks it *out*. That's what made a total eclipse the perfect laboratory.",
-   "lines": [
-    "Block the Sun,",
-    "*see the stars*"
-   ],
-   "source": "NASA Goddard, Cosmic Times 1919"
-  },
-  {
-   "type": "photo",
-   "say": "On May twenty ninth, nineteen nineteen, a long total eclipse gave astronomers their chance. NASA says it lasted nearly seven minutes at its longest.",
-   "item": "https://commons.wikimedia.org/wiki/File:1919_eclipse_positive.jpg",
-   "caption": "The 1919 eclipse",
-   "source": "NASA Goddard, Cosmic Times 1919"
-  },
-  {
-   "type": "card",
-   "say": "Two expeditions went to photograph it. |One was led by Doctor Crommelin for the Royal Greenwich Observatory, and one by Professor Eddington for Cambridge *University*. Both were after the same thing, the exact positions of stars right next to the darkened Sun.",
-   "lines": [
-    "Two teams,",
-    "*one eclipse*"
-   ],
-   "source": "NASA Goddard, Cosmic Times 1919"
-  },
-  {
-   "type": "photo",
-   "say": "NASA's history puts it simply. That eclipse allowed Einstein's prediction to be accurately tested. This is one of the original glass plates from nineteen nineteen.",
-   "item": "https://commons.wikimedia.org/wiki/File:1919_eclipse_negative.jpg",
-   "caption": "A 1919 eclipse plate, negative",
-   "source": "NASA Goddard, Cosmic Times 1919"
-  },
-  {
-   "type": "card",
-   "say": "Old eclipses still help science today. |NASA says its Jet Propulsion Laboratory used eclipses from more than three thousand years ago to measure how Earth's spin has *changed*. The oldest one on that list dates back to twelve twenty six B C.",
-   "lines": [
-    "Ancient eclipses,",
-    "*modern science*"
-   ],
-   "source": "NASA Science, Eclipses"
-  },
-  {
-   "type": "chapter",
-   "say": "Then America got a second chance. |Chapter four. |The *encore*.",
-   "number": 4,
-   "title": "The Encore",
-   "line": "*April 8, 2024*",
-   "mood": "light"
+    "Seven years later,",
+    "*a new road*"
+   ]
   },
   {
    "type": "atlas",
@@ -766,24 +764,9 @@
   },
   {
    "type": "photo",
-   "say": "People have been using special viewers for a long time. This one was made for an eclipse in nineteen thirty two.",
-   "item": "https://commons.wikimedia.org/wiki/File:1932_Solar_Eclipse_Glasses.jpg",
-   "caption": "Eclipse viewer from 1932"
-  },
-  {
-   "type": "photo",
    "say": "You can only take the glasses off when the Moon completely covers the Sun's bright face. And NASA says to put them right back on when any sunlight returns.",
    "item": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080212).jpg",
    "caption": "Eclipse glasses on, 2024",
-   "source": "NASA Science, eclipse safety"
-  },
-  {
-   "type": "card",
-   "say": "No glasses? NASA says a pinhole in an index card works. |Let the Sun's image fall on a surface nearby, and never look at the Sun through the *hole*.",
-   "lines": [
-    "Try a",
-    "*pinhole*"
-   ],
    "source": "NASA Science, eclipse safety"
   },
   {
@@ -800,17 +783,16 @@
   },
   {
    "type": "card",
-   "say": "Cameras, binoculars and telescopes need their own solar filters on the front. |And regular eclipse glasses aren't a substitute. NASA warns that looking through them without a proper filter will instantly cause severe eye *injury*.",
+   "say": "It's one of the best shows in nature, and you can see it again if you're patient. |But here's the uncomfortable truth. It's not going to last *forever*.",
    "lines": [
-    "Filters on",
-    "*the front*"
-   ],
-   "source": "NASA Science, eclipse safety"
+    "The show",
+    "*won't last*"
+   ]
   },
   {
    "type": "chapter",
-   "say": "And now, the ending nobody talks about. |Chapter five. |The last *eclipse*.",
-   "number": 5,
+   "say": "And now, the ending nobody talks about. |Chapter four. |The last *eclipse*.",
+   "number": 4,
    "title": "The Last Eclipse",
    "line": "*Millions of years away*",
    "mood": "tense"
