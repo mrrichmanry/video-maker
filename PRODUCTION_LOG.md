@@ -118,7 +118,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 - Removed the 54 scripts from episodes/; their records (title, topic, key points, opening, sources, length, render run) are in archive/episodes-1-54.md. Git history still has the full scripts.
 - Kept: Wall St bomb, WWII rationing, Freedman's Bank, Liberty ships, and every clean-style episode from the Smoot-Hawley tariff on.
 | episodes/2026-12-25-69.json | MH370 Flew for Six Hours After It Vanished. A Satellite Saw It. | clean v1 + atlas maps (9), 2000s mystery + science, written retention-first, hook: number | 51789577144 done, 10.2 min video (31 min build) | 31 | artifact, 2 days |
-| episodes/2026-12-25-70.json | 33 Men Were Trapped Half a Mile Down for 69 Days. Here's How They Got Out. | clean v1 + atlas maps (2), event + people + NASA engineering, written retention-first, hook: flashforward | 51802630411 rendering | | |
+| episodes/2026-12-25-70.json | 33 Men Were Trapped Half a Mile Down for 69 Days. Here's How They Got Out. | clean v1 + atlas maps (2), event + people + NASA engineering, written retention-first, hook: flashforward | 51802630411 done, 11.2 min video (34 min build) | 34 | artifact, 2 days |
 | episodes/2026-12-25-71.json | Voyager 1 Went Silent 4 Days Before Making History. Here's How NASA Fixed It. | clean v1 + atlas maps (2), 2026 science + engineering, written retention-first, hook: question | 51805449777 rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
