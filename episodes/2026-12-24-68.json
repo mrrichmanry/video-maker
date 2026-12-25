@@ -53,10 +53,6 @@
   {
    "name": "NASA Goddard Cosmic Times: the 1919 eclipse",
    "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/online_edition/1919/eclipse.html"
-  },
-  {
-   "name": "Natural Earth map data (public domain)",
-   "url": "https://www.naturalearthdata.com/"
   }
  ],
  "scenes": [
@@ -140,8 +136,8 @@
   {
    "type": "photo",
    "say": "That's why the Moon can slide in front of the Sun and cover it almost perfectly. If it were a little smaller, or a little farther away, it couldn't.",
-   "item": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-006).jpg",
-   "caption": "A perfect fit, 2017",
+   "item": "https://commons.wikimedia.org/wiki/File:Total_Solar_Eclipse_2017_Mamta.jpg",
+   "caption": "Looking up at the 2017 eclipse",
    "source": "National Park Service, Cosmic Coincidence"
   },
   {
@@ -293,7 +289,7 @@
   },
   {
    "type": "card",
-   "say": "That was more than a century ago. |In two thousand seventeen, that same kind of shadow came for America, from one coast to the *other*.",
+   "say": "That was more than a century ago. |In two thousand seventeen, that same kind of shadow came for America, from one coast to the other. And this time, it went right over the middle of the *country*.",
    "lines": [
     "Next stop:",
     "*America*"
@@ -840,23 +836,16 @@
    "source": "NASA, What's the very last solar eclipse"
   },
   {
-   "type": "photo",
-   "say": "That sounds like nothing. But over millions of years, it adds up. This is an Apollo laser reflector kept at the Smithsonian. The ones on the Moon are still up there, still working.",
-   "item": "https://commons.wikimedia.org/wiki/File:Laser_Ranging_Retro-Reflector,_Apollo_(NASM2020-00365).jpg",
-   "caption": "An Apollo laser reflector, Smithsonian"
-  },
-  {
    "type": "card",
-   "say": "NASA explains that Earth's spin is tugging the Moon outward. |In return, Earth's day gets a tiny bit *longer*. We'd never notice it in a lifetime. But over millions of years, it changes the sky.",
+   "say": "That sounds like nothing. We'd never notice it in a lifetime. |But over millions of years, it adds up and changes the sky. The laser reflectors left on the Moon are still up there, still *working*.",
    "lines": [
-    "The Moon moves out,",
-    "*the day gets longer*"
-   ],
-   "source": "NASA, What's the very last solar eclipse"
+    "Slow,",
+    "*but it adds up*"
+   ]
   },
   {
    "type": "card",
-   "say": "It's a kind of cosmic balancing act. |Physicists call it conservation of angular momentum. As Earth slows down, the Moon has to move farther *out*. Earth gives up a little of its spin, and the Moon takes it.",
+   "say": "NASA explains that Earth's spin is tugging the Moon outward. |Physicists call it conservation of angular momentum. Earth gives up a little of its spin, so our day gets a tiny bit longer, and the Moon moves farther *out*.",
    "lines": [
     "A cosmic",
     "*balancing act*"
