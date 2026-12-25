@@ -128,6 +128,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-26-77.json | Something Exploded Over Siberia With the Force of a Volcano. It Left No Crater. | clean v1 + atlas maps (4), mystery series #6 (Tunguska 1908, science), NASA + APS + Smithsonian, hook: stakes | 51820008868 done, 10.9 min video (27 min build) | 27 | artifact, 2 days |
 | episodes/2026-12-26-78.json | 306 People Vanished With This Navy Ship in 1918. Then Its Sister Ships Vanished Too. | clean v1 + atlas maps (2), mystery series #7 (USS Cyclops 1918), NHHC H-Grams + Naval History magazine, hook: number | 51822738658 rendering | | |
 | episodes/2026-12-26-79.json | America's Biggest Bandleader Got on a Small Plane in 1944. It Was Never Found. | clean v1 + atlas maps (1), mystery series #8 (Glenn Miller 1944), Maxwell AFB + LOC + NWW2 Museum + CU Boulder, hook: myth | rendering | | |
+| episodes/2026-12-26-80.json | This Famous Diamond Was Sent Through the Regular Mail. Is It Really Cursed? | clean v1 + atlas maps (3), mystery series #9 (Hope Diamond curse), Smithsonian NMNH + Postal Museum + Smithsonian Magazine, hook: scene | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
