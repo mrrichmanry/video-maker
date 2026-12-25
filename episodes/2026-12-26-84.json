@@ -1,0 +1,904 @@
+{
+ "title": "A Volcano Nobody Could Pronounce Shut Down Europe's Skies for a Week",
+ "style": "clean",
+ "hook": "myth",
+ "description": "In April 2010, an eruption under an Icelandic ice cap sent fine ash toward Europe, and about 104,000 flights were canceled in eight days. Using the Smithsonian Global Volcanism Program, NASA, EUROCONTROL, the USGS and the UK Civil Aviation Authority, this follows the quiet first eruption, the fire-and-ice blast of April 14, why volcanic glass can stop a jet engine, and how the skies closed country by country.",
+ "tags": [
+  "Eyjafjallajokull",
+  "Iceland volcano",
+  "2010 ash cloud",
+  "volcanic ash",
+  "air travel",
+  "Europe airspace",
+  "EUROCONTROL",
+  "volcano science",
+  "jet engines",
+  "natural disasters"
+ ],
+ "pronounce": {
+  "Eyjafjallajokull": "ˈeɪjəfjˌætləjˌœkʊtl",
+  "Fimmvorduhals": "fˈɪmvœɹðʏhˌaʊls",
+  "jokulhlaups": "jˈœkʏlhlˌaʊps",
+  "Galunggung": "ɡˈɑlʊŋɡʊŋ",
+  "Reykjavik": "ɹˈeɪkjəvˌɪk",
+  "Eurocontrol": "jˈʊɹoʊkəntɹˌoʊl"
+ },
+ "thumb": [
+  "104,000",
+  "Flights",
+  "Canceled"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:April_21,_2010,_Ash_plume_from_Eyjafjallajokull_Volcano.jpg",
+ "links": [
+  {
+   "name": "Smithsonian Global Volcanism Program: Eyjafjallajokull",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=372020"
+  },
+  {
+   "name": "NASA Earth Observatory: Ash Plume across the North Atlantic",
+   "url": "https://earthobservatory.nasa.gov/IOTD/view.php?id=43670"
+  },
+  {
+   "name": "EUROCONTROL: Ash-cloud of April and May 2010, Impact on Air Traffic",
+   "url": "https://www.eurocontrol.int/archive_download/all/node/10542"
+  },
+  {
+   "name": "USGS: Eyjafjallajokull ash clouds and air routes",
+   "url": "https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_eyjafjallajokull.html"
+  },
+  {
+   "name": "USGS Fact Sheet 030-97: Volcanic Ash, Danger to Aircraft",
+   "url": "https://pubs.usgs.gov/fs/fs030-97"
+  },
+  {
+   "name": "UK CAA: Why ash and aviation don't mix",
+   "url": "https://www.caa.co.uk/safety-initiatives/safety-projects/volcanic-ash/why-ash-and-aviation-dont-mix/"
+  },
+  {
+   "name": "NCAS: How Icelandic volcano eruption closed European skies",
+   "url": "https://ncas.ac.uk/?p=1406"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Most people think the scary part of a volcano is the lava. |In April twenty ten, the thing that shut down Europe's skies was something you could barely see. *Ash*.",
+   "lines": [
+    "Not the lava.",
+    "*The ash.*"
+   ],
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix; EUROCONTROL STATFOR,"
+  },
+  {
+   "type": "photo",
+   "say": "It came from a volcano in southern Iceland, with a name most people still can't pronounce. Eyjafjallajokull. |And it started out looking almost *harmless*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fimmvorduhals_2010_03_27_dawn.jpg",
+   "caption": "Fimmvorduhals eruption, March 27, 2010",
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "atlas",
+   "say": "Within days of its second eruption, ash was drifting east toward Norway and Scotland. |Then country after country closed its *airspace*. |Over eight days, more than a hundred thousand flights were *canceled*.",
+   "base": "world",
+   "view": [
+    -30,
+    45,
+    32,
+    70
+   ],
+   "held": [
+    {
+     "pin": [
+      -19.62,
+      63.63
+     ],
+     "label": "Eyjafjallajokull"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -19.62,
+       63.63
+      ],
+      [
+       -6.9,
+       62.0
+      ],
+      [
+       7.5,
+       61.0
+      ]
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Norway",
+      "United Kingdom",
+      "Ireland",
+      "Denmark",
+      "Sweden",
+      "Finland",
+      "Estonia",
+      "Poland"
+     ],
+     "tone": "red",
+     "from": [
+      -4.2,
+      57.3
+     ]
+    },
+    {
+     "text": [
+      2,
+      56
+     ],
+     "label": "104,000 flights canceled"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. EUROCONTROL STATFOR, Ash-cloud"
+  },
+  {
+   "type": "title",
+   "say": "This is how one small volcano grounded a continent, from the records of the people who tracked it.",
+   "text": "The Ash Cloud",
+   "line": "Iceland and Europe, April 2010"
+  },
+  {
+   "type": "chapter",
+   "say": "It began as a tourist attraction. |Chapter one. |The quiet *eruption*.",
+   "number": 1,
+   "title": "The Quiet Eruption",
+   "line": "*March 20, 2010*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Smithsonian's Global Volcanism Program says a fissure opened on the volcano's flank late at night on March twentieth, twenty ten. |It was the volcano's first eruption since the eighteen *twenties*.",
+   "lines": [
+    "March 20,",
+    "*2010*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "card",
+   "say": "The last time, the reports say, it erupted from December eighteen twenty one to January eighteen twenty three. More than a year. |So nobody knew how long this one would *last*.",
+   "lines": [
+    "Last time:",
+    "*13 months*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's where it is. |Iceland's capital, Reykjavik, out to the west. |And on the south coast, under an ice cap, the volcano. NASA puts its summit at about five thousand four hundred feet. |The first eruption broke out on a high pass just to the east, called *Fimmvorduhals*.",
+   "base": "world",
+   "view": [
+    -25,
+    62.6,
+    -13,
+    66.6
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -21.94,
+      64.15
+     ],
+     "label": "Reykjavik"
+    },
+    {
+     "pin": [
+      -19.62,
+      63.63
+     ],
+     "label": "Eyjafjallajokull"
+    },
+    {
+     "battle": [
+      -19.44,
+      63.61
+     ],
+     "label": "Fimmvorduhals",
+     "sub": "flank fissure, March 20"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Smithsonian Global Volcanism P"
+  },
+  {
+   "type": "photo",
+   "say": "It looked like a postcard. Fountains of glowing lava on a snowy ridge. This photo was taken at the crater on March twenty fifth.",
+   "item": "https://commons.wikimedia.org/wiki/File:Eyjafjallaj%C3%B6kull_eruption_Fimmv%C3%B6r%C3%B0uh%C3%A1ls_crater_20100325.jpg",
+   "caption": "Fimmvorduhals crater, March 25, 2010",
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "stat",
+   "say": "At the start, the scientists' reports describe as many as fifteen lava fountains, along a fissure about five hundred meters long. The tallest reached |a hundred fifty *meters*.",
+   "kicker": "Tallest lava fountain",
+   "value": 150,
+   "suffix": " m",
+   "label": "along a 500 meter fissure",
+   "tone": "gold",
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "card",
+   "say": "Still, people nearby weren't taking chances. The Smithsonian's reports say about five hundred nearby residents were evacuated after the first eruption *began*.",
+   "lines": [
+    "About 500",
+    "*evacuated*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "stat",
+   "say": "And then the visitors came. The Smithsonian's reports cite a police estimate that by early April, |twenty five thousand people had visited the eruption *site*.",
+   "kicker": "Visitors, per police",
+   "value": 25000,
+   "label": "by early April 2010",
+   "tone": "teal",
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't without risk. The same report notes that two people died on the trip back from the *site*.",
+   "lines": [
+    "Not without",
+    "*risk*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "photo",
+   "say": "And for a while, it stayed that way. A second fissure, about three hundred meters long, opened on March thirty first. More lava, more steam, and still no real trouble for anyone outside *Iceland*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fimmvorduhals_second_fissure_2010_04_02.JPG",
+   "caption": "Second fissure, April 2, 2010",
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "card",
+   "say": "But these first eruptions were out on the flank, away from the ice. The real danger was the summit, sitting underneath a cap of glacier ice. And nobody could say when, or if, it'd *wake*.",
+   "lines": [
+    "The real danger:",
+    "*the summit*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "photo",
+   "say": "From above, you can see how close the two were. The flank eruption on the pass, and the volcano's ice cap right beside it. And to the east, the reports note, is another big volcano, called *Katla*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fimmv%C3%B6r%C3%B0uh%C3%A1ls_03.jpg",
+   "caption": "From orbit: the ice cap and the flank vent",
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "card",
+   "say": "On April fourteenth, the reports say, a new set of craters opened under the ice covered summit caldera. |And this one? Nothing like the *first*.",
+   "lines": [
+    "April 14:",
+    "*under the ice*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Fire under ice is a very different kind of eruption. |Chapter two. |Fire and *ice*.",
+   "number": 2,
+   "title": "Fire and Ice",
+   "line": "*April 14, 2010*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "When magma hits ice, the ice melts, and the water flashes into steam. The rock shatters. |The Smithsonian says this magma and ice interaction produced a fine ash that could stay in the air for long *periods*.",
+   "lines": [
+    "Magma",
+    "*meets ice*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "stat",
+   "say": "And it went high. The Smithsonian says on April fourteenth, the ash plume rose to |more than eight kilometers, about five *miles*.",
+   "kicker": "Ash plume, April 14",
+   "value": 8,
+   "prefix": ">",
+   "suffix": " km",
+   "label": "about five miles up",
+   "tone": "gold",
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "card",
+   "say": "The plume even made its own weather. The reports say lightning was often seen inside it. On April seventeenth alone, they counted at least a hundred fifteen lightning *strikes*.",
+   "lines": [
+    "Lightning",
+    "*in the ash*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "card",
+   "say": "On the ground, the melting ice had to go somewhere. Floods of meltwater, which Icelanders call jokulhlaups, rushed down into the lowlands around the *volcano*.",
+   "lines": [
+    "Floods of",
+    "*meltwater*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "list",
+   "say": "The reports say the floods |damaged roads, |infrastructure, and farmland. |About seven hundred people were ordered to leave. |And no one was *killed*.",
+   "title": "On the ground",
+   "points": [
+    "Roads damaged",
+    "Farmland flooded",
+    "About 700 people evacuated",
+    "No deaths"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "card",
+   "say": "On April nineteenth, scientists flew over the summit. They found a hole melted into the ice, a cauldron about two and a half kilometers *across*.",
+   "lines": [
+    "A hole in the ice,",
+    "*2.5 km wide*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "photo",
+   "say": "From space, the plume was easy to see. NASA's satellites tracked it day after day. On April fifteenth, NASA said, it was blowing east southeast, away from *Iceland*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ash_plume_from_Eyjafjallajokull_Volcano.jpg",
+   "caption": "Ash plume, NASA MODIS image, 2010",
+   "source": "NASA Earth Observatory, Ash Plume across the North Atlantic"
+  },
+  {
+   "type": "card",
+   "say": "NASA said the plume's tan color pointed to a fairly high ash content. And the ash wasn't dust in the ordinary sense. It's tiny, jagged particles of rock and *glass*.",
+   "lines": [
+    "Rock",
+    "*and glass*"
+   ],
+   "source": "NASA Earth Observatory, Ash Plume across the North Atlantic; UK Civil Aviation Au"
+  },
+  {
+   "type": "quote",
+   "say": "The plume's tan hue indicates a fairly high ash content.",
+   "text": "The plume's tan hue indicates a fairly high ash content.",
+   "by": "NASA Earth Observatory, April 2010",
+   "reader": "woman",
+   "source": "NASA Earth Observatory, Ash Plume across the North Atlantic"
+  },
+  {
+   "type": "photo",
+   "say": "By April twenty first, NASA's pictures still showed ash pouring off the south coast. Back in Iceland, the reports describe only minor ashfall at two farms northwest of the vents. |The real trouble was downwind.",
+   "item": "https://commons.wikimedia.org/wiki/File:April_21,_2010,_Ash_plume_from_Eyjafjallajokull_Volcano.jpg",
+   "caption": "Ash plume, April 21, 2010",
+   "source": "NASA; Smithsonian Global Volcanism P"
+  },
+  {
+   "type": "atlas",
+   "say": "And the weather made it worse. Britain's National Centre for Atmospheric Science says the ash moved east with the jet stream, |toward the Faroe Islands, |toward Norway, |and toward northern *Scotland*. |Straight toward Europe's airports.",
+   "base": "world",
+   "view": [
+    -30,
+    45,
+    32,
+    70
+   ],
+   "held": [
+    {
+     "pin": [
+      -19.62,
+      63.63
+     ],
+     "label": "Eyjafjallajokull"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -19.62,
+       63.63
+      ],
+      [
+       -6.9,
+       62.0
+      ]
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -6.9,
+      62.0
+     ],
+     "label": "Faroe Islands"
+    },
+    {
+     "arrow": [
+      [
+       -6.9,
+       62.0
+      ],
+      [
+       7.5,
+       61.0
+      ]
+     ],
+     "tone": "gray"
+    },
+    {
+     "arrow": [
+      [
+       -6.9,
+       62.0
+      ],
+      [
+       -4.2,
+       57.3
+      ]
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -0.12,
+      51.5
+     ],
+     "label": "London"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. UK National Centre for Atmosph"
+  },
+  {
+   "type": "chapter",
+   "say": "To see why airlines panicked, you've got to go back to two flights, years earlier. |Chapter three. |The engines that *stopped*.",
+   "number": 3,
+   "title": "Dead Engines",
+   "line": "*1982 and 1989*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Britain's Civil Aviation Authority explains it simply. The hottest parts of a jet engine reach about sixteen hundred degrees Celsius. |And when ash goes in, the glass in it *melts*.",
+   "lines": [
+    "The glass",
+    "*melts*"
+   ],
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix"
+  },
+  {
+   "type": "card",
+   "say": "That melted glass sticks to the inside of the engine. It can block the tiny cooling holes in the turbine blades, and make sensors fail. |And then the engine can just *stop*.",
+   "lines": [
+    "And the engine",
+    "*stops*"
+   ],
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix"
+  },
+  {
+   "type": "atlas",
+   "say": "It had happened before. |In nineteen eighty two, a British Airways jumbo jet flew into ash from Mount Galunggung, in Indonesia. |And in nineteen eighty nine, a K L M jet flew into ash from Redoubt volcano, near Anchorage, *Alaska*.",
+   "base": "world",
+   "view": [
+    -170,
+    -20,
+    120,
+    70
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      108.06,
+      -7.25
+     ],
+     "label": "Galunggung, 1982"
+    },
+    {
+     "pin": [
+      -152.74,
+      60.49
+     ],
+     "label": "Redoubt, 1989"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. UK Civil Aviation Authority, W"
+  },
+  {
+   "type": "card",
+   "say": "The British Airways plane lost power in all four engines. It glided out of the cloud. The crew's restart attempt at twenty eight thousand feet *failed*.",
+   "lines": [
+    "All four",
+    "*engines out*"
+   ],
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "The authority says they got the engines going again only after losing more than twenty five thousand feet. They landed at Jakarta with the windscreens nearly *opaque*.",
+   "lines": [
+    "Landing",
+    "*almost blind*"
+   ],
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix"
+  },
+  {
+   "type": "stat",
+   "say": "The K L M plane was brand new. The authority says it was |less than six months old when it flew into a thick cloud of ash, on its way down into *Anchorage*.",
+   "kicker": "Age of the KLM jet",
+   "prefix": "<",
+   "value": 6,
+   "suffix": " months",
+   "label": "when it flew into the ash",
+   "tone": "ink",
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix"
+  },
+  {
+   "type": "stat",
+   "say": "Seven years later, it happened again. All four. The K L M flight lost every engine too. The U S Geological Survey says it dropped from twenty seven thousand nine hundred feet, all the way down to |thirteen thousand three hundred *feet*.",
+   "kicker": "KLM 867 fell to",
+   "value": 13300,
+   "suffix": " ft",
+   "label": "from 27,900 feet, engines out",
+   "tone": "red",
+   "source": "USGS Fact Sheet 030-97, Volcanic Ash, Danger to Aircraft"
+  },
+  {
+   "type": "card",
+   "say": "The crew restarted the engines and landed safely at Anchorage. But the U S G S says the repairs cost eighty million dollars, and that included replacing all four *engines*.",
+   "lines": [
+    "$80 million",
+    "*in repairs*"
+   ],
+   "source": "USGS Fact Sheet 030-97, Volcanic Ash, Danger to Aircraft"
+  },
+  {
+   "type": "stat",
+   "say": "And they weren't the only ones. The U S G S counted at least fifteen aircraft damaged by ash along North Pacific routes since nineteen eighty, and about |eighty ash encounters *worldwide*.",
+   "kicker": "Ash encounters",
+   "value": 80,
+   "label": "worldwide since 1980, per the USGS",
+   "tone": "ink",
+   "source": "USGS Fact Sheet 030-97, Volcanic Ash, Danger to Aircraft"
+  },
+  {
+   "type": "card",
+   "say": "Two flights, two oceans apart, and the same lesson. Four engines, and all four of them lost, in a cloud of ash. Both crews got them restarted. |And both times, the cause was the *same*.",
+   "lines": [
+    "The same",
+    "*lesson*"
+   ],
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix; USGS Fact Sheet 030-"
+  },
+  {
+   "type": "card",
+   "say": "So when the ash reached Europe in twenty ten, the first answer was the safest one. Keep the planes on the *ground*.",
+   "lines": [
+    "Keep them",
+    "*on the ground*"
+   ],
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix; EUROCONTROL STATFOR,"
+  },
+  {
+   "type": "chapter",
+   "say": "And then Europe tried to follow that rule, all at once. |Chapter four. |The empty *sky*.",
+   "number": 4,
+   "title": "The Empty Sky",
+   "line": "*April 15 to 22, 2010*",
+   "mood": "tense"
+  },
+  {
+   "type": "timeline",
+   "say": "Eurocontrol recorded the closures. |On April fourteenth, Norway and Scotland act first. |By midnight, Sweden and Finland restrict parts of their skies. |On the fifteenth, Denmark and Ireland close. |By the seventeenth, Estonia and Poland have *closed* too.",
+   "title": "Closing the skies",
+   "events": [
+    {
+     "year": "Apr 14",
+     "text": "Norway, Scotland act first"
+    },
+    {
+     "year": "Apr 14",
+     "text": "Sweden, Finland restrict"
+    },
+    {
+     "year": "Apr 15",
+     "text": "Denmark, Ireland close"
+    },
+    {
+     "year": "Apr 17",
+     "text": "Estonia, Poland close"
+    }
+   ],
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "atlas",
+   "say": "Watch it spread. |First Norway and Britain. |Then Ireland and Denmark. |Then Sweden and Finland. |Then east, to Estonia and *Poland*.",
+   "base": "world",
+   "view": [
+    -30,
+    45,
+    32,
+    70
+   ],
+   "held": [
+    {
+     "pin": [
+      -19.62,
+      63.63
+     ],
+     "label": "Eyjafjallajokull"
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "Norway",
+      "United Kingdom"
+     ],
+     "tone": "red",
+     "from": [
+      -4.2,
+      57.3
+     ]
+    },
+    {
+     "fill": [
+      "Ireland",
+      "Denmark"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Sweden",
+      "Finland"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Estonia",
+      "Poland"
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. EUROCONTROL STATFOR, Ash-cloud"
+  },
+  {
+   "type": "photo",
+   "say": "And the ash kept coming. This NASA image is from April nineteenth. You can see the plume streaming off the south coast of Iceland, out over the *ocean*.",
+   "item": "https://commons.wikimedia.org/wiki/File:April_19,_2010,_Ash_plume_from_Eyjafjallajokull_Volcano.jpg",
+   "caption": "Ash plume, April 19, 2010",
+   "source": "NASA"
+  },
+  {
+   "type": "share",
+   "say": "Eurocontrol says the main crisis lasted eight days, from April fifteenth to the twenty second. Over those days, it says, about |forty eight percent of expected flights in Europe never *flew*.",
+   "title": "Expected European flights canceled",
+   "value": 48,
+   "label": "April 15 to 22, 2010",
+   "tone": "red",
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "stat",
+   "say": "The worst day was Sunday, April eighteenth. Eurocontrol says traffic that day was |eighty percent below what it should've *been*.",
+   "kicker": "April 18 traffic",
+   "value": 80,
+   "suffix": "%",
+   "label": "below expected levels",
+   "tone": "red",
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "bars",
+   "say": "Some countries were hit almost completely. Eurocontrol says Finland had eighty one percent fewer flights over the crisis, and Ireland and the U K each had seventy four percent *fewer*.",
+   "title": "Fewer flights, April 15 to 22",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Finland",
+     "value": 81,
+     "tone": "red"
+    },
+    {
+     "label": "Ireland",
+     "value": 74,
+     "tone": "red"
+    },
+    {
+     "label": "United Kingdom",
+     "value": 74,
+     "tone": "red"
+    }
+   ],
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "card",
+   "say": "Think about what that means for Britain. Over those eight days, almost three out of every four flights that should've flown in British airspace simply didn't *happen*.",
+   "lines": [
+    "Three in four,",
+    "*grounded*"
+   ],
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "stat",
+   "say": "Add it all up, and Eurocontrol counts |a hundred and four thousand flights canceled in those eight days. *Gone*.",
+   "kicker": "Flights canceled",
+   "value": 104000,
+   "label": "April 15 to 22, 2010",
+   "tone": "red",
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "Eurocontrol says about |ten million passengers couldn't board. Some of them were counted twice, once going out and once coming home, so the number of people is a bit lower. But it's still millions of *people*.",
+   "kicker": "Boardings lost",
+   "value": 10,
+   "suffix": " million",
+   "label": "boardings lost, per Eurocontrol",
+   "tone": "red",
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "card",
+   "say": "Even the official counts don't quite agree. The U S Geological Survey puts it at about seven million passengers affected that week. Eurocontrol's ten million counts boardings, not people. Either way, it's an enormous number of stranded *travelers*.",
+   "lines": [
+    "7 million?",
+    "*10 million?*"
+   ],
+   "source": "USGS Volcano Hazards Program, Eyjafjallajokull ash and air routes; EUROCONTROL STATFOR,"
+  },
+  {
+   "type": "card",
+   "say": "The U S Geological Survey says Europe closed more than three hundred airports that week. |And it cites an Oxford Economics estimate of one point seven billion dollars in lost revenue for *airlines*.",
+   "lines": [
+    "$1.7 billion",
+    "*lost*"
+   ],
+   "source": "USGS Volcano Hazards Program, Eyjafjallajokull ash and air routes"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, the volcano wasn't slowing down. This picture was taken from NASA's E O one satellite, looking right down into the ash rising off the *summit*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Detailed_View_of_Ash_Plume_at_Eyjafjallaj%C3%B6kull_Volcano.jpg",
+   "caption": "Ash plume seen by NASA's EO-1",
+   "source": "NASA Earth Observatory"
+  },
+  {
+   "type": "card",
+   "say": "So scientists went looking. Up close. The National Centre for Atmospheric Science says a research aircraft flew with a laser instrument, while a second plane flew below the plume. |They worked with the Met Office and the aviation *authority*.",
+   "lines": [
+    "Measuring",
+    "*the cloud*"
+   ],
+   "source": "UK National Centre for Atmospheric Science"
+  },
+  {
+   "type": "card",
+   "say": "Because the question wasn't just whether there was ash in the sky. It was where it was, and how thick. That's what they set out to *measure*.",
+   "lines": [
+    "Where,",
+    "*and how thick?*"
+   ],
+   "source": "UK Civil Aviation Authority, Why ash and aviation don't mix; EUROCONTROL STATFOR,"
+  },
+  {
+   "type": "timeline",
+   "say": "Then the rules shifted. |On April nineteenth, Eurocontrol announced a revised approach to flying in the ash. |At six in the morning on April twentieth, Central European time, new procedures took effect. |And by April twenty third, it says, traffic was back to normal *levels*.",
+   "title": "Reopening the skies",
+   "events": [
+    {
+     "year": "Apr 19",
+     "text": "Revised approach announced"
+    },
+    {
+     "year": "Apr 20",
+     "text": "New procedures, 6 a.m. CET"
+    },
+    {
+     "year": "Apr 23",
+     "text": "Traffic back to normal"
+    }
+   ],
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "card",
+   "say": "And not everywhere at once. Eurocontrol says the effects started earlier, and lasted longer, in Scandinavia and in Iceland itself. The cloud went wherever the wind *took* it.",
+   "lines": [
+    "Every shift",
+    "*in the wind*"
+   ],
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "card",
+   "say": "Britain's atmospheric scientists put it bluntly. They said Europe went through air travel chaos for almost a *month*.",
+   "lines": [
+    "Almost",
+    "*a month*"
+   ],
+   "source": "UK National Centre for Atmospheric Science"
+  },
+  {
+   "type": "photo",
+   "say": "NASA was still photographing the plume in May. This image is from May seventh. And Eurocontrol estimates the ash caused about seven thousand more cancellations in *May*.",
+   "item": "https://commons.wikimedia.org/wiki/File:May_7_2010,_Ash_plume,_from_Eyjafjallajokull_Volcano.jpg",
+   "caption": "Ash plume, May 7, 2010",
+   "source": "NASA; EUROCONTROL STATFOR, Ash-cloud"
+  },
+  {
+   "type": "stat",
+   "say": "In early May, the reports say, ash plumes still rose as high as |nine kilometers, about thirty thousand feet. That's right around where airliners *cruise*.",
+   "kicker": "May ash plumes, up to",
+   "value": 9,
+   "suffix": " km",
+   "label": "about 30,000 feet",
+   "tone": "gold",
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull; UK Civil Aviation Au"
+  },
+  {
+   "type": "card",
+   "say": "The Smithsonian says the last sustained activity was on May twenty second. The eruption was over by late *June*.",
+   "lines": [
+    "Over by",
+    "*late June*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull"
+  },
+  {
+   "type": "list",
+   "say": "That June, Eurocontrol's statisticians put out a report on the damage. Its numbers tell the story. |A hundred and four thousand flights canceled in eight days. |Forty eight percent of expected traffic. |About ten million passengers who couldn't *board*.",
+   "title": "Eurocontrol's count",
+   "points": [
+    "104,000 flights canceled",
+    "48% of expected traffic",
+    "About 10 million boardings lost"
+   ],
+   "source": "EUROCONTROL STATFOR, Ash-cloud of April and May 2010 (2010)"
+  },
+  {
+   "type": "card",
+   "say": "Think about what happened. A volcano most of Europe had never heard of, on an island of farms and glaciers. And it cut nearly half of the continent's flights for more than a *week*.",
+   "lines": [
+    "A quiet volcano.",
+    "*Europe stopped.*"
+   ],
+   "source": "Smithsonian Global Volcanism Program, Eyjafjallajokull; EUROCONTROL STATFOR,",
+   "pace": "slow"
+  },
+  {
+   "type": "card",
+   "say": "And all of it came from a mountain about five thousand four hundred feet tall, on an island near the Arctic Circle, that most of the world hadn't thought about in nearly two *centuries*.",
+   "lines": [
+    "One small",
+    "*mountain*"
+   ],
+   "source": "NASA Earth Observatory, Ash Plume across the North Atlantic; Smithsonian Global V"
+  },
+  {
+   "type": "title",
+   "say": "A cloud of glass, too fine to see, and a continent that learned how much ash a jet can take.",
+   "text": "The Ash Cloud",
+   "line": "Eyjafjallajokull, 2010"
+  }
+ ]
+}
