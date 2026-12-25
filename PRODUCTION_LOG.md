@@ -105,8 +105,8 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-24-64.json | He Faked $64.8 Billion for Years. Here's How Bernie Madoff Got Away With It. | clean v1 + atlas maps (4), person-centred, first with Commons photos, hook: scene | 51626426216 done, 10.5 min video (40 min build) | 41 | artifact, 2 days |
 | episodes/2026-12-24-65.json | How a Few Trees in Ohio Blacked Out 50 Million People | clean v1 + atlas maps (6), event + science (grid, line sag), 2000s, hook: question | 51631848934 done, 10.5 min video (27 min build) | 27 | artifact, 2 days |
 | episodes/2026-12-24-66.json | America Stopped Making the Penny. Here's What Changes When You Pay Cash. | clean v1 + atlas maps (2), recent news + money history, hook: stakes | 51633924246 done, 10.2 min video (39 min build) | 39 | artifact, 2 days |
-| episodes/2026-12-24-67.json | Both Engines Died Over New York. All 155 People Survived. Here's How. | clean v1 + atlas maps (6), person + event + science (bird strike, glide, ditching), hook: scene | 51636846275 cancelled (Ryan paused production Dec 25 2:07 AM HKT; script kept, retention rework before render) | | artifact, 2 days |
-| episodes/2026-12-24-68.json | Total Solar Eclipses Are a Cosmic Coincidence, and They're Running Out | clean v1 + atlas maps (5), science, hook: myth | 51640709956 cancelled (paused; script kept, retention rework before render) | | |
+| episodes/2026-12-24-67.json | Both Engines Died Over New York. All 155 People Survived. Here's How. | clean v1 + atlas maps (6), person + event + science (bird strike, glide, ditching), hook: scene, retention rework Dec 25 | 51787586762 rendering | | artifact, 2 days |
+| episodes/2026-12-24-68.json | Total Solar Eclipses Are a Cosmic Coincidence, and They're Running Out | clean v1 + atlas maps (5), science, hook: myth, retention rework Dec 25 | 51787716010 rendering | | |
 
 ## Pause and new direction (Dec 25, 2:07 AM HKT, Ryan)
 - Stop after the next video, restart at 8 PM HKT Dec 25. Quality over quantity.
@@ -117,3 +117,4 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 - Deleted artifacts: bundle-1 to bundle-4 (run 51565590332) and the 58 episodes-* artifacts that held only those 54 episodes, older re-renders included (Wrigley, Brooklyn Bridge and two others).
 - Removed the 54 scripts from episodes/; their records (title, topic, key points, opening, sources, length, render run) are in archive/episodes-1-54.md. Git history still has the full scripts.
 - Kept: Wall St bomb, WWII rationing, Freedman's Bank, Liberty ships, and every clean-style episode from the Smoot-Hawley tariff on.
+| episodes/2026-12-25-69.json | MH370 Flew for Six Hours After It Vanished. A Satellite Saw It. | clean v1 + atlas maps (9), 2000s mystery + science, written retention-first, hook: number | rendering | | |
