@@ -106,7 +106,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-24-65.json | How a Few Trees in Ohio Blacked Out 50 Million People | clean v1 + atlas maps (6), event + science (grid, line sag), 2000s, hook: question | 51631848934 done, 10.5 min video (27 min build) | 27 | artifact, 2 days |
 | episodes/2026-12-24-66.json | America Stopped Making the Penny. Here's What Changes When You Pay Cash. | clean v1 + atlas maps (2), recent news + money history, hook: stakes | 51633924246 done, 10.2 min video (39 min build) | 39 | artifact, 2 days |
 | episodes/2026-12-24-67.json | Both Engines Died Over New York. All 155 People Survived. Here's How. | clean v1 + atlas maps (6), person + event + science (bird strike, glide, ditching), hook: scene, retention rework Dec 25 | 51787586762 done, 10.3 min video (31 min build) | 31 | artifact, 2 days |
-| episodes/2026-12-24-68.json | Total Solar Eclipses Are a Cosmic Coincidence, and They're Running Out | clean v1 + atlas maps (5), science, hook: myth, retention rework Dec 25 | 51787716010 9.9 min (too short, deleted); 51791571839 failed (upload text over 5,000 chars); 51796117683 rendering | | |
+| episodes/2026-12-24-68.json | Total Solar Eclipses Are a Cosmic Coincidence, and They're Running Out | clean v1 + atlas maps (5), science, hook: myth, retention rework Dec 25 | 51787716010 9.9 min (too short, deleted); 51791571839 failed (upload text over 5,000 chars); 51796117683 done, 10.2 min video (37 min build) | 37 | artifact, 2 days |
 
 ## Pause and new direction (Dec 25, 2:07 AM HKT, Ryan)
 - Stop after the next video, restart at 8 PM HKT Dec 25. Quality over quantity.
