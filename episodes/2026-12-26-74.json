@@ -1,0 +1,993 @@
+{
+ "title": "115 People Vanished From America's First English Colony. They Left One Word.",
+ "style": "clean",
+ "hook": "scene",
+ "description": "In 1587, about 115 English men, women and children settled on Roanoke Island, and Virginia Dare became the first English child born in North America. Her grandfather, Gov. John White, sailed home for supplies and couldn't return for three years. When he did, the colony was gone, with one word carved on a post: CROATOAN, and no cross. This is what the National Park Service records say, the hidden fort on White's own map, and what archaeologists have dug up since.",
+ "tags": [
+  "Roanoke",
+  "Lost Colony",
+  "Croatoan",
+  "Virginia Dare",
+  "John White",
+  "unsolved mystery",
+  "colonial history",
+  "North Carolina",
+  "Outer Banks",
+  "archaeology"
+ ],
+ "pronounce": {
+  "Croatoan": "kɹˈoʊətˌoʊən",
+  "Roanoac": "ɹˈoʊənˌæk",
+  "Wingina": "wɪndʒˈinə",
+  "Manteo": "mˈæntioʊ",
+  "Ralegh": "ɹˈɔli",
+  "Virginea": "vəɹdʒˈɪniə",
+  "Luccketti": "lukˈɛti",
+  "Aglet": "ˈæɡlət"
+ },
+ "thumb": [
+  "They Left",
+  "One Word"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Croatoan_Roanoke_image_from_page_258_of_Coast_watch_(1979).jpg",
+ "links": [
+  {
+   "name": "NPS: 1590 Rescue Voyage",
+   "url": "https://www.nps.gov/fora/learn/historyculture/1590-rescue-voyage.htm"
+  },
+  {
+   "name": "NPS: Major Theories of the Lost Colony",
+   "url": "https://www.nps.gov/fora/learn/historyculture/major-theories-of-the-lost-colony.htm"
+  },
+  {
+   "name": "NPS: The John White Colony",
+   "url": "https://www.nps.gov/fora/learn/education/the-john-white-colony.htm"
+  },
+  {
+   "name": "NPS: John White",
+   "url": "https://www.nps.gov/fora/forteachers/john-white.htm"
+  },
+  {
+   "name": "NPS: Virginia Dare",
+   "url": "https://www.nps.gov/people/virginiadare.htm"
+  },
+  {
+   "name": "NPS: 1585 The Military Colony",
+   "url": "https://www.nps.gov/fora/learn/historyculture/1585-the-military-colony.htm"
+  },
+  {
+   "name": "National Geographic: Lost Colony digs (2015)",
+   "url": "https://www.nationalgeographic.com/culture/article/150807-lost-colony-roanoke-hatteras-outer-banks-archaeology"
+  },
+  {
+   "name": "UNC: the map clue (2012)",
+   "url": "https://alumni.unc.edu/news/where-the-colony-went-this-could-be-a-big-clue/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "August eighteenth, fifteen ninety. A man named John White walks up a beach on an island off North Carolina. It's his granddaughter's third birthday. And he hasn't seen her since she was nine days old.",
+   "item": "https://commons.wikimedia.org/wiki/File:Croatoan_Roanoke_image_from_page_258_of_Coast_watch_(1979).jpg",
+   "caption": "John White's return, in a later illustration",
+   "source": "National Park Service, Virginia Dare; National Park Service, 1",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "He's come back to the colony he left behind, about a hundred fifteen men, women and children. |And there's no one *there*.",
+   "lines": [
+    "About 115 people.",
+    "*No one there.*"
+   ],
+   "source": "National Geographic, Aug. 7, 2015; National Park Service, 1"
+  },
+  {
+   "type": "card",
+   "say": "Just one word, carved into a wooden post. |Croatoan. And for more than four hundred years, nobody has been able to say for sure what it *meant*.",
+   "lines": [
+    "One word:",
+    "*CROATOAN*"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Lost Colony of Roanoke, and the clues that keep turning up, even now.",
+   "text": "The Colony That Vanished",
+   "line": "Roanoke Island, 1587 to 1590"
+  },
+  {
+   "type": "chapter",
+   "say": "It wasn't even the first time England tried. |Chapter one. |The *landing*.",
+   "number": 1,
+   "title": "The Landing",
+   "line": "*1585 to 1587*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Two years earlier, in fifteen eighty five, the English had already tried to settle Roanoke Island, |on the Outer Banks of what's now North *Carolina*. |That first group left about a hundred men on the island.",
+   "base": "us",
+   "view": [
+    -78.6,
+    34.4,
+    -74.4,
+    37.9
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "North Carolina"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -75.67,
+      35.88
+     ],
+     "label": "Roanoke Island",
+     "sub": "1585 to 1590"
+    },
+    {
+     "text": [
+      -77.5,
+      35.0
+     ],
+     "label": "About 100 men",
+     "tone": "white",
+     "size": 26
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. National Park Service, 1585 The Military Colony"
+  },
+  {
+   "type": "card",
+   "say": "It went badly. Their leader, Ralph Lane, fell out with Wingina, the chief of the local Roanoac people. |The Park Service says Lane had Wingina *killed*.",
+   "lines": [
+    "The first try",
+    "*turns violent*"
+   ],
+   "source": "National Park Service, 1585 The Military Colony"
+  },
+  {
+   "type": "stat",
+   "say": "It had started big. The Park Service says seven English ships, with |about six hundred soldiers and sailors, set out on that fifteen eighty five voyage. The men on the island built a small earthen fort, with homes around *it*.",
+   "kicker": "The 1585 voyage",
+   "value": 600,
+   "label": "soldiers and sailors, 7 ships",
+   "tone": "ink",
+   "source": "National Park Service, 1585 The Military Colony"
+  },
+  {
+   "type": "card",
+   "say": "Then, in June fifteen eighty six, Sir Francis Drake's fleet showed up. After a hurricane, Lane's men gave up and sailed home with Drake. |The first English colony on Roanoke lasted about a *year*.",
+   "lines": [
+    "About a year,",
+    "*then gone*"
+   ],
+   "source": "National Park Service, 1585 The Military Colony"
+  },
+  {
+   "type": "photo",
+   "say": "One of the men on that first trip was an artist, John White. He painted the people, plants and animals he saw. This is one of his watercolors, of a chief. His paintings are still a major source on the Roanoke voyages.",
+   "item": "https://commons.wikimedia.org/wiki/File:A_chiefe_Herowan.jpg",
+   "caption": "John White, A chiefe Herowan, 1585",
+   "source": "National Park Service, John White"
+  },
+  {
+   "type": "card",
+   "say": "He worked alongside a scientist, Thomas Harriot, and mapped the coast as far north as Chesapeake Bay. |In fifteen ninety, engravings based on his paintings were published in Frankfurt, and Europe got its first good look at this *coast*.",
+   "lines": [
+    "A painter,",
+    "*and a mapmaker*"
+   ],
+   "source": "National Park Service, John White"
+  },
+  {
+   "type": "photo",
+   "say": "This is part of one of those engraved maps, by Theodor de Bry, showing Roanoke Island and the Outer Banks. Remember this coastline. Every clue in this story is somewhere on it.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Carte_of_all_the_Coast_of_Virginia_by_Theodor_de_Bry_-_Roanoke_Island_detail.jpg",
+   "caption": "De Bry's map, Roanoke Island detail",
+   "source": "National Park Service, John White"
+  },
+  {
+   "type": "card",
+   "say": "So in fifteen eighty seven, the English tried again, with a different plan. This time, families. |And this time, John White would be the *governor*.",
+   "lines": [
+    "Families,",
+    "*and a new governor*"
+   ],
+   "source": "National Park Service, John White; National Park Service, T"
+  },
+  {
+   "type": "atlas",
+   "say": "The fleet set out from England in the spring of fifteen eighty seven, |crossed the Atlantic, |and reached the Outer Banks on July twenty *second*.",
+   "base": "world",
+   "view": [
+    -82,
+    20,
+    5,
+    56
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -1.09,
+      50.8
+     ],
+     "label": "Portsmouth, England",
+     "date": "Spring 1587"
+    },
+    {
+     "line": [
+      [
+       -1.09,
+       50.8
+      ],
+      [
+       -20,
+       40
+      ],
+      [
+       -50,
+       30
+      ],
+      [
+       -75.67,
+       35.88
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "pin": [
+      -75.67,
+      35.88
+     ],
+     "label": "Outer Banks",
+     "sub": "July 22, 1587"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. National Park Service, John White"
+  },
+  {
+   "type": "atlas",
+   "say": "Roanoke wasn't even supposed to be the destination. The plan was to check on a few men left there earlier, |then sail north to Chesapeake Bay, |and build a new town, the City of *Ralegh*.",
+   "base": "us",
+   "view": [
+    -78.6,
+    34.4,
+    -74.4,
+    38.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Carolina",
+      "Virginia"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -75.67,
+      35.88
+     ],
+     "label": "Roanoke Island"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -75.67,
+       35.88
+      ],
+      [
+       -75.8,
+       36.6
+      ],
+      [
+       -76.2,
+       37.3
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -76.2,
+      37.3
+     ],
+     "label": "Chesapeake Bay",
+     "sub": "the planned City of Ralegh"
+    },
+    {
+     "text": [
+      -77.6,
+      37.7
+     ],
+     "label": "The real target",
+     "tone": "white",
+     "size": 26
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. National Park Service, The John White Colony; N"
+  },
+  {
+   "type": "card",
+   "say": "They never got there. The Park Service says the fleet's pilot, Simon Fernandez, ordered his sailors not to bring any colonists back aboard, except the governor. |So they stayed on Roanoke. And what they found there was a bad *sign*.",
+   "lines": [
+    "Stuck on",
+    "*Roanoke*"
+   ],
+   "source": "National Park Service, The John White Colony"
+  },
+  {
+   "type": "stat",
+   "say": "Of the |fifteen men left on the island earlier, the Park Service says the only trace they found was the skeleton of one *man*.",
+   "kicker": "Men left on Roanoke",
+   "value": 15,
+   "label": "one skeleton found",
+   "tone": "red",
+   "source": "National Park Service, The John White Colony",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "Less than a week after they arrived, a colonist named George Howe went out crabbing. |He was ambushed and *killed*. The Croatoans later said Wingina's men were behind it.",
+   "lines": [
+    "George Howe,",
+    "*killed*"
+   ],
+   "source": "National Park Service, The John White Colony"
+  },
+  {
+   "type": "card",
+   "say": "There was hope, too. A Croatoan man named Manteo had lived among the English. On August thirteenth, they baptized him, |and made him Lord of *Roanoke*. The Park Service calls it the first Protestant baptism, and first English title, in the New World.",
+   "lines": [
+    "Manteo,",
+    "*Lord of Roanoke*"
+   ],
+   "source": "National Park Service, The John White Colony; National Park Service, M"
+  },
+  {
+   "type": "photo",
+   "say": "And five days later, on August eighteenth, fifteen eighty seven, John White's daughter Eleanor gave birth to a girl. They named her Virginia. Virginia Dare.",
+   "item": "https://commons.wikimedia.org/wiki/File:Baptism_of_Virginia_Dare.jpeg",
+   "caption": "Virginia Dare's baptism, a later illustration",
+   "source": "National Park Service, Virginia Dare"
+  },
+  {
+   "type": "card",
+   "say": "The Park Service calls her the first English child born in North America. |A week later, they baptized her. And a week after *that*, her grandfather *left*.",
+   "lines": [
+    "The first",
+    "*English child*"
+   ],
+   "source": "National Park Service, Virginia Dare",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "He promised he'd be right back. It took him three years. |Chapter two. |The *wait*.",
+   "number": 2,
+   "title": "The Wait",
+   "line": "*1587 to 1590*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Supplies were short. The colonists asked White to sail home to England and bring back more. |On August twenty seventh, fifteen eighty seven, he *left*.",
+   "lines": [
+    "August 27:",
+    "*White sails home*"
+   ],
+   "source": "National Park Service, John White; National Park Service, V"
+  },
+  {
+   "type": "list",
+   "say": "Before he went, they agreed on a code. If the colonists moved, |they'd carve where they'd gone on a tree. And if they'd been forced out by an attack, |they'd add a cross. A Maltese *cross*.",
+   "title": "The code",
+   "points": [
+    "Carve the destination",
+    "Add a cross if attacked"
+   ],
+   "source": "National Park Service, The John White Colony"
+  },
+  {
+   "type": "card",
+   "say": "White reached Ireland in mid October. Then England got pulled into something much bigger. |Spain was preparing to invade, with the Spanish *Armada*.",
+   "lines": [
+    "Then came",
+    "*the Armada*"
+   ],
+   "source": "National Park Service, John White"
+  },
+  {
+   "type": "timeline",
+   "say": "The Park Service lays out what happened next. |In fifteen eighty eight, with the Armada coming, the government blocked White's fleet. |He finally got two small ships. |Then French ships attacked them, |and forced them back to *England*.",
+   "title": "White tries to get back",
+   "events": [
+    {
+     "year": "1587",
+     "text": "Reaches Ireland"
+    },
+    {
+     "year": "1588",
+     "text": "Fleet blocked"
+    },
+    {
+     "year": "1588",
+     "text": "Two small ships"
+    },
+    {
+     "year": "1588",
+     "text": "French attack"
+    },
+    {
+     "year": "1588",
+     "text": "Back to England"
+    }
+   ],
+   "source": "National Park Service, John White"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, Spain was hunting for the colony too. England and Spain were at war, and the Spanish had heard about it from a captured English sailor.",
+   "lines": [
+    "Spain",
+    "*goes looking*"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "stat",
+   "say": "And back on the Outer Banks, things were getting worse. The Park Service says a drought started in fifteen eighty seven, and lasted |three years. The Algonquian people had little food to spare, or to *trade*.",
+   "kicker": "Drought from 1587",
+   "value": 3,
+   "suffix": " years",
+   "label": "little food to trade",
+   "tone": "red",
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "card",
+   "say": "In fifteen eighty eight, a Spanish captain named Vicente Gonzalez searched the area. |He found a boat slip on Roanoke Island. But no English *people*.",
+   "lines": [
+    "A boat slip,",
+    "*no people*"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "stat",
+   "say": "Year after year went by. White didn't get back to Roanoke until August fifteen ninety. |Three years, almost to the day, since he'd *left*.",
+   "kicker": "Time away",
+   "value": 3,
+   "suffix": " years",
+   "label": "1587 to 1590",
+   "tone": "red",
+   "source": "National Park Service, 1590 Rescue Voyage; National Park Service, V"
+  },
+  {
+   "type": "card",
+   "say": "So what was waiting for him? |Here's what he found, in his own *words*.",
+   "lines": [
+    "What he",
+    "*found*"
+   ],
+   "source": "National Park Service, 1590 Rescue Voyage",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "One word, and no cross. |Chapter three. |The *clue*.",
+   "number": 3,
+   "title": "The Clue",
+   "line": "*August 18, 1590*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "He landed on August eighteenth, fifteen ninety. Virginia Dare's third birthday. The houses were gone. Not burned. The Park Service says they'd been taken apart. The settlement had been surrounded by a palisade, a wall of wooden posts.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fort_Raleigh_National_Historic_Site_Earthworks_3_-_Sarah_Stierch.jpg",
+   "caption": "Fort Raleigh, Roanoke Island, today",
+   "source": "National Park Service, 1590 Rescue Voyage; National Park Service, M"
+  },
+  {
+   "type": "card",
+   "say": "And on one of those posts, someone had carved a word. Croatoan. |It was the name of a nearby island, and of the people who lived there. Manteo's *people*.",
+   "lines": [
+    "CROATOAN",
+    "*a place, and a people*"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony; National Park Service, T"
+  },
+  {
+   "type": "card",
+   "say": "Nearby, three letters were cut into a tree. C R O. |Like a first try at the same *word*.",
+   "lines": [
+    "C R O",
+    "*on a tree*"
+   ],
+   "source": "National Park Service, 1590 Rescue Voyage"
+  },
+  {
+   "type": "list",
+   "say": "So here are the clues. |Croatoan, carved on a post. |C R O, cut into a tree. |And the detail that mattered most. The Park Service says there were no crosses, or signs of *distress*.",
+   "title": "What White found",
+   "points": [
+    "CROATOAN on a post",
+    "CRO on a tree",
+    "No cross. No distress."
+   ],
+   "source": "National Park Service, The John White Colony; National Park Service, 1",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "By the code they'd agreed on, that meant the colonists had moved, on purpose, and told him where. |Not fled. Not attacked. *Moved*.",
+   "lines": [
+    "Not fled.",
+    "*Moved.*"
+   ],
+   "source": "National Park Service, The John White Colony; National Park Service, 1"
+  },
+  {
+   "type": "quote",
+   "say": "About the place many of my things spoiled and broken, and my books torn from the covers.",
+   "text": "About the place many of my things spoiled and broken, and my books torn from the covers.",
+   "by": "John White, 1590",
+   "reader": "man",
+   "source": "National Park Service, 1590 Rescue Voyage"
+  },
+  {
+   "type": "atlas",
+   "say": "Croatoan was about fifty miles to the south, |on what's now Hatteras Island. |All White had to do was sail *there*.",
+   "base": "us",
+   "view": [
+    -78.6,
+    34.4,
+    -74.4,
+    37.9
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Carolina"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -75.67,
+      35.88
+     ],
+     "label": "Roanoke Island"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -75.6,
+      35.27
+     ],
+     "label": "Croatoan",
+     "sub": "now Hatteras Island"
+    },
+    {
+     "arrow": [
+      [
+       -75.67,
+       35.88
+      ],
+      [
+       -75.5,
+       35.6
+      ],
+      [
+       -75.6,
+       35.27
+      ]
+     ],
+     "tone": "teal"
+    },
+    {
+     "text": [
+      -77.3,
+      35.1
+     ],
+     "label": "About 50 miles",
+     "tone": "white",
+     "size": 26
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. National Park Service, Major Theories of the Lo"
+  },
+  {
+   "type": "card",
+   "say": "He started to. |And then, the Park Service says, a storm wrecked his plans, as storms so often *had*.",
+   "lines": [
+    "Then,",
+    "*a storm*"
+   ],
+   "source": "National Park Service, 1590 Rescue Voyage"
+  },
+  {
+   "type": "card",
+   "say": "He was forced to sail back to England. |He never saw Roanoke, or his daughter, or his granddaughter, *again*.",
+   "lines": [
+    "He never",
+    "*came back*"
+   ],
+   "source": "National Park Service, 1590 Rescue Voyage; National Park Service, J",
+   "beat": true
+  },
+  {
+   "type": "quote",
+   "say": "the reliefe of my discomfortable company of planters in Virginia, to the merciful help of the Almighty",
+   "text": "The reliefe of my discomfortable company of planters in Virginia, to the merciful help of the Almighty",
+   "by": "John White, letter to Richard Hakluyt, 1593",
+   "reader": "man",
+   "source": "National Park Service, John White"
+  },
+  {
+   "type": "card",
+   "say": "He wrote that from Ireland, in fifteen ninety three. |He was handing them over to God, because he couldn't reach them *himself*.",
+   "lines": [
+    "Handed over",
+    "*to God*"
+   ],
+   "source": "National Park Service, John White"
+  },
+  {
+   "type": "card",
+   "say": "He probably died in Ireland around sixteen oh six. |A year before the English founded their first lasting colony in America, at *Jamestown*.",
+   "lines": [
+    "He died",
+    "*a year too soon*"
+   ],
+   "source": "National Park Service, 1590 Rescue Voyage; National Park Service, J"
+  },
+  {
+   "type": "quote",
+   "say": "White was by far a better painter than governor.",
+   "text": "White was by far a better painter than governor.",
+   "by": "National Park Service, on John White",
+   "reader": "woman",
+   "source": "National Park Service, John White"
+  },
+  {
+   "type": "chapter",
+   "say": "So where did they go? There are suspects. And there are digs. |Chapter four. |The *search*.",
+   "number": 4,
+   "title": "The Search",
+   "line": "*430 years later*",
+   "mood": "slow"
+  },
+  {
+   "type": "list",
+   "say": "The Park Service lists the major theories. |They went to Croatoan. |They went north to Chesapeake Bay. |They moved inland. |The Spanish got them. |Or a disaster, a hurricane, famine or *disease*.",
+   "title": "The major theories",
+   "points": [
+    "Croatoan",
+    "Chesapeake Bay",
+    "Inland, to the west",
+    "A Spanish attack",
+    "Storm, famine or disease"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "card",
+   "say": "The storm idea isn't crazy. The Park Service says a hurricane sank ships in Drake's fleet off the Outer Banks in fifteen eighty six. |And in fifteen eighty eight, a strong hurricane hit Havana, in *Cuba*. This coast gets hit *hard*.",
+   "lines": [
+    "Storms",
+    "*were real*"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "list",
+   "say": "But most of these theories fall apart fast. |White saw no signs of a Spanish attack. |The buildings were taken apart, not smashed by a storm. |And there were no graves in the village, which argues against everyone dying of disease or *hunger*.",
+   "title": "What doesn't fit",
+   "points": [
+    "No sign of a Spanish attack",
+    "Buildings taken apart, not smashed",
+    "No graves in the village"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "card",
+   "say": "The Chesapeake idea has a dark twist. |When Jamestown was founded, the colonists there heard from local Algonquian people that many of the lost colonists had fought and died in a *battle*.",
+   "lines": [
+    "A story",
+    "*from Jamestown*"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "atlas",
+   "say": "But the Park Service says no archaeological evidence of the Lost Colony has been found around Chesapeake *Bay*. |And a long trip on the open ocean would've been hard for people who weren't *sailors*.",
+   "base": "us",
+   "view": [
+    -78.6,
+    34.4,
+    -74.4,
+    38.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Carolina",
+      "Virginia"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -75.67,
+      35.88
+     ],
+     "label": "Roanoke Island"
+    },
+    {
+     "pin": [
+      -76.2,
+      37.3
+     ],
+     "label": "Chesapeake Bay"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -76.78,
+      37.21
+     ],
+     "label": "Jamestown",
+     "sub": "founded 1607"
+    },
+    {
+     "text": [
+      -77.6,
+      37.8
+     ],
+     "label": "No evidence found",
+     "tone": "white",
+     "size": 26
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. National Park Service, Major Theories of the Lo"
+  },
+  {
+   "type": "photo",
+   "say": "Then, in two thousand twelve, a clue turned up in London. This is John White's own map, La Virginea Pars, now at the British Museum. Look closely, and you'll see patches stuck onto it.",
+   "item": "https://commons.wikimedia.org/wiki/File:John_White_-_La_Virginea_Pars,_map_of_the_E_coast_of_N_America_from_Chesapeake_bay_to_Cape_Lookout,_1906,0509.1.3.jpg",
+   "caption": "John White's map, La Virginea Pars",
+   "source": "UNC General Alumni Association, June 2012; National Geographic, "
+  },
+  {
+   "type": "photo",
+   "say": "A researcher named Brent Lane asked the museum to look underneath. Under one patch, they found a drawing of what could be a fort, |on a point where the Chowan River meets Albemarle Sound.",
+   "item": "https://commons.wikimedia.org/wiki/File:Drawing,_print_study,_map_(BM_1906,0509.1.3_8).jpg",
+   "caption": "The patch on White's map",
+   "source": "UNC General Alumni Association, June 2012"
+  },
+  {
+   "type": "atlas",
+   "say": "That spot is in Bertie County, North Carolina, |about fifty miles inland. |And White's instructions had told the colonists, if they moved, to go about fifty miles *inland*.",
+   "base": "us",
+   "view": [
+    -78.6,
+    34.4,
+    -74.4,
+    37.9
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Carolina"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -75.67,
+      35.88
+     ],
+     "label": "Roanoke Island"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -76.62,
+      36.04
+     ],
+     "label": "The hidden fort symbol",
+     "sub": "Bertie County"
+    },
+    {
+     "arrow": [
+      [
+       -75.67,
+       35.88
+      ],
+      [
+       -76.2,
+       36.0
+      ],
+      [
+       -76.62,
+       36.04
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "text": [
+      -77.6,
+      36.9
+     ],
+     "label": "About 50 miles inland",
+     "tone": "white",
+     "size": 26
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. National Park Service, Major Theories of the Lo"
+  },
+  {
+   "type": "card",
+   "say": "Archaeologists from the First Colony Foundation dug there. |National Geographic reported they found English Border ware pottery, a metal hook, and a copper aglet, the tip of a *lace*. Along with about two hundred seventy five pounds of Native American pottery.",
+   "lines": [
+    "Pottery,",
+    "*a hook, an aglet*"
+   ],
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "quote",
+   "say": "We think this represents the Roanoke colonists,",
+   "text": "We think this represents the Roanoke colonists,",
+   "by": "Nick Luccketti, First Colony Foundation, 2015",
+   "reader": "man",
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "card",
+   "say": "One more thing makes that site interesting. |A local museum curator told National Geographic the first recorded English settler in that area didn't arrive until around sixteen fifty *five*.",
+   "lines": [
+    "The first settler?",
+    "*Around 1655*"
+   ],
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, on Hatteras Island, the old Croatoan land, another team led by Bristol University's Mark Horton was digging too. |And they found *things*.",
+   "lines": [
+    "Meanwhile,",
+    "*on Hatteras*"
+   ],
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "stat",
+   "say": "Their site, about |fifty miles southeast of Roanoke, was a major Croatoan town and trading hub. The digs there are paid for by a local group, the Croatoan Archaeological Society, founded in two thousand nine by a nurse and a local *teacher*.",
+   "kicker": "Miles from Roanoke",
+   "value": 50,
+   "label": "a Croatoan trading town",
+   "tone": "teal",
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "list",
+   "say": "National Geographic listed them. |A gold signet ring that may date to the fifteen hundreds. |A piece of a slate writing tablet, with a lead pencil. |And the hilt of a rapier, a gentleman's *sword*.",
+   "title": "Found on Hatteras",
+   "points": [
+    "A gold signet ring",
+    "A slate and pencil",
+    "A rapier hilt"
+   ],
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "quote",
+   "say": "The evidence is that they assimilated with the Native Americans but kept their goods.",
+   "text": "The evidence is that they assimilated with the Native Americans but kept their goods.",
+   "by": "Mark Horton, Bristol University, 2015",
+   "reader": "man",
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "card",
+   "say": "But here's the catch, and it's a big one. |English things in a Native village don't prove English *people* lived there. They could've been traded, or picked up and *reused*.",
+   "lines": [
+    "Traded,",
+    "*or reused*?"
+   ],
+   "source": "National Geographic, Aug. 7, 2015; National Park Service, M"
+  },
+  {
+   "type": "quote",
+   "say": "Did someone keep something for six weeks or six years? It is very hard to know.",
+   "text": "Did someone keep something for six weeks or six years? It is very hard to know.",
+   "by": "Ivor Noel Hume, archaeologist",
+   "reader": "man",
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "card",
+   "say": "Even the people doing the digging are careful. One volunteer told National Geographic, I would love to see some definitive evidence, but what we have is *fragmentary*.",
+   "lines": [
+    "Fragments,",
+    "*not proof*"
+   ],
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "card",
+   "say": "The Park Service puts it bluntly. |At both sites, no human remains, graves, buildings or village have been definitely linked to the Lost *Colony*.",
+   "lines": [
+    "No remains.",
+    "*No graves.*"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony"
+  },
+  {
+   "type": "quote",
+   "say": "We still don't know what happened, and we are waiting to be persuaded.",
+   "text": "We still don't know what happened, and we are waiting to be persuaded.",
+   "by": "Charles Ewen, East Carolina University",
+   "reader": "man",
+   "source": "National Geographic, Aug. 7, 2015"
+  },
+  {
+   "type": "photo",
+   "say": "Today, the spot on Roanoke Island is Fort Raleigh National Historic Site. These are the earthworks you can see there today.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fort_Raleigh_National_Historic_Site_earthworks_-_Sarah_Stierch.jpg",
+   "caption": "Earthworks at Fort Raleigh",
+   "source": "Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "type": "photo",
+   "say": "And there's a memorial to the little girl at the center of it all. Virginia Dare. Nobody knows what became of her.",
+   "item": "https://commons.wikimedia.org/wiki/File:Virginia_Dare_memorial_at_Fort_Raleigh_-_Sarah_Stierch.jpg",
+   "caption": "Virginia Dare memorial, Fort Raleigh",
+   "source": "National Park Service, Virginia Dare"
+  },
+  {
+   "type": "card",
+   "say": "So think about what White saw. A word on a post. No cross. Books torn from their covers. |He knew exactly where to look. A storm wouldn't let him *go*.",
+   "lines": [
+    "He knew",
+    "*where to look*"
+   ],
+   "source": "National Park Service, 1590 Rescue Voyage; National Park Service, T",
+   "pace": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Maybe they went to Croatoan and became part of that community. Maybe some went inland. Maybe both. |More than four hundred years later, the answer could still be in the ground, one dig *away*.",
+   "lines": [
+    "One dig",
+    "*away*"
+   ],
+   "source": "National Park Service, Major Theories of the Lost Colony; National Geographic, "
+  },
+  {
+   "type": "title",
+   "say": "They told him exactly where they'd gone. He just never got there.",
+   "text": "Croatoan",
+   "line": "The Lost Colony of Roanoke"
+  }
+ ]
+}
