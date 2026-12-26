@@ -1,0 +1,1050 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "Desert Storm: The 100-Hour War",
+ "description": "On August 2, 1990, Iraq invaded Kuwait. Six months later a coalition drove it out in about 100 hours of ground fighting. The buildup, the air war, Khafji, the Marines' feint off the coast, the left hook through the desert, 73 Easting and Medina Ridge, told with animated maps.",
+ "tags": [
+  "Desert Storm",
+  "Gulf War",
+  "1991",
+  "left hook",
+  "73 Easting",
+  "Schwarzkopf",
+  "military history",
+  "war maps",
+  "Kuwait"
+ ],
+ "thumb": [
+  "THE 100-HOUR",
+  "*WAR*"
+ ],
+ "links": [
+  {
+   "name": "U.S. Army Center of Military History: Desert Storm",
+   "url": "https://www.army.mil/cmh-pg/reference/DS-Poster.htm"
+  },
+  {
+   "name": "DVIDS: The left hook into Kuwait, Third Army in Desert Storm",
+   "url": "https://dvidshub.net/news/8783/left-hook-into-kuwait-third-army-desert-storm"
+  },
+  {
+   "name": "DoD via JBSA: Nation observes anniversary of Operation Desert Storm",
+   "url": "https://www.jbsa.mil/News/News/Article/2901501/nation-observes-anniversary-of-operation-desert-storm"
+  },
+  {
+   "name": "Army.mil: Synergistic effects key to liberating Kuwait",
+   "url": "https://www.army.mil/article/163574/Synergistic_effects_key_to_liberating_kuwait"
+  },
+  {
+   "name": "Naval History and Heritage Command: February 1991",
+   "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/us-navy-in-desert-shield-desert-storm/february-1991.html"
+  },
+  {
+   "name": "Military.com: 6 things to know about Operation Desert Storm",
+   "url": "https://www.military.com/history/operation-desert-storm-6-things-know"
+  },
+  {
+   "name": "Miller Center: Bush address, January 16, 1991",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/january-16-1991-address-nation-invasion-iraq"
+  },
+  {
+   "name": "Bush Library: Address announcing the ground war, February 23, 1991",
+   "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/address-nation-announcing-allied-military-ground"
+  },
+  {
+   "name": "Public Papers: Bush address, February 27, 1991",
+   "url": "https://www.govinfo.gov/content/pkg/PPP-1991-book1/html/PPP-1991-book1-doc-pg187.htm"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "In February nineteen ninety one, the Defense Department says, Iraq had the fourth largest army in the world. That's not a small *army*.",
+   "lines": [
+    "The fourth",
+    "*largest army*"
+   ],
+   "source": "DoD, anniversary of Desert Storm"
+  },
+  {
+   "type": "photo",
+   "say": "And the plan to beat it wasn't a straight punch. |It was a hook, swung so far out into the desert that the enemy never saw it *coming*.",
+   "item": "https://commons.wikimedia.org/wiki/File:3rd_Armored_Division_during_the_Gulf_War.JPEG",
+   "caption": "U.S. armor in the desert, 1991",
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "card",
+   "say": "So how do you drive an army that big out of a whole country, in about a hundred hours? Here's how it *went*.",
+   "lines": [
+    "About 100",
+    "*hours?*"
+   ],
+   "source": "Public Papers, Bush, February 27, 1991"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Desert Storm, and the left *hook*.",
+   "text": "Desert Storm: The 100-Hour War",
+   "line": "August 1990 to February 1991"
+  },
+  {
+   "type": "chapter",
+   "say": "It started in the middle of the night. |Chapter one. |The *invasion*.",
+   "number": 1,
+   "title": "The Invasion",
+   "line": "*August 2, 1990*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "On August second, nineteen ninety, the Army says, Iraq invaded its small neighbor to the south. |*Kuwait*.",
+   "base": "world",
+   "view": [
+    38,
+    22,
+    54,
+    36
+   ],
+   "held": [
+    {
+     "fill": [
+      "Iraq"
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      44.37,
+      33.31
+     ],
+     "label": "Baghdad"
+    },
+    {
+     "pin": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait City"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       46.5,
+       30.9
+      ],
+      [
+       47.6,
+       30.0
+      ],
+      [
+       47.98,
+       29.37
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Army Center of Military H",
+   "date": "Aug. 2, 1990",
+   "title": "The Gulf, 1990"
+  },
+  {
+   "type": "stat",
+   "say": "DVIDS says Saddam Hussein sent in about |a hundred twenty thousand troops. And they overran Kuwait in less than a day. It wasn't *close*.",
+   "kicker": "August 2, 1990",
+   "value": 120000,
+   "label": "Iraqi troops, per DVIDS",
+   "tone": "red",
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "card",
+   "say": "Why Kuwait? DVIDS says Britain gave Kuwait its independence in nineteen sixty one, and Iraq refused to recognize it for decades. And Iraq owed Kuwait about fourteen billion dollars in *debts*.",
+   "lines": [
+    "$14 billion",
+    "*owed*"
+   ],
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "atlas",
+   "say": "And now Iraq's army was sitting right on the border with Saudi Arabia, |and the Saudi kingdom right *next door*.",
+   "base": "world",
+   "view": [
+    38,
+    22,
+    54,
+    36
+   ],
+   "held": [
+    {
+     "fill": [
+      "Iraq"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Kuwait"
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait City"
+    },
+    {
+     "pin": [
+      46.7,
+      24.7
+     ],
+     "label": "Riyadh"
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "Saudi Arabia"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Army Center of Military H",
+   "date": "August 1990"
+  },
+  {
+   "type": "quote",
+   "say": "This aggression will not stand,",
+   "text": "This aggression will not stand,",
+   "by": "President George H. W. Bush, August 1990, via DVIDS",
+   "reader": "man",
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "chapter",
+   "say": "So America started moving. Fast. |Chapter two. |The *buildup*.",
+   "number": 2,
+   "title": "The Buildup",
+   "line": "*Aug. 1990 to Jan. 1991*",
+   "mood": "tense"
+  },
+  {
+   "type": "timeline",
+   "say": "The Army lays it out. |On August seventh, Operation Desert Shield began, to defend Saudi Arabia. |On August eighth, the eighteenth Airborne Corps started moving. |And on November eighth, President Bush said the seventh Corps was coming too*too*.",
+   "title": "Desert Shield",
+   "events": [
+    {
+     "year": "Aug. 7",
+     "text": "Desert Shield begins"
+    },
+    {
+     "year": "Aug. 8",
+     "text": "XVIII Airborne Corps moves"
+    },
+    {
+     "year": "Nov. 8",
+     "text": "VII Corps is coming"
+    }
+   ],
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "card",
+   "say": "DVIDS says the first American troops got to Saudi Arabia just five days after the *invasion*.",
+   "lines": [
+    "Five",
+    "*days*"
+   ],
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "stat",
+   "say": "And the Army says that by early November, |more than a hundred thousand soldiers had been gathered to defend Saudi *Arabia*.",
+   "kicker": "Early November 1990",
+   "value": 100000,
+   "suffix": "+",
+   "label": "soldiers in Saudi Arabia",
+   "tone": "teal",
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "quote",
+   "say": "who arrived in Saudi Arabia were myself and a lieutenant colonel,",
+   "text": "who arrived in Saudi Arabia were myself and a lieutenant colonel,",
+   "by": "Lt. Gen. John Yeosock, Third Army, on the first two",
+   "reader": "man",
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "bars",
+   "say": "And then it grew and grew. The Army says American forces in the region peaked at |more than six hundred thousand. DVIDS counts |six hundred sixty thousand troops in the whole coalition, from thirty four *countries*.",
+   "title": "Troops in the Gulf",
+   "items": [
+    {
+     "label": "Americans, per the Army",
+     "value": 600000,
+     "tone": "teal"
+    },
+    {
+     "label": "Coalition, per DVIDS",
+     "value": 660000,
+     "tone": "gold"
+    }
+   ],
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "card",
+   "say": "The numbers don't all match, by the way. The Defense Department says thirty five allies. Military dot com says forty countries. |Either way, that's a lot of *flags*.",
+   "lines": [
+    "A lot of",
+    "*flags*"
+   ],
+   "source": "Military.com, Desert Storm facts"
+  },
+  {
+   "type": "card",
+   "say": "Army dot mil counts more than seven hundred thousand people in all, about five hundred forty thousand of them U S Army soldiers. And fourteen divisions took part. Seven from the U S Army, two from the Marines, and five from *allies*.",
+   "lines": [
+    "14",
+    "*divisions*"
+   ],
+   "source": "Army.mil, liberating Kuwait"
+  },
+  {
+   "type": "photo",
+   "say": "Military dot com says General Norman Schwarzkopf shared command with Saudi Arabia's Prince Khaled bin Sultan. |And the United Nations set a deadline. Iraq had until January fifteenth, nineteen ninety one, to get *out*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Norman_Schwarzkopf_1991_(cropped).jpg",
+   "caption": "Gen. Norman Schwarzkopf, 1991",
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "card",
+   "say": "The deadline came. |And the Iraqi army didn't move. Not an *inch*.",
+   "lines": [
+    "It didn't",
+    "*move*"
+   ],
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "chapter",
+   "say": "So it started from the air. |Chapter three. |The air *war*.",
+   "number": 3,
+   "title": "The Air War",
+   "line": "*January 17, 1991*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On the night of January sixteenth, President Bush told the country that allied planes had started attacking military targets in Iraq and Kuwait, just two hours *earlier*.",
+   "lines": [
+    "Two hours",
+    "*ago*"
+   ],
+   "source": "Miller Center, Bush, January 16, 1991"
+  },
+  {
+   "type": "quote",
+   "say": "I've told the American people before that this will not be another Vietnam, and I repeat this here tonight.",
+   "text": "I've told the American people before that this will not be another Vietnam, and I repeat this here tonight.",
+   "by": "George H. W. Bush, January 16, 1991",
+   "reader": "man",
+   "source": "Miller Center, Bush, January 16, 1991"
+  },
+  {
+   "type": "card",
+   "say": "That was the evening of January sixteenth in Washington. In the Gulf, it was already the seventeenth. |The Defense Department says Army and Air Force helicopters went in first, and knocked out Iraq's air defense *radars*.",
+   "lines": [
+    "Helicopters",
+    "*first*"
+   ],
+   "source": "DoD, anniversary of Desert Storm"
+  },
+  {
+   "type": "card",
+   "say": "Military dot com says seven B fifty two bombers flew fourteen thousand miles, round trip, from Louisiana. And they launched thirty five cruise missiles. That's Louisiana to Iraq, and *back*.",
+   "lines": [
+    "14,000",
+    "*miles*"
+   ],
+   "source": "Military.com, Desert Storm facts"
+  },
+  {
+   "type": "stat",
+   "say": "The Army says the air campaign flew |more than a hundred thousand sorties. That's missions, by single *planes*.",
+   "kicker": "The air campaign",
+   "value": 100000,
+   "suffix": "+",
+   "label": "sorties",
+   "tone": "gold",
+   "source": "Army.mil, liberating Kuwait"
+  },
+  {
+   "type": "card",
+   "say": "The Navy says that by February first, it had launched two hundred seventy eight Tomahawk cruise missiles. And the Defense Department says it was the first big war with G P S, and precision guided *bombs*.",
+   "lines": [
+    "The first",
+    "*GPS war*"
+   ],
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "card",
+   "say": "And Iraq fired back with Scud missiles. The Defense Department says that's when the Patriot missile was used in combat for the first time. Military dot com says the first intercept came on day one, over *Dhahran*.",
+   "lines": [
+    "The",
+    "*Patriot*"
+   ],
+   "source": "DoD, anniversary of Desert Storm"
+  },
+  {
+   "type": "atlas",
+   "say": "And on January twenty ninth, the Defense Department says, Iraq hit back on the ground. Its troops crossed into Saudi Arabia, and took the town of |*Khafji*. Two days later, American Marines, with Saudi and Qatari forces, drove them out.",
+   "base": "world",
+   "view": [
+    43.5,
+    27.8,
+    49.5,
+    31.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "Iraq"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Kuwait"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Saudi Arabia"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait City"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      48.49,
+      28.42
+     ],
+     "label": "Khafji",
+     "sub": "Jan. 29 to 31"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. DoD, anniversary of Desert Sto",
+   "date": "Jan. 29, 1991"
+  },
+  {
+   "type": "photo",
+   "say": "At sea, the Navy says, the battleship Missouri fired its sixteen inch guns on February third, at bunkers in Kuwait. |It was the first time those guns had fired in combat since the Korean War. Three days later, its sister ship Wisconsin *joined in*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Missouri_firing_during_Desert_Storm,_6_Feb_1991.jpg",
+   "caption": "USS Missouri firing, Feb. 6, 1991",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "card",
+   "say": "And it went on for weeks. The Army says thirty eight days. The Defense Department says forty two. |Either way, by late February, the ground war was *next*.",
+   "lines": [
+    "Weeks",
+    "*of it*"
+   ],
+   "source": "Army.mil, liberating Kuwait"
+  },
+  {
+   "type": "chapter",
+   "say": "Now, here's the part people remember. |Chapter four. |The left *hook*.",
+   "number": 4,
+   "title": "The Left Hook",
+   "line": "*February 24, 1991*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Iraq's army was dug in, |facing south, toward the Saudi border. |And Army dot mil says Marines out in the Gulf made it look like a landing was coming from the sea. |That kept Iraqi forces pinned to the *coast*.",
+   "base": "world",
+   "view": [
+    43.5,
+    27.8,
+    49.5,
+    31.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "Iraq"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Kuwait"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Saudi Arabia"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait City"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       46.6,
+       28.6
+      ],
+      [
+       48.4,
+       28.5
+      ]
+     ],
+     "tone": "red",
+     "dash": true
+    },
+    {
+     "unit": [
+      [
+       49.6,
+       28.6
+      ],
+      [
+       49.2,
+       29.0
+      ],
+      [
+       48.8,
+       29.3
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 3,
+     "label": "Marines offshore"
+    },
+    {
+     "arrow": [
+      [
+       48.8,
+       29.3
+      ],
+      [
+       48.3,
+       29.2
+      ]
+     ],
+     "tone": "blue"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Army.mil, liberating Kuwait",
+   "date": "February 1991"
+  },
+  {
+   "type": "quote",
+   "say": "It was a text book maneuver and a blind man could have seen it coming,",
+   "text": "It was a text book maneuver and a blind man could have seen it coming,",
+   "by": "historian Phil Schreier, via DVIDS",
+   "reader": "man",
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "card",
+   "say": "But the Iraqis didn't see it. And here's why. While everyone watched the coast, the Army says two whole corps were swinging way out to the *west*.",
+   "lines": [
+    "Way out",
+    "*west*"
+   ],
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "quote",
+   "say": "The liberation of Kuwait has now entered a final phase.",
+   "text": "The liberation of Kuwait has now entered a final phase.",
+   "by": "George H. W. Bush, February 23, 1991, 10 p.m.",
+   "reader": "man",
+   "source": "Bush Library, February 23, 1991"
+  },
+  {
+   "type": "atlas",
+   "say": "On February twenty fourth, the ground war began. |The Army says the eighteenth Airborne Corps went deep into Iraq, way out on the left. |And the seventh Corps, with its tanks, swung in beside it. |The idea was to come around behind Kuwait, and cut off the road *home*.",
+   "base": "world",
+   "view": [
+    42.3,
+    27.4,
+    49.8,
+    32.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "Iraq"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Kuwait"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Saudi Arabia"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait City"
+    },
+    {
+     "pin": [
+      44.37,
+      33.31
+     ],
+     "label": "Baghdad"
+    }
+   ],
+   "steps": [
+    {
+     "date": "Feb. 24, 1991",
+     "arrow": [
+      [
+       43.5,
+       29.6
+      ],
+      [
+       44.6,
+       30.9
+      ],
+      [
+       46.25,
+       31.05
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "arrow": [
+      [
+       45.6,
+       29.2
+      ],
+      [
+       46.4,
+       30.0
+      ],
+      [
+       47.3,
+       30.2
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "unit": [
+      [
+       46.4,
+       30.0
+      ],
+      [
+       47.0,
+       30.1
+      ],
+      [
+       47.5,
+       30.2
+      ]
+     ],
+     "kind": "soldier",
+     "tone": "blue",
+     "count": 4,
+     "label": "VII Corps"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Army Center of Military H",
+   "title": "The left hook"
+  },
+  {
+   "type": "card",
+   "say": "The Army's Center of Military History says the seventh Corps attacked early, ahead of *schedule*.",
+   "lines": [
+    "Ahead of",
+    "*schedule*"
+   ],
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "card",
+   "say": "Out on the far left, Army dot mil says, the eighty second Airborne went in by air, and grabbed a huge Iraqi ammunition dump. And the Army says the paratroopers got to about twenty four miles from the Euphrates. They didn't *stop*.",
+   "lines": [
+    "The 82nd",
+    "*Airborne*"
+   ],
+   "source": "Army.mil, liberating Kuwait"
+  },
+  {
+   "type": "photo",
+   "say": "On February twenty fifth, it says, the First Armored Division crushed the Iraqi twenty sixth Infantry *Division*.",
+   "item": "https://commons.wikimedia.org/wiki/File:United_States_Army_M1A1_Abrams_tank_deployed_during_Operation_Desert_Storm.jpg",
+   "caption": "An Army M1A1 Abrams in Desert Storm",
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "atlas",
+   "say": "By noon on the twenty sixth, the twenty fourth Infantry Division had driven about two hundred miles north. |All the way to the Euphrates *River*.",
+   "base": "world",
+   "view": [
+    42.3,
+    27.4,
+    49.8,
+    32.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "Iraq"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Kuwait"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Saudi Arabia"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      46.25,
+      31.05
+     ],
+     "label": "Euphrates River"
+    },
+    {
+     "pin": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait City"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       44.2,
+       29.4
+      ],
+      [
+       45.3,
+       30.4
+      ],
+      [
+       46.25,
+       31.05
+      ]
+     ],
+     "tone": "blue"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Army Center of Military H",
+   "date": "Feb. 26, noon"
+  },
+  {
+   "type": "card",
+   "say": "That's how deep the hook went. Two hundred miles in about two *days*.",
+   "lines": [
+    "200 miles,",
+    "*2 days*"
+   ],
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the tanks met the best Iraq had. |Chapter five. |A hundred *hours*.",
+   "number": 5,
+   "title": "100 Hours",
+   "line": "*February 26 to 28, 1991*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Late in the afternoon of February twenty sixth, the Army says, the seventh Corps ran into the Republican Guard's Tawakalna Division. |At a spot on the map called *seventy three Easting*.",
+   "base": "world",
+   "view": [
+    43.5,
+    27.8,
+    49.5,
+    31.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "Iraq"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Kuwait"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Saudi Arabia"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait City"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      46.9,
+      29.9
+     ],
+     "label": "73 Easting",
+     "sub": "Feb. 26"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Army Center of Military H",
+   "date": "Feb. 26, 1991"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't a town. It wasn't even a hill. It's just a grid line on a military *map*.",
+   "lines": [
+    "Just a",
+    "*grid line*"
+   ],
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "atlas",
+   "say": "The next day, the Army says, the seventh Corps hit the Medina Division. |And at Medina Ridge, more than three hundred Iraqi tanks were *destroyed*.",
+   "base": "world",
+   "view": [
+    43.5,
+    27.8,
+    49.5,
+    31.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "Iraq"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Kuwait"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Saudi Arabia"
+     ],
+     "tone": "blue"
+    },
+    {
+     "battle": [
+      46.9,
+      29.9
+     ],
+     "label": "73 Easting"
+    },
+    {
+     "pin": [
+      47.98,
+      29.37
+     ],
+     "label": "Kuwait City"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      46.95,
+      30.25
+     ],
+     "label": "Medina Ridge",
+     "sub": "Feb. 27"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Army Center of Military H",
+   "date": "Feb. 27, 1991"
+  },
+  {
+   "type": "card",
+   "say": "The Defense Department calls it the largest tank battle in American history. |And it says it was the first war with live TV news coming from the front *lines*.",
+   "lines": [
+    "Live",
+    "*on TV*"
+   ],
+   "source": "DoD, anniversary of Desert Storm"
+  },
+  {
+   "type": "bars",
+   "say": "By the end, the Army says, coalition forces had destroyed |more than three thousand Iraqi tanks, |fourteen hundred armored carriers, |and twenty two hundred pieces of *artillery*.",
+   "title": "Iraqi equipment destroyed",
+   "items": [
+    {
+     "label": "Tanks",
+     "value": 3000,
+     "tone": "red"
+    },
+    {
+     "label": "Armored carriers",
+     "value": 1400,
+     "tone": "red"
+    },
+    {
+     "label": "Artillery",
+     "value": 2200,
+     "tone": "red"
+    }
+   ],
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "quote",
+   "say": "Kuwait is liberated. Iraq's army is defeated.",
+   "text": "Kuwait is liberated. Iraq's army is defeated.",
+   "by": "George H. W. Bush, February 27, 1991, 9:02 p.m.",
+   "reader": "man",
+   "source": "Public Papers, Bush, February 27, 1991"
+  },
+  {
+   "type": "card",
+   "say": "He said the fighting would stop at midnight, Eastern time. |Exactly a hundred hours after the ground war *began*.",
+   "lines": [
+    "Exactly",
+    "*100 hours*"
+   ],
+   "source": "Public Papers, Bush, February 27, 1991"
+  },
+  {
+   "type": "photo",
+   "say": "The Defense Department's own photos from those days show Air Force jets flying over Kuwait's oil fields. |And they're on *fire*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg",
+   "caption": "Air Force jets over burning oil fields, Kuwait",
+   "source": "DoD, anniversary of Desert Storm"
+  },
+  {
+   "type": "card",
+   "say": "And even after the cease fire, it wasn't quite over. Two days later, the Army says, the Republican Guard's Hammurabi Division ran into a brigade of the twenty fourth Infantry. In a few hours, Iraq lost more than a hundred eighty five armored *vehicles*.",
+   "lines": [
+    "After the",
+    "*cease fire*"
+   ],
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "bars",
+   "say": "And it wasn't free. The Army's history counts |ninety eight American soldiers killed in action, and |a hundred twenty six more killed in accidents. The Defense Department estimates about thirty thousand Iraqi troops were *killed*.",
+   "title": "American soldiers killed, per the Army",
+   "items": [
+    {
+     "label": "In action",
+     "value": 98,
+     "tone": "red"
+    },
+    {
+     "label": "In accidents",
+     "value": 126,
+     "tone": "ink"
+    }
+   ],
+   "source": "U.S. Army Center of Military History"
+  },
+  {
+   "type": "card",
+   "say": "Years later, General Mark Milley said those hundred hours didn't just happen. He told Army dot mil it took the whole joint force, not just the *Army*.",
+   "lines": [
+    "It didn't",
+    "*just happen*"
+   ],
+   "source": "Army.mil, liberating Kuwait"
+  },
+  {
+   "type": "quote",
+   "say": "a single envelopment out into the wide parts of the desert",
+   "text": "a single envelopment out into the wide parts of the desert",
+   "by": "Gen. Mark Milley, on the left hook, via Army.mil",
+   "reader": "man",
+   "source": "Army.mil, liberating Kuwait"
+  },
+  {
+   "type": "card",
+   "say": "And not everybody calls it perfect. Army historian Richard Swain told DVIDS the coalition didn't cut off the Iraqi retreat. He said it would've taken about twelve more *hours*.",
+   "lines": [
+    "Twelve more",
+    "*hours*"
+   ],
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "quote",
+   "say": "They did not cut the Iraqis off from retreat,",
+   "text": "They did not cut the Iraqis off from retreat,",
+   "by": "Army historian Richard Swain, via DVIDS",
+   "reader": "man",
+   "source": "DVIDS, the left hook into Kuwait"
+  },
+  {
+   "type": "card",
+   "say": "So the fourth largest army in the world was beaten in about a hundred hours. |Not by going straight at it. By going all the way *around*.",
+   "lines": [
+    "All the way",
+    "*around*"
+   ]
+  }
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:United_States_Army_M1A1_Abrams_tank_deployed_during_Operation_Desert_Storm.jpg"
+}

@@ -166,6 +166,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-17.json | DeLorean: The Car of the Future That Crashed | clean v1 + atlas maps (4), company rise and fall, Wikipedia x2 + Smithsonian + History.com + ABA Journal, 7 photos (PD, CC0, CC BY), hook: flashforward | done (run 52012674939) | | |
 | episodes/2026-12-28-18.json | Challenger: The Warning the Night Before | clean v1 + atlas maps (2), disaster/science, NASA + National Archives + Reagan Library + NPR + Wikipedia, 5 photos (NASA PD, CC0), hook: stakes | rendering | | |
 | episodes/2026-12-28-19.json | Kmart: How America's Store Disappeared | clean v1 + atlas maps (4), company rise and fall, CNN Money x2 + AP x3 + Wikipedia, 7 photos (LOC/DPLA PD, CC BY, CC0), hook: number | re-render: voice failed on a 3-word quote | | |
+| episodes/2026-12-28-20.json | Desert Storm: The 100-Hour War | clean v1 + atlas maps (9), war maps, Army CMH + DVIDS + DoD + Army.mil + Navy + Military.com + Bush speeches x3, 5 photos (DoD PD), hook: question | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
