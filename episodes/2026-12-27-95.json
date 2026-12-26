@@ -1,0 +1,1118 @@
+{
+ "style": "clean",
+ "hook": "stakes",
+ "title": "Cuban Missile Crisis: The 13 Days, on the Map",
+ "description": "In October 1962, Soviet nuclear missiles were being set up just off Florida. Day by day, on the map: the secret Operation Anadyr, the U-2 photos, Kennedy's quarantine, DEFCON 2, Black Saturday, the submarine B-59, and the secret deal about American missiles in Turkey that stayed hidden for years.",
+ "tags": [
+  "Cuban Missile Crisis",
+  "1962",
+  "Cold War",
+  "JFK",
+  "Khrushchev",
+  "nuclear war",
+  "war map",
+  "history",
+  "U-2",
+  "Black Saturday"
+ ],
+ "thumb": [
+  "13 DAYS FROM",
+  "*NUCLEAR WAR*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Rudolf_Anderson.jpg",
+ "links": [
+  {
+   "name": "State Dept. Office of the Historian: The Cuban Missile Crisis",
+   "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+  },
+  {
+   "name": "JFK Library: Cuban Missile Crisis",
+   "url": "https://www.jfklibrary.org/JFK/JFK-in-History/Cuban-Missile-Crisis.aspx"
+  },
+  {
+   "name": "NGA History: Cuban Missile Crisis",
+   "url": "https://info.nga.mil/history/Cuban_Missile_Crisis.html"
+  },
+  {
+   "name": "History.com: Cuban Missile Crisis timeline",
+   "url": "https://www.history.com/articles/cuban-missile-crisis-timeline-jfk-khrushchev"
+  },
+  {
+   "name": "Wikipedia: Cuban Missile Crisis",
+   "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "atlas",
+   "say": "October nineteen sixty two. On an island just off Florida, crews are racing to finish launch sites for Soviet nuclear missiles. |And once they're ready, Wikipedia says, the smaller ones alone could reach about |twelve hundred miles. That covers *Washington*.",
+   "base": "world",
+   "view": [
+    -110,
+    15,
+    -60,
+    50
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Cuba"
+     ],
+     "tone": "red"
+    },
+    {
+     "area": [
+      [
+       -63.58,
+       22.65
+      ],
+      [
+       -63.87,
+       25.78
+      ],
+      [
+       -64.75,
+       28.81
+      ],
+      [
+       -66.19,
+       31.66
+      ],
+      [
+       -68.14,
+       34.23
+      ],
+      [
+       -70.55,
+       36.45
+      ],
+      [
+       -73.34,
+       38.25
+      ],
+      [
+       -76.42,
+       39.58
+      ],
+      [
+       -79.71,
+       40.39
+      ],
+      [
+       -83.1,
+       40.67
+      ],
+      [
+       -86.49,
+       40.39
+      ],
+      [
+       -89.78,
+       39.58
+      ],
+      [
+       -92.86,
+       38.25
+      ],
+      [
+       -95.65,
+       36.45
+      ],
+      [
+       -98.06,
+       34.23
+      ],
+      [
+       -100.01,
+       31.66
+      ],
+      [
+       -101.45,
+       28.81
+      ],
+      [
+       -102.33,
+       25.78
+      ],
+      [
+       -102.62,
+       22.65
+      ],
+      [
+       -102.33,
+       19.52
+      ],
+      [
+       -101.45,
+       16.49
+      ],
+      [
+       -100.01,
+       13.64
+      ],
+      [
+       -98.06,
+       11.07
+      ],
+      [
+       -95.65,
+       8.85
+      ],
+      [
+       -92.86,
+       7.05
+      ],
+      [
+       -89.78,
+       5.72
+      ],
+      [
+       -86.49,
+       4.91
+      ],
+      [
+       -83.1,
+       4.63
+      ],
+      [
+       -79.71,
+       4.91
+      ],
+      [
+       -76.42,
+       5.72
+      ],
+      [
+       -73.34,
+       7.05
+      ],
+      [
+       -70.55,
+       8.85
+      ],
+      [
+       -68.14,
+       11.07
+      ],
+      [
+       -66.19,
+       13.64
+      ],
+      [
+       -64.75,
+       16.49
+      ],
+      [
+       -63.87,
+       19.52
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Cuban Missile Crisi",
+   "date": "Oct. 1962",
+   "title": "Soviet missiles in Cuba"
+  },
+  {
+   "type": "card",
+   "say": "For thirteen days, the United States and the Soviet Union came closer to nuclear war than ever before. |And most of what really saved us stayed secret for *decades*.",
+   "lines": [
+    "Thirteen days",
+    "*and a secret*"
+   ],
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "title",
+   "say": "This is the Cuban Missile Crisis, day by day, from the State Department's historians and the Kennedy Library.",
+   "text": "The Cuban Missile Crisis",
+   "line": "13 days, October 1962"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a deal made in secret, months before anyone in Washington knew. |Chapter one. |The *secret*.",
+   "number": 1,
+   "title": "The Secret",
+   "line": "*July to October 1962*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The year before, the U S had backed the Bay of Pigs, a failed attempt to overthrow Fidel Castro's government in Cuba. The State Department's historians say Castro had good reason to expect *another*.",
+   "lines": [
+    "After",
+    "*the Bay of Pigs*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "photo",
+   "say": "So in July nineteen sixty two, Soviet leader Nikita Khrushchev secretly agreed with Castro to put Soviet nuclear missiles in Cuba. The historians say it was reportedly to deter any future *invasion*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1962_Hrusciov_soseste_la_Livezeni_1.JPG",
+   "caption": "Nikita Khrushchev, 1962",
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "stat",
+   "say": "The Soviets called it Operation Anadyr. And it wasn't just missiles. Wikipedia says they'd ultimately bring in |forty three thousand troops, onto an island just off *Florida*.",
+   "kicker": "Operation Anadyr",
+   "value": 43000,
+   "label": "Soviet troops sent to Cuba",
+   "tone": "red",
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "card",
+   "say": "And getting it there was a job in itself. Wikipedia says the forty two missiles and their equipment were loaded onto eight Soviet *ships*.",
+   "lines": [
+    "42 missiles,",
+    "*8 ships*"
+   ],
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "bars",
+   "say": "Two kinds of missiles were planned. |The R twelve, with an effective range of about twelve hundred miles. |And the bigger R fourteen, with a range of about twenty eight hundred *miles*.",
+   "title": "Soviet missile range, miles",
+   "items": [
+    {
+     "label": "R-12",
+     "value": 1200,
+     "tone": "gold"
+    },
+    {
+     "label": "R-14",
+     "value": 2800,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "atlas",
+   "say": "Put that on a map. |From western Cuba, twelve hundred miles reaches Washington, D C. |And most of the American *Southeast*.",
+   "base": "world",
+   "view": [
+    -110,
+    15,
+    -60,
+    50
+   ],
+   "held": [
+    {
+     "fill": [
+      "Cuba"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -83.1,
+      22.65
+     ],
+     "label": "San Cristobal"
+    },
+    {
+     "area": [
+      [
+       -63.58,
+       22.65
+      ],
+      [
+       -63.87,
+       25.78
+      ],
+      [
+       -64.75,
+       28.81
+      ],
+      [
+       -66.19,
+       31.66
+      ],
+      [
+       -68.14,
+       34.23
+      ],
+      [
+       -70.55,
+       36.45
+      ],
+      [
+       -73.34,
+       38.25
+      ],
+      [
+       -76.42,
+       39.58
+      ],
+      [
+       -79.71,
+       40.39
+      ],
+      [
+       -83.1,
+       40.67
+      ],
+      [
+       -86.49,
+       40.39
+      ],
+      [
+       -89.78,
+       39.58
+      ],
+      [
+       -92.86,
+       38.25
+      ],
+      [
+       -95.65,
+       36.45
+      ],
+      [
+       -98.06,
+       34.23
+      ],
+      [
+       -100.01,
+       31.66
+      ],
+      [
+       -101.45,
+       28.81
+      ],
+      [
+       -102.33,
+       25.78
+      ],
+      [
+       -102.62,
+       22.65
+      ],
+      [
+       -102.33,
+       19.52
+      ],
+      [
+       -101.45,
+       16.49
+      ],
+      [
+       -100.01,
+       13.64
+      ],
+      [
+       -98.06,
+       11.07
+      ],
+      [
+       -95.65,
+       8.85
+      ],
+      [
+       -92.86,
+       7.05
+      ],
+      [
+       -89.78,
+       5.72
+      ],
+      [
+       -86.49,
+       4.91
+      ],
+      [
+       -83.1,
+       4.63
+      ],
+      [
+       -79.71,
+       4.91
+      ],
+      [
+       -76.42,
+       5.72
+      ],
+      [
+       -73.34,
+       7.05
+      ],
+      [
+       -70.55,
+       8.85
+      ],
+      [
+       -68.14,
+       11.07
+      ],
+      [
+       -66.19,
+       13.64
+      ],
+      [
+       -64.75,
+       16.49
+      ],
+      [
+       -63.87,
+       19.52
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Cuban Missile Crisi"
+  },
+  {
+   "type": "card",
+   "say": "Now, here's what most Americans didn't know. The U S had missiles near the Soviet Union too. Fifteen of them, called Jupiters, in Turkey. |Keep those in mind. They'll come back at the very *end*.",
+   "lines": [
+    "15 Jupiters",
+    "*in Turkey*"
+   ],
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "chapter",
+   "say": "So how do you find missiles that someone's working very hard to hide? |Chapter two. |The *photos*.",
+   "number": 2,
+   "title": "The Photos",
+   "line": "*October 14 to 16*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "On Sunday, October fourteenth, an American U two spy plane flew over western Cuba. History dot com says its pilot, Major Richard Heyser, took hundreds of *photos*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lockheed_U-2C_-_DPLA_-_8536faff4b6046ed281c6231058bcaf9_(page_1).jpg",
+   "caption": "A Lockheed U-2, on museum display",
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "card",
+   "say": "The film went to the National Photographic Interpretation Center. The intelligence agency's own history says eight cans of film arrived on Monday, October *fifteenth*.",
+   "lines": [
+    "8 cans",
+    "*of film*"
+   ],
+   "source": "NGA history, Cuban Missile Crisis"
+  },
+  {
+   "type": "photo",
+   "say": "And the analysts saw it. The State Department's historians say the pictures clearly showed sites for medium range and intermediate range nuclear *missiles*.",
+   "item": "https://commons.wikimedia.org/wiki/File:U-2_Overflights_of_Cuba,_August_-_October_1962_(23221586240).jpg",
+   "caption": "CIA chart of U-2 flights over Cuba, 1962",
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "After that, the flights got lower and faster. The agency's history says low altitude runs were added, with Navy Crusader and Air Force Voodoo jets roaring over the sites at treetop *height*.",
+   "lines": [
+    "Lower,",
+    "*and faster*"
+   ],
+   "source": "NGA history, Cuban Missile Crisis"
+  },
+  {
+   "type": "quote",
+   "say": "the biggest story",
+   "text": "the biggest story",
+   "by": "Arthur Lundahl, photo center director, on the find",
+   "reader": "man",
+   "source": "NGA history, Cuban Missile Crisis"
+  },
+  {
+   "type": "card",
+   "say": "President Kennedy was told on the morning of October sixteenth. History dot com says he met with a small group of advisers, who became known as the Ex *Comm*.",
+   "lines": [
+    "The ExComm",
+    "*meets*"
+   ],
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "list",
+   "say": "Defense Secretary Robert McNamara laid out three options. |Diplomacy. |A naval quarantine. |Or an air *attack*.",
+   "title": "Kennedy's three options",
+   "points": [
+    "Diplomacy",
+    "A naval quarantine",
+    "An air attack"
+   ],
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "card",
+   "say": "And the State Department's historians say all of the Joint Chiefs wanted the air strike, followed by an invasion. |Bomb the sites, then send in the *troops*.",
+   "lines": [
+    "The generals:",
+    "*bomb, then invade*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "Kennedy didn't take that advice. He chose a middle course. Not an attack. A wall of ships. |He called it a *quarantine*.",
+   "lines": [
+    "Not a war.",
+    "*A quarantine.*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "photo",
+   "say": "Think about how close that came. If the generals had gotten their way, American bombs would've been falling on Soviet missile crews in Cuba. |And nobody in that room knew how Moscow would've *answered*.",
+   "item": "https://commons.wikimedia.org/wiki/File:EXCOMM_meeting,_Cuban_Missile_Crisis,_29_October_1962.jpg",
+   "caption": "The ExComm meets, October 29, 1962",
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "For six days, the public had no idea. Then the President went on television. |Chapter three. |The *quarantine*.",
+   "number": 3,
+   "title": "Quarantine",
+   "line": "*October 22 to 26*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "On the evening of Monday, October twenty second, Kennedy spoke to the nation. History dot com says the speech ran eighteen minutes. And for most Americans, it was the first they'd heard of any of *this*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Reading_copy_of_the_radio_and_television_report_to_the_American_people_on_the_Soviet_arms_build-up_in_Cuba,_22_October_1962_-_DPLA_-_3d844daad0849364a59f749051226267_(page_2).jpg",
+   "caption": "Kennedy's reading copy, Oct. 22, 1962",
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "atlas",
+   "say": "He ordered a naval quarantine. A ring of American ships around Cuba, to stop any more Soviet military supplies from getting *in*. |And on the map, Soviet ships were already on their way across the *Atlantic*.",
+   "base": "world",
+   "view": [
+    -85,
+    15,
+    -15,
+    45
+   ],
+   "held": [
+    {
+     "fill": [
+      "Cuba"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "United States of America"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -70.77,
+       21.8
+      ],
+      [
+       -70.87,
+       23.07
+      ],
+      [
+       -71.19,
+       24.31
+      ],
+      [
+       -71.72,
+       25.48
+      ],
+      [
+       -72.44,
+       26.57
+      ],
+      [
+       -73.33,
+       27.53
+      ],
+      [
+       -74.37,
+       28.36
+      ],
+      [
+       -75.54,
+       29.02
+      ],
+      [
+       -76.8,
+       29.51
+      ],
+      [
+       -78.13,
+       29.81
+      ],
+      [
+       -79.5,
+       29.91
+      ],
+      [
+       -80.87,
+       29.81
+      ],
+      [
+       -82.2,
+       29.51
+      ],
+      [
+       -83.46,
+       29.02
+      ],
+      [
+       -84.63,
+       28.36
+      ],
+      [
+       -85.67,
+       27.53
+      ],
+      [
+       -86.56,
+       26.57
+      ],
+      [
+       -87.28,
+       25.48
+      ],
+      [
+       -87.81,
+       24.31
+      ],
+      [
+       -88.13,
+       23.07
+      ],
+      [
+       -88.23,
+       21.8
+      ],
+      [
+       -88.13,
+       20.53
+      ],
+      [
+       -87.81,
+       19.29
+      ],
+      [
+       -87.28,
+       18.12
+      ],
+      [
+       -86.56,
+       17.03
+      ],
+      [
+       -85.67,
+       16.07
+      ],
+      [
+       -84.63,
+       15.24
+      ],
+      [
+       -83.46,
+       14.58
+      ],
+      [
+       -82.2,
+       14.09
+      ],
+      [
+       -80.87,
+       13.79
+      ],
+      [
+       -79.5,
+       13.69
+      ],
+      [
+       -78.13,
+       13.79
+      ],
+      [
+       -76.8,
+       14.09
+      ],
+      [
+       -75.54,
+       14.58
+      ],
+      [
+       -74.37,
+       15.24
+      ],
+      [
+       -73.33,
+       16.07
+      ],
+      [
+       -72.44,
+       17.03
+      ],
+      [
+       -71.72,
+       18.12
+      ],
+      [
+       -71.19,
+       19.29
+      ],
+      [
+       -70.87,
+       20.53
+      ]
+     ],
+     "tone": "blue",
+     "dash": true
+    },
+    {
+     "unit": [
+      [
+       -30,
+       36
+      ],
+      [
+       -50,
+       30
+      ],
+      [
+       -66,
+       25
+      ]
+     ],
+     "kind": "ship",
+     "tone": "red",
+     "count": 3
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. JFK Library, Cuban Missile Cri",
+   "date": "Oct. 22, 1962"
+  },
+  {
+   "type": "card",
+   "say": "Khrushchev was furious. The State Department's historians say he called the American move an act of aggression, |and ordered his ships to keep *going*.",
+   "lines": [
+    "An act",
+    "*of aggression*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says Khrushchev called the missiles intended solely for defensive purposes. |So America took those spy plane photos to the United Nations. As one historian put it, nobody could debate away the iron reality of the *pictures*.",
+   "lines": [
+    "Only for defense?",
+    "*Show the photos*"
+   ],
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "quote",
+   "say": "You are no longer appealing to reason, but wish to intimidate us.",
+   "text": "You are no longer appealing to reason, but wish to intimidate us.",
+   "by": "Nikita Khrushchev to Kennedy, October 24, 1962",
+   "reader": "man",
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "stat",
+   "say": "And the United States raised its nuclear bombers and missiles to DEFCON two. Wikipedia says that's the readiness level of the Strategic Air Command. Level |two. One step below *war*.",
+   "kicker": "DEFCON level",
+   "value": 2,
+   "label": "one step below war",
+   "tone": "red",
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "card",
+   "say": "Then, on October twenty fourth, the ships got close to the line. And the State Department's historians say |some of them turned *back*.",
+   "lines": [
+    "Some ships",
+    "*turned back*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "Others were stopped and allowed through, because they carried no offensive weapons. History dot com says one of them was a tanker called the *Bucharest*.",
+   "lines": [
+    "Let through:",
+    "*the Bucharest*"
+   ],
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "stat",
+   "say": "And up in the sky, American bombers stayed in the air around the clock. Wikipedia calls that continuous airborne alert the only confirmed time in U S history it's ever happened. |Twenty four hours a *day*.",
+   "kicker": "B-52 airborne alert",
+   "value": 24,
+   "suffix": " hours",
+   "label": "a day, the only confirmed time",
+   "tone": "red",
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "list",
+   "say": "But the ships weren't the real problem. |The missiles already in Cuba were still there. |The crews were still working on the sites. |And History dot com says Fidel Castro was urging Khrushchev to launch a nuclear first strike. Khrushchev ignored *him*.",
+   "title": "Still on the island",
+   "points": [
+    "The missiles",
+    "The crews, still building",
+    "Castro, urging a first strike"
+   ],
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "card",
+   "say": "On October twenty sixth, a long letter arrived from Khrushchev. The historians call it emotional. |And in it, he urged both sides to untie the *knot*.",
+   "lines": [
+    "Untie",
+    "*the knot*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "quote",
+   "say": "let us take measures to untie that knot",
+   "text": "let us take measures to untie that knot",
+   "by": "Nikita Khrushchev to Kennedy, Oct. 26, 1962",
+   "reader": "man",
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "It looked like a way out. Then came the worst day of the whole crisis. |Chapter four. |Black *Saturday*.",
+   "number": 4,
+   "title": "Black Saturday",
+   "line": "*October 27*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Saturday, October twenty seventh. A second letter from Khrushchev. This time, the historians say, he added a new demand. |The United States had to pull its missiles out of *Turkey*.",
+   "lines": [
+    "New demand:",
+    "*Turkey*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's why that mattered so much. |Turkey sits right on the Soviet Union's southern doorstep. |And those fifteen American Jupiter missiles were parked *there*.",
+   "base": "world",
+   "view": [
+    10,
+    32,
+    50,
+    58
+   ],
+   "held": [
+    {
+     "fill": [
+      "Russia",
+      "Ukraine",
+      "Belarus",
+      "Georgia",
+      "Armenia",
+      "Azerbaijan"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "Turkey"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      32.85,
+      39.93
+     ],
+     "label": "Jupiter missiles"
+    },
+    {
+     "pin": [
+      37.62,
+      55.75
+     ],
+     "label": "Moscow"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Cuban Missile Crisi"
+  },
+  {
+   "type": "photo",
+   "say": "And that same day, over Cuba, a U two was shot down. History dot com says its pilot, Major Rudolf Anderson, was *killed*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Rudolf_Anderson.jpg",
+   "caption": "Maj. Rudolf Anderson",
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "card",
+   "say": "In Washington, History dot com says, Defense official Paul Nitze put it simply. |They've fired the first *shot*.",
+   "lines": [
+    "They've fired",
+    "*the first shot*"
+   ],
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "quote",
+   "say": "We are now in an entirely new ball game.",
+   "text": "We are now in an entirely new ball game.",
+   "by": "President Kennedy, October 27, 1962",
+   "reader": "man",
+   "source": "History.com, crisis timeline"
+  },
+  {
+   "type": "card",
+   "say": "Hidden from the world that day, there was another close call. Under the sea, a Soviet submarine called B fifty nine carried a nuclear torpedo. American ships were dropping small signaling depth charges on it. |Its captain thought the war had already *started*.",
+   "lines": [
+    "Submarine B-59",
+    "*a nuclear torpedo*"
+   ],
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "card",
+   "say": "He wanted to fire. But Wikipedia says three officers had to agree, and the flotilla commander aboard, Vasily Arkhipov, did not give his consent. |The world didn't learn this until two thousand *two*.",
+   "lines": [
+    "Vasily Arkhipov",
+    "*said no*"
+   ],
+   "source": "Wikipedia, Cuban Missile Crisis"
+  },
+  {
+   "type": "list",
+   "say": "So Kennedy tried something clever, the historians say. |He ignored the second letter. |He answered the first one. |And he offered a pledge not to invade Cuba, if the missiles came *out*.",
+   "title": "Kennedy's answer, October 27",
+   "points": [
+    "Ignore the second letter",
+    "Answer the first",
+    "No invasion, if the missiles go"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "photo",
+   "say": "And that night, his brother, Attorney General Robert Kennedy, met the Soviet ambassador, Anatoly Dobrynin. |What he said stayed secret for a very long *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:McNamara_and_Kennedy.jpg",
+   "caption": "President Kennedy at a crisis meeting",
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "The State Department's historians say Robert Kennedy told him the U S would remove its missiles from Turkey soon. |But it could not be part of any public *deal*.",
+   "lines": [
+    "Turkey:",
+    "*yes, but secretly*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "The next morning, the world found out whether it had worked. |Chapter five. |The *deal*.",
+   "number": 5,
+   "title": "The Deal",
+   "line": "*October 28 and after*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On Sunday, October twenty eighth, Khrushchev announced publicly that the Soviet missiles would be dismantled and taken out of *Cuba*.",
+   "lines": [
+    "October 28:",
+    "*they're coming out*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "timeline",
+   "say": "Then the pieces fell into place. |October twenty eighth, the deal. |November second, Kennedy announced the sites were coming down. |November twentieth, the quarantine ended, once the bombers were going too. |And in April nineteen sixty three, the Jupiters quietly left *Turkey*.",
+   "title": "After the thirteen days",
+   "events": [
+    {
+     "year": "Oct 28",
+     "text": "Khrushchev agrees to remove missiles"
+    },
+    {
+     "year": "Nov 2",
+     "text": "Kennedy announces the dismantling"
+    },
+    {
+     "year": "Nov 20",
+     "text": "the quarantine ends"
+    },
+    {
+     "year": "Apr 1963",
+     "text": "Jupiters leave Turkey"
+    }
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "To most Americans, it looked like the Soviets had simply backed down. The secret part about Turkey wasn't widely known for *years*.",
+   "lines": [
+    "It looked like",
+    "*they backed down*"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "list",
+   "say": "And both sides learned something. The State Department's historians list what came next. |A direct line between the White House and the Kremlin, called the Hotline. |A second look at the nuclear arms race. |And the first steps toward a nuclear Test Ban *Treaty*.",
+   "title": "What the crisis left behind",
+   "points": [
+    "The Hotline",
+    "A rethink of the arms race",
+    "First steps to a test ban"
+   ],
+   "source": "State Dept. Office of the Historian"
+  },
+  {
+   "type": "quote",
+   "say": "For in the final analysis, our most basic common link is that we all inhabit this small planet.",
+   "text": "For in the final analysis, our most basic common link is that we all inhabit this small planet.",
+   "by": "President Kennedy, June 1963",
+   "reader": "man",
+   "source": "JFK Library, Cuban Missile Crisis"
+  },
+  {
+   "type": "card",
+   "say": "Thirteen days. A spy plane's photos, a wall of ships, one pilot lost, a submarine nobody knew about, and a secret deal about Turkey that stayed hidden for years. |That's how close it *got*. And it's why the world still studies those thirteen days.",
+   "lines": [
+    "Thirteen days",
+    "*that close*"
+   ]
+  }
+ ]
+}
