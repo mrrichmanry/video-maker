@@ -319,7 +319,7 @@ def check_episode(ep):
 
 
 # ---------- photos ----------
-def get(url, tries=4, wait=1.5):
+def get(url, tries=7, wait=1.5):
     for k in range(tries):
         try:
             time.sleep(wait)  # stay well under the library's limits
@@ -327,10 +327,11 @@ def get(url, tries=4, wait=1.5):
         except urllib.error.HTTPError as e:
             if (e.code != 429 and e.code < 500) or k == tries - 1:
                 raise
-            time.sleep(min(int(e.headers.get("retry-after") or 20), 90))
+            time.sleep(max(min(int(e.headers.get("retry-after") or 0), 120), 30 * (k + 1)))  # Commons asks for long pauses when busy
         except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError, ConnectionError):
             if k == tries - 1:
                 raise
+            time.sleep(15 * (k + 1))
 
 
 def rights(item):
