@@ -1092,5 +1092,36 @@
     "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_LM_with_Mailbox.jpg"
    }
   ]
+ },
+ {
+  "n": 90,
+  "title": "Eggs Hit a Record $6.23 a Dozen. Here's What Really Happened.",
+  "variants": [
+   {
+    "tag": "A",
+    "lines": [
+     "$6.23",
+     "A DOZEN"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0717).jpg",
+    "cut": false
+   },
+   {
+    "tag": "B",
+    "lines": [
+     "WHY ARE EGGS",
+     "SO EXPENSIVE?"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Spring_Geese_Migration_Huron_Wetland_Management_District_(52777371329).jpg"
+   },
+   {
+    "tag": "C",
+    "lines": [
+     "50.7 MILLION",
+     "HENS LOST"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0729).jpg"
+   }
+  ]
  }
 ]
