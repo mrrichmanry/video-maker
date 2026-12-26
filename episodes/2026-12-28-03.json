@@ -1,0 +1,649 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "Skylab: The Day the Space Station Fell",
+ "description": "On July 11, 1979, America's first space station came down over the Indian Ocean and Western Australia. How Skylab went up in 1973, why a busy Sun brought it down years early, the cancelled shuttle rescue, the Skylab parties and the $10,000 prize, and the $400 littering fine from the town of Esperance.",
+ "tags": [
+  "Skylab",
+  "NASA",
+  "space station",
+  "1979",
+  "Esperance",
+  "space history",
+  "70s nostalgia",
+  "science history"
+ ],
+ "thumb": [
+  "IT FELL",
+  "*ON AUSTRALIA*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Skylab_(SL-4).jpg",
+ "links": [
+  {
+   "name": "NASA History: 45 years ago, Skylab reenters Earth's atmosphere",
+   "url": "https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/"
+  },
+  {
+   "name": "Smithsonian National Air and Space Museum: Skylab falling",
+   "url": "https://airandspace.si.edu/stories/editorial/skylab-falling"
+  },
+  {
+   "name": "History.com: The day Skylab crashed to Earth",
+   "url": "https://www.history.com/news/the-day-skylab-crashed-to-earth-facts-about-the-first-u-s-space-stations-re-entry"
+  },
+  {
+   "name": "Guinness World Records: First fine for littering from space",
+   "url": "https://www.guinnessworldrecords.com/world-records/114725-first-fine-for-littering-from-space"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "atlas",
+   "say": "July eleventh, nineteen seventy nine. Western Australia. |NASA says people in small Outback towns heard sonic booms. |And across the sky, burning pieces of America's first space station came *down*.",
+   "base": "world",
+   "view": [
+    108,
+    -40,
+    132,
+    -24
+   ],
+   "held": [
+    {
+     "fill": [
+      "Australia"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       106,
+       -36
+      ],
+      [
+       116,
+       -34.5
+      ],
+      [
+       121.89,
+       -33.86
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      121.89,
+      -33.86
+     ],
+     "label": "Esperance"
+    }
+   ],
+   "source": "Map: Natural Earth. Path approximate. NASA History, Skylab reenters",
+   "date": "July 11, 1979",
+   "title": "Western Australia"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says it weighed |one hundred sixty nine thousand pounds. The heaviest spacecraft to come back down, up to that time. And for weeks, nobody knew exactly where it'd *land*.",
+   "kicker": "Skylab",
+   "value": 169000,
+   "label": "pounds, falling to Earth",
+   "tone": "red",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Skylab. How America's first space station went up, |and how the whole world watched it *fall*.",
+   "text": "Skylab: The Day the Space Station Fell",
+   "line": "May 1973 to July 1979"
+  },
+  {
+   "type": "chapter",
+   "say": "But first, the good part. |Chapter one. |The *station*.",
+   "number": 1,
+   "title": "The Station",
+   "line": "*1973 to 1974*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "Skylab launched in May nineteen seventy three. The Smithsonian says its biggest piece was built from the third stage of a Saturn Five moon *rocket*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Skylab_(SL-4).jpg",
+   "caption": "Skylab, seen by its last crew",
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "card",
+   "say": "And it was big. The Smithsonian calls it a spacecraft as large as a house. |It was America's first space station, and the first U S spaceflight to last longer than two *weeks*.",
+   "lines": [
+    "As large",
+    "*as a house*"
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "bars",
+   "say": "Three crews of three men each lived aboard, the Smithsonian says. |The first stayed twenty eight days. |The second, fifty nine. |The third, eighty *four*.",
+   "title": "Days aboard Skylab, by crew",
+   "items": [
+    {
+     "label": "First crew",
+     "value": 28,
+     "tone": "teal"
+    },
+    {
+     "label": "Second crew",
+     "value": 59,
+     "tone": "gold"
+    },
+    {
+     "label": "Third crew",
+     "value": 84,
+     "tone": "red"
+    }
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "card",
+   "say": "The Smithsonian says the crews even went outside on spacewalks, to fix and maintain the place. |And that solar observatory had a name. The Apollo Telescope *Mount*.",
+   "lines": [
+    "Spacewalks",
+    "*and repairs*"
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "list",
+   "say": "And they kept busy. The Smithsonian says they ran a solar observatory, |watched the Earth and the stars, |and did medical experiments on living in *space*.",
+   "title": "Life on Skylab",
+   "points": [
+    "A solar observatory",
+    "Earth and sky observations",
+    "Medical experiments"
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "photo",
+   "say": "Those records held up for a long time. The Smithsonian says Americans didn't stay up longer until the nineteen nineties, aboard Russia's Mir station. That's how far ahead Skylab *was*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SKYLAB_(SL)-4_-_CREW_PORTRAIT_(S73-33207).jpg",
+   "caption": "Skylab's third and last crew",
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "card",
+   "say": "Then, on February eighth, nineteen seventy four, NASA says, the last crew went home. |Skylab was powered down, and left up there *empty*.",
+   "lines": [
+    "Powered down,",
+    "*and empty*"
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says they left it in an orbit about two hundred seventy to |two hundred eighty three miles up. High enough to stay there for years. Or so they *thought*.",
+   "kicker": "Skylab's parking orbit",
+   "value": 283,
+   "label": "miles up, at the high point",
+   "tone": "teal",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "chapter",
+   "say": "The plan was to leave it up there for years. But the Sun had other ideas. |Chapter two. |The *problem*.",
+   "number": 2,
+   "title": "The Problem",
+   "line": "*1977 to 1978*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "NASA says scientists had figured Skylab would stay in orbit until March nineteen eighty three. |That'd have given the shuttle plenty of time to come up and save *it*.",
+   "lines": [
+    "Expected to last",
+    "*until 1983*"
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "stat",
+   "say": "But the Sun got more active than anyone expected. NASA says that solar cycle turned into |the second most active in a *century*.",
+   "kicker": "The Sun, late 1970s",
+   "value": 2,
+   "suffix": "nd",
+   "label": "most active cycle in a century",
+   "tone": "gold",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "photo",
+   "say": "And a busier Sun puffs up the upper atmosphere. That means more drag on anything orbiting low. |NASA says that by nineteen seventy seven, Skylab could come down as early as mid nineteen seventy *nine*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SKYLAB_(SL)-3_-_SOLAR_FLARES_(s74-18098).jpg",
+   "caption": "A solar flare, seen from Skylab",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "list",
+   "say": "So NASA came up with a rescue plan. |A space shuttle would fly up and attach a rocket. |Then it'd boost Skylab higher, |or steer it down into the *Pacific*.",
+   "title": "The shuttle rescue plan",
+   "points": [
+    "Attach a rocket stage",
+    "Boost it higher",
+    "Or steer it into the Pacific"
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "There was just one problem. The shuttle hadn't flown yet. |The Smithsonian says its first launch wasn't expected until nineteen eighty *one*.",
+   "lines": [
+    "No shuttle",
+    "*until 1981*"
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "card",
+   "say": "So in March nineteen seventy eight, NASA says, controllers woke Skylab back up, after more than four years asleep, |using five ground stations around the *world*.",
+   "lines": [
+    "Waking",
+    "*it back up*"
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "stat",
+   "say": "That June, about two hundred fifty miles up, they turned it end on, like an arrow, to cut down the drag. NASA says that bought them about |three and a half more *months*.",
+   "kicker": "June 1978",
+   "value": 3.5,
+   "decimals": 1,
+   "label": "extra months in orbit",
+   "tone": "teal",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "timeline",
+   "say": "And then the clock ran out. |In March nineteen seventy eight, Skylab woke up. |In June, it turned end on. |And on December nineteenth, NASA's John Yardley announced the shuttle rescue was *cancelled*.",
+   "title": "The rescue that wasn't",
+   "events": [
+    {
+     "year": "Mar 1978",
+     "text": "Skylab wakes up"
+    },
+    {
+     "year": "Jun 1978",
+     "text": "turned end on to cut drag"
+    },
+    {
+     "year": "Dec 1978",
+     "text": "shuttle rescue cancelled"
+    }
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "Yardley pointed to what had happened before. NASA says that in January nineteen seventy five, a Saturn Five second stage fell back out of control, |and splashed down in the Atlantic, about a thousand miles west of *Gibraltar*.",
+   "lines": [
+    "It had happened",
+    "*before*"
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "And why couldn't Skylab steer itself home? History dot com says NASA's administrator, Robert Frosch, said building in that kind of control would've *cost*.",
+   "lines": [
+    "No way",
+    "*to steer home*"
+   ],
+   "source": "History.com, the day Skylab fell"
+  },
+  {
+   "type": "quote",
+   "say": "cost too much",
+   "text": "cost too much",
+   "by": "Robert Frosch, NASA administrator",
+   "reader": "man",
+   "source": "History.com, the day Skylab fell"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the whole world started looking up. |Chapter three. |Skylab is *falling*.",
+   "number": 3,
+   "title": "Skylab Is Falling",
+   "line": "*Spring and summer 1979*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says NASA put the chance of anyone getting hurt at about one in |one hundred fifty *two*.",
+   "kicker": "NASA's odds of injury",
+   "value": 152,
+   "label": "one in 152",
+   "tone": "gold",
+   "source": "History.com, the day Skylab fell"
+  },
+  {
+   "type": "card",
+   "say": "People were nervous for a reason. History dot com says the year before, a Soviet satellite had crashed in northern Canada and scattered radioactive material. |Skylab didn't carry anything like *that*.",
+   "lines": [
+    "Nothing",
+    "*radioactive*"
+   ],
+   "source": "History.com, the day Skylab fell"
+  },
+  {
+   "type": "quote",
+   "say": "The prospect of huge chunks of metal raining from the sky was scary.",
+   "text": "The prospect of huge chunks of metal raining from the sky was scary.",
+   "by": "Smithsonian National Air and Space Museum",
+   "reader": "woman",
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "stat",
+   "say": "And it was everywhere in the news. The Smithsonian says the Washington Post alone ran about |thirty stories on Skylab between April and *July*.",
+   "kicker": "The Washington Post",
+   "value": 30,
+   "label": "Skylab stories, April to July",
+   "tone": "teal",
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "list",
+   "say": "And then America did what America does. History dot com says the Associated Press reported |Skylab parties all over the country. |A St Louis group that required hard hats. |And a Charlotte hotel that painted a *target*.",
+   "title": "Skylab fever",
+   "points": [
+    "Skylab parties",
+    "Hard hats required",
+    "A painted target"
+   ],
+   "source": "History.com, the day Skylab fell"
+  },
+  {
+   "type": "card",
+   "say": "And the San Francisco Examiner made an offer. History dot com says it'd pay ten thousand dollars to the first person who brought a piece of Skylab to its office, |within seventy two hours of the *crash*.",
+   "lines": [
+    "$10,000",
+    "*for a piece*"
+   ],
+   "source": "History.com, the day Skylab fell"
+  },
+  {
+   "type": "card",
+   "say": "And the Smithsonian says some folks bet on where it'd land. Others joked they'd be the target. |The worry even crossed the ocean. A Scottish paper, the Glasgow Herald, reported this from the south of *England*.",
+   "lines": [
+    "Place",
+    "*your bets*"
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "quote",
+   "say": "Worried holidaymakers in Devon are taking no chances.",
+   "text": "Worried holidaymakers in Devon are taking no chances.",
+   "by": "The Glasgow Herald, July 1979",
+   "reader": "woman",
+   "source": "History.com, the day Skylab fell"
+  },
+  {
+   "type": "chapter",
+   "say": "And in July, it was time. |Chapter four. |The *fall*.",
+   "number": 4,
+   "title": "The Fall",
+   "line": "*July 11, 1979*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On June twentieth, NASA says, controllers put Skylab into a high drag position, |trying to pick a final orbit that'd pass mostly over *water*.",
+   "lines": [
+    "Aim for",
+    "*the ocean*"
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "stat",
+   "say": "And NASA says it worked. The orbit they wanted was number |thirty four thousand nine hundred eighty one, on July *eleventh*.",
+   "kicker": "The final orbit",
+   "value": 34981,
+   "label": "Skylab's last orbit number",
+   "tone": "teal",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "Then, on July eleventh, at about ninety three miles up, NASA says, they commanded a slow tumble. |The goal was to bring it down east of the southern tip of *Africa*.",
+   "lines": [
+    "A slow",
+    "*tumble*"
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "atlas",
+   "say": "But it didn't go quite to plan. NASA says it broke apart a little lower than expected. |And the end of the debris path crossed right over Western *Australia*.",
+   "base": "world",
+   "view": [
+    55,
+    -50,
+    140,
+    -12
+   ],
+   "held": [
+    {
+     "fill": [
+      "Australia"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       75,
+       -46
+      ],
+      [
+       95,
+       -41
+      ],
+      [
+       110,
+       -36.5
+      ],
+      [
+       121.89,
+       -33.86
+      ],
+      [
+       126,
+       -31
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "text": [
+      92,
+      -44
+     ],
+     "label": "Debris path"
+    }
+   ],
+   "source": "Map: Natural Earth. Path approximate. NASA History, Skylab reenters"
+  },
+  {
+   "type": "bars",
+   "say": "NASA says the predicted debris path could have been as long as |three thousand five hundred miles. |The real one was two thousand four hundred *fifty*.",
+   "title": "Skylab debris path, in miles",
+   "items": [
+    {
+     "label": "Predicted, up to",
+     "value": 3500,
+     "tone": "gold"
+    },
+    {
+     "label": "Actual",
+     "value": 2450,
+     "tone": "red"
+    }
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "The Smithsonian says the path was a few degrees off. Some pieces fell near Esperance, and in the desert beyond it. |People saw streaks of light, and heard the *booms*.",
+   "lines": [
+    "A few degrees",
+    "*off*"
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "photo",
+   "say": "Back in Houston, NASA's Mission Control had been flying Skylab right to the end. |And flight director Charles Harlan finally got to say the words everybody'd been waiting *for*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SKYLAB_(SL)-4_-_POST_LAUNCH_-_JSC_(S74-19160).jpg",
+   "caption": "Skylab Mission Control, Houston",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "quote",
+   "say": "The surprise is over. No more suspense. Skylab is on the planet Earth.",
+   "text": "The surprise is over. No more suspense. Skylab is on the planet Earth.",
+   "by": "Charles Harlan, Skylab flight director",
+   "reader": "man",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "And the best part? History dot com says nobody was hurt. |And the Smithsonian says there wasn't any significant property damage, *either*.",
+   "lines": [
+    "Nobody",
+    "*was hurt*"
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "quote",
+   "say": "Very little of this spacecraft as large as a house was ever found on the ground.",
+   "text": "Very little of this spacecraft as large as a house was ever found on the ground.",
+   "by": "Smithsonian National Air and Space Museum",
+   "reader": "woman",
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "card",
+   "say": "Remember that ten thousand dollar prize? History dot com says a seventeen year old in Esperance named Stan Thornton picked up charred pieces in his yard, |flew to San Francisco, and beat the *deadline*.",
+   "lines": [
+    "17 years old,",
+    "*$10,000*"
+   ],
+   "source": "History.com, the day Skylab fell"
+  },
+  {
+   "type": "card",
+   "say": "So the parties ended. NASA's station was back on Earth, in pieces. And Stan Thornton had his prize. |But Esperance? It wasn't quite done with *NASA*.",
+   "lines": [
+    "Esperance",
+    "*wasn't done*"
+   ],
+   "source": "Guinness World Records, littering from space"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the town of Esperance sent NASA a bill. |Chapter five. |The *fine*.",
+   "number": 5,
+   "title": "The Fine",
+   "line": "*1979 to 2009*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "Guinness World Records says the Shire of Esperance fined NASA |four hundred dollars. For littering. That's *right*.",
+   "kicker": "Shire of Esperance",
+   "value": 400,
+   "prefix": "$",
+   "label": "fine for littering",
+   "tone": "gold",
+   "source": "Guinness World Records, littering from space"
+  },
+  {
+   "type": "card",
+   "say": "NASA never paid it. Not then, not ever. |Then in two thousand nine, Guinness says, an American radio host named Scott Barley raised the money from his listeners, |and finally paid it *off*.",
+   "lines": [
+    "Paid off,",
+    "*30 years later*"
+   ],
+   "source": "Guinness World Records, littering from space"
+  },
+  {
+   "type": "photo",
+   "say": "Today, NASA says, a museum in Esperance shows off what's left. |Including an oxygen tank, and a titanium *tank*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Skylabfragment.JPG",
+   "caption": "A recovered piece of Skylab",
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "And if you'd like to see what Skylab looked like inside, you can. The Smithsonian says the backup Skylab workshop has been on display at its museum on the National Mall since nineteen seventy *six*.",
+   "lines": [
+    "The backup,",
+    "*on the Mall*"
+   ],
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "quote",
+   "say": "It wasn't a surprise or an error, nor was it a calamity.",
+   "text": "It wasn't a surprise or an error, nor was it a calamity.",
+   "by": "Smithsonian National Air and Space Museum",
+   "reader": "woman",
+   "source": "Smithsonian Air and Space, Skylab falling"
+  },
+  {
+   "type": "timeline",
+   "say": "And Skylab wasn't the last. |NASA says the Soviet station Salyut seven came down over Argentina in nineteen ninety one. |Russia's Mir was steered into the Pacific in two thousand one. |And NASA's already planning how to bring down the space *station*.",
+   "title": "What came down next",
+   "events": [
+    {
+     "year": "1991",
+     "text": "Salyut 7 falls over Argentina"
+    },
+    {
+     "year": "2001",
+     "text": "Mir steered into the Pacific"
+    },
+    {
+     "year": "~2030",
+     "text": "the ISS, with a deorbit vehicle"
+    }
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "NASA says that in June twenty twenty four, it picked SpaceX to build the vehicle that'll steer the space station down, sometime around twenty thirty. |This time, there's a *plan*.",
+   "lines": [
+    "This time,",
+    "*a plan*"
+   ],
+   "source": "NASA History, Skylab reenters"
+  },
+  {
+   "type": "card",
+   "say": "So if you remember the summer of nineteen seventy nine, you probably remember looking up. |America lost a space station that week. |A small town in Australia got a four hundred dollar story. And if you went to a Skylab party, you've got one *too*.",
+   "lines": [
+    "A $400",
+    "*story*"
+   ]
+  }
+ ]
+}
