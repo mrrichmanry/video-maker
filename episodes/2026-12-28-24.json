@@ -1,0 +1,620 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "RadioShack: The Store on Every Corner That Went Broke Twice",
+ "description": "For years there were more than 7,000 RadioShack stores. Then it went bankrupt twice in two years. From a Boston radio shop in 1921 to Charles Tandy, the free battery card, the TRS-80, the 2014 Super Bowl ad and the 2015 and 2017 bankruptcies.",
+ "tags": [
+  "RadioShack",
+  "Radio Shack",
+  "TRS-80",
+  "Tandy",
+  "retail history",
+  "company history",
+  "80s nostalgia",
+  "electronics",
+  "bankruptcy"
+ ],
+ "thumb": [
+  "7,000 STORES",
+  "*BROKE TWICE*"
+ ],
+ "links": [
+  {
+   "name": "NPR: RadioShack, the electronics chain, files for bankruptcy (2015)",
+   "url": "https://www.npr.org/sections/thetwo-way/2015/02/05/384128304/radioshack-the-electronics-chain-files-for-bankruptcy"
+  },
+  {
+   "name": "NPR: RadioShack files for bankruptcy. Again (2017)",
+   "url": "https://www.npr.org/sections/thetwo-way/2017/03/09/519440212/radioshack-files-for-bankruptcy-again"
+  },
+  {
+   "name": "Fast Company: The rise of RadioShack",
+   "url": "https://www.fastcompany.com/3042101/the-rise-of-radioshack"
+  },
+  {
+   "name": "Wikipedia: RadioShack",
+   "url": "https://en.wikipedia.org/wiki/RadioShack"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "For years, Fast Company says, RadioShack kept an official store count of |more than seven thousand. One in every strip *mall*.",
+   "kicker": "RadioShack, for years",
+   "value": 7000,
+   "suffix": "+",
+   "label": "stores, per Fast Company",
+   "tone": "gold",
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "You went in for a battery. A cable. Some little part nobody else had. |And the guy behind the counter actually knew what it *was*. You'd tell him what was broken, and he'd walk you right to it.",
+   "lines": [
+    "The little",
+    "*parts*"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "card",
+   "say": "It sold C B radios. It sold one of the first home computers. |So how does a store like that go bankrupt? |Twice, two years *apart*?",
+   "lines": [
+    "Bankrupt,",
+    "*twice?*"
+   ],
+   "source": "NPR, RadioShack files again, 2017"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of RadioShack. And how the future it sold ended up leaving it *behind*.",
+   "text": "RadioShack: The Store on Every Corner That Went Broke Twice",
+   "line": "1921 to today"
+  },
+  {
+   "type": "chapter",
+   "say": "It didn't start with computers. It started with ships, and that's not a joke. |Chapter one. |The *shack*.",
+   "number": 1,
+   "title": "The Shack",
+   "line": "*1921 to 1962*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says that in nineteen twenty one, two brothers, Theodore and Milton Deutschmann, opened a shop for ham radio fans. |In Boston, *Massachusetts*.",
+   "base": "world",
+   "view": [
+    -126,
+    23,
+    -64,
+    50
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, RadioShack",
+   "date": "1921"
+  },
+  {
+   "type": "card",
+   "say": "NPR says it sold radio supplies to officers on ships. And the name, Wikipedia says, came from the little room on a ship where the radio gear was kept. |The radio *shack*.",
+   "lines": [
+    "The radio",
+    "*shack*"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "list",
+   "say": "Think about who those customers were. |Ham radio operators. |Hobbyists. |People who liked to take a thing apart, just to see how it worked. That's who the store was *for*.",
+   "title": "Who shopped there",
+   "points": [
+    "Ham radio operators",
+    "Hobbyists",
+    "Tinkerers"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty nine, Wikipedia says, it mailed out its first catalog. Some of you probably had one on the kitchen table. And in the fifties, it started putting its own name brand on the gear. |That brand was later called *Realistic*.",
+   "lines": [
+    "Realistic",
+    "*brand*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a pair of Realistic pocket radios, sold at Radio Shack around the nineteen seventies. |One blueberry. One *strawberry*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Pair_Of_Vintage_Realistic_Solid_State_Flavoradios,_Catalog_No._12-166,_AM_Band_Only,_Blueberry_(L)_And_Strawberry_(R),_Sold_By_Radio_Shack,_Circa_1970s_(29777631110).jpg",
+   "caption": "Realistic radios, circa 1970s",
+   "source": "Joe Haupt, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "But for decades, it stayed small. Fast Company says that by nineteen fifty five, the company was thirty four years old. |And it had exactly one store, in downtown *Boston*.",
+   "lines": [
+    "Just",
+    "*one store*"
+   ],
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "atlas",
+   "say": "Fast Company says it then added a second store in Boston. |And two more down in *Connecticut*.",
+   "base": "world",
+   "view": [
+    -76,
+    39.5,
+    -68,
+    44
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston"
+    },
+    {
+     "pin": [
+      -72.7,
+      41.6
+     ],
+     "label": "Connecticut"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Fast Company, the rise of Radi"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't enough. It wasn't close. By nineteen sixty two, Fast Company says, the chain had seven stores. |And it was close to going *broke*.",
+   "lines": [
+    "Close to",
+    "*broke*"
+   ],
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "Forty one years in, and it still wasn't working. |Seven little shops, and that was *it*.",
+   "lines": [
+    "Forty one",
+    "*years in*"
+   ],
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "chapter",
+   "say": "And then a man from Texas showed up. |Chapter two. |Mister *Tandy*.",
+   "number": 2,
+   "title": "Mr. Tandy",
+   "line": "*1962 to 1977*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "say": "His name was Charles Tandy. Fast Company says he was a Texan whose company sold supplies to leather hobbyists. |Out of Fort Worth, *Texas*.",
+   "base": "world",
+   "view": [
+    -126,
+    23,
+    -64,
+    50
+   ],
+   "held": [
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -97.33,
+      32.75
+     ],
+     "label": "Fort Worth, Texas"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Fast Company, the rise of Radi",
+   "date": "1962"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says Tandy's company bought Radio Shack for |three hundred thousand *dollars*.",
+   "kicker": "The Tandy deal",
+   "prefix": "$",
+   "value": 300000,
+   "label": "for Radio Shack, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia dates the deal to nineteen sixty two. Fast Company says sixty three. |Either way, a leather supply man now owned a radio store. And he wasn't after seven of them. |He wanted *thousands*.",
+   "lines": [
+    "He wanted",
+    "*thousands*"
+   ],
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "And here's something a lot of you might remember. Wikipedia says that from the sixties into the early nineties, there was a free little card for your wallet. |The battery *club*.",
+   "lines": [
+    "The battery",
+    "*club*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "stat",
+   "say": "Show the card, Wikipedia says, and you'd get |one free Enercell battery, every single month. You didn't have to buy a thing. But you'd walk past everything else to get *it*.",
+   "kicker": "The battery club",
+   "value": 1,
+   "label": "free battery a month, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "NPR, quoting CBS, says that in the seventies RadioShack was selling C B radios. And then it sold something that'd change the whole company. |A *computer*.",
+   "lines": [
+    "And then,",
+    "*a computer*"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "chapter",
+   "say": "Nineteen seventy seven. |Chapter three. |Trash *eighty*.",
+   "number": 3,
+   "title": "Trash 80",
+   "line": "*1977 to 1999*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen seventy seven, Wikipedia says, RadioShack introduced the T R S eighty. It was one of the first personal computers made in big numbers. And it sold for |six hundred *dollars*.",
+   "kicker": "The TRS-80, 1977",
+   "prefix": "$",
+   "value": 600,
+   "label": "per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "Fast Company says it started out cheaper than the Apple two. And it says the T R S eighty helped jump start the whole personal computer *revolution*.",
+   "lines": [
+    "Cheaper",
+    "*than Apple*"
+   ],
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "photo",
+   "say": "This is what that first one looked like. The Model one. |Keyboard, screen, and a price a regular family could actually think *about*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Tandy_TRS-80_Model_I.jpg",
+   "caption": "A Tandy TRS-80 Model I",
+   "source": "Prolete, CC0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "People loved it. People also made fun of it, the way you'd tease a friend. |Wikipedia says the nickname was the Trash *Eighty*.",
+   "lines": [
+    "The",
+    "*Trash 80*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "Charles Tandy didn't get to see where it all went. Wikipedia says he died of a heart attack in nineteen seventy eight. |He was *sixty*.",
+   "lines": [
+    "Charles Tandy,",
+    "*1978*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "bars",
+   "say": "But the stores kept coming. Wikipedia says that by nineteen eighty two, there were |more than forty three hundred company stores, |and more than two thousand franchise stores on top of *that*.",
+   "title": "RadioShack stores, 1982",
+   "items": [
+    {
+     "label": "Company stores",
+     "value": 4300,
+     "tone": "gold"
+    },
+    {
+     "label": "Franchises",
+     "value": 2000,
+     "tone": "teal"
+    }
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety four, Wikipedia says, it got the slogan a lot of you will still know by heart. |You've got questions. We've got *answers*.",
+   "lines": [
+    "You've got",
+    "*questions*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "stat",
+   "say": "And at the very top, in nineteen ninety nine, Wikipedia says, the company was running |more than eight thousand stores, in the U S, Canada, Mexico and *beyond*.",
+   "kicker": "1999",
+   "value": 8000,
+   "suffix": "+",
+   "label": "stores, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "photo",
+   "say": "This is the RadioShack most of us picture. One storefront. |And for years, there were thousands just like *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:RadioShack_exterior.jpg",
+   "caption": "A RadioShack storefront",
+   "source": "Wikimedia Commons, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "But I believe that its decline inevitably began the day it reached its maximum store count.",
+   "text": "But I believe that its decline inevitably began the day it reached its maximum store count.",
+   "by": "Harry McCracken, Fast Company, 2015",
+   "reader": "man",
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "chapter",
+   "say": "Because the world was about to change faster than the stores could, and they weren't ready. |Chapter four. |The eighties *called*.",
+   "number": 4,
+   "title": "The '80s Called",
+   "line": "*2000 to 2014*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In May two thousand, Wikipedia says, Tandy even dropped its own name. The whole company became RadioShack *Corporation*.",
+   "lines": [
+    "Goodbye,",
+    "*Tandy*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "Now think about what was coming. Cell phones. Online shopping. Big box stores with whole walls of TVs. |And RadioShack was still built around a small store, with small *parts*.",
+   "lines": [
+    "Small store,",
+    "*small parts*"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "list",
+   "say": "NPR quotes CBS on what went wrong. |RadioShack's computer sales slowed. |At first, it wouldn't sell things online. |And it missed the jump to *digital*.",
+   "title": "What went wrong, per CBS",
+   "points": [
+    "Computer sales slowed",
+    "Wouldn't sell online at first",
+    "Missed the move to digital"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "card",
+   "say": "NPR also points to The Washington Post, which said RadioShack never became a place you'd go on purpose. People went there when they needed a spare part. |Not for a new *TV*.",
+   "lines": [
+    "Parts,",
+    "*not TVs*"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the last printed catalog went out in two thousand three. Fast Company says two thousand four. |Either way, that's about when the store count started to *fall*. And it didn't stop.",
+   "lines": [
+    "The last",
+    "*catalog*"
+   ],
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "quote",
+   "say": "RadioShack's sheer pervasiveness was what made it a success for so long. Then it became an albatross.",
+   "text": "RadioShack's sheer pervasiveness was what made it a success for so long. Then it became an albatross.",
+   "by": "Harry McCracken, Fast Company, 2015",
+   "reader": "man",
+   "source": "Fast Company, the rise of RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "NPR says that in its last years, RadioShack tried to be cool. But the stuff on the shelves didn't bring people back *in*.",
+   "lines": [
+    "Trying",
+    "*to be cool*"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "card",
+   "say": "So in twenty fourteen, NPR says, RadioShack bought a Super Bowl ad that made fun of itself. A clerk picks up the phone, and tells the boss the eighties called. |They want their store *back*.",
+   "lines": [
+    "The '80s",
+    "*called*"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "quote",
+   "say": "It's time for a new RadioShack.",
+   "text": "It's time for a new RadioShack.",
+   "by": "the voiceover, RadioShack's 2014 Super Bowl ad",
+   "reader": "man",
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "chapter",
+   "say": "A year later, it'd all come apart. |Chapter five. |*Bankrupt*.",
+   "number": 5,
+   "title": "Bankrupt",
+   "line": "*2015 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that at the end of twenty thirteen, there were still four thousand two hundred ninety seven RadioShack stores in the U S. |That's a lot of doors to keep *open*.",
+   "lines": [
+    "4,297",
+    "*stores*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "quote",
+   "say": "RadioShack is furiously shutting down stores around the country and preparing to close more.",
+   "text": "RadioShack is furiously shutting down stores around the country and preparing to close more.",
+   "by": "The Wall Street Journal, via NPR, 2015",
+   "reader": "woman",
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "card",
+   "say": "On February second, twenty fifteen, Wikipedia says, it was pulled off the New York Stock Exchange. Three days later, it filed for Chapter eleven *bankruptcy*.",
+   "lines": [
+    "Chapter",
+    "*11*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "That same day, Wikipedia says, it listed one thousand seven hundred eighty four stores to *close*.",
+   "lines": [
+    "1,784",
+    "*to close*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "photo",
+   "say": "People started taking pictures of the signs as they came down. |This one's in South Beach, in Miami, *Florida*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Another_Radio_Shack_Closing_South_Beach_(17162057831).jpg",
+   "caption": "A RadioShack closing in South Beach, Miami",
+   "source": "Phillip Pessar, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "On March thirty first, Wikipedia says, a court approved an offer of one hundred sixty million dollars from General Wireless, a Standard General company. |It covered one thousand seven hundred forty three *stores*.",
+   "lines": [
+    "$160M",
+    "*for 1,743 stores*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "NPR says a hedge fund, Standard General, planned to buy up to twenty four hundred stores. And Sprint would set up shop in up to seventeen hundred fifty of them, to sell *phones*.",
+   "lines": [
+    "Sprint",
+    "*moves in*"
+   ],
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "quote",
+   "say": "The deal is aimed at heading off the sort of liquidation that claimed Circuit City and Borders.",
+   "text": "The deal is aimed at heading off the sort of liquidation that claimed Circuit City and Borders.",
+   "by": "The Wall Street Journal, via NPR, 2015",
+   "reader": "man",
+   "source": "NPR, RadioShack files for bankruptcy, 2015"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the RadioShack name itself was sold that May, to an affiliate of Standard General, for |twenty six point two million *dollars*.",
+   "kicker": "The name, May 2015",
+   "prefix": "$",
+   "value": 26.2,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia quotes one man, Gershon Distenfeld, who put it bluntly. |RadioShack died years ago, he said. They were only now holding the *funeral*.",
+   "lines": [
+    "Holding",
+    "*the funeral*"
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "stat",
+   "say": "It wasn't the end. On March eighth, twenty seventeen, Wikipedia says, RadioShack filed for bankruptcy again. And there were only about |thirteen hundred stores *left*.",
+   "kicker": "Bankrupt again, 2017",
+   "value": 1300,
+   "label": "stores left, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "NPR says more than a thousand of them had been sharing space with Sprint. And NPR says Bloomberg reported that two hundred franchise stores would close too. That May, Wikipedia says, the company said it'd close all but seventy of its own *stores*.",
+   "lines": [
+    "All",
+    "*but 70*"
+   ],
+   "source": "NPR, RadioShack files again, 2017"
+  },
+  {
+   "type": "timeline",
+   "say": "After that, the name kept changing hands. |In twenty seventeen, a creditor bought the brand. |In twenty twenty, another company bought it, with about four hundred dealers. |In twenty twenty three, Wikipedia says, Unicomer, from El Salvador, took *control*.",
+   "title": "Who owns RadioShack",
+   "events": [
+    {
+     "year": "2017",
+     "text": "brand sold for $15M"
+    },
+    {
+     "year": "2020",
+     "text": "about 400 dealers"
+    },
+    {
+     "year": "2023",
+     "text": "Unicomer"
+    }
+   ],
+   "source": "Wikipedia, RadioShack"
+  },
+  {
+   "type": "card",
+   "say": "So think back to that little card in your wallet. The free battery. The guy at the counter who knew which cable you needed. |RadioShack sold the parts for the future. |And then the future didn't need the *store*.",
+   "lines": [
+    "It didn't",
+    "*need the store*"
+   ]
+  }
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:RadioShack_exterior.jpg"
+}
