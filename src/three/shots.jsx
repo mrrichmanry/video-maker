@@ -63,7 +63,7 @@ const Kicker = ({text, t, at = 0.2}) => text ? (
     <span style={{display: "inline-block", width: 54 * ease(clamp01((t - at) / 0.6)), height: 4, background: GOLD, verticalAlign: "middle", marginRight: 18}} />{text}
   </div>) : null;
 const Under = ({text, t, at}) => text ? (
-  <div style={{position: "absolute", left: 0, right: 0, bottom: 150, textAlign: "center", font: `600 54px/1.2 ${SANS}`, color: "rgba(243,239,230,.86)", textShadow: "0 6px 30px rgba(0,0,0,.8)", opacity: clamp01((t - at) / 0.4), transform: `translateY(${(1 - ease(clamp01((t - at) / 0.7))) * 26}px)`}}>{text}</div>) : null;
+  <div style={{position: "absolute", left: 0, right: 0, bottom: 70, padding: "26px 0 30px", textAlign: "center", font: `600 54px/1.2 ${SANS}`, color: "rgba(243,239,230,.92)", background: "linear-gradient(transparent, rgba(7,8,13,.72) 40%)", textShadow: "0 6px 30px rgba(0,0,0,.8)", opacity: clamp01((t - at) / 0.4), transform: `translateY(${(1 - ease(clamp01((t - at) / 0.7))) * 26}px)`}}>{text}</div>) : null;
 
 const at = (cues, i, fallback) => (cues && cues[i] != null ? cues[i] : fallback);
 
@@ -71,16 +71,16 @@ const at = (cues, i, fallback) => (cues && cues[i] != null ? cues[i] : fallback)
 // numbers fly out of the dark, one after another, and the last word lands with a burst
 const Countdown = ({f, t, d, from = 10, to = 1, word = "", tone = "gold", cues}) => {
   const nums = []; for (let k = from; from > to ? k >= to : k <= to; k += from > to ? -1 : 1) nums.push(String(k));
-  const end = at(cues, 0, d * 0.62), gap = 7, travel = ease(clamp01(t / end)), z = lerp(8, -(nums.length - 1) * gap + 6, travel), land = span(t, end, end + 1.0);
+  const end = at(cues, 0, d * 0.62), gap = 9, travel = ease(clamp01(t / end)), z = lerp(10, -(nums.length - 1) * gap + 12, travel), land = span(t, end, end + 1.0);
   return (
     <>
       <Cam pos={[Math.sin(t * 0.5) * 1.2, 0.6 + Math.sin(t * 0.7) * 0.3, z]} look={[0, 0.2, z - 10]} fov={40} roll={Math.sin(t * 0.6) * 0.04} />
       {nums.map((n, i) => (
-        <group key={i} position={[(i % 2 ? 1 : -1) * 0.6, Math.sin(i) * 0.4, -i * gap]} rotation={[0, (i % 2 ? -1 : 1) * 0.25, 0]}>
+        <group key={i} position={[(i === nums.length - 1 ? 0 : i % 2 ? 2.6 : -2.6), Math.sin(i) * 0.4 + (i === nums.length - 1 ? land * 6 : 0), -i * gap]} rotation={[0, (i % 2 ? -1 : 1) * 0.3 + (i === nums.length - 1 ? land * 3 : 0), 0]} scale={i === nums.length - 1 ? 1 - land : 1} visible={i < nums.length - 1 || land < 1}>
           <Title3D text={n} size={2.2} depth={0.6} color={i === nums.length - 1 ? TONE3[tone] : "#C9CEDA"} metal={0.85} rough={0.22} emissive={TONE3[tone]} ei={i === nums.length - 1 ? 0.25 : 0.03} />
         </group>
       ))}
-      {word && <group position={[0, lerp(-6, 0.3, land), -(nums.length - 1) * gap - 6]} rotation={[lerp(-0.8, 0, land), 0, 0]} scale={lerp(0.4, 1, land)}>
+      {word && land > 0 && <group position={[0, lerp(-5, 0.3, land), -(nums.length - 1) * gap - 2]} rotation={[lerp(-0.8, 0, land), 0, 0]} scale={lerp(0.4, 1, land)}>
         <Title3D text={word} size={2.4} depth={0.7} color={TONE3[tone]} metal={0.9} rough={0.18} emissive={TONE3[tone]} ei={0.35} />
       </group>}
       <Burst t={t} t0={end + 0.5} at={[0, 1, -(nums.length - 1) * gap - 7]} power={7} />
@@ -121,18 +121,18 @@ const Dial = ({t, d, labels = [], first = 0, then, tone = "gold", cues}) => {
 // a number counts up while cubes of days rain down and pile into a tower
 const Pile = ({f, t, d, from = 0, value = 100, label = "", tone = "gold", cues}) => {
   const go = at(cues, 0, 0.6), p = ease(clamp01((t - go) / Math.max(2, d * 0.55))), shown = String(Math.round(lerp(from, value, p)));
-  const cubes = 140, falling = Math.floor(cubes * p), r = useMemo(() => rand(11), []), spots = useMemo(() => Array.from({length: cubes}, (_, i) => [((i % 7) - 3) * 0.62 + (r() - 0.5) * 0.08, Math.floor(i / 7) * 0.62, ((Math.floor(i / 7) % 2) - 0.5) * 0.1 + (r() - 0.5) * 0.3]), [r]);
+  const cubes = 150, falling = Math.floor(cubes * p), r = useMemo(() => rand(11), []), spots = useMemo(() => Array.from({length: cubes}, (_, i) => [((i % 10) - 4.5) * 0.62 + (r() - 0.5) * 0.05, Math.floor(i / 30) * 0.62, ((Math.floor(i / 10) % 3) - 1) * 0.62 + (r() - 0.5) * 0.05]), [r]);
   return (
     <>
-      <Cam pos={[lerp(-9, 7, ease(clamp01(t / d))), lerp(2, 5, ease(clamp01(t / d))), lerp(14, 11, ease(clamp01(t / d)))]} look={[1.5, 3.2, 0]} fov={38} />
-      <group position={[-5.2, 0, 0]}>
+      <Cam pos={[lerp(-8, 6, ease(clamp01(t / d))), lerp(3.5, 5.5, ease(clamp01(t / d))), lerp(15, 12.5, ease(clamp01(t / d)))]} look={[0.5, 1.6, 0]} fov={40} />
+      <group position={[-3.6, 0, 0.5]} rotation={[0, 0.35, 0]}>
         {spots.slice(0, Math.min(cubes, falling + 6)).map(([x, y, z], i) => {
           const born = go + (i / cubes) * Math.max(2, d * 0.55), q = ease(clamp01((t - born) / 0.45));
-          return <mesh key={i} castShadow receiveShadow position={[x, lerp(y + 9, y - 0.95, q), z]} rotation={[(1 - q) * 2, (1 - q) * 1.5, 0]}><boxGeometry args={[0.56, 0.56, 0.56]} /><meshStandardMaterial color={i >= cubes * (365 / Math.max(value, 1)) && value > 365 ? TONE3[tone] : "#BFC6D6"} metalness={0.5} roughness={0.35} emissive={i >= cubes * (365 / Math.max(value, 1)) && value > 365 ? TONE3[tone] : "#000"} emissiveIntensity={0.25} /></mesh>;
+          return <mesh key={i} castShadow receiveShadow position={[x, lerp(y + 9, y - 1.12, q), z]} rotation={[(1 - q) * 2, (1 - q) * 1.5, 0]}><boxGeometry args={[0.56, 0.56, 0.56]} /><meshStandardMaterial color={i >= cubes * (365 / Math.max(value, 1)) && value > 365 ? TONE3[tone] : "#BFC6D6"} metalness={0.5} roughness={0.35} emissive={i >= cubes * (365 / Math.max(value, 1)) && value > 365 ? TONE3[tone] : "#000"} emissiveIntensity={0.25} /></mesh>;
         })}
       </group>
-      <group position={[3.2, 3.6, 0]} rotation={[0, -0.25, 0]}><Title3D text={shown} size={2.1} depth={0.6} color={TONE3[tone]} metal={0.9} rough={0.2} emissive={TONE3[tone]} ei={0.2} /></group>
-      <group position={[3.2, 1.6, 0.2]} rotation={[0, -0.25, 0]}>{label && <Title3D text={label} size={0.5} depth={0.12} bevel={0.01} color={TEXT} metal={0.2} rough={0.5} />}</group>
+      <group position={[3.6, 3.2, 0]} rotation={[0, -0.25, 0]}><Title3D text={shown} size={2.1} depth={0.6} color={TONE3[tone]} metal={0.9} rough={0.2} emissive={TONE3[tone]} ei={0.2} /></group>
+      <group position={[3.6, 1.4, 0.2]} rotation={[0, -0.25, 0]}>{label && <Title3D text={label} size={0.5} depth={0.12} bevel={0.01} color={TEXT} metal={0.2} rough={0.5} />}</group>
       <Floor />
       <Motes f={f} spread={40} size={0.04} />
       <fog attach="fog" args={[BG, 10, 38]} />
@@ -148,7 +148,7 @@ const Calendar = ({t, d, month = "", days = 30, start = 0, gone = [], tone = "re
   const c = span(t, close, close + 1.3), intro = span(t, 0, 1.2);
   return (
     <>
-      <Cam pos={[lerp(-6, 2.5, ease(clamp01(t / d))), lerp(-4, -1.5, intro), lerp(17, 12.5, ease(clamp01(t / d)))]} look={[0, 0, 0]} fov={36} />
+      <Cam pos={[lerp(-5, 3, ease(clamp01(t / d))), lerp(3.5, 1.2, intro), lerp(19, 15, ease(clamp01(t / d)))]} look={[0, 0.2, 0]} fov={40} />
       <group rotation={[-0.18, 0, 0]}>
         {month && <group position={[0, 4.6, 0]}><Title3D text={month} size={0.9} depth={0.2} color={TEXT} metal={0.4} rough={0.35} /></group>}
         {Array.from({length: days}, (_, i) => {
@@ -182,7 +182,7 @@ const Ball = ({f, t, d, word = "", tone = "gold", cues}) => {
         <mesh castShadow><icosahedronGeometry args={[1.05, 2]} /><meshStandardMaterial color="#DDE6FF" metalness={0.95} roughness={0.08} flatShading emissive={TONE3[tone]} emissiveIntensity={0.5 + 0.4 * Math.sin(t * 6) ** 2 + land * 1.5} /></mesh>
         <pointLight intensity={40 + land * 120} distance={14} color={TONE3[tone]} />
       </group>
-      {word && <group position={[0, lerp(1, 5.3, land), 2.5]} scale={lerp(0.3, 1, land)}><Title3D text={word} size={1.5} depth={0.45} color={TONE3[tone]} metal={0.9} rough={0.18} emissive={TONE3[tone]} ei={0.45} /></group>}
+      {word && land > 0 && <group position={[0, lerp(1, 5.3, land), 2.5]} scale={lerp(0.3, 1, land)}><Title3D text={word} size={1.5} depth={0.45} color={TONE3[tone]} metal={0.9} rough={0.18} emissive={TONE3[tone]} ei={0.45} /></group>}
       <Burst t={t} t0={end + 0.2} at={[-4, 8, -6]} seed={2} power={5} />
       <Burst t={t} t0={end + 0.45} at={[4.5, 9, -7]} color={RED} seed={3} power={5} />
       <Burst t={t} t0={end + 0.7} at={[0, 10.5, -10]} color={TEAL} seed={4} power={6} />
