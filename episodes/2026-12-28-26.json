@@ -1,0 +1,557 @@
+{
+ "style": "clean",
+ "hook": "myth",
+ "title": "Atari Buried E.T. in the Desert. Here's Why.",
+ "description": "In September 1983, Atari trucked its unsold games to a New Mexico landfill and poured concrete on top. From the Atari 2600 and Space Invaders to 12 million Pac-Man cartridges, the E.T. game made in five weeks, the video game crash, and the 2014 dig that found the cartridges.",
+ "tags": [
+  "Atari",
+  "E.T. game",
+  "Atari 2600",
+  "video game crash",
+  "1983",
+  "Alamogordo",
+  "retro gaming",
+  "80s nostalgia",
+  "Pac-Man"
+ ],
+ "thumb": [
+  "BURIED",
+  "*IN THE DESERT*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14036097792).jpg",
+ "links": [
+  {
+   "name": "The Henry Ford: Unearthing the Atari Tomb",
+   "url": "https://www.thehenryford.org/explore/blog/atari-tomb/"
+  },
+  {
+   "name": "Wikipedia: Atari video game burial",
+   "url": "https://en.wikipedia.org/wiki/Atari_video_game_burial"
+  },
+  {
+   "name": "Wikipedia: Video game crash of 1983",
+   "url": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983"
+  },
+  {
+   "name": "Wikipedia: Atari 2600",
+   "url": "https://en.wikipedia.org/wiki/Atari_2600"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Maybe you heard the story back in the eighties. A video game company, a really big one, |took millions of its worst game, and buried them in the *desert*.",
+   "lines": [
+    "Buried in",
+    "*the desert*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "card",
+   "say": "For thirty years, a lot of people figured that's all it was. |A story. A legend. Something a kid's cousin swore was *true*.",
+   "lines": [
+    "Just",
+    "*a legend?*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "photo",
+   "say": "Then in April twenty fourteen, a film crew started digging up a landfill in New Mexico. |And The Henry Ford museum says that on the second day, they hit *something*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14035989792).jpg",
+   "caption": "Digging in Alamogordo, April 2014",
+   "source": "Taylor Hatmaker, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Atari, a little game about an alien, |and the hole in the *desert*.",
+   "text": "Atari Buried E.T. in the Desert. Here's Why.",
+   "line": "1972 to 2014"
+  },
+  {
+   "type": "chapter",
+   "say": "Before the hole, there's a box. And it's sitting under your TV. |Chapter one. |The *box*.",
+   "number": 1,
+   "title": "The Box",
+   "line": "*1972 to 1981*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Atari was started in nineteen seventy two, by Nolan Bushnell and Ted Dabney. |In October nineteen seventy six, Warner Communications agreed to buy it, for twenty eight million *dollars*.",
+   "lines": [
+    "Warner",
+    "*buys Atari*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "photo",
+   "say": "And around September nineteen seventy seven, Wikipedia says, Atari put out its home console. It was called the Video Computer System. |You probably know it as the Atari twenty six *hundred*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.jpg",
+   "caption": "The Atari 2600, with wood trim",
+   "source": "Evan-Amos, public domain, via Wikimedia Commons"
+  },
+  {
+   "type": "bars",
+   "say": "It wasn't an overnight hit. Wikipedia says that in nineteen seventy nine, |about six hundred thousand sold. |More than a million in nineteen eighty. |And an estimated three point one million in nineteen eighty *one*. It'd found its *audience*.",
+   "title": "Atari 2600 sales, millions",
+   "items": [
+    {
+     "label": "1979",
+     "value": 0.6,
+     "tone": "ink"
+    },
+    {
+     "label": "1980",
+     "value": 1,
+     "tone": "teal"
+    },
+    {
+     "label": "1981",
+     "value": 3.1,
+     "tone": "gold"
+    }
+   ],
+   "decimals": 1,
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "card",
+   "say": "What changed? One game. Wikipedia says Space Invaders came out for the twenty six hundred in nineteen eighty. It was the first arcade game licensed for a home console. And it was the first twenty six hundred game to sell a million *copies*.",
+   "lines": [
+    "Space",
+    "*Invaders*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "stat",
+   "say": "By nineteen eighty two, Wikipedia says, Atari was worth |two billion dollars. Not bad for a company Warner had bought six years earlier, for twenty eight *million*.",
+   "kicker": "Atari, 1982",
+   "prefix": "$",
+   "value": 2,
+   "suffix": "B",
+   "label": "net worth, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "card",
+   "say": "And everybody wanted in. Wikipedia says that in nineteen seventy nine, four Atari programmers quit and started their own company. |Activision. Now anybody could make games for the *box*.",
+   "lines": [
+    "Everybody",
+    "*wants in*"
+   ],
+   "source": "Wikipedia, video game crash of 1983"
+  },
+  {
+   "type": "card",
+   "say": "Atari didn't like that. But in nineteen eighty, Wikipedia says, Activision settled with Atari out of court, and agreed to pay licensing fees. |And after that, anybody who wanted to make games for the twenty six hundred *could*.",
+   "lines": [
+    "The floodgates",
+    "*open*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the biggest arcade game in the world. |Chapter two. |*Pac Man*.",
+   "number": 2,
+   "title": "Pac-Man",
+   "line": "*March 1982*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Atari rushed Pac Man out for the twenty six hundred in March nineteen eighty two. And it bet big. |How big? It made twelve million *cartridges*.",
+   "lines": [
+    "12 million",
+    "*cartridges*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "card",
+   "say": "Here's what's wrong with that. Wikipedia says about ten million twenty six hundreds had been sold in the U S by nineteen eighty two. That's it. |Atari made more Pac Man games than there were machines to play them *on*.",
+   "lines": [
+    "More games",
+    "*than machines*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "photo",
+   "say": "And people did buy it. Wikipedia says Pac Man became the best selling twenty six hundred game ever. But critics panned it. It didn't look much like the arcade *game*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Game-cartridges-1373100.jpg",
+   "caption": "Atari 2600 cartridges, Pac-Man in the middle",
+   "source": "Kevin Bidwell, CC0, via Wikimedia Commons"
+  },
+  {
+   "type": "bars",
+   "say": "Wikipedia's burial page says Atari shipped |about seven million Pac Man cartridges, |and was left holding more than five million that didn't *sell*.",
+   "title": "Atari's Pac-Man, 1982",
+   "items": [
+    {
+     "label": "Shipped",
+     "value": 7,
+     "tone": "gold"
+    },
+    {
+     "label": "Left over",
+     "value": 5,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "chapter",
+   "say": "That was bad. But the next one's worse. |Chapter three. |Five *weeks*.",
+   "number": 3,
+   "title": "Five Weeks",
+   "line": "*Summer to Christmas 1982*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen eighty two, everybody was going to see E T at the movies. And Wikipedia says Warner reportedly paid twenty to twenty five million dollars for the rights to make the *game*.",
+   "lines": [
+    "E.T.",
+    "*the game*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "stat",
+   "say": "But it wanted the game in stores for Christmas. So it went to one programmer, Howard Scott Warshaw. And The Henry Ford museum says he got |five weeks to make *it*.",
+   "kicker": "E.T., summer 1982",
+   "value": 5,
+   "label": "weeks to make the game",
+   "tone": "red",
+   "source": "The Henry Ford, unearthing the Atari tomb"
+  },
+  {
+   "type": "card",
+   "say": "The museum says most games back then took about a year. |He had five *weeks*.",
+   "lines": [
+    "Not a year.",
+    "*Five weeks*"
+   ],
+   "source": "The Henry Ford, unearthing the Atari tomb"
+  },
+  {
+   "type": "stat",
+   "say": "And Atari made a lot of them. The museum says about |five million E T cartridges. Another Wikipedia page puts it at four million. Either way, it's a *lot*.",
+   "kicker": "E.T., 1982",
+   "value": 5,
+   "suffix": "M",
+   "label": "cartridges made, per The Henry Ford",
+   "tone": "red",
+   "source": "The Henry Ford, unearthing the Atari tomb"
+  },
+  {
+   "type": "card",
+   "say": "The museum says people who bought it had one big complaint. They said it was unplayable. And it says the game's widely considered the worst video game of all *time*.",
+   "lines": [
+    "The worst",
+    "*ever?*"
+   ],
+   "source": "The Henry Ford, unearthing the Atari tomb"
+  },
+  {
+   "type": "stat",
+   "say": "Both sources say about |one point five million E T cartridges sold. That left millions sitting in Atari's *warehouses*.",
+   "kicker": "E.T., by December 1982",
+   "value": 1.5,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "sold, per The Henry Ford",
+   "tone": "red",
+   "source": "The Henry Ford, unearthing the Atari tomb"
+  },
+  {
+   "type": "card",
+   "say": "On December seventh, nineteen eighty two, Wikipedia says, Atari told investors its earnings had grown just ten to fifteen percent. |Way short of what Wall Street *expected*.",
+   "lines": [
+    "December 7,",
+    "*1982*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the bottom fell out. Not just for Atari. For everybody. |Chapter four. |The *crash*.",
+   "number": 4,
+   "title": "The Crash",
+   "line": "*1983 to 1985*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says home video game sales had peaked at about three point two billion dollars. By nineteen eighty five, they were down to about |one hundred million dollars. That's a drop of almost ninety seven *percent*.",
+   "kicker": "U.S. home video games",
+   "prefix": "$",
+   "value": 100,
+   "suffix": "M",
+   "label": "in sales by 1985, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, video game crash of 1983"
+  },
+  {
+   "type": "card",
+   "say": "Stores were full of games nobody wanted, and they couldn't give them away. And Wikipedia quotes the game designer David Crane, on what was out there. |The worst games you can *imagine*.",
+   "lines": [
+    "The worst",
+    "*you can imagine*"
+   ],
+   "source": "Wikipedia, video game crash of 1983"
+  },
+  {
+   "type": "quote",
+   "say": "Video games were officially dead and computers were hot",
+   "text": "Video games were officially dead and computers were hot",
+   "by": "Gutman, on 1983, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, video game crash of 1983"
+  },
+  {
+   "type": "stat",
+   "say": "And Atari? It's in real trouble. Wikipedia says that by the end of nineteen eighty three, it had lost more than |five hundred thirty six million *dollars*.",
+   "kicker": "Atari, 1983",
+   "prefix": "$",
+   "value": 536,
+   "suffix": "M",
+   "label": "lost, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, video game crash of 1983"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that by the middle of that year, Atari had already laid off thirty percent of its ten thousand workers. |And it still had warehouses full of games it couldn't *sell*.",
+   "lines": [
+    "30%",
+    "*laid off*"
+   ],
+   "source": "Wikipedia, video game crash of 1983"
+  },
+  {
+   "type": "card",
+   "say": "Who was to blame? In nineteen eighty six, Wikipedia says, Nintendo's president, Hiroshi Yamauchi, said Atari collapsed because it gave outside game makers too much freedom. |And the market got swamped with bad *games*.",
+   "lines": [
+    "Swamped",
+    "*with bad games*"
+   ],
+   "source": "Wikipedia, video game crash of 1983"
+  },
+  {
+   "type": "chapter",
+   "say": "So what do you do with millions of games nobody wants? You can't sell them. You can't give them away. |Chapter five. |The *landfill*.",
+   "number": 5,
+   "title": "The Landfill",
+   "line": "*September 1983*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says that in September nineteen eighty three, Atari trucked its leftovers out to a landfill |near Alamogordo, New *Mexico*.",
+   "base": "world",
+   "view": [
+    -110,
+    30.2,
+    -102,
+    36.4
+   ],
+   "held": [
+    {
+     "pin": [
+      -106.49,
+      31.76
+     ],
+     "label": "El Paso, Texas"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -105.96,
+      32.9
+     ],
+     "label": "Alamogordo, New Mexico"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Atari video game bu",
+   "date": "September 1983"
+  },
+  {
+   "type": "list",
+   "say": "How many trucks? Nobody agreed. Wikipedia says local officials of the waste company said |ten truckloads. |The company's spokesmen in Houston said twenty. |And city officials said *fourteen*.",
+   "title": "How many truckloads?",
+   "points": [
+    "Local officials: 10",
+    "Houston spokesmen: 20",
+    "City officials: 14"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says that local kids got in, and took games home. |Then, on September twenty eighth, The New York Times ran the story. And an Atari spokesman confirmed it. They really had dumped *them*.",
+   "lines": [
+    "It was",
+    "*true*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "card",
+   "say": "The next day, Wikipedia says, crews started pouring a layer of concrete over the crushed games. |It wasn't a secret anymore. But it was *covered*.",
+   "lines": [
+    "Covered in",
+    "*concrete*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "quote",
+   "say": "There are dead animals down there.",
+   "text": "There are dead animals down there.",
+   "by": "a landfill workman, 1983, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "card",
+   "say": "The town wasn't happy. Wikipedia says one city commissioner said they didn't want to become an industrial waste dump for El *Paso*.",
+   "lines": [
+    "Not our",
+    "*dump*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "quote",
+   "say": "We do not want to see something like this happen again.",
+   "text": "We do not want to see something like this happen again.",
+   "by": "Mayor Henry Pacelli, Alamogordo, 1983, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "card",
+   "say": "In July nineteen eighty four, Wikipedia says, Warner sold Atari's home business to Jack Tramiel, for two hundred forty million dollars. |And the hole in the desert turned into a *legend*.",
+   "lines": [
+    "Into",
+    "*legend*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "chapter",
+   "say": "Thirty years later, somebody's finally going to look. |Chapter six. |The *dig*.",
+   "number": 6,
+   "title": "The Dig",
+   "line": "*April 26, 2014*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that in May twenty thirteen, the city gave a company called Fuel Industries six months to dig at the site, for a documentary called Atari, Game *Over*.",
+   "lines": [
+    "Atari,",
+    "*Game Over*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "photo",
+   "say": "On April twenty sixth, twenty fourteen, the dig went public. Wikipedia says Howard Scott Warshaw was there, the man who'd made E T in five weeks. So was the writer Ernest Cline, and the film's director, Zak *Penn*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14039327125)_edit.jpg",
+   "caption": "The dig in Alamogordo, April 2014",
+   "source": "Taylor Hatmaker, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "The museum says the team used old photos and people's memories to find the spot. The landfill covered three hundred acres. |And on the second day, they found *it*.",
+   "lines": [
+    "300",
+    "*acres*"
+   ],
+   "source": "The Henry Ford, unearthing the Atari tomb"
+  },
+  {
+   "type": "photo",
+   "say": "Under about thirty feet of trash and dirt, there they were. |E T *cartridges*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14036097792).jpg",
+   "caption": "E.T. cartridges in the dirt, 2014",
+   "source": "Taylor Hatmaker, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the archaeologists pulled out about |thirteen hundred cartridges, from fifty nine different games. Then they filled the hole back *in*.",
+   "kicker": "The dig, 2014",
+   "value": 1300,
+   "label": "cartridges recovered, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "card",
+   "say": "So was the legend true? Not quite. Wikipedia says James Heller, an Atari manager back in nineteen eighty three, said about seven hundred twenty eight thousand cartridges went in. |Not *millions*.",
+   "lines": [
+    "728,000,",
+    "*not millions*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "photo",
+   "say": "And people wanted a piece. Wikipedia says the city sold hundreds of the dug up games online, and raised more than one hundred seven thousand *dollars*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14039612574).jpg",
+   "caption": "A worker holds up a find, 2014",
+   "source": "Taylor Hatmaker, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says one copy of E T sold for more than fifteen hundred dollars. |The game people called unplayable. And somebody paid *that*.",
+   "lines": [
+    "$1,500",
+    "*for E.T.*"
+   ],
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "quote",
+   "say": "the end of an era for video game manufacturing.",
+   "text": "the end of an era for video game manufacturing.",
+   "by": "the Smithsonian, on its E.T. cartridge, via Wikipedia",
+   "reader": "woman",
+   "source": "Wikipedia, Atari video game burial"
+  },
+  {
+   "type": "photo",
+   "say": "Today, some of those games sit behind glass. Wikipedia says some of them went to museums, like the New Mexico Museum of Space History. |And the Smithsonian took an E T *too*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Crisi_videogiochi_1983.jpg",
+   "caption": "A display about the 1983 crash",
+   "source": "A7N8X, CC0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "And the business didn't stay dead. Wikipedia says a Japanese company, Nintendo, brought its console to America in late nineteen eighty five. |With a seal that promised the games would be *good*.",
+   "lines": [
+    "The Seal",
+    "*of Quality*"
+   ],
+   "source": "Wikipedia, video game crash of 1983"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you see a dusty old Atari in somebody's garage, remember. Some of its games ended up buried in the New Mexico desert. |And it took thirty years to dig them *up*.",
+   "lines": [
+    "Thirty years",
+    "*to dig up*"
+   ]
+  }
+ ]
+}
