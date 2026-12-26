@@ -1,0 +1,100 @@
+name: bundle
+# Packs all episodes that are still downloadable into a few big artifacts (bundle-1, bundle-2, ...)
+# so they can be saved from the browser in a few clicks. The original episodes-* artifacts stay as they are.
+on:
+  workflow_dispatch:
+    inputs:
+      gb: {description: "largest bundle size in GB", required: false, default: "4.2"}
+permissions:
+  actions: read
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BUNDLE_GB: ${{ inputs.gb }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Plan
+        id: plan
+        run: python3 download/bundle.py plan
+      - name: Fill bundle 1
+        if: steps.plan.outputs.count >= 1
+        run: python3 download/bundle.py fill 1
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.count >= 1
+        with:
+          name: bundle-1
+          path: bundle/
+          retention-days: 7
+          compression-level: 0
+      - name: Clear bundle 1
+        if: steps.plan.outputs.count >= 1
+        run: rm -rf bundle tmp
+      - name: Fill bundle 2
+        if: steps.plan.outputs.count >= 2
+        run: python3 download/bundle.py fill 2
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.count >= 2
+        with:
+          name: bundle-2
+          path: bundle/
+          retention-days: 7
+          compression-level: 0
+      - name: Clear bundle 2
+        if: steps.plan.outputs.count >= 2
+        run: rm -rf bundle tmp
+      - name: Fill bundle 3
+        if: steps.plan.outputs.count >= 3
+        run: python3 download/bundle.py fill 3
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.count >= 3
+        with:
+          name: bundle-3
+          path: bundle/
+          retention-days: 7
+          compression-level: 0
+      - name: Clear bundle 3
+        if: steps.plan.outputs.count >= 3
+        run: rm -rf bundle tmp
+      - name: Fill bundle 4
+        if: steps.plan.outputs.count >= 4
+        run: python3 download/bundle.py fill 4
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.count >= 4
+        with:
+          name: bundle-4
+          path: bundle/
+          retention-days: 7
+          compression-level: 0
+      - name: Clear bundle 4
+        if: steps.plan.outputs.count >= 4
+        run: rm -rf bundle tmp
+      - name: Fill bundle 5
+        if: steps.plan.outputs.count >= 5
+        run: python3 download/bundle.py fill 5
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.count >= 5
+        with:
+          name: bundle-5
+          path: bundle/
+          retention-days: 7
+          compression-level: 0
+      - name: Clear bundle 5
+        if: steps.plan.outputs.count >= 5
+        run: rm -rf bundle tmp
+      - name: Fill bundle 6
+        if: steps.plan.outputs.count >= 6
+        run: python3 download/bundle.py fill 6
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.count >= 6
+        with:
+          name: bundle-6
+          path: bundle/
+          retention-days: 7
+          compression-level: 0
+      - name: Clear bundle 6
+        if: steps.plan.outputs.count >= 6
+        run: rm -rf bundle tmp

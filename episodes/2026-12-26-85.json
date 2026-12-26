@@ -1,0 +1,793 @@
+{
+ "title": "He Promised 50% in 45 Days. For Months, He Actually Paid. Then Boston Found Out Why.",
+ "style": "clean",
+ "hook": "scene",
+ "description": "In 1920, Charles Ponzi took in millions in Boston by promising 50% returns on international postal reply coupons. Using the National Archives, the Smithsonian's National Postal Museum, Smithsonian magazine, Mass Moments, the Pulitzer Prizes and the SEC, this follows the coupon from Spain, the early investors paid with later investors' money, the Boston Post investigation that exposed his prison record, the collapse, and the $75 he left behind.",
+ "tags": [
+  "Charles Ponzi",
+  "Ponzi scheme",
+  "fraud",
+  "1920s",
+  "Boston history",
+  "financial history",
+  "Boston Post",
+  "investment scams",
+  "American history",
+  "Wall Street history"
+ ],
+ "pronounce": {
+  "Ponzi": "pˈɑnzi",
+  "Gnecco": "nˈɛkoʊ",
+  "Lexington": "lˈɛksɪŋtən",
+  "centavos": "sɛntˈɑvoʊz",
+  "Ponzied": "pˈɑnzid"
+ },
+ "thumb": [
+  "50% in",
+  "45 Days"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Ponzi1920.jpg",
+ "links": [
+  {
+   "name": "Smithsonian Magazine: In Ponzi We Trust",
+   "url": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/"
+  },
+  {
+   "name": "National Archives, Prologue: Ponzi's inmate case file",
+   "url": "https://www.archives.gov/publications/prologue/2010/summer/ponzi-inmate-case-file"
+  },
+  {
+   "name": "Smithsonian National Postal Museum: Ponzi Scheme",
+   "url": "https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme"
+  },
+  {
+   "name": "Mass Moments: Ponzi Scheme Begins to Unravel",
+   "url": "https://www.massmoments.org/moment-details/ponzi-scheme-begins-to-unravel.html"
+  },
+  {
+   "name": "The Pulitzer Prizes: Boston Post, 1921",
+   "url": "https://www.pulitzer.org/winners/boston-post"
+  },
+  {
+   "name": "SEC Investor.gov: Ponzi scheme",
+   "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Boston, summer of nineteen twenty. A man in a straw hat and a sharp suit is suddenly famous. |And thousands of people are handing him their *savings*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ponzi1920.jpg",
+   "caption": "Charles Ponzi, 1920",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "He promises them fifty percent. Not in a year. In forty five days. |And here's the strange part. For months, he actually *pays*.",
+   "lines": [
+    "50 percent",
+    "*in 45 days*"
+   ],
+   "source": "Smithsonian National Postal Museum, Ponzi scheme; Smithsonian Magazine"
+  },
+  {
+   "type": "stat",
+   "say": "When the panic came, Smithsonian magazine says, he paid out |more than a million dollars in a single *day*. And the whole time, there was almost nothing behind *it*.",
+   "kicker": "Paid out in one day",
+   "prefix": "$",
+   "value": 1,
+   "suffix": " million+",
+   "label": "during the run on his office",
+   "tone": "gold",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "title",
+   "say": "His name became the word for this kind of fraud. This is the story of Charles Ponzi.",
+   "text": "The Original Ponzi",
+   "line": "Boston, 1919 to 1920"
+  },
+  {
+   "type": "chapter",
+   "say": "He didn't start out rich. Not even close. |Chapter one. |Two dollars and fifty *cents*.",
+   "number": 1,
+   "title": "Two Fifty",
+   "line": "*1903 to 1919*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "By his own account, Ponzi landed in Boston on November fifteenth, nineteen oh three, with two dollars and fifty cents in his pocket. That's the city he arrived in.",
+   "item": "https://www.loc.gov/item/2016799965/",
+   "caption": "State Street, Boston, 1905",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "For years, he drifted. Smithsonian magazine says he waited tables, painted signs in Florida, and took odd jobs up and down the East *Coast*.",
+   "lines": [
+    "Waiter,",
+    "*sign painter*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "photo",
+   "say": "And twice, he ended up in prison. The National Archives keeps his federal inmate file. It includes this mug shot, from nineteen ten.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_(number_5247).jpg",
+   "caption": "Ponzi's mug shot, 1910",
+   "source": "National Archives, Prologue, Ponzi's inmate case file (2010)"
+  },
+  {
+   "type": "list",
+   "say": "The Archives says he served two terms. |From nineteen oh eight to nineteen ten in Canada, for forging checks. |And from nineteen ten to nineteen twelve in the United States, for bringing five Italians into the country illegally from *Canada*.",
+   "title": "Two prison terms",
+   "points": [
+    "1908 to 1910: Canada, forged checks",
+    "1910 to 1912: U.S., smuggling five Italians"
+   ],
+   "source": "National Archives, Prologue, Ponzi's inmate case file (2010)"
+  },
+  {
+   "type": "card",
+   "say": "So he'd already done time in two countries. It wasn't the record of a financial genius. But Boston wouldn't find that out until it was far too *late*.",
+   "lines": [
+    "Time served",
+    "*in two countries*"
+   ],
+   "source": "National Archives, Prologue, Ponzi's inmate case file (2010)"
+  },
+  {
+   "type": "atlas",
+   "say": "So by nineteen twelve, he'd been all over. |Boston. |Montreal, in Canada. |And the federal penitentiary in Atlanta, *Georgia*.",
+   "base": "world",
+   "view": [
+    -95,
+    28,
+    -60,
+    50
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston"
+    },
+    {
+     "pin": [
+      -73.57,
+      45.5
+     ],
+     "label": "Montreal"
+    },
+    {
+     "pin": [
+      -84.39,
+      33.75
+     ],
+     "label": "Atlanta"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National Archives, Prologue, P"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventeen he was back in Boston, working as a clerk for a merchandise broker named J R Poole. The next year he married a woman named Rose Gnecco, and took over her father's grocery business. |He ran it *badly*.",
+   "lines": [
+    "A clerk,",
+    "*a grocer*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "Then, in August nineteen nineteen, a letter arrived from Spain. Inside was a little slip of paper he'd never paid attention to *before*.",
+   "lines": [
+    "A letter",
+    "*from Spain*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "It was a coupon. And Ponzi thought it was a money machine. |Chapter two. |The *coupon*.",
+   "number": 2,
+   "title": "The Coupon",
+   "line": "*August 1919*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "It was an international reply coupon. The Postal Museum says the Universal Postal Union created them in nineteen oh six. You'd mail one abroad, and the person could trade it for a stamp to write you *back*.",
+   "item": "https://commons.wikimedia.org/wiki/File:British-International-Reply-Coupon.jpg",
+   "caption": "An international reply coupon",
+   "source": "Smithsonian National Postal Museum, Ponzi scheme"
+  },
+  {
+   "type": "card",
+   "say": "Smithsonian magazine says the coupon from Spain had cost thirty centavos. In the United States, it could be swapped for a five cent stamp. |And Ponzi saw a *gap*.",
+   "lines": [
+    "30 centavos,",
+    "*a 5 cent stamp*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "One coupon wasn't worth much. A few cents. To get rich that way, you'd need an enormous number of them. And that's where the whole plan should've fallen *apart*.",
+   "lines": [
+    "A few",
+    "*cents each*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust; Smithsonian National"
+  },
+  {
+   "type": "photo",
+   "say": "This is what one looked like. A small printed slip, with circles for postmarks. And to turn slips like this into millions of dollars, he'd have needed an almost unimaginable pile of them, shipped across an *ocean*.",
+   "item": "https://commons.wikimedia.org/wiki/File:IRC-Image020.jpg",
+   "caption": "A reply coupon form",
+   "source": "Smithsonian National Postal Museum, Ponzi scheme"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the idea. After the First World War, European currencies had fallen. |So buy coupons cheap in Europe, |ship them to Boston, |and trade them for stamps worth more than they *cost*.",
+   "base": "world",
+   "view": [
+    -80,
+    25,
+    25,
+    55
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -3.7,
+      40.4
+     ],
+     "label": "Buy coupons in Europe"
+    },
+    {
+     "arrow": [
+      [
+       -3.7,
+       40.4
+      ],
+      [
+       -35,
+       46
+      ],
+      [
+       -71.06,
+       42.36
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Redeem in Boston"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Smithsonian National Postal Mu"
+  },
+  {
+   "type": "card",
+   "say": "On paper, it sounded clever. The Postal Museum says that after the war, coupons bought in Europe were really worth more in the U S than they cost. |But could it really work at the size he'd soon *promise*?",
+   "lines": [
+    "Clever",
+    "*on paper*"
+   ],
+   "source": "Smithsonian National Postal Museum, Ponzi scheme"
+  },
+  {
+   "type": "photo",
+   "say": "He didn't wait to find out. In December nineteen nineteen, Mass Moments says, he opened for business in Boston. He called it the Securities Exchange Company. It's a grand name, for a firm that, it'd turn out, wasn't trading much of *anything*.",
+   "item": "https://www.loc.gov/item/2016809699/",
+   "caption": "Old State House, Boston, about 1900",
+   "source": "Mass Moments, Ponzi Scheme Begins to Unravel; Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "At first, Smithsonian magazine says, he promised fifty percent interest in ninety days. Then he sweetened it. Fifty percent in forty five *days*.",
+   "lines": [
+    "90 days,",
+    "*then 45*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "The Postal Museum says he started with just a few investors. They got their money back, with the profit he'd promised. |And then his investor base started to *grow*.",
+   "lines": [
+    "Just a few,",
+    "*at first*"
+   ],
+   "source": "Smithsonian National Postal Museum, Ponzi scheme"
+  },
+  {
+   "type": "stat",
+   "say": "Think about what that means. Hand him a hundred dollars, and in forty five days, you'd get back |a hundred fifty. That's half your money again, in about six *weeks*.",
+   "kicker": "Your $100, in 45 days",
+   "prefix": "$",
+   "value": 150,
+   "label": "if the promise held",
+   "tone": "gold",
+   "source": "Smithsonian National Postal Museum, Ponzi scheme; Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "And early investors got paid. The National Archives explains how. They got their returns using money from the people who came in *after* them.",
+   "lines": [
+    "Paid with",
+    "*the next investor's money*"
+   ],
+   "source": "National Archives, Prologue, Ponzi's inmate case file (2010)"
+  },
+  {
+   "type": "quote",
+   "say": "A Ponzi scheme is an investment fraud that pays existing investors with funds collected from new investors.",
+   "text": "A Ponzi scheme is an investment fraud that pays existing investors with funds collected from new investors.",
+   "by": "U.S. Securities and Exchange Commission",
+   "reader": "woman",
+   "source": "SEC, Investor.gov, Ponzi scheme"
+  },
+  {
+   "type": "chapter",
+   "say": "And once people started getting paid, they told their friends. |Chapter three. |The *frenzy*.",
+   "number": 3,
+   "title": "The Frenzy",
+   "line": "*1920*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen twenty, the money was pouring in. This is Ponzi at his desk. Smithsonian magazine says at the height of it, he had offices from Maine to New *Jersey*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi.jpg",
+   "caption": "Charles Ponzi at his desk",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "The National Archives says that by early nineteen twenty, thousands of people had given him money. And the ones who'd been paid were the best advertising he could've *asked* for.",
+   "lines": [
+    "Thousands",
+    "*of investors*"
+   ],
+   "source": "National Archives, Prologue, Ponzi's inmate case file (2010)"
+  },
+  {
+   "type": "list",
+   "say": "And he didn't have to find them all himself. Smithsonian magazine says his trained sales agents earned |ten percent on the money they brought in. |And many of them recruited subagents, who earned five *percent*.",
+   "title": "How the word spread",
+   "points": [
+    "Agents: 10% commission",
+    "Subagents: 5% commission"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "bars",
+   "say": "How big did it get? The sources don't quite agree. |Mass Moments says about thirty thousand people invested. |Smithsonian magazine says about forty thousand *joined*.",
+   "title": "How many investors?",
+   "items": [
+    {
+     "label": "Mass Moments",
+     "value": 30000,
+     "tone": "gold"
+    },
+    {
+     "label": "Smithsonian magazine",
+     "value": 40000,
+     "tone": "gold"
+    }
+   ],
+   "source": "Mass Moments, Ponzi Scheme Begins to Unravel; Smithsonian Magazine, In Ponzi"
+  },
+  {
+   "type": "stat",
+   "say": "And the National Archives puts the money at roughly |fifteen million dollars, taken in over eight *months*.",
+   "kicker": "Money taken in",
+   "prefix": "$",
+   "value": 15,
+   "suffix": " million",
+   "label": "over about eight months",
+   "tone": "red",
+   "source": "National Archives, Prologue, Ponzi's inmate case file (2010)"
+  },
+  {
+   "type": "card",
+   "say": "He lived like it, too. Smithsonian magazine says he bought a twelve room mansion in upscale Lexington, outside *Boston*.",
+   "lines": [
+    "A twelve room",
+    "*mansion*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "photo",
+   "say": "People started calling him a wizard. One admirer, Smithsonian magazine says, called him the greatest Italian of them all. And Ponzi's answer? Columbus and Marconi had made discoveries too. Why couldn't *he*?",
+   "item": "https://www.loc.gov/item/2016815644/",
+   "caption": "Tremont Street, Boston, 1910",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "And there was a bank with a grudge to settle. In nineteen nineteen, Hanover Trust had turned down his request for a two thousand dollar loan. |Later, Smithsonian magazine says, he arranged a takeover of the *bank*.",
+   "lines": [
+    "Buying",
+    "*the bank*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "photo",
+   "say": "Not everyone was fooled. At least one savings bank ran an ad like this. Don't be Ponzied, it says. Put your money in a savings bank *instead*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Don%27t_Be_Ponzied.jpg",
+   "caption": "Bank advertisement, 1920",
+   "source": "Washington Mutual Savings Bank advertisement"
+  },
+  {
+   "type": "card",
+   "say": "And the Post Office had questions. The Postal Museum says postal inspectors noticed that worldwide sales of reply coupons were far too small to produce the profits Ponzi *claimed*.",
+   "lines": [
+    "Not enough",
+    "*coupons*"
+   ],
+   "source": "Smithsonian National Postal Museum, Ponzi scheme"
+  },
+  {
+   "type": "card",
+   "say": "But they couldn't arrest him for fraud. Not yet. The Postal Museum says nobody had complained about being *cheated*.",
+   "lines": [
+    "Nobody",
+    "*complained*"
+   ],
+   "source": "Smithsonian National Postal Museum, Ponzi scheme",
+   "beat": true
+  },
+  {
+   "type": "quote",
+   "say": "Be highly suspicious of any guaranteed investment opportunity.",
+   "text": "Be highly suspicious of any guaranteed investment opportunity.",
+   "by": "U.S. Securities and Exchange Commission, Investor.gov",
+   "reader": "woman",
+   "source": "SEC, Investor.gov, Ponzi scheme"
+  },
+  {
+   "type": "card",
+   "say": "Ponzi's investors didn't think they were gambling. They thought they'd found a sure thing, because their friends had already been paid. That's exactly the trap the S E C is warning *about*.",
+   "lines": [
+    "A sure",
+    "*thing?*"
+   ],
+   "source": "SEC, Investor.gov, Ponzi scheme"
+  },
+  {
+   "type": "card",
+   "say": "Why would they? Everyone who wanted their money back was getting it. Plus interest. As long as new money kept coming in, the machine kept *running*.",
+   "lines": [
+    "As long as",
+    "*new money came*"
+   ],
+   "source": "SEC, Investor.gov, Ponzi scheme; National Archives, P"
+  },
+  {
+   "type": "chapter",
+   "say": "Then a newspaper started asking questions. |Chapter four. |The *Post*.",
+   "number": 4,
+   "title": "The Post",
+   "line": "*July and August 1920*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Trouble started with a lawsuit. In July, a furniture salesman named Joseph Daniels had sued Ponzi for a million dollars over an old debt. Smithsonian magazine says that suit drew the public's attention to *him*.",
+   "lines": [
+    "A million",
+    "*dollar lawsuit*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "photo",
+   "say": "The Boston Post went after him. On July twenty fourth, nineteen twenty, Smithsonian magazine says, a front page feature put his worth at eight and a half million *dollars*.",
+   "item": "https://www.loc.gov/item/92517272/",
+   "caption": "State Street, Boston",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "quote",
+   "say": "Doubles the money within three months",
+   "text": "Doubles the money within three months",
+   "by": "Boston Post headline, July 24, 1920",
+   "reader": "man",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "That story set off a run. Crowds wanted their money back. And Ponzi paid them. Smithsonian magazine says that on one day alone, he paid out more than a million *dollars*.",
+   "lines": [
+    "The run",
+    "*begins*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "list",
+   "say": "On July twenty sixth, Smithsonian magazine says, |the line outside his office ran four abreast, from City Hall Annex. |Women fainted in the heat, so Ponzi moved them to the front. |And he sent out sandwiches and coffee for the *crowd*.",
+   "title": "July 26, 1920",
+   "points": [
+    "A line four abreast",
+    "Women fainting in the heat",
+    "Sandwiches and coffee, from Ponzi"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "That same day, he stopped taking new money at noon. And then he refunded every investor who showed up with a voucher. Smithsonian magazine notes that people who cashed out early only got back what they'd *put in*.",
+   "lines": [
+    "Every voucher",
+    "*paid*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "State banking officials went through his accounts. Mass Moments says that by August, his company was insolvent, owing about three million dollars more than it *had*.",
+   "lines": [
+    "Insolvent",
+    "*by August*"
+   ],
+   "source": "Mass Moments, Ponzi Scheme Begins to Unravel"
+  },
+  {
+   "type": "timeline",
+   "say": "And then it came apart fast. |In late July, he offered to let a government auditor see his books. |On August second, the Post printed a report saying he was insolvent. |And on August ninth, Hanover Trust stopped honoring his *checks*.",
+   "title": "Coming apart",
+   "events": [
+    {
+     "year": "Late Jul",
+     "text": "Offers to open his books"
+    },
+    {
+     "year": "Aug 2",
+     "text": "Post: he's insolvent"
+    },
+    {
+     "year": "Aug 9",
+     "text": "Bank refuses his checks"
+    }
+   ],
+   "source": "National Archives, Prologue, P; Smithsonian Magazine; Smithsonian National"
+  },
+  {
+   "type": "photo",
+   "say": "And on August eleventh, the Post dropped the bombshell. Ponzi had a prison record. The Archives says the paper's city editor even sent a telegram to the warden in Atlanta, to check.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi_mug_shot.jpg",
+   "caption": "Ponzi's 1910 mug shot",
+   "source": "National Archives, Prologue, Ponzi's inmate case file (2010); Smithsonian Magazine"
+  },
+  {
+   "type": "stat",
+   "say": "The next day, the auditor, Edwin Pride, finished. Smithsonian magazine says he found Ponzi about three million dollars in the red. Then he revised it, |to seven million *dollars*.",
+   "kicker": "Ponzi's hole, revised",
+   "prefix": "$",
+   "value": 7,
+   "suffix": " million",
+   "label": "in the red, per the auditor",
+   "tone": "red",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "Ponzi was arrested. And the Boston Post won its first Pulitzer Prize, the prize for Public Service, in nineteen twenty one. The citation praises its articles that finally led to his *arrest*.",
+   "lines": [
+    "A Pulitzer",
+    "*for the Post*"
+   ],
+   "source": "The Pulitzer Prizes, 1921 Public Service"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the bill, for him and for everyone else. |Chapter five. |The *fall*.",
+   "number": 5,
+   "title": "The Fall",
+   "line": "*1920 to 1949*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "The people who'd trusted him got hurt badly. Smithsonian magazine says the note holders got back |less than thirty cents on the *dollar*.",
+   "kicker": "Paid back per dollar",
+   "value": 30,
+   "suffix": " cents",
+   "label": "less than, per Smithsonian",
+   "tone": "red",
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "And it didn't stop with them. About half a dozen banks crashed. Hanover Trust failed. And the state of Massachusetts had a hundred twenty five thousand dollars on deposit *there*.",
+   "lines": [
+    "Banks",
+    "*go down*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust"
+  },
+  {
+   "type": "card",
+   "say": "The legal fight took years. The Postal Museum says that after his federal plea, two state trials ended with not guilty verdicts. A third, in nineteen twenty five, didn't go his *way*.",
+   "lines": [
+    "Two acquittals,",
+    "*then guilty*"
+   ],
+   "source": "Smithsonian National Postal Museum, Ponzi scheme"
+  },
+  {
+   "type": "timeline",
+   "say": "The Postal Museum lists the sentences. |November nineteen twenty, mail fraud, five years. |February nineteen twenty five, seven to nine more. |And Florida, one year, for breaking its securities *laws*.",
+   "title": "Ponzi in court",
+   "events": [
+    {
+     "year": "1920",
+     "text": "Mail fraud: 5 years"
+    },
+    {
+     "year": "1925",
+     "text": "State case: 7 to 9 years"
+    },
+    {
+     "year": "Later",
+     "text": "Florida: 1 year"
+    }
+   ],
+   "source": "Smithsonian National Postal Museum, Ponzi scheme"
+  },
+  {
+   "type": "card",
+   "say": "Smithsonian magazine says he served three and a half years on the federal charge before parole. Mass Moments says he then spent about seven years in a jail in Charlestown, *Massachusetts*.",
+   "lines": [
+    "Years",
+    "*behind bars*"
+   ],
+   "source": "Smithsonian Magazine, In Ponzi We Trust; Mass Moments, Ponzi "
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen thirty four, after he got out, he was deported. Smithsonian magazine says he was sent to Italy, on October seventh.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chas._Ponzi_LCCN2014711137.jpg",
+   "caption": "Charles Ponzi",
+   "source": "Smithsonian Magazine, In Ponzi We Trust; Smithsonian National"
+  },
+  {
+   "type": "atlas",
+   "say": "From there, he kept moving. |Mass Moments says he moved to Brazil in nineteen thirty nine. |Smithsonian magazine says he died in a charity hospital in Rio de Janeiro, on January eighteenth, nineteen forty *nine*.",
+   "base": "world",
+   "view": [
+    -80,
+    -35,
+    30,
+    55
+   ],
+   "held": [
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      12.5,
+      41.9
+     ],
+     "label": "Italy, 1934"
+    },
+    {
+     "arrow": [
+      [
+       12.5,
+       41.9
+      ],
+      [
+       -15,
+       10
+      ],
+      [
+       -43.2,
+       -22.9
+      ]
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -43.2,
+      -22.9
+     ],
+     "label": "Rio de Janeiro, 1949"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Mass Moments, Ponzi ; Smithson"
+  },
+  {
+   "type": "stat",
+   "say": "The man who once took in millions left behind |seventy five dollars. Smithsonian magazine says it was enough to pay for his *burial*.",
+   "kicker": "What he left behind",
+   "prefix": "$",
+   "value": 75,
+   "label": "enough for his burial",
+   "tone": "ink",
+   "source": "Smithsonian Magazine, In Ponzi We Trust",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "But his name stuck. The S E C says these schemes are named after Charles Ponzi, who duped investors in the nineteen twenties with a postage stamp speculation *scheme*.",
+   "lines": [
+    "A name",
+    "*that stuck*"
+   ],
+   "source": "SEC, Investor.gov, Ponzi scheme"
+  },
+  {
+   "type": "card",
+   "say": "And the S E C warns that promoters sometimes try to keep people from cashing out, by offering even higher returns for staying put. |It's the oldest move in Ponzi's *book*.",
+   "lines": [
+    "Stay in,",
+    "*earn more*"
+   ],
+   "source": "SEC, Investor.gov, Ponzi scheme"
+  },
+  {
+   "type": "list",
+   "say": "And the S E C's warning signs still read like his story. |High returns with little or no risk. |Overly consistent returns. |Secretive, complex strategies. |And trouble getting paid, once people try to cash *out*.",
+   "title": "The SEC's red flags",
+   "points": [
+    "High returns, little or no risk",
+    "Overly consistent returns",
+    "Secretive, complex strategies",
+    "Trouble cashing out"
+   ],
+   "source": "SEC, Investor.gov, Ponzi scheme"
+  },
+  {
+   "type": "card",
+   "say": "It's been more than a hundred years. And the S E C still uses his name, because the promise hasn't changed. Big returns, no risk, and a friend who's already been *paid*.",
+   "lines": [
+    "A hundred years",
+    "*later*"
+   ],
+   "source": "SEC, Investor.gov, Ponzi scheme"
+  },
+  {
+   "type": "card",
+   "say": "A stamp coupon, a promise of fifty percent, and a city that wanted to believe. |A century later, the trick still works the same way. It needs the next person to *believe*.",
+   "lines": [
+    "It needs",
+    "*the next believer*"
+   ],
+   "source": "SEC, Investor.gov, Ponzi scheme; Smithsonian Magazine",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "He arrived with two dollars and fifty cents, and he died with seventy five. In between, Boston handed him millions.",
+   "text": "Two Fifty to Seventy Five",
+   "line": "Charles Ponzi"
+  }
+ ]
+}
