@@ -1,0 +1,2935 @@
+{
+ "title": "A 74-Year-Old General Drew the Plan That Won the Civil War",
+ "style": "clean",
+ "hook": "flashforward",
+ "description": "In May 1861, Winfield Scott, the Union's 74-year-old general-in-chief, proposed a plan the papers mocked as the Anaconda: blockade the Southern coast, take the Mississippi, and squeeze. Animated maps show secession, the blockade and its runners from Nassau, Bermuda and Havana, cotton moving to Egypt and India, Forts Henry and Donelson, New Orleans, the siege of Vicksburg, Confederate inflation, Sherman's march, Fort Fisher and Appomattox.\n\nSources: National Park Service; American Battlefield Trust; Encyclopedia Virginia; Smithsonian; Naval History and Heritage Command; U.S. State Department Office of the Historian; Federal Reserve Bank of Richmond; New Georgia Encyclopedia; Library of Congress.\nMaps: Natural Earth (public domain), today's borders. Photos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Civil War",
+  "Anaconda Plan",
+  "Winfield Scott",
+  "Vicksburg",
+  "Union blockade",
+  "Sherman's March",
+  "Ulysses S. Grant",
+  "Civil War maps",
+  "American history",
+  "economic history",
+  "Confederate inflation"
+ ],
+ "thumb": [
+  "The Plan",
+  "That Won",
+  "the Civil War"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2002725109/",
+ "scenes": [
+  {
+   "type": "atlas",
+   "say": "July fourth, eighteen sixty three. |Vicksburg surrenders after a siege of forty seven days. |Five days later, Port Hudson falls. |And the Union now holds the whole *Mississippi*.",
+   "view": [
+    -93.5,
+    29.3,
+    -87.5,
+    34.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -90.88,
+      32.35
+     ],
+     "label": "Vicksburg",
+     "sub": "Surrenders"
+    },
+    {
+     "battle": [
+      -91.27,
+      30.69
+     ],
+     "label": "Port Hudson",
+     "sub": "July 9, 1863"
+    },
+    {
+     "arrow": [
+      [
+       -89.18,
+       37.0
+      ],
+      [
+       -89.55,
+       36.3
+      ],
+      [
+       -90.07,
+       35.13
+      ],
+      [
+       -90.9,
+       34.1
+      ],
+      [
+       -91.15,
+       33.2
+      ],
+      [
+       -90.9,
+       32.35
+      ],
+      [
+       -91.4,
+       31.4
+      ],
+      [
+       -91.27,
+       30.69
+      ],
+      [
+       -91.19,
+       30.45
+      ],
+      [
+       -90.07,
+       29.95
+      ]
+     ],
+     "tone": "blue",
+     "view": [
+      -97,
+      28,
+      -83,
+      38.5
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. American Battlefield Trust",
+   "date": "July 4, 1863",
+   "rivers": [
+    "Mississippi"
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "In Washington, Abraham Lincoln put it in one line.",
+   "item": "https://www.loc.gov/item/2008680386/",
+   "caption": "Abraham Lincoln, 1863"
+  },
+  {
+   "type": "quote",
+   "say": "The Father of Waters again goes unvexed to the sea.",
+   "text": "The Father of Waters again goes unvexed to the sea.",
+   "by": "Abraham Lincoln, letter to James Conkling, 1863",
+   "reader": "man",
+   "source": "Abraham Lincoln to James C. Conkling, Aug. 26, 1863"
+  },
+  {
+   "type": "card",
+   "say": "It split the Confederacy in two. |And it was planned two years earlier, by an old general whose plan was mostly brushed *aside*.",
+   "lines": [
+    "Planned in",
+    "*1861*"
+   ],
+   "source": "Smithsonian Institution"
+  },
+  {
+   "type": "photo",
+   "say": "His name was Winfield Scott. In eighteen sixty one, he was seventy four.",
+   "item": "https://www.loc.gov/item/2013647728/",
+   "caption": "Winfield Scott, general-in-chief",
+   "source": "Smithsonian Institution"
+  },
+  {
+   "type": "title",
+   "say": "This is how his plan won the Civil War.",
+   "text": "The Plan That Squeezed the South",
+   "line": "1861 to 1865"
+  },
+  {
+   "type": "chapter",
+   "say": "To see how, we have to go back to the start. |Chapter one. |The *snake*.",
+   "number": 1,
+   "title": "The Snake",
+   "line": "*1861*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "In December eighteen sixty, |South Carolina left the Union. By the first of February, |six more states had gone. Then on April twelfth, Confederate guns |opened fire on Fort Sumter, in Charleston Harbor. By early June, |four more states had joined them. And the rest, |about twenty three million people, stayed with the *Union*.",
+   "view": [
+    -104,
+    24.5,
+    -68,
+    46
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "South Carolina"
+     ],
+     "tone": "gray",
+     "from": [
+      -79.93,
+      32.78
+     ],
+     "date": "Dec. 1860"
+    },
+    {
+     "fill": [
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas"
+     ],
+     "tone": "gray",
+     "from": [
+      -79.93,
+      32.78
+     ],
+     "date": "Feb. 1861"
+    },
+    {
+     "battle": [
+      -79.87,
+      32.75
+     ],
+     "label": "Fort Sumter",
+     "sub": "April 12, 1861",
+     "date": "April 1861"
+    },
+    {
+     "fill": [
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray",
+     "from": [
+      -79.87,
+      32.75
+     ],
+     "date": "June 1861"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue",
+     "from": [
+      -77.04,
+      38.9
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. National Park Service"
+  },
+  {
+   "type": "stat",
+   "say": "The new Confederacy had |about nine million people. That's less than half the Union's *count*. It'd have to fight a much bigger country.",
+   "kicker": "The Confederacy, 1861",
+   "value": 9,
+   "suffix": "M",
+   "label": "people, against about 23 million",
+   "tone": "red",
+   "source": "National Park Service"
+  },
+  {
+   "type": "photo",
+   "say": "The man in charge of the Union army was Winfield Scott. He'd been general in chief for twenty years.",
+   "item": "https://www.loc.gov/item/2013647729/",
+   "caption": "Winfield Scott and his staff, 1861",
+   "source": "Encyclopedia Virginia"
+  },
+  {
+   "type": "card",
+   "say": "He was born in Virginia. |But he stayed with the *Union*. Plenty of Virginians didn't.",
+   "lines": [
+    "A Virginian",
+    "*for the Union*"
+   ],
+   "source": "Encyclopedia Virginia"
+  },
+  {
+   "type": "card",
+   "say": "And he didn't want one giant battle. |He wanted to *squeeze*. He didn't think one big fight would end it.",
+   "lines": [
+    "Don't storm.",
+    "*Squeeze.*"
+   ]
+  },
+  {
+   "type": "atlas",
+   "say": "His plan had three parts. First, |a blockade of the Southern coast, on the Atlantic and the Gulf. |The navy would shut the ports. Second, |a huge army and navy push down the Mississippi River. That would |cut off Texas and Arkansas from the rest. And third, a strong defense of Washington, while the pressure did its *work*. It wasn't flashy. It wasn't meant to be.",
+   "view": [
+    -100,
+    23,
+    -71,
+    40.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -76.0,
+       37.0
+      ],
+      [
+       -75.4,
+       35.3
+      ],
+      [
+       -77.6,
+       33.7
+      ],
+      [
+       -79.6,
+       32.6
+      ],
+      [
+       -80.8,
+       31.9
+      ],
+      [
+       -81.2,
+       30.6
+      ],
+      [
+       -80.2,
+       27.5
+      ],
+      [
+       -80.0,
+       25.5
+      ],
+      [
+       -81.6,
+       24.4
+      ],
+      [
+       -82.9,
+       27.2
+      ],
+      [
+       -84.3,
+       29.7
+      ],
+      [
+       -86.5,
+       30.2
+      ],
+      [
+       -88.1,
+       30.1
+      ],
+      [
+       -89.1,
+       29.1
+      ],
+      [
+       -90.9,
+       29.0
+      ],
+      [
+       -93.8,
+       29.6
+      ],
+      [
+       -94.7,
+       29.2
+      ],
+      [
+       -97.1,
+       27.6
+      ],
+      [
+       -97.2,
+       25.9
+      ]
+     ],
+     "tone": "blue",
+     "dash": true
+    },
+    {
+     "unit": [
+      [
+       -78.6,
+       32.0
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 3,
+     "label": "Blockade"
+    },
+    {
+     "arrow": [
+      [
+       -89.18,
+       37.0
+      ],
+      [
+       -89.55,
+       36.3
+      ],
+      [
+       -90.07,
+       35.13
+      ],
+      [
+       -90.9,
+       34.1
+      ],
+      [
+       -91.15,
+       33.2
+      ],
+      [
+       -90.9,
+       32.35
+      ],
+      [
+       -91.4,
+       31.4
+      ],
+      [
+       -91.27,
+       30.69
+      ],
+      [
+       -91.19,
+       30.45
+      ],
+      [
+       -90.07,
+       29.95
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -98.5,
+      31.8
+     ],
+     "label": "Cut off",
+     "tone": "red",
+     "size": 58
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. Smithsonian Institution; Encyclopedia Virginia"
+  },
+  {
+   "type": "bars",
+   "say": "It would take a lot of men. The regular army had about |sixteen thousand soldiers. Scott thought the war could need |up to three hundred *thousand*. That's a big ask in a country that didn't keep a big army.",
+   "title": "Soldiers, 1861",
+   "items": [
+    {
+     "label": "Regular army",
+     "value": 16000,
+     "tone": "teal"
+    },
+    {
+     "label": "Scott's estimate",
+     "value": 300000,
+     "tone": "red"
+    }
+   ],
+   "source": "Encyclopedia Virginia"
+  },
+  {
+   "type": "card",
+   "say": "Northern editors mocked it. They called it |the Anaconda *Plan*, after the snake that squeezes its prey to death. They didn't mean it kindly.",
+   "lines": [
+    "The Anaconda",
+    "*Plan*"
+   ],
+   "source": "Encyclopedia Virginia"
+  },
+  {
+   "type": "card",
+   "say": "The Chicago Tribune ran a headline |The Torpid *Anaconda*. Torpid means sluggish.",
+   "lines": [
+    "The Torpid",
+    "*Anaconda*"
+   ],
+   "source": "Encyclopedia Virginia"
+  },
+  {
+   "type": "atlas",
+   "say": "Lincoln wanted faster results. In July, |a Union army marched out of Washington toward Richmond. It met the Confederates near a creek called Bull Run. |The battle was a *disaster*. |And the Union army fell back toward Washington. Nobody in Washington was talking about patience after that.",
+   "view": [
+    -79.6,
+    37.0,
+    -75.7,
+    39.7
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    },
+    {
+     "pin": [
+      -77.44,
+      37.54
+     ],
+     "label": "Richmond"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       -77.3,
+       38.86
+      ],
+      [
+       -77.52,
+       38.81
+      ]
+     ],
+     "kind": "soldier",
+     "tone": "blue",
+     "count": 3,
+     "label": "Union army"
+    },
+    {
+     "battle": [
+      -77.52,
+      38.81
+     ],
+     "label": "Bull Run",
+     "sub": "July 21, 1861",
+     "date": "July 1861"
+    },
+    {
+     "arrow": [
+      [
+       -77.5,
+       38.8
+      ],
+      [
+       -77.3,
+       38.84
+      ],
+      [
+       -77.08,
+       38.88
+      ]
+     ],
+     "tone": "gray"
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. Encyclopedia Virginia"
+  },
+  {
+   "type": "photo",
+   "say": "By the fall, Scott asked to retire. He was old and in poor health, and he'd been largely ignored.",
+   "item": "https://www.loc.gov/item/2018667776/",
+   "caption": "Winfield Scott, 1861",
+   "source": "Smithsonian Institution"
+  },
+  {
+   "type": "card",
+   "say": "But here's the strange part. Over the next four years, |the Union ended up doing much of what he'd *proposed*. It just took a lot longer than anyone wanted.",
+   "lines": [
+    "Much of what",
+    "*he proposed*"
+   ],
+   "source": "Encyclopedia Virginia"
+  },
+  {
+   "type": "chapter",
+   "say": "It started at sea. |Chapter two. |The *blockade*.",
+   "number": 2,
+   "title": "The Blockade",
+   "line": "*1861 to 1865*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Lincoln announced the blockade on April nineteenth, eighteen sixty one, |six days after Fort Sumter *fell*.",
+   "lines": [
+    "April 19,",
+    "*1861*"
+   ],
+   "source": "American Battlefield Trust"
+  },
+  {
+   "type": "stat",
+   "say": "The navy had to watch |about three thousand miles of *coast*.",
+   "kicker": "Coast to watch",
+   "value": 3000,
+   "suffix": " mi",
+   "label": "of Southern coastline",
+   "tone": "gold",
+   "source": "American Battlefield Trust"
+  },
+  {
+   "type": "card",
+   "say": "And when the blockade was declared, the navy had just |three steamships ready in its home *ports*. You can't close three thousand miles of coast with three ships.",
+   "lines": [
+    "Three ships",
+    "*ready*"
+   ],
+   "source": "American Battlefield Trust"
+  },
+  {
+   "type": "card",
+   "say": "So at first, it leaked. Even the State Department's historians call it |somewhat *porous*.",
+   "lines": [
+    "Somewhat",
+    "*porous*"
+   ],
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "atlas",
+   "say": "So fast ships called blockade runners stepped in. Many loaded up in |Nassau, in the Bahamas. |From there it was about five hundred to six hundred miles to Southern ports, around three days at sea. Others came from |Bermuda, |six hundred seventy four miles from Wilmington. And from |Havana, |just over a hundred miles from Florida. |Union warships waited for them off the coast. It's a game of cat and mouse that went on for four years.",
+   "view": [
+    -97,
+    19.5,
+    -61,
+    38.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -77.35,
+      25.06
+     ],
+     "label": "Nassau"
+    },
+    {
+     "arrow": [
+      [
+       -77.35,
+       25.06
+      ],
+      [
+       -77.9,
+       29.5
+      ],
+      [
+       -77.95,
+       33.8
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -64.75,
+      32.3
+     ],
+     "label": "Bermuda"
+    },
+    {
+     "arrow": [
+      [
+       -64.75,
+       32.3
+      ],
+      [
+       -71,
+       33.6
+      ],
+      [
+       -77.7,
+       33.9
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -82.37,
+      23.13
+     ],
+     "label": "Havana"
+    },
+    {
+     "arrow": [
+      [
+       -82.37,
+       23.13
+      ],
+      [
+       -85.8,
+       27.0
+      ],
+      [
+       -88.0,
+       30.2
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "unit": [
+      [
+       -76.2,
+       32.9
+      ],
+      [
+       -77.3,
+       33.55
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 2,
+     "label": "Union patrol"
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. American Battlefield Trust"
+  },
+  {
+   "type": "photo",
+   "say": "Some runners got through. Plenty didn't. This one was caught off Wilmington in eighteen sixty four. Every capture meant cargo the South didn't get.",
+   "item": "https://www.loc.gov/item/2004667763/",
+   "caption": "A blockade runner caught off Wilmington, 1864"
+  },
+  {
+   "type": "bars",
+   "say": "By the end of the war, the navy had |captured one thousand one hundred forty nine ships. It |burned, sank or wrecked three hundred fifty five *more*.",
+   "title": "Ships the blockade stopped",
+   "items": [
+    {
+     "label": "Captured",
+     "value": 1149,
+     "tone": "teal"
+    },
+    {
+     "label": "Destroyed",
+     "value": 355,
+     "tone": "red"
+    }
+   ],
+   "source": "American Battlefield Trust"
+  },
+  {
+   "type": "atlas",
+   "say": "Why did that matter so much? Cotton. The South grew about two thirds of the world's supply, |and Britain's mills ran on it. The blockade |choked that trade, and textile towns in Britain and France lost jobs. So the mills went looking elsewhere. |To Egypt, |with cotton shipped across the Mediterranean, |and to India, |the long way around *Africa*. It's one of the biggest economic stories of the war.",
+   "view": [
+    -100,
+    -38,
+    82,
+    62
+   ],
+   "held": [
+    {
+     "pin": [
+      -2.98,
+      53.41
+     ],
+     "label": "Liverpool"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -80,
+       32.5
+      ],
+      [
+       -55,
+       40
+      ],
+      [
+       -25,
+       49
+      ],
+      [
+       -3.2,
+       53.3
+      ]
+     ],
+     "tone": "gray"
+    },
+    {
+     "text": [
+      -52,
+      33
+     ],
+     "label": "Blockaded",
+     "tone": "red",
+     "size": 52
+    },
+    {
+     "fill": [
+      "Egypt"
+     ],
+     "tone": "gold",
+     "from": [
+      31.2,
+      30.0
+     ]
+    },
+    {
+     "arrow": [
+      [
+       29.9,
+       31.2
+      ],
+      [
+       15,
+       35.5
+      ],
+      [
+       -5.5,
+       36.5
+      ],
+      [
+       -10,
+       44
+      ],
+      [
+       -3.2,
+       53.3
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "fill": [
+      "India"
+     ],
+     "tone": "gold",
+     "from": [
+      72.8,
+      19.0
+     ]
+    },
+    {
+     "arrow": [
+      [
+       72.8,
+       19.0
+      ],
+      [
+       62,
+       2
+      ],
+      [
+       42,
+       -27
+      ],
+      [
+       18,
+       -37
+      ],
+      [
+       2,
+       -16
+      ],
+      [
+       -17,
+       10
+      ],
+      [
+       -19,
+       27
+      ],
+      [
+       -11,
+       43
+      ],
+      [
+       -3.2,
+       53.3
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "legend": [],
+   "source": "Map: Natural Earth, today's state borders. NPS; U.S. State Department, Office of the Histo",
+   "base": "world"
+  },
+  {
+   "type": "photo",
+   "say": "Cotton was the South's great money crop. By eighteen forty, it was worth more than all other American exports put together.",
+   "item": "https://www.loc.gov/item/2015645057/",
+   "caption": "Cotton on the New Orleans levee, about 1901",
+   "source": "National Park Service"
+  },
+  {
+   "type": "card",
+   "say": "In Lancashire, England, mills shut down. |Two years into the war, relief committees there had handed out about ten million *dollars*. That's real hardship, an ocean away from the fighting.",
+   "lines": [
+    "$10 million",
+    "*in relief*"
+   ],
+   "source": "American Battlefield Trust"
+  },
+  {
+   "type": "card",
+   "say": "The South hoped the cotton shortage would pull Britain into the war on its side. |It *didn't*.",
+   "lines": [
+    "Britain",
+    "*stayed out*"
+   ],
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "Now for the second half of the snake. |Chapter three. |The *river*.",
+   "number": 3,
+   "title": "The River",
+   "line": "*1862 to 1863*",
+   "mood": "tense"
+  },
+  {
+   "type": "bars",
+   "say": "The Union had the factories to do it. In eighteen sixty, Northern states made |ninety percent of the country's manufactured goods. The South made |about ten *percent*. That's a gap you can't close in a few years.",
+   "title": "Manufacturing, 1860",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "North",
+     "value": 90,
+     "tone": "teal"
+    },
+    {
+     "label": "South",
+     "value": 10,
+     "tone": "red"
+    }
+   ],
+   "source": "National Park Service"
+  },
+  {
+   "type": "stat",
+   "say": "For guns, the gap was even bigger. The North made |thirty two times as many firearms as the *South*.",
+   "kicker": "Firearms, 1860",
+   "value": 32,
+   "suffix": "x",
+   "label": "as many made in the North",
+   "tone": "gold",
+   "source": "National Park Service"
+  },
+  {
+   "type": "atlas",
+   "say": "The first big push came in February eighteen sixty two. |Union gunboats and soldiers under Ulysses Grant moved up the Tennessee River. On February sixth, |Fort Henry fell. Grant |marched east to the Cumberland River |and took Fort Donelson too. Soon after, |Nashville became a big Union supply base.",
+   "view": [
+    -90.6,
+    34.9,
+    -85.6,
+    37.7
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       -88.6,
+       37.08
+      ],
+      [
+       -88.25,
+       36.85
+      ],
+      [
+       -88.05,
+       36.55
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 2,
+     "label": "Gunboats"
+    },
+    {
+     "battle": [
+      -88.03,
+      36.5
+     ],
+     "label": "Fort Henry",
+     "sub": "Feb. 6, 1862",
+     "date": "Feb. 1862"
+    },
+    {
+     "arrow": [
+      [
+       -88.0,
+       36.5
+      ],
+      [
+       -87.94,
+       36.53
+      ],
+      [
+       -87.87,
+       36.5
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "battle": [
+      -87.86,
+      36.49
+     ],
+     "label": "Fort Donelson",
+     "sub": "February 1862"
+    },
+    {
+     "pin": [
+      -86.78,
+      36.16
+     ],
+     "label": "Nashville",
+     "sub": "Union supply depot"
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. National Park Service",
+   "rivers": [
+    "Tennessee",
+    "Ohio"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "For the South, losing Fort Donelson cut the Cumberland, the main river for moving goods through middle Tennessee. That's a big piece of the South's own economy, gone.",
+   "item": "https://www.loc.gov/item/2006677559/",
+   "caption": "Ulysses S. Grant, 1862",
+   "source": "National Park Service"
+  },
+  {
+   "type": "atlas",
+   "say": "At the bottom of the river, the navy moved in. |Flag Officer David Farragut brought his fleet up from the Gulf. Early on April twenty fourth, |his ships ran past the two forts guarding the river. |They kept going upstream, |and the next day, New Orleans *surrendered*.",
+   "view": [
+    -91.6,
+    28.7,
+    -88.4,
+    30.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       -89.25,
+       28.95
+      ],
+      [
+       -89.4,
+       29.2
+      ],
+      [
+       -89.5,
+       29.33
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 3,
+     "label": "Farragut's fleet"
+    },
+    {
+     "battle": [
+      -89.45,
+      29.36
+     ],
+     "label": "The forts",
+     "sub": "April 24, 1862",
+     "date": "April 1862"
+    },
+    {
+     "unit": [
+      [
+       -89.5,
+       29.4
+      ],
+      [
+       -89.75,
+       29.55
+      ],
+      [
+       -89.95,
+       29.8
+      ],
+      [
+       -90.07,
+       29.95
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 2,
+     "trail": false
+    },
+    {
+     "pin": [
+      -90.07,
+      29.95
+     ],
+     "label": "New Orleans",
+     "sub": "Surrenders April 25"
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. Naval History and Heritage Command",
+   "rivers": [
+    "Mississippi"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Farragut had seventeen warships and twenty mortar boats. And he'd just taken the biggest city in the Confederacy. It's a huge blow, early in the war.",
+   "item": "https://www.loc.gov/item/2017895685/",
+   "caption": "David G. Farragut",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "card",
+   "say": "The Confederates lost more than a dozen vessels in that fight. |The Union lost just one, the *Varuna*.",
+   "lines": [
+    "One ship lost,",
+    "*the Varuna*"
+   ],
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "atlas",
+   "say": "That left one huge obstacle. |Vicksburg, Mississippi, a town on a high bluff over a bend in the river. It was the South's lifeline on the Mississippi. Jefferson Davis called it the nailhead that holds the South's two halves together. And Lincoln saw it the same way.",
+   "view": [
+    -94,
+    30.2,
+    -87.8,
+    35.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    },
+    {
+     "arrow": [
+      [
+       -89.18,
+       37.0
+      ],
+      [
+       -89.55,
+       36.3
+      ],
+      [
+       -90.07,
+       35.13
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "arrow": [
+      [
+       -91.27,
+       30.69
+      ],
+      [
+       -91.19,
+       30.45
+      ],
+      [
+       -90.07,
+       29.95
+      ]
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -90.88,
+      32.35
+     ],
+     "label": "Vicksburg",
+     "sub": "High on the bluffs",
+     "view": [
+      -92.4,
+      31.4,
+      -89.4,
+      33.3
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. National Park Service",
+   "rivers": [
+    "Mississippi"
+   ]
+  },
+  {
+   "type": "quote",
+   "say": "Vicksburg is the key. The war can never be brought to a close until that key is in our pocket.",
+   "text": "Vicksburg is the key! The war can never be brought to a close until that key is in our pocket.",
+   "by": "Abraham Lincoln",
+   "reader": "man",
+   "source": "American Battlefield Trust"
+  },
+  {
+   "type": "atlas",
+   "say": "By the spring of eighteen sixty three, |Grant had a forty five thousand man army closing in from the east. He tried |two big assaults, on May nineteenth and May twenty second. Both failed. So he |dug siege lines around the city and waited. On July fourth, |Vicksburg *surrendered*.",
+   "view": [
+    -91.7,
+    31.9,
+    -90.05,
+    32.8
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       -90.55,
+       32.45
+      ],
+      [
+       -90.7,
+       32.4
+      ],
+      [
+       -90.79,
+       32.37
+      ]
+     ],
+     "kind": "soldier",
+     "tone": "blue",
+     "count": 3,
+     "label": "Grant's army"
+    },
+    {
+     "battle": [
+      -90.84,
+      32.36
+     ],
+     "label": "Assaults fail",
+     "sub": "May 19 and 22, 1863",
+     "date": "May 1863"
+    },
+    {
+     "line": [
+      [
+       -90.86,
+       32.43
+      ],
+      [
+       -90.81,
+       32.4
+      ],
+      [
+       -90.79,
+       32.35
+      ],
+      [
+       -90.82,
+       32.3
+      ],
+      [
+       -90.88,
+       32.27
+      ]
+     ],
+     "tone": "blue",
+     "dash": true
+    },
+    {
+     "battle": [
+      -90.88,
+      32.35
+     ],
+     "label": "Surrender",
+     "sub": "July 4, 1863",
+     "date": "July 1863"
+    }
+   ],
+   "legend": [],
+   "source": "Map: Natural Earth, today's state borders. National Park Service",
+   "rivers": [
+    "Mississippi"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Inside, people waited it out underground. Some families moved into caves dug into the hills. It's hard to imagine living like that for weeks.",
+   "item": "https://www.loc.gov/item/90710021/",
+   "caption": "Cave life in Vicksburg, drawn in 1864"
+  },
+  {
+   "type": "stat",
+   "say": "When it ended, some |twenty nine thousand Confederate soldiers marched out of their *lines*.",
+   "kicker": "Surrendered",
+   "value": 29000,
+   "label": "Confederates at Vicksburg",
+   "tone": "red",
+   "source": "American Battlefield Trust"
+  },
+  {
+   "type": "stat",
+   "say": "It wasn't cheap. Today, |nearly seventeen thousand Union soldiers are buried in the national cemetery at Vicksburg. About thirteen thousand of them are unknown.",
+   "kicker": "Buried at Vicksburg",
+   "value": 17000,
+   "label": "Union soldiers, about 13,000 unknown",
+   "tone": "red",
+   "source": "National Park Service"
+  },
+  {
+   "type": "atlas",
+   "say": "Five days later, Port Hudson fell too. |Now the Union held the entire Mississippi. And Texas, Arkansas and most of Louisiana were |cut off from the rest of the *Confederacy*.",
+   "view": [
+    -104,
+    24.5,
+    -74,
+    40.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -89.18,
+       37.0
+      ],
+      [
+       -89.55,
+       36.3
+      ],
+      [
+       -90.07,
+       35.13
+      ],
+      [
+       -90.9,
+       34.1
+      ],
+      [
+       -91.15,
+       33.2
+      ],
+      [
+       -90.9,
+       32.35
+      ],
+      [
+       -91.4,
+       31.4
+      ],
+      [
+       -91.27,
+       30.69
+      ],
+      [
+       -91.19,
+       30.45
+      ],
+      [
+       -90.07,
+       29.95
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -97.5,
+      31.5
+     ],
+     "label": "Cut off",
+     "tone": "red",
+     "size": 62
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. National Park Service; Smithsonian Institution",
+   "rivers": [
+    "Mississippi"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "Meanwhile, something else was breaking inside the South. |Chapter four. |The *squeeze*.",
+   "number": 4,
+   "title": "The Squeeze",
+   "line": "*Money*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Confederacy needed money for the war. But taxes brought in |only about eight to eleven percent of its wartime *revenue*.",
+   "lines": [
+    "Taxes paid",
+    "*8 to 11%*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "card",
+   "say": "So it borrowed. And above all, |it printed *money*.",
+   "lines": [
+    "It printed",
+    "*money*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "bars",
+   "say": "It even tried borrowing in Europe. One loan had a face value of |fifteen million dollars, but probably netted the South only |about three million in real *terms*.",
+   "title": "One Confederate loan in Europe",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "Face value",
+     "value": 15,
+     "tone": "gold"
+    },
+    {
+     "label": "Real value, about",
+     "value": 3,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "stat",
+   "say": "In August eighteen sixty four alone, the Confederate Congress approved |another two hundred seventy five million dollars in *currency*.",
+   "kicker": "New money, Aug. 1864",
+   "value": 275,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "more Confederate currency approved",
+   "tone": "red",
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "card",
+   "say": "Prices rose |about ten percent a month, on average, for the whole *war*. That doesn't sound like much. But it adds up fast.",
+   "lines": [
+    "10% a month",
+    "*for four years*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what that did. In the North, prices |roughly doubled during the war. In the South, by the end, prices were |about ninety two times their prewar *level*.",
+   "title": "Prices by war's end, vs. before",
+   "suffix": "x",
+   "items": [
+    {
+     "label": "North",
+     "value": 2,
+     "tone": "teal"
+    },
+    {
+     "label": "South",
+     "value": 92,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "bars",
+   "say": "The North did it differently. It raised about two point three billion dollars, |about sixty five percent by borrowing, and |about twenty percent from *taxes*.",
+   "title": "How the North paid for the war",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Borrowing",
+     "value": 65,
+     "tone": "teal"
+    },
+    {
+     "label": "Taxes",
+     "value": 20,
+     "tone": "gold"
+    }
+   ],
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "stat",
+   "say": "A banker named Jay Cooke sold war bonds to ordinary people. |Almost a million working families bought *them*.",
+   "kicker": "War bond buyers",
+   "value": 1000000,
+   "label": "working families, about",
+   "tone": "teal",
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "card",
+   "say": "And with the ports blocked, imported goods got scarce. |Their prices climbed even *faster*.",
+   "lines": [
+    "Imports",
+    "*rose fastest*"
+   ],
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "share",
+   "say": "What people could actually buy |fell by about *half*. Real spending per person in the South was cut roughly in two.",
+   "title": "Drop in real spending",
+   "value": 50,
+   "label": "per person in the South",
+   "tone": "red",
+   "source": "Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "atlas",
+   "say": "Put it all on one map. |The blockade around the coast. |The river, splitting the South in two. |And inside, prices running away. The snake was tightening.",
+   "view": [
+    -101,
+    24,
+    -72,
+    40.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -76.0,
+       37.0
+      ],
+      [
+       -75.4,
+       35.3
+      ],
+      [
+       -77.6,
+       33.7
+      ],
+      [
+       -79.6,
+       32.6
+      ],
+      [
+       -80.8,
+       31.9
+      ],
+      [
+       -81.2,
+       30.6
+      ],
+      [
+       -80.2,
+       27.5
+      ],
+      [
+       -80.0,
+       25.5
+      ],
+      [
+       -81.6,
+       24.4
+      ],
+      [
+       -82.9,
+       27.2
+      ],
+      [
+       -84.3,
+       29.7
+      ],
+      [
+       -86.5,
+       30.2
+      ],
+      [
+       -88.1,
+       30.1
+      ],
+      [
+       -89.1,
+       29.1
+      ],
+      [
+       -90.9,
+       29.0
+      ],
+      [
+       -93.8,
+       29.6
+      ],
+      [
+       -94.7,
+       29.2
+      ],
+      [
+       -97.1,
+       27.6
+      ],
+      [
+       -97.2,
+       25.9
+      ]
+     ],
+     "tone": "blue",
+     "dash": true
+    },
+    {
+     "arrow": [
+      [
+       -89.18,
+       37.0
+      ],
+      [
+       -89.55,
+       36.3
+      ],
+      [
+       -90.07,
+       35.13
+      ],
+      [
+       -90.9,
+       34.1
+      ],
+      [
+       -91.15,
+       33.2
+      ],
+      [
+       -90.9,
+       32.35
+      ],
+      [
+       -91.4,
+       31.4
+      ],
+      [
+       -91.27,
+       30.69
+      ],
+      [
+       -91.19,
+       30.45
+      ],
+      [
+       -90.07,
+       29.95
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -85.5,
+      33.0
+     ],
+     "label": "Prices x92",
+     "tone": "red",
+     "size": 66
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. Federal Reserve Bank of Richmond, 2005"
+  },
+  {
+   "type": "chapter",
+   "say": "By eighteen sixty four, it was time for the last push. |Chapter five. |The *march*.",
+   "number": 5,
+   "title": "The March",
+   "line": "*1864 to 1865*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "On September second, |General William Sherman's army took Atlanta. Then, on November fifteenth, |he left the city with about sixty thousand men, |in two wings, heading for the sea. |Georgia's capital, Milledgeville, surrendered without a fight. And on December twenty first, |Sherman reached *Savannah*. It's one of the most famous marches in American history.",
+   "view": [
+    -86.8,
+    30.4,
+    -79.6,
+    35.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -84.39,
+      33.75
+     ],
+     "label": "Atlanta",
+     "sub": "Falls Sept. 2, 1864",
+     "date": "Sept. 1864"
+    },
+    {
+     "unit": [
+      [
+       -84.39,
+       33.75
+      ],
+      [
+       -83.47,
+       33.6
+      ],
+      [
+       -83.23,
+       33.08
+      ],
+      [
+       -82.4,
+       32.85
+      ],
+      [
+       -81.15,
+       32.1
+      ]
+     ],
+     "kind": "soldier",
+     "tone": "blue",
+     "count": 3,
+     "label": "Sherman",
+     "date": "Nov. 1864"
+    },
+    {
+     "arrow": [
+      [
+       -84.39,
+       33.75
+      ],
+      [
+       -83.8,
+       33.2
+      ],
+      [
+       -83.23,
+       32.95
+      ],
+      [
+       -82.3,
+       32.5
+      ],
+      [
+       -81.15,
+       32.05
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      -83.23,
+      33.08
+     ],
+     "label": "Milledgeville",
+     "sub": "Surrenders Nov. 23"
+    },
+    {
+     "pin": [
+      -81.1,
+      32.08
+     ],
+     "label": "Savannah",
+     "sub": "Dec. 21, 1864",
+     "date": "Dec. 1864"
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. New Georgia Encyclopedia",
+   "rivers": [
+    "Savannah"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Behind them, Atlanta's rail depot lay in ruins. From Savannah, Sherman sent Lincoln a telegram.",
+   "item": "https://www.loc.gov/item/2018670932/",
+   "caption": "Atlanta's depot, blown up as Sherman left"
+  },
+  {
+   "type": "card",
+   "say": "An army that size needed a lot of rolling stock. |About two thousand five hundred supply wagons, and six hundred *ambulances*.",
+   "lines": [
+    "2,500 wagons,",
+    "*600 ambulances*"
+   ],
+   "source": "New Georgia Encyclopedia"
+  },
+  {
+   "type": "quote",
+   "say": "I beg to present you as a Christmas gift the City of Savannah, with one hundred and fifty heavy guns and plenty of ammunition, and also about twenty five thousand bales of cotton.",
+   "text": "I beg to present you as a Christmas gift the City of Savannah, with 150 heavy guns and plenty of ammunition, and also about 25,000 bales of cotton.",
+   "by": "William T. Sherman to Lincoln, Dec. 22, 1864",
+   "reader": "man",
+   "source": "Library of Congress"
+  },
+  {
+   "type": "atlas",
+   "say": "One of the last open ports was Wilmington, North Carolina, guarded by Fort Fisher. In January eighteen sixty five, |forty Union ships pounded the fort with more than six hundred guns. On January fifteenth, |it fell. Admiral David Porter said Wilmington was now |hermetically sealed against blockade *runners*. Late in the war, it'd become the most important port for blockade runners.",
+   "view": [
+    -80.6,
+    32.6,
+    -75.4,
+    36.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       -76.9,
+       33.4
+      ],
+      [
+       -77.7,
+       33.88
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 3,
+     "label": "Porter's fleet",
+     "date": "Jan. 1865"
+    },
+    {
+     "battle": [
+      -77.92,
+      33.97
+     ],
+     "label": "Fort Fisher",
+     "sub": "Falls Jan. 15, 1865"
+    },
+    {
+     "pin": [
+      -77.94,
+      34.23
+     ],
+     "label": "Wilmington",
+     "sub": "Sealed"
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. Naval History and Heritage Command"
+  },
+  {
+   "type": "photo",
+   "say": "That cut the Wilmington and Weldon Railroad off from the sea. The Confederacy called that line its lifeline.",
+   "item": "https://www.loc.gov/item/2013649009/",
+   "caption": "A big gun inside Fort Fisher, 1865",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "atlas",
+   "say": "By the spring of eighteen sixty five, |Lee's army was ill fed and badly clothed. On April ninth, |he met Grant in the village of Appomattox Court House, and surrendered. |And one by one, the other Confederate armies followed. They couldn't go on much longer.",
+   "view": [
+    -80.6,
+    36.0,
+    -75.8,
+    39.4
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      -77.44,
+      37.54
+     ],
+     "label": "Richmond"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       -77.4,
+       37.23
+      ],
+      [
+       -78.2,
+       37.32
+      ],
+      [
+       -78.8,
+       37.38
+      ]
+     ],
+     "kind": "soldier",
+     "tone": "gray",
+     "count": 2,
+     "label": "Lee's army"
+    },
+    {
+     "battle": [
+      -78.8,
+      37.38
+     ],
+     "label": "Appomattox",
+     "sub": "April 9, 1865",
+     "date": "April 1865"
+    },
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "blue",
+     "from": [
+      -78.8,
+      37.38
+     ],
+     "view": [
+      -104,
+      24.5,
+      -68,
+      46
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. National Park Service"
+  },
+  {
+   "type": "photo",
+   "say": "The surrender happened in the home of Wilmer and Virginia McLean. Sixteen people are known to have been there for at least part of it.",
+   "item": "https://www.loc.gov/item/2018670544/",
+   "caption": "The McLean house at Appomattox, 1865",
+   "source": "National Park Service"
+  },
+  {
+   "type": "chapter",
+   "say": "So was the old general right? |Chapter six. |The *lesson*.",
+   "number": 6,
+   "title": "The Lesson",
+   "line": "*Why it worked*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "He was wrong about plenty. |He didn't see the long, hard war that was *coming*. He'd hoped for something quicker and gentler.",
+   "lines": [
+    "Not a",
+    "*gentle war*"
+   ],
+   "source": "Encyclopedia Virginia"
+  },
+  {
+   "type": "card",
+   "say": "He didn't plan for occupying the South afterward. |And he missed how the cotton shortage could pull Britain toward *war*.",
+   "lines": [
+    "What he",
+    "*missed*"
+   ],
+   "source": "Encyclopedia Virginia"
+  },
+  {
+   "type": "list",
+   "say": "But the bones of his plan held. |The blockade. |The river. |And the squeeze on the South's *economy*.",
+   "title": "What Scott got right",
+   "points": [
+    "Blockade the coast",
+    "Take the Mississippi",
+    "Squeeze the economy"
+   ]
+  },
+  {
+   "type": "atlas",
+   "say": "Look at the whole war on one map. |The blockade around the coast. |The river, splitting the South. |Sherman's march, cutting through the middle. |And Appomattox, where it ended.",
+   "view": [
+    -102,
+    24.5,
+    -70,
+    42
+   ],
+   "held": [
+    {
+     "fill": [
+      "South Carolina",
+      "Mississippi",
+      "Florida",
+      "Alabama",
+      "Georgia",
+      "Louisiana",
+      "Texas",
+      "Virginia",
+      "Arkansas",
+      "North Carolina",
+      "Tennessee"
+     ],
+     "tone": "gray"
+    },
+    {
+     "fill": [
+      "Maine",
+      "New Hampshire",
+      "Vermont",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "District of Columbia",
+      "West Virginia",
+      "Ohio",
+      "Indiana",
+      "Illinois",
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa",
+      "Missouri",
+      "Kentucky",
+      "Kansas"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -76.0,
+       37.0
+      ],
+      [
+       -75.4,
+       35.3
+      ],
+      [
+       -77.6,
+       33.7
+      ],
+      [
+       -79.6,
+       32.6
+      ],
+      [
+       -80.8,
+       31.9
+      ],
+      [
+       -81.2,
+       30.6
+      ],
+      [
+       -80.2,
+       27.5
+      ],
+      [
+       -80.0,
+       25.5
+      ],
+      [
+       -81.6,
+       24.4
+      ],
+      [
+       -82.9,
+       27.2
+      ],
+      [
+       -84.3,
+       29.7
+      ],
+      [
+       -86.5,
+       30.2
+      ],
+      [
+       -88.1,
+       30.1
+      ],
+      [
+       -89.1,
+       29.1
+      ],
+      [
+       -90.9,
+       29.0
+      ],
+      [
+       -93.8,
+       29.6
+      ],
+      [
+       -94.7,
+       29.2
+      ],
+      [
+       -97.1,
+       27.6
+      ],
+      [
+       -97.2,
+       25.9
+      ]
+     ],
+     "tone": "blue",
+     "dash": true
+    },
+    {
+     "arrow": [
+      [
+       -89.18,
+       37.0
+      ],
+      [
+       -89.55,
+       36.3
+      ],
+      [
+       -90.07,
+       35.13
+      ],
+      [
+       -90.9,
+       34.1
+      ],
+      [
+       -91.15,
+       33.2
+      ],
+      [
+       -90.9,
+       32.35
+      ],
+      [
+       -91.4,
+       31.4
+      ],
+      [
+       -91.27,
+       30.69
+      ],
+      [
+       -91.19,
+       30.45
+      ],
+      [
+       -90.07,
+       29.95
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "arrow": [
+      [
+       -84.39,
+       33.75
+      ],
+      [
+       -83.8,
+       33.2
+      ],
+      [
+       -83.23,
+       32.95
+      ],
+      [
+       -82.3,
+       32.5
+      ],
+      [
+       -81.15,
+       32.05
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "battle": [
+      -78.8,
+      37.38
+     ],
+     "label": "Appomattox",
+     "sub": "April 9, 1865"
+    }
+   ],
+   "legend": [
+    {
+     "tone": "blue",
+     "label": "Union"
+    },
+    {
+     "tone": "gray",
+     "label": "Confederacy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. National Park Service"
+  },
+  {
+   "type": "card",
+   "say": "Winfield Scott lived to see it. He died in eighteen sixty six, |the year after the war *ended*.",
+   "lines": [
+    "He lived",
+    "*to see it*"
+   ],
+   "source": "Smithsonian Institution"
+  },
+  {
+   "type": "card",
+   "say": "They mocked his plan as slow and sleepy. |But in the end, the snake did the *squeezing*.",
+   "lines": [
+    "The snake",
+    "*won*"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more history where this came from.",
+   "text": "Thanks for watching",
+   "line": "Subscribe for more"
+  }
+ ]
+}

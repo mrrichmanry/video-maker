@@ -1,0 +1,776 @@
+{
+ "title": "Tipping Was Once Illegal in America. Here's How It Took Over.",
+ "style": "clean",
+ "hook": "myth",
+ "description": "Tip doesn't stand for To Insure Promptness. And Americans didn't always tip happily: a 1916 book called tipping un-American, Washington state banned it in 1909 and repealed the ban in 1913, and Mississippi, Arkansas, Tennessee and South Carolina had laws against it. The 1966 tip credit let employers count tips toward the minimum wage, and since 1996 the federal tipped cash wage has stayed at $2.13 an hour. In a 2023 Pew survey, 72% said tipping is expected in more places than five years earlier.\n\nSources: Anatoly Liberman, OUPblog; William R. Scott, The Itching Palm (1916); University of Washington; Congressional Research Service; U.S. Department of Labor; Pew Research Center.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "tipping",
+  "tipping culture",
+  "tipped minimum wage",
+  "$2.13",
+  "restaurant workers",
+  "Pullman porters",
+  "Fair Labor Standards Act",
+  "American history",
+  "economic history",
+  "tip screens"
+ ],
+ "thumb": [
+  "Tipping Was",
+  "Illegal",
+  "in 1909"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017842879/",
+ "scenes": [
+  {
+   "type": "card",
+   "say": "You've probably heard that the word tip stands for |To Insure *Promptness*. It's a great story. It's on posters and coffee mugs.",
+   "lines": [
+    "To Insure",
+    "*Promptness*"
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "It doesn't. The Oxford etymologist Anatoly Liberman called that one |a cock and bull *story*. Stories that turn common words into acronyms are almost always made up.",
+   "lines": [
+    "A cock and",
+    "*bull story*"
+   ],
+   "source": "Anatoly Liberman, OUPblog, 2009"
+  },
+  {
+   "type": "photo",
+   "say": "And here's the bigger myth. That Americans have always tipped, and always will.",
+   "item": "https://www.loc.gov/item/2017749766/",
+   "caption": "A waiter in Washington, D.C., 1941",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "A little over a century ago, some states made tipping illegal. |So how did a habit people called un American end up on every screen you *tap*?",
+   "lines": [
+    "Tipping was",
+    "*illegal*"
+   ],
+   "source": "University of Washington, 2022"
+  },
+  {
+   "type": "title",
+   "say": "This is the real story of the American tip. And it's stranger than you'd think.",
+   "text": "How Tipping Took Over America",
+   "line": "1909 to today"
+  },
+  {
+   "type": "chapter",
+   "say": "Let's go back to a book from nineteen sixteen. |Chapter one. |The itching *palm*.",
+   "number": 1,
+   "title": "The Itching Palm",
+   "line": "*1916*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixteen, a writer named William Scott published a whole book against tipping. |He called it The Itching *Palm*. It's a strange read today. He was furious.",
+   "lines": [
+    "The Itching",
+    "*Palm*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "One of his chapters had a blunt title. |Tipping, *un American*. He wasn't subtle.",
+   "lines": [
+    "Tipping,",
+    "*un-American*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "quote",
+   "say": "For tipping is essentially an aristocratic custom.",
+   "text": "For tipping is essentially an aristocratic custom.",
+   "by": "William R. Scott, The Itching Palm, 1916",
+   "reader": "man",
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "To Scott, tipping belonged to the old aristocracies of Europe. |Not to a *democracy*. A free citizen, he argued, shouldn't have to hold out his hand.",
+   "lines": [
+    "Not for",
+    "*a democracy*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "stat",
+   "say": "And it was already huge. Scott estimated that about |five million Americans got part of their income from *tips*. That's a lot of people depending on spare change.",
+   "kicker": "Living partly on tips",
+   "value": 5000000,
+   "label": "Americans, by Scott's estimate",
+   "tone": "gold",
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "He said that was fully ten percent of the country's entire industrial *workforce*. One in ten workers, living at least partly on the kindness of strangers.",
+   "lines": [
+    "Ten percent",
+    "*of workers*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "For context, the nineteen ten census counted about thirty eight million Americans with jobs. |Nearly three point eight million of them worked in domestic or personal *service*.",
+   "lines": [
+    "Personal",
+    "*service*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "stat",
+   "say": "His guess at the yearly total? |Somewhere between two hundred and five hundred million *dollars*. That's a lot of quarters, in a country where a quarter still meant something.",
+   "kicker": "Tips a year, 1916",
+   "value": 500,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "at the high end; at least $200M",
+   "tone": "red",
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "stat",
+   "say": "In New York City alone, he wrote, more than |a hundred thousand dollars a day went to *tips*. Every single day.",
+   "kicker": "New York, per day",
+   "value": 100000,
+   "prefix": "$",
+   "label": "in tips, by Scott's count",
+   "tone": "gold",
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "bars",
+   "say": "He even counted the tip takers city by city. About |four hundred thousand in New York, |one hundred thirty five thousand in Chicago, and |one hundred five thousand in *Philadelphia*.",
+   "title": "People who took tips, by Scott's count",
+   "items": [
+    {
+     "label": "New York",
+     "value": 400000,
+     "tone": "gold"
+    },
+    {
+     "label": "Chicago",
+     "value": 135000,
+     "tone": "teal"
+    },
+    {
+     "label": "Philadelphia",
+     "value": 105000,
+     "tone": "teal"
+    }
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "photo",
+   "say": "In New York, that included about thirty five thousand waiters, and twenty five thousand janitors. And that was just one city.",
+   "item": "https://www.loc.gov/item/2017749762/",
+   "caption": "A waiter in Washington, D.C., 1941",
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "quote",
+   "say": "Waiters and manicurists in the better-class places receive no pay from their employers.",
+   "text": "Waiters and manicurists in the better-class places receive no pay from their employers.",
+   "by": "William R. Scott, The Itching Palm, 1916",
+   "reader": "man",
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "bars",
+   "say": "Take a manicurist. Some earned just |eight dollars a week in salary. With tips, it could be |thirty five or *more*. The customers were paying most of the wage.",
+   "title": "A manicurist's week, 1916",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Salary",
+     "value": 8,
+     "tone": "red"
+    },
+    {
+     "label": "With tips",
+     "value": 35,
+     "tone": "teal"
+    }
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "So what was a normal tip back then? An etiquette guide Scott quoted said |ten percent of the bill, with ten cents as the *minimum*. Ten cents would buy a lot more then than it does now.",
+   "lines": [
+    "Ten percent,",
+    "*ten cents min*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "photo",
+   "say": "Some of the most tipped workers in America were the porters on Pullman sleeping cars. They made up the berths and looked after passengers all night.",
+   "item": "https://www.loc.gov/item/2016696467/",
+   "caption": "J. W. Mays, a Pullman porter, 1894"
+  },
+  {
+   "type": "card",
+   "say": "Scott's complaint was simple. The company already paid the porter. |So a tip meant the passenger paid twice for the same *service*. He thought that was unfair to everybody, the worker included.",
+   "lines": [
+    "Paying",
+    "*twice*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "photo",
+   "say": "Even cartoonists took aim. This magazine cover from nineteen oh one shows a Pullman porter's kick. The whole country was arguing about tips.",
+   "item": "https://www.loc.gov/item/2010651459/",
+   "caption": "The Pullman porter's \"kick,\" 1901"
+  },
+  {
+   "type": "card",
+   "say": "Ocean liners had their own rules. After a voyage of five days or more, |passengers were expected to hand out about two and a half dollars each to the ship's *servants*. Travelers complained about it constantly.",
+   "lines": [
+    "$2.50",
+    "*a passenger*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "chapter",
+   "say": "So people tried to stop it. |Chapter two. |The *bans*.",
+   "number": 2,
+   "title": "The Bans",
+   "line": "1909 to *1916*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen oh nine, Washington state passed a law that made tipping |*illegal*. Not frowned on. Not discouraged. Against the law.",
+   "lines": [
+    "Washington,",
+    "*1909*"
+   ],
+   "source": "University of Washington, 2022"
+  },
+  {
+   "type": "card",
+   "say": "According to the University of Washington, it was mostly laughed off. |Tipping went on, and the law was repealed in nineteen thirteen. People kept tipping anyway, quietly, and the law was hard to enforce.",
+   "lines": [
+    "Repealed,",
+    "*1913*"
+   ],
+   "source": "University of Washington, 2022"
+  },
+  {
+   "type": "list",
+   "say": "Other states tried too. By Scott's count, |Mississippi, |Arkansas, |Tennessee and |South Carolina all had laws against *tipping*. This wasn't one odd law in one corner of the country.",
+   "title": "States with laws against tipping",
+   "points": [
+    "*Mississippi*",
+    "*Arkansas*",
+    "*Tennessee*",
+    "*South Carolina*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "Tennessee's law was in force by nineteen sixteen. |And in the nineteen fifteen sessions alone, six legislatures took up tipping *bills*. Tipping was a real political issue.",
+   "lines": [
+    "Six",
+    "*legislatures*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "photo",
+   "say": "Hotels were a big part of the fight. This is the lobby of the Willard, in Washington, around nineteen oh four. Bellhops, doormen and waiters there all expected something.",
+   "item": "https://www.loc.gov/item/2001704545/",
+   "caption": "The Willard Hotel lobby, about 1904"
+  },
+  {
+   "type": "card",
+   "say": "Some businesses even sold the right to collect tips. |In nineteen fifteen, Illinois passed a law against selling those tipping *privileges*. Think about that. The worker paid the boss for a chance to collect tips.",
+   "lines": [
+    "Selling the",
+    "*right to tips*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "stat",
+   "say": "How valuable was that right? Scott wrote that the tipping privilege in one hotel |sold for as much as ten thousand dollars a *year*. That tells you how much money was changing hands.",
+   "kicker": "One hotel's tip rights",
+   "value": 10000,
+   "prefix": "$",
+   "label": "a year, at the top",
+   "tone": "red",
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "A hat check boy in Detroit told him he'd made twelve dollars on his very first day. |In tips, at a coat *room*. Not bad for one day.",
+   "lines": [
+    "$12",
+    "*on day one*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "But none of it stuck. Customers kept tipping, |and workers kept counting on *it*. It's hard to ban something that both sides of the counter want to keep doing.",
+   "lines": [
+    "None of it",
+    "*stuck*"
+   ],
+   "source": "University of Washington, 2022"
+  },
+  {
+   "type": "photo",
+   "say": "Every kind of service work ran on tips, right down to the kids who shined shoes on street corners. A nickel here, a dime there.",
+   "item": "https://www.loc.gov/item/2017811585/",
+   "caption": "A shoeshine boy, Columbus, Georgia, 1940"
+  },
+  {
+   "type": "card",
+   "say": "Scott had his own answer, and he put it in capital letters. |One compensation for one *service*. Pay people properly, and drop the tip.",
+   "lines": [
+    "One service,",
+    "*one payment*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "stat",
+   "say": "He even guessed what it would cost. Without tips, a Pullman passenger might pay |about a quarter more for a *berth*.",
+   "kicker": "Extra for a berth",
+   "value": 25,
+   "suffix": "¢",
+   "label": "without tips, by Scott's guess",
+   "tone": "teal",
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "card",
+   "say": "He pointed to the Statler Hotel in Buffalo, which said it could run without tips if it wanted to. |And he mentioned a group with a wonderful name. The Society for the Prevention of Useless *Giving*.",
+   "lines": [
+    "Useless",
+    "*Giving*"
+   ],
+   "source": "William R. Scott, The Itching Palm, 1916"
+  },
+  {
+   "type": "photo",
+   "say": "Some scholars see a darker reason why. University of Washington labor scholar Kim England calls tipping rooted in race and gender. It's a serious argument.",
+   "item": "https://www.loc.gov/item/2017795174/",
+   "caption": "A waiter at Hertzog's, Washington, D.C., 1941",
+   "source": "University of Washington, 2022"
+  },
+  {
+   "type": "card",
+   "say": "In her view, after emancipation, employers could pay Black workers little or nothing |and expect them to live off *tips*. It's a view some historians share, and others push back on.",
+   "lines": [
+    "Living",
+    "*off tips*"
+   ],
+   "source": "University of Washington, 2022"
+  },
+  {
+   "type": "chapter",
+   "say": "Then Washington wrote tipping into federal law. |Chapter three. |The tip *credit*.",
+   "number": 3,
+   "title": "The Tip Credit",
+   "line": "1938 to *1996*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The federal minimum wage arrived in nineteen thirty eight, with the Fair Labor Standards Act. |But it left out much of the restaurant and hotel *workforce*. Restaurants were mostly outside the rules.",
+   "lines": [
+    "Left",
+    "*out*"
+   ],
+   "source": "Congressional Research Service, 2006"
+  },
+  {
+   "type": "photo",
+   "say": "So for decades, plenty of waiters and waitresses weren't covered by the federal minimum at all. Their pay was whatever the boss offered, plus whatever customers left.",
+   "item": "https://www.loc.gov/item/2017848699/",
+   "caption": "A waitress at the Sea Grill, Washington, 1943"
+  },
+  {
+   "type": "card",
+   "say": "That changed in nineteen sixty six. They were brought in, |but with a twist called the tip *credit*. And the twist is still with us.",
+   "lines": [
+    "The tip",
+    "*credit*"
+   ],
+   "source": "Congressional Research Service, 2006"
+  },
+  {
+   "type": "share",
+   "say": "Employers could count tips toward |up to half of the minimum *wage*. So the boss could pay less, as long as tips made up the gap.",
+   "title": "The 1966 tip credit",
+   "value": 50,
+   "label": "of the minimum wage, from tips",
+   "tone": "gold",
+   "source": "Congressional Research Service, 2006"
+  },
+  {
+   "type": "card",
+   "say": "You counted as a tipped employee if you regularly got |more than twenty dollars a month in *tips*. That's not much money, even back then.",
+   "lines": [
+    "$20",
+    "*a month*"
+   ],
+   "source": "Congressional Research Service, 2006"
+  },
+  {
+   "type": "bars",
+   "say": "Congress kept adjusting the credit. It was cut to |forty five percent, then |forty percent by nineteen *eighty*. Each change meant a little more or a little less from the boss.",
+   "title": "The tip credit, as a share of the wage",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "1966",
+     "value": 50,
+     "tone": "gold"
+    },
+    {
+     "label": "1979",
+     "value": 45,
+     "tone": "teal"
+    },
+    {
+     "label": "1980",
+     "value": 40,
+     "tone": "teal"
+    }
+   ],
+   "source": "Congressional Research Service, 2006"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen eighty nine, Congress reversed course. |By nineteen ninety one, the credit was back to fifty *percent*. Rules like this swing back and forth.",
+   "lines": [
+    "Back to",
+    "*fifty*"
+   ],
+   "source": "Congressional Research Service, 2006"
+  },
+  {
+   "type": "stat",
+   "say": "Then in nineteen ninety six, Congress froze the employer's part at a flat |two dollars and thirteen cents an *hour*. That number is still on the books today.",
+   "kicker": "Tipped cash wage, 1996",
+   "value": 2.13,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "an hour, set in 1996",
+   "tone": "red",
+   "source": "Congressional Research Service, 2006"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what that means for one eight hour shift. The base pay is |about seventeen dollars. To reach the federal minimum for the day, |tips have to bring in about forty one *more*. If tips come up short, the employer owes the rest.",
+   "title": "One 8-hour shift at $2.13",
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Base pay",
+     "value": 17.04,
+     "tone": "red"
+    },
+    {
+     "label": "Tips needed",
+     "value": 40.96,
+     "tone": "gold"
+    }
+   ],
+   "source": "Our calculation, from DOL figures"
+  },
+  {
+   "type": "card",
+   "say": "That was half of the four twenty five minimum at the time. |But then the minimum went up, and the two thirteen didn't *move*.",
+   "lines": [
+    "It didn't",
+    "*move*"
+   ],
+   "source": "Congressional Research Service, 2006",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "Decades after Scott complained about them, Pullman porters were still at work, making up berths on overnight trains. The trains were faster. The tips were still part of the job.",
+   "item": "https://www.loc.gov/item/2017828610/",
+   "caption": "A Pullman porter on the Capitol Limited, 1942"
+  },
+  {
+   "type": "chapter",
+   "say": "And here's where it gets strange. |Chapter four. |*Today*.",
+   "number": 4,
+   "title": "Today",
+   "line": "The *$2.13* hour",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "As of November twenty twenty six, the federal cash wage for tipped workers is still |two dollars and thirteen *cents*. That's thirty years without a raise.",
+   "kicker": "Federal tipped wage",
+   "value": 2.13,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "an hour, as of November 2026",
+   "tone": "red",
+   "source": "U.S. Department of Labor, Nov. 2026"
+  },
+  {
+   "type": "bars",
+   "say": "The federal minimum wage is |seven twenty five. So tips are allowed to cover up to |five twelve of *it*. In other words, most of the legal minimum can come from your pocket, not the restaurant's.",
+   "title": "How $7.25 gets paid",
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Federal minimum",
+     "value": 7.25,
+     "tone": "teal"
+    },
+    {
+     "label": "Max tip credit",
+     "value": 5.12,
+     "tone": "gold"
+    }
+   ],
+   "source": "U.S. Department of Labor, Nov. 2026"
+  },
+  {
+   "type": "card",
+   "say": "If tips fall short, the employer has to make up the difference. |But the base pay itself is two thirteen. On a slow night, that guarantee is all that stands between the server and a two dollar hour.",
+   "lines": [
+    "The base:",
+    "*$2.13*"
+   ],
+   "source": "U.S. Department of Labor, Nov. 2026"
+  },
+  {
+   "type": "list",
+   "say": "Some states said no. They require the full state minimum before tips. |Alaska and California. |Minnesota and Montana. |Nevada and Oregon. And |*Washington*.",
+   "title": "Full minimum before tips",
+   "points": [
+    "*Alaska*, *California*",
+    "*Minnesota*, *Montana*",
+    "*Nevada*, *Oregon*",
+    "*Washington*"
+   ],
+   "source": "U.S. Department of Labor, Nov. 2026"
+  },
+  {
+   "type": "stat",
+   "say": "And |fifteen states use the federal two thirteen as their own cash wage for tipped *workers*. The rest fall somewhere in between.",
+   "kicker": "States at $2.13",
+   "value": 15,
+   "label": "use the federal cash wage",
+   "tone": "gold",
+   "source": "U.S. Department of Labor, Nov. 2026"
+  },
+  {
+   "type": "photo",
+   "say": "Think about that the next time you sit down at a lunch counter like this one. The tip might be most of the paycheck.",
+   "item": "https://www.loc.gov/item/2017845098/",
+   "caption": "A family at a lunch counter, Illinois, 1943"
+  },
+  {
+   "type": "stat",
+   "say": "And Americans have noticed something else. In a twenty twenty three Pew survey, |seventy two percent said tipping is expected in more places than five years *before*. And it isn't just restaurants anymore.",
+   "kicker": "Tipping expected more",
+   "value": 72,
+   "suffix": "%",
+   "label": "say it's expected in more places",
+   "tone": "gold",
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "stat",
+   "say": "Most people still tip at a sit down restaurant. |Ninety two percent said they always or often *do*. So the old habit isn't going anywhere.",
+   "kicker": "Sit-down restaurants",
+   "value": 92,
+   "suffix": "%",
+   "label": "always or often tip",
+   "tone": "teal",
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "bars",
+   "say": "Other places, less so. In the same survey, |seventy eight percent always or often tip for a haircut. For coffee, |twenty five percent. At fast casual places, |just *twelve*.",
+   "title": "Always or often tip",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Haircut",
+     "value": 78,
+     "tone": "teal"
+    },
+    {
+     "label": "Coffee",
+     "value": 25,
+     "tone": "gold"
+    },
+    {
+     "label": "Fast casual",
+     "value": 12,
+     "tone": "red"
+    }
+   ],
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "card",
+   "say": "And people aren't sure of the rules anymore. |Only a third said it's very easy to know how much to *tip*.",
+   "lines": [
+    "Only a third",
+    "*feel sure*"
+   ],
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "bars",
+   "say": "Is a tip a duty or a choice? |Twenty nine percent called it more of an obligation. |Twenty one percent, more of a choice. And |forty nine percent said it *depends*. Even Americans can't agree.",
+   "title": "Is tipping an obligation?",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Obligation",
+     "value": 29,
+     "tone": "red"
+    },
+    {
+     "label": "Choice",
+     "value": 21,
+     "tone": "teal"
+    },
+    {
+     "label": "Depends",
+     "value": 49,
+     "tone": "gold"
+    }
+   ],
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "card",
+   "say": "And for most people, it still comes down to the service. |Seventy seven percent said the quality of service is a major *factor*.",
+   "lines": [
+    "It's still",
+    "*the service*"
+   ],
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "bars",
+   "say": "But fewer tip big. |Fifty seven percent would leave fifteen percent or less for an average meal. Only |about a quarter would leave twenty percent or *more*.",
+   "title": "Tip for an average meal",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "15% or less",
+     "value": 57,
+     "tone": "gold"
+    },
+    {
+     "label": "20% or more",
+     "value": 25,
+     "tone": "teal"
+    }
+   ],
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "bars",
+   "say": "And those suggested tip screens? |Forty percent opposed businesses suggesting a tip amount. |Only twenty four percent were in *favor*.",
+   "title": "Suggested tip amounts on screens",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Oppose",
+     "value": 40,
+     "tone": "red"
+    },
+    {
+     "label": "Favor",
+     "value": 24,
+     "tone": "teal"
+    }
+   ],
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "stat",
+   "say": "And |seventy two percent opposed automatic service charges added to the *bill*. People want to decide for themselves.",
+   "kicker": "Auto service charges",
+   "value": 72,
+   "suffix": "%",
+   "label": "oppose them",
+   "tone": "red",
+   "source": "Pew Research Center, 2023 survey"
+  },
+  {
+   "type": "chapter",
+   "say": "So what does a century of tipping teach us? |Chapter five. |The *bill*.",
+   "number": 5,
+   "title": "The Bill",
+   "line": "Then and *now*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "A hundred years ago, people argued that tipping didn't belong in America. They lost that argument. Now it's built into how millions of people get paid.",
+   "item": "https://www.loc.gov/item/2018675695/",
+   "caption": "A lunch counter on Broadway, New York, 1910"
+  },
+  {
+   "type": "list",
+   "say": "Here's what the history shows. |Bans didn't work. |Federal law built tips into pay. And |the base wage hasn't moved since nineteen ninety *six*.",
+   "title": "A century of tipping",
+   "points": [
+    "Bans *didn't work*",
+    "Federal law *built tips into pay*",
+    "The base wage *froze in 1996*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "So when the screen spins around and asks for twenty percent, you're looking at a choice Congress made decades ago. And a fight that started more than a century ago.",
+   "item": "https://www.loc.gov/item/2017842879/",
+   "caption": "A waiter at John's Restaurant, New York, 1943"
+  },
+  {
+   "type": "card",
+   "say": "Whether that's fair, |and who should pay the server, is still very much up for *debate*. But now you know how we got here.",
+   "lines": [
+    "Still up",
+    "*for debate*"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more history where this came *from*.",
+   "text": "Thanks for Watching",
+   "line": "More American history soon"
+  }
+ ]
+}

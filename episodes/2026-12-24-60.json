@@ -1,0 +1,750 @@
+{
+ "title": "Why Do Americans Retire at 65? It Wasn't Bismarck.",
+ "style": "clean",
+ "hook": "question",
+ "description": "The popular story says Germany picked 65 because Bismarck was 65. In fact Germany's 1889 program started at 70, when Bismarck was 74, and dropped to 65 only in 1916. America's 1935 Committee on Economic Security, led by Frances Perkins, chose 65 because about half of the 30 state pension systems and the new Railroad Retirement System already used it, and actuaries found it affordable. Life expectancy at birth was low, but most adults reached 65 and lived years beyond it. Since the 1983 amendments, the full retirement age has risen to 67 for anyone born in 1960 or later, starting in 2027.\n\nSources: Social Security Administration history pages; Social Security Bulletin; Federal Reserve Bank of Minneapolis; Congressional Research Service.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "retirement age",
+  "Social Security",
+  "age 65",
+  "age 67",
+  "Bismarck",
+  "Frances Perkins",
+  "Townsend Plan",
+  "full retirement age",
+  "economic history",
+  "retirement planning"
+ ],
+ "thumb": [
+  "Why 65?",
+  "Now It's 67"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017796954/",
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Why sixty five? Why not sixty, or seventy? |Almost everybody plans around that number, and almost nobody knows where it came *from*.",
+   "lines": [
+    "Why",
+    "*sixty five*?"
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "You've probably heard it was a German chancellor in the eighteen eighties. |That's not quite *right*. It's one of those stories that sounds right.",
+   "lines": [
+    "Not quite",
+    "*right*"
+   ],
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "stat",
+   "say": "And the question matters right now. |In twenty twenty seven, anyone born in nineteen sixty reaches full retirement age at sixty *seven*.",
+   "kicker": "Full retirement age",
+   "value": 67,
+   "label": "for anyone born in 1960 or later",
+   "tone": "gold",
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "title",
+   "say": "So how did we get here?",
+   "text": "Why Americans Retire at 65, and Why It's Now 67",
+   "line": "1889 to 2027"
+  },
+  {
+   "type": "chapter",
+   "say": "Let's start with the story everybody tells. |Chapter one. |The *myth*.",
+   "number": 1,
+   "title": "The Myth",
+   "line": "Germany, *1889*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Germany was the first country to adopt an old age social insurance program. |That was in eighteen eighty *nine*.",
+   "lines": [
+    "Germany,",
+    "*1889*"
+   ],
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "photo",
+   "say": "The idea had come from the emperor himself, William the First. In eighteen eighty one, he wrote to the German parliament. Here's what he said.",
+   "item": "https://www.loc.gov/item/2014708359/",
+   "caption": "Emperor William I of Germany",
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "quote",
+   "say": "Those who are disabled from work by age and invalidity have a well-grounded claim to care from the state.",
+   "text": "Those who are disabled from work by age and invalidity have a well-grounded claim to care from the state.",
+   "by": "Emperor William I of Germany, 1881",
+   "reader": "man",
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "photo",
+   "say": "It was designed under Chancellor Otto von Bismarck. And here's where the famous story starts.",
+   "item": "https://www.loc.gov/item/2006675106/",
+   "caption": "A poster for a Bismarck biography, 1898",
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "card",
+   "say": "The story goes like this. Bismarck was sixty five, so he picked sixty five. |It sounds *neat*. It shows up in articles, speeches and dinner table arguments.",
+   "lines": [
+    "The story",
+    "*goes*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "But Germany didn't start at sixty five. |It set the retirement age at *seventy*.",
+   "kicker": "Germany's first age",
+   "value": 70,
+   "label": "in 1889, not 65",
+   "tone": "red",
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "stat",
+   "say": "And Bismarck himself wasn't sixty five at the time. |He was seventy *four*. He didn't need a pension. He was still running the country.",
+   "kicker": "Bismarck's age, 1889",
+   "value": 74,
+   "label": "years old",
+   "tone": "gold",
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "card",
+   "say": "Germany did lower its age to sixty five. But that came in |nineteen sixteen, twenty seven years after the program *began*. And by then, the program had been running for a generation.",
+   "lines": [
+    "Lowered in",
+    "*1916*"
+   ],
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "stat",
+   "say": "By then, Bismarck had been dead for |eighteen *years*.",
+   "kicker": "By 1916",
+   "value": 18,
+   "label": "years since Bismarck died",
+   "tone": "ink",
+   "source": "Social Security Administration, Age 65 Retirement",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "So whatever the reason for sixty five in America, |it wasn't a German chancellor's *birthday*. That story's just too good to check, so people don't.",
+   "lines": [
+    "Not his",
+    "*birthday*"
+   ],
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "card",
+   "say": "So if the number didn't come from Bismarck, |it had to come from somewhere closer to *home*. And it did.",
+   "lines": [
+    "Closer to",
+    "*home*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So where did it come from? |Chapter two. |The real *reason*.",
+   "number": 2,
+   "title": "The Real Reason",
+   "line": "1934 to *1935*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "In the early nineteen thirties, a doctor in Long Beach, California, named Francis Townsend wrote a letter to his local paper. It started a movement. His idea was simple, and it was huge.",
+   "item": "https://www.loc.gov/item/2016875923/",
+   "caption": "Dr. Francis Townsend, 1939",
+   "source": "Social Security Administration, Townsend Plan"
+  },
+  {
+   "type": "stat",
+   "say": "His plan promised every senior citizen |two hundred dollars a month, no matter what they'd earned *before*. Two hundred dollars was a lot of money in the nineteen thirties.",
+   "kicker": "The Townsend Plan",
+   "value": 200,
+   "prefix": "$",
+   "label": "a month, for every senior",
+   "tone": "gold",
+   "source": "Social Security Administration, Townsend Plan"
+  },
+  {
+   "type": "photo",
+   "say": "Supporters put signs on their cars and showed up at rallies. This one is from Columbus, Kansas, in nineteen thirty six. And its influence kept growing.",
+   "item": "https://www.loc.gov/item/2017760391/",
+   "caption": "A Townsend Plan supporter, Kansas, 1936"
+  },
+  {
+   "type": "card",
+   "say": "Economists figured that paying for it would take |half of the whole country's *income*. That's how much money it would have needed, every year.",
+   "lines": [
+    "Half the",
+    "*nation's income*"
+   ],
+   "source": "Social Security Administration, Townsend Plan"
+  },
+  {
+   "type": "photo",
+   "say": "Townsend kept at it for years. Here he is in nineteen thirty eight, appearing before a Senate committee in Washington. He didn't give up easily.",
+   "item": "https://www.loc.gov/item/2016873239/",
+   "caption": "Dr. Townsend before a Senate committee, 1938"
+  },
+  {
+   "type": "card",
+   "say": "It was never going to happen. But there's some evidence that the movement |pushed Roosevelt to put forward his own plan, *faster*.",
+   "lines": [
+    "Pushing",
+    "*Roosevelt*"
+   ],
+   "source": "Social Security Administration, Townsend Plan"
+  },
+  {
+   "type": "photo",
+   "say": "Roosevelt's plan came from a cabinet level group called the Committee on Economic Security. It was led by his secretary of labor, Frances Perkins. She was the first woman to serve in a president's cabinet.",
+   "item": "https://www.loc.gov/item/2016882609/",
+   "caption": "Frances Perkins, 1936",
+   "source": "Social Security Bulletin, 2005"
+  },
+  {
+   "type": "photo",
+   "say": "Its executive director was Edwin Witte. Here he is in nineteen thirty five, explaining the plan. His job was to turn the idea into a working plan. It wasn't easy.",
+   "item": "https://www.loc.gov/item/2016880417/",
+   "caption": "Edwin Witte, 1935"
+  },
+  {
+   "type": "card",
+   "say": "They had to pick rules that a brand new national program could live with, |possibly for *decades*.",
+   "lines": [
+    "A plan",
+    "*for decades*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "So how did they pick an age? |Not from philosophy, and not from *Europe*. The Social Security Administration's own historians say the choice was practical.",
+   "lines": [
+    "Not from",
+    "*Europe*"
+   ],
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "list",
+   "say": "They looked at what already existed in America. |Private pension plans. |State pension systems. And |the brand new railroad retirement *system*. They weren't trying to invent something new. They wanted something that'd work.",
+   "title": "What the planners looked at",
+   "points": [
+    "*Private* pension plans",
+    "*State* pension systems",
+    "*Railroad* retirement"
+   ],
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "stat",
+   "say": "There were |thirty state old age pension systems running at the *time*. Each one had to pick an age, and they didn't all agree.",
+   "kicker": "State pension systems",
+   "value": 30,
+   "label": "running in 1934",
+   "tone": "teal",
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "photo",
+   "say": "Old age assistance, run by the states, was already reaching people. In nineteen thirty six, this woman in Widtsoe, Utah, a native of Denmark, got her first check.",
+   "item": "https://www.loc.gov/item/2017771146/",
+   "caption": "First old-age assistance, Widtsoe, Utah, 1936"
+  },
+  {
+   "type": "share",
+   "say": "Roughly half of them used sixty five, |and about half used *seventy*. So sixty five wasn't a wild guess. It was already common.",
+   "title": "State systems using 65",
+   "value": 50,
+   "label": "roughly half; the rest used *70*",
+   "tone": "gold",
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "photo",
+   "say": "And the federal Railroad Retirement System, passed by Congress in nineteen thirty four, used sixty five too. That's three sources, all pointing the same way.",
+   "item": "https://www.loc.gov/item/2016874088/",
+   "caption": "The Railroad Retirement Board, 1938",
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "card",
+   "say": "Then the actuaries ran the numbers. |Sixty five produced a system that could pay for itself with modest payroll *taxes*. Seventy would have paid fewer people. Sixty would have cost a lot more.",
+   "lines": [
+    "It could",
+    "*pay for itself*"
+   ],
+   "source": "Social Security Administration, Age 65 Retirement"
+  },
+  {
+   "type": "card",
+   "say": "That was it. Not a birthday. |A practical choice that made the math *work*. And once a number like that is written into law, it sticks.",
+   "lines": [
+    "The math",
+    "*worked*"
+   ],
+   "source": "Social Security Administration, Age 65 Retirement",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "President Roosevelt signed the Social Security Act on August fourteenth, nineteen thirty five. Before that, Senator Robert Wagner of New York argued for it in front of the Senate Finance Committee.",
+   "item": "https://www.loc.gov/item/2016880428/",
+   "caption": "Senator Robert Wagner, 1935",
+   "source": "Social Security Bulletin, 2005"
+  },
+  {
+   "type": "photo",
+   "say": "The new Social Security Board had to build the whole thing from scratch, from records to offices to checks. Arthur Altmeyer was one of its first members.",
+   "item": "https://www.loc.gov/item/2016878372/",
+   "caption": "Arthur Altmeyer, Social Security Board, 1936"
+  },
+  {
+   "type": "card",
+   "say": "Townsend's supporters were disappointed. |Social Security paid nothing in nineteen thirty five, and the checks it promised were *small*. They'd hoped for much more.",
+   "lines": [
+    "Disappointed",
+    "*supporters*"
+   ],
+   "source": "Social Security Administration, Townsend Plan"
+  },
+  {
+   "type": "stat",
+   "say": "Take a worker who averaged a hundred dollars a month for forty years. |Social Security would pay about thirty five dollars a *month*.",
+   "kicker": "Example monthly benefit",
+   "value": 35,
+   "prefix": "$",
+   "label": "vs. Townsend's $200",
+   "tone": "red",
+   "source": "Social Security Administration, Townsend Plan"
+  },
+  {
+   "type": "card",
+   "say": "And you had to work under the program to qualify. |No work record, no *check*. That's still how it works today.",
+   "lines": [
+    "No work,",
+    "*no check*"
+   ],
+   "source": "Social Security Administration, Townsend Plan"
+  },
+  {
+   "type": "card",
+   "say": "It took until the nineteen fifty amendments, which raised benefits dramatically, |for the Townsend movement to really fade. Even so, it lasted in some form into the early nineteen *eighties*.",
+   "lines": [
+    "Fading,",
+    "*slowly*"
+   ],
+   "source": "Social Security Administration, Townsend Plan"
+  },
+  {
+   "type": "chapter",
+   "say": "Now, here's the second myth. |Chapter three. |Who lived to sixty *five*?",
+   "number": 3,
+   "title": "Who Got There?",
+   "line": "Life expectancy, *1930*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "You'll often hear that nobody lived long enough to collect. Life expectancy was too *low*. So the system was supposedly designed to pay almost nobody.",
+   "lines": [
+    "Nobody lived",
+    "*long enough*?"
+   ],
+   "source": "Social Security Administration, Life Expectancy"
+  },
+  {
+   "type": "bars",
+   "say": "And it's true that life expectancy at birth in nineteen thirty was |fifty eight for men and |sixty two for *women*. Those numbers sound low enough to make the whole thing look like a trick.",
+   "title": "Life expectancy at birth, 1930",
+   "items": [
+    {
+     "label": "Men",
+     "value": 58,
+     "tone": "ink"
+    },
+    {
+     "label": "Women",
+     "value": 62,
+     "tone": "teal"
+    }
+   ],
+   "source": "Social Security Administration, Life Expectancy"
+  },
+  {
+   "type": "card",
+   "say": "But that number is misleading. |It was dragged down mostly by babies and young children who died *early*.",
+   "lines": [
+    "Dragged down",
+    "*by infants*"
+   ],
+   "source": "Social Security Administration, Life Expectancy"
+  },
+  {
+   "type": "stat",
+   "say": "Here's how averages trick you. If one baby dies in its first year, and another child lives to eighty, |their average is just forty *years*. Nobody in that family died at forty.",
+   "kicker": "Average of 0 and 80",
+   "value": 40,
+   "label": "years, though nobody died at 40",
+   "tone": "gold",
+   "source": "Our example"
+  },
+  {
+   "type": "card",
+   "say": "And those children never worked, and never paid in. |What matters is what happened to the people who reached *adulthood*.",
+   "lines": [
+    "What",
+    "*really matters*"
+   ],
+   "source": "Social Security Administration, Life Expectancy"
+  },
+  {
+   "type": "bars",
+   "say": "In nineteen forty, |fifty four percent of men who reached twenty one would live to sixty five. For women, |about sixty one *percent*. So roughly half of young men would make it all the way to retirement age.",
+   "title": "Living from 21 to 65, 1940",
+   "suffix": "%",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Men",
+     "value": 53.9,
+     "tone": "ink"
+    },
+    {
+     "label": "Women",
+     "value": 60.6,
+     "tone": "teal"
+    }
+   ],
+   "source": "Social Security Administration, Life Expectancy"
+  },
+  {
+   "type": "photo",
+   "say": "Plenty of people made it. Like this couple in Greene County, Georgia, photographed in nineteen forty one. They were getting old age pension assistance.",
+   "item": "https://www.loc.gov/item/2017750974/",
+   "caption": "An old couple on old-age assistance, 1941"
+  },
+  {
+   "type": "bars",
+   "say": "And once you hit sixty five, you weren't done. |A man could expect about twelve more years. |A woman, almost fifteen. That's a real retirement, not a few months.",
+   "title": "Years left at 65, in 1940",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Men",
+     "value": 12.7,
+     "tone": "ink"
+    },
+    {
+     "label": "Women",
+     "value": 14.7,
+     "tone": "teal"
+    }
+   ],
+   "source": "Social Security Administration, Life Expectancy"
+  },
+  {
+   "type": "photo",
+   "say": "So the planners weren't betting that people would die first. Lots of them, like Bob Mullins of Penfield, Georgia, lived well past sixty five.",
+   "item": "https://www.loc.gov/item/2017796951/",
+   "caption": "Bob Mullins, Penfield, Georgia, 1941"
+  },
+  {
+   "type": "bars",
+   "say": "By nineteen ninety, those numbers had grown to |about fifteen years for men and |almost twenty for *women*. People were living longer after sixty five, not just reaching it.",
+   "title": "Years left at 65, in 1990",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Men",
+     "value": 15.3,
+     "tone": "ink"
+    },
+    {
+     "label": "Women",
+     "value": 19.6,
+     "tone": "teal"
+    }
+   ],
+   "source": "Social Security Administration, Life Expectancy"
+  },
+  {
+   "type": "bars",
+   "say": "And more people were getting there. By nineteen ninety, |seventy two percent of men who reached twenty one would live to sixty five. For women, |almost eighty four *percent*.",
+   "title": "Living from 21 to 65, 1990",
+   "suffix": "%",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Men",
+     "value": 72.3,
+     "tone": "ink"
+    },
+    {
+     "label": "Women",
+     "value": 83.6,
+     "tone": "teal"
+    }
+   ],
+   "source": "Social Security Administration, Life Expectancy"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the country did something surprising. |Chapter four. |Sixty *two*.",
+   "number": 4,
+   "title": "Sixty Two",
+   "line": "The *1950s* and 1960s",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "In the nineteen fifties, Congress let women claim a reduced benefit at sixty *two*. The check was smaller, but it came three years earlier.",
+   "lines": [
+    "Women,",
+    "*at 62*"
+   ],
+   "source": "Social Security Bulletin, 2005"
+  },
+  {
+   "type": "card",
+   "say": "In the nineteen sixties, |men got the same *option*. And a lot of them took it.",
+   "lines": [
+    "Then men,",
+    "*too*"
+   ],
+   "source": "Social Security Bulletin, 2005"
+  },
+  {
+   "type": "timeline",
+   "say": "And people used it. Here's the average age Americans actually retired. |The early fifties. |The early seventies. And |the late *nineties*. By the nineties, the typical retiree wasn't waiting until sixty five.",
+   "title": "Average retirement age, men",
+   "events": [
+    {
+     "year": "1950s",
+     "text": "About 66.9"
+    },
+    {
+     "year": "1970s",
+     "text": "About 63"
+    },
+    {
+     "year": "1990s",
+     "text": "About 62"
+    }
+   ],
+   "source": "Federal Reserve Bank of Minneapolis, 2004"
+  },
+  {
+   "type": "bars",
+   "say": "Retirement itself got longer too. A man retiring in nineteen fifty could expect about |twelve years of it. By two thousand, |about eighteen. That's half a dozen more years of checks.",
+   "title": "Expected years in retirement, men",
+   "items": [
+    {
+     "label": "1950",
+     "value": 12,
+     "tone": "ink"
+    },
+    {
+     "label": "2000",
+     "value": 18,
+     "tone": "teal"
+    }
+   ],
+   "source": "Federal Reserve Bank of Minneapolis, 2004"
+  },
+  {
+   "type": "bars",
+   "say": "For women, it went from |thirteen and a half years to |almost twenty *two*. Women tended to live longer, and still do.",
+   "title": "Expected years in retirement, women",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "1950",
+     "value": 13.6,
+     "tone": "ink"
+    },
+    {
+     "label": "2000",
+     "value": 21.7,
+     "tone": "teal"
+    }
+   ],
+   "source": "Federal Reserve Bank of Minneapolis, 2004"
+  },
+  {
+   "type": "photo",
+   "say": "That's a lot more time on the porch. And a lot more years of checks to pay for.",
+   "item": "https://www.loc.gov/item/2017796923/",
+   "caption": "Mr. and Mrs. Bob Calloway, Georgia, 1941"
+  },
+  {
+   "type": "chapter",
+   "say": "Which brings us to today. |Chapter five. |Sixty *seven*.",
+   "number": 5,
+   "title": "Sixty Seven",
+   "line": "*1983* to 2027",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "First, a quick definition. Your full retirement age is the age when you get your full monthly benefit, |with nothing taken *off*. Take it early, and the check shrinks. Wait, and it grows.",
+   "lines": [
+    "Full",
+    "*retirement age*"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen eighty three, Congress changed the rules. |The Social Security Amendments of nineteen eighty three raised the full retirement age, *slowly*. The system was short of money, and people were living longer.",
+   "lines": [
+    "The 1983",
+    "*amendments*"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "photo",
+   "say": "The rules have been rewritten many times since the first Social Security Board went to work in the nineteen thirties. This is the board in nineteen thirty nine.",
+   "item": "https://www.loc.gov/item/2016876786/",
+   "caption": "The Social Security Board, 1939"
+  },
+  {
+   "type": "card",
+   "say": "It went up step by step, from sixty five to sixty seven, |for people born from nineteen thirty eight through nineteen *sixty*. A couple of months at a time, birth year by birth year.",
+   "lines": [
+    "Step",
+    "*by step*"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "If you were born in nineteen sixty or later, your full retirement age is |sixty seven. And the first of that group reaches it in twenty twenty *seven*.",
+   "kicker": "Born 1960 or later",
+   "value": 67,
+   "label": "full retirement age, from 2027",
+   "tone": "gold",
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "card",
+   "say": "If you were born in nineteen thirty seven or earlier, |your full retirement age stayed at sixty *five*. Everyone after that got a little more time added.",
+   "lines": [
+    "Born 1937",
+    "*or earlier*"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "You can still start at sixty two. But with a full retirement age of sixty seven, you'd get |seventy percent of your full benefit. For *good*.",
+   "kicker": "Claiming at 62",
+   "value": 70,
+   "suffix": "%",
+   "label": "of the full benefit, permanently",
+   "tone": "red",
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "card",
+   "say": "So someone born in nineteen sixty who claimed at sixty two, back in twenty twenty two, |locked in a thirty percent cut for *life*. That's a choice millions of people make, and it's worth making carefully.",
+   "lines": [
+    "A cut",
+    "*for life*"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "card",
+   "say": "Waiting pays. Past your full retirement age, benefits grow eight percent for every year you hold off, |up to *seventy*.",
+   "lines": [
+    "Eight percent",
+    "*a year*"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "So if you wait until seventy, you'd get |one hundred twenty four percent of your full *benefit*. That's far more than you'd get at sixty two.",
+   "kicker": "Claiming at 70",
+   "value": 124,
+   "suffix": "%",
+   "label": "of the full benefit",
+   "tone": "teal",
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "card",
+   "say": "That works out to two thirds of one percent for every month you wait. |It applies to anyone born in nineteen forty three or *later*.",
+   "lines": [
+    "Every month",
+    "*counts*"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "photo",
+   "say": "And every change to that number lands on real people, like this couple from Greensboro, Georgia, photographed in nineteen forty one.",
+   "item": "https://www.loc.gov/item/2017796954/",
+   "caption": "Mr. and Mrs. Jucius Catlan, Georgia, 1941"
+  },
+  {
+   "type": "card",
+   "say": "And the debate isn't over. |Many proposals would raise the retirement age *again*. Some would push full retirement past sixty seven.",
+   "lines": [
+    "Raise it",
+    "*again*?"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "card",
+   "say": "Supporters point to longer lives and better health. |Opponents say those gains aren't shared evenly, by income, education, race, or *sex*. Both sides have a point, and that's why it's hard to settle.",
+   "lines": [
+    "Who gets",
+    "*the years*?"
+   ],
+   "source": "Congressional Research Service, 2026"
+  },
+  {
+   "type": "list",
+   "say": "So here's what sixty five really was. |Not Bismarck's birthday. |A copy of what states and railroads already did. And |a number that made the math *work*.",
+   "title": "Where 65 came from",
+   "points": [
+    "Not *Bismarck's* birthday",
+    "What states and railroads *already did*",
+    "A number that made *the math work*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "The math changed. People lived longer. And the number moved. |Whether it moves again is up to Congress, and to *voters*.",
+   "lines": [
+    "Will it",
+    "*move again*?"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more history where this came *from*.",
+   "text": "Thanks for Watching",
+   "line": "More American history soon"
+  }
+ ]
+}

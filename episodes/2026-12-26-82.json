@@ -1,0 +1,882 @@
+{
+ "title": "Japan Lost 4 Aircraft Carriers in One Day. It Started With a Lie About Water.",
+ "style": "clean",
+ "hook": "flashforward",
+ "description": "Six months after Pearl Harbor, the four Japanese carriers that attacked it were sunk near Midway. Using the Naval History and Heritage Command's own accounts and the National WWII Museum, this follows the codebreakers of Station Hypo and the fake water message that unmasked 'AF', the doomed torpedo squadrons, the dive bombers that arrived by coincidence, and the loss of USS Yorktown. Maps show positions approximately.",
+ "tags": [
+  "Battle of Midway",
+  "World War II",
+  "Pacific War",
+  "USS Yorktown",
+  "Station Hypo",
+  "Joseph Rochefort",
+  "codebreaking",
+  "aircraft carriers",
+  "Torpedo Squadron 8",
+  "naval history"
+ ],
+ "pronounce": {
+  "Hiryu": "hˈiɹju",
+  "Akagi": "ɑkˈɑɡi",
+  "Kaga": "kˈɑɡɑ",
+  "Soryu": "sˈoʊɹju",
+  "Nagumo": "nɑɡˈumoʊ",
+  "Yamamoto": "jɑmɑmˈoʊtoʊ",
+  "Rochefort": "ɹˈoʊʃfɚt",
+  "Arashi": "ɑɹˈɑʃi",
+  "Mikuma": "mikˈumɑ",
+  "Mogami": "moʊɡˈɑmi",
+  "McClusky": "məklˈʌski",
+  "Hammann": "hˈæmən"
+ },
+ "thumb": [
+  "4 Carriers.",
+  "1 Day."
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_is_hit_by_a_torpedo_on_4_June_1942.jpg",
+ "links": [
+  {
+   "name": "NHHC H-Gram 006-1: Midway Overview",
+   "url": "https://www.history.navy.mil/content/history/nhhc/about-us/leadership/director/directors-corner/h-grams/h-gram-006/h-006-1.html"
+  },
+  {
+   "name": "NHHC H-Gram 006-2: Intelligence, Surveillance and Reconnaissance at Midway",
+   "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-006/h-006-2.html"
+  },
+  {
+   "name": "NHHC: Turning the Tide in the Pacific, Battle of Midway",
+   "url": "https://www.history.navy.mil/content/dam/nhhc/browse-by-topic/commemorations/commemorations-toolkits/navy250/Midway.pdf"
+  },
+  {
+   "name": "National WWII Museum: Battle of Midway",
+   "url": "https://www.nationalww2museum.org/war/topics/battle-of-midway"
+  },
+  {
+   "name": "NHHC: Battle of Midway infographic",
+   "url": "https://www.history.navy.mil/content/dam/nhhc/news-and-events/multimedia%20gallery/Infographics/MIDWAY%20FINAL.pdf"
+  },
+  {
+   "name": "National Museum of the U.S. Navy: Battle of Midway",
+   "url": "https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/wwii/wwii-pacific/turning-the-japanese-tide/1942-june-battle-of-midway.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "June fifth, nineteen forty two. This is the Japanese aircraft carrier Hiryu, adrift and burning in the middle of the Pacific. A day earlier, she'd been the last Japanese carrier still in the fight.",
+   "item": "https://commons.wikimedia.org/wiki/File:Japanese_aircraft_carrier_Hiryu_burning_on_5_June_1942_(NH_73064).jpg",
+   "caption": "Hiryu burning, June 5, 1942",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "In one day, Japan would lose all |four of the big carriers it sent to Midway. All four had taken part in the attack on Pearl *Harbor*.",
+   "kicker": "Japanese carriers lost",
+   "value": 4,
+   "label": "Akagi, Kaga, Soryu, Hiryu",
+   "tone": "red",
+   "source": "National WWII Museum, Battle of Midway; NHHC, Turn"
+  },
+  {
+   "type": "card",
+   "say": "Six months earlier, those same carriers had wrecked the U S fleet. Now they were gone. |So how did a weaker Navy pull it off? It started with a lie about drinking *water*.",
+   "lines": [
+    "It started",
+    "*with a lie*"
+   ],
+   "source": "National WWII Museum, Battle of Midway; NHHC, H-Gram 006-2, "
+  },
+  {
+   "type": "title",
+   "say": "This is the Battle of Midway, from the U S Navy's own history of it.",
+   "text": "Midway",
+   "line": "June 4 to 7, 1942"
+  },
+  {
+   "type": "chapter",
+   "say": "Before the first shot, the battle was fought in a basement in Pearl Harbor. |Chapter one. |The *code*.",
+   "number": 1,
+   "title": "The Code",
+   "line": "*Station Hypo*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Navy's codebreakers at Pearl Harbor worked in the basement of the Fourteenth Naval District headquarters. They called it Station *Hypo*.",
+   "lines": [
+    "Station",
+    "*Hypo*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "photo",
+   "say": "Their leader was Commander Joseph Rochefort. His team had been working on the main Japanese naval code, which Americans called J N twenty five.",
+   "item": "https://commons.wikimedia.org/wiki/File:Joseph_rochefort.jpg",
+   "caption": "Cmdr. Joseph Rochefort",
+   "source": "NHHC, H-Gram 006-2, ISR at Midway; National WWII Museum, "
+  },
+  {
+   "type": "list",
+   "say": "And it was brutally hard work. The Navy's history says the U S |intercepted about sixty percent of Japanese naval messages. |Analyzed about forty percent. |And actually broke and read only about ten to fifteen percent, often just *fragments*.",
+   "title": "Reading Japan's mail",
+   "points": [
+    "Intercepted: about 60%",
+    "Analyzed: about 40%",
+    "Read: only 10 to 15%"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "card",
+   "say": "On May twelfth, Rochefort's team first spotted signs of a major Japanese operation in the Central Pacific. He told the fleet's intelligence officer it was really *hot*.",
+   "lines": [
+    "Really",
+    "*hot*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "card",
+   "say": "But the Japanese messages used a code name for the target. Two letters. A *F*. |Rochefort thought it was Midway, a tiny atoll at the far end of the Hawaiian chain. He needed *proof*.",
+   "lines": [
+    "What",
+    "*is AF?*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway; National WWII Museum, "
+  },
+  {
+   "type": "photo",
+   "say": "This is Midway, photographed from the air in November nineteen forty one. Two small islands inside a coral reef, with an air station, and a submarine base.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Midway_Atoll_on_24_November_1941_(80-G-451086).jpg",
+   "caption": "Midway Atoll, Nov. 24, 1941",
+   "source": "NHHC, Battle of Midway infographic"
+  },
+  {
+   "type": "card",
+   "say": "So Rochefort set a trap. He had Midway send a message by secure undersea cable, to be broadcast in the clear. It said Midway's fresh water plant had broken *down*.",
+   "lines": [
+    "The water",
+    "*trap*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "The Japanese took the bait. A decoded Japanese message reported that A F was short of water. |So A F was Midway. More decoded messages, the museum says, revealed the attack date and Japan's order of *battle*.",
+   "lines": [
+    "AF",
+    "*is Midway*"
+   ],
+   "source": "National WWII Museum, Battle of Midway; NHHC, H-Gram 006-2, "
+  },
+  {
+   "type": "atlas",
+   "say": "Japan's plan had a second part, far to the north. |An attack on the Aleutian Islands, off Alaska. |But the Navy's history says Nimitz knew the Aleutians weren't the main effort. Midway *was*.",
+   "base": "world",
+   "view": [
+    -180,
+    17,
+    -150,
+    57
+   ],
+   "held": [
+    {
+     "pin": [
+      -157.95,
+      21.35
+     ],
+     "label": "Pearl Harbor"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -179.9,
+       50
+      ],
+      [
+       -170,
+       52.5
+      ],
+      [
+       -166.5,
+       53.9
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -166.5,
+      53.9
+     ],
+     "label": "Aleutian Islands"
+    },
+    {
+     "pin": [
+      -177.37,
+      28.2
+     ],
+     "label": "Midway, the real target"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NHHC, H-Gram 006-1, Midw"
+  },
+  {
+   "type": "card",
+   "say": "And then, a week before the battle, Japan changed its code. The Navy's history says J N twenty five B became J N twenty five C. |By then, though, Hypo already knew the *plan*.",
+   "lines": [
+    "A new code,",
+    "*too late*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "card",
+   "say": "That gave Admiral Chester Nimitz a rare thing in war. A chance to be waiting. His intelligence officer, Edwin Layton, was told to think like the Japanese commander, Admiral *Yamamoto*.",
+   "lines": [
+    "Think like",
+    "*Yamamoto*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "atlas",
+   "say": "On May twenty seventh, Layton gave Nimitz his estimate. |The Japanese carriers would be found northwest of Midway, |about a hundred seventy five nautical miles out, at about six in the morning, on June *fourth*.",
+   "base": "world",
+   "view": [
+    -180,
+    24,
+    -172,
+    33
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -177.37,
+      28.2
+     ],
+     "label": "Midway"
+    },
+    {
+     "line": [
+      [
+       -177.37,
+       28.2
+      ],
+      [
+       -179.3,
+       30.6
+      ]
+     ],
+     "dash": true,
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -179.3,
+      30.6
+     ],
+     "label": "Layton's estimate"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NHHC, H-Gram 006-2, ISR "
+  },
+  {
+   "type": "card",
+   "say": "Nimitz made his own moves, too. Japan planned to send big flying boats to scout Pearl Harbor, refueling from submarines at French Frigate Shoals. Nimitz had a seaplane tender and a destroyer waiting *there*.",
+   "lines": [
+    "French Frigate",
+    "*Shoals*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "stat",
+   "say": "Japan called off that scouting mission on May thirty first. Its scouting submarines had trouble too. Japan planned on |fourteen of them, seven north of Hawaii and seven south, but the Navy says mechanical problems held the whole force *back*.",
+   "kicker": "Japan's submarine scouts",
+   "value": 14,
+   "label": "many late to their stations",
+   "tone": "ink",
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "card",
+   "say": "He was close. Nimitz later said Layton was only five degrees, five miles and five minutes *off*.",
+   "lines": [
+    "Five degrees,",
+    "*five minutes*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "Part of the reason was the weather. The Navy's history says the Japanese carriers arrived a day later than planned. Layton had allowed for the weather. The Japanese plan *hadn't*.",
+   "lines": [
+    "He planned",
+    "*for the weather*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "chapter",
+   "say": "So the Americans laid an ambush. And on the morning of June fourth, it nearly fell apart. |Chapter two. |The *morning*.",
+   "number": 2,
+   "title": "The Morning",
+   "line": "*June 4, 1942*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the board. |Midway, out at the far end of the Hawaiian chain. |Nimitz sent three carriers to a spot northeast of it, code named Point *Luck*. |And from the northwest came Japan's carrier strike *force*.",
+   "base": "world",
+   "view": [
+    -180,
+    17,
+    -150,
+    38
+   ],
+   "held": [
+    {
+     "pin": [
+      -157.95,
+      21.35
+     ],
+     "label": "Pearl Harbor"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -177.37,
+      28.2
+     ],
+     "label": "Midway"
+    },
+    {
+     "unit": [
+      [
+       -157.95,
+       21.35
+      ],
+      [
+       -165,
+       27
+      ],
+      [
+       -173.8,
+       32.0
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 3
+    },
+    {
+     "pin": [
+      -173.8,
+      32.0
+     ],
+     "label": "Point Luck"
+    },
+    {
+     "unit": [
+      [
+       -179.9,
+       34.5
+      ],
+      [
+       -179.3,
+       30.6
+      ]
+     ],
+     "kind": "ship",
+     "tone": "red",
+     "count": 4
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NHHC, H-Gram 006-1, Midw"
+  },
+  {
+   "type": "list",
+   "say": "The Navy's history lays out the odds. |Japan brought four carriers and about two hundred fifty planes. |The U S had three carriers, the Enterprise, the Hornet and the Yorktown, about two hundred thirty carrier planes, |plus more than a hundred planes on Midway *itself*.",
+   "title": "The odds, June 4",
+   "points": [
+    "Japan: 4 carriers, about 250 planes",
+    "U.S.: 3 carriers, about 230 planes",
+    "Plus over 100 planes on Midway"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview; NHHC, Turn"
+  },
+  {
+   "type": "card",
+   "say": "Japan's commander, Admiral Yamamoto, didn't know they were there. His operations order said the enemy lacked the will to *fight*.",
+   "lines": [
+    "The will",
+    "*to fight*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "card",
+   "say": "The American side had its own surprise. Admiral Bill Halsey, who normally led the Enterprise and Hornet, was sidelined. Raymond Spruance took his place. Frank Jack Fletcher commanded the *Yorktown*.",
+   "lines": [
+    "Spruance",
+    "*steps in*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "stat",
+   "say": "And this battle would be fought across huge distances. The Navy's infographic says it covered an area of the Pacific larger than the lower forty eight states. Many ships were |fifty to a hundred fifty miles *apart*.",
+   "kicker": "Distance between ships",
+   "value": 150,
+   "suffix": " mi",
+   "label": "often 50 to 150 miles apart",
+   "tone": "teal",
+   "source": "NHHC, Battle of Midway infographic"
+  },
+  {
+   "type": "card",
+   "say": "And Yamamoto himself? He was aboard the giant battleship Yamato, with the main body of his fleet, trailing hundreds of miles behind the *carriers*.",
+   "lines": [
+    "Yamamoto,",
+    "*far behind*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "card",
+   "say": "At five thirty that morning, a patrol plane spotted Japanese ships northwest of Midway. Minutes later, another saw the incoming *strike*.",
+   "lines": [
+    "5:30 a.m.:",
+    "*contact*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "quote",
+   "say": "Many planes heading Midway from three twenty degrees distant one fifty miles!",
+   "text": "Many planes heading Midway from three twenty degrees distant one fifty miles!",
+   "by": "U.S. patrol plane report, June 4, 1942",
+   "reader": "man",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway"
+  },
+  {
+   "type": "card",
+   "say": "At five fifty two, the Navy's history says, the patrol plane spotted two Japanese carriers. Word reached Fletcher, Spruance and Nimitz shortly after *six*.",
+   "lines": [
+    "Two carriers,",
+    "*found*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway"
+  },
+  {
+   "type": "stat",
+   "say": "At six thirty, Japanese carrier planes bombed Midway. The Navy's history says |a hundred eight planes made the attack. Marine anti aircraft gunners shot down eleven, and damaged fourteen *more*.",
+   "kicker": "Planes that hit Midway",
+   "value": 108,
+   "label": "11 shot down by Marine gunners",
+   "tone": "red",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway; NHHC, H-Gram 006-1, Mi"
+  },
+  {
+   "type": "card",
+   "say": "Then Midway hit back. Bombers from the island went after the Japanese carriers. |It went badly. The Navy says B seventeens dropped more than three hundred twenty bombs on Japanese ships, and didn't hit a single *one*.",
+   "lines": [
+    "320 bombs,",
+    "*zero hits*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview",
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "Midway's own planes paid heavily. |The Marine Dauntless squadron lost eight of its sixteen dive bombers. |The older Vindicators lost four of *eleven*.",
+   "title": "Midway's Marines",
+   "points": [
+    "Dauntlesses: 8 of 16 lost",
+    "Vindicators: 4 of 11 lost"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, the Japanese commander on the scene, Admiral Nagumo, had a problem. He started rearming his reserve planes for a second strike on Midway, before he learned American carriers were *there*.",
+   "lines": [
+    "Nagumo's",
+    "*problem*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "stat",
+   "say": "Spruance didn't wait. He launched his planes early, at long range. The Navy's history counts |a hundred seventeen American planes in the air, enough to deal a mortal *blow*.",
+   "kicker": "U.S. strike planes",
+   "value": 117,
+   "label": "in the air, enough to deal a mortal blow",
+   "tone": "gold",
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "card",
+   "say": "Now the American carrier planes arrived. First, the torpedo bombers. Slow, old Devastators, flying low over the water, straight at the Japanese *fleet*.",
+   "lines": [
+    "The torpedo",
+    "*planes*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview; NHHC, Turn"
+  },
+  {
+   "type": "photo",
+   "say": "This is a Devastator from Torpedo Squadron Six, taking off from the Enterprise just weeks before the battle. At Midway, waves of them faced fifteen to thirty Japanese Zero fighters each.",
+   "item": "https://commons.wikimedia.org/wiki/File:Douglas_TBD-1_Devastator_of_VT-6_taking_off_from_USS_Enterprise_(CV-6),_19_May_1942_(80370).jpg",
+   "caption": "TBD Devastator, USS Enterprise, May 1942",
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "quote",
+   "say": "if only one plane is left, I want that man to go in and get a hit.",
+   "text": "If only one plane is left, I want that man to go in and get a hit.",
+   "by": "Lt. Cmdr. John Waldron, Torpedo Squadron Eight",
+   "reader": "man",
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "card",
+   "say": "Torpedo Squadron Eight went in. Fourteen of its fifteen planes were lost. Ensign George Gay's was the last one, and his torpedo missed. He was the only survivor of that *attack*.",
+   "lines": [
+    "The only",
+    "*survivor*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "stat",
+   "say": "Across all the torpedo attacks that morning, not one torpedo hit. And of the ninety nine men in the forty two lost torpedo planes, |only three *survived*.",
+   "kicker": "Torpedo plane crews",
+   "value": 3,
+   "label": "survived, out of 99",
+   "tone": "red",
+   "source": "NHHC, H-Gram 006-1, Midway Overview",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "It looked like a disaster. But it wasn't for nothing. The Navy's history says the torpedo attacks drew off the Japanese fighters, and kept the carriers swerving, |which opened the sky *above* them.",
+   "lines": [
+    "The sky,",
+    "*wide open*"
+   ],
+   "source": "NHHC, Turning the Tide in the Pacific: Midway; NHHC, H-Gram 006-1, Mi"
+  },
+  {
+   "type": "chapter",
+   "say": "Because high above, almost by accident, the dive bombers were arriving. |Chapter three. |The *dive*.",
+   "number": 3,
+   "title": "The Dive",
+   "line": "*Late morning, June 4*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Two squadrons from the Enterprise, and one from the Yorktown, showed up over the Japanese carriers at the same time. The Navy's historian says it happened by complete *coincidence*.",
+   "lines": [
+    "By complete",
+    "*coincidence*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "card",
+   "say": "And part of the reason they found the enemy at all was a Japanese destroyer, the Arashi. Lieutenant Commander Wade McClusky followed it, and it led him and two Enterprise squadrons straight to the *carriers*.",
+   "lines": [
+    "Following",
+    "*the Arashi*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "stat",
+   "say": "The Arashi had been hunting an American submarine, the Nautilus. The Navy's history says the Nautilus fired torpedoes that missed or malfunctioned, then survived |forty two depth *charges*.",
+   "kicker": "Depth charges, Nautilus",
+   "value": 42,
+   "label": "and the submarine survived",
+   "tone": "teal",
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "photo",
+   "say": "These were S B D Dauntless dive bombers. This one is taking off from the Enterprise in May nineteen forty two. They'd tip over almost straight down, and drop their bombs at the last moment.",
+   "item": "https://commons.wikimedia.org/wiki/File:Douglas_SBD-3_Dauntless_of_VB-6_taking_off_from_USS_Enterprise_(CV-6),_19_May_1942_(80370).jpg",
+   "caption": "SBD Dauntless, USS Enterprise, May 1942",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway"
+  },
+  {
+   "type": "card",
+   "say": "The National World War Two Museum names one of the Enterprise pilots who dove on the Kaga that morning. Dusty *Kleiss*.",
+   "lines": [
+    "Dusty Kleiss,",
+    "*over the Kaga*"
+   ],
+   "source": "National WWII Museum, Battle of Midway"
+  },
+  {
+   "type": "atlas",
+   "say": "The Navy's history says Enterprise's dive bombers fatally damaged the Kaga and the Akagi. |And dive bombers from the Yorktown wrecked the Soryu. |Three carriers, burning, in the same *morning*.",
+   "base": "world",
+   "view": [
+    -180,
+    27,
+    -170,
+    34
+   ],
+   "held": [
+    {
+     "pin": [
+      -177.37,
+      28.2
+     ],
+     "label": "Midway"
+    },
+    {
+     "pin": [
+      -173.8,
+      32.0
+     ],
+     "label": "U.S. carriers"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -179.2,
+      30.9
+     ],
+     "label": "Kaga",
+     "sub": "Enterprise dive bombers"
+    },
+    {
+     "battle": [
+      -179.0,
+      30.4
+     ],
+     "label": "Akagi",
+     "sub": "Enterprise dive bombers"
+    },
+    {
+     "battle": [
+      -178.6,
+      30.8
+     ],
+     "label": "Soryu",
+     "sub": "Yorktown dive bombers"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NHHC, Turning the Tide in the "
+  },
+  {
+   "type": "card",
+   "say": "The Navy's history says the torpedo attacks had kept the Japanese carriers in constant defensive maneuvering, delaying their own counterstrike. |Now the bombs came down before they could *launch*.",
+   "lines": [
+    "Before they",
+    "*could launch*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview; NHHC, Turn"
+  },
+  {
+   "type": "card",
+   "say": "But one Japanese carrier was still untouched. The Hiryu. |And she was about to strike *back*.",
+   "lines": [
+    "One",
+    "*left*"
+   ],
+   "source": "NHHC, Turning the Tide in the Pacific: Midway",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "The battle wasn't over. And the Americans were about to pay for it. |Chapter four. |The *price*.",
+   "number": 4,
+   "title": "The Price",
+   "line": "*June 4 to 7*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "At eleven, the Hiryu launched dive bombers. The Navy's history says they disabled the Yorktown around *noon*.",
+   "lines": [
+    "11:00 a.m.:",
+    "*Hiryu strikes*"
+   ],
+   "source": "NHHC, Turning the Tide in the Pacific: Midway"
+  },
+  {
+   "type": "photo",
+   "say": "She'd only been knocked out for a while. Then, about three and a half hours later, the Hiryu's torpedo planes came in. Here they are, flying low past the Yorktown, photographed from the cruiser Pensacola.",
+   "item": "https://commons.wikimedia.org/wiki/File:Japanese_torpedo_bombers_fly_past_USS_Yorktown_(CV-5)_on_4_June_1942.jpg",
+   "caption": "Japanese torpedo planes pass USS Yorktown",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the moment a torpedo struck her.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_is_hit_by_a_torpedo_on_4_June_1942.jpg",
+   "caption": "USS Yorktown hit by a torpedo, June 4, 1942",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway",
+   "pace": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Navy's historian counts three bomb hits and two torpedo hits on the Yorktown. Her crew was ordered to abandon *ship*.",
+   "lines": [
+    "Abandon",
+    "*ship*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview; NHHC, Turn"
+  },
+  {
+   "type": "photo",
+   "say": "Here are her sailors leaving the tilting carrier, on June fourth. But the Yorktown didn't sink that day.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_being_abandonded,_4_June_1942.jpg",
+   "caption": "USS Yorktown abandoned, June 4, 1942",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway"
+  },
+  {
+   "type": "card",
+   "say": "Late that afternoon, the Americans found the Hiryu. At about five, dive bombers from the Enterprise mortally damaged her. The fourth and last Japanese carrier at Midway was *finished*.",
+   "lines": [
+    "About 5 p.m.:",
+    "*Hiryu hit*"
+   ],
+   "source": "NHHC, Turning the Tide in the Pacific: Midway; National WWII Museum, "
+  },
+  {
+   "type": "card",
+   "say": "The next day, the Navy's history says, the Japanese themselves scuttled the Akagi and the Hiryu. Their own destroyers sent them to the *bottom*.",
+   "lines": [
+    "Scuttled",
+    "*by their own*"
+   ],
+   "source": "NHHC, Turning the Tide in the Pacific: Midway; National WWII Museum, "
+  },
+  {
+   "type": "photo",
+   "say": "On June sixth, American dive bombers caught two Japanese heavy cruisers. They sank the Mikuma, and damaged the Mogami. Here's the Mikuma, burning, with a Dauntless overhead.",
+   "item": "https://commons.wikimedia.org/wiki/File:Douglas_SBD-3_Dauntless_bombers_of_VS-8_over_the_burning_Japanese_cruiser_Mikuma_on_6_June_1942.jpg",
+   "caption": "Dauntlesses over the burning Mikuma, June 6",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway"
+  },
+  {
+   "type": "card",
+   "say": "And the Yorktown? She was still afloat, and a salvage crew was trying to save her. |Then a Japanese submarine, the I one sixty eight, found her. In broad daylight, past five escorting *destroyers*.",
+   "lines": [
+    "The I-168",
+    "*finds her*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview; NHHC, Turn",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "Its torpedoes hit the Yorktown, and sank the destroyer Hammann alongside her. The Navy's history says Hammann went down in under four *minutes*.",
+   "lines": [
+    "Hammann,",
+    "*gone in minutes*"
+   ],
+   "source": "NHHC, H-Gram 006-1, Midway Overview; NHHC, Turn"
+  },
+  {
+   "type": "stat",
+   "say": "The I one sixty eight got away, badly damaged. The Navy's history says American destroyers dropped |sixty one depth charges on it, and it still *survived*.",
+   "kicker": "Depth charges, I-168",
+   "value": 61,
+   "label": "it escaped, heavily damaged",
+   "tone": "ink",
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "photo",
+   "say": "At dawn on June seventh, the Yorktown rolled over and sank.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sinking_of_the_USS_Yorktown_(CV-5)_01.jpg",
+   "caption": "USS Yorktown sinking, June 7, 1942",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway; National WWII Museum, ",
+   "pace": "slow"
+  },
+  {
+   "type": "list",
+   "say": "The National World War Two Museum gives the cost. |The United States lost three hundred seven people, about a hundred fifty aircraft, one carrier and one destroyer. |Japan lost three thousand fifty seven people, about two hundred fifty aircraft, four carriers, and a *cruiser*.",
+   "title": "The cost of Midway",
+   "points": [
+    "U.S.: 307 lost, 1 carrier, 1 destroyer",
+    "Japan: 3,057 lost, 4 carriers, 1 cruiser"
+   ],
+   "source": "National WWII Museum, Battle of Midway; NHHC, Batt"
+  },
+  {
+   "type": "card",
+   "say": "Japan also lost more than a hundred trained pilots, and more than seven hundred aircraft technicians. |But the Navy's historian argues the carriers mattered even *more*.",
+   "lines": [
+    "Pilots, and",
+    "*technicians*"
+   ],
+   "source": "National WWII Museum, Battle of Midway; NHHC, H-Gram 006-1, Mi"
+  },
+  {
+   "type": "stat",
+   "say": "Japan couldn't replace them. The Navy's historian says that after Midway, only |one new Japanese fleet carrier ever made a major action. And a U S submarine sank it in its first *battle*.",
+   "kicker": "New carriers in battle",
+   "value": 1,
+   "label": "sunk by a U.S. submarine",
+   "tone": "red",
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "quote",
+   "say": "essentially a victory of intelligence",
+   "text": "Essentially a victory of intelligence",
+   "by": "Adm. Chester Nimitz, on Midway",
+   "reader": "man",
+   "source": "NHHC, H-Gram 006-1, Midway Overview"
+  },
+  {
+   "type": "card",
+   "say": "The Navy museum calls Midway the turning point of the war in the Pacific. After it, Japan was on the defensive, and the museum says it never *recovered*.",
+   "lines": [
+    "The turning",
+    "*point*"
+   ],
+   "source": "National Museum of the U.S. Navy"
+  },
+  {
+   "type": "quote",
+   "say": "The balance of sea power in the Pacific had begun to shift.",
+   "text": "The balance of sea power in the Pacific had begun to shift.",
+   "by": "Naval History and Heritage Command",
+   "reader": "man",
+   "source": "NHHC, Turning the Tide in the Pacific: Midway"
+  },
+  {
+   "type": "card",
+   "say": "So think about how it really turned. A trap about drinking water. Torpedo crews who flew into certain death. And dive bombers who happened to arrive at the same moment, from different *directions*.",
+   "lines": [
+    "A trap, a sacrifice,",
+    "*and timing*"
+   ],
+   "source": "NHHC, H-Gram 006-2, ISR at Midway; NHHC, H-Gram 006-1, Mi",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "Four carriers that struck Pearl Harbor went to the bottom near Midway, in a single battle.",
+   "text": "The Turning Point",
+   "line": "Midway, June 1942"
+  }
+ ]
+}

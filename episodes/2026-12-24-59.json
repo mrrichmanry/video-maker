@@ -1,0 +1,723 @@
+{
+ "title": "Before 1934, You Needed 50% Down. Here's How the Modern Mortgage Was Born.",
+ "style": "clean",
+ "hook": "scene",
+ "description": "In 1933, about a thousand American home mortgages were foreclosed on an average day. Back then, a first mortgage usually needed about half the price down and ran just five to ten years, ending in a balloon payment. The Home Owners' Loan Corporation refinanced more than a million loans into 15-year loans paid down every month. The 1934 National Housing Act created the FHA, which insured 20-year, fixed-rate loans with 20% down, and Fannie Mae followed in 1938. The same era drew the HOLC maps of 239 cities that gave us the word redlining.\n\nSources: Federal Reserve Bank of St. Louis (Wheelock, 2008; FRED Blog, 2021); HUD; Fannie Mae.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "mortgage",
+  "30-year mortgage",
+  "FHA",
+  "HOLC",
+  "Fannie Mae",
+  "Great Depression",
+  "redlining",
+  "housing history",
+  "homeownership",
+  "economic history"
+ ],
+ "thumb": [
+  "50% Down",
+  "5-Year Loans",
+  "Then 1934"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017776702/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "It's nineteen thirty three. Somewhere in America, a family is about to lose its house. And they're not alone. That year, on an average day, about a thousand home mortgages were foreclosed.",
+   "item": "https://www.loc.gov/item/90712424/",
+   "caption": "A home saved by the Red Cross, 1931",
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "A |thousand homes. Every *day*. That's a whole town's worth of families, every single week.",
+   "kicker": "Foreclosures, 1933",
+   "value": 1000,
+   "label": "home mortgages, on an average day",
+   "tone": "red",
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "card",
+   "say": "And the loans behind them looked nothing like yours. |Five to ten years. Half the price, up *front*.",
+   "lines": [
+    "Nothing",
+    "*like yours*"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "photo",
+   "say": "Families who'd paid every month for years were watching it all slip away. And the people who fixed it built the kind of loan you probably have today.",
+   "item": "https://www.loc.gov/item/2017780770/",
+   "caption": "A family in front of their home, 1937"
+  },
+  {
+   "type": "title",
+   "say": "This is how the modern mortgage was born.",
+   "text": "How the Great Depression Invented the Modern Mortgage",
+   "line": "From 5 years to 30"
+  },
+  {
+   "type": "chapter",
+   "say": "First, let's look at what people had before. |Chapter one. |The old *loan*.",
+   "number": 1,
+   "title": "The Old Loan",
+   "line": "Before *1933*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Picture buying a house the way your great grandparents did. |You'd start by saving up a lot of *cash*. And not just a little.",
+   "lines": [
+    "Save up",
+    "*a lot*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "For a regular first mortgage, the down payment was usually somewhere around |half the *price*. So a family wanting a house had to have half of it, in cash, before the bank would even talk.",
+   "kicker": "Typical down payment",
+   "value": 50,
+   "suffix": "%",
+   "label": "on a first mortgage",
+   "tone": "gold",
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "Even with a second loan stacked on top, buyers couldn't get the down payment below |about a third of the *price*. And that second loan came with a catch.",
+   "lines": [
+    "A third,",
+    "*at least*"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "stat",
+   "say": "And those second and third loans weren't cheap. They charged |eighteen to twenty percent *interest*. That's credit card territory today.",
+   "kicker": "Second-loan interest",
+   "value": 20,
+   "suffix": "%",
+   "label": "18% to 20% a year",
+   "tone": "red",
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "The loan itself was short. Usually five to ten years. |And it often wasn't paid down along the *way*. You paid interest, and the big bill waited at the end.",
+   "lines": [
+    "Five to",
+    "*ten years*"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "At the end came the balloon. The whole balance, due at once. |Most people just took out a new loan to pay off the old *one*. Then they'd do it again a few years later.",
+   "lines": [
+    "Then the",
+    "*balloon*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "photo",
+   "say": "That worked fine, as long as banks were happy to keep lending. Offices like this one did a steady business. When money was easy, renewing a loan was just paperwork.",
+   "item": "https://www.loc.gov/item/2017732402/",
+   "caption": "Real estate and loan office, Ohio, 1938"
+  },
+  {
+   "type": "card",
+   "say": "Not every lender worked that way. |Savings and loans often made longer loans that were paid down over *time*. But banks and life insurance companies often made the short balloon loans.",
+   "lines": [
+    "Savings and",
+    "*loans*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "stat",
+   "say": "With rules like that, it's no surprise that America's recorded homeownership rate never went above |forty eight *percent*. Most Americans rented.",
+   "kicker": "Homeownership, at most",
+   "value": 48,
+   "suffix": "%",
+   "label": "before the 1930s",
+   "tone": "teal",
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "photo",
+   "say": "For a lot of families, owning a home took years of saving, or never happened at all. You'd rent first, save for years, and hope nothing went wrong.",
+   "item": "https://www.loc.gov/item/2017776702/",
+   "caption": "The Bollinger family, Indiana, 1938"
+  },
+  {
+   "type": "card",
+   "say": "Then came the crash. Banks failed, or stopped lending. |And when your balloon came due, there was nobody left to refinance *it*. That's how a money crisis turned into a housing crisis.",
+   "lines": [
+    "Nobody to",
+    "*refinance*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "bars",
+   "say": "Nonfarm foreclosures nearly doubled, from |about one hundred thirty five thousand in nineteen twenty nine to |more than two hundred fifty thousand in nineteen thirty *three*.",
+   "title": "Nonfarm foreclosures",
+   "items": [
+    {
+     "label": "1929",
+     "value": 134900,
+     "tone": "teal"
+    },
+    {
+     "label": "1933",
+     "value": 252400,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "stat",
+   "say": "The foreclosure rate peaked in nineteen thirty three, at |thirteen point three for every thousand *mortgages*. No year in the decade was worse.",
+   "kicker": "Foreclosure rate, 1933",
+   "value": 13.3,
+   "decimals": 1,
+   "label": "per 1,000 mortgages",
+   "tone": "red",
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "stat",
+   "say": "By January nineteen thirty four, as many as |half of all city home mortgages were behind on their *payments*. Think about that. Every other house on the block.",
+   "kicker": "Behind on payments",
+   "value": 50,
+   "suffix": "%",
+   "label": "of city mortgages, January 1934",
+   "tone": "red",
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "chapter",
+   "say": "So Washington stepped in. |Chapter two. |The *rescue*.",
+   "number": 2,
+   "title": "The Rescue",
+   "line": "*1933* to 1936",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty three, Congress created the Home Owners' Loan Corporation. |Everybody called it the H O L *C*. It wasn't a bank. It was a government agency, and it was meant to stop the bleeding.",
+   "lines": [
+    "The Home Owners'",
+    "*Loan Corporation*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "card",
+   "say": "Its job was simple to say and hard to do. Take over mortgages that were in trouble, |and turn them into loans families could actually *pay*.",
+   "lines": [
+    "Loans people",
+    "*could pay*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the H O L C's chairman, testifying before a House committee in nineteen thirty nine. It was a big job, and Congress was watching it closely.",
+   "item": "https://www.loc.gov/item/2016875518/",
+   "caption": "The HOLC's chairman before Congress, 1939"
+  },
+  {
+   "type": "card",
+   "say": "It started taking applications in August nineteen thirty three. |And the applications poured *in*. It wasn't a small program.",
+   "lines": [
+    "August",
+    "*1933*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "stat",
+   "say": "By June nineteen thirty six, it had made |just over one million *loans*. Each one was a family that didn't lose its house, at least not then.",
+   "kicker": "HOLC loans",
+   "value": 1000000,
+   "label": "made by June 1936",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "stat",
+   "say": "All together, the H O L C refinanced |three point one billion dollars of home *loans*. That's billions of dollars, in nineteen thirties money.",
+   "kicker": "Loans refinanced",
+   "value": 3.1,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "from 1933 to 1936",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "list",
+   "say": "And the new loans were different. |Fifteen years long. |Paid down a little every month. And |interest capped at five *percent*.",
+   "title": "An HOLC loan",
+   "points": [
+    "*15 years* long",
+    "Paid down *every month*",
+    "Interest capped at *5%*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "card",
+   "say": "At first, families only paid interest for the first three years. |From nineteen thirty six, the loans were reset as twelve year loans, paid down every *month*. That gave them breathing room while the economy recovered.",
+   "lines": [
+    "Twelve years,",
+    "*paid down*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "card",
+   "say": "A loan could cover up to eighty percent of the home's appraised value, |or fourteen thousand dollars, whichever was *less*. So the new loan had real limits.",
+   "lines": [
+    "80% or",
+    "*$14,000*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "share",
+   "say": "In the end, the H O L C refinanced loans on |about ten percent of all owner occupied homes outside of *farms*.",
+   "title": "Homes the HOLC refinanced",
+   "value": 10,
+   "label": "of nonfarm owner-occupied homes",
+   "tone": "teal",
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "card",
+   "say": "That's roughly |one in five of the homes that had a mortgage at *all*. In a country where most people didn't own at all, that's a huge share of the owners.",
+   "lines": [
+    "One in five",
+    "*mortgaged homes*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "card",
+   "say": "Here's how a loan like that works. Each payment covers the month's interest, plus a small slice of what you owe. |By the last payment, the house is *yours*. No giant bill at the end. No hoping the bank says yes again.",
+   "lines": [
+    "The last payment,",
+    "*it's yours*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "But a rescue isn't the same as a fix. |Chapter three. |The new *loan*.",
+   "number": 3,
+   "title": "The New Loan",
+   "line": "*1934*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "The National Housing Act of nineteen thirty four created the Federal Housing *Administration*. And it's still around today.",
+   "lines": [
+    "The Federal Housing",
+    "*Administration*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "card",
+   "say": "The F H A didn't hand out the money itself. It insured loans made by private lenders. |If a borrower defaulted, the lender was *covered*. The idea was to make banks willing to lend for longer, with less down.",
+   "lines": [
+    "Insured,",
+    "*not lent*"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "stat",
+   "say": "Borrowers paid for that insurance. |It cost half a percent a year on whatever they still *owed*.",
+   "kicker": "FHA insurance cost",
+   "value": 0.5,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "a year, on the unpaid balance",
+   "tone": "gold",
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "It covered homes for one to four families. |So a small duplex counted, not just a single house on a *lot*. Plenty of working families lived in buildings exactly like that.",
+   "lines": [
+    "One to four",
+    "*families*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, Wheelock, 2008"
+  },
+  {
+   "type": "list",
+   "say": "Here's what an F H A insured loan looked like. |Twenty years. |A fixed rate. |Paid off a little every month. And |twenty percent *down*.",
+   "title": "An FHA loan, 1934",
+   "points": [
+    "*20 years*",
+    "A *fixed* rate",
+    "Paid off *monthly*",
+    "*20%* down"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "bars",
+   "say": "Compare that to before. |Around half down for a first mortgage. Now, |twenty *percent*. Suddenly, a lot more families could think about buying.",
+   "title": "Down payment",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Before 1934",
+     "value": 50,
+     "tone": "red"
+    },
+    {
+     "label": "FHA, 1934",
+     "value": 20,
+     "tone": "teal"
+    }
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "stat",
+   "say": "The loan limit was sixteen thousand dollars. And the median home price back then was about |fifty three hundred *dollars*. So the limit covered most homes with room to spare.",
+   "kicker": "Median home price",
+   "value": 5300,
+   "prefix": "$",
+   "label": "the FHA limit was $16,000",
+   "tone": "gold",
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "bars",
+   "say": "On a fifty three hundred dollar house, half down meant |about twenty six hundred fifty dollars. Twenty percent down meant |about ten sixty. That's a big difference for a family *saving up*.",
+   "title": "Down payment on a $5,300 home",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Half down",
+     "value": 2650,
+     "tone": "red"
+    },
+    {
+     "label": "20% down",
+     "value": 1060,
+     "tone": "teal"
+    }
+   ],
+   "source": "Our calculation, from HUD figures"
+  },
+  {
+   "type": "photo",
+   "say": "Builders noticed. They put the letters right on their signs. Investigate F H A terms. Those three letters helped sell houses.",
+   "item": "https://www.loc.gov/item/2017789546/",
+   "caption": "An FHA sign, San Diego, 1941"
+  },
+  {
+   "type": "photo",
+   "say": "And these are the kind of houses those signs were selling, in San Diego, in nineteen forty one. Small, simple, and built for people who'd never owned before.",
+   "item": "https://www.loc.gov/item/2017789547/",
+   "caption": "FHA housing, San Diego, 1941"
+  },
+  {
+   "type": "card",
+   "say": "Over time, the terms got easier still. |Twenty five years, with just ten percent down, for some cheaper new *homes*. Little by little, the old rules disappeared.",
+   "lines": [
+    "Twenty five",
+    "*years*"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty eight, the government created one more agency, to buy F H A loans from lenders. |Today, you know it as Fannie *Mae*.",
+   "lines": [
+    "Fannie",
+    "*Mae*"
+   ],
+   "source": "Fannie Mae"
+  },
+  {
+   "type": "photo",
+   "say": "It started as a government agency. Its first job was buying mortgages insured by the F H A, so lenders could go out and make more. Later, it changed into a company owned partly by private shareholders.",
+   "item": "https://www.loc.gov/item/2011632166/",
+   "caption": "Fannie Mae headquarters, Washington",
+   "source": "Fannie Mae"
+  },
+  {
+   "type": "bars",
+   "say": "It worked. In the late nineteen thirties, F H A loans were twenty three percent of single family lending. By the early forties, they were |forty five *percent*.",
+   "title": "FHA share of home lending",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "1935 to 1939",
+     "value": 23,
+     "tone": "gold"
+    },
+    {
+     "label": "1940 to 1944",
+     "value": 45,
+     "tone": "teal"
+    }
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "The F H A's share moved up and down over the years. |By the nineteen eighties it had fallen to five to ten percent, and after two thousand eight it jumped back to about thirty *percent*. It matters most in hard times.",
+   "lines": [
+    "Up and down,",
+    "*for decades*"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "After World War Two, the Veterans Administration added a home loan guarantee of its own. |Fannie Mae started buying those loans *too*. Millions of veterans were coming home, and many of them wanted houses.",
+   "lines": [
+    "Then the",
+    "*VA*"
+   ],
+   "source": "Fannie Mae"
+  },
+  {
+   "type": "photo",
+   "say": "And whole new neighborhoods went up, fast. These are houses in Levittown, in nineteen fifty eight. Rows of nearly identical houses, for families buying their very first home.",
+   "item": "https://www.loc.gov/item/2018729983/",
+   "caption": "Levittown houses, 1958"
+  },
+  {
+   "type": "chapter",
+   "say": "But not everyone got the same deal. |Chapter four. |The red *lines*.",
+   "number": 4,
+   "title": "The Red Lines",
+   "line": "1935 to *1940*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Between nineteen thirty five and nineteen forty, the H O L C drew maps of |two hundred thirty nine *cities*. They were meant to show lenders where loans were safe, and where they weren't.",
+   "lines": [
+    "Maps of",
+    "*239 cities*"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "list",
+   "say": "Every neighborhood got a grade. |A, best. |B, still desirable. |C, declining. And |D, *hazardous*.",
+   "title": "The HOLC's grades",
+   "points": [
+    "*A*: best, in green",
+    "*B*: still desirable, in blue",
+    "*C*: declining, in yellow",
+    "*D*: hazardous, in red"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "card",
+   "say": "The D neighborhoods were shaded red. |That's where the word redlining comes *from*. Lenders didn't want to lend there.",
+   "lines": [
+    "Where *redlining*",
+    "comes from"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "card",
+   "say": "The grades weren't just about the houses. |They also weighed who lived in the *neighborhood*.",
+   "lines": [
+    "Who",
+    "*lived there*"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen forty one, a government photographer took this picture of a real estate office in Chicago that served Black families. It was the kind of business that served families many lenders wouldn't.",
+   "item": "https://www.loc.gov/item/2017788934/",
+   "caption": "Real estate office, Chicago, 1941"
+  },
+  {
+   "type": "card",
+   "say": "Researchers later found that the largest concentrations of Black Americans |were in the lowest graded *areas*. That's what made the red lines so damaging.",
+   "lines": [
+    "The lowest",
+    "*grades*"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen sixty, for example, Black Americans made up |only about four percent of the blue and green neighborhoods *combined*.",
+   "kicker": "Black residents, 1960",
+   "value": 4,
+   "suffix": "%",
+   "label": "of blue and green areas, combined",
+   "tone": "red",
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "card",
+   "say": "Decades later, economists matched those old maps to census data for |one hundred forty nine *cities*. They wanted to know what those grades did over the long run.",
+   "lines": [
+    "149",
+    "*cities*"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "card",
+   "say": "Until about nineteen ninety, the neighborhoods marked red |consistently had the lowest median home *values*. That's more than half a century.",
+   "lines": [
+    "The lowest",
+    "*home values*"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "And the maps didn't just sit in a drawer. They graded the risk of lending in each neighborhood, for the people deciding where to lend.",
+   "item": "https://www.loc.gov/item/2017813246/",
+   "caption": "Real estate office near Detroit, 1941",
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "card",
+   "say": "In later decades, that gap narrowed in many places. |But the lines were drawn more than eighty years ago, and they lasted a long *time*.",
+   "lines": [
+    "Lines that",
+    "*lasted*"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "card",
+   "say": "Today, the word redlining means more than those maps. |It also refers to unfair practices in home lending in *general*. And it's now illegal.",
+   "lines": [
+    "More than",
+    "*a map*"
+   ],
+   "source": "St. Louis Fed FRED Blog, 2021"
+  },
+  {
+   "type": "chapter",
+   "say": "So what does all this mean for you? |Chapter five. |Your *mortgage*.",
+   "number": 5,
+   "title": "Your Mortgage",
+   "line": "Then and *now*",
+   "mood": "light"
+  },
+  {
+   "type": "line",
+   "say": "Meanwhile, homeownership kept climbing. Forty six percent in nineteen thirty. Sixty three percent by nineteen seventy. And a peak of sixty nine percent in two thousand four. Owning a home went from something most people didn't do to something most people did.",
+   "title": "Homeownership rate",
+   "points": [
+    [
+     1930,
+     46
+    ],
+    [
+     1970,
+     63
+    ],
+    [
+     2004,
+     69
+    ],
+    [
+     2011,
+     66.1
+    ]
+   ],
+   "min": 30,
+   "max": 80,
+   "suffix": "%",
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "It slipped after the housing bust. By twenty eleven, it was sixty six point one percent. |Still far above where it was before the *thirties*.",
+   "lines": [
+    "Still",
+    "*far above*"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen eighty nine, the F H A was insuring thirty year mortgages, |with down payments as low as three *percent*. That's a long way from fifty percent down.",
+   "lines": [
+    "Thirty years,",
+    "*3% down*"
+   ],
+   "source": "HUD, FHA single-family insurance paper"
+  },
+  {
+   "type": "photo",
+   "say": "And a mortgage became something an ordinary family could walk into a bank and ask for. No balloon. No fifty percent down.",
+   "item": "https://www.loc.gov/item/2018725857/",
+   "caption": "A savings bank's mortgage room, 1953"
+  },
+  {
+   "type": "card",
+   "say": "Most of us never think about any of this. We just compare rates, sign the papers, |and pay a little every *month*.",
+   "lines": [
+    "Sign, then",
+    "*pay monthly*"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So the next time you hear about mortgage rates, remember where these loans came from. |The long term. |Paying a little every month. And |a down payment you can actually *save*.",
+   "title": "Born in the 1930s",
+   "points": [
+    "The *long* term",
+    "Paying a little *every month*",
+    "A down payment you can *save*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "None of that was normal before nineteen thirty three. |It took a crisis to invent *it*.",
+   "lines": [
+    "It took",
+    "*a crisis*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And it came with a cost. The same system that opened the door for millions of families |kept it shut for *others*. Both of those things are part of the story.",
+   "lines": [
+    "Open for some,",
+    "*shut for others*"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more history where this came *from*.",
+   "text": "Thanks for Watching",
+   "line": "More American history soon"
+  }
+ ]
+}

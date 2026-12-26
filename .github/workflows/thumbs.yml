@@ -1,0 +1,46 @@
+name: thumbs
+# Three thumbnail choices per episode (1280x720 JPG) for YouTube Test & Compare, from thumbs/spec.json.
+on:
+  workflow_dispatch:
+    inputs:
+      spec: {description: "spec file", required: false, default: "thumbs/spec.json"}
+      first: {description: "first episode number", required: false, default: "1"}
+      last: {description: "last episode number", required: false, default: "999"}
+      name: {description: "artifact name", required: false, default: "thumbnails"}
+      only: {description: "just these choices, like 37A,46A", required: false, default: ""}
+permissions:
+  contents: write
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - uses: actions/setup-node@v7
+        with: {node-version: "22", cache: npm}
+      - uses: actions/cache@v6
+        with: {path: model, key: birefnet-tiny}
+      - name: Install
+        timeout-minutes: 15
+        run: |
+          pip install -q numpy pillow opencv-python-headless onnxruntime
+          bash get_model.sh cutout
+          npm ci --no-audit --no-fund; npx remotion browser ensure
+      - name: Make
+        env: {ONLY: "${{ inputs.only }}"}
+        run: python -u thumbs.py "${{ inputs.spec }}" "${{ inputs.first }}" "${{ inputs.last }}"
+      - name: Contact sheet for checking (branch thumbs-check)
+        run: |
+          mkdir -p /tmp/chk && cp out/thumbs/_contact_sheet.jpg "/tmp/chk/sheet-${{ inputs.first }}-${{ inputs.last }}.jpg"
+          git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
+          B="thumbs-check-${{ inputs.first }}-${{ inputs.last }}"
+          git checkout -q --orphan "$B" && git rm -rq --cached . 2>/dev/null || true
+          cp /tmp/chk/*.jpg . && git add sheet-*.jpg && git commit -qm "sheet ${{ inputs.first }}-${{ inputs.last }}" && git push -qf origin "HEAD:refs/heads/$B" || true
+      - if: inputs.name != 'check'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.name }}-${{ github.run_number }}
+          path: out/thumbs/
+          retention-days: 14

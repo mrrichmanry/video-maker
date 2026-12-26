@@ -1,0 +1,729 @@
+{
+ "title": "A Bank for Freed Slaves Took In $57 Million. Then It Collapsed in 1874.",
+ "description": "Congress chartered the Freedman's Savings Bank on March 3, 1865, the same day it created the Freedmen's Bureau. By 1871 it had about 37 branches in 17 states and D.C., and over its life about 70,000 depositors put in more than $57 million, mostly in accounts of $5 to $50. After an 1870 charter change, weak oversight, mismanagement, fraud and the Panic of 1873, Frederick Douglass took over in March 1874 and called the bank a corpse. It closed on June 29, 1874. Depositors eventually got back 62% of what they were owed, but only about half of them claimed anything.\n\nSources: U.S. Treasury; Office of the Comptroller of the Currency; National Archives.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Freedman's Savings Bank",
+  "Freedman's Bank",
+  "Frederick Douglass",
+  "Reconstruction",
+  "Freedmen's Bureau",
+  "Panic of 1873",
+  "Black history",
+  "American history"
+ ],
+ "thumb": [
+  "Freedman's Bank",
+  "1874"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2011648663/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "This building in Washington, a short walk from the White House, was a bank built for freed slaves. It was a symbol of a brand new start.",
+   "item": "https://www.loc.gov/item/2011648663/",
+   "caption": "Freedman's Savings Bank, Washington, D.C.",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Over its life, somewhere between seventy thousand and more than a hundred thousand people |opened accounts *there*. The government's own figures don't agree on the exact number. Many of them had been enslaved only a few years before.",
+   "lines": [
+    "Tens of",
+    "*thousands*"
+   ],
+   "source": "U.S. Treasury, Life of Freedman's Bank"
+  },
+  {
+   "type": "stat",
+   "say": "Together they put in more than |fifty-seven million *dollars*. Most of it came in small amounts, a few dollars at a time.",
+   "kicker": "Total deposits",
+   "value": 57,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "more than",
+   "tone": "teal",
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "Then, less than ten years after it opened, |the bank *closed*.",
+   "lines": [
+    "Closed",
+    "*1874*"
+   ],
+   "source": "U.S. Treasury, Freedman's Bank Demise"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it happened. |The promise. |The growth. |The fall. And |what was *left*. It's a story about trust, and what happens when nobody's watching the money.",
+   "title": "The Freedman's Bank",
+   "points": [
+    "The *promise*",
+    "The *growth*",
+    "The *fall*",
+    "What was *left*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It started at the very end of the Civil War. |The |*promise*.",
+   "number": 1,
+   "title": "The promise",
+   "line": "*1865*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "When the war ended, there were about four million freed people |across the South and the District of *Columbia*. They were free, but most of them didn't have land, savings or a way to protect what they earned.",
+   "lines": [
+    "Four million",
+    "*freed*"
+   ],
+   "source": "U.S. Treasury, The Freedman's Savings Bank"
+  },
+  {
+   "type": "card",
+   "say": "Large numbers of freed people had gone on the Union Army's *payroll*. |For the first time, they had wages of their *own*. And wages could be saved, if there was somewhere safe to keep them.",
+   "lines": [
+    "Wages",
+    "*of their own*"
+   ],
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "photo",
+   "say": "Some lived in camps like this one, Freedman's Village in Virginia. It was a fresh start, but it started with almost nothing.",
+   "item": "https://www.loc.gov/item/2014645761/",
+   "caption": "Freedman's Village, Virginia"
+  },
+  {
+   "type": "card",
+   "say": "On January twenty-seventh, eighteen sixty-five, |a man named John W. Alvord met in New York with about twenty *philanthropists*. The war wasn't even over yet.",
+   "lines": [
+    "A meeting",
+    "*in New York*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "Their idea was a savings bank, |a safe place for freed people to keep their *money*. If people could save, they could buy land, start businesses and build a future.",
+   "lines": [
+    "A savings",
+    "*bank*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "photo",
+   "say": "Senator Charles Sumner of Massachusetts helped get the bill in front of Congress. He was one of the strongest voices against slavery in the Senate.",
+   "item": "https://www.loc.gov/item/2017660445/",
+   "caption": "Senator Charles Sumner"
+  },
+  {
+   "type": "card",
+   "say": "On March third, eighteen sixty-five, |Congress created the Freedmen's Bureau. And on the same day, it chartered the Freedman's Savings *Bank*. So the bank and the Bureau were born together, and they'd work side by side.",
+   "lines": [
+    "March 3",
+    "*1865*"
+   ],
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "photo",
+   "say": "President Abraham Lincoln signed it into law. The next day, he was sworn in for his second term. Six weeks later, he was dead.",
+   "item": "https://www.loc.gov/item/00650929/",
+   "caption": "Lincoln's second inauguration, March 4, 1865"
+  },
+  {
+   "type": "card",
+   "say": "The bank opened for business in New York on April fourth, eighteen sixty-*five*. The Civil War was only days from ending.",
+   "lines": [
+    "Open for",
+    "*business*"
+   ],
+   "source": "U.S. Treasury, Life of Freedman's Bank"
+  },
+  {
+   "type": "photo",
+   "say": "The Freedmen's Bureau was set up inside the War Department, to help the people who'd just been freed. It had a huge job.",
+   "item": "https://www.loc.gov/item/92514996/",
+   "caption": "The Freedmen's Bureau, 1868"
+  },
+  {
+   "type": "photo",
+   "say": "It handed out food to the old and the sick. Many people had nothing when the war ended.",
+   "item": "https://www.loc.gov/item/2009633700/",
+   "caption": "Freedmen's Bureau issuing rations, 1866"
+  },
+  {
+   "type": "card",
+   "say": "And the Bureau helped spread the word about the new *bank*. With the Bureau behind it, tens of thousands of people signed up.",
+   "lines": [
+    "Spread",
+    "*the word*"
+   ],
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "photo",
+   "say": "It ran schools, like this one in Richmond, Virginia.",
+   "item": "https://www.loc.gov/item/98510871/",
+   "caption": "The Misses Cooke's school room, Richmond"
+  },
+  {
+   "type": "chapter",
+   "say": "And people came. |The |*growth*.",
+   "number": 2,
+   "title": "The growth",
+   "line": "1865 to *1871*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "Within a few years, it had |nineteen branches and twenty-three thousand *depositors*. And it kept growing.",
+   "kicker": "Branches, early on",
+   "value": 19,
+   "label": "and 23,000 depositors",
+   "tone": "teal",
+   "source": "U.S. Treasury, Life of Freedman's Bank"
+  },
+  {
+   "type": "card",
+   "say": "Between eighteen sixty-five and eighteen seventy-one, |the bank opened about thirty-seven branch *offices*. That's a lot of growth, in a very short time.",
+   "lines": [
+    "Thirty-seven",
+    "*branches*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "stat",
+   "say": "They were spread across |seventeen states, plus the District of *Columbia*.",
+   "kicker": "States with a branch",
+   "value": 17,
+   "label": "plus D.C.",
+   "tone": "teal",
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "photo",
+   "say": "This was the branch in Beaufort, South Carolina. Branches like this one opened wherever there were freed people saving money.",
+   "item": "https://www.loc.gov/item/2016645520/",
+   "caption": "Freedman's Bank, Beaufort, S.C."
+  },
+  {
+   "type": "bars",
+   "say": "The accounts were small. Most of them held |between five and fifty *dollars*. These weren't rich people. But together, those small savings added up to millions.",
+   "title": "A typical account",
+   "items": [
+    {
+     "label": "Smallest typical",
+     "value": 5,
+     "tone": "teal"
+    },
+    {
+     "label": "Largest typical",
+     "value": 50,
+     "tone": "gold"
+    }
+   ],
+   "prefix": "$",
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "card",
+   "say": "You could open an account with as little as five cents. |And once you had a dollar, you earned *interest*. That made it easy for almost anyone to start saving.",
+   "lines": [
+    "Five cents",
+    "*to start*"
+   ],
+   "source": "U.S. Treasury, Life of Freedman's Bank"
+  },
+  {
+   "type": "photo",
+   "say": "It was money from people who were just starting out. Here are freed people and their teachers in Beaufort. They saved what they could.",
+   "item": "https://www.loc.gov/item/2013648978/",
+   "caption": "Freedmen and teachers, Beaufort, S.C."
+  },
+  {
+   "type": "card",
+   "say": "People used their savings to buy homes, land, farm animals and *tools*. For people who'd just been freed, that was a big deal.",
+   "lines": [
+    "Homes, land",
+    "*and tools*"
+   ],
+   "source": "U.S. Treasury, Life of Freedman's Bank"
+  },
+  {
+   "type": "photo",
+   "say": "And here's a freedmen's school on Edisto Island, South Carolina. Learning and saving went together. Both were ways to build a future.",
+   "item": "https://www.loc.gov/item/2010647918/",
+   "caption": "Freedmen's school, Edisto Island, S.C."
+  },
+  {
+   "type": "photo",
+   "say": "Churches and schools banked there too, including Howard University. Here's a primary school for freedmen in Vicksburg, Mississippi. It was becoming a pillar of the community.",
+   "item": "https://www.loc.gov/item/2023632559/",
+   "caption": "School for freedmen, Vicksburg, Mississippi"
+  },
+  {
+   "type": "card",
+   "say": "The bank also helped community groups, |like the Saint Elizabeth Home for Colored *Children*. And the Orphan Aid Society of Saint Francis Xavier Church.",
+   "lines": [
+    "Helping",
+    "*the community*"
+   ],
+   "source": "U.S. Treasury, The Freedman's Savings Bank"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen sixty-seven, the bank moved its headquarters |from New York City to *Washington*. It was a big step for a young bank.",
+   "lines": [
+    "To",
+    "*Washington*"
+   ],
+   "source": "U.S. Treasury, Freedman's Bank Demise"
+  },
+  {
+   "type": "photo",
+   "say": "And it built a splendid new headquarters on Lafayette Square, near the statue of Andrew Jackson. It was a big, impressive building. Maybe too impressive.",
+   "item": "https://www.loc.gov/item/2006679471/",
+   "caption": "Jackson statue, Lafayette Square"
+  },
+  {
+   "type": "stat",
+   "say": "The building and its furniture cost more than |two hundred thousand *dollars*. That's a lot of money to spend, when your customers are saving five dollars at a time.",
+   "kicker": "Cost of the headquarters",
+   "value": 200000,
+   "prefix": "$",
+   "label": "more than",
+   "tone": "red",
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "stat",
+   "say": "By eighteen seventy-four, |nearly half of the bank's employees were African American. Most of them were cashiers, the top officials at the *branches*.",
+   "kicker": "Black employees, 1874",
+   "value": 50,
+   "suffix": "%",
+   "label": "nearly",
+   "tone": "teal",
+   "source": "U.S. Treasury, Life of Freedman's Bank"
+  },
+  {
+   "type": "card",
+   "say": "At first, the bank made its money by investing in government bonds. |They were safe, but they didn't pay much *interest*. That kept the money safe, but it didn't earn much.",
+   "lines": [
+    "Safe, but",
+    "*slow*"
+   ],
+   "source": "U.S. Treasury, Life of Freedman's Bank"
+  },
+  {
+   "type": "photo",
+   "say": "But there was a problem. Congress was supposed to keep an eye on the bank, and it barely paid attention. Nobody was really checking what the bank did with its money.",
+   "item": "https://www.loc.gov/item/2006678345/",
+   "caption": "View of Washington City, 1871"
+  },
+  {
+   "type": "card",
+   "say": "Regular national banks weren't allowed to make real estate loans at all. |And this bank answered to Congress, not to the bank *regulators*. So the people who knew the most about bank safety had no power over it.",
+   "lines": [
+    "Answering",
+    "*to Congress*"
+   ],
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "card",
+   "say": "Then, in eighteen seventy, |Congress changed the bank's charter, and let it make loans backed by real *estate*. Looking back, that change helped bring the bank down.",
+   "lines": [
+    "The rules",
+    "*change*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "quote",
+   "say": "The black man's cow, but the white man's milk.",
+   "text": "The black man's cow, but the white man's milk.",
+   "by": "Frederick Douglass, on the bank",
+   "reader": "man",
+   "source": "U.S. Treasury, Freedman's Bank Demise"
+  },
+  {
+   "type": "photo",
+   "say": "That was Frederick Douglass, the famous writer and speaker. And he was right. The savings came from freed people. The profits didn't.",
+   "item": "https://www.loc.gov/item/2014645333/",
+   "caption": "Frederick Douglass, 1868"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the whole economy cracked. |The |*fall*.",
+   "number": 3,
+   "title": "The fall",
+   "line": "1873 to *1874*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The trouble started in Europe, where the stock market *crashed*. |Investors there started dumping their American railroad *bonds*. There were suddenly more bonds for sale than anyone wanted.",
+   "lines": [
+    "It starts",
+    "*in Europe*"
+   ],
+   "source": "U.S. Treasury, Financial Panic of 1873"
+  },
+  {
+   "type": "photo",
+   "say": "In September eighteen seventy-three, panic hit Wall Street. People ran to pull their money out of banks. It was a huge financial panic, and it spread fast.",
+   "item": "https://www.loc.gov/item/2002723398/",
+   "caption": "Run on the Fourth National Bank, 1873"
+  },
+  {
+   "type": "card",
+   "say": "One of the biggest banks in New York, Jay Cooke and Company, |had bet heavily on railroads. It went *bankrupt*. When it fell, the whole country felt it.",
+   "lines": [
+    "Jay Cooke",
+    "*goes broke*"
+   ],
+   "source": "U.S. Treasury, Financial Panic of 1873"
+  },
+  {
+   "type": "photo",
+   "say": "The New York Stock Exchange even shut its doors. When the biggest players are scared, everyone else gets scared too.",
+   "item": "https://www.loc.gov/item/99614016/",
+   "caption": "Closing the Stock Exchange, Sept. 20, 1873"
+  },
+  {
+   "type": "card",
+   "say": "Most of the Freedman's Bank's investments lost their value, |or became completely *worthless*.",
+   "lines": [
+    "Worthless",
+    "*investments*"
+   ],
+   "source": "U.S. Treasury, Freedman's Bank Demise"
+  },
+  {
+   "type": "stat",
+   "say": "The panic spread to Washington, Pennsylvania, Virginia and Georgia. Nationwide, at least |one hundred banks *failed*. And one of the banks in trouble was the Freedman's Bank.",
+   "kicker": "Banks that failed",
+   "value": 100,
+   "label": "at least",
+   "tone": "red",
+   "source": "U.S. Treasury, Financial Panic of 1873"
+  },
+  {
+   "type": "photo",
+   "say": "Runs spread from bank to bank. This one hit the Union Trust Company in New York. And the Freedman's Bank had nothing solid left to fall back on.",
+   "item": "https://www.loc.gov/item/90707111/",
+   "caption": "Run on the Union Trust Company, 1873"
+  },
+  {
+   "type": "card",
+   "say": "The panic wasn't the only problem. |There was overexpansion, mismanagement, abuse and outright *fraud*. The bank had grown too fast, and the people running it hadn't run it well.",
+   "lines": [
+    "Outright",
+    "*fraud*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "One board member, Henry Cooke, also worked for his family's banking business, |and the bank's money was used to help that *business*. That's a conflict of interest, and it hurt the people the bank was supposed to protect.",
+   "lines": [
+    "A conflict",
+    "*of interest*"
+   ],
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "photo",
+   "say": "The bank examiners worked for the Comptroller of the Currency, an office created in eighteen sixty-three. This is that office decades later, in nineteen oh nine. It got involved after most of the damage was done.",
+   "item": "https://www.loc.gov/item/93502904/",
+   "caption": "Office of the Comptroller, 1909"
+  },
+  {
+   "type": "card",
+   "say": "A bank examiner, Charles Meigs, warned about the bank in February eighteen seventy-three and again in February eighteen seventy-four. |By the time Congress really looked, it was too *late*. Nobody acted on the warnings in time.",
+   "lines": [
+    "Too",
+    "*late*"
+   ],
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "card",
+   "say": "In March eighteen seventy-four, the trustees asked Frederick Douglass |to take over from the bank's president, John *Alvord*. He was one of the most respected men in the country.",
+   "lines": [
+    "Douglass",
+    "*takes over*"
+   ],
+   "source": "U.S. Treasury, Freedman's Bank Demise"
+  },
+  {
+   "type": "photo",
+   "say": "Douglass believed in the bank, and he wanted everyone to see it. He thought it could still be saved.",
+   "item": "https://www.loc.gov/item/2004671911/",
+   "caption": "Frederick Douglass, about 1870"
+  },
+  {
+   "type": "stat",
+   "say": "So he put in |ten thousand dollars of his own *money*. That's a lot of money, especially in eighteen seventy-four.",
+   "kicker": "Douglass's own deposit",
+   "value": 10000,
+   "prefix": "$",
+   "label": "to show his faith",
+   "tone": "gold",
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "But once he saw the real numbers, he knew. |About six weeks after he took the job, he told Congress to shut it *down*. It was beyond saving.",
+   "lines": [
+    "Shut it",
+    "*down*"
+   ],
+   "source": "U.S. Treasury, Freedman's Bank Demise"
+  },
+  {
+   "type": "quote",
+   "say": "Married to a corpse.",
+   "text": "Married to a corpse.",
+   "by": "Frederick Douglass, on running the bank",
+   "reader": "man",
+   "source": "U.S. Treasury, Freedman's Bank Demise"
+  },
+  {
+   "type": "card",
+   "say": "On June twentieth, eighteen seventy-four, |Congress passed a law to put a three-member board in charge of the bank's *assets*.",
+   "lines": [
+    "Three",
+    "*commissioners*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "Then, on June twenty-ninth, |the trustees voted to close the *bank*. The doors were shut for good.",
+   "lines": [
+    "Closed",
+    "*June 29, 1874*"
+   ],
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "stat",
+   "say": "It left about |sixty-one thousand depositors with *losses*. Many of them were families saving a few dollars at a time.",
+   "kicker": "Depositors with losses",
+   "value": 61144,
+   "label": "depositors",
+   "tone": "red",
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "stat",
+   "say": "Their losses added up to nearly |three million *dollars*. For those families, that was a disaster.",
+   "kicker": "Money lost",
+   "value": 3,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "nearly",
+   "tone": "red",
+   "source": "Office of the Comptroller of the Currency, Freedman's Savings Bank"
+  },
+  {
+   "type": "chapter",
+   "say": "So how much did people get back? |And what was |*left*?",
+   "number": 4,
+   "title": "What was left",
+   "line": "1875 to *today*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The first payments to depositors went out on November first, eighteen seventy-*five*. That was more than a year after the bank closed.",
+   "lines": [
+    "The first",
+    "*payment*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "stat",
+   "say": "In the end, there were five payments. They added up to |sixty-two percent of what the depositors were *owed*. That's a little more than sixty cents on the dollar.",
+   "kicker": "Paid back, in the end",
+   "value": 62,
+   "suffix": "%",
+   "label": "of what was owed",
+   "tone": "gold",
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "bars",
+   "say": "But not everyone got that. Of the |sixty-one thousand people who could claim a payment, only about |thirty thousand sent in their *passbooks*. So about half of them never collected a cent.",
+   "title": "Depositors eligible vs. who claimed",
+   "items": [
+    {
+     "label": "Eligible",
+     "value": 61131,
+     "tone": "teal"
+    },
+    {
+     "label": "Sent in passbooks",
+     "value": 29996,
+     "tone": "red"
+    }
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "About half of the depositors got back roughly three fifths of their money. |The rest got *nothing*. After all those years of saving, that was the end of it.",
+   "lines": [
+    "The rest got",
+    "*nothing*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen eighty-one, |Congress got rid of the board of three *commissioners*.",
+   "lines": [
+    "Board",
+    "*abolished*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "photo",
+   "say": "Douglass himself lived until eighteen ninety-five. This portrait was taken in eighteen seventy-seven. The bank's failure was a painful chapter in a long and famous life.",
+   "item": "https://www.loc.gov/item/2017895330/",
+   "caption": "Frederick Douglass, 1877"
+  },
+  {
+   "type": "card",
+   "say": "Some depositors and their children spent more than thirty years |asking Congress to make up their *losses*. It's a long time to wait for your own money.",
+   "lines": [
+    "Thirty years",
+    "*of asking*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "But the bank left something behind that nobody expected. |Its *records*.",
+   "lines": [
+    "The",
+    "*records*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "stat",
+   "say": "The National Archives has |fifty-five volumes of those signature *records*. And forty-six more volumes of indexes to the deposit ledgers.",
+   "kicker": "Volumes of signatures",
+   "value": 55,
+   "label": "at the National Archives",
+   "tone": "teal",
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "When people opened accounts, the bank wrote down their name, account number, age, complexion and place of *birth*. It was meant to keep track of depositors. It ended up saving history.",
+   "lines": [
+    "Name, age",
+    "*birthplace*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "card",
+   "say": "Today, families use them to trace their ancestors |back to the years right after *slavery*. For many families, it's a rare record from those first years of freedom.",
+   "lines": [
+    "Family",
+    "*history*"
+   ],
+   "source": "National Archives, Prologue, The Freedman's Savings and Trust Company"
+  },
+  {
+   "type": "photo",
+   "say": "And the bank building? It's gone. The Treasury Annex was built on the same spot on Pennsylvania Avenue. So the Treasury Department sits right where the Freedman's Bank used to be.",
+   "item": "https://www.loc.gov/item/99472292/",
+   "caption": "Treasury Annex, Pennsylvania Ave. & Madison"
+  },
+  {
+   "type": "card",
+   "say": "On January seventh, two thousand sixteen, |Treasury Secretary Jacob Lew renamed it the Freedman's Bank *Building*. That was about a hundred and fifty years after the bank was founded.",
+   "lines": [
+    "A new",
+    "*name*"
+   ],
+   "source": "U.S. Treasury, Freedman's Bank Building"
+  },
+  {
+   "type": "photo",
+   "say": "This is how the Annex looked in nineteen ten.",
+   "item": "https://www.loc.gov/item/2016855312/",
+   "caption": "Treasury Annex, 1910"
+  },
+  {
+   "type": "card",
+   "say": "Black-owned banks kept going. |In Richmond, Virginia, Maggie L. Walker chartered the Saint Luke Penny Savings *Bank*.",
+   "lines": [
+    "Maggie L.",
+    "*Walker*"
+   ],
+   "source": "U.S. Treasury, The Freedman's Savings Bank"
+  },
+  {
+   "type": "card",
+   "say": "She was its first president. |And it became the longest-running African American-owned bank in the *country*. When it was finally bought by another bank in two thousand nine, it was still the longest-running.",
+   "lines": [
+    "The longest",
+    "*running*"
+   ],
+   "source": "U.S. Treasury, The Freedman's Savings Bank"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen sixty-five, the bank is chartered. |Eighteen seventy, the rules change. |Eighteen seventy-three, the panic. And |eighteen seventy-four, the bank *closes*.",
+   "title": "The Freedman's Bank, start to finish",
+   "events": [
+    {
+     "year": "1865",
+     "text": "Chartered"
+    },
+    {
+     "year": "1870",
+     "text": "Rules change"
+    },
+    {
+     "year": "1873",
+     "text": "The panic"
+    },
+    {
+     "year": "1874",
+     "text": "Closed"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Oversight matters. |Trust is fragile. And |records outlast *money*. The Freedman's Bank taught all three, and the people who paid for those lessons were the ones who could least afford it.",
+   "title": "Three lessons from the Freedman's Bank",
+   "points": [
+    "Oversight *matters*",
+    "Trust is *fragile*",
+    "Records *last*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "It was meant to be a safe place for a new start. For thousands of families, it became a lesson in who gets protected and who doesn't.",
+   "item": "https://www.loc.gov/item/2018651422/",
+   "caption": "Frederick Douglass, about 1884"
+  }
+ ]
+}
