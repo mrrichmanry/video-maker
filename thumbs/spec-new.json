@@ -1123,5 +1123,36 @@
     "item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0729).jpg"
    }
   ]
+ },
+ {
+  "n": 91,
+  "title": "It Was the Biggest Aircraft Ever Built. It Burned in Less Than a Minute.",
+  "variants": [
+   {
+    "tag": "A",
+    "lines": [
+     "GONE IN",
+     "UNDER A MINUTE"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
+    "cut": false
+   },
+   {
+    "tag": "B",
+    "lines": [
+     "WHAT LIT",
+     "THE SPARK?"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster,_1937.jpg"
+   },
+   {
+    "tag": "C",
+    "lines": [
+     "803 FEET.",
+     "ON FIRE."
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_burning.jpg"
+   }
+  ]
  }
 ]
