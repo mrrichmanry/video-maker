@@ -1,0 +1,924 @@
+{
+ "title": "Something Exploded Over Siberia With the Force of a Volcano. It Left No Crater.",
+ "style": "clean",
+ "hook": "stakes",
+ "description": "On June 30, 1908, something exploded in the sky over the Tunguska forest in Siberia, flattening some 830 square miles of trees. A man 40 miles away said it felt like his shirt caught fire. It left no crater and no confirmed fragment. Using NASA, the American Physical Society and the Smithsonian, this follows the blast, Leonid Kulik's hunt for a meteorite that wasn't there, the comet-or-asteroid debate, and what NASA is doing about the next one.",
+ "tags": [
+  "Tunguska event",
+  "Tunguska 1908",
+  "asteroid",
+  "airburst",
+  "Leonid Kulik",
+  "Siberia",
+  "planetary defense",
+  "DART mission",
+  "Chelyabinsk meteor",
+  "science mystery"
+ ],
+ "pronounce": {
+  "Tunguska": "tʊŋɡˈuskə",
+  "Kulik": "kˈulɪk",
+  "Evenki": "ɛvˈɛŋki",
+  "Semenov": "sˈɛmənɔf",
+  "Chelyabinsk": "tʃɛljˈɑbɪnsk",
+  "Dimorphos": "daɪmˈɔɹfəs",
+  "Cheko": "tʃˈɛkoʊ",
+  "Agda": "ˈɑɡdə"
+ },
+ "thumb": [
+  "No Crater.",
+  "No Trace."
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Kulik_Leonid_Alekseevich.jpg",
+ "links": [
+  {
+   "name": "NASA: 115 Years Ago, the Tunguska Asteroid Impact Event",
+   "url": "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/"
+  },
+  {
+   "name": "NASA: Tunguska Revisited, new asteroid predictions (2019)",
+   "url": "https://www.nasa.gov/solar-system/tunguska-revisited-111-year-old-mystery-impact-inspires-new-more-optimistic-asteroid-predictions/"
+  },
+  {
+   "name": "NASA Earth Observatory: A Cosmic Explosion Over Siberia",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/"
+  },
+  {
+   "name": "APS News: June 30, 1908, The Tunguska Event",
+   "url": "https://aps.org/apsnews/2018/06/tunguska-event"
+  },
+  {
+   "name": "Smithsonian: The last massive exploding meteor hit Earth in 1908",
+   "url": "https://www.smithsonianmag.com/smart-news/the-last-massive-exploding-meteor-hit-earth-in-1908-leveling-800-square-miles-of-forest-18916251/"
+  },
+  {
+   "name": "NASA History Office: Asteroid and comet impact hazards",
+   "url": "https://www.hq.nasa.gov/office/pao/History/impact.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "NASA's best models say it hit with the force of |ten to thirty million tons of TNT. Over a forest in Siberia, on a summer morning in nineteen *oh eight*.",
+   "kicker": "Tunguska, June 30, 1908",
+   "value": 30,
+   "suffix": " megatons",
+   "label": "NASA Ames estimate: 10 to 30",
+   "tone": "red",
+   "source": "NASA Ames, Tunguska Revisited (2019)",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "It flattened millions of trees. It left no crater, and no confirmed piece of whatever caused it. |And NASA says something this size hits Earth about once every thousand *years*.",
+   "lines": [
+    "Millions of trees.",
+    "*No crater.*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event; NASA Ames,"
+  },
+  {
+   "type": "card",
+   "say": "So what exploded over Tunguska? And what happens when the next one comes? |Because this time, it might not be over an empty *forest*.",
+   "lines": [
+    "What",
+    "*exploded?*"
+   ],
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "title",
+   "say": "This is the Tunguska event, the biggest cosmic impact in recorded history, and the mystery it left behind.",
+   "text": "The Tunguska Blast",
+   "line": "Siberia, June 30, 1908"
+  },
+  {
+   "type": "chapter",
+   "say": "It started at about a quarter past seven in the morning. |Chapter one. |The *flash*.",
+   "number": 1,
+   "title": "The Flash",
+   "line": "*7:15 a.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "This is central Siberia. Thick forest, rivers, and hardly any people. |The blast came near the Stony Tunguska River. |A farmer named Sergei Semenov was about forty miles away, eating *breakfast*.",
+   "base": "world",
+   "view": [
+    86,
+    52,
+    118,
+    68
+   ],
+   "held": [
+    {
+     "fill": [
+      "Russia"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "text": [
+      96,
+      63.6
+     ],
+     "label": "Central Siberia",
+     "tone": "white",
+     "size": 30
+    },
+    {
+     "battle": [
+      101.9,
+      60.9
+     ],
+     "label": "The blast",
+     "sub": "June 30, 1908"
+    },
+    {
+     "pin": [
+      102.3,
+      60.35
+     ],
+     "label": "Semenov, about 40 mi"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NASA Ames,; APS News"
+  },
+  {
+   "type": "quote",
+   "say": "Suddenly the sky appeared like it was split in two, high above the forest",
+   "text": "Suddenly the sky appeared like it was split in two, high above the forest",
+   "by": "Sergei Semenov, eyewitness, about 40 miles away",
+   "reader": "man",
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "quote",
+   "say": "At that moment, I felt a great wave of heat as if my shirt had caught fire.",
+   "text": "At that moment, I felt a great wave of heat as if my shirt had caught fire.",
+   "by": "Sergei Semenov",
+   "reader": "man",
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "stat",
+   "say": "Then the blast hit him. The American Physical Society says it threw him several feet from his chair. And he was |about forty miles *away*.",
+   "kicker": "Semenov's distance",
+   "value": 40,
+   "suffix": " miles",
+   "label": "thrown from his chair",
+   "tone": "red",
+   "source": "APS News, June 30, 1908: The Tunguska Event",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "Think about that. He wasn't anywhere near it. He was forty miles off, sitting at his table, and it still felt like his clothes were burning. |So what was it like at the *center*?",
+   "lines": [
+    "And that's",
+    "*forty miles out*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "Closer in were the Evenki, reindeer herders who lived in the forest. |NASA says they saw a fireball trailing smoke, and a flash brighter than the *Sun*.",
+   "lines": [
+    "Brighter",
+    "*than the Sun*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "photo",
+   "say": "People nearest the blast were thrown into the air and knocked unconscious. Their homes were damaged, or destroyed. Hundreds of reindeer were killed. This larch, from the zone, still carries the burn.",
+   "item": "https://commons.wikimedia.org/wiki/File:Moscow_State_University_Tunguska_event_2014-01_1389528699.JPG",
+   "caption": "Larch from the blast zone, Moscow State U.",
+   "source": "NASA History, 115 Years Ago: The Tunguska Event; Smithsonian Magazine,"
+  },
+  {
+   "type": "card",
+   "say": "And yet, here's what's strange. The Smithsonian says there's no direct evidence that any person *died*. |The forest was that *empty*.",
+   "lines": [
+    "No confirmed",
+    "*deaths*"
+   ],
+   "source": "Smithsonian Magazine, Feb. 15, 2013"
+  },
+  {
+   "type": "stat",
+   "say": "The ground shook too. The American Physical Society says seismometers around the world registered it, in some places as high as |five point oh on the Richter *scale*.",
+   "kicker": "Richter scale, in places",
+   "value": 5,
+   "label": "registered around the world",
+   "tone": "red",
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "atlas",
+   "say": "And the shock went much further. |Seismic instruments recorded it hundreds of miles away. |Barometers picked up the pressure wave as far away as *England*. |NASA's Ames team says shock waves were detected around the *world*.",
+   "base": "world",
+   "view": [
+    -15,
+    35,
+    130,
+    72
+   ],
+   "held": [],
+   "steps": [
+    {
+     "battle": [
+      101.9,
+      60.9
+     ],
+     "label": "Tunguska"
+    },
+    {
+     "arrow": [
+      [
+       101.9,
+       60.9
+      ],
+      [
+       70,
+       58
+      ],
+      [
+       35,
+       55
+      ],
+      [
+       5,
+       52.5
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -1.5,
+      52.5
+     ],
+     "label": "England"
+    },
+    {
+     "text": [
+      55,
+      41
+     ],
+     "label": "Felt around the world",
+     "tone": "white",
+     "size": 28
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NASA History; Smithsonian Magazine,"
+  },
+  {
+   "type": "card",
+   "say": "Then the nights went strange. |Dense, high clouds caught sunlight from below the horizon. The Smithsonian says people as far away as Asia could reportedly read a newspaper outdoors, as late as *midnight*.",
+   "lines": [
+    "Reading",
+    "*at midnight*"
+   ],
+   "source": "Smithsonian Magazine, Feb. 15, 2013"
+  },
+  {
+   "type": "list",
+   "say": "It wasn't just Asia. The American Physical Society says |night skies glowed for days over Asia and Europe. |And in the U S, two observatories recorded months of hazier *air*.",
+   "title": "What the world noticed",
+   "points": [
+    "Night skies glowing over Europe",
+    "Months of hazy air, recorded in the U.S."
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "You'd think it would've been the biggest news story on Earth. It wasn't. |NASA says media attention was brief inside Russia, and much less outside *it*.",
+   "lines": [
+    "Barely",
+    "*in the news*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "And then, almost nobody went to look. |For nearly twenty years, no scientist reached the place where it *happened*.",
+   "lines": [
+    "Nobody",
+    "*went to look*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "chapter",
+   "say": "Why wait twenty years? Because the world was falling apart. |Chapter two. |The *hunter*.",
+   "number": 2,
+   "title": "The Hunter",
+   "line": "*Leonid Kulik*",
+   "mood": "slow"
+  },
+  {
+   "type": "timeline",
+   "say": "NASA says it was the timing. |First came World War One. |Then the Russian Revolution. |Then a civil *war*.",
+   "title": "Why nobody came",
+   "events": [
+    {
+     "year": "1914",
+     "text": "World War One"
+    },
+    {
+     "year": "1917",
+     "text": "Russian Revolution"
+    },
+    {
+     "year": "1918",
+     "text": "Civil war"
+    }
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "And the Evenki had their own reason to keep people away. |The American Physical Society says they blamed Agda, the thunder god, and treated the site as sacred. They guarded it from *outsiders*.",
+   "lines": [
+    "The thunder",
+    "*god*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "photo",
+   "say": "Then came this man. Leonid Kulik, a mineralogist with the Soviet Academy of Sciences. He was convinced there's a giant iron meteorite lying out there in the forest.",
+   "item": "https://commons.wikimedia.org/wiki/File:Kulik_Leonid_Alekseevich.jpg",
+   "caption": "Leonid Kulik",
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "His first try, in nineteen twenty one, failed. NASA says he couldn't reach the site. The terrain wouldn't let him *through*.",
+   "lines": [
+    "1921:",
+    "*turned back*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event; APS News"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty seven, he tried again. This time, Evenki hunters guided him in. |Nineteen years after the blast, he finally walked into the *zone*.",
+   "lines": [
+    "1927:",
+    "*he gets in*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event; NASA History"
+  },
+  {
+   "type": "photo",
+   "say": "This is what he found. Trees, knocked flat, lying side by side, all pointing the same way. Like someone had combed the forest.",
+   "item": "https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg",
+   "caption": "Felled trees, Kulik expedition",
+   "source": "NASA History, 115 Years Ago: The Tunguska Event",
+   "look": "full"
+  },
+  {
+   "type": "atlas",
+   "say": "Farther out, the trees lay in a radial pattern. |Every one of them pointing away from a center. |So Kulik walked to the center. That's where the crater should've *been*.",
+   "base": "world",
+   "view": [
+    100.6,
+    60.45,
+    103.2,
+    61.35
+   ],
+   "held": [
+    {
+     "arrow": [
+      [
+       101.9,
+       60.9
+      ],
+      [
+       102.5,
+       60.6
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "arrow": [
+      [
+       101.9,
+       60.9
+      ],
+      [
+       101.2,
+       61.15
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       101.9,
+       60.9
+      ],
+      [
+       102.6,
+       61.15
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "arrow": [
+      [
+       101.9,
+       60.9
+      ],
+      [
+       101.1,
+       60.65
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "battle": [
+      101.9,
+      60.9
+     ],
+     "label": "The center",
+     "sub": "where the crater should be"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Pattern drawn approximately. APS News"
+  },
+  {
+   "type": "card",
+   "say": "At the center, the trees were still standing. |NASA says they had broken branches, no bark, and signs of burning. A dead forest, still on its *feet*.",
+   "lines": [
+    "Still",
+    "*standing*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "He'd come for a meteorite. What he'd found was a forest knocked down by something that wasn't *there*.",
+   "lines": [
+    "Nothing",
+    "*there*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event; APS News"
+  },
+  {
+   "type": "stat",
+   "say": "There was no crater. |And no meteorite. NASA says he found no physical evidence of the asteroid at *all*.",
+   "kicker": "Craters found",
+   "value": 0,
+   "label": "and no meteorite",
+   "tone": "red",
+   "source": "NASA History, 115 Years Ago: The Tunguska Event; APS News"
+  },
+  {
+   "type": "card",
+   "say": "Kulik didn't give up. On later trips, the American Physical Society says, he found small boggy pits, and thought they were craters. |He drained one, called the Suslov crater. At the bottom was an old tree *stump*.",
+   "lines": [
+    "The crater",
+    "*that wasn't*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "A stump that old meant the hole was there before the blast. Not a crater. Just a *bog*. |The meteorite he'd hoped for wasn't *there*.",
+   "lines": [
+    "Just",
+    "*a bog*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "photo",
+   "say": "He also took the first aerial photographs of the zone. This one, from the swamps of the Tunguska, dates from about nineteen thirty.",
+   "item": "https://commons.wikimedia.org/wiki/File:Тунгус_метеорит_Топи_Тунгуски_до14сент1930_ВС1931.JPG",
+   "caption": "Tunguska swamps, c. 1930",
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "Those aerial prints survived. The original negatives didn't. |The American Physical Society says they were destroyed in nineteen seventy five, in a Soviet effort to get rid of old nitrate *film*.",
+   "lines": [
+    "The negatives,",
+    "*destroyed*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "chapter",
+   "say": "So how big was it, really? Chapter three. |The *damage*.",
+   "number": 3,
+   "title": "The Damage",
+   "line": "*830 square miles*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In the nineteen fifties and sixties, survey teams mapped the whole zone, from the air and on the ground. |NASA says the damage made a shape like a *butterfly*.",
+   "lines": [
+    "A butterfly",
+    "*of fallen trees*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "stat",
+   "say": "That butterfly covered |about eight hundred thirty square miles. NASA says millions of trees came down, out to twenty two miles from the *center*.",
+   "kicker": "Forest flattened",
+   "value": 830,
+   "suffix": " sq mi",
+   "label": "millions of trees",
+   "tone": "gold",
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "photo",
+   "say": "To picture that, here's the zone of forest destruction laid over Washington, D C. It would cover the whole city, and then some.",
+   "item": "https://commons.wikimedia.org/wiki/File:Tunguska_and_Washington,_DC_(4092451981).jpg",
+   "caption": "Tunguska's blast zone over Washington, D.C.",
+   "source": "Lunar and Planetary Institute, CC BY 2.0"
+  },
+  {
+   "type": "photo",
+   "say": "Or over Los Angeles. The Lunar and Planetary Institute made these comparisons. It's an area NASA once put at about the size of Rhode Island.",
+   "item": "https://commons.wikimedia.org/wiki/File:Tunguska_and_Los_Angeles_(4093217182).jpg",
+   "caption": "The same zone over Los Angeles",
+   "source": "Lunar and Planetary Institute; NASA"
+  },
+  {
+   "type": "card",
+   "say": "And the fires. An older NASA history says they burned for *weeks*.",
+   "lines": [
+    "Fires",
+    "*for weeks*"
+   ],
+   "source": "NASA History Office, Asteroid and Comet Impact Hazards"
+  },
+  {
+   "type": "photo",
+   "say": "These are slices of larch trees that lived through it, now in a museum at Moscow State University. You can still see the burn marks from that morning.",
+   "item": "https://commons.wikimedia.org/wiki/File:Moscow_State_University_Tunguska_event_2014-01_1389528710.JPG",
+   "caption": "Burned larch, Moscow State University",
+   "source": "Artyom Svetlov, CC BY 4.0"
+  },
+  {
+   "type": "stat",
+   "say": "NASA's Ames team ran more than fifty million combinations of size, speed and makeup through computer models. Their best fit was a stony body, coming in at about |thirty four thousand miles an *hour*.",
+   "kicker": "Entry speed",
+   "value": 34000,
+   "suffix": " mph",
+   "label": "NASA Ames best fit",
+   "tone": "ink",
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "card",
+   "say": "Between a hundred sixty four and two hundred sixty two feet across, by that estimate. Other NASA estimates go a little smaller. |Something the size of a big office building, moving at that *speed*.",
+   "lines": [
+    "A building,",
+    "*at 34,000 mph*"
+   ],
+   "source": "NASA Ames, Tunguska Revisited (2019); NASA History"
+  },
+  {
+   "type": "stat",
+   "say": "And it never touched the ground. NASA's Ames team says it broke up somewhere between six and |nine miles up. The heat and pressure tore it apart in the *air*.",
+   "kicker": "Breakup altitude",
+   "value": 9,
+   "suffix": " miles",
+   "label": "6 to 9 miles up, NASA Ames",
+   "tone": "teal",
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "card",
+   "say": "The Ames team compared the energy to the nineteen eighty eruption of Mount St. Helens. |A volcano's worth of power, released in the sky, in a *moment*.",
+   "lines": [
+    "Mount St. Helens,",
+    "*in the sky*"
+   ],
+   "source": "NASA Ames, Tunguska Revisited (2019)",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "NASA says it came in at an angle of about thirty degrees, judging by the trail it left. |A shallow dive, not a straight *drop*.",
+   "lines": [
+    "A thirty degree",
+    "*dive*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "chapter",
+   "say": "But a rock or an iceball? For a century, scientists have argued. |Chapter four. |The *suspects*.",
+   "number": 4,
+   "title": "The Suspects",
+   "line": "*Comet or asteroid?*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Suspect number one was a comet. |The American Physical Society says British astronomer F J W Whipple proposed it in nineteen *thirty*.",
+   "lines": [
+    "Suspect one:",
+    "*a comet*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "list",
+   "say": "It explained a lot. An icy comet |could vaporize in the air, |it'd leave no crater, |and its dust might light up the sky, which fit those glowing *nights*.",
+   "title": "Why a comet fit",
+   "points": [
+    "It could vaporize in the air",
+    "It would leave no crater",
+    "Its dust might light the night"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "In twenty ten, an expedition with ground penetrating radar even suggested a large mass of ice formed that Suslov pit. |But critics say a comet would've broken apart before it got that *low*.",
+   "lines": [
+    "Too fragile",
+    "*to get that low?*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "Suspect number two was a stony asteroid. |And today, NASA says, most scientists *favor* it.",
+   "lines": [
+    "Suspect two:",
+    "*an asteroid*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "One two thousand one study modeled the orbit and gave |an eighty three percent chance the object came from the asteroid *belt*.",
+   "kicker": "Asteroid-belt odds",
+   "value": 83,
+   "suffix": "%",
+   "label": "2001 orbit modeling",
+   "tone": "gold",
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "That's where it came from. The second clue was hiding in the trees. |In twenty thirteen, an analysis of fragments and tree resin from the site found materials common to rocky *asteroids*.",
+   "lines": [
+    "Rock,",
+    "*in the resin*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "But NASA is careful. Tiny particles that hint at something from space were found. |They couldn't be conclusively linked to the *blast*.",
+   "lines": [
+    "A hint,",
+    "*not proof*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "atlas",
+   "say": "And then there's Lake Cheko, a small lake near the center of the zone. |Some researchers think a falling fragment carved it. NASA's Earth Observatory says other teams dispute that, and direct evidence is still *elusive*.",
+   "base": "world",
+   "view": [
+    100.6,
+    60.45,
+    103.2,
+    61.35
+   ],
+   "held": [
+    {
+     "battle": [
+      101.9,
+      60.9
+     ],
+     "label": "Epicenter"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      101.86,
+      60.96
+     ],
+     "label": "Lake Cheko"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NASA Earth Observatory, A Cosmic Explosion Over"
+  },
+  {
+   "type": "card",
+   "say": "So after more than a century, there's still no crater anyone agrees on, and no piece of the thing anyone can hold up. |The best answer is a stony asteroid. The proof is still *missing*.",
+   "lines": [
+    "Best answer,",
+    "*no proof*"
+   ],
+   "source": "NASA Earth Observatory, A Cosmic Explosion Over Siberia; NASA History",
+   "pace": "slow"
+  },
+  {
+   "type": "list",
+   "say": "Compare it with other impacts NASA lists. |Meteor Crater in Arizona, nearly a mile wide. |Chicxulub in Mexico, a hundred twenty five miles wide, from a six mile asteroid. |Tunguska, no crater at *all*.",
+   "title": "Impacts compared",
+   "points": [
+    "Meteor Crater, Arizona: about a mile wide",
+    "Chicxulub, Mexico: 125 miles wide",
+    "Tunguska: no crater"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "chapter",
+   "say": "Now the part that matters for you. |Chapter five. |The *next one*.",
+   "number": 5,
+   "title": "The Next One",
+   "line": "*Planetary defense*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "This is the Tunguska area today, seen by the Landsat eight satellite in July twenty twenty four. NASA says it shows no visible sign of the blast. Just healthy forest, marshes and rivers.",
+   "item": "https://commons.wikimedia.org/wiki/File:A_Cosmic_Explosion_Over_Siberia_(154488_-_russia_tunguskablast_oli_20240706).jpg",
+   "caption": "Tunguska area, Landsat 8, July 2024",
+   "source": "NASA Earth Observatory, A Cosmic Explosion Over Siberia"
+  },
+  {
+   "type": "quote",
+   "say": "Tunguska is the largest cosmic impact witnessed by modern humans",
+   "text": "Tunguska is the largest cosmic impact witnessed by modern humans",
+   "by": "David Morrison, NASA Ames",
+   "reader": "man",
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "card",
+   "say": "And Morrison added that it's the kind of impact we're likely to have to protect against in the *future*.",
+   "lines": [
+    "The kind we'll",
+    "*have to stop*"
+   ],
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "card",
+   "say": "We got a small preview in twenty thirteen, over Chelyabinsk, Russia. |NASA says that asteroid was only about the size of a five story building. It broke up about fifteen miles *up*.",
+   "lines": [
+    "2013:",
+    "*Chelyabinsk*"
+   ],
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "stat",
+   "say": "It still blew out roughly |a million windows, and injured more than a thousand *people*.",
+   "kicker": "Chelyabinsk, 2013",
+   "value": 1000,
+   "suffix": "+",
+   "label": "people injured",
+   "tone": "red",
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "card",
+   "say": "That was a small one. NASA says objects that size can hit every ten to a hundred years. |Tunguska was far *bigger*.",
+   "lines": [
+    "That was",
+    "*the small one*"
+   ],
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "stat",
+   "say": "Here's the good news. The Ames team's models suggest Tunguska sized impacts come about once every |thousand years, not every few centuries, as had been *thought*.",
+   "kicker": "Tunguska-size impacts",
+   "value": 1000,
+   "suffix": " years",
+   "label": "about once a millennium",
+   "tone": "teal",
+   "source": "NASA Ames, Tunguska Revisited (2019)"
+  },
+  {
+   "type": "card",
+   "say": "But once every thousand years isn't never. And next time, it might not be over an empty *forest*.",
+   "lines": [
+    "Not",
+    "*never*"
+   ],
+   "source": "NASA Ames, Tunguska Revisited (2019)",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "So NASA started fighting back. In twenty sixteen, it set up a Planetary Defense Coordination Office, to find and track asteroids that come near *Earth*.",
+   "lines": [
+    "Planetary",
+    "*defense*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says that office tracks near Earth objects that come within thirty million miles of Earth's orbit. And the list keeps growing. By June twenty twenty five, NASA's database had |more than thirty eight thousand *entries*.",
+   "kicker": "Near-Earth objects",
+   "value": 38000,
+   "suffix": "+",
+   "label": "in NASA's database, June 2025",
+   "tone": "gold",
+   "source": "NASA History, 115 Years Ago: The Tunguska Event; NASA Earth Observatory"
+  },
+  {
+   "type": "stat",
+   "say": "That same month, the new Vera C Rubin Observatory announced |two thousand one hundred four new asteroids from its first look at the sky. Seven of them were near Earth *objects*.",
+   "kicker": "Rubin's first look",
+   "value": 2104,
+   "label": "new asteroids, 7 near Earth",
+   "tone": "ink",
+   "source": "NASA Earth Observatory, A Cosmic Explosion Over Siberia"
+  },
+  {
+   "type": "card",
+   "say": "And in twenty twenty two, it tested something that sounds like a movie. NASA crashed a spacecraft called DART into a small asteroid named Dimorphos, about five hundred feet wide, at about fourteen thousand miles an *hour*.",
+   "lines": [
+    "DART:",
+    "*hit it*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just for show. The whole point is that if the next Tunguska is on its way, we won't hear about it from a farmer eating *breakfast*. We'll see it coming, and maybe give it a *push*.",
+   "lines": [
+    "See it,",
+    "*then push it*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "stat",
+   "say": "It worked. NASA says the hit shortened Dimorphos's orbit around its bigger partner asteroid by |thirty three *minutes*.",
+   "kicker": "Orbit change, DART",
+   "value": 33,
+   "suffix": " min",
+   "label": "Sept. 26, 2022",
+   "tone": "teal",
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "quote",
+   "say": "A collision of a NEO with Earth is the only natural disaster we now know how humanity could completely prevent",
+   "text": "A collision of a NEO with Earth is the only natural disaster we now know how humanity could completely prevent",
+   "by": "Lindley Johnson, NASA Planetary Defense Officer",
+   "reader": "man",
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "The United Nations even made June thirtieth, the anniversary of Tunguska, International Asteroid *Day*.",
+   "lines": [
+    "June 30:",
+    "*Asteroid Day*"
+   ],
+   "source": "NASA History, 115 Years Ago: The Tunguska Event"
+  },
+  {
+   "type": "card",
+   "say": "Think about that morning one more time. A man eating breakfast, forty miles away, feeling like his shirt was on fire. |In nineteen oh eight, nobody saw it coming. Next time, we might.",
+   "lines": [
+    "Next time,",
+    "*we'll see it coming*"
+   ],
+   "source": "APS News, June 30, 1908: The Tunguska Event; NASA History",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "It came out of a clear sky, and it left no trace but the trees.",
+   "text": "No Crater",
+   "line": "Tunguska, Siberia, 1908"
+  }
+ ]
+}

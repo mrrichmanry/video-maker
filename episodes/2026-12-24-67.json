@@ -1,0 +1,1314 @@
+{
+ "title": "Both Engines Died Over New York. All 155 People Survived. Here's How.",
+ "style": "clean",
+ "hook": "scene",
+ "description": "On January 15, 2009, US Airways Flight 1549 hit a flock of Canada geese at about 2,800 feet over the Bronx and lost almost all thrust in both engines. Animated maps follow the glide from LaGuardia down the Hudson, the cockpit calls, the science of the bird strike and the water landing, and how three flight attendants and the ferry crews got all 155 people out, all from the NTSB and FAA record and the crew's own testimony to Congress.",
+ "tags": [
+  "Miracle on the Hudson",
+  "Flight 1549",
+  "Sully",
+  "Sullenberger",
+  "Hudson River",
+  "bird strike",
+  "NTSB",
+  "aviation",
+  "plane landing",
+  "true story"
+ ],
+ "thumb": [
+  "Both Engines",
+  "Gone"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_1).jpg",
+ "links": [
+  {
+   "name": "NTSB: Loss of thrust in both engines and ditching on the Hudson River (DCA09MA026)",
+   "url": "https://www.ntsb.gov/investigations/Pages/DCA09MA026.aspx"
+  },
+  {
+   "name": "NTSB accident report AAR-10/03 (hosted by the FAA)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2025-04/usair_a320.pdf"
+  },
+  {
+   "name": "FAA Lessons Learned: US Airways Flight 1549",
+   "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N160US"
+  },
+  {
+   "name": "U.S. House hearing: US Airways Flight 1549 accident (Feb. 24, 2009)",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg47866/html/CHRG-111hhrg47866.htm"
+  },
+  {
+   "name": "Natural Earth map data (public domain)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "atlas",
+   "say": "January fifteenth, two thousand nine. Three twenty seven in the afternoon. |An Airbus full of people is climbing out of LaGuardia Airport in New York, |on its way to Charlotte. It's about two thousand eight hundred feet over the *Bronx*.",
+   "base": "us",
+   "view": [
+    -74.16,
+    40.68,
+    -73.78,
+    40.93
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       -73.925,
+       40.92
+      ],
+      [
+       -73.94,
+       40.885
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.995,
+       40.79
+      ],
+      [
+       -74.01,
+       40.76
+      ],
+      [
+       -74.015,
+       40.73
+      ],
+      [
+       -74.02,
+       40.7
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -74.05,
+      40.8
+     ],
+     "label": "Hudson River",
+     "tone": "blue",
+     "size": 30
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -73.874,
+      40.777
+     ],
+     "label": "LaGuardia",
+     "date": "3:27 p.m."
+    },
+    {
+     "line": [
+      [
+       -73.874,
+       40.777
+      ],
+      [
+       -73.862,
+       40.792
+      ],
+      [
+       -73.872,
+       40.815
+      ],
+      [
+       -73.9,
+       40.85
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -73.9,
+      40.85
+     ],
+     "label": "Flight 1549"
+    }
+   ],
+   "rivers": [
+    "Hudson"
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "card",
+   "say": "The captain says one word. |*Birds*.",
+   "lines": [
+    "One word:",
+    "*birds*"
+   ],
+   "source": "NTSB accident report AAR-10/03",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "A flock of Canada geese slams into the plane. |Both engines lose almost all their *thrust*.",
+   "lines": [
+    "Both engines",
+    "*gone*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "photo",
+   "say": "In about three and a half minutes, it'll be in the water. And all one hundred fifty five people on board will live.",
+   "item": "https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_2).jpg",
+   "caption": "Flight 1549 on the Hudson",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "title",
+   "say": "This is how they pulled it off, second by second. And stay for the part almost nobody knows, the moment the airplane's own computer pushed back.",
+   "text": "Three Minutes Over the Hudson",
+   "line": "US Airways Flight 1549"
+  },
+  {
+   "type": "chapter",
+   "say": "It all happens in under four minutes. |Chapter one. |The *strike*.",
+   "number": 1,
+   "title": "The Strike",
+   "line": "*3:25 to 3:28 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "US Airways flight fifteen forty nine left LaGuardia at about three twenty five in the afternoon, headed for Charlotte. One hundred fifty passengers, including a baby on a parent's lap, and five crew.",
+   "item": "https://www.loc.gov/item/2020736699/",
+   "caption": "LaGuardia Airport, 1981",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "photo",
+   "say": "At three twenty four and fifty four seconds, the tower cleared it for takeoff from runway four. Nobody on board knew it, but they'd be back down in about six minutes.",
+   "item": "https://www.loc.gov/item/2020736292/",
+   "caption": "Controllers at LaGuardia, 1981",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "atlas",
+   "say": "At three twenty seven and ten seconds, |about four and a half miles from LaGuardia, at about two thousand eight hundred feet, |the plane flew into the *geese*.",
+   "base": "us",
+   "view": [
+    -74.05,
+    40.72,
+    -73.8,
+    40.9
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       -73.925,
+       40.92
+      ],
+      [
+       -73.94,
+       40.885
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.995,
+       40.79
+      ],
+      [
+       -74.01,
+       40.76
+      ],
+      [
+       -74.015,
+       40.73
+      ],
+      [
+       -74.02,
+       40.7
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -74.05,
+      40.8
+     ],
+     "label": "Hudson River",
+     "tone": "blue",
+     "size": 30
+    },
+    {
+     "pin": [
+      -73.874,
+      40.777
+     ],
+     "label": "LaGuardia"
+    },
+    {
+     "line": [
+      [
+       -73.874,
+       40.777
+      ],
+      [
+       -73.862,
+       40.792
+      ],
+      [
+       -73.872,
+       40.815
+      ],
+      [
+       -73.9,
+       40.85
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "steps": [
+    {
+     "date": "3:27:10 p.m."
+    },
+    {
+     "battle": [
+      -73.9,
+      40.85
+     ],
+     "label": "Bird strike",
+     "sub": "about 2,800 feet"
+    },
+    {
+     "text": [
+      -73.86,
+      40.875
+     ],
+     "label": "Canada geese",
+     "tone": "red",
+     "size": 40
+    }
+   ],
+   "rivers": [
+    "Hudson"
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "quote",
+   "say": "We saw them just a matter of seconds before impact.",
+   "text": "We saw them just a matter of seconds before impact.",
+   "by": "Captain Sullenberger, to Congress",
+   "reader": "man",
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "card",
+   "say": "The geese went into the fan and the core of each engine. |And the thrust from both engines collapsed to almost *nothing*. The plane had been going about two hundred nineteen knots. Now that speed started to bleed away.",
+   "lines": [
+    "Near total",
+    "*loss of thrust*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "Here's the first surprise. Captain Sullenberger wasn't flying. |He told Congress the two pilots had been trading legs, and it was First Officer Jeffrey Skiles' turn to fly the *airplane*.",
+   "lines": [
+    "Skiles was",
+    "*flying*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "quote",
+   "say": "My aircraft.",
+   "text": "My aircraft.",
+   "by": "Captain Sullenberger, as he told Congress",
+   "reader": "man",
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "card",
+   "say": "Sullenberger took the controls. He told Congress Skiles answered right away, your aircraft, by the book. |Then Skiles turned to the checklist to try to restart the *engines*.",
+   "lines": [
+    "One flies,",
+    "*one restarts*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "card",
+   "say": "Why switch? Sullenberger said he had more experience in that airplane. |So the plan was simple. He'd fly, and Skiles would run the *checklist*.",
+   "lines": [
+    "Experience",
+    "*takes the controls*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "And here's why that switch mattered. Skiles was a veteran, but in this one airplane, the A three twenty, the NTSB says he had |just thirty seven *hours*.",
+   "kicker": "First officer, A320",
+   "value": 37,
+   "label": "hours, all as second in command",
+   "tone": "red",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "stat",
+   "say": "Sullenberger had |nineteen thousand six hundred sixty three hours as a pilot, more than four thousand seven hundred of them in the A three *twenty*.",
+   "kicker": "Captain's flight hours",
+   "value": 19663,
+   "label": "including 4,765 in the A320",
+   "tone": "gold",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "quote",
+   "say": "we've lost thrust in both engines, we're turning back towards LaGuardia.",
+   "text": "We've lost thrust in both engines, we're turning back towards LaGuardia.",
+   "by": "Captain to air traffic control, 3:27:33 p.m.",
+   "reader": "man",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "atlas",
+   "say": "The controller offered runways back at LaGuardia. |Then a runway at Teterboro, a smaller airport across the river in New *Jersey*. But a jet with no engines can't climb. Every option depended on how far it could glide, and that wasn't very far.",
+   "base": "us",
+   "view": [
+    -74.16,
+    40.68,
+    -73.78,
+    40.93
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       -73.925,
+       40.92
+      ],
+      [
+       -73.94,
+       40.885
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.995,
+       40.79
+      ],
+      [
+       -74.01,
+       40.76
+      ],
+      [
+       -74.015,
+       40.73
+      ],
+      [
+       -74.02,
+       40.7
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -74.05,
+      40.8
+     ],
+     "label": "Hudson River",
+     "tone": "blue",
+     "size": 30
+    },
+    {
+     "pin": [
+      -73.874,
+      40.777
+     ],
+     "label": "LaGuardia"
+    },
+    {
+     "battle": [
+      -73.9,
+      40.85
+     ],
+     "label": "Bird strike"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -73.9,
+       40.85
+      ],
+      [
+       -73.88,
+       40.82
+      ],
+      [
+       -73.875,
+       40.79
+      ]
+     ],
+     "tone": "teal"
+    },
+    {
+     "pin": [
+      -74.061,
+      40.85
+     ],
+     "label": "Teterboro"
+    }
+   ],
+   "rivers": [
+    "Hudson"
+   ],
+   "source": "Map: Natural Earth. Positions approximate. FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "quote",
+   "say": "we're unable. we may end up in the Hudson.",
+   "text": "We're unable. We may end up in the Hudson.",
+   "by": "Captain, 3:28:05 p.m.",
+   "reader": "man",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "card",
+   "say": "The air traffic controller that day, Harten, also testified. |He remembered the pilot telling him, we are going to be in the *Hudson*. For a controller, that's a sentence you never want to hear.",
+   "lines": [
+    "The controller",
+    "*remembered*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "card",
+   "say": "They had about two minutes of sky left. |And the only flat, open strip long enough to land on wasn't a runway. It was a *river*.",
+   "lines": [
+    "Two minutes left.",
+    "*One river.*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So now, the impossible part. |Chapter two. |The *river*.",
+   "number": 2,
+   "title": "The River",
+   "line": "*3:28 to 3:31 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The plane topped out at about three thousand sixty feet. |After that, with no engines, every second took it lower and *slower*.",
+   "lines": [
+    "Peak:",
+    "*about 3,060 feet*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "quote",
+   "say": "I'm not sure we can make any runway.",
+   "text": "I'm not sure we can make any runway.",
+   "by": "Captain, 3:28:46 p.m.",
+   "reader": "man",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "card",
+   "say": "Sullenberger later told Congress it was clear early on that the Hudson was the only place large enough, wide enough and smooth enough to *land*.",
+   "lines": [
+    "The only place",
+    "*big enough*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "Meanwhile, Skiles was racing through the engine checklist. The FAA says the crew finished |nine of the fifteen steps in its first part, before they ran out of *time*. That's not a failure. They'd simply used up all the sky they had.",
+   "kicker": "Checklist steps done",
+   "value": 9,
+   "label": "of 15 in part one",
+   "tone": "gold",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "quote",
+   "say": "this is the Captain, brace for impact.",
+   "text": "This is the Captain, brace for impact.",
+   "by": "Captain to the cabin, 3:29:11 p.m.",
+   "reader": "man",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "card",
+   "say": "Back in the cabin, three flight attendants heard those words. Sheila Dail, Donna Dent and Doreen Welsh. |Dail told Congress their training just kicked in, and they began their *commands*.",
+   "lines": [
+    "Three attendants,",
+    "*training kicks in*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "quote",
+   "say": "we're gonna be in the Hudson.",
+   "text": "We're gonna be in the Hudson.",
+   "by": "Captain, 3:29:27 p.m.",
+   "reader": "man",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "atlas",
+   "say": "So he turned the powerless jet south, |down the Hudson River, |with Manhattan on one side and New Jersey on the *other*.",
+   "base": "us",
+   "view": [
+    -74.16,
+    40.68,
+    -73.78,
+    40.93
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       -73.925,
+       40.92
+      ],
+      [
+       -73.94,
+       40.885
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.995,
+       40.79
+      ],
+      [
+       -74.01,
+       40.76
+      ],
+      [
+       -74.015,
+       40.73
+      ],
+      [
+       -74.02,
+       40.7
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -74.05,
+      40.8
+     ],
+     "label": "Hudson River",
+     "tone": "blue",
+     "size": 30
+    },
+    {
+     "pin": [
+      -73.874,
+      40.777
+     ],
+     "label": "LaGuardia"
+    },
+    {
+     "pin": [
+      -74.061,
+      40.85
+     ],
+     "label": "Teterboro"
+    },
+    {
+     "battle": [
+      -73.9,
+      40.85
+     ],
+     "label": "Bird strike"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -73.9,
+       40.85
+      ],
+      [
+       -73.93,
+       40.865
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.99,
+       40.795
+      ],
+      [
+       -74.006,
+       40.769
+      ]
+     ],
+     "tone": "red",
+     "dash": true
+    },
+    {
+     "text": [
+      -73.965,
+      40.78
+     ],
+     "label": "Manhattan",
+     "tone": "white",
+     "size": 26
+    }
+   ],
+   "rivers": [
+    "Hudson"
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "quote",
+   "say": "we're gonna brace.",
+   "text": "We're gonna brace.",
+   "by": "The last words on the cockpit recorder, 3:30:43 p.m.",
+   "reader": "man",
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "atlas",
+   "say": "Just before three thirty one, |the plane touched down on the Hudson, about eight and a half miles from *LaGuardia*. |The whole flight had lasted five minutes and eight *seconds*.",
+   "base": "us",
+   "view": [
+    -74.16,
+    40.68,
+    -73.78,
+    40.93
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       -73.925,
+       40.92
+      ],
+      [
+       -73.94,
+       40.885
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.995,
+       40.79
+      ],
+      [
+       -74.01,
+       40.76
+      ],
+      [
+       -74.015,
+       40.73
+      ],
+      [
+       -74.02,
+       40.7
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -74.05,
+      40.8
+     ],
+     "label": "Hudson River",
+     "tone": "blue",
+     "size": 30
+    },
+    {
+     "pin": [
+      -73.874,
+      40.777
+     ],
+     "label": "LaGuardia"
+    },
+    {
+     "line": [
+      [
+       -73.9,
+       40.85
+      ],
+      [
+       -73.93,
+       40.865
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.99,
+       40.795
+      ],
+      [
+       -74.006,
+       40.769
+      ]
+     ],
+     "tone": "red",
+     "dash": true
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -74.006,
+      40.769
+     ],
+     "label": "Ditching",
+     "sub": "just before 3:31 p.m.",
+     "date": "3:31 p.m."
+    },
+    {
+     "text": [
+      -74.08,
+      40.73
+     ],
+     "label": "5 min 8 sec",
+     "tone": "gold",
+     "size": 44
+    }
+   ],
+   "rivers": [
+    "Hudson"
+   ],
+   "source": "Map: Natural Earth. Positions approximate. FAA Lessons Learned, US Airways 1549; NTSB, inv"
+  },
+  {
+   "type": "card",
+   "say": "They were down. Everyone was still alive. |But the back of the plane was taking on water, the river was forty one degrees, and the clock had just started *again*.",
+   "lines": [
+    "Down, but",
+    "*sinking*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "chapter",
+   "say": "Landing was only half of it. |Chapter three. |Getting *out*.",
+   "number": 3,
+   "title": "Getting Out",
+   "line": "*Everyone off*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The left engine tore off. The back of the plane was damaged, and water started coming into the rear *cabin*. |But the fuselage held *together*. It didn't break apart, and it didn't sink right away.",
+   "lines": [
+    "Damaged,",
+    "*but afloat*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "photo",
+   "say": "The water was about forty one degrees. People climbed out onto the wings, and onto the slides that turned into rafts. Sullenberger said the business travelers on board took the lead from the flight attendants, who stayed calm and professional.",
+   "item": "https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_1).jpg",
+   "caption": "Flight 1549 in the Hudson",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "Doreen Welsh told Congress what she did next. |She started ordering people to go to the *wings*.",
+   "lines": [
+    "Go to",
+    "*the wings*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "quote",
+   "say": "Just make your goal get to the wings, that is our only hope.",
+   "text": "Just make your goal get to the wings; that is our only hope.",
+   "by": "Doreen Welsh, flight attendant",
+   "reader": "woman",
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "card",
+   "say": "Donna Dent opened her door, inflated her slide, and started getting passengers out. |The NTSB says people left through the front exits and the exits over the *wings*. She said she'd first told Sheila Dail to wait before opening her door.",
+   "lines": [
+    "Front doors,",
+    "*and the wings*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009; NTSB, investigation "
+  },
+  {
+   "type": "quote",
+   "say": "We have seconds.",
+   "text": "We have seconds.",
+   "by": "Doreen Welsh, recalling what she thought",
+   "reader": "woman",
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "card",
+   "say": "Back at the airport, controllers didn't know for sure where the plane had gone. |The NTSB says a helicopter pilot nearby told them it was in the *water*.",
+   "lines": [
+    "A helicopter",
+    "*saw it*"
+   ],
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "card",
+   "say": "By then, the controllers had already called the Coast Guard and the New York police. |And on the river, help was already on its *way*.",
+   "lines": [
+    "Coast Guard,",
+    "*police, ferries*"
+   ],
+   "source": "NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "photo",
+   "say": "Boats came fast. The FAA says the first ferry got there within three minutes. Sullenberger said that by the time he left the plane, boats were already around it, rescuing passengers.",
+   "item": "https://commons.wikimedia.org/wiki/File:US_Air_Flight_1549_rescue_efforts.jpg",
+   "caption": "Rescue boats around Flight 1549",
+   "source": "FAA Lessons Learned, US Airways 1549; House aviation heari"
+  },
+  {
+   "type": "stat",
+   "say": "Every single person got out. All |one hundred fifty five of *them*. Not one person died. That's why people still call it the Miracle on the Hudson. It wasn't luck alone, though.",
+   "kicker": "Survivors",
+   "value": 155,
+   "label": "of 155 on board",
+   "tone": "teal",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "The NTSB says one flight attendant and four passengers were seriously hurt. |The FAA counts ninety five more with minor *injuries*. It's remarkable, given that they'd landed a jet in a river that was about forty one degrees.",
+   "lines": [
+    "5 serious,",
+    "*95 minor*"
+   ],
+   "source": "NTSB, investigation DCA09MA026; FAA Lessons Learned,"
+  },
+  {
+   "type": "photo",
+   "say": "This picture's from that night, hours after the landing, and the scene on the river's still busy.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hudson_River,_aftermath_of_flight_1549,_at_night.jpg",
+   "caption": "The Hudson that night"
+  },
+  {
+   "type": "card",
+   "say": "Everyone lived. But when investigators pulled the data, they found how close it came to going the other way. |And part of the reason was the airplane *itself*.",
+   "lines": [
+    "How close",
+    "*it really came*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "chapter",
+   "say": "So what really happened up there? |Chapter four. |Why it *worked*.",
+   "number": 4,
+   "title": "Why It Worked",
+   "line": "*Birds, glide, computer*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Start with the geese. The FAA says at least two of them, |about eight pounds each, went into the core of each *engine*. That's a lot of weight hitting spinning fan blades at well over two hundred miles an hour.",
+   "kicker": "Each goose, about",
+   "value": 8,
+   "suffix": " lb",
+   "label": "at least two in each engine",
+   "tone": "red",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "The engines met every certification rule of the time. |But the strike was bigger than what the engines had been tested *for*. That's an important point. Nobody had cut corners. The birds just didn't fit the rules.",
+   "lines": [
+    "Beyond",
+    "*the test*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "These were migratory Canada geese, spending the winter in the area along a route called the Atlantic *flyway*. In other words, they belonged there. The plane just happened to cross their path.",
+   "lines": [
+    "The Atlantic",
+    "*flyway*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "share",
+   "say": "Here's what made it so unusual. The FAA says about |seventy one percent of reported bird strikes happen below five hundred feet. And January is the second least likely month for *them*.",
+   "title": "Bird strikes below 500 feet",
+   "value": 71,
+   "label": "of reported strikes",
+   "tone": "gold",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "stat",
+   "say": "Now, the gliding. With no thrust, the A three twenty still glides. Pilots fly a set speed for the best glide, and the FAA says it was about |two hundred twenty three *knots*.",
+   "kicker": "Best glide speed",
+   "value": 223,
+   "suffix": " kt",
+   "label": "with no engines",
+   "tone": "teal",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "bars",
+   "say": "To restart a jet engine in the air, you'd want to be going even faster. The best relight speed was |three hundred knots. They were gliding at about |two hundred twenty three, and too low to dive for *more*.",
+   "title": "Speed they had vs. speed they needed",
+   "suffix": " kt",
+   "items": [
+    {
+     "label": "Best restart speed",
+     "value": 300,
+     "tone": "gold"
+    },
+    {
+     "label": "Best glide speed",
+     "value": 223,
+     "tone": "teal"
+    }
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "And the pilots had trained for losing both engines at high altitude, |not right after takeoff. The FAA says the checklist was too long for a low altitude *emergency*. It's the kind of emergency nobody expected to happen so close to the ground.",
+   "lines": [
+    "Trained for",
+    "*high altitude*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "The cockpit was also full of noise. |The FAA says warnings kept going off, and the crew was too overloaded to answer them *all*.",
+   "lines": [
+    "Alarms",
+    "*everywhere*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "stat",
+   "say": "Then there's the landing itself. The plane hit the water at about |one hundred twenty five knots, with its nose pitched up about thirteen *degrees*.",
+   "kicker": "Touchdown speed",
+   "value": 125,
+   "suffix": " kt",
+   "label": "nose up about 13 degrees",
+   "tone": "gold",
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "Remember the part almost nobody knows? |The A three twenty's flight computers have protections that keep pilots from pulling the nose up too far. The FAA says that limited how much Sullenberger could raise the nose right before touchdown, and Airbus training didn't cover *it*.",
+   "lines": [
+    "The computer",
+    "*held back the nose*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "bars",
+   "say": "Rules for a water landing assumed the plane would come down at |three and a half feet per second. Flight fifteen forty nine came down at |about thirteen feet per *second*.",
+   "title": "Sink rate at touchdown",
+   "suffix": " ft/s",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Certification assumed",
+     "value": 3.5,
+     "tone": "teal"
+    },
+    {
+     "label": "Flight 1549",
+     "value": 13,
+     "tone": "red"
+    }
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "list",
+   "say": "The NTSB named four things that helped everyone survive. |The crew's decisions and teamwork. |A plane that happened to carry equipment for long flights over water, even though it didn't have to. |The flight attendants. |And responders who were close by and moved *fast*.",
+   "title": "Why everyone survived",
+   "points": [
+    "The pilots' decisions",
+    "Over-water gear on board",
+    "The flight attendants",
+    "Fast, nearby responders"
+   ],
+   "source": "NTSB, investigation DCA09MA026"
+  },
+  {
+   "type": "card",
+   "say": "The NTSB's official probable cause was simple. |The plane swallowed large birds into each engine, and lost almost all its *thrust*.",
+   "lines": [
+    "Probable cause:",
+    "*large birds*"
+   ],
+   "source": "NTSB, investigation DCA09MA026"
+  },
+  {
+   "type": "list",
+   "say": "The FAA says the accident exposed three assumptions that turned out to be wrong. |That both engines would only fail up high. |That training for high altitude would work at any altitude. |And that big birds wouldn't get into both engines at *once*.",
+   "title": "Three wrong assumptions",
+   "points": [
+    "Both engines fail only up high",
+    "High-altitude training is enough",
+    "Big birds won't hit both engines"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "The FAA later rewrote its rules on how engines are tested against birds, |and newer designs are now expected to have procedures for restarting engines at low *altitude*. Those changes came years later, but they trace straight back to that afternoon.",
+   "lines": [
+    "New rules",
+    "*for birds*"
+   ],
+   "source": "FAA Lessons Learned, US Airways 1549"
+  },
+  {
+   "type": "card",
+   "say": "There's one more twist, and it came out at that hearing in Congress. |The two pilots everyone called heroes said their own jobs were falling *apart*.",
+   "lines": [
+    "The heroes'",
+    "*own story*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "That hearing wasn't only about the landing. Sullenberger told Congress his pay had been cut |forty percent, and that his pension had been *terminated*.",
+   "kicker": "Sullenberger's pay cut",
+   "value": 40,
+   "suffix": "%",
+   "label": "he told Congress",
+   "tone": "red",
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "quote",
+   "say": "I do not know a single professional airline pilot who wants his or her children to follow in their footsteps.",
+   "text": "I do not know a single professional airline pilot who wants his or her children to follow in their footsteps.",
+   "by": "Captain Sullenberger, to Congress",
+   "reader": "man",
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "card",
+   "say": "Skiles told the same hearing he was making about half of what he once did, |and that he'd lost his retirement *too*.",
+   "lines": [
+    "Half the pay,",
+    "*no retirement*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "card",
+   "say": "At that hearing, Skiles called the whole thing three minutes of his life, not very long. |And he thanked the ferry crews, the first responders and the air traffic *controllers*.",
+   "lines": [
+    "Three minutes,",
+    "*not very long*"
+   ],
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "quote",
+   "say": "the single most important piece of safety equipment is an experienced, well-trained pilot.",
+   "text": "The single most important piece of safety equipment is an experienced, well-trained pilot.",
+   "by": "Captain Sullenberger, to Congress",
+   "reader": "man",
+   "source": "House aviation hearing, Feb. 24, 2009"
+  },
+  {
+   "type": "atlas",
+   "say": "So here it is, start to finish. |Takeoff at three twenty five. |Geese at three twenty seven. |Down the river. |And just before three thirty one, a landing on the *Hudson*.",
+   "base": "us",
+   "view": [
+    -74.16,
+    40.68,
+    -73.78,
+    40.93
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       -73.925,
+       40.92
+      ],
+      [
+       -73.94,
+       40.885
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.995,
+       40.79
+      ],
+      [
+       -74.01,
+       40.76
+      ],
+      [
+       -74.015,
+       40.73
+      ],
+      [
+       -74.02,
+       40.7
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      -74.05,
+      40.8
+     ],
+     "label": "Hudson River",
+     "tone": "blue",
+     "size": 30
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -73.874,
+      40.777
+     ],
+     "label": "LaGuardia"
+    },
+    {
+     "battle": [
+      -73.9,
+      40.85
+     ],
+     "label": "Bird strike"
+    },
+    {
+     "line": [
+      [
+       -73.9,
+       40.85
+      ],
+      [
+       -73.93,
+       40.865
+      ],
+      [
+       -73.955,
+       40.85
+      ],
+      [
+       -73.975,
+       40.82
+      ],
+      [
+       -73.99,
+       40.795
+      ],
+      [
+       -74.006,
+       40.769
+      ]
+     ],
+     "tone": "red",
+     "dash": true
+    },
+    {
+     "battle": [
+      -74.006,
+      40.769
+     ],
+     "label": "All 155 survive"
+    }
+   ],
+   "rivers": [
+    "Hudson"
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NTSB accident report AAR-10/03"
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more where this came from.",
+   "text": "Thanks for watching",
+   "line": "Subscribe for more"
+  }
+ ]
+}

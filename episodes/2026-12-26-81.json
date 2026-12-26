@@ -1,0 +1,767 @@
+{
+ "title": "The Army Said It Captured a Flying Saucer in 1947. Here's What the Files Say Fell.",
+ "style": "clean",
+ "hook": "question",
+ "description": "On July 8, 1947, the Roswell Daily Record reported that the Army Air Forces had captured a flying saucer. A day later it was a weather balloon. Using the Air Force's 1994 and 1997 reports, the GAO's 1995 records search and the National Archives, this follows the debris, the legend that grew after 1978, the destroyed records, the top secret Project Mogul balloons, and the crash test dummies the Air Force says explain the alien bodies.",
+ "tags": [
+  "Roswell",
+  "Roswell incident",
+  "1947",
+  "Project Mogul",
+  "UFO",
+  "Air Force",
+  "flying saucer",
+  "Project Blue Book",
+  "unsolved mystery",
+  "New Mexico"
+ ],
+ "pronounce": {
+  "Brazel": "bɹəzˈɛl",
+  "Mogul": "mˈoʊɡəl",
+  "Ramey": "ɹˈeɪmi",
+  "Kittinger": "kˈɪtɪŋəɹ",
+  "Fulgham": "fˈʊlɡəm",
+  "Schiff": "ʃˈɪf",
+  "anthropomorphic": "ˌænθɹəpəmˈɔɹfɪk"
+ },
+ "thumb": [
+  "Flying saucer?",
+  "Not quite."
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Ramey-dubose-debris.jpg",
+ "links": [
+  {
+   "name": "U.S. Air Force: Report of Air Force research regarding the Roswell Incident (1994)",
+   "url": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/ufo/report_af_roswell.pdf"
+  },
+  {
+   "name": "GAO: Results of a search for records concerning the 1947 crash near Roswell (1995)",
+   "url": "https://www.gao.gov/assets/nsiad-95-187.pdf"
+  },
+  {
+   "name": "National Archives: Project Blue Book, Unidentified Flying Objects",
+   "url": "https://www.archives.gov/research/military/air-force/ufos"
+  },
+  {
+   "name": "National Archives: The Roswell Reports, what crashed in the desert?",
+   "url": "https://unwritten-record.blogs.archives.gov/2014/07/07/the-roswell-reports-what-crashed-in-the-desert/"
+  },
+  {
+   "name": "U.S. Air Force: The Roswell Report, Case Closed (1997), Project Gutenberg text",
+   "url": "https://gutenberg.org/cache/epub/63659/pg63659-images.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "July eighth, nineteen forty seven. The front page of the Roswell Daily Record says the Army Air Forces have captured a flying saucer, on a ranch in New *Mexico*.",
+   "item": "https://commons.wikimedia.org/wiki/File:RoswellDailyRecordJuly8,1947.jpg",
+   "caption": "Roswell Daily Record, July 8, 1947",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The very next day, the Army said it wasn't a saucer at all. It was a weather *balloon*. |And for almost eighty years, people have asked the same question.",
+   "lines": [
+    "A saucer,",
+    "*then a balloon*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "card",
+   "say": "What really fell out of the sky near Roswell? And why'd the story change overnight? |The Air Force eventually answered in two official reports. And the answer was stranger, and more secret, than a weather *balloon*.",
+   "lines": [
+    "What really",
+    "*fell?*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994); U.S. Air Force, The Ro"
+  },
+  {
+   "type": "title",
+   "say": "This is the Roswell incident, told from the government's own reports, and the National Archives.",
+   "text": "What Fell at Roswell",
+   "line": "New Mexico, July 1947"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a rancher and a pile of junk. |Chapter one. |The *debris*.",
+   "number": 1,
+   "title": "The Debris",
+   "line": "*June and July 1947*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Air Force's nineteen ninety four report says a rancher named W W Brazel and his son Vernon found the debris on June fourteenth, nineteen forty seven. |Out on a ranch in Lincoln County, New *Mexico*.",
+   "lines": [
+    "June 14, 1947:",
+    "*the find*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "quote",
+   "say": "rubber strips, tinfoil, a rather tough paper, and sticks",
+   "text": "Rubber strips, tinfoil, a rather tough paper, and sticks",
+   "by": "W. W. Brazel's description, per the 1994 Air Force report",
+   "reader": "man",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "card",
+   "say": "He didn't do much about it at first. |The report says he picked up some of the debris on July fourth. And on July seventh, he drove into Roswell and told the *sheriff*.",
+   "lines": [
+    "July 7:",
+    "*to the sheriff*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the geography. |The ranch, out in the empty country northwest of Roswell. |The town of Roswell, home of the Roswell Army Air Field and the five hundred ninth Bomb *Group*.",
+   "base": "us",
+   "view": [
+    -110,
+    29.5,
+    -95,
+    38
+   ],
+   "held": [
+    {
+     "fill": [
+      "New Mexico"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -105.45,
+      34.0
+     ],
+     "label": "The ranch"
+    },
+    {
+     "pin": [
+      -104.52,
+      33.39
+     ],
+     "label": "Roswell Army Air Field"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. U.S. Air Force, Report on the "
+  },
+  {
+   "type": "card",
+   "say": "The base didn't waste time. It sent its intelligence officer, Major Jesse Marcel, back out to the ranch with Brazel, to pick up the *rest*.",
+   "lines": [
+    "Major",
+    "*Jesse Marcel*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "card",
+   "say": "And then came a headline that'd take half a century to explain. |The Roswell Daily Record said the Army Air Forces had recovered a flying disc, and that it'd been flown to higher *headquarters*.",
+   "lines": [
+    "A flying",
+    "*disc*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "And the very next day, in Fort Worth, Texas, the story flipped. Brigadier General Roger Ramey, commander of the Eighth Air Force, posed with the debris, and said it'd been a weather balloon all along.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ramey-dubose-debris.jpg",
+   "caption": "Gen. Ramey and Col. DuBose with the debris",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "atlas",
+   "say": "So the debris went from the ranch, |to Roswell, |to Fort Worth. |And an F B I message dated July eighth said the disc and balloon were being sent on, |to Wright Field, in *Ohio*.",
+   "base": "us",
+   "view": [
+    -110,
+    28.5,
+    -80,
+    42.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -105.45,
+      34.0
+     ],
+     "label": "The ranch"
+    },
+    {
+     "pin": [
+      -104.52,
+      33.39
+     ],
+     "label": "Roswell"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -105.45,
+       34.0
+      ],
+      [
+       -104.52,
+       33.39
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "line": [
+      [
+       -104.52,
+       33.39
+      ],
+      [
+       -97.33,
+       32.75
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -97.33,
+      32.75
+     ],
+     "label": "Fort Worth"
+    },
+    {
+     "line": [
+      [
+       -97.33,
+       32.75
+      ],
+      [
+       -84.05,
+       39.8
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "pin": [
+      -84.05,
+      39.8
+     ],
+     "label": "Wright Field, Ohio"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. GAO, Results of a Sear"
+  },
+  {
+   "type": "photo",
+   "say": "Major Marcel was photographed with it too. Look closely. Foil, sticks, paper, and tape. That's it. It isn't much to look at, is it?",
+   "item": "https://commons.wikimedia.org/wiki/File:Marcel-roswell-debris_0.jpg",
+   "caption": "Maj. Jesse Marcel with the debris, 1947",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "card",
+   "say": "And that, for about thirty years, was the end of it. The Air Force report says Roswell wasn't treated as a U F O event until nineteen seventy eight to nineteen *eighty*.",
+   "lines": [
+    "Quiet,",
+    "*for thirty years*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Then the story came roaring back. |Chapter two. |The *legend*.",
+   "number": 2,
+   "title": "The Legend",
+   "line": "*1978 onward*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventy eight, the Air Force report says, Marcel told a tabloid that he'd recovered U F O debris. |The report says the material he described matched a balloon type *device*.",
+   "lines": [
+    "1978:",
+    "*Marcel speaks*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "list",
+   "say": "After that, the story grew fast. And each new version had more in it. |Strange metal. |A cover up. |And eventually, alien *bodies*.",
+   "title": "How the story grew",
+   "points": [
+    "Strange metal",
+    "A cover-up",
+    "Alien bodies"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997); U.S. Air Force, Report"
+  },
+  {
+   "type": "card",
+   "say": "The nineteen ninety seven report notes that the claims of bodies only became part of the Roswell incident after nineteen seventy *eight*. |Thirty years after the *fact*.",
+   "lines": [
+    "Bodies,",
+    "*after 1978*"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "card",
+   "say": "And many of those accounts, the report says, came from second and third hand witnesses, collected by U F O proponents as much as forty years after the *events*.",
+   "lines": [
+    "Second hand,",
+    "*forty years later*"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "stat",
+   "say": "Meanwhile, the Air Force had been looking into U F Os for decades. The National Archives says its Project Blue Book logged |twelve thousand six hundred eighteen sightings, from nineteen forty seven to nineteen sixty *nine*.",
+   "kicker": "Blue Book sightings",
+   "value": 12618,
+   "label": "1947 to 1969",
+   "tone": "gold",
+   "source": "National Archives, Project Blue Book"
+  },
+  {
+   "type": "stat",
+   "say": "Of those, |seven hundred one stayed officially unidentified. And yet the National Archives says Blue Book has no documents about Roswell at *all*.",
+   "kicker": "Still unidentified",
+   "value": 701,
+   "label": "out of 12,618",
+   "tone": "red",
+   "source": "National Archives, Project Blue Book"
+  },
+  {
+   "type": "quote",
+   "say": "there has been no evidence indicating that sightings categorized as unidentified are extraterrestrial vehicles",
+   "text": "There has been no evidence indicating that sightings categorized as 'unidentified' are extraterrestrial vehicles",
+   "by": "U.S. Air Force conclusion, Project Blue Book",
+   "reader": "man",
+   "source": "National Archives, Project Blue Book"
+  },
+  {
+   "type": "card",
+   "say": "For believers, that silence was the point. If there weren't any records, maybe someone had made sure there wouldn't *be*.",
+   "lines": [
+    "No records?",
+    "*Suspicious.*"
+   ],
+   "source": "National Archives, Project Blue Book; GAO,"
+  },
+  {
+   "type": "card",
+   "say": "The Air Force shut Blue Book down on December seventeenth, nineteen sixty nine. But Roswell wouldn't go away. |By the nineteen nineties, the pressure reached Congress, and a New Mexico congressman wanted to know what the government actually *had*.",
+   "lines": [
+    "Congress",
+    "*steps in*"
+   ],
+   "source": "National Archives, Project Blue Book; GAO,"
+  },
+  {
+   "type": "chapter",
+   "say": "So the government went looking through its own files. |Chapter three. |The *search*.",
+   "number": 3,
+   "title": "The Search",
+   "line": "*1994 to 1995*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In February nineteen ninety four, Representative Steven Schiff of New Mexico asked the General Accounting Office to search for records. The Air Force started its own research at the same *time*.",
+   "lines": [
+    "Feb. 1994:",
+    "*the audit*"
+   ],
+   "source": "National Archives, Project Blue Book; GAO,"
+  },
+  {
+   "type": "list",
+   "say": "The G A O searched classified and unclassified records, from July nineteen forty seven through the nineteen fifties. |The F B I. |The C I A. |The National Security Council. |The Defense *Department*.",
+   "title": "Where GAO looked",
+   "points": [
+    "The FBI",
+    "The CIA",
+    "The National Security Council",
+    "The Defense Department"
+   ],
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)"
+  },
+  {
+   "type": "card",
+   "say": "It also checked the rules. In nineteen forty seven, the Army had to keep air accident reports permanently. But an Air Force official told G A O there wasn't any similar requirement to report a weather balloon *crash*.",
+   "lines": [
+    "No rule",
+    "*for balloons*"
+   ],
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)"
+  },
+  {
+   "type": "card",
+   "say": "And it found a problem. |Some of the base's records had been *destroyed*.",
+   "lines": [
+    "Records,",
+    "*destroyed*"
+   ],
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)",
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "The G A O listed what was gone. |Roswell Army Air Field administrative records, from March nineteen forty five through December nineteen forty nine. |And its outgoing messages, from October nineteen forty six through December nineteen forty *nine*.",
+   "title": "What was destroyed",
+   "points": [
+    "Base admin records, 1945 to 1949",
+    "Outgoing messages, 1946 to 1949"
+   ],
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)"
+  },
+  {
+   "type": "card",
+   "say": "The forms don't say who destroyed them, when, or under what authority. |For anyone who suspected a cover up, that's gasoline on the *fire*.",
+   "lines": [
+    "Who?",
+    "*When?*"
+   ],
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)"
+  },
+  {
+   "type": "stat",
+   "say": "The G A O did find |four military air accidents in New Mexico that July. Near Hobbs, Albuquerque, Carrizozo and Alamogordo. And every one of them happened after July *eighth*. So none of them could've been Brazel's debris.",
+   "kicker": "Crashes, July 1947",
+   "value": 4,
+   "label": "all after July 8, in New Mexico",
+   "tone": "ink",
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)"
+  },
+  {
+   "type": "card",
+   "say": "And the other agencies came up empty. The National Security Council and the Energy Department reported no relevant records. A C I A search for Roswell, New Mexico, in May nineteen ninety five, found *nothing*.",
+   "lines": [
+    "The C.I.A.?",
+    "*Nothing.*"
+   ],
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)"
+  },
+  {
+   "type": "card",
+   "say": "But two records from nineteen forty seven did survive. One was that F B I teletype from July eighth. The other was the July history of the five hundred ninth Bomb Group and the base. |And here's what the base's own history *said*.",
+   "lines": [
+    "Two records",
+    "*survived*"
+   ],
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)"
+  },
+  {
+   "type": "quote",
+   "say": "The object turned out to be a radar tracking balloon.",
+   "text": "The object turned out to be a radar tracking balloon.",
+   "by": "509th Bomb Group and RAAF history, July 1947",
+   "reader": "man",
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "A radar tracking balloon. That's not just a weather balloon. |And that detail is the key to the whole *mystery*.",
+   "lines": [
+    "Radar",
+    "*tracking*"
+   ],
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187); U.S. Air Force, Report"
+  },
+  {
+   "type": "card",
+   "say": "On September eighth, nineteen ninety four, the Secretary of the Air Force announced the Air Force study was complete. |And it named what it believed Brazel had *found*.",
+   "lines": [
+    "Sept. 1994:",
+    "*an answer*"
+   ],
+   "source": "National Archives, Project Blue Book; U.S. Air Force, Report"
+  },
+  {
+   "type": "chapter",
+   "say": "It was a secret. Just not the one people thought. |Chapter four. |*Mogul*.",
+   "number": 4,
+   "title": "Project Mogul",
+   "line": "*Top secret, 1947*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Air Force report says it was Project Mogul. A top secret effort to detect Soviet nuclear tests, using acoustic sensors carried high into the sky on *balloons*.",
+   "lines": [
+    "Listening",
+    "*for the Soviets*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "photo",
+   "say": "This is what a Mogul balloon train looked like. A long string of balloons, carrying sensors and radar reflectors. It was run by New York University and Watson Laboratories.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mogul_balloon_train_USAF_1995.png",
+   "caption": "A Project Mogul balloon train, USAF",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "photo",
+   "say": "And these trains were huge. The Air Force's illustration compares a Mogul balloon train with the Eiffel Tower, the Washington Monument, and the Statue of Liberty.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mogul_height_Weaver_1995_USAF.png",
+   "caption": "Mogul balloon train height, USAF",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "card",
+   "say": "For the nineteen ninety four report, the Air Force tracked down the Mogul team itself. Athelstan Spilhaus, Charles Moore and Albert Trakowski were interviewed, and their sworn statements are attached to the *report*.",
+   "lines": [
+    "The Mogul team,",
+    "*on the record*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "card",
+   "say": "The researchers kept flight logs. But there's a catch, the report says. The logs have gaps, for flights two through four, and flight nine. One of the project's scientists, Professor Charles Moore, said those were unlogged service *flights*.",
+   "lines": [
+    "Gaps",
+    "*in the log*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "timeline",
+   "say": "Now line up the dates. |Flight four went up on June fourth, nineteen forty seven, and the team never got it back. |Ten days later, on June fourteenth, Brazel found his debris. |The Air Force report concludes that's where Flight four *landed*.",
+   "title": "Ten days apart",
+   "events": [
+    {
+     "year": "June 4",
+     "text": "Flight 4 launched, lost"
+    },
+    {
+     "year": "June 14",
+     "text": "Brazel finds debris"
+    },
+    {
+     "year": "1994",
+     "text": "Report: it was Flight 4"
+    }
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "And the radar reflectors on those trains were made of foil, or foil backed paper, on balsa wood beams. They were held together with tape, nylon twine and brass eyelets.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mogul_corner_reflectors_USAF_1995.png",
+   "caption": "Mogul radar reflectors, USAF",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "card",
+   "say": "Moore said the early targets were made by a toy or novelty company. Some used a purplish pink tape with symbols on it. |Flowers. *Hearts*.",
+   "lines": [
+    "Flowers",
+    "*and hearts*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "quote",
+   "say": "with flowerlike designs",
+   "text": "With flowerlike designs",
+   "by": "Bessie Brazel Schreiber, the rancher's daughter",
+   "reader": "woman",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "So why the weather balloon story? The report says General Ramey may have known about Mogul, or may have just relied on his weather officer, Irving Newton, who identified the material as a balloon and a radar *target*.",
+   "lines": [
+    "Why say",
+    "*weather balloon?*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "card",
+   "say": "There's one more witness the Air Force found. Sheridan Cavitt also picked up material from that ranch. The report calls him the last living person known to have done so. |In May nineteen ninety four, he gave a signed, sworn *statement*.",
+   "lines": [
+    "Under",
+    "*oath*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "list",
+   "say": "The report sums up what he said. |He thought at the time, and still thought, that what he found was a weather balloon. |He remembered a small black box, probably a radiosonde. |And he said nobody ever made him swear an oath, or *threatened* him.",
+   "title": "Cavitt's sworn statement",
+   "points": [
+    "It was a weather balloon",
+    "A small black box, likely a radiosonde",
+    "No oath, no threats"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "quote",
+   "say": "The research located no records at existing Air Force offices that indicated any cover up by the USAF.",
+   "text": "The research located no records at existing Air Force offices that indicated any cover up by the USAF.",
+   "by": "U.S. Air Force report, 1994",
+   "reader": "man",
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994)"
+  },
+  {
+   "type": "chapter",
+   "say": "But what about the bodies? |Chapter five. |The *dummies*.",
+   "number": 5,
+   "title": "The Dummies",
+   "line": "*1953 to 1959*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety seven, the Air Force put out a second report. Its title was blunt. The Roswell Report, Case *Closed*.",
+   "lines": [
+    "Case",
+    "*Closed*"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997); National Archives, The"
+  },
+  {
+   "type": "card",
+   "say": "Its argument wasn't complicated. The aliens people described were probably anthropomorphic test dummies, carried aloft by Air Force high altitude *balloons*.",
+   "lines": [
+    "Not aliens.",
+    "*Dummies.*"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "The report says that between June nineteen fifty four and February nineteen fifty nine, |forty three high altitude balloon flights carried sixty seven dummies over New Mexico, and every one was *recovered*.",
+   "kicker": "Dummy balloon flights",
+   "value": 43,
+   "label": "carrying 67 dummies",
+   "tone": "gold",
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "card",
+   "say": "They were testing how pilots could survive bailing out at extreme altitude. One proposed dummy stood six feet tall and weighed two hundred pounds. |And the report notes that rough landings often broke off the dummies' *fingers*.",
+   "lines": [
+    "Six feet,",
+    "*200 pounds*"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "stat",
+   "say": "They wore flight suits, the report says. Olive drab, gray, or fuchsia. And balloons weren't the only way they fell. In nineteen fifty three alone, |thirty dummies were dropped from aircraft over White *Sands*.",
+   "kicker": "Dummies dropped, 1953",
+   "value": 30,
+   "label": "from aircraft over White Sands",
+   "tone": "ink",
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "card",
+   "say": "That, it says, may explain the four fingered aliens in some witness *stories*. They weren't missing fingers. The dummies were.",
+   "lines": [
+    "Four",
+    "*fingers*"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "photo",
+   "say": "The same program carried people, too. This is Joseph Kittinger with the gondola of Excelsior, one of those Air Force high altitude balloon projects.",
+   "item": "https://commons.wikimedia.org/wiki/File:Joseph_Kittinger_and_the_Excelsior_gondola.jpg",
+   "caption": "Joseph Kittinger and the Excelsior gondola",
+   "source": "National Archives, The Unwritten Record blog (2014); USAF"
+  },
+  {
+   "type": "list",
+   "say": "The report also points to two real accidents. |In nineteen fifty six, a K C ninety seven crash killed eleven Air Force members. |In nineteen fifty nine, a balloon mishap injured two Air Force *pilots*.",
+   "title": "Two real accidents",
+   "points": [
+    "1956: KC-97 crash, 11 killed",
+    "1959: balloon mishap, 2 pilots hurt"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "card",
+   "say": "The National Archives says one of those pilots, Colonel Dan Fulgham, suffered serious swelling and discoloration of his face. |Some people think that injury got mixed into memories of *Roswell*.",
+   "lines": [
+    "A swollen",
+    "*face*"
+   ],
+   "source": "National Archives, The Unwritten Record blog (2014)"
+  },
+  {
+   "type": "quote",
+   "say": "Air Force activities which occurred over a period of many years have been consolidated",
+   "text": "Air Force activities which occurred over a period of many years have been consolidated",
+   "by": "The Roswell Report: Case Closed, 1997",
+   "reader": "man",
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "card",
+   "say": "There's an obvious catch. The dummy flights started in the nineteen fifties. Years after nineteen forty *seven*. |The report's answer is that the witnesses accurately saw something unusual, but that dates and details decades later weren't *reliable*.",
+   "lines": [
+    "Wrong",
+    "*decade?*"
+   ],
+   "source": "U.S. Air Force, The Roswell Report: Case Closed (1997)"
+  },
+  {
+   "type": "quote",
+   "say": "The debate on what crashed at Roswell continues.",
+   "text": "The debate on what crashed at Roswell continues.",
+   "by": "General Accounting Office, 1995",
+   "reader": "man",
+   "source": "GAO, Results of a Search for Records (GAO/NSIAD-95-187)",
+   "pace": "slow"
+  },
+  {
+   "type": "card",
+   "say": "If you'd like to judge for yourself, you can. The National Archives holds the Air Force's Roswell research files, from nineteen forty six to nineteen ninety six, including the interviews it *recorded*.",
+   "lines": [
+    "The files",
+    "*are open*"
+   ],
+   "source": "National Archives, The Unwritten Record blog (2014)"
+  },
+  {
+   "type": "card",
+   "say": "So here's what the record shows. A secret balloon, a hurried press release, a quick cover story, and decades of memories piled on *top*. |That isn't aliens. But it's still a pretty good *story*.",
+   "lines": [
+    "Still",
+    "*a good story*"
+   ],
+   "source": "U.S. Air Force, Report on the Roswell Incident (1994); GAO,"
+  },
+  {
+   "type": "title",
+   "say": "Something did fall near Roswell. It just wasn't from very far away.",
+   "text": "Case Closed?",
+   "line": "Roswell, New Mexico, 1947"
+  }
+ ]
+}
