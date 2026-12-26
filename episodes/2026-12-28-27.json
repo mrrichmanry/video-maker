@@ -1,0 +1,560 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "Hubble Was Blurry. Then NASA Fixed It in Space.",
+ "description": "In 1990, the Hubble Space Telescope went up with a mirror too flat at the edge, by less than the width of a hair. How one lens 1.3 millimeters out of place made it blurry, and how seven astronauts on Endeavour fixed it in December 1993 with five spacewalks and a pair of eyeglasses called COSTAR.",
+ "tags": [
+  "Hubble",
+  "Hubble Space Telescope",
+  "NASA",
+  "space shuttle",
+  "STS-61",
+  "Endeavour",
+  "1990s",
+  "space history",
+  "astronomy"
+ ],
+ "thumb": [
+  "TOO FLAT",
+  "*BY A HAIR*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Hubble_Space_Telescope_Deployment_from_Shuttle_Discovery_(27512135784).jpg",
+ "links": [
+  {
+   "name": "NASA: Hubble's mirror flaw",
+   "url": "https://science.nasa.gov/mission/hubble/overview/hubbles-mirror-flaw"
+  },
+  {
+   "name": "NASA: Bringing Hubble's science into focus",
+   "url": "https://science.nasa.gov/missions/hubble/bringing-hubbles-science-into-focus/"
+  },
+  {
+   "name": "Wikipedia: Hubble Space Telescope",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+   "name": "Wikipedia: STS-61",
+   "url": "https://en.wikipedia.org/wiki/STS-61"
+  },
+  {
+   "name": "Wikipedia: STS-31",
+   "url": "https://en.wikipedia.org/wiki/STS-31"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "One point three millimeters. That's about how far NASA says one little lens was out of place. |One point three *millimeters*.",
+   "kicker": "The mistake",
+   "value": 1.3,
+   "decimals": 1,
+   "suffix": " mm",
+   "label": "one lens out of place, per NASA",
+   "tone": "red",
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "card",
+   "say": "It happened on the ground, more than ten years before launch. And nobody caught it. Nobody. |And then a brand new telescope, the most talked about one in years, went up, opened its eyes, |and couldn't see *straight*.",
+   "lines": [
+    "It couldn't",
+    "*see straight*"
+   ],
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Hubble Space Telescope. How it went up blurry. |And how seven astronauts gave it *glasses*.",
+   "text": "Hubble Was Blurry. Then NASA Fixed It in Space.",
+   "line": "1979 to 1994"
+  },
+  {
+   "type": "chapter",
+   "say": "It was supposed to be the greatest eye we'd ever put in the sky. And it'd taken forever to get there. |Chapter one. |The *launch*.",
+   "number": 1,
+   "title": "The Launch",
+   "line": "*April 1990*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Hubble's already years late, and that's not cheap. Wikipedia says the Challenger disaster pushed it back, and the delay cost about six million dollars a month. |By nineteen eighty six, its budget had grown past one point one seven billion *dollars*.",
+   "lines": [
+    "Years",
+    "*late*"
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "stat",
+   "say": "The heart of it was one big mirror. It's not a small thing. NASA says it's seven point nine feet across. And it weighs |one thousand eight hundred twenty five *pounds*.",
+   "kicker": "Hubble's main mirror",
+   "value": 1825,
+   "label": "pounds, per NASA",
+   "tone": "gold",
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "card",
+   "say": "The first launch try was April tenth, nineteen ninety. Wikipedia says it was called off with four minutes to go. |A faulty valve in one of the shuttle's power *units*.",
+   "lines": [
+    "Four minutes",
+    "*to go*"
+   ],
+   "source": "Wikipedia, STS-31"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia names the crew. The commander was Loren Shriver, the pilot was Charles Bolden. |And the mission specialists were Bruce McCandless, Steven Hawley and Kathryn *Sullivan*.",
+   "lines": [
+    "Five",
+    "*astronauts*"
+   ],
+   "source": "Wikipedia, STS-31"
+  },
+  {
+   "type": "photo",
+   "say": "Two weeks later, on April twenty fourth, the shuttle Discovery lifted off from Florida, with Hubble tucked inside, |and five astronauts on *board*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Launch_of_Space_Shuttle_for_the_deployment_of_the_NASA-ESA_Hubble_Space_Telescope_(10063561).jpg",
+   "caption": "Discovery launches with Hubble, April 24, 1990",
+   "source": "NASA photo, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Discovery flew higher than any shuttle had ever gone. Up to about three hundred eighty six miles above the Earth. |High enough to drop Hubble off in its own *orbit*.",
+   "lines": [
+    "386",
+    "*miles up*"
+   ],
+   "source": "Wikipedia, STS-31"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says that, counting for inflation, Hubble had cost about four point seven billion dollars by the time it launched, in twenty ten dollars. |Everybody wanted to see what all that money had *bought*. They'd find out soon.",
+   "lines": [
+    "$4.7",
+    "*billion*"
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "photo",
+   "say": "On April twenty fifth, they let it go. Wikipedia says Hubble was set free into its orbit, |and everybody waited for the first *pictures*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hubble_Space_Telescope_Deployment_from_Shuttle_Discovery_(27512135784).jpg",
+   "caption": "Hubble leaves Discovery, April 1990",
+   "source": "NASA photo, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "The pictures came back. And something's wrong. Badly wrong. |Chapter two. |*Blurry*.",
+   "number": 2,
+   "title": "Blurry",
+   "line": "*May to June 1990*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "NASA says the first images came down on May twentieth, nineteen ninety. And they were blurrier than anyone expected. |It wasn't one bad camera, either. NASA says two separate cameras showed the very same *blur*.",
+   "lines": [
+    "Blurrier than",
+    "*expected*"
+   ],
+   "source": "NASA, bringing Hubble's science into focus"
+  },
+  {
+   "type": "card",
+   "say": "On June twenty seventh, nineteen ninety, NASA says, it told the world. |The telescope was *flawed*.",
+   "lines": [
+    "June 27,",
+    "*1990*"
+   ],
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "quote",
+   "say": "It was the most complicated emotional moment of my life, because it was so good and so bad at the same time,",
+   "text": "It was the most complicated emotional moment of my life, because it was so good and so bad at the same time,",
+   "by": "astrophysicist Sandra Faber, via NASA",
+   "reader": "woman",
+   "source": "NASA, bringing Hubble's science into focus"
+  },
+  {
+   "type": "card",
+   "say": "And Hubble became a punchline. It's not the kind of fame NASA wanted. Wikipedia says that in nineteen ninety one, the movie Naked Gun two and a half put Hubble up on screen, |right next to the Titanic and the *Hindenburg*.",
+   "lines": [
+    "Next to",
+    "*the Titanic*"
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "card",
+   "say": "So what's actually wrong with it? NASA puts it simply. The main mirror was too flat near its outer *edge*.",
+   "lines": [
+    "Too flat",
+    "*at the edge*"
+   ],
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "stat",
+   "say": "How much too flat? Wikipedia says about |two thousand two hundred nanometers. That's about one eleven thousandth of an *inch*.",
+   "kicker": "The flaw",
+   "value": 2200,
+   "suffix": " nm",
+   "label": "too flat at the edge, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "card",
+   "say": "NASA says the flaw was less than the width of a human hair. |But it was ten times bigger than the mirror was allowed to be *off*.",
+   "lines": [
+    "Ten times",
+    "*too much*"
+   ],
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "chapter",
+   "say": "So how does something that expensive get built wrong? And how does nobody notice? |Chapter three. |The little *lens*.",
+   "number": 3,
+   "title": "The Lens",
+   "line": "*1979 to 1990*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "NASA says the mirror was being ground back in nineteen seventy nine, by a company called Perkin Elmer. |That's more than ten years before anybody found the *problem*.",
+   "lines": [
+    "Back in",
+    "*1979*"
+   ],
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "card",
+   "say": "To check the shape, they used a testing tool called a null corrector. Think of it like a ruler for a curve. |And if the ruler's wrong, everything you measure with it is *wrong*.",
+   "lines": [
+    "A ruler",
+    "*for a curve*"
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says an investigation found the tool had been put together wrong. One lens inside it sat |one point three millimeters out of *place*.",
+   "kicker": "The null corrector",
+   "value": 1.3,
+   "decimals": 1,
+   "suffix": " mm",
+   "label": "out of place, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "card",
+   "say": "So they ground the mirror, very carefully, to match a ruler that was off. They didn't know it. |And NASA says that tool stayed set up the same way for nine years after the *test*.",
+   "lines": [
+    "Nine",
+    "*years*"
+   ],
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "card",
+   "say": "NASA didn't wait long to look for answers. It set up a board of investigation on July second, nineteen ninety. Wikipedia says it put most of the blame on Perkin Elmer, |for not reviewing and supervising the work *closely enough*.",
+   "lines": [
+    "Who's",
+    "*to blame?*"
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "atlas",
+   "say": "Discovery, by the way, had landed safely on April twenty ninth, at Edwards Air Force Base in California. |A long way from Florida, where it had *launched*.",
+   "base": "world",
+   "view": [
+    -126,
+    23,
+    -64,
+    50
+   ],
+   "steps": [
+    {
+     "pin": [
+      -117.88,
+      34.9
+     ],
+     "label": "Edwards AFB"
+    }
+   ],
+   "held": [
+    {
+     "pin": [
+      -80.6,
+      28.6
+     ],
+     "label": "Kennedy Space Center"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, STS-31",
+   "date": "April 29, 1990"
+  },
+  {
+   "type": "card",
+   "say": "And Hubble kept working, blurry or not. NASA says that on August twenty ninth, nineteen ninety, it put out news about Hubble's look at what was left of an exploding star. |Supernova nineteen eighty seven *A*.",
+   "lines": [
+    "Still",
+    "*working*"
+   ],
+   "source": "NASA, bringing Hubble's science into focus"
+  },
+  {
+   "type": "card",
+   "say": "But here's the good news. Hubble wasn't built to be left alone up there. |Wikipedia says it was designed so that astronauts could fix it, right there in *space*.",
+   "lines": [
+    "Built to be",
+    "*fixed*"
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "chapter",
+   "say": "And that's exactly what they'd do. |Chapter four. |*Glasses*.",
+   "number": 4,
+   "title": "Glasses",
+   "line": "*December 1993*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "NASA says it took about three years to work out the fix. Since the mirror couldn't be swapped, they'd correct the light after it bounced off the *mirror*.",
+   "lines": [
+    "Three",
+    "*years*"
+   ],
+   "source": "NASA, bringing Hubble's science into focus"
+  },
+  {
+   "type": "quote",
+   "say": "COSTAR acted like a pair of eyeglasses for Hubble's remaining scientific instruments.",
+   "text": "COSTAR acted like a pair of eyeglasses for Hubble's remaining scientific instruments.",
+   "by": "NASA, on the repair",
+   "reader": "woman",
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "card",
+   "say": "And Hubble's main camera would be swapped out for a new one, with the fix built right in. |Wikipedia says it was called the Wide Field and Planetary Camera *Two*.",
+   "lines": [
+    "A new",
+    "*camera*"
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "timeline",
+   "say": "Wikipedia lays out the trip. |On December second, nineteen ninety three, the shuttle Endeavour launched, with seven astronauts. |Two days later, Claude Nicollier reached out with the robot arm and grabbed Hubble. |And on December ninth, after all the work, they let it go *again*.",
+   "title": "The repair trip, 1993",
+   "events": [
+    {
+     "year": "Dec. 2",
+     "text": "Endeavour launches"
+    },
+    {
+     "year": "Dec. 4",
+     "text": "Hubble is grabbed"
+    },
+    {
+     "year": "Dec. 9",
+     "text": "Hubble is let go"
+    }
+   ],
+   "source": "Wikipedia, STS-61"
+  },
+  {
+   "type": "card",
+   "say": "The commander this time was Richard Covey, and the pilot was Ken Bowersox. |And Wikipedia calls this one of the most complex shuttle missions ever *flown*.",
+   "lines": [
+    "The most",
+    "*complex?*"
+   ],
+   "source": "Wikipedia, STS-61"
+  },
+  {
+   "type": "photo",
+   "say": "Here it is, locked down in Endeavour's cargo bay, like a car up on a lift at the garage. NASA says they were all racing around the Earth at more than seventeen thousand five hundred miles an *hour*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hubble_Space_Telescope_Berthed_in_Endeavour's_Payload_Bay_after_Capture_(28051108701).jpg",
+   "caption": "Hubble in Endeavour's payload bay, 1993",
+   "source": "NASA photo, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Then came the spacewalks. Wikipedia says there were five, in five days. |Story Musgrave and Jeffrey Hoffman took three of them. |Kathryn Thornton and Tom Akers took the other *two*.",
+   "title": "The spacewalks, Dec. 5 to 9",
+   "points": [
+    "Musgrave and Hoffman: three",
+    "Thornton and Akers: two"
+   ],
+   "source": "Wikipedia, STS-61"
+  },
+  {
+   "type": "photo",
+   "say": "This is Musgrave and Hoffman, on the very first one. Wikipedia says it lasted almost eight hours. At the time, that was the second longest spacewalk in NASA *history*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Astronauts_Musgrave_and_Hoffman_during_First_STS-61_Spacewalk_(28051108191).jpg",
+   "caption": "Musgrave and Hoffman, first spacewalk",
+   "source": "NASA photo, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this is Thornton and Akers, sliding the eyeglasses into place. |The box called *COSTAR*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Astronauts_Akers_and_Thornton_during_Installation_of_COSTAR_into_Hubble_Space_Telescope_(27514159934).jpg",
+   "caption": "Akers and Thornton install COSTAR, 1993",
+   "source": "NASA photo, public domain"
+  },
+  {
+   "type": "card",
+   "say": "A NASA engineer, Larry Dunham, remembered that the spacewalks all started after ten at night. |And he said people were staying up, watching it on *TV*.",
+   "lines": [
+    "Up all night,",
+    "*watching*"
+   ],
+   "source": "NASA, bringing Hubble's science into focus"
+  },
+  {
+   "type": "photo",
+   "say": "And the old camera, the one that had seen the blur, came home. That's Hoffman, holding *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Astronaut_Hoffman_held_the_Hubble_Space_Telescope_WF_PC1_during_the_STS-61_mission_9400368.jpg",
+   "caption": "Hoffman with the old camera, 1993",
+   "source": "NASA photo, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't just the glasses. Wikipedia says they put on new solar panels, threw the damaged old one overboard, and swapped out the gyroscopes. |When they were done, Hubble had six good *ones*.",
+   "lines": [
+    "New",
+    "*solar panels*"
+   ],
+   "source": "Wikipedia, STS-61"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the five spacewalks added up to |thirty five hours. Five on one mission was a record at the *time*.",
+   "kicker": "Spacewalk time, STS-61",
+   "value": 35,
+   "suffix": " hrs",
+   "label": "across five spacewalks, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, STS-61"
+  },
+  {
+   "type": "quote",
+   "say": "Hubble is a national treasure.",
+   "text": "Hubble is a national treasure.",
+   "by": "astronaut Kathryn Thornton, via NASA",
+   "reader": "woman",
+   "source": "NASA, bringing Hubble's science into focus"
+  },
+  {
+   "type": "chapter",
+   "say": "Then everyone waited for the new pictures. Would it work? Nobody knew. |Chapter five. |*Clear*.",
+   "number": 5,
+   "title": "Clear",
+   "line": "*January 1994*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Endeavour landed on December thirteenth. And on January thirteenth, nineteen ninety four, Wikipedia says, NASA called the mission a complete *success*.",
+   "lines": [
+    "A complete",
+    "*success*"
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "card",
+   "say": "That was more than three and a half years after launch, Wikipedia says. |Three and a half years of waiting, and wondering, for one clear *picture*.",
+   "lines": [
+    "Three and",
+    "*a half years*"
+   ],
+   "source": "Wikipedia, STS-61"
+  },
+  {
+   "type": "photo",
+   "say": "NASA showed the world a galaxy called M one hundred. Here's what Hubble saw before the fix. |And here's what it saw *after*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hubble_Images_of_M100_Before_and_After_Mirror_Repair_-_GPN-2002-000064.jpg",
+   "caption": "Galaxy M100, before and after the fix",
+   "source": "NASA photo, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "And then it got to work. Before Hubble, Wikipedia says, guesses for the age of the universe ran |anywhere from ten to twenty billion years. |Now the estimate's about thirteen point seven *billion*.",
+   "title": "Age of the universe, billions of years",
+   "items": [
+    {
+     "label": "Before Hubble, up to",
+     "value": 20,
+     "tone": "ink"
+    },
+    {
+     "label": "Today's estimate",
+     "value": 13.7,
+     "tone": "gold"
+    }
+   ],
+   "decimals": 1,
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "timeline",
+   "say": "Astronauts kept coming back. |Wikipedia says the first servicing mission was in December nineteen ninety three. |There were five in all. |And the last one came in May two thousand *nine*.",
+   "title": "Hubble's house calls",
+   "events": [
+    {
+     "year": "1993",
+     "text": "the first fix"
+    },
+    {
+     "year": "5 trips",
+     "text": "five servicing missions"
+    },
+    {
+     "year": "2009",
+     "text": "the last visit"
+    }
+   ],
+   "source": "Wikipedia, Hubble Space Telescope"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says Hubble was only expected to last fifteen years. It's more than doubled that. And it's made more than |one point five million observations. That's a lot of *looking*.",
+   "kicker": "Hubble, so far",
+   "value": 1.5,
+   "decimals": 1,
+   "suffix": "M+",
+   "label": "observations, per NASA",
+   "tone": "gold",
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "card",
+   "say": "And the eyeglasses? NASA says astronauts finally took COSTAR back out in May two thousand nine, on the very last servicing *mission*.",
+   "lines": [
+    "Glasses",
+    "*off*"
+   ],
+   "source": "NASA, Hubble's mirror flaw"
+  },
+  {
+   "type": "card",
+   "say": "So think about it. One point three millimeters, on the ground, in nineteen seventy nine. |It took a space shuttle, seven astronauts and five spacewalks to fix. |And they *did*.",
+   "lines": [
+    "And they",
+    "*did*"
+   ]
+  }
+ ]
+}
