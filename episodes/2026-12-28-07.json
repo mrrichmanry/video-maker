@@ -1,0 +1,751 @@
+{
+ "style": "clean",
+ "hook": "flashforward",
+ "title": "The Berlin Wall: The Night It Fell",
+ "description": "On November 9, 1989, an East German spokesman gave a confused answer at a press conference, and by that night the Berlin Wall was open. The wire fence of August 1961, the death strip, more than 5,000 escapes and at least 140 deaths, Kennedy and Reagan in Berlin, the summer of 1989, and the night at Bornholmer Strasse, on the map.",
+ "tags": [
+  "Berlin Wall",
+  "fall of the Berlin Wall",
+  "1989",
+  "Cold War",
+  "East Germany",
+  "Reagan",
+  "Kennedy",
+  "Germany",
+  "war map"
+ ],
+ "thumb": [
+  "THE NIGHT",
+  "*IT FELL*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Photograph_of_President_Reagan_giving_a_speech_at_the_Berlin_Wall,_Brandenburg_Gate,_Federal_Republic_of_Germany_-_NARA_-_198585.jpg",
+ "links": [
+  {
+   "name": "U.S. Department of State, Office of the Historian: The collapse of communism",
+   "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism"
+  },
+  {
+   "name": "Imperial War Museums: What was the Berlin Wall and how did it fall?",
+   "url": "https://www.iwm.org.uk/history/what-was-the-berlin-wall-and-how-did-it-fall"
+  },
+  {
+   "name": "History.com: 10 things you may not know about the Berlin Wall",
+   "url": "https://www.history.com/news/10-things-you-may-not-know-about-the-berlin-wall"
+  },
+  {
+   "name": "Wikipedia: Fall of the Berlin Wall",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "November ninth, nineteen eighty nine. Almost seven in the evening, in East Berlin. A government spokesman, Günter Schabowski, is wrapping up a long press conference. |Then a reporter asks about the new travel rules. It's a simple *question*.",
+   "lines": [
+    "A press conference,",
+    "*East Berlin*"
+   ],
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "quote",
+   "say": "As far as I know, it takes effect immediately, without delay.",
+   "text": "As far as I know, it takes effect immediately, without delay.",
+   "by": "Günter Schabowski, Nov. 9, 1989",
+   "reader": "man",
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says it wasn't supposed to start until the next day. |But by that night, the Berlin Wall was open. And it all started with a mix up, and a reporter's *question*.",
+   "lines": [
+    "By that night,",
+    "*the Wall was open*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Berlin Wall, from the night it went up, to the night it came *down*.",
+   "text": "The Berlin Wall: The Night It Fell",
+   "line": "August 1961 to November 1989"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand that night, you've got to go back twenty eight years. |Chapter one. |*Overnight*.",
+   "number": 1,
+   "title": "Overnight",
+   "line": "*August 1961*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In June nineteen sixty one, the Imperial War Museum says, East Germany's leader, Walter Ulbricht, told the world something that'd become *famous*.",
+   "lines": [
+    "June 15,",
+    "*1961*"
+   ],
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "quote",
+   "say": "no one has the intention of building a wall",
+   "text": "no one has the intention of building a wall",
+   "by": "Walter Ulbricht, East German leader, June 15, 1961",
+   "reader": "man",
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "photo",
+   "say": "Two months later, on the night of August twelfth, the museum says, a wire fence went up across Berlin. It's that fast. |And History dot com says East Berliners woke up on August thirteenth to find barbed wire on the *border*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg",
+   "caption": "The wall, November 1961",
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "atlas",
+   "say": "The Imperial War Museum says the wall was built to stop people moving from East Berlin and East Germany, |into West *Berlin*.",
+   "base": "world",
+   "view": [
+    12.95,
+    52.28,
+    13.8,
+    52.72
+   ],
+   "held": [
+    {
+     "pin": [
+      13.3777,
+      52.5163
+     ],
+     "label": "Brandenburg Gate"
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       13.09,
+       52.42
+      ],
+      [
+       13.12,
+       52.55
+      ],
+      [
+       13.25,
+       52.63
+      ],
+      [
+       13.36,
+       52.59
+      ],
+      [
+       13.4,
+       52.55
+      ],
+      [
+       13.42,
+       52.51
+      ],
+      [
+       13.45,
+       52.48
+      ],
+      [
+       13.46,
+       52.42
+      ],
+      [
+       13.37,
+       52.38
+      ],
+      [
+       13.26,
+       52.37
+      ],
+      [
+       13.15,
+       52.39
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      13.24,
+      52.48
+     ],
+     "label": "West Berlin"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Imperial War Museums, the Berl",
+   "title": "Berlin, 1961",
+   "date": "Aug. 13, 1961"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says the part through the city itself ran about twenty seven miles. The museum says that counting the outskirts, it was about |ninety six *miles*.",
+   "kicker": "The Berlin Wall",
+   "value": 96,
+   "label": "miles, all the way around",
+   "tone": "red",
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "photo",
+   "say": "And it was tall. The Imperial War Museum says it stood about thirteen feet high. |Too high to just climb *over*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Berlin_Wall_1961_-_1989_HU99516.jpg",
+   "caption": "The Berlin Wall",
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "list",
+   "say": "And it wasn't just one wall. History dot com says |there were two concrete walls. |Between them, a death strip up to a hundred sixty yards wide. |With watchtowers, trenches and guard dog *runs*.",
+   "title": "The death strip",
+   "points": [
+    "Two concrete walls",
+    "A strip up to 160 yards wide",
+    "Watchtowers, trenches, dogs"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "stat",
+   "say": "The Imperial War Museum says that by nineteen eighty nine, there were |three hundred two watchtowers along it. All of them *watching*.",
+   "kicker": "By 1989",
+   "value": 302,
+   "label": "watchtowers",
+   "tone": "gold",
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "East Germany had its own name for it. History dot com says it called the wall the Antifascist Bulwark, |and claimed it kept out fascists and *spies*.",
+   "lines": [
+    "The Antifascist",
+    "*Bulwark*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "And the State Department says East Germany's border guards had standing orders. |Shoot anyone who tried to *escape*.",
+   "lines": [
+    "Shoot",
+    "*to kill*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "And still, people tried. |Chapter two. |The *escapes*.",
+   "number": 2,
+   "title": "The Escapes",
+   "line": "*1961 to 1989*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The first one to go was a guard. History dot com says that just two days after the border was sealed, a young East German soldier named Conrad Schumann jumped the barbed wire, |into the *West*.",
+   "lines": [
+    "Conrad Schumann,",
+    "*jumps*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says that over the years, more than |five thousand people got out. Over it, under it, or right through *it*.",
+   "kicker": "Escapes, 1961 to 1989",
+   "value": 5000,
+   "suffix": "+",
+   "label": "people made it out",
+   "tone": "teal",
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "One of the most famous ways out? Underground. History dot com says that over three days in October nineteen sixty four, fifty seven people escaped through a single tunnel. |It's still called Tunnel Fifty *Seven*.",
+   "lines": [
+    "Tunnel",
+    "*57*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "list",
+   "say": "And then there were the Bethke brothers. History dot com says |in nineteen seventy five, Ingo floated across the Elbe River on an air mattress. |And in nineteen eighty three, Holger rode a steel cable over the wall, shot across with a bow and *arrow*.",
+   "title": "The Bethke brothers",
+   "points": [
+    "1975: an air mattress",
+    "1983: a bow and arrow"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen eighty nine, History dot com says, the brothers flew an ultralight plane over the wall, |to bring their brother Egbert *out*.",
+   "lines": [
+    "An ultralight,",
+    "*1989*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "stat",
+   "say": "But a lot of people didn't make it. History dot com says experts count |at least one hundred forty people who died trying to get *across*.",
+   "kicker": "Died at the Wall",
+   "value": 140,
+   "suffix": "+",
+   "label": "people, at least",
+   "tone": "red",
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says the first was a woman named Ida Siekmann, on August twenty second, nineteen sixty one. |The last was in March nineteen eighty nine. Just months before it all *ended*.",
+   "lines": [
+    "The last,",
+    "*March 1989*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "chapter",
+   "say": "Meanwhile, two American presidents came to Berlin and said something nobody forgot. |Chapter three. |The *speeches*.",
+   "number": 3,
+   "title": "The Speeches",
+   "line": "*1963 and 1987*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On June twenty sixth, nineteen sixty three, History dot com says, John F Kennedy spoke in West Berlin. |And he said four words in German. They're still *famous*.",
+   "lines": [
+    "Kennedy,",
+    "*West Berlin*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "quote",
+   "say": "Ich bin ein Berliner.",
+   "text": "Ich bin ein Berliner.",
+   "by": "President John F. Kennedy, June 26, 1963",
+   "reader": "man",
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "You might've heard that he made a grammar mistake, and called himself a jelly doughnut. History dot com says that's a myth. |Linguists say ein is correct when you're speaking *figuratively*.",
+   "lines": [
+    "The doughnut",
+    "*myth*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "photo",
+   "say": "And twenty four years after Kennedy, in nineteen eighty seven, the State Department says, Ronald Reagan came to Berlin with a message for the Soviet leader, Mikhail *Gorbachev*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Photograph_of_President_Reagan_giving_a_speech_at_the_Berlin_Wall,_Brandenburg_Gate,_Federal_Republic_of_Germany_-_NARA_-_198585.jpg",
+   "caption": "Reagan at the Brandenburg Gate, 1987",
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "quote",
+   "say": "tear down this wall",
+   "text": "tear down this wall",
+   "by": "President Ronald Reagan, Berlin, 1987",
+   "reader": "man",
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "And in nineteen eighty nine, things started cracking, one country at a time. |Chapter four. |The *cracks*.",
+   "number": 4,
+   "title": "The Cracks",
+   "line": "*May to October 1989*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The State Department says Hungary opened its border with the West. |Wikipedia says that on August nineteenth, at an event called the Pan European Picnic, the border with Austria opened up. |And tens of thousands of East Germans headed for *Hungary*.",
+   "base": "world",
+   "view": [
+    4.0,
+    45.0,
+    24.0,
+    56.0
+   ],
+   "held": [
+    {
+     "fill": [
+      "Austria"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      13.4,
+      52.52
+     ],
+     "label": "Berlin"
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "Hungary"
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      16.69,
+      47.68
+     ],
+     "label": "Pan-European Picnic"
+    },
+    {
+     "arrow": [
+      [
+       12.37,
+       51.34
+      ],
+      [
+       14.42,
+       50.09
+      ],
+      [
+       19.04,
+       47.5
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Fall of the Berlin ",
+   "date": "Aug. 19, 1989"
+  },
+  {
+   "type": "card",
+   "say": "Here's how it started. Hungary was changing fast. The State Department says that in June, it reburied Imre Nagy, the leader of its failed nineteen fifty six uprising. |And in October, it adopted a constitution that allowed more than one political *party*.",
+   "lines": [
+    "Hungary",
+    "*changes*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "Others crowded into West German embassies. Wikipedia says that on September thirtieth, West Germany's foreign minister, Hans Dietrich Genscher, told the refugees in Prague they could leave. |The State Department says they left on special *trains*.",
+   "lines": [
+    "Prague,",
+    "*September 30*"
+   ],
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "stat",
+   "say": "Back home, people marched. Wikipedia says that on October ninth, after a church service, |seventy thousand people marched in Leipzig. And no shots were fired. *None*.",
+   "kicker": "Leipzig, Oct. 9, 1989",
+   "value": 70000,
+   "label": "people marched",
+   "tone": "gold",
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "In early October, the State Department says, Gorbachev himself came to Berlin and warned East Germany's leaders they'd need to reform. |Two weeks later, on October eighteenth, Wikipedia says, Erich Honecker stepped down, for Egon *Krenz*.",
+   "lines": [
+    "Honecker,",
+    "*out*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "On November first, Wikipedia says, Krenz reopened the border with Czechoslovakia. |And on November fourth, a huge crowd filled Alexanderplatz, right in the middle of East *Berlin*.",
+   "lines": [
+    "Alexanderplatz,",
+    "*November 4*"
+   ],
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "stat",
+   "say": "The Imperial War Museum says the weekly Monday demonstrations, which started in September, kept growing, |to nearly half a million people by *November*.",
+   "kicker": "Monday demonstrations",
+   "value": 500000,
+   "label": "people, nearly, by November",
+   "tone": "red",
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "chapter",
+   "say": "And that brings us back to November ninth. |Chapter five. |The *night*.",
+   "number": 5,
+   "title": "The Night",
+   "line": "*November 9, 1989*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says Schabowski's confused answer, and false media reports, sent people to the wall. |And the Imperial War Museum says crowds gathered at checkpoints on both sides. That's all it *took*.",
+   "lines": [
+    "Crowds",
+    "*at the wall*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says that a couple of hours earlier, at another crossing, Waltersdorf to Rudow, an officer named Heinz Schäfer reportedly ordered his gate opened *too*.",
+   "lines": [
+    "Another gate,",
+    "*opened early*"
+   ],
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "atlas",
+   "say": "At the Bornholmer Street crossing, Wikipedia says, a border officer named Harald Jäger finally opened the gate. |History dot com says he'd made that call on his own. No *orders*.",
+   "base": "world",
+   "view": [
+    12.95,
+    52.28,
+    13.8,
+    52.72
+   ],
+   "held": [
+    {
+     "area": [
+      [
+       13.09,
+       52.42
+      ],
+      [
+       13.12,
+       52.55
+      ],
+      [
+       13.25,
+       52.63
+      ],
+      [
+       13.36,
+       52.59
+      ],
+      [
+       13.4,
+       52.55
+      ],
+      [
+       13.42,
+       52.51
+      ],
+      [
+       13.45,
+       52.48
+      ],
+      [
+       13.46,
+       52.42
+      ],
+      [
+       13.37,
+       52.38
+      ],
+      [
+       13.26,
+       52.37
+      ],
+      [
+       13.15,
+       52.39
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      13.3777,
+      52.5163
+     ],
+     "label": "Brandenburg Gate"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      13.397,
+      52.555
+     ],
+     "label": "Bornholmer Strasse"
+    },
+    {
+     "arrow": [
+      [
+       13.43,
+       52.57
+      ],
+      [
+       13.397,
+       52.555
+      ],
+      [
+       13.36,
+       52.55
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Fall of the Berlin ",
+   "date": "Nov. 9, 1989"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia puts it at about a quarter to eleven that night, or maybe eleven thirty. |The museum says it was the first checkpoint to open. Eventually, the passport checks just *stopped*.",
+   "lines": [
+    "The first",
+    "*to open*"
+   ],
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "The next day, the Imperial War Museum says, crowds gathered at the Brandenburg Gate. |And a top adviser to Gorbachev, Anatoly Chernyaev, wrote in his journal that the fall of the wall *meant*.",
+   "lines": [
+    "November 10,",
+    "*1989*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "quote",
+   "say": "a shift in the world balance of forces",
+   "text": "a shift in the world balance of forces",
+   "by": "Anatoly Chernyaev, Gorbachev adviser, Nov. 10, 1989",
+   "reader": "man",
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "In December, the State Department says, President George Bush and Gorbachev met at Malta. |One of Gorbachev's staff later said they'd done *this*.",
+   "lines": [
+    "Malta,",
+    "*December 1989*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "quote",
+   "say": "buried the Cold War at the bottom of the Mediterranean",
+   "text": "buried the Cold War at the bottom of the Mediterranean",
+   "by": "A Gorbachev staffer, on the Malta summit",
+   "reader": "man",
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "By then, the State Department says, Chancellor Kohl had already laid out a plan, in late November, to put the two Germanies back together. It wouldn't take *long*.",
+   "lines": [
+    "Kohl's",
+    "*plan*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "On December twenty second, Wikipedia says, the Brandenburg Gate reopened. |West Germany's chancellor, Helmut Kohl, walked right through. And East Germany's new prime minister, Hans Modrow, was there to greet *him*.",
+   "lines": [
+    "The Brandenburg Gate,",
+    "*open*"
+   ],
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "stat",
+   "say": "And on New Year's Eve, the Imperial War Museum says, about |half a million people from East and West Berlin celebrated together at the *Gate*.",
+   "kicker": "New Year's Eve, 1989",
+   "value": 500000,
+   "label": "people, East and West",
+   "tone": "teal",
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, piece by piece, the wall itself came down. |Chapter six. |The *pieces*.",
+   "number": 6,
+   "title": "The Pieces",
+   "line": "*1990 and after*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says East Germany's own border troops officially started taking it apart on June thirteenth, nineteen ninety. It's the same troops that'd guarded *it*.",
+   "lines": [
+    "June 13,",
+    "*1990*"
+   ],
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says more than |forty thousand sections were recycled. A few hundred were *auctioned*.",
+   "kicker": "After the Wall",
+   "value": 40000,
+   "label": "sections recycled",
+   "tone": "gold",
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "And one of those pieces, History dot com says, ended up behind glass, |in a men's room at a Las Vegas casino. Yes, *really*.",
+   "lines": [
+    "Las Vegas,",
+    "*really*"
+   ],
+   "source": "History.com, 10 things about the Berlin Wall"
+  },
+  {
+   "type": "timeline",
+   "say": "And then it all moved fast. |November ninth, nineteen eighty nine, the wall opens. |June nineteen ninety, the demolition starts. |And on October third, nineteen ninety, Germany's one country *again*.",
+   "title": "From the Wall to one Germany",
+   "events": [
+    {
+     "year": "1989",
+     "text": "the Wall opens, Nov. 9"
+    },
+    {
+     "year": "1990",
+     "text": "demolition begins, June 13"
+    },
+    {
+     "year": "1990",
+     "text": "reunification, Oct. 3"
+    }
+   ],
+   "source": "Wikipedia, Fall of the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "The Imperial War Museum says Germany reunited just eleven months after the wall *fell*.",
+   "lines": [
+    "11 months",
+    "*later*"
+   ],
+   "source": "Imperial War Museums, the Berlin Wall"
+  },
+  {
+   "type": "card",
+   "say": "So the Berlin Wall stood for twenty eight years. It started as a wire fence that went up overnight. |And it opened after one confused answer at a press conference, |and one border officer who decided to lift the *gate*.",
+   "lines": [
+    "One answer,",
+    "*one gate*"
+   ]
+  }
+ ]
+}
