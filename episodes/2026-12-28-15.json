@@ -1,0 +1,652 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "Toys R Us: How the Biggest Toy Store Went Broke",
+ "description": "At its peak, Toys R Us controlled about a quarter of the world's toy market. In 2018 its last U.S. stores closed. Charles Lazarus and the toy supermarket, Geoffrey the giraffe, the Amazon deal, the $6.6 billion leveraged buyout, and the debt that brought it down.",
+ "tags": [
+  "Toys R Us",
+  "Geoffrey the Giraffe",
+  "Charles Lazarus",
+  "retail history",
+  "company history",
+  "80s nostalgia",
+  "90s nostalgia",
+  "leveraged buyout",
+  "business history"
+ ],
+ "thumb": [
+  "HOW IT",
+  "*WENT BROKE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Geoffrey_the_Giraffe_(1965).jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Toys R Us",
+   "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us"
+  },
+  {
+   "name": "CNN Money: The history of Toys R Us",
+   "url": "https://money.cnn.com/2018/03/17/news/companies/toys-r-us-history/index.html"
+  },
+  {
+   "name": "History.com: Toys R Us closing and its legacy",
+   "url": "https://www.history.com/articles/toys-r-us-closing-legacy"
+  },
+  {
+   "name": "Fortune: Inside the Toys R Us closure",
+   "url": "https://fortune.com/2018/03/16/inside-toys-r-us-closure/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "At its peak, History dot com says, Toys R Us controlled about |twenty five percent of the whole world's toy *market*.",
+   "kicker": "Toys R Us at its peak",
+   "value": 25,
+   "suffix": "%",
+   "label": "of the world's toy market",
+   "tone": "gold",
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "And on June twenty ninth, two thousand eighteen, Wikipedia says, its last American stores shut their doors. |So how does the biggest toy store on Earth end up going *broke*?",
+   "lines": [
+    "How did it",
+    "*go broke?*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "quote",
+   "say": "My kids aren't going to experience a place where there's just shelves of toys.",
+   "text": "My kids aren't going to experience a place where there's just shelves of toys.",
+   "by": "Shopper John Park, 39, to Fortune, 2018",
+   "reader": "man",
+   "source": "Fortune, inside the Toys R Us closure"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Toys R Us. The giraffe, the giant stores, |and the debt that brought it all *down*.",
+   "text": "Toys R Us: How the Biggest Toy Store Went Broke",
+   "line": "1948 to 2018"
+  },
+  {
+   "type": "chapter",
+   "say": "It all started right after the war, with a young man who'd just come home, and a hunch. |Chapter one. |The *hunch*.",
+   "number": 1,
+   "title": "The Hunch",
+   "line": "*1948 to 1957*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says Charles Lazarus came home from World War Two wanting to start a business. |And he couldn't help noticing something about the men coming home with *him*.",
+   "lines": [
+    "Charles",
+    "*Lazarus*"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "quote",
+   "say": "Everyone I talked to said they were going to go home, get married, have children and live the American dream.",
+   "text": "Everyone I talked to said they were going to go home, get married, have children and live the American dream.",
+   "by": "Charles Lazarus, to Entrepreneur, 2008",
+   "reader": "man",
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "quote",
+   "say": "My instincts told me the timing was right.",
+   "text": "My instincts told me the timing was right.",
+   "by": "Charles Lazarus",
+   "reader": "man",
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "atlas",
+   "say": "CNN says that in nineteen forty eight, when he was twenty five, Lazarus opened a baby furniture store in Washington, *D C*. |History dot com says it was in his father's bicycle repair *shop*.",
+   "base": "world",
+   "view": [
+    -79.5,
+    37.8,
+    -71.5,
+    42.0
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington, D.C."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. CNN Money, Toys R Us history",
+   "date": "1948"
+  },
+  {
+   "type": "card",
+   "say": "But there's a problem with baby furniture. Once a family had bought a crib, they didn't need another one. And History dot com says families stopped coming back after their second *kid*. That's not much of a business.",
+   "lines": [
+    "No",
+    "*repeat customers*"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "So he started adding a few cheap toys, right there next to the cribs. And History dot com says they *sold*. |Kids outgrow cribs. But they don't outgrow *toys*.",
+   "lines": [
+    "Then he",
+    "*added toys*"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "quote",
+   "say": "What Lazarus really captured was this sense of American abundance after the war and after all those years of depression.",
+   "text": "What Lazarus really captured was this sense of American abundance after the war and after all those years of depression.",
+   "by": "Richard Gottlieb, Global Toy Experts",
+   "reader": "man",
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "chapter",
+   "say": "And then he built something nobody'd ever seen before. |Chapter two. |The *supermarket*.",
+   "number": 2,
+   "title": "The Supermarket",
+   "line": "*1957 to 1978*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "say": "In June nineteen fifty seven, Wikipedia says, the first Toys R Us opened in Rockville, *Maryland*. |A store that didn't sell anything but *toys*.",
+   "base": "world",
+   "view": [
+    -79.5,
+    37.8,
+    -71.5,
+    42.0
+   ],
+   "held": [
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington, D.C."
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -77.15,
+      39.08
+     ],
+     "label": "Rockville, Md."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Toys R Us",
+   "date": "June 1957"
+  },
+  {
+   "type": "quote",
+   "say": "What we are is a supermarket for toys",
+   "text": "What we are is a supermarket for toys",
+   "by": "Charles Lazarus, to the Washington Post, 1981",
+   "reader": "man",
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "quote",
+   "say": "We don't have a competitor in variety. There is none.",
+   "text": "We don't have a competitor in variety. There is none.",
+   "by": "Charles Lazarus, 1981",
+   "reader": "man",
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "list",
+   "say": "History dot com says it really did look like a supermarket. |Concrete or tile floors. |Long rows of shelves. |And thousands of toys, way more than any family toy shop could *carry*.",
+   "title": "A supermarket for toys",
+   "points": [
+    "Concrete or tile floors",
+    "Long rows of shelves",
+    "Thousands of toys"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "And he'd buy cheap toys in bulk, like tin robots from Japan, History dot com says. |So he could sell them for less than anybody *else*.",
+   "lines": [
+    "Buy big,",
+    "*sell cheap*"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "list",
+   "say": "Retail historians even have a name for a store like that, History dot com says. |A category killer. |A store that's so big in one kind of thing, it drives everyone else *out*.",
+   "title": "The category killer",
+   "points": [
+    "A category killer",
+    "Too big to compete with"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "And the sign? Lazarus designed the logo himself, Wikipedia says. With a backwards R, |so it looked like a kid had written *it*.",
+   "lines": [
+    "The backwards",
+    "*R*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just big. It was smart about what sold. CNN quotes a Wall Street Journal story from nineteen eighty five. Every toy was tracked by computer, |so the chain could spot hot sellers weeks before its *rivals*.",
+   "lines": [
+    "Tracked",
+    "*by computer*"
+   ],
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the giraffe. |Chapter three. |*Geoffrey*.",
+   "number": 3,
+   "title": "Geoffrey",
+   "line": "*1970 to 1994*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "CNN says the giraffe started out in the nineteen fifties, in ads for the old baby store. |Back then, his name was Doctor G *Raffe*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Geoffrey_the_Giraffe_(1965).jpg",
+   "caption": "Geoffrey the Giraffe, 1965",
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "card",
+   "say": "CNN says Geoffrey showed up in a Washington Post ad in nineteen seventy. |And he made his first TV commercial in nineteen seventy *three*.",
+   "lines": [
+    "Geoffrey,",
+    "*on TV*"
+   ],
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "list",
+   "say": "Later, History dot com says, Geoffrey even got a family of his own. |A wife named Gigi. |And two kids, Junior and Baby *Gee*.",
+   "title": "The Geoffrey family",
+   "points": [
+    "Gigi, his wife",
+    "Junior and Baby Gee"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "And in the early nineteen eighties, CNN says, the company's famous jingle came out. |The one about a kid who doesn't want to grow *up*. You're probably humming it right now.",
+   "lines": [
+    "I don't want",
+    "*to grow up*"
+   ],
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "bars",
+   "say": "And the business took off right along with it. History dot com says the American toy industry was worth about |five hundred million dollars in nineteen fifty. |And about twelve billion by nineteen *ninety*.",
+   "title": "The U.S. toy industry",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "1950",
+     "value": 0.5,
+     "tone": "teal"
+    },
+    {
+     "label": "1990",
+     "value": 12,
+     "tone": "gold"
+    }
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "Toys R Us went public in nineteen seventy eight, CNN says, after its old parent company, Interstate Stores, went bankrupt. And it kept growing so fast that in nineteen eighty eight, the Wall Street Journal ran this *headline*.",
+   "lines": [
+    "Wall Street",
+    "*loved it*"
+   ],
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "quote",
+   "say": "Toys R Us, Big Kid on the Block, Won't Stop Growing,",
+   "text": "Toys R Us, Big Kid on the Block, Won't Stop Growing,",
+   "by": "Wall Street Journal headline, 1988",
+   "reader": "woman",
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "list",
+   "say": "And the family kept growing too, Wikipedia says. |In nineteen eighty three, Kids R Us, for clothes. |And in nineteen ninety six, Babies R *Us*.",
+   "title": "The R Us family",
+   "points": [
+    "1983: Kids R Us",
+    "1996: Babies R Us"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen ninety seven, Wikipedia says, it bought a chain called Baby Superstore. Seventy eight stores, for three hundred seventy six million *dollars*.",
+   "lines": [
+    "78 more",
+    "*stores*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "stat",
+   "say": "At its peak, History dot com says, it sold eighteen thousand different toys, in |fourteen hundred fifty stores around the *world*.",
+   "kicker": "Toys R Us at its peak",
+   "value": 1450,
+   "label": "stores worldwide",
+   "tone": "gold",
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety four, CNN says, Charles Lazarus stepped down as CEO. |And that's about when things started to *change*. The world didn't wait.",
+   "lines": [
+    "Lazarus",
+    "*steps down*"
+   ],
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "chapter",
+   "say": "Because a new kind of store was coming, and it didn't have any shelves at all. |Chapter four. |The *internet*.",
+   "number": 4,
+   "title": "The Internet",
+   "line": "*2000 to 2009*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand, Wikipedia says, Toys R Us signed a ten year deal with Amazon. It'd be the only toy seller on the *site*. That's a big deal, right at the start of online shopping.",
+   "lines": [
+    "The Amazon",
+    "*deal*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "card",
+   "say": "But Wikipedia says Amazon later let other sellers offer toys too. |So Toys R Us sued, in two thousand *six*.",
+   "lines": [
+    "Toys R Us",
+    "*sues*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "bars",
+   "say": "Wikipedia says it won in two thousand nine, but not everything it asked for. |It wanted ninety three million dollars. |It got fifty one *million*.",
+   "title": "Toys R Us vs. Amazon",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "Asked for",
+     "value": 93,
+     "tone": "teal"
+    },
+    {
+     "label": "Awarded",
+     "value": 51,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "quote",
+   "say": "They lost online and they didn't adapt.",
+   "text": "They lost online and they didn't adapt.",
+   "by": "Toy industry analyst Jim Silver, to CNN",
+   "reader": "man",
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "quote",
+   "say": "Walmart had a better online experience. Target had a better online experience,",
+   "text": "Walmart had a better online experience. Target had a better online experience,",
+   "by": "Jim Silver, toy industry analyst",
+   "reader": "man",
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says that, worried about Walmart and Amazon, the company cut back on how many toys it carried, |and chased lower prices *instead*.",
+   "lines": [
+    "Fewer toys,",
+    "*lower prices*"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, CNN says, the company opened a giant flagship store in Times Square in two thousand one. |And the costs were described as *astronomical*.",
+   "lines": [
+    "Times",
+    "*Square*"
+   ],
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the deal that'd seal its fate. |Chapter five. |The *debt*.",
+   "number": 5,
+   "title": "The Debt",
+   "line": "*2005 to 2018*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "On March seventeenth, two thousand five, Wikipedia says, three investment firms, Bain Capital, KKR and Vornado, announced they'd buy Toys R Us for |six point six billion *dollars*.",
+   "kicker": "The 2005 buyout",
+   "value": 6.6,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "leveraged buyout",
+   "tone": "red",
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "card",
+   "say": "It's what's called a leveraged buyout. That means a lot of the money was borrowed, |and the company itself was left holding the *debt*.",
+   "lines": [
+    "Borrowed",
+    "*money*"
+   ],
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "stat",
+   "say": "Fortune says it left Toys R Us with more than five billion dollars in debt. And more than |four hundred million dollars a year in interest *alone*.",
+   "kicker": "Every single year",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "M+",
+   "label": "in interest alone",
+   "tone": "red",
+   "source": "Fortune, inside the Toys R Us closure"
+  },
+  {
+   "type": "card",
+   "say": "And what about the owners? Fortune says that, according to regulatory filings, the private equity firms collected more than four hundred seventy million dollars in fees and interest. |No *dividends*.",
+   "lines": [
+    "$470 million,",
+    "*in fees*"
+   ],
+   "source": "Fortune, inside the Toys R Us closure"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says that while all that debt sat there, |the stores themselves were getting *dated*.",
+   "lines": [
+    "Getting",
+    "*dated*"
+   ],
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "photo",
+   "say": "And in two thousand fifteen, CNN says, the famous Times Square store *closed*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Toys_'R_Us_at_Times_Square_-_panoramio.jpg",
+   "caption": "Toys R Us in Times Square",
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "stat",
+   "say": "On September eighteenth, two thousand seventeen, Wikipedia says, Toys R Us filed for bankruptcy. It still had |sixty four thousand *workers*.",
+   "kicker": "Bankrupt, Sept. 2017",
+   "value": 64000,
+   "label": "workers",
+   "tone": "red",
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "card",
+   "say": "And then the holidays didn't go well at all. Fortune says sales that season fell about fifteen percent. |Toy makers got nervous about shipping, because they weren't sure they'd get *paid*.",
+   "lines": [
+    "Down",
+    "*15%*"
+   ],
+   "source": "Fortune, inside the Toys R Us closure"
+  },
+  {
+   "type": "card",
+   "say": "In January two thousand eighteen, Wikipedia says, the company said it would close up to one hundred eighty two American *stores*.",
+   "lines": [
+    "182",
+    "*stores*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "stat",
+   "say": "And Fortune says that by then, some of the company's bonds were trading at just |five and a quarter cents on the *dollar*.",
+   "kicker": "Toys R Us bonds, 2018",
+   "value": 5.25,
+   "decimals": 2,
+   "suffix": "¢",
+   "label": "on the dollar",
+   "tone": "red",
+   "source": "Fortune, inside the Toys R Us closure"
+  },
+  {
+   "type": "card",
+   "say": "On March fifteenth, two thousand eighteen, Wikipedia says, the bankruptcy court approved shutting it all down. |Fortune says about eight hundred American stores, and more than thirty thousand *jobs*.",
+   "lines": [
+    "800 stores,",
+    "*30,000 jobs*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "quote",
+   "say": "Everything is up for sale,",
+   "text": "Everything is up for sale,",
+   "by": "CEO David Brandon, to employees, via CNN",
+   "reader": "man",
+   "source": "CNN Money, Toys R Us history"
+  },
+  {
+   "type": "photo",
+   "say": "The going out of business sales started on March twenty third, Wikipedia says. Everything had to *go*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Toys_\"R\"_Us_Store_Closing_02.jpg",
+   "caption": "A Toys R Us closing sale, 2018",
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "card",
+   "say": "Fortune says the CEO, Dave Brandon, broke the news to about six hundred employees at once. |And he didn't sugarcoat *it*.",
+   "lines": [
+    "600",
+    "*employees*"
+   ],
+   "source": "Fortune, inside the Toys R Us closure"
+  },
+  {
+   "type": "quote",
+   "say": "I am devastated that we have reached this point,",
+   "text": "I am devastated that we have reached this point,",
+   "by": "CEO Dave Brandon, to about 600 employees",
+   "reader": "man",
+   "source": "Fortune, inside the Toys R Us closure"
+  },
+  {
+   "type": "quote",
+   "say": "I truly believe we did our best, under what turned out to be nearly impossible circumstances.",
+   "text": "I truly believe we did our best, under what turned out to be nearly impossible circumstances.",
+   "by": "CEO Dave Brandon, to employees, via Fortune",
+   "reader": "man",
+   "source": "Fortune, inside the Toys R Us closure"
+  },
+  {
+   "type": "card",
+   "say": "And one week later, on March twenty second, Wikipedia says, Charles Lazarus died. He was ninety *four*.",
+   "lines": [
+    "Charles Lazarus,",
+    "*age 94*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "quote",
+   "say": "They failed because they ceased to love toys.",
+   "text": "They failed because they ceased to love toys.",
+   "by": "Richard Gottlieb, Global Toy Experts",
+   "reader": "man",
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "quote",
+   "say": "You didn't get the elation anymore.",
+   "text": "You didn't get the elation anymore.",
+   "by": "Richard Gottlieb",
+   "reader": "man",
+   "source": "History.com, Toys R Us legacy"
+  },
+  {
+   "type": "card",
+   "say": "The name didn't die, though. Wikipedia says it came back as a company called Tru Kids in twenty nineteen. |And by October twenty twenty two, there was a little Toys R Us inside every Macy's in *America*.",
+   "lines": [
+    "Inside",
+    "*Macy's*"
+   ],
+   "source": "Wikipedia, Toys R Us"
+  },
+  {
+   "type": "card",
+   "say": "But the giant store, with shelves of toys as far as a kid's eye could see? That's mostly a memory now. |And if you grew up with it, you probably still know the *song*.",
+   "lines": [
+    "You still",
+    "*know the song*"
+   ]
+  }
+ ]
+}
