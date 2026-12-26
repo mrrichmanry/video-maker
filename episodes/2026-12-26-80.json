@@ -1,0 +1,822 @@
+{
+ "title": "This Famous Diamond Was Sent Through the Regular Mail. Is It Really Cursed?",
+ "style": "clean",
+ "hook": "scene",
+ "description": "In 1958 the Hope Diamond arrived at the Smithsonian in a plain brown package sent by registered mail. For a century people have said it ruins its owners. Using the Smithsonian's own history of the stone, the National Postal Museum and Smithsonian Magazine, this follows it from Louis XIV's French Blue, through the 1792 theft, the Hope family and Evalyn Walsh McLean, to the mailman who delivered it, and the science that finally proved where it came from.",
+ "tags": [
+  "Hope Diamond",
+  "Hope Diamond curse",
+  "Smithsonian",
+  "French Blue",
+  "Louis XIV",
+  "Evalyn Walsh McLean",
+  "Harry Winston",
+  "famous diamonds",
+  "history mystery",
+  "Cartier"
+ ],
+ "pronounce": {
+  "Tavernier": "tævəɹnjˈeɪ",
+  "Kollur": "kˈɔluɹ",
+  "Pittan": "pitˈɑ̃",
+  "Garde": "ɡˈɑɹd",
+  "Meuble": "mˈœbl",
+  "Yohé": "joʊˈeɪ",
+  "Habib": "həbˈib",
+  "Farges": "fˈɑɹʒ",
+  "François": "fɹɑ̃swˈɑ",
+  "Carmichael": "kˈɑɹmaɪkəl"
+ },
+ "thumb": [
+  "Sent by mail.",
+  "Cursed?"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:The_Hope_Diamond_-_SIA.jpg",
+ "links": [
+  {
+   "name": "Smithsonian NMNH: History of the Hope Diamond",
+   "url": "https://naturalhistory.si.edu/explore/collections/hope-diamond-history"
+  },
+  {
+   "name": "Smithsonian NMNH: Hope Diamond",
+   "url": "https://naturalhistory.si.edu/explore/collections/hope-diamond"
+  },
+  {
+   "name": "Smithsonian National Postal Museum: Delivering the Hope Diamond",
+   "url": "https://postalmuseum.si.edu/delivering-the-hope-diamond"
+  },
+  {
+   "name": "Smithsonian Magazine: How a curator discovered the Hope Diamond's secrets",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/how-a-smithsonian-curator-discovered-the-hope-diamonds-many-secrets-180982962/"
+  },
+  {
+   "name": "Smithsonian Magazine: How the King of Diamonds gave the museum its crown jewel",
+   "url": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2025/06/03/how-the-king-of-diamonds-gave-the-national-museum-of-natural-history-its-crown-jewel/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "November tenth, nineteen fifty eight. A plain brown package, covered in stamps, arrives at the Smithsonian by registered mail. It cost two dollars and forty four cents in postage.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hope_Diamond_US_Mail_parcel-1958.jpg",
+   "caption": "The 1958 package, U.S. Post Office",
+   "source": "Smithsonian National Postal Museum, Delivering the Hope Diamond; Smithsonian Magazine, ",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "It'd been insured for a million dollars. |Inside was one of the most famous diamonds in the world. And, if you believe the stories, the most *dangerous*.",
+   "lines": [
+    "Insured for",
+    "*$1 million*"
+   ],
+   "source": "Smithsonian National Postal Museum, Delivering the Hope Diamond; Smithsonian NMNH, Hi"
+  },
+  {
+   "type": "photo",
+   "say": "The Hope Diamond. Forty five point five two carats, deep blue. And for more than a century, people have said it destroys whoever *owns* it.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Hope_Diamond_-_SIA.jpg",
+   "caption": "The Hope Diamond, Smithsonian Archives",
+   "source": "Smithsonian NMNH, Hope Diamond"
+  },
+  {
+   "type": "title",
+   "say": "So is the Hope Diamond really cursed? Here's what the Smithsonian's own records say.",
+   "text": "The Cursed Diamond",
+   "line": "The Hope Diamond"
+  },
+  {
+   "type": "chapter",
+   "say": "The story starts more than three hundred fifty years ago, with a French traveler and a king. |Chapter one. |The *French Blue*.",
+   "number": 1,
+   "title": "The French Blue",
+   "line": "*1668 to 1792*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "This is Jean Baptiste Tavernier, a French gem merchant and traveler. The Smithsonian says his last journey to India lasted from sixteen sixty four to sixteen sixty eight.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jean_Baptiste_Tavernier.jpg",
+   "caption": "Jean-Baptiste Tavernier",
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "atlas",
+   "say": "He came home with diamonds. |The Smithsonian says the big blue one probably came from India, likely from the Kollur mine, though that's not confirmed. |In December sixteen sixty eight, Tavernier showed his stones to the King of *France*.",
+   "base": "world",
+   "view": [
+    -12,
+    4,
+    92,
+    56
+   ],
+   "held": [
+    {
+     "fill": [
+      "India"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      80.0,
+      16.6
+     ],
+     "label": "India (likely Kollur)"
+    },
+    {
+     "arrow": [
+      [
+       80.0,
+       16.6
+      ],
+      [
+       55,
+       28
+      ],
+      [
+       25,
+       40
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Smithsonian NMNH, History of t"
+  },
+  {
+   "type": "photo",
+   "say": "The king was Louis the Fourteenth, the Sun King. In February sixteen sixty nine, he bought a lot of diamonds from Tavernier, including that blue stone.",
+   "item": "https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg",
+   "caption": "Louis XIV, by Hyacinthe Rigaud",
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "stat",
+   "say": "The Smithsonian says the blue stone weighed |about a hundred fifteen metric carats. The king paid two hundred twenty thousand livres for the lot, and made Tavernier a *nobleman*.",
+   "kicker": "The blue stone, uncut",
+   "value": 115,
+   "suffix": " carats",
+   "label": "about 115 metric carats",
+   "tone": "gold",
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "Then the king had it recut. Court jeweler Jean Pittan the Younger spent about two years on it. |The royal records called the result the great violet diamond of His *Majesty*.",
+   "lines": [
+    "The great",
+    "*violet diamond*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "stat",
+   "say": "What came out was a heart shaped stone of |about sixty nine carats. Why'd they cut away so much? The Smithsonian says Europeans prized brilliance and symmetry. Indian cutters tried to keep the *weight*.",
+   "kicker": "After the recut",
+   "value": 69,
+   "suffix": " carats",
+   "label": "down from about 115",
+   "tone": "gold",
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "Back then, the Smithsonian notes, violet meant blue. It's the same color, just an older word. Today we call that stone the French *Blue*.",
+   "lines": [
+    "The French",
+    "*Blue*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "And it was cut with a trick. Eight facets in the middle were shaped so that, set in gold, the stone would show a golden sun. |For a king who called himself the Sun *King*.",
+   "lines": [
+    "A sun,",
+    "*inside the stone*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond; Smithsonian Magazine, ",
+   "beat": true
+  },
+  {
+   "type": "quote",
+   "say": "set into gold and mounted on a stick",
+   "text": "Set into gold and mounted on a stick",
+   "by": "Royal inventory, 1691, via Smithsonian Magazine",
+   "reader": "man",
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets"
+  },
+  {
+   "type": "card",
+   "say": "For more than a century, the French Blue stayed with the crown. |Then came the French *Revolution*.",
+   "lines": [
+    "Then came",
+    "*the Revolution*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "timeline",
+   "say": "It's one of history's strangest heists. |On the night of September eleventh, seventeen ninety two, thieves climbed in through the windows of the royal storehouse in Paris. Nobody noticed. |So they came back, night after night. |By September seventeenth, there were about *fifty* of them.",
+   "title": "The Garde-Meuble heist",
+   "events": [
+    {
+     "year": "Sept 11",
+     "text": "Thieves climb in"
+    },
+    {
+     "year": "Nights",
+     "text": "They keep coming back"
+    },
+    {
+     "year": "Sept 17",
+     "text": "About fifty thieves"
+    }
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. Fifty people. Night after night. Inside the king's own storehouse. |It's almost *unbelievable*.",
+   "lines": [
+    "Fifty thieves.",
+    "*Nobody noticed.*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "They got so loud that a patrol finally caught on. There'd been no guards inside, and the door seal hadn't been broken. |By then, the French Blue was gone. And it has not been seen since. At least, not in that *shape*.",
+   "lines": [
+    "Gone,",
+    "*since 1792*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Twenty years later, a blue diamond turns up in London. |Chapter two. |The *Hope*.",
+   "number": 2,
+   "title": "The Hope",
+   "line": "*1812 to 1909*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Twenty years later, a blue diamond shows up across the Channel. |The Smithsonian says the first reference to the Hope Diamond as we know it comes from eighteen twelve. |A blue diamond, about forty five and a half carats, in *London*.",
+   "base": "world",
+   "view": [
+    -6,
+    45.5,
+    7,
+    54.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "France",
+      "United Kingdom"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris, stolen 1792"
+    },
+    {
+     "arrow": [
+      [
+       2.35,
+       48.86
+      ],
+      [
+       1.2,
+       50.3
+      ],
+      [
+       -0.13,
+       51.5
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -0.13,
+      51.5
+     ],
+     "label": "London, 1812"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Smithsonian NMNH, Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "It's smaller, and it's a different shape. |Smithsonian Magazine says each time the stone reappeared, it was recut smaller. Once, to cover up a *crime*.",
+   "lines": [
+    "Recut",
+    "*to hide it?*"
+   ],
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets; Smithsonian NMNH, Ho"
+  },
+  {
+   "type": "card",
+   "say": "There's a rumor it belonged to King George the Fourth of Britain. A writer said as much in eighteen twenty three. |But the Smithsonian says there's no evidence in the British royal archives linking the diamond to George the *Fourth*.",
+   "lines": [
+    "A king's?",
+    "*No proof*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "stat",
+   "say": "Then, in eighteen thirty nine, a catalogue of a wealthy London banker and gem collector listed a deep blue diamond of |forty five and a half carats. His name was Henry Philip *Hope*.",
+   "kicker": "In Hope's 1839 catalogue",
+   "value": 45,
+   "suffix": "+ carats",
+   "label": "45.5 carats, deep blue",
+   "tone": "gold",
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "He didn't write down where or when he got it. |But from then on, the stone carried his *name*.",
+   "lines": [
+    "The stone",
+    "*gets a name*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "And people suspected the connection early. The Smithsonian says that in eighteen fifty eight, Charles Barbot was the first to suggest in writing that the Hope was the recut French Blue. |It would take more than a hundred fifty years to *prove* it.",
+   "lines": [
+    "1858:",
+    "*a suspicion*"
+   ],
+   "source": "Smithsonian NMNH, Hope Diamond"
+  },
+  {
+   "type": "list",
+   "say": "When Hope died, his three nephews fought over the collection for about ten years. In eighteen forty nine, they settled it. |Henry Thomas got the diamond. |Adrian got the property, and the Hope Pearl. |Alexander got about seven hundred *gems*.",
+   "title": "Splitting the Hope collection",
+   "points": [
+    "Henry Thomas: the diamond",
+    "Adrian: the Hope Pearl",
+    "Alexander: about 700 gems"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "Then it passed to Lord Francis Hope, who claimed the family treasures in eighteen eighty seven, at twenty one. The Smithsonian says he spent his inheritance extravagantly, married May Yohé, and fell into *debt*.",
+   "lines": [
+    "Lord Francis,",
+    "*in debt*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen oh one, he put the diamond up for sale. |And that's where the stone's story starts to get *dark*.",
+   "lines": [
+    "1901:",
+    "*for sale*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen oh eight, a Turkish collector named Selim Habib bought it for a reported |two hundred thousand dollars. A year later, he was in financial trouble, and sold his *collection*.",
+   "kicker": "Selim Habib paid",
+   "value": 200000,
+   "prefix": "$",
+   "label": "a reported price, 1908",
+   "tone": "gold",
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "Then a false report spread that Habib had died at sea. |He hadn't. He wasn't even on a ship. But the Smithsonian says stories like that helped feed a growing *myth*.",
+   "lines": [
+    "Dead at sea?",
+    "*No.*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "A story like that doesn't need to be true. It just needs to be *told*. |And the Hope's story was about to find the best teller it ever *had*.",
+   "lines": [
+    "It just needs",
+    "*to be told*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "timeline",
+   "say": "Meanwhile, the stone kept moving. |In June nineteen oh nine, it was pulled from an auction in Paris. |It sold to a dealer named Rosenau for four hundred thousand francs. |And in nineteen ten, Cartier bought it from *him*.",
+   "title": "Changing hands",
+   "events": [
+    {
+     "year": "1909",
+     "text": "Pulled from a Paris auction"
+    },
+    {
+     "year": "1909",
+     "text": "Sold to C. N. Rosenau"
+    },
+    {
+     "year": "1910",
+     "text": "Bought by Cartier"
+    }
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the curse got a salesman. |Chapter three. |The *curse*.",
+   "number": 3,
+   "title": "The Curse",
+   "line": "*1910 to 1949*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "It arrived in the United States on November twenty third, nineteen ten, valued at a hundred ten thousand dollars, plus ten thousand dollars in *duty*.",
+   "lines": [
+    "Cartier",
+    "*buys it*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "And Pierre Cartier had a buyer in mind, an American woman. |To sell her the diamond, the Smithsonian says, he built a fanciful story around it. A story that included a *curse*.",
+   "lines": [
+    "A story",
+    "*to sell it*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "This is the buyer. Evalyn Walsh McLean, a Washington society figure. The Smithsonian says she was fascinated by the curse story.",
+   "item": "https://commons.wikimedia.org/wiki/File:Evalyn_Walsh_McLean_cph.3b18835.jpg",
+   "caption": "Evalyn Walsh McLean, Harris and Ewing",
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "That's the whole trick. A diamond's just a stone. |A cursed diamond's a story you can't stop telling. And a story like that's worth *paying for*.",
+   "lines": [
+    "The whole",
+    "*trick*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen twelve, she and her husband, Ned McLean, bought it for |a hundred eighty thousand dollars, plus the return of a pendant Cartier had sold them *before*.",
+   "kicker": "The McLeans paid",
+   "value": 180000,
+   "prefix": "$",
+   "label": "in 1912, plus a pendant",
+   "tone": "gold",
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "Cartier reset it, surrounded by sixteen white diamonds. And Evalyn wore it all the time. |The Smithsonian says she even reportedly let her Great Dane, Mike, wear it on his *collar*.",
+   "lines": [
+    "On the",
+    "*dog's collar*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond; Smithsonian Magazine, "
+  },
+  {
+   "type": "photo",
+   "say": "Evalyn and Edward Beale McLean, around the time they owned the diamond. Smithsonian Magazine says she never minded that the gem allegedly carried a curse.",
+   "item": "https://commons.wikimedia.org/wiki/File:Edward_Beale_McLean_and_Evalyn_Walsh.png",
+   "caption": "Edward Beale and Evalyn Walsh McLean",
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets"
+  },
+  {
+   "type": "card",
+   "say": "She'd own the diamond for about thirty five years. She died of pneumonia on April twenty sixth, nineteen forty seven. |And then the Hope, of course, was up for sale *again*. It's a pattern you'll notice.",
+   "lines": [
+    "1947:",
+    "*for sale again*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "Now think about how the curse works. Anything bad that happens to an owner gets counted. Anything good gets *forgotten*. |And the tale itself started as a sales pitch.",
+   "lines": [
+    "How a curse",
+    "*keeps score*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "chapter",
+   "say": "So who would buy a cursed diamond? A man who wanted to give it away. |Chapter four. |The *gift*.",
+   "number": 4,
+   "title": "The Gift",
+   "line": "*1949 to now*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen forty nine, the New York jeweler Harry Winston bought the Hope from the McLean estate. Smithsonian Magazine says he was its final private *owner*.",
+   "lines": [
+    "Harry Winston,",
+    "*the last owner*"
+   ],
+   "source": "Smithsonian Magazine, the King of Diamonds (2025); Smithsonian NMNH, Hi"
+  },
+  {
+   "type": "stat",
+   "say": "Winston had been in the gem business since he was fifteen. Smithsonian Magazine says that as a kid, he bought a green gem for a quarter, and sold it two days later for |eight hundred *dollars*.",
+   "kicker": "His first gem flip",
+   "value": 800,
+   "prefix": "$",
+   "label": "bought for 25 cents",
+   "tone": "gold",
+   "source": "Smithsonian Magazine, the King of Diamonds (2025)"
+  },
+  {
+   "type": "card",
+   "say": "He showed it around the country, in a traveling exhibition called the Court of Jewels, from nineteen forty nine to nineteen fifty *three*.",
+   "lines": [
+    "The Court",
+    "*of Jewels*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond"
+  },
+  {
+   "type": "quote",
+   "say": "We don't have a king and queen, but we should have our crown jewels.",
+   "text": "We don't have a king and queen, but we should have our crown jewels.",
+   "by": "Harry Winston, as recalled by curator Jeffrey Post",
+   "reader": "man",
+   "source": "Smithsonian Magazine, the King of Diamonds (2025)"
+  },
+  {
+   "type": "atlas",
+   "say": "So he gave it to the nation. And he didn't send it by armored truck. |An employee of his store mailed it from New York. |It went by registered mail to Washington, D C, marked FRAGILE in red letters. |Total cost, a hundred forty five dollars and twenty nine cents. Only two forty four of that was *postage*.",
+   "base": "us",
+   "view": [
+    -80.5,
+    37.2,
+    -71.5,
+    42.2
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York"
+    },
+    {
+     "line": [
+      [
+       -74.0,
+       40.71
+      ],
+      [
+       -75.2,
+       39.95
+      ],
+      [
+       -77.03,
+       38.89
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "pin": [
+      -77.03,
+      38.89
+     ],
+     "label": "Washington, D.C."
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Smithsonian National Postal Museum, Deli"
+  },
+  {
+   "type": "card",
+   "say": "In Washington, the package was handed to a letter carrier named James Todd. He carried it in front of reporters and cameras, and gave it to Smithsonian Secretary Leonard *Carmichael*.",
+   "lines": [
+    "James Todd,",
+    "*letter carrier*"
+   ],
+   "source": "Smithsonian National Postal Museum, Delivering the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "And then, the Postal Museum says, the stories started. Within a year, Todd was said to have survived two car accidents. His wife died of a heart attack. And part of his house burned *down*.",
+   "lines": [
+    "The mailman's",
+    "*bad year*"
+   ],
+   "source": "Smithsonian National Postal Museum, Delivering the Hope Diamond",
+   "beat": true
+  },
+  {
+   "type": "quote",
+   "say": "I don't believe any of that stuff.",
+   "text": "I don't believe any of that stuff.",
+   "by": "James Todd, to The Washington Post",
+   "reader": "man",
+   "source": "Smithsonian National Postal Museum, Delivering the Hope Diamond"
+  },
+  {
+   "type": "quote",
+   "say": "If the hex is supposed to affect the owners, then the public should be having the bad luck.",
+   "text": "If the hex is supposed to affect the owners, then the public should be having the bad luck.",
+   "by": "James Todd",
+   "reader": "man",
+   "source": "Smithsonian National Postal Museum, Delivering the Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "That's a fair point. Since nineteen fifty eight, the diamond has belonged to the public. And Mrs. Winston scoffed at the curse, noting her family had held the gem without any ill *effects*.",
+   "lines": [
+    "The public",
+    "*owns it now*"
+   ],
+   "source": "Smithsonian National Postal Museum, Delivering the Hope Diamond; Smithsonian NMNH, Ho"
+  },
+  {
+   "type": "card",
+   "say": "And it became the cornerstone of something bigger. Smithsonian Magazine says the Hope set the foundation of the National Gem Collection, which the museum calls the largest museum gem and mineral collection in the *world*.",
+   "lines": [
+    "The nation's",
+    "*crown jewels*"
+   ],
+   "source": "Smithsonian Magazine, the King of Diamonds (2025)"
+  },
+  {
+   "type": "stat",
+   "say": "The Smithsonian says |more than a hundred million visitors have come to see it, since it was donated in nineteen fifty *eight*.",
+   "kicker": "Visitors since 1958",
+   "value": 100,
+   "suffix": " million+",
+   "label": "at the Natural History Museum",
+   "tone": "gold",
+   "source": "Smithsonian NMNH, Hope Diamond"
+  },
+  {
+   "type": "quote",
+   "say": "it's not for sale!",
+   "text": "It's not for sale!",
+   "by": "Smithsonian NMNH, on what the diamond is worth",
+   "reader": "woman",
+   "source": "Smithsonian NMNH, Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "So, is it cursed? The Smithsonian's own history of it doesn't hedge on one thing. Cartier invented the curse story, to sell the *diamond*.",
+   "lines": [
+    "Invented",
+    "*to sell it*"
+   ],
+   "source": "Smithsonian NMNH, History of the Hope Diamond",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "But the science? That turned out to be stranger than any curse. |Because the Hope Diamond has secrets that only showed up under the *lab lights*.",
+   "lines": [
+    "The real",
+    "*mystery*"
+   ],
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets"
+  },
+  {
+   "type": "photo",
+   "say": "Smithsonian Magazine says blue this rare turns up in only one of several hundred thousand diamonds. The color comes from tiny amounts of boron, from zero to eight parts per million.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hope_Diamond,_45.52_Carats,_South_Africa_(10436497285).jpg",
+   "caption": "The Hope Diamond on display",
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets"
+  },
+  {
+   "type": "card",
+   "say": "For its fiftieth anniversary at the museum, in two thousand nine, it was even set in a temporary necklace called Embracing Hope, with three hundred forty baguette diamonds. |But the stone itself held the real *surprises*.",
+   "lines": [
+    "Embracing",
+    "*Hope*"
+   ],
+   "source": "Smithsonian NMNH, Hope Diamond; Smithsonian Magazine, "
+  },
+  {
+   "type": "quote",
+   "say": "Its creation, as far as we know, is a completely unique event in the history of the earth.",
+   "text": "Its creation, as far as we know, is a completely unique event in the history of the earth.",
+   "by": "Jeffrey Post, Smithsonian gem curator, 2010",
+   "reader": "man",
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets"
+  },
+  {
+   "type": "card",
+   "say": "And under ultraviolet light, it glows. The Smithsonian says it phosphoresces red. Smithsonian Magazine describes an orange glow that lasts about a *minute*.",
+   "lines": [
+    "It",
+    "*glows*"
+   ],
+   "source": "Smithsonian NMNH, Hope Diamond; Smithsonian Magazine, "
+  },
+  {
+   "type": "list",
+   "say": "And the lab kept finding more. |In nineteen seventy five, out of its setting, it weighed forty five point five two carats. |In nineteen eighty eight, gemologists graded it fancy dark grayish blue. |And they noted remarkably strong *phosphorescence*.",
+   "title": "What the lab found",
+   "points": [
+    "45.52 carats, unmounted (1975)",
+    "Fancy dark grayish-blue (1988)",
+    "Remarkably strong glow"
+   ],
+   "source": "Smithsonian NMNH, Hope Diamond"
+  },
+  {
+   "type": "card",
+   "say": "Then came the final proof. In Paris, mineralogist François Farges found a lead cast of the lost French Blue, in the collections of France's natural history *museum*.",
+   "lines": [
+    "A lead cast",
+    "*of the French Blue*"
+   ],
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets; Smithsonian NMNH, Ho"
+  },
+  {
+   "type": "card",
+   "say": "In twenty fourteen, Farges and Post built a computer model of the stone the king had owned. And they tested whether the Hope would fit inside *it*.",
+   "lines": [
+    "Would it",
+    "*fit?*"
+   ],
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets"
+  },
+  {
+   "type": "quote",
+   "say": "It fit into the French Blue perfectly.",
+   "text": "It fit into the French Blue perfectly.",
+   "by": "Jeffrey Post",
+   "reader": "man",
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "That's it. That's the proof. |The Hope isn't just like the French Blue. It's cut from *it*.",
+   "lines": [
+    "Cut from",
+    "*the king's stone*"
+   ],
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets"
+  },
+  {
+   "type": "card",
+   "say": "So the stone the thieves took from a king in seventeen ninety two is sitting in Washington today, recut, renamed and mailed for two dollars and forty four cents. |Every night, it's lowered into its pedestal, a glass case that doubles as a *vault*.",
+   "lines": [
+    "Into",
+    "*the vault*"
+   ],
+   "source": "Smithsonian Magazine, the Hope Diamond's secrets; Smithsonian National",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "A king's diamond, a thief's prize, a salesman's curse, and now, the public's.",
+   "text": "The Hope",
+   "line": "Smithsonian, since 1958"
+  }
+ ]
+}

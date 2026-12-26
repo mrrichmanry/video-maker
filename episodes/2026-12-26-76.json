@@ -1,0 +1,1030 @@
+{
+ "title": "\"We Must Be On You But Cannot See You.\" An Hour Later, Amelia Earhart Vanished.",
+ "style": "clean",
+ "hook": "flashforward",
+ "description": "On July 2, 1937, Amelia Earhart and navigator Fred Noonan were somewhere near tiny Howland Island when their radio went silent. The Coast Guard cutter Itasca, waiting to guide them in, could hear her but never managed a two-way conversation. Using the Itasca's radio log from the National Archives, the Coast Guard's own history and the Smithsonian, this follows that last morning minute by minute, the 17-day search, and the three big theories, with what the evidence does and doesn't show.",
+ "tags": [
+  "Amelia Earhart",
+  "Fred Noonan",
+  "Howland Island",
+  "Itasca",
+  "Nikumaroro",
+  "aviation mystery",
+  "1937",
+  "unsolved mystery",
+  "Lockheed Electra",
+  "history documentary"
+ ],
+ "pronounce": {
+  "Nikumaroro": "nˌikumɑɹˈoʊɹoʊ",
+  "Jaluit": "dʒˈæluɪt",
+  "Itasca": "aɪtˈæskə",
+  "Lae": "lˈeɪ"
+ },
+ "thumb": [
+  "\"We must be",
+  "on you...\""
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra.jpg",
+ "links": [
+  {
+   "name": "National Archives: Radio log of the last communications of Amelia Earhart",
+   "url": "https://www.archives.gov/college-park/highlights/earhart-log"
+  },
+  {
+   "name": "National Archives: Records relating to Amelia Earhart",
+   "url": "https://www.archives.gov/news/topics/earhart"
+  },
+  {
+   "name": "U.S. Coast Guard Historian's Office: Itasca, 1930",
+   "url": "https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2489592/itasca-1930/"
+  },
+  {
+   "name": "Smithsonian Air and Space: Answering your questions about Earhart's disappearance",
+   "url": "https://airandspace.si.edu/stories/editorial/answering-your-questions-about-earharts-disappearance-except-big-one"
+  },
+  {
+   "name": "National Geographic: Amelia Earhart's last flight",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/aviator-amelia-earhart-last-flight"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "quote",
+   "say": "We must be on you but cannot see you",
+   "text": "We must be on you but cannot see you",
+   "by": "Amelia Earhart, by radio, July 2, 1937",
+   "reader": "woman",
+   "source": "National Geographic, Amelia Earhart's last flight",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "A Coast Guard cutter is sitting off a tiny island in the middle of the Pacific. Her voice is coming in so strong that a radio operator runs out on deck, to search the *sky*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USCGC_Itasca.jpg",
+   "caption": "USCGC Itasca",
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "card",
+   "say": "There's nothing up there. |About an hour later, she goes silent. And nobody has ever found Amelia Earhart, her navigator, or her *plane*.",
+   "lines": [
+    "Never",
+    "*found*"
+   ],
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "title",
+   "say": "This is the last flight of Amelia Earhart, from the cutter's own radio log.",
+   "text": "Lost Over the Pacific",
+   "line": "Amelia Earhart, July 1937"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand that morning, you've got to understand what she was trying to do. |Chapter one. |The *flight*.",
+   "number": 1,
+   "title": "The Flight",
+   "line": "*Around the world*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen thirty seven, Amelia Earhart was already world famous. Five years earlier she'd flown solo across the Atlantic, in this red Lockheed Vega.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B,_Amelia_Earhart_-_DPLA_-_17901a4d2c93d49987e58e0b46efd42c_(page_15).jpg",
+   "caption": "Her Lockheed Vega 5B, now at the Smithsonian",
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "card",
+   "say": "Now she wanted the big one. A flight around the world, the long way round, on a southern route that dodged the bad weather between Siberia and *Alaska*.",
+   "lines": [
+    "Around the world,",
+    "*the long way*"
+   ],
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "It had been done before, but not like this. The Smithsonian says the Army's first round the world flight, in nineteen twenty three, took a hundred seventy five days. Only two of its four planes made it *around*.",
+   "lines": [
+    "1923:",
+    "*175 days*"
+   ],
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "photo",
+   "say": "Her plane was a twin engine Lockheed Electra ten E. National Geographic gives its radio call sign as K H A Q Q. Remember that. You'll hear it *again*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_-_GPN-2002-000211.jpg",
+   "caption": "Earhart and her Lockheed Electra",
+   "source": "National Geographic, Amelia Earhart's last flight; Smithsonian National Air"
+  },
+  {
+   "type": "card",
+   "say": "Her first try didn't get far. The Smithsonian says it ended in a crash, and the plane had to go off for *repairs*. |The National Archives holds the board's report on a crash in Hawaii, on March twentieth, nineteen thirty seven.",
+   "lines": [
+    "Attempt one:",
+    "*a crash*"
+   ],
+   "source": "Smithsonian National Air and Space Museum; National Archives, Records Rel"
+  },
+  {
+   "type": "photo",
+   "say": "So she tried again, this time flying east. National Geographic says she left Oakland, California, on May twenty first. The National Archives says she set off from Miami on June first.",
+   "item": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_with_the_new_Electra_1936.jpg",
+   "caption": "Earhart with the new Electra, 1936",
+   "source": "National Geographic, Amelia Earhart's last flight; NARA"
+  },
+  {
+   "type": "card",
+   "say": "She'd planned on two navigators. Fred Noonan, and Harry Manning. |She dropped Manning. Noonan would go the rest of the way *alone*.",
+   "lines": [
+    "Two navigators,",
+    "*then one*"
+   ],
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "And Noonan was no beginner. The Smithsonian says he'd been Pan American's lead navigator on the trans Pacific trials of its Flying *Clipper*.",
+   "lines": [
+    "Fred Noonan,",
+    "*navigator*"
+   ],
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the route. |Oakland, then Miami. |Then east, across South America, Africa and Asia, |to Darwin, Australia, |and finally Lae, in New Guinea. More than twenty stops in all, says National Geographic.",
+   "base": "world",
+   "view": [
+    -130,
+    -32,
+    165,
+    50
+   ],
+   "held": [
+    {
+     "pin": [
+      -122.27,
+      37.8
+     ],
+     "label": "Oakland"
+    },
+    {
+     "pin": [
+      -80.2,
+      25.8
+     ],
+     "label": "Miami"
+    },
+    {
+     "pin": [
+      147.0,
+      -6.73
+     ],
+     "label": "Lae"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -122.27,
+       37.8
+      ],
+      [
+       -80.2,
+       25.8
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "line": [
+      [
+       -80.2,
+       25.8
+      ],
+      [
+       -35.2,
+       -5.8
+      ],
+      [
+       -17.4,
+       14.7
+      ],
+      [
+       67.0,
+       24.9
+      ],
+      [
+       103.8,
+       1.35
+      ],
+      [
+       130.8,
+       -12.4
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      130.8,
+      -12.4
+     ],
+     "label": "Darwin"
+    },
+    {
+     "line": [
+      [
+       130.8,
+       -12.4
+      ],
+      [
+       147.0,
+       -6.73
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Route schematic. National Geographic, Amelia Ea"
+  },
+  {
+   "type": "photo",
+   "say": "This is Earhart in Darwin, on June twenty eighth, nineteen thirty seven. Just days before the hardest leg of the whole *trip*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_in_Darwin_on_28_June_1937.jpg",
+   "caption": "Darwin, Australia, June 28, 1937",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "stat",
+   "say": "By the time they reached Lae, they'd covered |about twenty two thousand miles. Seven thousand were *left*.",
+   "kicker": "Miles flown",
+   "value": 22000,
+   "label": "about 7,000 still to go",
+   "tone": "gold",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "But the next leg was the one everybody worried about. |It wasn't just long. It was aimed at a target almost too small to *see*.",
+   "lines": [
+    "The leg",
+    "*everyone feared*"
+   ],
+   "source": "Smithsonian National Air and Space Museum",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "Lae to Howland Island. |About two thousand five hundred fifty six miles of open ocean, and roughly eighteen hours in the *air*.",
+   "kicker": "Lae to Howland",
+   "value": 2556,
+   "suffix": " miles",
+   "label": "about 18 hours, all over water",
+   "tone": "red",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "photo",
+   "say": "And this is Howland. The Smithsonian says it's about two miles long and one mile wide. A flat strip of sand and coral, in the middle of the *Pacific*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Howland_island_nasa.jpg",
+   "caption": "Howland Island, from orbit",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "Why go there at all? Because the Electra didn't have the range to cross the South Pacific in one go. |It needed fuel. And the fuel was waiting at *Howland*.",
+   "lines": [
+    "The only",
+    "*gas station*"
+   ],
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "photo",
+   "say": "A camp had been set up on the island, with a small government house. This photo of it was taken in nineteen thirty seven.",
+   "item": "https://commons.wikimedia.org/wiki/File:Government_House_on_Howland_Island_(80-CF-79868-11).jpg",
+   "caption": "Government House, Howland Island",
+   "source": "U.S. National Archives, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "The Coast Guard cutter Itasca was standing by off the island, to guide her in by radio. |The Coast Guard's own history says crews had been getting runways and other precautions ready for days *beforehand*.",
+   "lines": [
+    "Itasca",
+    "*waits*"
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "chapter",
+   "say": "Everything depended on the radio. And on that morning, the radio was the problem. |Chapter two. |The last *morning*.",
+   "number": 2,
+   "title": "The Last Morning",
+   "line": "*July 2, 1937*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Earhart and Noonan took off from Lae on July second, local time. |Out in front of them was nothing but water, all the way to *Howland*.",
+   "lines": [
+    "Lae:",
+    "*takeoff*"
+   ],
+   "source": "Smithsonian National Air and Space Museum; U.S. Coast Guard Histo"
+  },
+  {
+   "type": "atlas",
+   "say": "Lae sits here, on New Guinea. |Howland is way out here, past the edge of this map, east of the date line. |In between, more than two and a half thousand miles of open *ocean*.",
+   "base": "world",
+   "view": [
+    138,
+    -14,
+    180,
+    10
+   ],
+   "held": [
+    {
+     "fill": [
+      "Papua New Guinea",
+      "Solomon Is."
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      147.0,
+      -6.73
+     ],
+     "label": "Lae"
+    },
+    {
+     "arrow": [
+      [
+       147.0,
+       -6.73
+      ],
+      [
+       160,
+       -3
+      ],
+      [
+       179.5,
+       0.8
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "text": [
+      170,
+      5.5
+     ],
+     "label": "To Howland",
+     "tone": "white",
+     "size": 28
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "The Itasca's radio log survives. It's in the National Archives today. |And it lets us follow the morning almost minute by *minute*.",
+   "lines": [
+    "The log",
+    "*survives*"
+   ],
+   "source": "National Archives, Itasca radio log"
+  },
+  {
+   "type": "timeline",
+   "say": "At two forty five in the morning, the cutter starts picking up her voice. Faint, in pieces. |At six fourteen, she says two hundred miles out. |At six forty five, a hundred miles. |The Itasca starts laying down a heavy *smokescreen*.",
+   "title": "Itasca's log, July 2",
+   "events": [
+    {
+     "year": "2:45",
+     "text": "First faint voice"
+    },
+    {
+     "year": "6:14",
+     "text": "200 miles out"
+    },
+    {
+     "year": "6:45",
+     "text": "100 miles out"
+    },
+    {
+     "year": "Dawn",
+     "text": "Smokescreen laid"
+    }
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "stat",
+   "say": "She's close. So why doesn't anyone just talk to her? In all those hours, the number of two way conversations between Earhart and the Itasca was |*zero*.",
+   "kicker": "Two-way contacts",
+   "value": 0,
+   "label": "in the whole flight to Howland",
+   "tone": "red",
+   "source": "Smithsonian National Air and Space Museum",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "The Smithsonian says neither Earhart nor Noonan knew Morse code. And it's possible she never heard the Itasca's transmissions at *all*.",
+   "lines": [
+    "No",
+    "*Morse code*"
+   ],
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "photo",
+   "say": "The Electra had a Bendix direction finding radio. The Smithsonian says Earhart struggled with the new radio.",
+   "item": "https://commons.wikimedia.org/wiki/File:Amelia_earhart_1937.jpg",
+   "caption": "Earhart in the cockpit, 1937",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "Scholars have called the Electra a poor choice, not properly kitted out. The Smithsonian compares it with Howard Hughes's flight a year later, which carried a sextant, a drift sight and other navigation *gear*.",
+   "lines": [
+    "Not enough",
+    "*gear*"
+   ],
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "Then, at seven forty two, the message that still haunts people. |The Coast Guard's history says she reported she was apparently over the island, with fuel running *low*.",
+   "lines": [
+    "7:42 a.m.:",
+    "*over the island?*"
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "quote",
+   "say": "We must be on you but cannot see you",
+   "text": "We must be on you but cannot see you",
+   "by": "Amelia Earhart, 7:42 a.m.",
+   "reader": "woman",
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "card",
+   "say": "She also said gas was running low. And that she'd been unable to reach them by radio. |She was flying at a thousand *feet*.",
+   "lines": [
+    "1,000 feet,",
+    "*gas running low*"
+   ],
+   "source": "National Geographic, Amelia Earhart's last flight; NARA"
+  },
+  {
+   "type": "timeline",
+   "say": "At seven fifty eight she was circling. She asked them to send on seventy five hundred, so she could take a bearing. |At eight o'clock, she heard their signal. |But she couldn't get a *bearing*.",
+   "title": "Itasca's log, 7:58 a.m.",
+   "events": [
+    {
+     "year": "7:58",
+     "text": "Circling, asks for 7500"
+    },
+    {
+     "year": "8:00",
+     "text": "Hears the cutter"
+    },
+    {
+     "year": "8:00",
+     "text": "No bearing"
+    }
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "stat",
+   "say": "So close. The Smithsonian says her signal at seven fifty eight was the strongest of the morning. |Strength five plus. She was right there. Somewhere *nearby*.",
+   "kicker": "Signal at 7:58 a.m.",
+   "value": 5,
+   "suffix": "+",
+   "label": "the strongest all morning",
+   "tone": "gold",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "Then, at eight forty three, one last message. The Coast Guard's history says reception was *excellent*.",
+   "lines": [
+    "8:43 a.m.",
+    "*one last call*"
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "card",
+   "say": "The log records her words. We are on the line, one five seven, three three *seven*.",
+   "lines": [
+    "\"We are on the line",
+    "*157 337*\""
+   ],
+   "source": "National Archives, Itasca radio log",
+   "beat": true
+  },
+  {
+   "type": "atlas",
+   "say": "She added that they were running north and south. |That was a compass line through the island. |It told you where she might be along a line. Not where on *it*.",
+   "base": "world",
+   "view": [
+    -179.5,
+    -7.5,
+    -170.5,
+    4.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -176.62,
+      0.81
+     ],
+     "label": "Howland"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -178.1,
+       4.3
+      ],
+      [
+       -174.0,
+       -5.4
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "text": [
+      -178.6,
+      -2.6
+     ],
+     "label": "The 157 337 line",
+     "tone": "white",
+     "size": 22
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Line drawn approximately. National Geographic, "
+  },
+  {
+   "type": "card",
+   "say": "And that was it. |After eight forty three, the Smithsonian says, no one heard from her *again*.",
+   "lines": [
+    "Then,",
+    "*silence*"
+   ],
+   "source": "Smithsonian National Air and Space Museum",
+   "pace": "slow"
+  },
+  {
+   "type": "chapter",
+   "say": "Now came the biggest search the government had ever run for a lost plane. |Chapter three. |The *search*.",
+   "number": 3,
+   "title": "The Search",
+   "line": "*July 2 to 19*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "At ten forty that morning, the Itasca decided she must be down, and took off at full speed to *search*.",
+   "lines": [
+    "10:40 a.m.:",
+    "*she's down*"
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "card",
+   "say": "Back on the island, the shore party had waited until nine. Nothing. |They went back to the ship. And a few people stayed behind on Howland, with a radio direction finder, just in *case*.",
+   "lines": [
+    "Waiting",
+    "*on the sand*"
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "atlas",
+   "say": "Where to look? The Coast Guard thought she probably didn't come down within forty miles of the island. |They guessed she'd passed north, maybe in the glare of the sun. |So they searched to the north and north east, out to two hundred *miles*.",
+   "base": "world",
+   "view": [
+    -179.5,
+    -7.5,
+    -170.5,
+    4.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -176.62,
+      0.81
+     ],
+     "label": "Howland"
+    },
+    {
+     "pin": [
+      -176.48,
+      0.19
+     ],
+     "label": "Baker"
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       -177.4,
+       1.4
+      ],
+      [
+       -176.0,
+       1.4
+      ],
+      [
+       -174.3,
+       3.9
+      ],
+      [
+       -178.2,
+       3.9
+      ]
+     ],
+     "tone": "teal",
+     "label": "First search sector"
+    },
+    {
+     "text": [
+      -172.8,
+      3.0
+     ],
+     "label": "Up to 200 miles out",
+     "tone": "white",
+     "size": 22
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "card",
+   "say": "The cutter searched through the day and the night, with searchlights and extra lookouts. |Nothing.",
+   "lines": [
+    "All night,",
+    "*searchlights*"
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "timeline",
+   "say": "Then came the false hopes. |On July third, a Navy plane from Pearl Harbor turned back in bad weather. |Los Angeles stations reported a position the Coast Guard called uncertain. |And on July fifth, Hawaii picked up a strange, broken *message*.",
+   "title": "False hopes",
+   "events": [
+    {
+     "year": "July 3",
+     "text": "Navy plane turns back"
+    },
+    {
+     "year": "July 3",
+     "text": "An uncertain position"
+    },
+    {
+     "year": "July 5",
+     "text": "A strange message"
+    }
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "card",
+   "say": "The Coast Guard's history records it as, two eight one North Howland, call K H A Q Q, beyond north, don't hold with us much longer, above water, shut *off*.",
+   "lines": [
+    "\"Don't hold with us",
+    "*much longer*\""
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "card",
+   "say": "The Itasca raced north. That night, crew members saw lights that looked like *flares*. |They turned out to be a meteor shower. The Howland station and the U S S Swan reported it *too*.",
+   "lines": [
+    "Flares?",
+    "*Meteors.*"
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)",
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "The National Archives lists the ships in its search records. |There was the battleship Colorado. |The aircraft carrier Lexington. |The Ontario and the Swan. |And the destroyers Lamson, Drayton and *Cushing*.",
+   "title": "The search fleet",
+   "points": [
+    "USS Colorado, battleship",
+    "USS Lexington, carrier",
+    "USS Ontario and USS Swan",
+    "Destroyers Lamson, Drayton, Cushing",
+    "USCG Itasca"
+   ],
+   "source": "National Archives, Records Relating to Amelia Earhart"
+  },
+  {
+   "type": "card",
+   "say": "The Itasca alone searched as far west as Tarawa, and questioned people on islands across the area. |The Coast Guard's history says no information about the plane was found. And no *wreckage*.",
+   "lines": [
+    "Nothing",
+    "*at all*"
+   ],
+   "source": "U.S. Coast Guard Historian, Itasca (1930)"
+  },
+  {
+   "type": "stat",
+   "say": "The search went on until |July nineteenth. Seventeen days. The Smithsonian calls it the U S government's largest search ever for a lost *aircraft*.",
+   "kicker": "Search days",
+   "value": 17,
+   "label": "July 2 to July 19, 1937",
+   "tone": "ink",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "card",
+   "say": "No trace of Earhart. No trace of Noonan. No trace of the *Electra*. |And the U S declared the two of them lost at sea.",
+   "lines": [
+    "Lost",
+    "*at sea*"
+   ],
+   "source": "Smithsonian National Air and Space Museum; National Geograp"
+  },
+  {
+   "type": "card",
+   "say": "That's the official answer. They ran out of fuel, went into the ocean, and *sank*. |But National Geographic points out there's very little direct evidence for even that. |And into that gap, stepped the *theories*.",
+   "lines": [
+    "The official",
+    "*answer*"
+   ],
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "chapter",
+   "say": "Eighty nine years later, people are still arguing. |Chapter four. |The *theories*.",
+   "number": 4,
+   "title": "The Theories",
+   "line": "*1937 to now*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Theory number one is the official one. Low fuel, no contact, a crash at sea somewhere near Howland. |Simple, and sad. And if it's true, the plane is at the bottom of a very deep *ocean*.",
+   "lines": [
+    "Theory one:",
+    "*crash and sink*"
+   ],
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "card",
+   "say": "People have spent fortunes looking. |In twenty twenty four, the Smithsonian says, a deep water exploration company announced sonar images that might show her plane. |It turned out to be a rock *formation*.",
+   "lines": [
+    "A sonar image?",
+    "*A rock.*"
+   ],
+   "source": "Smithsonian National Air and Space Museum",
+   "beat": true
+  },
+  {
+   "type": "atlas",
+   "say": "Theory number two points south. To a tiny atoll then called Gardner Island, and today called Nikumaroro. |Follow the line Earhart named south east from Howland, and it passes close *by*.",
+   "base": "world",
+   "view": [
+    -179.5,
+    -7.5,
+    -170.5,
+    4.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -176.62,
+      0.81
+     ],
+     "label": "Howland"
+    },
+    {
+     "line": [
+      [
+       -178.1,
+       4.3
+      ],
+      [
+       -174.0,
+       -5.4
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -174.52,
+      -4.67
+     ],
+     "label": "Nikumaroro (Gardner)"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Line drawn approximately. National Geographic, "
+  },
+  {
+   "type": "card",
+   "say": "National Geographic says a group called TIGHAR believes the plane landed on the reef there, and that the two of them survived as castaways for days or *weeks*. |TIGHAR says it's run twelve expeditions since nineteen eighty *nine*.",
+   "lines": [
+    "Theory two:",
+    "*castaways*"
+   ],
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "card",
+   "say": "At one campsite, they've found nineteen thirties era objects. A pocket knife. A zipper pull. A glass jar some believe once held freckle *cream*. |None of it has been proven to be *hers*.",
+   "lines": [
+    "A knife, a jar,",
+    "*a zipper*"
+   ],
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "stat",
+   "say": "Then there are the bones. In nineteen forty, National Geographic says, |thirteen human bones were found on that island.",
+   "kicker": "Bones found, 1940",
+   "value": 13,
+   "label": "Nikumaroro, then a British island",
+   "tone": "red",
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "card",
+   "say": "Two doctors looked at them back then. Both said the bones were *male*. |And then the bones were lost. Only their reports *survive*.",
+   "lines": [
+    "Male?",
+    "*Then lost*"
+   ],
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "quote",
+   "say": "strongly supports the conclusion that the Nikumaroro bones belonged to Amelia Earhart",
+   "text": "Strongly supports the conclusion that the Nikumaroro bones belonged to Amelia Earhart",
+   "by": "Richard Jantz, forensic anthropologist, 2018",
+   "reader": "man",
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "card",
+   "say": "That was Jantz in twenty eighteen, working from the old measurements, and from photos and clothing of Earhart's. He concluded the skeleton was female, with a similar height and build. |But without the bones themselves, nobody can test *them*.",
+   "lines": [
+    "A match?",
+    "*No bones to test*"
+   ],
+   "source": "National Geographic, Amelia Earhart's last flight"
+  },
+  {
+   "type": "atlas",
+   "say": "Theory number three points the other way. North west, |to the Marshall Islands, then controlled by Japan. |Some believe Earhart and Noonan came down there, and were captured, |and eyewitnesses later claimed they'd seen Earhart in a prison camp on *Saipan*.",
+   "base": "world",
+   "view": [
+    138,
+    -9,
+    180,
+    20
+   ],
+   "held": [
+    {
+     "pin": [
+      147.0,
+      -6.73
+     ],
+     "label": "Lae"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       179.5,
+       1.5
+      ],
+      [
+       175,
+       4
+      ],
+      [
+       171,
+       5.6
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      169.6,
+      5.9
+     ],
+     "label": "Jaluit, Marshall Is."
+    },
+    {
+     "pin": [
+      145.75,
+      15.18
+     ],
+     "label": "Saipan"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. National Geographic, Amelia Earhart's last flig"
+  },
+  {
+   "type": "photo",
+   "say": "In twenty seventeen, this photo from the National Archives made headlines. Some said it showed Earhart and Noonan on a dock at Jaluit, after they *vanished*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_and_Fred_Noonan_in_the_Marshall_Islands_after_their_capture.jpg",
+   "caption": "Jaluit Harbor photo, National Archives",
+   "source": "National Archives, Records Relating to Amelia Earhart"
+  },
+  {
+   "type": "card",
+   "say": "But National Geographic says the image has since been dated to nineteen thirty five. Two years before she *disappeared*. |And it says physical evidence for the capture story is *scarce*.",
+   "lines": [
+    "Dated",
+    "*to 1935*"
+   ],
+   "source": "National Geographic, Amelia Earhart's last flight",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "The Archives also holds a January nineteen thirty nine Navy report, noting information that Earhart was a prisoner in the Marshall Islands. |Information, not proof. And the Archives itself tells you to look at the records, and judge for *yourself*.",
+   "lines": [
+    "A Navy report,",
+    "*1939*"
+   ],
+   "source": "National Archives, Records Relating to Amelia Earhart"
+  },
+  {
+   "type": "list",
+   "say": "So what do we actually know for sure? |She was close to Howland. |She was low on fuel. |She could hear the cutter, but couldn't get a bearing. |And they never once spoke to each *other*.",
+   "title": "What the log tells us",
+   "points": [
+    "She was close to Howland",
+    "Her fuel was running low",
+    "She heard them, got no bearing",
+    "They never spoke both ways"
+   ],
+   "source": "National Archives, Itasca radio log; Smithsonian National Air"
+  },
+  {
+   "type": "card",
+   "say": "The story still isn't finished. In twenty twenty five, the National Archives says, the White House directed that government records on Earhart be declassified and *released*.",
+   "lines": [
+    "The files,",
+    "*opened*"
+   ],
+   "source": "National Archives, Records Relating to Amelia Earhart"
+  },
+  {
+   "type": "card",
+   "say": "The Smithsonian puts it bluntly. |We likely will never know what happened. But we do know one thing that didn't happen. Two way contact with the *Itasca*.",
+   "lines": [
+    "The one thing",
+    "*that didn't happen*"
+   ],
+   "source": "Smithsonian National Air and Space Museum",
+   "pace": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Somewhere out there, there's a twin engine Electra, and the answer to one of the most famous questions of the last century.",
+   "item": "https://commons.wikimedia.org/wiki/File:Earhart-electra_10.jpg",
+   "caption": "Earhart's Lockheed Electra 10E",
+   "source": "Smithsonian National Air and Space Museum"
+  },
+  {
+   "type": "title",
+   "say": "She was right there. And then she was gone.",
+   "text": "Still Missing",
+   "line": "Earhart and Noonan, since 1937"
+  }
+ ]
+}

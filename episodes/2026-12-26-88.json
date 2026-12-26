@@ -1,0 +1,674 @@
+{
+ "title": "An Oxygen Tank Exploded 200,000 Miles From Earth. Here's How Apollo 13 Got Home.",
+ "style": "clean",
+ "hook": "scene",
+ "description": "On April 13, 1970, an oxygen tank exploded aboard Apollo 13, about 200,000 miles from Earth. From NASA's records: the lifeboat, the square filters, the trip home, and what caused it.",
+ "tags": [
+  "Apollo 13",
+  "NASA",
+  "space history",
+  "Jim Lovell",
+  "Houston we have a problem",
+  "moon mission",
+  "1970",
+  "space rescue",
+  "Mission Control",
+  "lunar module"
+ ],
+ "pronounce": {
+  "Haise": "hˈeɪz",
+  "Swigert": "swˈaɪɡɚt",
+  "Lousma": "lˈuzmə",
+  "Fra Mauro": "fɹɑ mˈaʊɹoʊ",
+  "Cortright": "kˈɔɹtɹaɪt",
+  "Mattingly": "mˈætɪŋli",
+  "Samoa": "səmˈoʊə"
+ },
+ "thumb": [
+  "200,000 Miles",
+  "From Home"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Apollo_13_-_Damaged_Service_Module_(46943243961).jpg",
+ "links": [
+  {
+   "name": "NASA: Apollo 13 Mission Details",
+   "url": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+  },
+  {
+   "name": "NASA: The hard-won triumph of Apollo 13",
+   "url": "https://www.nasa.gov/missions/apollo/the-hard-won-triumph-of-the-apollo-13-mission-45-years-later/"
+  },
+  {
+   "name": "NASA: Apollo 13 accident chronology",
+   "url": "https://www.nasa.gov/history/detailed-chronology-of-events-surrounding-the-apollo-13-accident/"
+  },
+  {
+   "name": "NASA: Apollo 13 Review Board Report",
+   "url": "https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report/"
+  },
+  {
+   "name": "NASA: Putting a Square Peg in a Round Hole",
+   "url": "https://www.nasa.gov/image-article/putting-square-peg-round-hole/"
+  },
+  {
+   "name": "NASA NSSDCA: Apollo 13 CSM",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1970-029A"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "quote",
+   "say": "Okay, Houston, we've had a problem here.",
+   "text": "Okay, Houston, we've had a problem here.",
+   "by": "Jack Swigert, Apollo 13, April 13, 1970",
+   "reader": "man",
+   "source": "NASA History, Detailed Chronology of the Apollo 13 Accident"
+  },
+  {
+   "type": "photo",
+   "say": "That call came just after nine at night, Houston time. Three men were about two hundred thousand miles from Earth, NASA says. |And a piece of their spaceship had just blown *off*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mission_Control_Center_(MCC)_View_-_Apollo_13_Oxygen_Cell_Failure_-_MSC_(S70-35012).jpg",
+   "caption": "Mission Control, the night of the accident",
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "card",
+   "say": "Their only way out was a lunar lander built for two men and a day and a half. |They'd need it for three men, for three and a half *days*.",
+   "lines": [
+    "Built for 2,",
+    "*needed by 3*"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "title",
+   "say": "This is how Apollo thirteen got home, told from NASA's own records of the flight.",
+   "text": "Apollo 13: The Long Way Home",
+   "line": "April 11 to 17, 1970"
+  },
+  {
+   "type": "chapter",
+   "say": "To get why this was so scary, rewind two days. Everything was going fine. Well, mostly. |Chapter one. |Just *routine*.",
+   "number": 1,
+   "title": "Just Routine",
+   "line": "*April 11 to 13*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "First, there was a crew change. NASA says the original crew was Jim Lovell, Ken Mattingly and Fred Haise. Then, days before launch, the crew was exposed to German measles. |And Mattingly got pulled off the *flight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Original_Apollo_13_Prime_Crew_-_GPN-2000-001166.jpg",
+   "caption": "The original crew: Lovell, Mattingly, Haise",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "photo",
+   "say": "In came the backup, Jack Swigert. Imagine getting that phone call. Hey, you're going to the moon. This week. |So the final crew was Lovell in command, Swigert flying the command module, and Haise flying the lunar *module*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Actual_Apollo_13_Prime_Crew_-_GPN-2000-001167.jpg",
+   "caption": "The crew that flew: Lovell, Swigert, Haise",
+   "source": "NASA NSSDCA, Apollo 13 Command and Service Module"
+  },
+  {
+   "type": "card",
+   "say": "The plan was to land in a place called Fra Mauro. NASA's records describe it as the hilly upland Fra Mauro region of the moon. Lovell and Haise were going to walk *there*.",
+   "lines": [
+    "Destination,",
+    "*Fra Mauro*"
+   ],
+   "source": "NASA NSSDCA, Apollo 13 Command and Service Module"
+  },
+  {
+   "type": "photo",
+   "say": "They launched on April eleventh, nineteen seventy, at one thirteen in the afternoon, Houston time, from Launch Pad thirty nine A in *Florida*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_launch_(S70-34852).jpg",
+   "caption": "Apollo 13 lifts off, April 11, 1970",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "stat",
+   "say": "And right away, something went wrong. NASA says the center engine on the second stage shut down |two minutes early. The other four engines just burned thirty four seconds longer, and they made it to orbit *anyway*.",
+   "kicker": "Center engine shut down",
+   "value": 2,
+   "suffix": " min",
+   "label": "early, per NASA",
+   "tone": "red",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "card",
+   "say": "Because the real problem was already on board, and nobody knew. It was oxygen tank number two, in the service module, the big cylinder behind the crew's capsule. |And that tank had a *past*.",
+   "lines": [
+    "Oxygen tank",
+    "*number two*"
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "We'll get to that past. For now, it's the third day of the flight, and things are so calm that, NASA says, the crew had just finished a TV broadcast. |Then Mission Control asked for one small, boring *chore*.",
+   "lines": [
+    "One small",
+    "*chore*"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "quote",
+   "say": "We'd like you to stir up the cryo tanks.",
+   "text": "We'd like you to stir up the cryo tanks.",
+   "by": "CapCom Jack Lousma, 9:05 p.m. Houston time",
+   "reader": "man",
+   "source": "NASA History, Detailed Chronology of the Apollo 13 Accident"
+  },
+  {
+   "type": "card",
+   "say": "That meant switching on little fans inside the oxygen tanks. The kind of thing you'd do without thinking. |Less than two minutes later, there was a *bang*.",
+   "lines": [
+    "Less than",
+    "*two minutes*"
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "quote",
+   "say": "We had a pretty large bang associated with the caution and warning there.",
+   "text": "We had a pretty large bang associated with the caution and warning there.",
+   "by": "Fred Haise, lunar module pilot",
+   "reader": "man",
+   "source": "NASA History, Detailed Chronology of the Apollo 13 Accident"
+  },
+  {
+   "type": "card",
+   "say": "Swigert called it in first. Then Lovell repeated it, word for word, and added what the panel showed. Houston, we've had a problem. We've had a main B bus *undervolt*.",
+   "lines": [
+    "Main B bus",
+    "*undervolt*"
+   ],
+   "source": "NASA History, Detailed Chronology of the Apollo 13 Accident"
+  },
+  {
+   "type": "card",
+   "say": "Translation? NASA says that's a power drop in one of the command module's two main electrical circuits. |Which, two hundred thousand miles from home, is not what you want to *hear*.",
+   "lines": [
+    "Losing",
+    "*power*"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "photo",
+   "say": "In Houston, the numbers on the screens got worse by the minute. NASA's chronology shows fuel cell three failing, and the power on that circuit still dropping. |And nobody knew yet what had actually *happened*.",
+   "item": "https://commons.wikimedia.org/wiki/File:View_of_Mission_Control_Center_during_the_Apollo_13_oxygen_cell_failure.jpg",
+   "caption": "Mission Control during the oxygen failure",
+   "source": "NASA History, Detailed Chronology of the Apollo 13 Accident"
+  },
+  {
+   "type": "stat",
+   "say": "Here's what had happened. NASA says the blast destroyed one of the spacecraft's |three fuel cells, and an oxygen tank. And oxygen was leaking out of the other tank *too*.",
+   "kicker": "Fuel cells destroyed",
+   "value": 1,
+   "suffix": " of 3",
+   "label": "plus an oxygen tank, per NASA",
+   "tone": "red",
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "chapter",
+   "say": "So now they had a dying spaceship, a long way from home. And one way out. |Chapter two. |The *lifeboat*.",
+   "number": 2,
+   "title": "The Lifeboat",
+   "line": "*April 13 to 15*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "NASA says that less than two hours after Swigert's call, Mission Control declared the command module mortally wounded. That's an actual quote. |Mortally *wounded*.",
+   "lines": [
+    "Mortally",
+    "*wounded*"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "stat",
+   "say": "And the command module had about |fifteen minutes of power left. So they did the only thing they *could*.",
+   "kicker": "Command module power",
+   "value": 15,
+   "suffix": " min",
+   "label": "per NASA",
+   "tone": "red",
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "photo",
+   "say": "They climbed into the lunar module, the lander they'd named Aquarius. The thing that was supposed to drop two of them on the moon. Now it was the only thing keeping three of them *alive*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_crew_inside_lunar_module.jpg",
+   "caption": "Inside the Apollo 13 lunar module",
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "card",
+   "say": "NASA calls it what it became. A lifeboat. And it had a big problem. Mission planners had built it for two men for a day and a half. |Not three men for more than three *days*.",
+   "lines": [
+    "Not built",
+    "*for this*"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "list",
+   "say": "So everything got rationed. |Power. They shut down almost everything. |Water, cut way down. |And food, NASA says, got rationed *too*.",
+   "title": "What they had to ration",
+   "points": [
+    "Power",
+    "Water",
+    "Food"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "share",
+   "say": "The water cut was brutal. NASA says each man got six ounces a day. That's |one fifth of what they'd normally *drink*.",
+   "title": "Water each day",
+   "value": 20,
+   "label": "of their normal intake, per NASA",
+   "tone": "red",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "stat",
+   "say": "And it showed. NASA says Lovell lost |fourteen pounds. The three of them together lost thirty one and a half *pounds*.",
+   "kicker": "Weight Jim Lovell lost",
+   "value": 14,
+   "suffix": " lb",
+   "label": "the crew lost 31.5 lb in all",
+   "tone": "gold",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "card",
+   "say": "Then there was the cold. With almost every instrument switched off to save power, NASA says the cabin got down to thirty eight degrees *Fahrenheit*. |Basically, camping in a fridge. With two coworkers. For *days*.",
+   "lines": [
+    "Camping",
+    "*in a fridge*"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "card",
+   "say": "But the cold wasn't what could kill them. The air was. Every breath they let out had carbon dioxide in it, and the lander's supply of filters was *limited*.",
+   "lines": [
+    "The air",
+    "*was the danger*"
+   ],
+   "source": "NASA, Putting a Square Peg in a Round Hole"
+  },
+  {
+   "type": "photo",
+   "say": "The filters were canisters of lithium hydroxide, which soaks up carbon dioxide. The command module had spares. |But there was a catch. The command module's canisters were *square*.",
+   "item": "https://commons.wikimedia.org/wiki/File:APOLLO_13_LITHIUM_HYDROXIDE_CANISTER.jpg",
+   "caption": "A lithium hydroxide canister",
+   "source": "NASA, Putting a Square Peg in a Round Hole"
+  },
+  {
+   "type": "card",
+   "say": "And the openings in the lunar module were *round*. |So yes. NASA literally had to fit a square peg into a round *hole*.",
+   "lines": [
+    "Square peg,",
+    "*round hole*"
+   ],
+   "source": "NASA, Putting a Square Peg in a Round Hole; NASA, The Hard-won T",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "Engineers on the ground got to work. NASA says the fix was designed and tested at the Manned Spacecraft Center in Houston first. They called it the *mailbox*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_Mailbox_at_Mission_Control.jpg",
+   "caption": "A mailbox model at Mission Control",
+   "source": "NASA, Putting a Square Peg in a Round Hole"
+  },
+  {
+   "type": "photo",
+   "say": "Then they suggested it to the crew, who built their own out of what they had on board. Here it is, rigged up inside the lander. |And it *worked*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_LM_with_Mailbox.jpg",
+   "caption": "The mailbox, rigged up in the lunar module",
+   "source": "NASA, Putting a Square Peg in a Round Hole"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. People on the ground invent a fix with spare parts, then talk three freezing guys through building it, over the radio. |And that still wasn't the hardest part. Getting home *was*.",
+   "lines": [
+    "Not the",
+    "*hardest part*"
+   ],
+   "source": "NASA, Putting a Square Peg in a Round Hole"
+  },
+  {
+   "type": "chapter",
+   "say": "They could breathe now. But they still had to aim a broken spaceship at a very small target. |Chapter three. |The long way *home*.",
+   "number": 3,
+   "title": "The Long Way Home",
+   "line": "*April 14 to 17*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Normally, astronauts checked their aim by sighting stars through a sextant. Not this time. NASA says debris from the blast made star sightings with the sextant *impossible*.",
+   "lines": [
+    "No stars",
+    "*to steer by*"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "card",
+   "say": "So they improvised. Again. NASA says they used the sun as their alignment star. |And they were off by less than half a *degree*.",
+   "lines": [
+    "Off by less than",
+    "*half a degree*"
+   ],
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how the trip home went. |April thirteenth, the tank explodes. |April fourteenth, a thirty five second burn of the lander's engine. |Then, after swinging around the moon, a burn of about five minutes to hurry home. |And April seventeenth, *splashdown*.",
+   "title": "The trip home",
+   "events": [
+    {
+     "year": "Apr 13",
+     "text": "Tank explodes"
+    },
+    {
+     "year": "Apr 14",
+     "text": "35-second burn"
+    },
+    {
+     "year": "Apr 14",
+     "text": "5-minute burn home"
+    },
+    {
+     "year": "Apr 17",
+     "text": "Splashdown"
+    }
+   ],
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "card",
+   "say": "For one of those burns, the crew used the edge of the Earth as their guide. When it worked, Flight Director Gerald Griffin remembered the feeling running through him. |In his *words*.",
+   "lines": [
+    "Steering by",
+    "*the Earth*"
+   ],
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "quote",
+   "say": "My God, that's the last hurdle.",
+   "text": "My God, that's the last hurdle.",
+   "by": "Gerald Griffin, flight director, as quoted by NASA",
+   "reader": "man",
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "card",
+   "say": "Spoiler. It wasn't quite the last hurdle. To land, they needed the command module back, and it had been switched off for days. Somebody had to figure out how to wake it *up*.",
+   "lines": [
+    "Wake it",
+    "*back up*"
+   ],
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "stat",
+   "say": "Normally, NASA says, writing the steps to power up a spacecraft took about three months. Flight controllers did it in |three *days*.",
+   "kicker": "Power-up steps written",
+   "value": 3,
+   "suffix": " days",
+   "label": "instead of the usual three months",
+   "tone": "gold",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "photo",
+   "say": "This is where that work happened. Mission Control, during the emergency return. And they weren't the only ones paying attention. NASA says President Nixon learned of the crisis shortly after the *explosion*.",
+   "item": "https://commons.wikimedia.org/wiki/File:View_of_Mission_Control_Center_during_the_Apollo_13_emergency_return_(s70-35368).jpg",
+   "caption": "Mission Control during the emergency return",
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "card",
+   "say": "Then, about four hours before landing, they let go of the service module. The part with the broken tank. |And for the first time, they got to see what had *happened*.",
+   "lines": [
+    "Finally,",
+    "*a look*"
+   ],
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "photo",
+   "say": "This is it. A whole panel on the side was just gone. NASA says the escaping oxygen blew off the bay four panel. You can see right *inside*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_-_Damaged_Service_Module_(46943243961).jpg",
+   "caption": "The damaged service module, seen by the crew",
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "card",
+   "say": "Looking at that, you'd say there's no way this ship's getting home. And yet. They climbed back into the command module, and NASA says they let go of Aquarius about three hours *later*.",
+   "lines": [
+    "Goodbye,",
+    "*Aquarius*"
+   ],
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "card",
+   "say": "So long, Aquarius. Best two seat camper ever used by three people. |All that was left was the fall through the atmosphere, in a capsule that had been cold and dark for *days*.",
+   "lines": [
+    "The last",
+    "*fall*"
+   ],
+   "source": "NASA, Apollo 13 Mission Details",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "On April seventeenth, just after noon Houston time, the capsule came down in the South Pacific, near Samoa. NASA says it splashed down about four miles from the recovery ship, the U S S Iwo *Jima*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_spacecraft_splashdown_in_the_South_Pacific_Ocean_(s70-35644).jpg",
+   "caption": "Apollo 13 in the South Pacific, April 17, 1970",
+   "source": "NASA NSSDCA, Apollo 13 Command and Service Module"
+  },
+  {
+   "type": "photo",
+   "say": "And here they are, safe on the deck of the Iwo Jima. A lot thinner, very tired, and very much *alive*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_Astronauts_on_the_U.S.S._Iwo_Jima_-_GPN-2002-000054.jpg",
+   "caption": "The crew aboard USS Iwo Jima",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "quote",
+   "say": "a tribute to their own courage and also to the ingenuity and resourcefulness of those on the ground",
+   "text": "A tribute to their own courage and also to the ingenuity and resourcefulness of those on the ground",
+   "by": "President Richard Nixon, on the crew's return",
+   "reader": "man",
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "card",
+   "say": "In all, NASA says the trip lasted five days, twenty two hours and fifty four minutes. Almost six days in space. |For a moon landing that never *happened*.",
+   "lines": [
+    "Almost",
+    "*six days*"
+   ],
+   "source": "NASA NSSDCA, Apollo 13 Command and Service Module"
+  },
+  {
+   "type": "photo",
+   "say": "And back in Houston, Mission Control finally got to celebrate. Even NASA's tracking network had a good week. Its director, Dale Call, said it worked better than on any Apollo flight *before*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mission_Control_Celebrates_-_GPN-2000-001313.jpg",
+   "caption": "Mission Control celebrates the splashdown",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "chapter",
+   "say": "So everyone made it home. But one question was still hanging there. Why did an oxygen tank just blow up? |Chapter four. |What went *wrong*.",
+   "number": 4,
+   "title": "What Went Wrong",
+   "line": "*1968 to 1970*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "NASA set up a review board, led by Edgar Cortright. And the story it pieced together starts a year and a half before launch, at a factory in Downey, *California*.",
+   "lines": [
+    "Downey,",
+    "*California*"
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the chain. |October nineteen sixty eight. The tank's being pulled out of Apollo ten's service module, and it gets dropped. About two inches. |November. It goes into Apollo thirteen. |March nineteen seventy. During a test, it won't *empty*.",
+   "title": "The tank's history",
+   "events": [
+    {
+     "year": "Oct 1968",
+     "text": "Dropped about 2 inches"
+    },
+    {
+     "year": "Nov 1968",
+     "text": "Into Apollo 13"
+    },
+    {
+     "year": "Mar 1970",
+     "text": "Won't empty in a test"
+    },
+    {
+     "year": "Apr 1970",
+     "text": "Fans on, then a spark"
+    }
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "card",
+   "say": "Two inches. That's it. You've probably dropped your phone farther than that this week. At the time, engineers didn't think the tanks were hurt. But NASA says the drop may have damaged the tank's fill and drain *system*.",
+   "lines": [
+    "Just",
+    "*two inches*"
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "photo",
+   "say": "Then came that test, on March twenty fifth, nineteen seventy. Tank one emptied normally. Tank number two? NASA says it only emptied about eight *percent*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Liquid_Oxygen_vents_from_Apollo_13_during_a_Countdown_Demonstration_Test.jpg",
+   "caption": "Oxygen venting during the countdown test",
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "card",
+   "say": "So they got creative. Usually the hero move in this story. Not this time. They switched on the tank's heaters and fans to drive the oxygen out, and they powered them from ground equipment. It took eight *hours*.",
+   "lines": [
+    "Eight hours,",
+    "*five heater cycles*"
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "bars",
+   "say": "Now, the catch. |The little thermostat switches in that heater were built for the spacecraft's twenty eight volts. |The ground equipment gave them sixty five *volts*.",
+   "title": "Volts",
+   "items": [
+    {
+     "label": "Built for",
+     "value": 28,
+     "tone": "gold"
+    },
+    {
+     "label": "Got",
+     "value": 65,
+     "tone": "red"
+    }
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "stat",
+   "say": "Those switches were supposed to open at eighty degrees and shut the heat off. NASA says they failed. So the heater tube likely reached up to |a thousand degrees *Fahrenheit*.",
+   "kicker": "Heater tube, likely peak",
+   "value": 1000,
+   "suffix": "°F",
+   "label": "switches were meant to open at 80°F",
+   "tone": "red",
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "card",
+   "say": "And nobody noticed. The heater's temperature gauge only read up to eighty five degrees. So as far as anyone could tell, everything was *fine*.",
+   "lines": [
+    "The gauge",
+    "*topped out*"
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "photo",
+   "say": "But NASA says all that heat very likely damaged the Teflon insulation on the wires nearby. Swapping the tank would've delayed the launch. So they filled it with liquid oxygen, and *flew*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_on_Pad_A.jpg",
+   "caption": "Apollo 13 on the launch pad",
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "card",
+   "say": "Which brings us back to that boring chore. Stir up the cryo tanks. The fans switched on, the damaged wires likely shorted, and there was a spark. |Inside a tank of *oxygen*.",
+   "lines": [
+    "A spark",
+    "*in the oxygen*"
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report",
+   "beat": true
+  },
+  {
+   "type": "quote",
+   "say": "not the result of a chance malfunction in a statistical sense",
+   "text": "Not the result of a chance malfunction in a statistical sense",
+   "by": "Edgar Cortright, review board chair, June 15, 1970",
+   "reader": "man",
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "card",
+   "say": "In other words, this wasn't bad luck. It was a chain. A drop, a stuck tank, the wrong voltage, a gauge that couldn't read high enough. |Catch any one link, and this story might never have *happened*.",
+   "lines": [
+    "Not luck.",
+    "*A chain.*"
+   ],
+   "source": "NASA History, 50 Years Ago: Apollo 13 Review Board Report"
+  },
+  {
+   "type": "photo",
+   "say": "Lovell and Haise never did walk on Fra Mauro. NASA says the mission didn't reach its scientific goals. |But it calls the rescue an agency *triumph*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_crew_recovery_after_splashdown_S70-35610.jpg",
+   "caption": "The crew is recovered, April 17, 1970",
+   "source": "NASA, The Hard-won Triumph of the Apollo 13 Mission"
+  },
+  {
+   "type": "stat",
+   "say": "And along the way, NASA says, they traveled |six hundred twenty two thousand, two hundred sixty eight miles. All to end up right back where they *started*.",
+   "kicker": "Total distance traveled",
+   "value": 622268,
+   "suffix": " mi",
+   "label": "per NASA",
+   "tone": "gold",
+   "source": "NASA, Apollo 13 Mission Details"
+  },
+  {
+   "type": "title",
+   "say": "That was Apollo thirteen. The moon landing that didn't happen, and the trip home that did.",
+   "text": "Apollo 13",
+   "line": "The Long Way Home"
+  }
+ ]
+}

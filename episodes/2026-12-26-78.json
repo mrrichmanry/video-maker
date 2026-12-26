@@ -1,0 +1,817 @@
+{
+ "title": "306 People Vanished With This Navy Ship in 1918. Then Its Sister Ships Vanished Too.",
+ "style": "clean",
+ "hook": "number",
+ "description": "In March 1918, the Navy collier USS Cyclops left Barbados for Baltimore with 306 people aboard and was never seen again. No wreck, no bodies, no distress call. Using the Naval History and Heritage Command's own accounts and Naval History magazine, this looks at the ship, her German-born captain, the cracked engine and heavy manganese cargo, the theories from U-boats to mutiny to a broken hull, and the eerie fate of her sister ships.",
+ "tags": [
+  "USS Cyclops",
+  "Bermuda Triangle",
+  "1918",
+  "US Navy history",
+  "unsolved mystery",
+  "lost ship",
+  "World War I",
+  "naval mystery",
+  "USS Langley",
+  "Proteus and Nereus"
+ ],
+ "pronounce": {
+  "Cyclops": "sˈaɪklɑps",
+  "Wichmann": "wˈɪkmən",
+  "Nervig": "nˈɜɹvɪɡ",
+  "Amolco": "əmˈɑlkoʊ",
+  "Insurgente": "ɪnsɝdʒˈɛnteɪ",
+  "Nereus": "nˈɪɹiəs",
+  "Deurs": "dˈɝz"
+ },
+ "thumb": [
+  "306 Aboard.",
+  "Never Found."
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_in_Hudson_River_19111003.jpg",
+ "links": [
+  {
+   "name": "NHHC H-Gram 016-4: USS Cyclops",
+   "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-016/h-016-4.html"
+  },
+  {
+   "name": "NHHC H-Gram 060-2: Lost With All Hands",
+   "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-060/h-060-2.html"
+  },
+  {
+   "name": "National Museum of the U.S. Navy: USS Cyclops Mystery",
+   "url": "https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/wwi/wwi-convoys/uss-cyclops-mystery-1918.html"
+  },
+  {
+   "name": "Naval History magazine, 2021: USS Cyclops, deadliest unsolved mystery in the Navy",
+   "url": "https://www.usni.org/magazines/naval-history/2021/october/uss-cyclops-deadliest-unsolved-mystery-navy"
+  },
+  {
+   "name": "Naval History magazine (USNI), 2020: The mysterious fate of the Cyclops",
+   "url": "https://www.usni.org/magazines/naval-history-magazine/2020/august/mysterious-fate-cyclops"
+  },
+  {
+   "name": "NHHC Library: Bermuda Triangle",
+   "url": "https://www.history.navy.mil/research/library/bibliographies-and-research-guides/bibliographies/naval-adventures-and-misadventures/nautical-mysteries/bermuda-triangle.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In March nineteen eighteen, a big Navy cargo ship sailed north from Barbados, bound for Baltimore. It never arrived.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_in_Hudson_River_19111003.jpg",
+   "caption": "USS Cyclops, Hudson River, Oct. 3, 1911",
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "On board were |three hundred six people. They were never seen again. No wreck has ever been *found*.",
+   "kicker": "Aboard USS Cyclops",
+   "value": 306,
+   "label": "250 crew, 56 passengers, says NHHC",
+   "tone": "red",
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands"
+  },
+  {
+   "type": "card",
+   "say": "It was wartime, so people blamed the Germans. |But the Navy's own historians say there's no evidence enemy action had anything to do with it. |So what *did*?",
+   "lines": [
+    "Not the",
+    "*Germans?*"
+   ],
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands"
+  },
+  {
+   "type": "title",
+   "say": "This is the disappearance of the U S S Cyclops, from the Navy's own records.",
+   "text": "The Ship That Vanished",
+   "line": "USS Cyclops, March 1918"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you've got to understand what kind of ship she was. |Chapter one. |The *collier*.",
+   "number": 1,
+   "title": "The Collier",
+   "line": "*Fuel Ship No. 4*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Cyclops was a collier, a ship built to haul coal for the fleet's warships. The Navy called her Fuel Ship Number Four. She was launched in Philadelphia in May nineteen ten.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_1913.jpg",
+   "caption": "USS Cyclops, 1913",
+   "source": "NHHC, H-Gram 016-4, USS Cyclops; Naval History ma"
+  },
+  {
+   "type": "stat",
+   "say": "Naval History magazine gives her length as |five hundred forty feet. That's about one and a half football fields, end zones *included*.",
+   "kicker": "USS Cyclops, length",
+   "value": 540,
+   "suffix": " ft",
+   "label": "65 feet wide, 15 knots",
+   "tone": "gold",
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "She could carry about twelve and a half thousand tons of coal. |And she had twin propellers, and a top speed of about fifteen *knots*.",
+   "lines": [
+    "12,500 tons",
+    "*of coal*"
+   ],
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "Before the war she'd served in European waters, off the Atlantic coast and in the Caribbean, keeping the fleet fueled. |She was a workhorse. Not glamorous. Just *essential*.",
+   "lines": [
+    "A",
+    "*workhorse*"
+   ],
+   "source": "National Museum of the U.S. Navy, USS Cyclops Mystery"
+  },
+  {
+   "type": "timeline",
+   "say": "Naval History magazine tracks her career. |In nineteen eleven, she worked in the Baltic. |In nineteen fourteen, she helped evacuate refugees during the U S occupation of Veracruz, Mexico. |And in June nineteen seventeen, she joined a convoy to Saint Nazaire, in *France*.",
+   "title": "A busy career",
+   "events": [
+    {
+     "year": "1911",
+     "text": "Baltic Sea"
+    },
+    {
+     "year": "1914",
+     "text": "Veracruz refugees"
+    },
+    {
+     "year": "1917",
+     "text": "Convoy to France"
+    }
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "Remember one detail, because it matters later. |She was designed to carry coal. The Navy's historians point out, she wasn't designed to carry *ore*.",
+   "lines": [
+    "Built for coal,",
+    "*not ore*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "When America entered the war in April nineteen seventeen, ships like her came under Navy command. Their officers joined the Naval Reserve. |And in January nineteen eighteen, Cyclops got a new job, in Brazilian *waters*.",
+   "lines": [
+    "A new job,",
+    "*in Brazil*"
+   ],
+   "source": "Naval History magazine, Oct. 2021 (USNI); Naval History ma"
+  },
+  {
+   "type": "photo",
+   "say": "Naval History magazine says she was assigned to the Naval Overseas Transportation Service, and sent south to refuel British warships there. This photo of her comes from the Bain News Service.",
+   "item": "https://commons.wikimedia.org/wiki/File:CYCLOPS_U.S.N._LCCN2014689960.jpg",
+   "caption": "Cyclops, U.S.N., Bain News Service",
+   "source": "Naval History magazine, Aug. 2020 (USNI); Library of Congress"
+  },
+  {
+   "type": "card",
+   "say": "And by nineteen eighteen, the Navy's history says her power plant was reportedly in poor *condition*.",
+   "lines": [
+    "Tired",
+    "*engines*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "chapter",
+   "say": "Then there was the man in charge. |Chapter two. |The *captain*.",
+   "number": 2,
+   "title": "The Captain",
+   "line": "*George Worley*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Her commander was Lieutenant Commander George W Worley, of the Naval Auxiliary Reserve. |But that wasn't the name he was born *with*.",
+   "lines": [
+    "George",
+    "*Worley?*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "card",
+   "say": "The Navy's historians say his real name was Johann Frederick Wichmann, and that he was born in *Germany*. |In a war against Germany, that made people *nervous*.",
+   "lines": [
+    "Born",
+    "*in Germany*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "list",
+   "say": "The Office of Naval Intelligence looked into him. |It found he was of Germanic origin. |But it found no evidence of disloyalty to the United *States*.",
+   "title": "What Naval Intelligence found",
+   "points": [
+    "Germanic origin",
+    "No evidence of disloyalty"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "His crew had other complaints. The Navy's history says many of them called him the damned Dutchman. |And the writer compares his leadership to Captain Ahab, and Captain *Bligh*.",
+   "lines": [
+    "The damned",
+    "*Dutchman*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "card",
+   "say": "He had complaints of his own. Naval History magazine says that in nineteen seventeen, Worley told the Navy his crew was inexperienced, and wasn't looking after the engines *properly*.",
+   "lines": [
+    "He blamed",
+    "*the crew*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)"
+  },
+  {
+   "type": "quote",
+   "say": "irrational methods of command",
+   "text": "Irrational methods of command",
+   "by": "Conrad Nervig, on Captain Worley",
+   "reader": "man",
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "And the crew, by some accounts, blamed him right back. Naval History magazine says crewmen later described him as an eccentric who mistreated them. |That's their account of it, not an official *finding*.",
+   "lines": [
+    "The crew",
+    "*blamed him*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)"
+  },
+  {
+   "type": "quote",
+   "say": "gruff, eccentric salt of the old school, given to carrying a cane, but possessing few other cultural attainments",
+   "text": "Gruff, eccentric salt of the old school, given to carrying a cane, but possessing few other cultural attainments",
+   "by": "Conrad Nervig, a former Cyclops officer",
+   "reader": "man",
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "Conrad Nervig was an officer on the ship who was transferred off in Rio. That's why he lived to describe it. |Decades later, he wrote that the crew was thoroughly demoralized and *disorganized*.",
+   "lines": [
+    "He got off",
+    "*in Rio*"
+   ],
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "stat",
+   "say": "Nervig's account came out in the Navy's Proceedings magazine in July nineteen sixty nine, |fifty one years after the ship was lost. He called Worley a poor, overly cautious navigator, disliked by officers and crew *alike*.",
+   "kicker": "Years until Nervig spoke",
+   "value": 51,
+   "label": "Proceedings, July 1969",
+   "tone": "gold",
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "Nervig described two incidents. A sailor was pulled into a propeller and drowned, when an engine was turned over near *him*. |And the executive officer was arrested, and confined to his room, over what Nervig called a trivial *disagreement*.",
+   "lines": [
+    "A death,",
+    "*an arrest*"
+   ],
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "That officer, Nervig said, was the only one on board who knew how to stow manganese *ore*. |And manganese ore is exactly what they were about to *load*.",
+   "lines": [
+    "The one man",
+    "*who knew*"
+   ],
+   "source": "Naval History magazine, Oct. 2021 (USNI)",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "The ship was heading south, to Brazil. And she wouldn't be coming back. |Chapter three. |The *voyage*.",
+   "number": 3,
+   "title": "The Voyage",
+   "line": "*January to March 1918*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the trip. |She left Norfolk, Virginia, on January ninth, nineteen eighteen, carrying coal. |She reached Rio de Janeiro on January twenty eighth. |There, she was loaded with manganese ore, an important metal for making steel during the *war*.",
+   "base": "world",
+   "view": [
+    -84,
+    -27,
+    -32,
+    42
+   ],
+   "held": [
+    {
+     "fill": [
+      "Brazil"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -76.3,
+      36.85
+     ],
+     "label": "Norfolk"
+    },
+    {
+     "line": [
+      [
+       -76.3,
+       36.85
+      ],
+      [
+       -60,
+       10
+      ],
+      [
+       -35,
+       -8
+      ],
+      [
+       -43.2,
+       -22.9
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -43.2,
+      -22.9
+     ],
+     "label": "Rio de Janeiro"
+    }
+   ],
+   "source": "Map: Natural Earth. Route and positions approximate. Naval History magazine, Oct. 2"
+  },
+  {
+   "type": "stat",
+   "say": "Naval History magazine puts the planned return cargo at |eleven thousand tons of manganese *ore*.",
+   "kicker": "Manganese ore",
+   "value": 11000,
+   "suffix": " tons",
+   "label": "another account says about 10,800",
+   "tone": "gold",
+   "source": "Naval History magazine, Oct. 2021 (USNI); Naval History ma"
+  },
+  {
+   "type": "card",
+   "say": "She spent about two weeks in Rio, unloading coal and loading ore. |And on February fifteenth, Naval History magazine says, three hundred nine people left Rio aboard her. Other records say three hundred six. That's how messy this record *is*.",
+   "lines": [
+    "309?",
+    "*Or 306?*"
+   ],
+   "source": "Naval History magazine, Oct. 2021 (USNI); NHHC, H-Gram 060-2, "
+  },
+  {
+   "type": "card",
+   "say": "And then the captain reported a problem. |Naval History magazine says the starboard engine had cracked, and one cylinder was out of action. |A survey board looked at it, and recommended he go home anyway, for *repairs*.",
+   "lines": [
+    "A cracked",
+    "*engine*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)"
+  },
+  {
+   "type": "stat",
+   "say": "Salvador was supposed to be the only stop before Baltimore. Naval History magazine puts the whole trip home at about |four thousand eight hundred forty four nautical miles. A long way, with one good *engine*.",
+   "kicker": "The trip home",
+   "value": 4844,
+   "suffix": " nm",
+   "label": "the full journey home",
+   "tone": "ink",
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "Instead, she made an unplanned stop at Barbados. |One account says it was because she was riding too low in the water, past the safe line painted on her *hull*.",
+   "lines": [
+    "An unplanned",
+    "*stop*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "And while she was there, she took on fuel and more supplies. Naval History magazine points out that only added more *weight*.",
+   "lines": [
+    "Even",
+    "*heavier*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)"
+  },
+  {
+   "type": "timeline",
+   "say": "The Navy's history gives the dates. |On February twenty second, she left Salvador. |On March fourth, she stopped at Barbados with three hundred six people aboard, though sources vary on that *number*. |She was due in Baltimore on March *thirteenth*.",
+   "title": "The last voyage",
+   "events": [
+    {
+     "year": "Feb. 22",
+     "text": "Leaves Salvador, Brazil"
+    },
+    {
+     "year": "Mar. 4",
+     "text": "Barbados, 306 aboard"
+    },
+    {
+     "year": "Mar. 13",
+     "text": "Due in Baltimore"
+    }
+   ],
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands; Naval History ma"
+  },
+  {
+   "type": "card",
+   "say": "The U S consul in Barbados picked up rumors about trouble on board. The Navy's history calls it a toxic command *climate*. |But it found no evidence anyone seriously considered *mutiny*.",
+   "lines": [
+    "Rumors",
+    "*in Barbados*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "atlas",
+   "say": "From Barbados, she headed north. |About eighteen hundred nautical miles to go, to Baltimore. |She was due on March thirteenth. |She never got *there*.",
+   "base": "world",
+   "view": [
+    -84,
+    -27,
+    -32,
+    42
+   ],
+   "held": [
+    {
+     "pin": [
+      -59.6,
+      13.1
+     ],
+     "label": "Barbados"
+    },
+    {
+     "pin": [
+      -43.2,
+      -22.9
+     ],
+     "label": "Rio de Janeiro"
+    },
+    {
+     "pin": [
+      -38.5,
+      -12.97
+     ],
+     "label": "Salvador"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       -59.6,
+       13.1
+      ],
+      [
+       -68,
+       26
+      ],
+      [
+       -74.5,
+       34
+      ],
+      [
+       -76.6,
+       39.3
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "text": [
+      -70,
+      22
+     ],
+     "label": "About 1,800 nm to go",
+     "tone": "white",
+     "size": 24
+    },
+    {
+     "pin": [
+      -76.6,
+      39.3
+     ],
+     "label": "Baltimore"
+    },
+    {
+     "battle": [
+      -70.5,
+      29
+     ],
+     "label": "Never seen again",
+     "sub": "after March 4, 1918"
+    }
+   ],
+   "source": "Map: Natural Earth. Route and positions approximate. Naval History magazine, Oct. 2"
+  },
+  {
+   "type": "card",
+   "say": "There was one possible sighting. Naval History magazine says a tanker, the Amolco, reportedly saw her off Virginia on March *ninth*. |The tanker's captain later denied *it*.",
+   "lines": [
+    "A sighting?",
+    "*Denied.*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "And the next day, a destructive storm was reported in the general area. This U S Weather Bureau map shows a storm off the East Coast, and the supposed last location of Cyclops.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_map_by_US_Weather_Bureau.png",
+   "caption": "U.S. Weather Bureau storm map",
+   "source": "Naval History magazine, Aug. 2020 (USNI); U.S. Weather Bureau"
+  },
+  {
+   "type": "card",
+   "say": "March thirteenth came. Baltimore waited. |No Cyclops.",
+   "lines": [
+    "March 13:",
+    "*no ship*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)"
+  },
+  {
+   "type": "chapter",
+   "say": "So what happened to three hundred six people? |Chapter four. |The *theories*.",
+   "number": 4,
+   "title": "The Theories",
+   "line": "*1918 to now*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Numerous ships went out to search. The Navy museum says that's because people thought a German submarine had sunk *her*. |You'd expect them to find something. Wreckage, a life jacket, a body. They found *nothing*.",
+   "lines": [
+    "The search",
+    "*finds nothing*"
+   ],
+   "source": "National Museum of the U.S. Navy, USS Cyclops Mystery"
+  },
+  {
+   "type": "card",
+   "say": "On June first, nineteen eighteen, the Assistant Secretary of the Navy declared her lost with all hands. |His name was Franklin D *Roosevelt*.",
+   "lines": [
+    "Lost",
+    "*with all hands*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI)",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "Theory number one was the obvious one. A German U boat, or a surface raider, after her valuable cargo. But Naval History magazine says postwar records don't back it up. U boats reported in the area? |*None*.",
+   "kicker": "U-boats in the area",
+   "value": 0,
+   "label": "per postwar records",
+   "tone": "red",
+   "source": "Naval History magazine, Oct. 2021 (USNI); Naval History ma"
+  },
+  {
+   "type": "quote",
+   "say": "there is no evidence enemy action had anything to do with her loss",
+   "text": "There is no evidence enemy action had anything to do with her loss",
+   "by": "Naval History and Heritage Command",
+   "reader": "man",
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands"
+  },
+  {
+   "type": "list",
+   "say": "Theory number two was mutiny, or sabotage. It had all the pieces. |A German born captain. |An unhappy crew. |And a *war*.",
+   "title": "Theory two: mutiny",
+   "points": [
+    "A German-born captain",
+    "An unhappy crew",
+    "A world war"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "card",
+   "say": "Naval History magazine says reports of a mutiny before she vanished were quickly suppressed, and the men involved were punished. |In nineteen seventy three, a documentary called The Devil's Triangle even suggested a mutiny that went *wrong*.",
+   "lines": [
+    "A mutiny",
+    "*gone wrong?*"
+   ],
+   "source": "Naval History magazine, Aug. 2020 (USNI); Naval History ma"
+  },
+  {
+   "type": "card",
+   "say": "But the Navy's historians say there's no evidence for mutiny or sabotage being what sank *her*. |Unhappy crews are common. Ships that vanish because of them are *not*.",
+   "lines": [
+    "No evidence",
+    "*of mutiny*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "photo",
+   "say": "Or was it the ship herself? The National Archives still holds her stability calculations, from the Bureau of Construction and Repair. They show how she was meant to behave with a load of coal.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_(AC-4)-_Cross_Curves_of_Stability_-_NARA_-_88697600.jpg",
+   "caption": "Cyclops stability curves, National Archives",
+   "source": "U.S. National Archives, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Theory number three is the one Nervig believed. |He'd thought the ore was loaded only in the middle holds, which weakened her. And that she split in two, and sank so fast nobody could launch a *lifeboat*.",
+   "lines": [
+    "Theory three:",
+    "*she broke in two*"
+   ],
+   "source": "Naval History magazine, Oct. 2021 (USNI)",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "Retired Admiral George van Deurs had a related idea. Years of acidic coal cargo, he argued, had been eating away at the long support beams that held her *together*.",
+   "lines": [
+    "Eaten",
+    "*from inside*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "list",
+   "say": "Put it together, and you get the theory the Navy's own historian thinks is most likely. |A ship built for coal, not ore. |Beams that may have been weakened. |Very dense cargo. |And heavy *seas*.",
+   "title": "The likeliest cause",
+   "points": [
+    "Built for coal, carrying ore",
+    "Possibly weakened beams",
+    "Very dense, heavy cargo",
+    "Heavy seas"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "card",
+   "say": "And the more outlandish ideas? Methane bursting from the sea floor. Aliens. |The Navy's historian dismisses those, *flatly*.",
+   "lines": [
+    "Methane?",
+    "*Aliens?* No."
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "list",
+   "say": "Naval History magazine lists a few more that people have floated over the years. |The manganese exploding. |The ship simply capsizing. |And yes, even a giant *octopus*.",
+   "title": "Other theories",
+   "points": [
+    "The ore exploded",
+    "She capsized",
+    "A giant octopus"
+   ],
+   "source": "Naval History magazine, Oct. 2021 (USNI)"
+  },
+  {
+   "type": "card",
+   "say": "But the legend grew anyway. The Navy's history notes the loss of Cyclops was later folded into the mythology of the Bermuda *Triangle*.",
+   "lines": [
+    "Into",
+    "*the Triangle*"
+   ],
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands"
+  },
+  {
+   "type": "photo",
+   "say": "Twenty seven years later, five Navy planes from Fort Lauderdale would vanish in the same waters. That was Flight Nineteen. Together, those losses became the backbone of the Bermuda Triangle story.",
+   "item": "https://commons.wikimedia.org/wiki/File:TBF's_flying_in_formation._Fort_Lauderdale,_Fla_-_NARA_-_520767.jpg",
+   "caption": "Navy Avengers over Fort Lauderdale",
+   "source": "NHHC Library, Bermuda Triangle"
+  },
+  {
+   "type": "card",
+   "say": "But the Coast Guard, quoted in the Navy's own library guide, says it doesn't even recognize the Triangle as a real area of special danger. No extraordinary factors have been found in the losses *there*.",
+   "lines": [
+    "The Coast Guard:",
+    "*no triangle*"
+   ],
+   "source": "NHHC Library, Bermuda Triangle"
+  },
+  {
+   "type": "card",
+   "say": "Then came the twist that sounds made up. |Cyclops had sister ships, built to the same design. Proteus and Nereus. |Both were later sold into commercial service. And in nineteen forty one, both vanished *too*.",
+   "lines": [
+    "Her sisters",
+    "*vanished too*"
+   ],
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands; NHHC, H-Gram 016-4, ",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "Like Cyclops, they disappeared without a trace, carrying heavy ore in hulls built for coal. The Navy's historian says Proteus alone took |a crew of fifty eight with her. And neither was lost to German *submarines*.",
+   "kicker": "Proteus, lost 1941",
+   "value": 58,
+   "label": "crew, carrying bauxite",
+   "tone": "red",
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands; NHHC, H-Gram 016-4, "
+  },
+  {
+   "type": "photo",
+   "say": "The fourth sister, Jupiter, had a very different life. In nineteen twenty two, she became the U S S Langley, the Navy's first aircraft carrier.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Langley_(CV-1)_underway_in_June_1927_(520809).jpg",
+   "caption": "USS Langley (CV-1), formerly Jupiter, 1927",
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "card",
+   "say": "Langley was sunk by Japanese aircraft south of Java, on February twenty seventh, nineteen forty two, while ferrying fighter planes. |So out of four sisters, three vanished at sea, and the fourth went down in *war*.",
+   "lines": [
+    "Four sisters,",
+    "*none left*"
+   ],
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "card",
+   "say": "Cyclops is often called the biggest loss of life in U S Navy history that didn't involve combat. |The Navy's own historian disagrees. He gives that grim record, for a single ship, to the frigate *Insurgente*.",
+   "lines": [
+    "The biggest",
+    "*loss?*"
+   ],
+   "source": "NHHC Library, Bermuda Triangle; NHHC, H-Gram 016-4, "
+  },
+  {
+   "type": "stat",
+   "say": "Insurgente sailed from Hampton Roads in August eighteen hundred with |about three hundred forty aboard, and disappeared. Probably in a hurricane that *September*. The same storm likely sank the brig Pickering, with about a hundred five more.",
+   "kicker": "Aboard USS Insurgente",
+   "value": 340,
+   "label": "lost, probably in a hurricane, 1800",
+   "tone": "ink",
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "stat",
+   "say": "And the worst non combat disaster in Navy history wasn't one ship at all. It was Typhoon Cobra, in December nineteen forty four. It sank three destroyers, damaged twenty eight other ships, and killed |seven hundred ninety *men*.",
+   "kicker": "Typhoon Cobra, 1944",
+   "value": 790,
+   "label": "killed, three destroyers sunk",
+   "tone": "red",
+   "source": "NHHC, H-Gram 016-4, USS Cyclops"
+  },
+  {
+   "type": "card",
+   "say": "Either way, the wreck of Cyclops has never been found. The Navy museum says the cause of her loss is still *unknown*.",
+   "lines": [
+    "Still",
+    "*unknown*"
+   ],
+   "source": "National Museum of the U.S. Navy, USS Cyclops Mystery",
+   "pace": "slow"
+  },
+  {
+   "type": "card",
+   "say": "So here's where it stands, more than a hundred years later. We know where she was last seen. We know what she carried. |We don't know what happened *next*.",
+   "lines": [
+    "We know where.",
+    "*We don't know how.*"
+   ],
+   "source": "NHHC, H-Gram 060-2, Lost With All Hands; National Museum of the U",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "Three hundred six people, a ship one and a half football fields long, and a sea that has never given an answer.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_(1910-1918)_-_19-N-13451.jpg",
+   "caption": "USS Cyclops, New York Navy Yard",
+   "source": "National Museum of the U.S. Navy, USS Cyclops Mystery"
+  },
+  {
+   "type": "title",
+   "say": "She sailed north from Barbados, and the ocean simply closed over her.",
+   "text": "Lost With All Hands",
+   "line": "USS Cyclops, 1918"
+  }
+ ]
+}

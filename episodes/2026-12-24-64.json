@@ -1,0 +1,948 @@
+{
+ "title": "He Faked $64.8 Billion for Years. Here's How Bernie Madoff Got Away With It.",
+ "style": "clean",
+ "hook": "scene",
+ "description": "On December 10, 2008, Bernie Madoff, former chairman of the Nasdaq, told his senior employees his investment business was 'one big lie' and 'basically, a giant Ponzi scheme.' His clients' statements showed about $64.8 billion. This is how the fraud worked, the six warnings the SEC received between 1992 and 2008, why its own inspector general said the trades were never checked, the 150-year sentence, and how much of the money came back.",
+ "tags": [
+  "Bernie Madoff",
+  "Madoff",
+  "Ponzi scheme",
+  "fraud",
+  "SEC",
+  "Harry Markopolos",
+  "Wall Street",
+  "2008 financial crisis",
+  "true crime",
+  "finance history",
+  "white collar crime"
+ ],
+ "thumb": [
+  "$64.8 Billion",
+  "Was Fake"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Bernard_Madoff_2009_mug_shot_(3x4_cropped).jpg",
+ "links": [
+  {
+   "name": "U.S. Attorney, SDNY: Madoff arrest, Dec. 11, 2008",
+   "url": "https://justice.gov/archive/usao/nys/pressreleases/December08/madoffarrestpr.pdf"
+  },
+  {
+   "name": "FBI: Madoff charged in 11-count information, Mar. 10, 2009",
+   "url": "https://archives.fbi.gov/archives/newyork/press-releases/2009/nyfo031009.htm"
+  },
+  {
+   "name": "FBI: Madoff sentenced to 150 years, June 29, 2009",
+   "url": "https://archives.fbi.gov/archives/newyork/press-releases/2009/nyfo062909.htm"
+  },
+  {
+   "name": "SEC Office of Inspector General: Report OIG-509, executive summary",
+   "url": "https://SEC.gov/files/oig-509-exec-summary.pdf"
+  },
+  {
+   "name": "PBS Frontline: The Madoff Affair, timeline",
+   "url": "https://www.pbs.org/wgbh/pages/frontline/madoff/cron"
+  },
+  {
+   "name": "PBS NewsHour: Madoff dies in federal prison at 82",
+   "url": "https://www.pbs.org/newshour/nation/ponzi-schemer-bernie-madoff-dies-in-federal-prison-at-82"
+  },
+  {
+   "name": "SIPC: seventeenth distribution, Feb. 27, 2026",
+   "url": "https://www.sipc.org/news-and-media/news-releases/20260227"
+  },
+  {
+   "name": "U.S. Justice Department: Madoff Victim Fund final distribution, Dec. 30, 2024",
+   "url": "https://www.justice.gov/opa/pr/justice-departments-10th-distribution-brings-total-provided-over-43b-nearly-full-recovery"
+  },
+  {
+   "name": "Natural Earth map data (public domain)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "December tenth, two thousand eight. A seventy year old Wall Street legend tells his senior employees something they'll never forget. |It's all just one big *lie*.",
+   "lines": [
+    "\"One big",
+    "*lie*\""
+   ],
+   "source": "U.S. Attorney, SDNY, Dec. 11, 2008",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "He tells them his investment business is basically a giant Ponzi scheme, and that it's been insolvent for years. And he says he's finished, with absolutely nothing.",
+   "item": "https://commons.wikimedia.org/wiki/File:BernardMadoff.jpg",
+   "caption": "Bernard L. Madoff",
+   "source": "U.S. Attorney, SDNY, Dec. 11, 2008"
+  },
+  {
+   "type": "stat",
+   "say": "His own estimate of the losses? |At least fifty billion *dollars*.",
+   "kicker": "His own estimate",
+   "value": 50,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "in losses, at least",
+   "tone": "red",
+   "source": "U.S. Attorney, SDNY, Dec. 11, 2008"
+  },
+  {
+   "type": "card",
+   "say": "The next morning, he was arrested. And the question everyone asked was simple. |How did nobody *notice*? It's a question people still ask.",
+   "lines": [
+    "How did nobody",
+    "*notice?*"
+   ],
+   "source": "U.S. Attorney, SDNY, Dec. 11, 2008"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Bernie Madoff, and the fraud that fooled almost everyone.",
+   "text": "The Man Who Faked $64 Billion",
+   "line": "1960 to 2021"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand the lie, you have to understand the man. |Chapter one. |The *legend*.",
+   "number": 1,
+   "title": "The Legend",
+   "line": "*1960 to 2008*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Bernard Madoff was born in Queens, New York, in nineteen thirty eight. |In nineteen sixty, he started his own Wall Street business with about five thousand dollars he'd saved from odd *jobs*. It's a classic Wall Street story. Until it isn't.",
+   "lines": [
+    "$5,000",
+    "*from odd jobs*"
+   ],
+   "source": "PBS Frontline, Madoff timeline; PBS NewsHour, Apr. 14, 2021"
+  },
+  {
+   "type": "photo",
+   "say": "His firm became a registered broker dealer and investment adviser, handling stock trades on Wall Street for decades. He wasn't an unknown. He was a Wall Street insider, with a big trading business and a famous name.",
+   "item": "https://www.loc.gov/item/2020635791/",
+   "caption": "Broad Street from Wall Street, 1952",
+   "source": "U.S. Attorney, SDNY, Dec. 11, 2008"
+  },
+  {
+   "type": "card",
+   "say": "From nineteen ninety to nineteen ninety three, he served as chairman of the Nasdaq stock *market*. That's about as respected as it gets on Wall Street.",
+   "lines": [
+    "Nasdaq",
+    "*chairman*"
+   ],
+   "source": "PBS Frontline, Madoff timeline"
+  },
+  {
+   "type": "photo",
+   "say": "His firm worked out of a tall oval tower in Midtown Manhattan, known as the Lipstick Building.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lipstick_Building,_by_David_Shankbone.JPG",
+   "caption": "The Lipstick Building, Manhattan"
+  },
+  {
+   "type": "card",
+   "say": "But he also ran a second business on the side. |Managing money for private *clients*. That's where the fraud lived.",
+   "lines": [
+    "The second",
+    "*business*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "card",
+   "say": "He told those clients he used a strategy called |split strike *conversion*. It sounds complicated. That was part of the appeal.",
+   "lines": [
+    "Split strike",
+    "*conversion*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "list",
+   "say": "The pitch went like this. |Buy a basket of thirty five to fifty big stocks from the S and P one hundred. |Protect them with options. |And park the money in Treasury bills when the market looked *bad*.",
+   "title": "The pitch",
+   "points": [
+    "35 to 50 big stocks",
+    "Hedged with options",
+    "Treasury bills in between"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "Some clients were promised yearly returns of |up to about forty six *percent*. That's an eye popping number for any investment.",
+   "kicker": "Promised returns",
+   "value": 46,
+   "suffix": "%",
+   "label": "a year, for some clients",
+   "tone": "gold",
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "By November thirtieth, two thousand eight, there were |about four thousand eight hundred client *accounts*.",
+   "kicker": "Client accounts",
+   "value": 4800,
+   "label": "as of Nov. 30, 2008",
+   "tone": "teal",
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "card",
+   "say": "And for his work, Madoff said he only took a small commission. |Certain clients were told it was about four cents a *share*.",
+   "lines": [
+    "Four cents",
+    "*a share*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "card",
+   "say": "Think about why that sounded good. |No big management fee. Just steady results, month after *month*.",
+   "lines": [
+    "Steady,",
+    "*month after month*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "chapter",
+   "say": "Now here's what was really going on. |Chapter two. |The *machine*.",
+   "number": 2,
+   "title": "The Machine",
+   "line": "*How it worked*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "According to prosecutors, Madoff didn't invest his clients' money the way he promised. |Most of the time, he didn't invest it at *all*. The trades on the statements were made up.",
+   "lines": [
+    "He didn't",
+    "*invest it*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "list",
+   "say": "It worked like every Ponzi scheme. |New money comes in. |Old clients cash out, |and they get paid with the new clients' money. |The account statements show profits that don't *exist*. It's named after Charles Ponzi, who ran one in Boston in the nineteen twenties.",
+   "title": "How a Ponzi scheme works",
+   "points": [
+    "New money comes in",
+    "Old clients cash out",
+    "Paid with new money",
+    "Fake profits on paper"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "On December first, two thousand eight, the statements his clients got showed |about sixty four point eight billion dollars, in *total*. That's what his clients believed they owned.",
+   "kicker": "On the statements",
+   "value": 64.8,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "in client balances, Dec. 1, 2008",
+   "tone": "gold",
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "card",
+   "say": "Prosecutors said the firm held only a small fraction of that. |Most of it had never *existed*. It's the biggest gap between paper and reality in this whole story. And for years, nobody outside the scheme saw it.",
+   "lines": [
+    "A small",
+    "*fraction*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "bars",
+   "say": "Here's the gap. On paper, clients had |about sixty four point eight billion dollars. Authorities later said |at least thirteen billion dollars of real money had been put in, and trustees have estimated |about seventeen point five billion *invested*.",
+   "title": "Paper vs. real money",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "On statements",
+     "value": 64.8,
+     "tone": "gold"
+    },
+    {
+     "label": "Put in, at least",
+     "value": 13,
+     "tone": "teal"
+    },
+    {
+     "label": "Invested, estimate",
+     "value": 17.5,
+     "tone": "red"
+    }
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009; PBS NewsHour, Apr. 14, 2021"
+  },
+  {
+   "type": "atlas",
+   "say": "Money moved across the ocean too. Between two thousand two and about two thousand eight, |more than two hundred fifty million dollars was wired from client accounts in New York |to his firm's affiliate in London. |Then it was sent back, to make the New York business look like it was earning real money. It was a way to make the books look busy.",
+   "base": "world",
+   "view": [
+    -90,
+    25,
+    20,
+    62
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -73.97,
+      40.76
+     ],
+     "label": "New York",
+     "sub": "Madoff's firm"
+    },
+    {
+     "arrow": [
+      [
+       -73.97,
+       40.76
+      ],
+      [
+       -45,
+       50
+      ],
+      [
+       -0.12,
+       51.51
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -0.12,
+      51.51
+     ],
+     "label": "London",
+     "sub": "UK affiliate"
+    },
+    {
+     "arrow": [
+      [
+       -0.12,
+       51.51
+      ],
+      [
+       -40,
+       43
+      ],
+      [
+       -73.97,
+       40.76
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. FBI and U.S. Attorney, SDNY, Mar. 10, 2009",
+   "date": "2002 to 2008"
+  },
+  {
+   "type": "card",
+   "say": "When did it start? Prosecutors said |at least the *nineteen eighties*. Madoff himself told a different story in court.",
+   "lines": [
+    "At least",
+    "*the 1980s*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "quote",
+   "say": "To the best of my recollection, my fraud began in the early nineteen nineties.",
+   "text": "To the best of my recollection, my fraud began in the early 1990s.",
+   "by": "Bernard Madoff, guilty plea, 2009",
+   "reader": "man",
+   "source": "PBS Frontline, Madoff timeline"
+  },
+  {
+   "type": "card",
+   "say": "Either way, it ran for well over a decade. |Through booms, crashes and all the regulators who came *looking*. And it didn't slow down.",
+   "lines": [
+    "Well over",
+    "*a decade*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009; PBS Frontline, Madoff timeline"
+  },
+  {
+   "type": "chapter",
+   "say": "Because people did come looking. |Chapter three. |The *warnings*.",
+   "number": 3,
+   "title": "The Warnings",
+   "line": "*1992 to 2008*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "Between June nineteen ninety two and December two thousand eight, the SEC received |six substantive complaints that raised red flags about Madoff's *business*. Six chances to stop it early.",
+   "kicker": "Red-flag complaints",
+   "value": 6,
+   "label": "to the SEC, 1992 to 2008",
+   "tone": "red",
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "card",
+   "say": "The first big one came in nineteen ninety two. The SEC shut down a firm that had been funneling money to Madoff. |It had more than three thousand two hundred clients, and had sent him four hundred forty one million *dollars*. Madoff himself kept going.",
+   "lines": [
+    "$441 million",
+    "*funneled in*"
+   ],
+   "source": "PBS Frontline, Madoff timeline"
+  },
+  {
+   "type": "stat",
+   "say": "The SEC ordered that money returned, and fined the firm |three hundred fifty thousand *dollars*.",
+   "kicker": "Fines, 1992",
+   "value": 350000,
+   "prefix": "$",
+   "label": "for the feeder firm",
+   "tone": "gold",
+   "source": "PBS Frontline, Madoff timeline"
+  },
+  {
+   "type": "atlas",
+   "say": "Then came a financial analyst in Boston named Harry Markopolos. |In May two thousand, he sent the SEC a complaint. |He sent another in March two thousand one. |And in October two thousand five, a third, with a blunt title. His complaints said the returns simply didn't add up. He kept sending them for five years.",
+   "base": "us",
+   "view": [
+    -79.5,
+    37.2,
+    -68.5,
+    43.6
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston",
+     "sub": "Markopolos"
+    },
+    {
+     "arrow": [
+      [
+       -71.06,
+       42.36
+      ],
+      [
+       -73.2,
+       41.8
+      ],
+      [
+       -77.04,
+       38.92
+      ]
+     ],
+     "tone": "gold",
+     "date": "May 2000"
+    },
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "SEC",
+     "sub": "Washington",
+     "date": "March 2001"
+    },
+    {
+     "text": [
+      -73.6,
+      39.6
+     ],
+     "label": "Third warning",
+     "tone": "red",
+     "size": 54,
+     "date": "Oct. 2005"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "card",
+   "say": "He called it |The World's Largest Hedge Fund is a *Fraud*. He didn't leave much room for doubt. It was his third try at getting the SEC's attention.",
+   "lines": [
+    "\"The World's Largest",
+    "*Hedge Fund is a Fraud*\""
+   ],
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "In it, he laid out |about thirty red *flags*. Each one was a reason to look closer.",
+   "kicker": "In the 2005 complaint",
+   "value": 30,
+   "label": "red flags, about",
+   "tone": "red",
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "bars",
+   "say": "Over the years, the SEC opened |two investigations, and ran |three examinations of Madoff's *business*. Five looks. Zero arrests. And each time, Madoff kept running the scheme.",
+   "title": "What the SEC opened",
+   "items": [
+    {
+     "label": "Investigations",
+     "value": 2,
+     "tone": "teal"
+    },
+    {
+     "label": "Examinations",
+     "value": 3,
+     "tone": "gold"
+    }
+   ],
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "photo",
+   "say": "So why didn't they catch him? The SEC's own inspector general looked into that in two thousand nine. The answer was almost simple. They'd been told where to look.",
+   "item": "https://www.loc.gov/item/2016873308/",
+   "caption": "The SEC in its early days, 1938",
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "card",
+   "say": "The SEC never checked Madoff's trades with an independent third party. |Examiners even got records from Madoff himself, instead of asking the Depository Trust Company, which would've had the real *ones*. One phone call could have shown the trades weren't there.",
+   "lines": [
+    "Never",
+    "*checked the trades*"
+   ],
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "card",
+   "say": "And when Madoff gave investigators his account number at that clearinghouse during testimony, |the enforcement staff didn't follow *up*. It was a dead end nobody walked down. One check could have ended the scheme years earlier.",
+   "lines": [
+    "Nobody",
+    "*followed up*"
+   ],
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "quote",
+   "say": "A thorough and competent investigation or examination was never performed.",
+   "text": "A thorough and competent investigation or examination was never performed.",
+   "by": "SEC Office of Inspector General, 2009",
+   "reader": "woman",
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, in the middle of a financial crisis, it all fell apart. |Chapter four. |The *fall*.",
+   "number": 4,
+   "title": "The Fall",
+   "line": "*2008 to 2009*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "By December two thousand eight, he told his employees, |there was absolutely nothing *left*. A Ponzi scheme only works while new money keeps coming in.",
+   "lines": [
+    "Absolutely",
+    "*nothing*"
+   ],
+   "source": "U.S. Attorney, SDNY, Dec. 11, 2008"
+  },
+  {
+   "type": "bars",
+   "say": "He told his employees he had about |two hundred to three hundred million dollars left. Set that against |the sixty four point eight billion on the statements. He planned to hand it to certain employees, family and friends, then turn himself in about a week *later*.",
+   "title": "What was left vs. the statements",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Left, at most",
+     "value": 0.3,
+     "tone": "red"
+    },
+    {
+     "label": "On statements",
+     "value": 64.8,
+     "tone": "gold"
+    }
+   ],
+   "source": "U.S. Attorney, SDNY, Dec. 11, 2008; FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "card",
+   "say": "He never got the week. On the morning of December eleventh, F B I agents came to his door and asked if there was an innocent explanation. |He said there *wasn't*.",
+   "lines": [
+    "No innocent",
+    "*explanation*"
+   ],
+   "source": "PBS Frontline, Madoff timeline; U.S. Attorney, SDNY, Dec. 11, 2008"
+  },
+  {
+   "type": "card",
+   "say": "He was seventy years old. |And the man who'd once run the Nasdaq was now facing charges that could add up to a hundred fifty years in *prison*.",
+   "lines": [
+    "Age",
+    "*70*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the timeline of that week. |December tenth, the confession to his employees. |December eleventh, the arrest. |And within days, the whole world knew his *name*. In two days, a name built since nineteen sixty was gone.",
+   "base": "us",
+   "view": [
+    -74.6,
+    40.3,
+    -73.3,
+    41.1
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -73.97,
+      40.76
+     ],
+     "label": "Midtown",
+     "sub": "Dec. 10, confession",
+     "date": "Dec. 10, 2008"
+    },
+    {
+     "battle": [
+      -73.97,
+      40.76
+     ],
+     "label": "Arrest",
+     "sub": "Dec. 11, 2008",
+     "date": "Dec. 11, 2008"
+    },
+    {
+     "text": [
+      -74.0,
+      40.5
+     ],
+     "label": "Ponzi scheme",
+     "tone": "red",
+     "size": 56
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. U.S. Attorney, SDNY, Dec. 11, 2008"
+  },
+  {
+   "type": "photo",
+   "say": "Then came three months of waiting, while prosecutors built the case. For thousands of clients, the money on their statements was simply gone. And the statements had looked fine for years.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bernard_Madoff_under_house_arrest.jpg",
+   "caption": "Madoff under house arrest, 2009"
+  },
+  {
+   "type": "card",
+   "say": "On March twelfth, two thousand nine, he pleaded guilty to all |eleven criminal *counts*. There was no trial.",
+   "lines": [
+    "Guilty on",
+    "*11 counts*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, June 29, 2009"
+  },
+  {
+   "type": "list",
+   "say": "The charges included |securities fraud, |mail and wire fraud, |money laundering, |and perjury.",
+   "title": "Among the 11 counts",
+   "points": [
+    "Securities fraud",
+    "Mail and wire fraud",
+    "Money laundering",
+    "Perjury"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, June 29, 2009"
+  },
+  {
+   "type": "card",
+   "say": "There were even counts for false filings with the SEC, |and for stealing from an employee benefit *plan*.",
+   "lines": [
+    "Even the",
+    "*benefit plan*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, June 29, 2009"
+  },
+  {
+   "type": "photo",
+   "say": "That same day, he was taken into custody. This is his mug shot. He'd stay in custody for the rest of his life.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bernard_Madoff_2009_mug_shot_(3x4_cropped).jpg",
+   "caption": "Bernard Madoff, 2009",
+   "source": "FBI and U.S. Attorney, SDNY, June 29, 2009"
+  },
+  {
+   "type": "photo",
+   "say": "On June twenty ninth, he came back to the federal courthouse in Manhattan for his sentence.",
+   "item": "https://commons.wikimedia.org/wiki/File:U.S._District_Court_-_Southern_District_of_New_York_(48129021526).jpg",
+   "caption": "Federal court, Southern District of New York",
+   "source": "FBI and U.S. Attorney, SDNY, June 29, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "Judge Denny Chin gave him the maximum. |One hundred fifty years in *prison*. For a man his age, it meant he would die in prison.",
+   "kicker": "The sentence",
+   "value": 150,
+   "label": "years in federal prison",
+   "tone": "red",
+   "source": "FBI and U.S. Attorney, SDNY, June 29, 2009"
+  },
+  {
+   "type": "card",
+   "say": "That was the most the law allowed for all eleven counts *combined*.",
+   "lines": [
+    "The legal",
+    "*maximum*"
+   ],
+   "source": "FBI and U.S. Attorney, SDNY, Mar. 10, 2009"
+  },
+  {
+   "type": "stat",
+   "say": "He was also ordered to forfeit |about one hundred seventy point eight billion dollars, a figure tied to the money that moved through his *crimes*.",
+   "kicker": "Forfeiture order",
+   "value": 170.8,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "tied to the crimes",
+   "tone": "gold",
+   "source": "FBI and U.S. Attorney, SDNY, June 29, 2009"
+  },
+  {
+   "type": "chapter",
+   "say": "So what happened to the people who lost their money? |Chapter five. |The *recovery*.",
+   "number": 5,
+   "title": "The Recovery",
+   "line": "*2008 to 2026*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Two separate efforts went after the money. |A court appointed trustee, and a fund run by the Justice *Department*. They worked in very different ways.",
+   "lines": [
+    "Two ways",
+    "*to get it back*"
+   ],
+   "source": "SIPC, Feb. 27, 2026; U.S. Justice Department, Dec. 30, 2024"
+  },
+  {
+   "type": "stat",
+   "say": "The trustee, Irving Picard, has recovered |about fifteen point three seven billion dollars, as of January twenty twenty *six*. It's taken more than seventeen years, and it isn't over yet. In February twenty twenty six, he sent out the seventeenth payment.",
+   "kicker": "Trustee recoveries",
+   "value": 15.37,
+   "decimals": 2,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "as of Jan. 31, 2026",
+   "tone": "teal",
+   "source": "SIPC, Feb. 27, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "That total includes |about eight hundred fifty one million dollars advanced by SIPC, the fund that protects brokerage customers when a firm *fails*. It's one more piece of the money coming back.",
+   "kicker": "SIPC advances",
+   "value": 851,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "paid out to customers",
+   "tone": "gold",
+   "source": "SIPC, Feb. 27, 2026"
+  },
+  {
+   "type": "share",
+   "say": "Customers with allowed claims have gotten back about |seventy three percent of what they were *owed*. Every distribution adds a little more, and some will never be fully repaid.",
+   "title": "Allowed claims repaid",
+   "value": 73,
+   "label": "so far, about",
+   "tone": "teal",
+   "source": "SIPC, Feb. 27, 2026"
+  },
+  {
+   "type": "card",
+   "say": "Of two thousand two hundred ninety one accounts with allowed claims, |one thousand five hundred forty seven are being paid in *full*. Not everyone was made whole. But many were.",
+   "lines": [
+    "1,547 accounts",
+    "*paid in full*"
+   ],
+   "source": "SIPC, Feb. 27, 2026"
+  },
+  {
+   "type": "atlas",
+   "say": "The Justice Department's fund worked separately. In December twenty twenty four, it made its tenth and final payment. |In total, it paid more than four point three billion dollars to |forty thousand nine hundred thirty victims, in a hundred twenty seven *countries*.",
+   "base": "world",
+   "view": [
+    -150,
+    -45,
+    160,
+    72
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -73.97,
+      40.76
+     ],
+     "label": "New York"
+    },
+    {
+     "text": [
+      -20,
+      10
+     ],
+     "label": "127 countries",
+     "tone": "gold",
+     "size": 74
+    },
+    {
+     "text": [
+      -20,
+      -12
+     ],
+     "label": "40,930 victims",
+     "size": 52
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. U.S. Justice Department, Dec. 30, 2024"
+  },
+  {
+   "type": "bars",
+   "say": "Where did that money come from? About |two point two billion dollars came from the estate of an investor named Jeffry Picower. And about |one point seven billion came from a deal with the bank JPMorgan *Chase*. That deal let the bank avoid prosecution, on conditions.",
+   "title": "Where the fund's money came from",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Picower estate",
+     "value": 2.2,
+     "tone": "gold"
+    },
+    {
+     "label": "JPMorgan Chase deal",
+     "value": 1.7,
+     "tone": "teal"
+    }
+   ],
+   "source": "U.S. Justice Department, Dec. 30, 2024"
+  },
+  {
+   "type": "share",
+   "say": "For those victims, the fund said it paid back about |ninety four percent of their fraud *losses*. That's a remarkable number for a fraud this size.",
+   "title": "Fraud losses repaid",
+   "value": 94,
+   "label": "by the Justice Dept. fund",
+   "tone": "gold",
+   "source": "U.S. Justice Department, Dec. 30, 2024"
+  },
+  {
+   "type": "card",
+   "say": "The fund was overseen by Richard Breeden, a former chairman of the SEC. |It looked at more than sixty six thousand claims for *money*. It took sixteen years to finish.",
+   "lines": [
+    "66,000",
+    "*claims*"
+   ],
+   "source": "U.S. Justice Department, Dec. 30, 2024"
+  },
+  {
+   "type": "photo",
+   "say": "Madoff never got out. He died on April fourteenth, twenty twenty one, at a federal prison medical center in Butner, North Carolina. He was eighty two.",
+   "item": "https://commons.wikimedia.org/wiki/File:FCI_Butner_Medium.jpg",
+   "caption": "Federal prison complex, Butner, N.C.",
+   "source": "PBS NewsHour, Apr. 14, 2021"
+  },
+  {
+   "type": "atlas",
+   "say": "From New York, where it began, |to Butner, where it ended. |He spent about the last twelve years of his life in federal *custody*.",
+   "base": "us",
+   "view": [
+    -82,
+    34.5,
+    -70,
+    42.5
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -73.97,
+      40.76
+     ],
+     "label": "New York",
+     "sub": "1960 to 2008"
+    },
+    {
+     "arrow": [
+      [
+       -73.97,
+       40.76
+      ],
+      [
+       -76,
+       39.2
+      ],
+      [
+       -78.78,
+       36.13
+      ]
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -78.78,
+      36.13
+     ],
+     "label": "Butner, N.C.",
+     "sub": "2009 to 2021"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. PBS NewsHour, Apr. 14, 2021"
+  },
+  {
+   "type": "card",
+   "say": "His son Mark died in two thousand ten, on the second anniversary of the arrest. |His son Andrew died of cancer at forty *eight*. The fraud didn't only hurt strangers.",
+   "lines": [
+    "A family",
+    "*left behind*"
+   ],
+   "source": "PBS NewsHour, Apr. 14, 2021"
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Returns that look too smooth deserve questions. |Trades should be checked with someone independent. |And a famous name is not proof.",
+   "title": "What Madoff teaches",
+   "points": [
+    "Too smooth? Ask why",
+    "Verify independently",
+    "Fame isn't proof"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "The red flags were there for years. |Someone just had to check the *trades*. And when nobody does, a lie can grow for decades.",
+   "lines": [
+    "Check",
+    "*the trades*"
+   ],
+   "source": "SEC Office of Inspector General, Report OIG-509, 2009"
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more where this came from.",
+   "text": "Thanks for watching",
+   "line": "Subscribe for more"
+  }
+ ]
+}

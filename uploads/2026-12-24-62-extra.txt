@@ -1,0 +1,23 @@
+Paste these lines at the end of the YouTube description for episodes/2026-12-24-62.json
+
+Sources:
+National Park Service: secession dates and Fort Sumter: https://www.nps.gov/kemo/learn/historyculture/wardeclared.htm
+National Park Service: industry and economy during the Civil War: https://www.nps.gov/articles/industry-and-economy-during-the-civil-war.htm
+Encyclopedia Virginia: Anaconda Plan: https://encyclopediavirginia.org/entries/anaconda-plan/
+Smithsonian: Winfield Scott: https://civilwar.si.edu/leaders_scott.html
+American Battlefield Trust: the blockade: https://www.battlefields.org/education/history/navy-hub/navy-history/blockade.html
+U.S. State Department, Office of the Historian: the blockade and diplomacy: https://history.state.gov/milestones/1861-1865/blockade
+National Park Service: Fort Henry and Fort Donelson: https://www.nps.gov/articles/severing-the-confederate-artery.htm
+Naval History and Heritage Command: Farragut and New Orleans: https://history.navy.mil/browse-by-topic/heritage/usn-lessons-learned/farragut-new-orleans.html
+National Park Service: Vicksburg park brochure: https://www.nps.gov/vick/planyourvisit/park-maps-and-brochure.htm
+American Battlefield Trust: Vicksburg facts: https://www.battlefields.org/learn/civil-war/battles/vicksburg?tab=facts
+Lincoln's letter to James Conkling, 1863: https://www.presidency.ucsb.edu/documents/letter-james-c-conkling
+Federal Reserve Bank of Richmond: Monetary Policy in the Confederacy (2005): https://www.richmondfed.org/publications/research/econ_focus/2005/fall/~/media/D6D9BF5190E64335B6514686748755FB.ashx
+New Georgia Encyclopedia: Sherman's March to the Sea: https://www.georgiaencyclopedia.org/articles/history-archaeology/shermans-march-to-the-sea/
+Library of Congress: Sherman's Christmas telegram: https://blogs.loc.gov/loc/2013/12/highlighting-the-holidays-a-special-telegram/
+Naval History and Heritage Command: Fort Fisher: https://history.navy.mil/browse-by-topic/wars-conflicts-and-operations/civil-war/cw-operations-and-engagements/1864-civil-war/fort-fisher.html
+National Park Service: the surrender at Appomattox: https://www.nps.gov/apco/the-surrender.htm
+Natural Earth map data (public domain): https://www.naturalearthdata.com/
+
+Photos: Library of Congress, real archive images with no known restrictions. No AI-generated pictures are used.
+Narration: synthetic voice.
