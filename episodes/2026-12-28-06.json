@@ -1,0 +1,1150 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "Chosin: The Frozen Breakout, on the Map",
+ "description": "In late 1950, at 25 below zero, about 12,000 men of the 1st Marine Division and a few thousand Army soldiers were surrounded at North Korea's Chosin Reservoir by more than 100,000 Chinese troops. On the map: the push north, the trap of November 27, the breakout to Hagaru-ri, the bridge dropped by parachute, and the Christmas Eve evacuation from Hungnam.",
+ "tags": [
+  "Chosin Reservoir",
+  "Korean War",
+  "Marines",
+  "Chosin Few",
+  "1950",
+  "war map",
+  "Hungnam evacuation",
+  "military history"
+ ],
+ "thumb": [
+  "40 BELOW,",
+  "*SURROUNDED*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:1st_Marine_Division_at_Chosin_Reservoir_in_Korea,_December_1950.jpg",
+ "links": [
+  {
+   "name": "Naval History and Heritage Command: Chosin Reservoir",
+   "url": "https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/korean-war/korea-operations/chosin-reservoir.html"
+  },
+  {
+   "name": "PBS American Experience: The Battle of Chosin",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/chosin-battle/"
+  },
+  {
+   "name": "U.S. Marine Corps Forces Reserve: The Battle of the Chosin Reservoir",
+   "url": "https://www.marfork.marines.mil/Media-Room/Stories/Article/Article/1665198/the-battle-of-the-chosin-reservoir/"
+  },
+  {
+   "name": "History.com: Chosin Reservoir veterans' stories",
+   "url": "https://www.history.com/news/korean-war-chosin-reservoir-veterans-stories"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Twenty five degrees below zero. History dot com says that's how cold it regularly got, |at a frozen reservoir in North Korea, in late nineteen *fifty*.",
+   "kicker": "Chosin, late 1950",
+   "value": 25,
+   "prefix": "-",
+   "suffix": "°F",
+   "label": "a regular night",
+   "tone": "teal",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "photo",
+   "say": "And History dot com says about ten thousand Marines and Army soldiers were trapped there, surrounded by more than a hundred thousand Chinese troops. |They'd have to fight their way out, through seventy miles of frozen *mountains*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chosin_(cropped,_1to1_portrait).jpg",
+   "caption": "A Marine at Chosin, 1950",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "title",
+   "say": "This is the Battle of the Chosin Reservoir, on the *map*.",
+   "text": "Chosin: The Frozen Breakout, on the Map",
+   "line": "November and December 1950"
+  },
+  {
+   "type": "chapter",
+   "say": "By the fall of nineteen fifty, it looked like the war was almost over. |Chapter one. |Home by *Christmas*.",
+   "number": 1,
+   "title": "The Push North",
+   "line": "*June to November 1950*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "The Navy says the Korean War began on June twenty fifth, nineteen fifty. |In September, the landing at Inchon turned it around. |And U N forces pushed north, toward the Chinese *border*.",
+   "base": "world",
+   "view": [
+    123.8,
+    33.6,
+    131.2,
+    43.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Korea"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "South Korea"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "date": "June 25, 1950"
+    },
+    {
+     "pin": [
+      126.63,
+      37.47
+     ],
+     "label": "Inchon"
+    },
+    {
+     "arrow": [
+      [
+       126.63,
+       37.47
+      ],
+      [
+       125.75,
+       39.03
+      ],
+      [
+       126.4,
+       40.95
+      ]
+     ],
+     "tone": "blue"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Naval History and Heritage Com",
+   "title": "Korea, 1950"
+  },
+  {
+   "type": "stat",
+   "say": "The landing at Inchon was huge. PBS says it involved about |seventy five thousand troops, and two hundred sixty one navy *ships*.",
+   "kicker": "Inchon, Sept. 15, 1950",
+   "value": 75000,
+   "label": "troops, and 261 ships",
+   "tone": "gold",
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "PBS says Seoul's liberation was declared ten days later, on September twenty fifth. |And the U N kept *going*.",
+   "lines": [
+    "Seoul,",
+    "*liberated*"
+   ],
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says U N forces captured North Korea's capital, Pyongyang, on October nineteenth. |It's the very same day, the Navy's history says, that Chinese troops started crossing the *border*.",
+   "lines": [
+    "Pyongyang,",
+    "*October 19*"
+   ],
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "atlas",
+   "say": "The Navy says the Chinese came in quietly. |Over the border, and into the mountains of North *Korea*.",
+   "base": "world",
+   "view": [
+    123.8,
+    33.6,
+    131.2,
+    43.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Korea"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "South Korea"
+     ],
+     "tone": "blue"
+    },
+    {
+     "fill": [
+      "China"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       125.2,
+       41.8
+      ],
+      [
+       125.8,
+       40.6
+      ],
+      [
+       126.4,
+       39.9
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Naval History and Heritage Com",
+   "date": "Oct. 19, 1950"
+  },
+  {
+   "type": "card",
+   "say": "The Navy's history says South Korean troops first ran into Chinese soldiers around October twenty fifth. |And on November second, the First Marine Division fought a whole Chinese division at *Sudong*.",
+   "lines": [
+    "Sudong,",
+    "*November 2*"
+   ],
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "PBS says that in early November, troops captured prisoners from the Chinese People's Volunteer Army. |But top officials brushed off the *threat*.",
+   "lines": [
+    "The warning,",
+    "*ignored*"
+   ],
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "quote",
+   "say": "home by Christmas",
+   "text": "home by Christmas",
+   "by": "Gen. Douglas MacArthur, late November 1950, via PBS",
+   "reader": "man",
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "stat",
+   "say": "By the middle of November, the Navy's history says, an estimated |one hundred thousand Chinese troops had already slipped into North Korea. Counting what was left of North Korea's own army, that's up to a hundred sixty seven *thousand*.",
+   "kicker": "Mid-November 1950",
+   "value": 100000,
+   "label": "Chinese troops inside North Korea",
+   "tone": "red",
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "photo",
+   "say": "History dot com says Mao Zedong sent two hundred thousand soldiers across the Yalu River. |And about a hundred twenty thousand of them headed for the Chosin *valley*.",
+   "item": "https://commons.wikimedia.org/wiki/File:NARA_127-N-A5387_Chinese_POW_with_padded_uniforms_in_Battle_of_Chosin_Reservoir.jpg",
+   "caption": "A Chinese prisoner in a padded uniform",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "atlas",
+   "say": "And the Marines kept heading north, into the mountains. |PBS says they reached the Chosin Reservoir on November nineteenth, |about seventy eight miles from the *coast*.",
+   "base": "world",
+   "view": [
+    126.55,
+    39.65,
+    128.05,
+    40.75
+   ],
+   "held": [
+    {
+     "pin": [
+      127.62,
+      39.83
+     ],
+     "label": "Hungnam"
+    },
+    {
+     "text": [
+      127.62,
+      40.7
+     ],
+     "label": "Chosin Reservoir"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       127.62,
+       39.83
+      ],
+      [
+       127.53,
+       39.92
+      ],
+      [
+       127.36,
+       40.18
+      ],
+      [
+       127.3,
+       40.28
+      ],
+      [
+       127.25,
+       40.38
+      ],
+      [
+       127.08,
+       40.48
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      127.25,
+      40.38
+     ],
+     "label": "Hagaru-ri"
+    },
+    {
+     "pin": [
+      127.08,
+      40.48
+     ],
+     "label": "Yudam-ni"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. PBS American Experience, Chosi",
+   "date": "Nov. 19, 1950"
+  },
+  {
+   "type": "card",
+   "say": "PBS says that on Thanksgiving, the Marines got a real feast. They'd earned it. |And in that cold, the turkey froze almost right *away*.",
+   "lines": [
+    "Thanksgiving,",
+    "*frozen*"
+   ],
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "Major General Oliver P. Smith, who commanded the First Marine Division, didn't like what he saw. |He said those mountains were *this*.",
+   "lines": [
+    "Gen. Oliver",
+    "*P. Smith*"
+   ],
+   "source": "U.S. Marine Corps Forces Reserve, Chosin"
+  },
+  {
+   "type": "quote",
+   "say": "never intended for military operations",
+   "text": "never intended for military operations",
+   "by": "Maj. Gen. Oliver P. Smith, on the mountains",
+   "reader": "man",
+   "source": "U.S. Marine Corps Forces Reserve, Chosin"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, on the night of November twenty seventh, the hills came alive. |Chapter two. |The *trap*.",
+   "number": 2,
+   "title": "The Trap",
+   "line": "*November 27, 1950*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The Navy says nearly a hundred twenty thousand Chinese troops struck. |They hit from the hills along the road. |And the goal was to surround everyone at the *reservoir*.",
+   "base": "world",
+   "view": [
+    126.55,
+    39.65,
+    128.05,
+    40.75
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       127.62,
+       39.83
+      ],
+      [
+       127.53,
+       39.92
+      ],
+      [
+       127.36,
+       40.18
+      ],
+      [
+       127.3,
+       40.28
+      ],
+      [
+       127.25,
+       40.38
+      ],
+      [
+       127.08,
+       40.48
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      127.25,
+      40.38
+     ],
+     "label": "Hagaru-ri"
+    },
+    {
+     "pin": [
+      127.62,
+      39.83
+     ],
+     "label": "Hungnam"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       126.85,
+       40.62
+      ],
+      [
+       127.0,
+       40.52
+      ],
+      [
+       127.08,
+       40.48
+      ]
+     ],
+     "kind": "soldier",
+     "tone": "red",
+     "count": 4,
+     "label": "Chinese attack"
+    },
+    {
+     "arrow": [
+      [
+       127.55,
+       40.55
+      ],
+      [
+       127.4,
+       40.42
+      ],
+      [
+       127.25,
+       40.38
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "battle": [
+      127.08,
+      40.48
+     ],
+     "label": "Yudam-ni"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Naval History and Heritage Com",
+   "date": "Nov. 27, 1950"
+  },
+  {
+   "type": "bars",
+   "say": "How outnumbered? Here's the Marine Corps count. |about thirty thousand American, South Korean and British troops, |against a hundred twenty thousand *Chinese*.",
+   "title": "Chosin, per the Marine Corps",
+   "items": [
+    {
+     "label": "U.S., ROK and British",
+     "value": 30000,
+     "tone": "teal"
+    },
+    {
+     "label": "Chinese",
+     "value": 120000,
+     "tone": "red"
+    }
+   ],
+   "source": "U.S. Marine Corps Forces Reserve, Chosin"
+  },
+  {
+   "type": "photo",
+   "say": "And right at the center of it, PBS says, about twelve thousand men of the First Marine Division, plus a few thousand Army soldiers, were *surrounded*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1st_Marine_Division_at_Chosin_Reservoir_in_Korea,_December_1950.jpg",
+   "caption": "1st Marine Division, Chosin, December 1950",
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "atlas",
+   "say": "And it wasn't just Chosin. Out west, the Navy says, the Eighth Army fought the Chinese along the Chongchon River. |Then it fell back a hundred twenty miles, all the way below the thirty eighth *parallel*.",
+   "base": "world",
+   "view": [
+    123.8,
+    33.6,
+    131.2,
+    43.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Korea"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "South Korea"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      127.25,
+      40.38
+     ],
+     "label": "Chosin"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       125.7,
+       39.7
+      ],
+      [
+       126.3,
+       38.7
+      ],
+      [
+       126.9,
+       37.7
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "line": [
+      [
+       124.6,
+       38.0
+      ],
+      [
+       128.6,
+       38.0
+      ]
+     ],
+     "dash": true,
+     "tone": "gray"
+    },
+    {
+     "text": [
+      124.9,
+      38.2
+     ],
+     "label": "38th parallel"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Naval History and Heritage Com",
+   "date": "Dec. 1950"
+  },
+  {
+   "type": "stat",
+   "say": "And then there was the cold. History dot com says the Marines remember one night, December seventh, at |forty below *zero*.",
+   "kicker": "The coldest night",
+   "value": 40,
+   "prefix": "-",
+   "suffix": "°F",
+   "label": "December 7, as Marines recall it",
+   "tone": "teal",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "list",
+   "say": "History dot com says the cold broke everything. |Weapons jammed as the grease turned to jelly. |Blood plasma froze into solid blocks. |And the ground was too hard to dig *foxholes*.",
+   "title": "What the cold did",
+   "points": [
+    "Weapons jammed",
+    "Plasma froze solid",
+    "No foxholes"
+   ],
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "photo",
+   "say": "Even their boots weren't on their side. PBS says the rubber insoles trapped sweat. |At night, it froze around their *feet*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Marines_Heat_Rations_Near_Koto-ri,_1950_(15936554541).jpg",
+   "caption": "Marines heat rations near Koto-ri",
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "quote",
+   "say": "Their feet were nothing but ice.",
+   "text": "Their feet were nothing but ice.",
+   "by": "Robert Whited, Chosin veteran, to History.com",
+   "reader": "man",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says men had to pull off their mittens just to fire their weapons. |And the truck batteries simply *died*.",
+   "lines": [
+    "Mittens off",
+    "*to fire*"
+   ],
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "quote",
+   "say": "I remember being very tired. There were times I actually fell asleep standing up.",
+   "text": "I remember being very tired. There were times I actually fell asleep standing up.",
+   "by": "Martin Overholt, Marine veteran, to PBS",
+   "reader": "man",
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "quote",
+   "say": "The nineteen fifty winter in Korea was one of the coldest winters in recorded weather history to that point.",
+   "text": "The nineteen fifty winter in Korea was one of the coldest winters in recorded weather history to that point.",
+   "by": "Naval History and Heritage Command",
+   "reader": "woman",
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "chapter",
+   "say": "They couldn't stay where they were. So they'd have to fight their way out. |Chapter three. |The *breakout*.",
+   "number": 3,
+   "title": "The Breakout",
+   "line": "*November 29 to December 8*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "PBS says that after two nights of attacks, the Marines west of the reservoir started breaking out toward division headquarters at Hagaru ri. |That's fourteen miles *south*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Marines_Moving_Out_from_Yudam-ni,_1950_(15912722466).jpg",
+   "caption": "Marines moving out from Yudam-ni",
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "atlas",
+   "say": "On December third, PBS says, exhausted Marines marched into Hagaru ri. |Engineers there had built an airstrip, |and thousands of wounded were flown out to hospitals in *Japan*.",
+   "base": "world",
+   "view": [
+    126.55,
+    39.65,
+    128.05,
+    40.75
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       127.62,
+       39.83
+      ],
+      [
+       127.53,
+       39.92
+      ],
+      [
+       127.36,
+       40.18
+      ],
+      [
+       127.3,
+       40.28
+      ],
+      [
+       127.25,
+       40.38
+      ],
+      [
+       127.08,
+       40.48
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      127.08,
+      40.48
+     ],
+     "label": "Yudam-ni"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       127.08,
+       40.48
+      ],
+      [
+       127.15,
+       40.43
+      ],
+      [
+       127.25,
+       40.38
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      127.25,
+      40.38
+     ],
+     "label": "Hagaru-ri airstrip"
+    },
+    {
+     "date": "Dec. 3, 1950"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. PBS American Experience, Chosi"
+  },
+  {
+   "type": "stat",
+   "say": "Before that, at Yudam ni, PBS says, |one hundred nine wounded men had been flown out by helicopter. The rest went out by *truck*.",
+   "kicker": "Yudam-ni",
+   "value": 109,
+   "label": "wounded flown out by helicopter",
+   "tone": "gold",
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "The Navy's history says the little airfields at Hagaru ri and Koto ri handled the wounded and the supplies, |whenever the weather let the planes *in*.",
+   "lines": [
+    "Tiny airfields,",
+    "*big job*"
+   ],
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "quote",
+   "say": "Retreat, hell. We're not retreating. We're just advancing in another direction.",
+   "text": "Retreat, hell. We're not retreating. We're just advancing in another direction.",
+   "by": "Maj. Gen. Oliver P. Smith, via History.com",
+   "reader": "man",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "card",
+   "say": "The Navy's history says the breakout south from Hagaru ri began on December sixth, with the Seventh Marine Regiment out *front*.",
+   "lines": [
+    "December 6:",
+    "*south*"
+   ],
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "stat",
+   "say": "On December eighth, PBS says, |one hundred seventeen Marines, soldiers and British commandos were buried together at Koto ri. Then the column moved out again, into a *snowstorm*.",
+   "kicker": "Koto-ri, Dec. 8, 1950",
+   "value": 117,
+   "label": "buried in one grave",
+   "tone": "red",
+   "source": "PBS American Experience, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "And they weren't alone. The Navy's history says carrier planes started flying close air support on November twenty eighth. |The nearest Air Force squadrons were two hundred miles *south*.",
+   "lines": [
+    "Help",
+    "*from the sky*"
+   ],
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "photo",
+   "say": "Marine pilots flew from small escort carriers, the Badoeng Strait and the Sicily, the Navy's history says. |And the big carrier Princeton showed up on December *fifth*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Marine_Stinson_OY-1_and_Douglas_R4D_aircraft_at_Chosin_Reservoir_in_1950.jpg",
+   "caption": "Marine aircraft at Chosin, 1950",
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, just south of Koto ri, the road simply stopped. |Chapter four. |The *bridge*.",
+   "number": 4,
+   "title": "The Bridge",
+   "line": "*December 6 to 9*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says that on December sixth, Chinese forces blew up a bridge over a gorge. |And that cut off the way *out*.",
+   "lines": [
+    "The bridge,",
+    "*gone*"
+   ],
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "card",
+   "say": "So they'd get a new one, from the sky. History dot com says two portable, prefabricated bridges came down by *parachute*.",
+   "lines": [
+    "A bridge",
+    "*by parachute*"
+   ],
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says about four thousand men moved north to hold the road open. One provisional company had about |thirty men, instead of the usual hundred *sixty*.",
+   "kicker": "Holding the road",
+   "value": 30,
+   "label": "men, in a company meant for 160",
+   "tone": "red",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "atlas",
+   "say": "On December ninth, PBS says, the column marched through the Funchilin Pass. |Over the new bridge, |and down out of the *mountains*.",
+   "base": "world",
+   "view": [
+    126.55,
+    39.65,
+    128.05,
+    40.75
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       127.62,
+       39.83
+      ],
+      [
+       127.53,
+       39.92
+      ],
+      [
+       127.36,
+       40.18
+      ],
+      [
+       127.3,
+       40.28
+      ],
+      [
+       127.25,
+       40.38
+      ],
+      [
+       127.08,
+       40.48
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      127.3,
+      40.28
+     ],
+     "label": "Koto-ri"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      127.36,
+      40.18
+     ],
+     "label": "Funchilin Pass"
+    },
+    {
+     "arrow": [
+      [
+       127.3,
+       40.28
+      ],
+      [
+       127.36,
+       40.18
+      ],
+      [
+       127.53,
+       39.92
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      127.53,
+      39.92
+     ],
+     "label": "Hamhung"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. PBS American Experience, Chosi",
+   "date": "Dec. 9, 1950"
+  },
+  {
+   "type": "card",
+   "say": "The weather didn't help, either. The Navy's history says that around December eighth, near arctic cold and zero visibility grounded every plane. |And many of the Chinese soldiers chasing them froze to *death*.",
+   "lines": [
+    "Zero",
+    "*visibility*"
+   ],
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says that some |thirty thousand Chinese soldiers died from the cold *alone*.",
+   "kicker": "The Chinese side",
+   "value": 30000,
+   "label": "died from the cold",
+   "tone": "teal",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "photo",
+   "say": "The Marine Corps says the whole withdrawal took about five to seven days, |and covered about seventy miles, down to the port of *Hungnam*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Marines_on_Road_Between_Funchilin_Pass_and_Chinhung-ni,_1950_(15751232780).jpg",
+   "caption": "Marines below Funchilin Pass, 1950",
+   "source": "U.S. Marine Corps Forces Reserve, Chosin"
+  },
+  {
+   "type": "quote",
+   "say": "We never quit. We weren't defeated.",
+   "text": "We never quit. We weren't defeated.",
+   "by": "Jean White, Chosin veteran, to History.com",
+   "reader": "man",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "chapter",
+   "say": "And at Hungnam, the Navy was waiting. |Chapter five. |Christmas *Eve*.",
+   "number": 5,
+   "title": "Christmas Eve",
+   "line": "*December 11 to 24, 1950*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Navy says the First Marine Division reached Hungnam on December eleventh. |And the evacuation *began*.",
+   "lines": [
+    "December 11:",
+    "*Hungnam*"
+   ],
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "atlas",
+   "say": "Over about two weeks, the Navy says, |nearly two hundred ships carried them out to *sea*.",
+   "base": "world",
+   "view": [
+    123.8,
+    33.6,
+    131.2,
+    43.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Korea"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "South Korea"
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      127.62,
+      39.83
+     ],
+     "label": "Hungnam"
+    },
+    {
+     "pin": [
+      129.04,
+      35.18
+     ],
+     "label": "Pusan"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       127.62,
+       39.83
+      ],
+      [
+       128.6,
+       38.5
+      ],
+      [
+       129.6,
+       36.5
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 4,
+     "label": "Task Force 90"
+    },
+    {
+     "arrow": [
+      [
+       127.62,
+       39.83
+      ],
+      [
+       128.9,
+       37.8
+      ],
+      [
+       129.04,
+       35.18
+      ]
+     ],
+     "tone": "blue"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Naval History and Heritage Com",
+   "date": "Dec. 1950"
+  },
+  {
+   "type": "bars",
+   "say": "And look at what they took with them. |A hundred five thousand military personnel. |Ninety one thousand Korean civilians. |And seventeen thousand five hundred tanks and *vehicles*.",
+   "title": "The Hungnam evacuation, per the Navy",
+   "items": [
+    {
+     "label": "Military personnel",
+     "value": 105000,
+     "tone": "red"
+    },
+    {
+     "label": "Korean civilians",
+     "value": 91000,
+     "tone": "gold"
+    },
+    {
+     "label": "Tanks and vehicles",
+     "value": 17500,
+     "tone": "teal"
+    }
+   ],
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "stat",
+   "say": "And that's not counting |three hundred fifty thousand tons of supplies, the Navy *says*.",
+   "kicker": "Out of Hungnam",
+   "value": 350000,
+   "label": "tons of supplies",
+   "tone": "gold",
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "The carrier Valley Forge arrived on December twenty third. The evacuation ended the next day, Christmas Eve, the Navy says. |And the port facilities were blown up behind *them*.",
+   "lines": [
+    "Christmas Eve,",
+    "*1950*"
+   ],
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says some of those veterans spent that Christmas in Pusan. |About two weeks after that bridge was *blown*.",
+   "lines": [
+    "Christmas",
+    "*in Pusan*"
+   ],
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "bars",
+   "say": "But the cost? It's hard to even picture. History dot com estimates about eighteen thousand American casualties. |About two thousand five hundred killed. |Five thousand wounded. |And nearly eight thousand with *frostbite*.",
+   "title": "U.S. casualties, History.com estimate",
+   "items": [
+    {
+     "label": "Killed",
+     "value": 2500,
+     "tone": "red"
+    },
+    {
+     "label": "Wounded",
+     "value": 5000,
+     "tone": "gold"
+    },
+    {
+     "label": "Frostbite",
+     "value": 8000,
+     "tone": "teal"
+    }
+   ],
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "card",
+   "say": "And the Chinese? The Marine Corps says Mao lost an estimated fifty thousand soldiers at Chosin, |including his eldest *son*.",
+   "lines": [
+    "50,000 lost,",
+    "*including Mao's son*"
+   ],
+   "source": "U.S. Marine Corps Forces Reserve, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "Robert Whited told History dot com he'd tried to join up young. |He got as far as the Denver recruiting station before his parents caught up with *him*.",
+   "lines": [
+    "The Denver",
+    "*recruiting station*"
+   ],
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "quote",
+   "say": "I am damn proud. We won!",
+   "text": "I am damn proud. We won!",
+   "by": "Robert Whited, Chosin veteran, to History.com",
+   "reader": "man",
+   "source": "History.com, Chosin veterans' stories"
+  },
+  {
+   "type": "card",
+   "say": "And at the Korean War Veterans Memorial in Washington, the Marine Corps notes, four words sum it all up. |Freedom is not *free*.",
+   "lines": [
+    "Freedom",
+    "*is not free*"
+   ],
+   "source": "U.S. Marine Corps Forces Reserve, Chosin"
+  },
+  {
+   "type": "quote",
+   "say": "the Chosin few on the ground, Navy and Marine aviators in the air",
+   "text": "the Chosin few on the ground, Navy and Marine aviators in the air",
+   "by": "Naval History and Heritage Command",
+   "reader": "woman",
+   "source": "Naval History and Heritage Command, Chosin"
+  },
+  {
+   "type": "card",
+   "say": "So the next time somebody calls Korea the forgotten war, remember Chosin. |Forty below zero. Seventy miles. Surrounded the whole way. |And they still made it to the sea. They didn't just survive. That's why they call themselves the Chosin *Few*.",
+   "lines": [
+    "The Chosin",
+    "*Few*"
+   ]
+  }
+ ]
+}

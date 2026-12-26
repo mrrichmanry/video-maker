@@ -152,6 +152,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-03.json | Skylab: The Day the Space Station Fell | clean v1 + atlas maps (2), space/science, NASA History + Smithsonian NASM + History.com + Guinness, 6 NASA/PD photos, hook: scene | rendering | | |
 | episodes/2026-12-28-05.json | Three Mile Island: Five Days That Scared America | clean v1 + atlas maps (2), disaster/science, NRC backgrounder + History.com + PBS American Experience + PA Historical and Museum Commission, 3 NARA/PD photos, hook: myth | rendering | | |
 | episodes/2026-12-28-04.json | Enron: How America's Most Admired Company Fell | clean v1, company story, FBI case history + History.com + Wikipedia (2), 4 photos (Enron logo PD, HQ CC BY, FBI code of ethics PD, Senate hearing PD), hook: stakes | rendering | | |
+| episodes/2026-12-28-06.json | Chosin: The Frozen Breakout, on the Map | clean v1 + atlas maps (7), Korean War, Naval History and Heritage Command + PBS American Experience + USMC Forces Reserve + History.com, 6 USMC/NARA photos, hook: number | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
