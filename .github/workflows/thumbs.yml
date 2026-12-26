@@ -8,7 +8,7 @@ on:
       last: {description: "last episode number", required: false, default: "999"}
       name: {description: "artifact name", required: false, default: "thumbnails"}
 permissions:
-  contents: read
+  contents: write
 jobs:
   thumbs:
     runs-on: ubuntu-latest
@@ -29,6 +29,13 @@ jobs:
           npm ci --no-audit --no-fund; npx remotion browser ensure
       - name: Make
         run: python -u thumbs.py "${{ inputs.spec }}" "${{ inputs.first }}" "${{ inputs.last }}"
+      - name: Contact sheet for checking (branch thumbs-check)
+        run: |
+          mkdir -p /tmp/chk && cp out/thumbs/_contact_sheet.jpg "/tmp/chk/sheet-${{ inputs.first }}-${{ inputs.last }}.jpg"
+          git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
+          git fetch -q origin thumbs-check && git checkout -q thumbs-check || git checkout -q --orphan thumbs-check
+          git rm -rq --cached . 2>/dev/null || true; cp /tmp/chk/*.jpg . ; git add sheet-*.jpg
+          git commit -qm "sheet ${{ inputs.first }}-${{ inputs.last }}" && for i in 1 2 3 4; do git push -q origin thumbs-check && break; git pull -q --rebase origin thumbs-check; done || true
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.name }}-${{ github.run_number }}
