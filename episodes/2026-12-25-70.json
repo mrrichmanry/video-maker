@@ -1,0 +1,913 @@
+{
+ "title": "33 Men Were Trapped Half a Mile Down for 69 Days. Here's How They Got Out.",
+ "style": "clean",
+ "hook": "flashforward",
+ "description": "In August 2010, a collapse at the San José mine in Chile's Atacama Desert trapped 33 miners about 700 meters underground. For 17 days nobody knew they were alive. Then a drill came back up with a note. This is how they survived on two days of food, how NASA helped design the capsule, how three drills raced to reach them, and how all 33 came up in 22 and a half hours.",
+ "tags": [
+  "Chilean miners",
+  "Los 33",
+  "San Jose mine",
+  "Chile mine rescue 2010",
+  "Fenix capsule",
+  "NASA",
+  "survival story",
+  "true story",
+  "rescue",
+  "Atacama"
+ ],
+ "pronounce": {
+  "Urzua": "uɾsˈua",
+  "Pinera": "pinjˈeɾa",
+  "Copiapo": "kopjapˈo",
+  "Avalos": "ˈavalos",
+  "Sepulveda": "sepˈulβeða",
+  "Fenix": "fˈeniks",
+  "Esperanza": "espeɾˈansa",
+  "paloma": "palˈoma",
+  "Mamani": "mamˈani",
+  "Ticona": "tikˈona"
+ },
+ "thumb": [
+  "69 Days",
+  "Half a Mile",
+  "Down"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Edison_Pe%C3%B1a_(5078413902).jpg",
+ "links": [
+  {
+   "name": "HISTORY: Chilean miners rescued",
+   "url": "https://www.history.com/this-day-in-history/october-13/chilean-miners-are-rescued-after-69-days-underground"
+  },
+  {
+   "name": "Smithsonian: The capsule",
+   "url": "https://www.smithsonianmag.com/innovation/the-capsule-that-saved-the-chilean-miners-5620851/"
+  },
+  {
+   "name": "NASA: rescue oral histories",
+   "url": "https://www.nasa.gov/history/history-publications-and-resources/oral-histories/chilean-miners-rescue"
+  },
+  {
+   "name": "NBC News: NASA's Chile lessons",
+   "url": "https://www.nbcnews.com/science/cosmic-log/lessons-nasa-chile-rescue-flna6C10403701"
+  },
+  {
+   "name": "CBS News: 2 days of food",
+   "url": "https://www.cbsnews.com/news/2-days-of-food-stretched-for-weeks-in-chile-mine"
+  },
+  {
+   "name": "CBS News: rescue order",
+   "url": "https://www.cbsnews.com/news/chile-miners-order-of-men-rescued"
+  },
+  {
+   "name": "CBS News: Denver driller",
+   "url": "https://www.cbsnews.com/news/denver-driller-becomes-chile-mine-rescue-hero"
+  },
+  {
+   "name": "NPR: last miner rescued",
+   "url": "https://www.npr.org/2010/10/13/130525146/rescuers-pull-last-trapped-chilean-miner-to-surface"
+  },
+  {
+   "name": "Al Jazeera: rescue accomplished",
+   "url": "https://www.aljazeera.com/news/2010/10/14/chile-miners-rescue-accomplished"
+  },
+  {
+   "name": "Al Jazeera: miners alive",
+   "url": "https://www.aljazeera.com/news/2010/8/23/trapped-miners-in-chile-are-alive"
+  },
+  {
+   "name": "WRAL: CNN fast facts",
+   "url": "https://www.wral.com/2010-chilean-mine-rescue-fast-facts/17356351/"
+  },
+  {
+   "name": "CBS New York: Peña finishes",
+   "url": "https://www.cbsnews.com/newyork/news/chilean-miner-crosses-finish-line/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Nine fifty five at night, October thirteenth, two thousand ten. A narrow steel capsule comes up out of the ground in the Chilean desert. And the man inside is the last of *thirty three*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Final_rescue_(5080214004).jpg",
+   "caption": "Oct. 13, 2010, the final rescue",
+   "source": "CBS News, Oct. 13, 2010",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "For sixty nine days, those men had been trapped about half a mile under the rock. |For the first seventeen, the world thought they were probably *dead*.",
+   "lines": [
+    "Sixty nine days",
+    "*underground*"
+   ],
+   "source": "HISTORY.com"
+  },
+  {
+   "type": "card",
+   "say": "So how did thirty three men survive on two days of food? |And how did a team from NASA end up helping to pull them *out*?",
+   "lines": [
+    "Two days of food.",
+    "*Seventeen days.*"
+   ],
+   "source": "CBS News / AP, Aug. 2010"
+  },
+  {
+   "type": "title",
+   "say": "To get there, we've got to go back to the day the mountain fell on them.",
+   "text": "Sixty Nine Days Under the Desert",
+   "line": "The Chilean mine rescue, 2010"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a sound nobody down there ever forgot. |Chapter one. |*Buried*.",
+   "number": 1,
+   "title": "Buried",
+   "line": "*August 5, 2010*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The San Jose mine sits in the Atacama Desert in northern Chile, |near the city of Copiapo, |about five hundred miles north of the capital, *Santiago*.",
+   "base": "world",
+   "view": [
+    -80,
+    -40,
+    -58,
+    -15
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Chile"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -70.17,
+      -27.16
+     ],
+     "label": "San José mine",
+     "sub": "Atacama Desert"
+    },
+    {
+     "pin": [
+      -70.67,
+      -33.45
+     ],
+     "label": "Santiago"
+    }
+   ],
+   "source": "Map: Natural Earth. HISTORY.com"
+  },
+  {
+   "type": "card",
+   "say": "People had mined copper here since the late eighteen hundreds. |On August fifth, two thousand ten, part of the mine *collapsed*.",
+   "lines": [
+    "August 5,",
+    "*the collapse*"
+   ],
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "The collapse blocked the main shaft in two places. |Thirty three men were cut off, deep below. They couldn't climb out. They couldn't call *out*.",
+   "lines": [
+    "Blocked",
+    "*in two places*"
+   ],
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "type": "stat",
+   "say": "The men ranged in age from nineteen to sixty three. And they were trapped |about seven hundred meters down, more than two thousand feet of rock over their *heads*.",
+   "kicker": "Trapped about",
+   "value": 700,
+   "suffix": " m",
+   "label": "underground, over 2,000 feet",
+   "tone": "red",
+   "source": "Global Voices, Aug. 23, 2010; HISTORY.com"
+  },
+  {
+   "type": "card",
+   "say": "Within a day, about a hundred thirty people were working on a rescue. |Then, on August seventh, another cave in blocked their path *again*.",
+   "lines": [
+    "Then a second",
+    "*cave-in*"
+   ],
+   "source": "CNN Fast Facts, via WRAL"
+  },
+  {
+   "type": "photo",
+   "say": "Families started arriving at the mine, and they wouldn't leave. They set up a camp in the desert. People started calling it Camp Hope. This was a Mass held there during the long wait.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Mass_at_Campamento_Esperanza_-_Gobierno_de_Chile.jpg",
+   "caption": "A Mass at Camp Hope, by the mine",
+   "source": "CNN Fast Facts, via WRAL"
+  },
+  {
+   "type": "quote",
+   "say": "We're not going to abandon this camp until we go out with the last miner left.",
+   "text": "We're not going to abandon this camp until we go out with the last miner left.",
+   "by": "Maria Segovia, whose brother was trapped",
+   "reader": "woman",
+   "source": "CBS News / AP, Aug. 2010"
+  },
+  {
+   "type": "card",
+   "say": "But this wasn't a safe mine to begin with. |Al Jazeera reported that up to sixteen miners had died at San Jose in recent years. Nobody knew if anyone was still *breathing*.",
+   "lines": [
+    "Nobody knew",
+    "*who was alive*"
+   ],
+   "source": "Al Jazeera, Aug. 23, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "Rescuers did the only thing they could. They drilled narrow holes into the rock, aiming at spots where survivors might be. Seven holes. |Seven *misses*.",
+   "kicker": "Drill holes that missed",
+   "value": 7,
+   "label": "before the eighth one hit",
+   "tone": "red",
+   "source": "CBS News / AP, Aug. 2010"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, half a mile down, they'd made it to a small emergency shelter. The A P described it as about the size of a living room. |And in it, there was food for two *days*.",
+   "lines": [
+    "Food for",
+    "*two days*"
+   ],
+   "source": "CBS News / AP, Aug. 2010"
+  },
+  {
+   "type": "list",
+   "say": "So they rationed it. Every other day, each man got |two spoonfuls of tuna, |a sip of milk, |a bite of crackers, |and a little piece of *peach*.",
+   "title": "One meal, every other day",
+   "points": [
+    "Two spoonfuls of tuna",
+    "A sip of milk",
+    "A bite of crackers",
+    "A piece of peach"
+   ],
+   "source": "CBS News / AP, Aug. 2010"
+  },
+  {
+   "type": "card",
+   "say": "The shift foreman, a fifty four year old named Luis Urzua, kept the group organized. |They kept the same chain of command they used on a normal *shift*.",
+   "lines": [
+    "The foreman",
+    "*takes charge*"
+   ],
+   "source": "CBS News / AP, Aug. 2010"
+  },
+  {
+   "type": "card",
+   "say": "It's hard to picture. It was hot and stuffy down there. Their main light came from their helmet lamps. |And as the days went by with no contact, HISTORY reports they talked about suicide, and even about eating each *other*.",
+   "lines": [
+    "Day after day,",
+    "*no contact*"
+   ],
+   "source": "HISTORY.com"
+  },
+  {
+   "type": "stat",
+   "say": "Seventeen days in. Then a drill bit broke through into the rock near their shelter. |And this time, it didn't *miss*.",
+   "kicker": "Day",
+   "value": 17,
+   "label": "a drill breaks through",
+   "tone": "gold",
+   "source": "Smithsonian Magazine",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "The drill came back up, and it wasn't *empty*. |Chapter two. |The *note*.",
+   "number": 2,
+   "title": "The Note",
+   "line": "*August 22, 2010*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On August twenty second, rescuers pulled the drill back up from their eighth exploratory hole. |Something was tied to the end of it. A plastic bag, with a piece of paper *inside*.",
+   "lines": [
+    "Tied to the drill:",
+    "*a plastic bag*"
+   ],
+   "source": "Smithsonian Magazine; Global Voices"
+  },
+  {
+   "type": "card",
+   "say": "The note was written in red ink. |It said, in Spanish, Estamos bien en el refugio los treinta y *tres*.",
+   "lines": [
+    "Estamos bien en el refugio",
+    "*los 33*"
+   ],
+   "source": "Global Voices, Aug. 23, 2010"
+  },
+  {
+   "type": "quote",
+   "say": "We are fine in the shelter, the thirty three of us.",
+   "text": "We are fine in the shelter, the 33 of us.",
+   "by": "The note sent up on the drill, Aug. 22, 2010",
+   "reader": "man",
+   "source": "CNN Fast Facts, via WRAL"
+  },
+  {
+   "type": "card",
+   "say": "All thirty three were alive. |By four in the afternoon, Chile's president, Sebastian Pinera, was announcing it outside the mine. People poured out to celebrate in several *cities*.",
+   "lines": [
+    "All 33",
+    "*alive*"
+   ],
+   "source": "Global Voices, Aug. 23, 2010"
+  },
+  {
+   "type": "quote",
+   "say": "They'll come out thin and dirty, but whole and strong, because the miners have shown they have courage and mettle",
+   "text": "They'll come out thin and dirty, but whole and strong, because the miners have shown they have courage and mettle",
+   "by": "President Sebastián Piñera, Aug. 2010",
+   "reader": "man",
+   "source": "Al Jazeera, Aug. 23, 2010"
+  },
+  {
+   "type": "card",
+   "say": "But finding them wasn't the hard part. Feeding them was harder, and getting them out was harder still. |The chief engineer said it would take at least four months of drilling to bring them *up*.",
+   "lines": [
+    "At least",
+    "*four months*"
+   ],
+   "source": "Al Jazeera, Aug. 23, 2010"
+  },
+  {
+   "type": "bars",
+   "say": "To see why that's terrifying, look at the record. |In two thousand nine, three Chinese miners survived twenty five days underground. |These men were already at seventeen, and they might need |more than *one hundred twenty*.",
+   "title": "Days trapped underground",
+   "items": [
+    {
+     "label": "Record, China 2009",
+     "value": 25,
+     "tone": "ink"
+    },
+    {
+     "label": "Found, Aug. 22",
+     "value": 17,
+     "tone": "gold"
+    },
+    {
+     "label": "Worst-case estimate",
+     "value": 120,
+     "tone": "red"
+    }
+   ],
+   "source": "CBS News / AP, Aug. 2010; Al Jazeera"
+  },
+  {
+   "type": "card",
+   "say": "For now, everything had to go down a hole about six inches wide. |Three narrow shafts carried supplies, communication and *air*.",
+   "lines": [
+    "Three shafts,",
+    "*six inches wide*"
+   ],
+   "source": "CBS News / AP, Aug. 2010"
+  },
+  {
+   "type": "stat",
+   "say": "The rescuers used a metal tube they called the paloma, Spanish for dove. It was about five feet long. And each trip down took |a full *hour*.",
+   "kicker": "Each trip down the hole",
+   "value": 60,
+   "suffix": " min",
+   "label": "in a tube called the paloma",
+   "tone": "teal",
+   "source": "CBS News / AP, Aug. 2010"
+  },
+  {
+   "type": "card",
+   "say": "Chile asked for help from people who knew a lot about keeping a small crew healthy and sane in a sealed place, far from home. |It asked *NASA*.",
+   "lines": [
+    "Chile calls",
+    "*NASA*"
+   ],
+   "source": "NASA History Office"
+  },
+  {
+   "type": "photo",
+   "say": "A NASA team, two doctors, a psychologist and an engineer, was at the mine from August thirtieth to September fifth. This NASA photo shows members of the rescue support team with Virginia senator Mark Warner.",
+   "item": "https://commons.wikimedia.org/wiki/File:Senator_Mark_Warner_with_Chilean_Miners_Rescue_Support_Team.jpg",
+   "caption": "NASA's Chilean rescue support team",
+   "source": "NASA History Office; Space.com"
+  },
+  {
+   "type": "quote",
+   "say": "There were thirty three of them, and on space station there's six.",
+   "text": "There were 33 of them, and on space station there's six.",
+   "by": "Dr. J. Michael Duncan, NASA, who led the team",
+   "reader": "man",
+   "source": "NBC News, 2010"
+  },
+  {
+   "type": "list",
+   "say": "Their advice came straight out of spaceflight. |More vitamin D, to make up for no sunlight. |A lit area and a dark area, to keep a twenty four hour day. |Exercise, built up slowly. |And flu *shots*.",
+   "title": "NASA's advice for the miners",
+   "points": [
+    "Extra vitamin D",
+    "A light area and a dark area",
+    "Exercise, phased in",
+    "Flu shots"
+   ],
+   "source": "NBC News, 2010"
+  },
+  {
+   "type": "card",
+   "say": "The men were alive, fed and talking to their families. |But the hardest question hadn't been answered. How do you lift thirty three men through half a mile of *rock*?",
+   "lines": [
+    "Now,",
+    "*get them out*"
+   ],
+   "source": "NASA History Office"
+  },
+  {
+   "type": "chapter",
+   "say": "Chile's answer was to try three ways at once. |Chapter three. |The *race*.",
+   "number": 3,
+   "title": "The Race",
+   "line": "*Plans A, B and C*",
+   "mood": "tense"
+  },
+  {
+   "type": "timeline",
+   "say": "|August thirty first, Plan A starts drilling. |September third, the Plan B drill arrives. |September twenty second, Plan C starts. |And on September twenty fifth, the rescue capsule shows *up*.",
+   "title": "Three drills, one capsule",
+   "events": [
+    {
+     "year": "Aug. 31",
+     "text": "Plan A starts"
+    },
+    {
+     "year": "Sept. 3",
+     "text": "Plan B drill arrives"
+    },
+    {
+     "year": "Sept. 22",
+     "text": "Plan C starts"
+    },
+    {
+     "year": "Sept. 25",
+     "text": "The capsule arrives"
+    }
+   ],
+   "source": "CNN Fast Facts, via WRAL"
+  },
+  {
+   "type": "card",
+   "say": "Plan B was a Schramm T one thirty, a drill normally used for water wells. |It didn't go smoothly. On September sixth, a damaged drill bit stopped it for a *while*.",
+   "lines": [
+    "Plan B",
+    "*breaks a bit*"
+   ],
+   "source": "CNN Fast Facts, via WRAL"
+  },
+  {
+   "type": "card",
+   "say": "The man running it was an American driller named Jeff Hart, forty years old, from Denver. |When the call came, he was in Afghanistan, where he'd been drilling water wells for U S Army bases.",
+   "lines": [
+    "The driller",
+    "*flies in*"
+   ],
+   "source": "CBS News / AP, Oct. 2010"
+  },
+  {
+   "type": "atlas",
+   "say": "And Plan B was full of American help. |Hart came all the way from Afghanistan. |The drill and its bits came from two companies in *Pennsylvania*. |And NASA's advice came from Houston and Virginia.",
+   "base": "world",
+   "view": [
+    -130,
+    -45,
+    80,
+    55
+   ],
+   "held": [
+    {
+     "fill": [
+      "Chile"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      67.7,
+      33.9
+     ],
+     "label": "Afghanistan"
+    },
+    {
+     "pin": [
+      -77.6,
+      40.6
+     ],
+     "label": "Pennsylvania"
+    },
+    {
+     "pin": [
+      -95.37,
+      29.76
+     ],
+     "label": "Houston"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -70.17,
+      -27.16
+     ],
+     "label": "San José mine"
+    },
+    {
+     "arrow": [
+      [
+       67.7,
+       33.9
+      ],
+      [
+       20,
+       10
+      ],
+      [
+       -40,
+       -15
+      ],
+      [
+       -70.17,
+       -27.16
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "arrow": [
+      [
+       -77.6,
+       40.6
+      ],
+      [
+       -74,
+       10
+      ],
+      [
+       -70.17,
+       -27.16
+      ]
+     ],
+     "tone": "teal"
+    },
+    {
+     "arrow": [
+      [
+       -95.37,
+       29.76
+      ],
+      [
+       -85,
+       0
+      ],
+      [
+       -70.17,
+       -27.16
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth. CBS News / AP, Oct. 2010; NASA History"
+  },
+  {
+   "type": "quote",
+   "say": "We ruined some bits, worked through the problems as a team, and broke through",
+   "text": "We ruined some bits, worked through the problems as a team, and broke through",
+   "by": "Jeff Hart, Plan B driller",
+   "reader": "man",
+   "source": "CBS News / AP, Oct. 2010"
+  },
+  {
+   "type": "card",
+   "say": "On September seventeenth, Plan B's first hole reached the miners. |But it wasn't nearly wide enough. Only about twelve inches. Now it had to be drilled again, much *wider*.",
+   "lines": [
+    "Through,",
+    "*but too narrow*"
+   ],
+   "source": "CNN Fast Facts, via WRAL"
+  },
+  {
+   "type": "card",
+   "say": "Up on the surface, life didn't stop. |On September fourteenth, Ariel Ticona's wife gave birth to a baby girl. They named her Esperanza. It means *hope*.",
+   "lines": [
+    "A baby named",
+    "*Esperanza*"
+   ],
+   "source": "CNN Fast Facts, via WRAL"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, engineers were working on the thing that'd actually carry the men. They named it Phoenix, Fenix in Spanish, and painted it in the colors of Chile's flag.",
+   "item": "https://commons.wikimedia.org/wiki/File:12.10.10_C%C3%A1psula_F%C3%A9nix.jpg",
+   "caption": "The Fénix capsule at the mine",
+   "source": "CNN Fast Facts, via WRAL; HISTORY.com"
+  },
+  {
+   "type": "card",
+   "say": "NASA's part came from an engineer named Clinton Cragg, who'd spent twenty six years as a Navy submariner. |He prepared about seventy five design recommendations for the Chilean Navy, which was building the *capsule*.",
+   "lines": [
+    "Seventy-five",
+    "*recommendations*"
+   ],
+   "source": "NBC News, 2010"
+  },
+  {
+   "type": "list",
+   "say": "Some of them were simple. Others were life or death. |A miner had to be able to get in by himself. |It needed an emergency oxygen tank. |A two way radio. |And an escape hatch, in case it got *stuck*.",
+   "title": "What the capsule needed",
+   "points": [
+    "Enter it alone",
+    "Emergency oxygen",
+    "Two-way radio",
+    "An escape hatch"
+   ],
+   "source": "NBC News, 2010"
+  },
+  {
+   "type": "quote",
+   "say": "The rationale was that at some point, there's going to be one guy left,",
+   "text": "The rationale was that at some point, there's going to be one guy left,",
+   "by": "Clinton Cragg, NASA engineer",
+   "reader": "man",
+   "source": "NBC News, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "The finished capsule weighed nine hundred twenty four pounds. It was |thirteen feet long. And it's just twenty one and a half inches *wide*.",
+   "kicker": "The capsule",
+   "value": 13,
+   "suffix": " ft",
+   "label": "long, and 21.5 inches wide",
+   "tone": "gold",
+   "source": "NBC News, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "That's barely wider than a man's shoulders. Here's the Fenix two, the capsule that actually carried the men, on display in Santiago. Look how tight it is. Now imagine you're riding it for two thousand feet. Alone.",
+   "item": "https://commons.wikimedia.org/wiki/File:F%C3%A9nix-2_en_exhibici%C3%B3n_en_Santiago.jpg",
+   "caption": "Fénix 2, the rescue capsule, in Santiago",
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "By the end of September, the capsule had passed its tests. Al Jazeera reported the men had been told they'd be lucky to get out by Christmas. |But Plan B was moving faster than anyone *expected*.",
+   "lines": [
+    "Faster than",
+    "*anyone expected*"
+   ],
+   "source": "Al Jazeera, Oct. 14, 2010; CNN"
+  },
+  {
+   "type": "card",
+   "say": "On October seventh, Plan B was less than a hundred meters from the miners. |Two days later, on October ninth, it broke through the roof of the *mine*.",
+   "lines": [
+    "October 9:",
+    "*breakthrough*"
+   ],
+   "source": "CNN Fast Facts, via WRAL",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "The rescue shaft, from the surface to the men, was |two thousand forty feet long, and only twenty eight inches *wide*.",
+   "kicker": "The escape shaft",
+   "value": 2040,
+   "suffix": " ft",
+   "label": "28 inches wide",
+   "tone": "teal",
+   "source": "NBC News, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Crews lined part of it with steel pipe. |But nobody'd know for sure it'd work, until the first man climbed into that capsule and the cable started to *pull*.",
+   "lines": [
+    "Until the first",
+    "*man gets in*"
+   ],
+   "source": "Al Jazeera, Oct. 14, 2010"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, all at once, the waiting was over. |Chapter four. |*Up*.",
+   "number": 4,
+   "title": "Up",
+   "line": "*October 12 to 13, 2010*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Late on October twelfth, the capsule went down for real. Before any miner came up, a mining rescue expert and a paramedic were lowered into the mine first. These are some of the rescuers who went down.",
+   "item": "https://commons.wikimedia.org/wiki/File:12.10.2010_Rescatistas.jpg",
+   "caption": "Rescuers at the mine, Oct. 12, 2010",
+   "source": "Al Jazeera, Oct. 14, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Officials worked out the order carefully. |They'd send the healthiest men first, then the weaker ones, and then a strong group *last*.",
+   "lines": [
+    "Strongest first,",
+    "*and last*"
+   ],
+   "source": "Al Jazeera, Oct. 14, 2010"
+  },
+  {
+   "type": "list",
+   "say": "NASA had one more piece of advice, from astronauts coming home. |Drink fluids before the ride. |And wear support stockings, a bit like a fighter pilot's G suit, so your blood doesn't pool in your *legs*.",
+   "title": "Before the ride up",
+   "points": [
+    "Drink fluids first",
+    "Wear support stockings"
+   ],
+   "source": "NBC News, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Just after midnight on October thirteenth, the capsule came up with Florencio Avalos inside. He was thirty one. |The first one *out*.",
+   "lines": [
+    "Just after midnight:",
+    "*the first man*"
+   ],
+   "source": "CBS News, Oct. 13, 2010; NPR"
+  },
+  {
+   "type": "card",
+   "say": "NPR reported he hugged his seven year old son and his wife. |And every man after him wore dark glasses, because they'd been in dim light for so *long*.",
+   "lines": [
+    "Dark glasses,",
+    "*after 69 days*"
+   ],
+   "source": "NPR, Oct. 13, 2010; HISTORY.com"
+  },
+  {
+   "type": "photo",
+   "say": "About an hour later came Mario Sepulveda, the second man up. He came out shouting, and started handing out rocks from the mine as souvenirs.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mario_Sepulveda,_second_miner_to_be_rescued_(5077575190).jpg",
+   "caption": "Mario Sepúlveda, the second man up",
+   "source": "NPR, Oct. 13, 2010; Al Jazeera"
+  },
+  {
+   "type": "quote",
+   "say": "I'm so happy!",
+   "text": "I'm so happy!",
+   "by": "Mario Sepúlveda, reaching the surface",
+   "reader": "man",
+   "source": "Al Jazeera, Oct. 14, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Each man was met by three family members and the president, then checked by doctors. |The ride up took about sixteen minutes at first. By the end, about *nine*.",
+   "lines": [
+    "Sixteen minutes,",
+    "*then nine*"
+   ],
+   "source": "Al Jazeera, Oct. 14, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "One of the thirty three, Carlos Mamani, wasn't Chilean at all. He was from Bolivia, and Bolivia's president came to see him after the rescue. This is Edison Pena, the twelfth man up. Remember his name.",
+   "item": "https://commons.wikimedia.org/wiki/File:Edison_Pe%C3%B1a_(5078413902).jpg",
+   "caption": "Edison Peña, the 12th man up",
+   "source": "Al Jazeera, Oct. 14, 2010; CBS News"
+  },
+  {
+   "type": "card",
+   "say": "Only a government photographer and Chile's state TV were allowed to record the men coming out. |That's why the pictures of that night in this video come from the Chilean *government*.",
+   "lines": [
+    "The only",
+    "*cameras*"
+   ],
+   "source": "Al Jazeera, Oct. 14, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "And millions of people around the world watched it live. NPR counted about |fifteen hundred journalists at the *site*.",
+   "kicker": "Journalists at the mine",
+   "value": 1500,
+   "label": "NPR's count",
+   "tone": "ink",
+   "source": "HISTORY.com; NPR"
+  },
+  {
+   "type": "card",
+   "say": "At nine fifty five that night, the last man came up. |The foreman. Luis Urzua. The man who'd kept them organized down *below*.",
+   "lines": [
+    "The last man:",
+    "*the foreman*"
+   ],
+   "source": "CBS News, Oct. 13, 2010",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "They'd expected about two days of lifts. The whole thing took just twenty two and a half hours.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Luis_Urz%C3%BAa_-_Gobierno_de_Chile.jpg",
+   "caption": "Luis Urzúa, the 33rd and last",
+   "source": "Al Jazeera, Oct. 14, 2010; NPR"
+  },
+  {
+   "type": "quote",
+   "say": "The seventy days that we fought so hard were not in vain.",
+   "text": "The 70 days that we fought so hard were not in vain.",
+   "by": "Luis Urzúa, after reaching the surface",
+   "reader": "man",
+   "source": "NPR, Oct. 13, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "The rescuers who'd gone down came up last, one by one. These are the very last of them, back on the surface. Sixty nine days after the collapse, there wasn't anyone left down there.",
+   "item": "https://commons.wikimedia.org/wiki/File:Last_rescuers_(5081244347).jpg",
+   "caption": "The last rescuers, back up",
+   "source": "NPR, Oct. 13, 2010"
+  },
+  {
+   "type": "card",
+   "say": "So that's how they got out. |But the strangest part of the story might be what happened after they *did*.",
+   "lines": [
+    "And then",
+    "*what?*"
+   ],
+   "source": "HISTORY.com"
+  },
+  {
+   "type": "card",
+   "say": "Remember Edison Pena? Down in the mine, he'd trained by running six to seven miles a day in the tunnels, in boots he cut down to his ankles. |Less than four weeks after the rescue, he ran the New York City *Marathon*.",
+   "lines": [
+    "From the mine",
+    "*to New York*"
+   ],
+   "source": "CBS New York, Nov. 7, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "His left knee was bad, and he stopped at a medical tent. Then he went back out, with ice on both knees, and finished in |five hours, forty minutes and fifty one *seconds*.",
+   "kicker": "Marathon finish, Nov. 7",
+   "value": 340,
+   "suffix": " min",
+   "label": "5 hours, 40 minutes, 51 seconds",
+   "tone": "teal",
+   "source": "CBS New York, Nov. 7, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone's story was that simple. |Al Jazeera reported that medics warned some of the men were psychologically fragile, and Chile promised each of them six months of support.",
+   "lines": [
+    "Life",
+    "*after the mine*"
+   ],
+   "source": "Al Jazeera, Oct. 14, 2010"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand eleven, fourteen of the miners were given lifetime pensions of about five hundred forty dollars a *month*. |In two thousand thirteen, prosecutors closed their investigation without filing any *charges*.",
+   "lines": [
+    "No",
+    "*charges*"
+   ],
+   "source": "CNN Fast Facts, via WRAL"
+  },
+  {
+   "type": "photo",
+   "say": "The miners were honored at the presidential palace in Santiago. Later they traveled to England, Israel and Walt Disney World, and their story became a Hollywood film called The Thirty Three.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mina_San_Jos%C3%A9_-_Los_33_at_Moneda_Ceremony_-_Gobierno_de_Chile.jpg",
+   "caption": "Los 33, honored at La Moneda",
+   "source": "HISTORY.com; CNN"
+  },
+  {
+   "type": "card",
+   "say": "And the first test capsule, the Fenix one, went on display at the Smithsonian's National Museum of Natural History, in Washington. |Thirteen feet of steel that went down the hole again and *again*.",
+   "lines": [
+    "Fénix 1,",
+    "*in Washington*"
+   ],
+   "source": "Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "Think about how close it came. Seven drill holes missed them. |Two spoonfuls of tuna every other day. And a capsule built around one idea. That at some point, there'd be one man *left*.",
+   "lines": [
+    "One man",
+    "*left*"
+   ],
+   "source": "NBC News, 2010; CBS",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "Thirty three went down for a normal shift. Sixty nine days later, all thirty three came back up.",
+   "text": "All 33 Came Back",
+   "line": "San José mine, Chile, 2010"
+  }
+ ]
+}

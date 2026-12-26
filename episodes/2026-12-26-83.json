@@ -1,0 +1,718 @@
+{
+ "title": "The Dow Fell Almost 1,000 Points in Minutes. Then It Came Back.",
+ "style": "clean",
+ "hook": "number",
+ "description": "On May 6, 2010, U.S. stocks fell about 9% in minutes and bounced back almost as fast. Using the joint SEC and CFTC staff report, SEC testimony to Congress and Justice Department records, this follows the $4.1 billion sell program, the 'hot potato' trading, the five-second pause that stopped the slide, the penny trades and the rules that followed, and the 2015 arrest of a trader in Hounslow, who later pleaded guilty to spoofing.",
+ "tags": [
+  "Flash Crash",
+  "2010 Flash Crash",
+  "stock market",
+  "Dow Jones",
+  "E-mini",
+  "high frequency trading",
+  "SEC",
+  "CFTC",
+  "spoofing",
+  "Wall Street history"
+ ],
+ "pronounce": {
+  "Sarao": "səɹˈaʊ",
+  "Navinder": "nəvˈɪndɚ",
+  "Hounslow": "hˈaʊnzloʊ",
+  "Schapiro": "ʃəpˈɪɹoʊ",
+  "Gensler": "ɡˈɛnslɚ",
+  "FINRA": "fˈɪnɹə"
+ },
+ "thumb": [
+  "A Penny",
+  "a Share"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:NYSE-floor.jpg",
+ "links": [
+  {
+   "name": "SEC and CFTC: Findings Regarding the Market Events of May 6, 2010",
+   "url": "https://SEC.GOV/files/marketevents-report.pdf"
+  },
+  {
+   "name": "SEC: Testimony of Chairman Mary Schapiro, May 20, 2010",
+   "url": "https://www.sec.gov/news/testimony/2010/ts052010mls.htm"
+  },
+  {
+   "name": "SEC: New rules prohibiting market maker stub quotes (2010-216)",
+   "url": "https://www.sec.gov/news/press/2010/2010-216.htm"
+  },
+  {
+   "name": "Justice Department: Futures trader charged (April 21, 2015)",
+   "url": "https://www.justice.gov/archives/opa/pr/futures-trader-charged-illegally-manipulating-stock-market-contributing-may-2010-market-flash"
+  },
+  {
+   "name": "Justice Department: Futures trader pleads guilty (Nov. 9, 2016)",
+   "url": "https://www.justice.gov/archives/opa/pr/futures-trader-pleads-guilty-illegally-manipulating-futures-market-connection-2010-flash"
+  },
+  {
+   "name": "CFTC: Release 7486-16 on Navinder Sarao",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/7486-16"
+  },
+  {
+   "name": "BNN Bloomberg: Trader blamed for 2010 flash crash gets no jail",
+   "url": "https://www.bnnbloomberg.ca/trader-blamed-for-2010-flash-crash-gets-no-jail-for-spoofing-1.1381078"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Nine percent. That's how far the Dow had fallen by two forty seven on May sixth, twenty ten. |Most of it came in about five *minutes*.",
+   "kicker": "Dow, below prior close",
+   "value": 9,
+   "suffix": "%",
+   "label": "at 2:47 p.m., May 6, 2010",
+   "tone": "red",
+   "source": "SEC Chairman Schapiro, testimony to Congress, May 20, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "Shares of real companies traded for a penny. Others traded for a hundred thousand dollars a share. |And then, almost as fast as it fell, the market came *back*.",
+   "item": "https://commons.wikimedia.org/wiki/File:NYSE-floor.jpg",
+   "caption": "New York Stock Exchange trading floor",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of "
+  },
+  {
+   "type": "card",
+   "say": "For five years, the official explanation pointed to a giant sell order and a market that ran out of buyers. |Then the U S charged a trader who'd worked from his parents' house, near *London*.",
+   "lines": [
+    "Five years later,",
+    "*a new name*"
+   ],
+   "source": "U.S. Justice Department press release, A; Bloomberg via BNN Bl"
+  },
+  {
+   "type": "title",
+   "say": "This is the Flash Crash, told from the government's own reports and court records.",
+   "text": "The Flash Crash",
+   "line": "May 6, 2010"
+  },
+  {
+   "type": "chapter",
+   "say": "It didn't start in New York. It started with bad news from Europe. |Chapter one. |A nervous *morning*.",
+   "number": 1,
+   "title": "A Nervous Morning",
+   "line": "*May 6, 2010*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "The joint report from the S E C and the C F T C says trading opened that day to unsettling political and economic news from overseas, about the European debt *crisis*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wall_Street_Sign_Close-up_with_American_Flags_(50849584006).jpg",
+   "caption": "Wall Street, New York",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Investors were selling all day. By two thirty, the report says, the Dow was already down about two and a half percent. A bad day. But nobody'd call it a *crash*.",
+   "lines": [
+    "Down 2.5%",
+    "*by 2:30*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "To follow what happened next, you've got to know about one thing traded in Chicago, not New York. |It's called the E mini. A futures contract that tracks the S and P five hundred *index*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_in_2022_Chicago_Mercantile_Exchange_Center_(52047852047).jpg",
+   "caption": "CME Center, Chicago",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "E minis trade on the Chicago Mercantile Exchange, the C M E. And they're where big investors go when they want to bet on, or protect against, the whole stock market moving at *once*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Mercantile_Exchange.jpg",
+   "caption": "Chicago Mercantile Exchange",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "atlas",
+   "say": "So picture two markets, about seven hundred miles apart. |In Chicago, futures on the whole index. |In New York and elsewhere, the stocks *themselves*. |Traders link them constantly. When one moves, the other's pulled right *along*.",
+   "base": "us",
+   "view": [
+    -100,
+    33,
+    -66,
+    47
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -87.63,
+      41.88
+     ],
+     "label": "Chicago: E-mini futures"
+    },
+    {
+     "pin": [
+      -74.01,
+      40.71
+     ],
+     "label": "New York: stocks"
+    },
+    {
+     "line": [
+      [
+       -87.63,
+       41.88
+      ],
+      [
+       -74.01,
+       40.71
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. SEC and CFTC staff, Findings R"
+  },
+  {
+   "type": "photo",
+   "say": "Two agencies watch these markets. The S E C, led then by Mary Schapiro, oversees stocks.",
+   "item": "https://commons.wikimedia.org/wiki/File:SchapiroMary.jpg",
+   "caption": "SEC Chairman Mary Schapiro",
+   "source": "U.S. Securities and Exchange Commission"
+  },
+  {
+   "type": "photo",
+   "say": "And the C F T C, led then by Gary Gensler, oversees futures. Together, their staffs would spend months reconstructing that *afternoon*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Gary_Gensler_official_portrait_small.jpg",
+   "caption": "CFTC Chairman Gary Gensler",
+   "source": "Commodity Futures Trading Commission"
+  },
+  {
+   "type": "chapter",
+   "say": "At two thirty two, one very large order hit the market. |Chapter two. |The sell *order*.",
+   "number": 2,
+   "title": "The Sell Order",
+   "line": "*2:32 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The report says a mutual fund complex started selling |seventy five thousand E mini contracts, worth about four point one billion dollars, as a *hedge*.",
+   "kicker": "E-mini contracts to sell",
+   "value": 75000,
+   "label": "worth about $4.1 billion",
+   "tone": "red",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "A hedge is protection. The report says the fund was selling to hedge an existing stock position. It wasn't betting on a crash. It was buying *insurance*.",
+   "lines": [
+    "Not a bet.",
+    "*Insurance.*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "It didn't sell them by hand. It used an automated program. And the report says that program was told to sell at a rate of nine percent of the previous minute's trading volume, without regard to price or *time*.",
+   "lines": [
+    "Without regard",
+    "*to price or time*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "Think about what that means. The faster the market traded, the faster the program sold. And on a frantic day, the market was trading very, very *fast*.",
+   "item": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_New_York,_New_York_LCCN2011632356.tif",
+   "caption": "New York Stock Exchange",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "At first, the buyers were high frequency traders, firms that use computers to trade in tiny fractions of a second. They don't like to hold anything for long. |So they started selling to each *other*.",
+   "lines": [
+    "High frequency",
+    "*traders*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "The report calls it hot potato trading. Between two forty five and thirteen seconds, and two forty five and twenty seven seconds, high frequency traders traded |more than twenty seven thousand contracts. Their net buying? About two *hundred*.",
+   "kicker": "Contracts in 14 seconds",
+   "value": 27000,
+   "label": "net buying: about 200",
+   "tone": "gold",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "In those fourteen seconds, the report says, high frequency traders made up about forty nine percent of all E mini trading. They weren't holding on. They were passing the same contracts back and forth, faster and *faster*.",
+   "lines": [
+    "Back and forth,",
+    "*faster and faster*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "All that volume made the selling program speed up. It saw huge trading, and it kept on selling into a market that wasn't really *buying*.",
+   "lines": [
+    "The potato",
+    "*kept moving*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "So the buyers vanished. The report says the E mini's buy side market depth fell to about |fifty eight million dollars, less than one percent of what it'd been that *morning*.",
+   "kicker": "E-mini buyers left",
+   "prefix": "$",
+   "value": 58,
+   "suffix": " million",
+   "label": "less than 1% of the morning",
+   "tone": "red",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how fast it went. |At two thirty two, the sell program starts. |At two forty one, the E mini starts sliding. |By two forty four, it's lost about three percent in four *minutes*.",
+   "title": "Minute by minute",
+   "events": [
+    {
+     "year": "2:32",
+     "text": "Sell program starts"
+    },
+    {
+     "year": "2:41",
+     "text": "E-mini starts sliding"
+    },
+    {
+     "year": "2:44",
+     "text": "Down about 3% in 4 minutes"
+    }
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "chapter",
+   "say": "Then a computer in Chicago did something simple. It hit pause. |Chapter three. |Five *seconds*.",
+   "number": 3,
+   "title": "Five Seconds",
+   "line": "*2:45:28 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "At two forty five and twenty eight seconds, a C M E safety feature called Stop Logic kicked in. It halted E mini trading for |five *seconds*.",
+   "kicker": "E-mini trading halted",
+   "value": 5,
+   "suffix": " sec",
+   "label": "CME Stop Logic, 2:45:28 p.m.",
+   "tone": "teal",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "That's all. Five seconds. But the report says it was enough. Selling pressure eased, buyers came back in, and the E mini began to *recover*.",
+   "lines": [
+    "Just",
+    "*enough*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "timeline",
+   "say": "And it worked. |At two forty four, the E mini's down about three percent. |At two forty five and twenty eight seconds, the pause. |By three oh eight, the report says, it's back to nearly where it'd been before the *drop*.",
+   "title": "Down, and back up",
+   "events": [
+    {
+     "year": "2:44",
+     "text": "Down about 3%"
+    },
+    {
+     "year": "2:45:28",
+     "text": "Five second pause"
+    },
+    {
+     "year": "3:08",
+     "text": "Nearly back"
+    }
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "But the stock market was a different story. Shares in New York were now in free fall, and many of the firms that usually make markets in those stocks were stepping *back*.",
+   "lines": [
+    "Meanwhile,",
+    "*in stocks*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "The report says a significant number of them withdrew from the markets completely. Others widened their prices, or cut how much they'd trade. |And that's when the strangest trades of the day *happened*.",
+   "item": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_trading_floor_on_Wall_Street,_New_York,_New_York_LCCN2011634218.tif",
+   "caption": "NYSE trading floor",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "And the big brokers that normally match customer orders in house, the report calls them internalizers, began sending most of those orders straight to the public exchanges. |Right into a market with nobody *home*.",
+   "lines": [
+    "Nobody",
+    "*home*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Market makers are required to always post a price to buy and a price to sell. So some posted what are called stub quotes. Prices so absurd, nobody expected them to ever *trade*.",
+   "lines": [
+    "Stub",
+    "*quotes*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "A bid of a penny, for example. Or an offer at a hundred thousand dollars. |On May sixth, with the real buyers and sellers gone, orders started hitting those stub *quotes*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Monochrome_wall_street_sign_(Unsplash).jpg",
+   "caption": "Wall Street",
+   "source": "SEC and CFTC staff, Findings Regarding the Market ; SEC press release 20",
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "Schapiro told Congress what it looked like. |Procter and Gamble fell about thirty six percent. |Three M fell about eighteen percent. |And one stock that opened above forty dollars traded, at one point, at a *penny*.",
+   "title": "What Congress heard",
+   "points": [
+    "Procter & Gamble: down about 36%",
+    "3M: down about 18%",
+    "One $40 stock: a penny"
+   ],
+   "source": "SEC Chairman Schapiro, testimony to Congress, May 20, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Schapiro also gave Congress the clock. At two forty two, the Dow was at about ten thousand four hundred forty six. It was down about four percent on the day. |And it wasn't done *falling*.",
+   "lines": [
+    "2:42 p.m.:",
+    "*down 3.9%*"
+   ],
+   "source": "SEC Chairman Schapiro, testimony to Congress, May 20, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "Then came the drop on the Dow itself. Schapiro said that between two forty two and two forty seven, it fell another |five hundred seventy three *points*.",
+   "kicker": "Dow, in about 5 minutes",
+   "value": 573,
+   "suffix": " pts",
+   "label": "from 2:42 to 2:47 p.m.",
+   "tone": "red",
+   "source": "SEC Chairman Schapiro, testimony to Congress, May 20, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "That put it almost a thousand points below the previous day's close. And then it turned. Schapiro said the Dow recovered |five hundred forty three points in about a minute and a *half*.",
+   "kicker": "Points back, 90 seconds",
+   "value": 543,
+   "suffix": " pts",
+   "label": "recovered in about 90 seconds",
+   "tone": "teal",
+   "source": "SEC Chairman Schapiro, testimony to Congress, May 20, 2010"
+  },
+  {
+   "type": "photo",
+   "say": "By three o'clock, the report says, most stocks were back to sensible prices. And the Dow closed down three hundred forty seven points. About three percent. On paper, almost an ordinary bad *day*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Trading_floor,_New_York_Stock_Exchange,_New_York,_New_York_LCCN2011630168.tif",
+   "caption": "NYSE trading floor",
+   "source": "SEC Chairman Schapiro, testimony to Congress, May 20, 2010; SEC and CFTC"
+  },
+  {
+   "type": "chapter",
+   "say": "But it wasn't ordinary. And the cleanup took months. |Chapter four. |The *cleanup*.",
+   "number": 4,
+   "title": "The Cleanup",
+   "line": "*May to December 2010*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "First, the trades that made no sense. The report says exchanges and the regulator FINRA broke |more than twenty thousand trades, in over three hundred securities, priced more than sixty percent away from where they'd *been*.",
+   "kicker": "Trades canceled",
+   "value": 20000,
+   "suffix": "+",
+   "label": "in over 300 securities",
+   "tone": "gold",
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Schapiro told Congress that about seventy percent of the listed securities with canceled trades were exchange traded funds, the baskets of stocks millions of ordinary investors *own*.",
+   "lines": [
+    "Mostly",
+    "*index funds*"
+   ],
+   "source": "SEC Chairman Schapiro, testimony to Congress, May 20, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "Schapiro explained the rule. Trades between two forty and three o'clock were canceled if they'd been priced |sixty percent or more away from the last trade before two *forty*.",
+   "kicker": "Cancel threshold",
+   "value": 60,
+   "suffix": "%",
+   "label": "away from the 2:40 p.m. price",
+   "tone": "ink",
+   "source": "SEC Chairman Schapiro, testimony to Congress, May 20, 2010"
+  },
+  {
+   "type": "card",
+   "say": "The two agencies put out preliminary findings on May eighteenth, less than two weeks later. The full findings came out on September *thirtieth*.",
+   "lines": [
+    "Findings,",
+    "*September 30*"
+   ],
+   "source": "CFTC, staff reports on May 6, 2010"
+  },
+  {
+   "type": "list",
+   "say": "And the fixes came quickly. |On June tenth, the S E C approved circuit breakers for single stocks in the S and P five hundred. A ten percent move in five minutes meant a five minute pause. |In September, they covered the Russell one thousand *too*.",
+   "title": "The first fixes",
+   "points": [
+    "June 10: circuit breakers, S&P 500",
+    "September: Russell 1000 and some ETFs"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding the Market Events of May 6, 2010"
+  },
+  {
+   "type": "stat",
+   "say": "And the penny and hundred thousand dollar quotes? On November eighth, the S E C approved rules that, for stocks under the circuit breakers, kept market makers' quotes within |eight percent of the best market *price*.",
+   "kicker": "New quote limit",
+   "value": 8,
+   "suffix": "%",
+   "label": "from the best market price",
+   "tone": "teal",
+   "source": "SEC press release 2010-216, Nov. 8, 2010"
+  },
+  {
+   "type": "card",
+   "say": "Those rules took effect on December sixth, twenty ten. |And for a while, it seemed like the story was *over*.",
+   "lines": [
+    "Case",
+    "*closed?*"
+   ],
+   "source": "SEC press release 2010-216, Nov. 8, 2010",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Five years later, it wasn't. |Chapter five. |The man in *Hounslow*.",
+   "number": 5,
+   "title": "Hounslow",
+   "line": "*2015 to 2020*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On April twenty first, twenty fifteen, the Justice Department announced an arrest in the United Kingdom. Navinder Singh Sarao, thirty six, of Hounslow, in the United *Kingdom*.",
+   "lines": [
+    "April 21,",
+    "*2015*"
+   ],
+   "source": "U.S. Justice Department press release, April 21, 2015"
+  },
+  {
+   "type": "card",
+   "say": "The criminal complaint had actually been filed back in February. And the Justice Department's announcement put a number on that May afternoon. The Dow, it said, fell by about six hundred points in a five minute *span*.",
+   "lines": [
+    "Six hundred points,",
+    "*five minutes*"
+   ],
+   "source": "U.S. Justice Department press release, April 21, 2015"
+  },
+  {
+   "type": "atlas",
+   "say": "Hounslow is on the western edge of London. |And Sarao's trading wasn't in London. It was in Chicago. |On the E mini, nearly four thousand miles *away*.",
+   "base": "world",
+   "view": [
+    -95,
+    30,
+    8,
+    60
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -0.37,
+      51.47
+     ],
+     "label": "Hounslow"
+    },
+    {
+     "arrow": [
+      [
+       -0.37,
+       51.47
+      ],
+      [
+       -40,
+       50
+      ],
+      [
+       -87.63,
+       41.88
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -87.63,
+      41.88
+     ],
+     "label": "Chicago: E-mini"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. U.S. Justice Department press "
+  },
+  {
+   "type": "card",
+   "say": "The C F T C says he used what it calls a dynamic layering program. It routinely placed four to six exceptionally large sell orders into the E mini order *book*.",
+   "lines": [
+    "Dynamic",
+    "*layering*"
+   ],
+   "source": "CFTC press release 7486-16"
+  },
+  {
+   "type": "card",
+   "say": "The C F T C says the program kept those orders near the market price, and kept changing them, so they wouldn't actually *execute*.",
+   "lines": [
+    "Orders that",
+    "*weren't meant to fill*"
+   ],
+   "source": "CFTC press release 7486-16"
+  },
+  {
+   "type": "stat",
+   "say": "On May sixth, twenty ten, the C F T C says the program ran for a total of four hours and twenty five minutes. Its orders were modified |more than eighty one thousand times that *day*.",
+   "kicker": "Order changes, May 6",
+   "value": 81000,
+   "label": "changes to his orders, per the CFTC",
+   "tone": "red",
+   "source": "CFTC press release 7486-16"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just one day. The C F T C says his spoof orders distorted E mini prices time and time again, over a period of *years*.",
+   "lines": [
+    "Over a period",
+    "*of years*"
+   ],
+   "source": "CFTC press release 7486-16"
+  },
+  {
+   "type": "card",
+   "say": "The C F T C says his actions contributed to an extreme order book imbalance in the E mini. And it cites the official finding that this imbalance contributed to the sudden loss of *liquidity*.",
+   "lines": [
+    "An order book",
+    "*imbalance*"
+   ],
+   "source": "CFTC press release 7486-16"
+  },
+  {
+   "type": "photo",
+   "say": "His case went to federal court in Chicago. He was extradited to the United States on November seventh, twenty sixteen.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ev_Dirksen_PO_Highsmith.jpeg",
+   "caption": "Federal Center plaza, Chicago",
+   "source": "U.S. Justice Department press release, Nov. 9, 2016"
+  },
+  {
+   "type": "card",
+   "say": "Two days later, he pleaded guilty to one count of wire fraud, and one count of spoofing. Spoofing means placing orders you don't intend to *trade*.",
+   "lines": [
+    "Guilty",
+    "*plea*"
+   ],
+   "source": "U.S. Justice Department press release, Nov. 9, 2016",
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "The Justice Department said he admitted to |at least twelve point eight million dollars in illicit gains. |And that on the day of the Flash Crash, he'd entered at least eighty five spoof orders to sell E *minis*.",
+   "title": "What he admitted",
+   "points": [
+    "At least $12.8 million in illicit gains",
+    "At least 85 spoof orders on May 6"
+   ],
+   "source": "U.S. Justice Department press release, Nov. 9, 2016"
+  },
+  {
+   "type": "card",
+   "say": "The C F T C's civil case ended with a penalty of about twenty five point seven million dollars, plus about twelve point nine million in *disgorgement*.",
+   "lines": [
+    "About $38.6",
+    "*million*"
+   ],
+   "source": "CFTC press release 7486-16"
+  },
+  {
+   "type": "photo",
+   "say": "Then, the surprise. Bloomberg reported that in January twenty twenty, the judge didn't send him back to prison. Instead, he got a year of home detention in London. Prosecutors had cited what they called his extraordinary cooperation.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Federal_Center.jpg",
+   "caption": "Chicago Federal Center",
+   "source": "Bloomberg via BNN Bloomberg, Jan. 28, 2020"
+  },
+  {
+   "type": "card",
+   "say": "And the setting of it all? Bloomberg reported he'd traded from a computer in the bedroom of his parents' house. The one he'd lived in since he was a *child*.",
+   "lines": [
+    "From his",
+    "*parents' house*"
+   ],
+   "source": "Bloomberg via BNN Bloomberg, Jan. 28, 2020"
+  },
+  {
+   "type": "list",
+   "say": "So who caused the Flash Crash? |The twenty ten report never named Sarao. It described a huge automated sell order, and buyers who stepped away. |The later case said Sarao's spoof orders helped tip the *balance*.",
+   "title": "Two explanations",
+   "points": [
+    "2010 report: a $4.1 billion sell program",
+    "2015 case: spoof orders from Hounslow"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding t; CFTC press r",
+   "pace": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Both can be true at once. The C F T C itself leans on the official finding. And they point to the same thing. A market that's run by machines can fall faster than any person can *react*.",
+   "lines": [
+    "Faster than",
+    "*a person*"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding t; CFTC press r"
+  },
+  {
+   "type": "list",
+   "say": "That's why the rules are different now. |Single stocks pause when they lurch. |Market makers can't post penny quotes and walk away. |And a five second pause in Chicago is remembered as the moment the slide *stopped*.",
+   "title": "What changed",
+   "points": [
+    "Single stocks pause when they lurch",
+    "No more penny stub quotes",
+    "A pause is now a tool"
+   ],
+   "source": "SEC and CFTC staff, Findings Regarding t; SEC press release 2010-216, No"
+  },
+  {
+   "type": "title",
+   "say": "Five seconds of silence in Chicago, and a penny for a share in New York. That was the Flash Crash.",
+   "text": "Five Seconds",
+   "line": "The Flash Crash, May 6, 2010"
+  }
+ ]
+}
