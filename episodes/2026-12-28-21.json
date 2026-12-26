@@ -1,0 +1,689 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "The Miracle on Ice: How College Kids Beat the Soviets",
+ "description": "On February 22, 1980, at Lake Placid, a U.S. hockey team of college players beat the Soviet Union 4-3. Herb Brooks and his team, the 10-3 loss two weeks before, the goalie the Soviets pulled, Jim Craig's 36 saves, Mike Eruzione's goal and the game against Finland that actually won the gold.",
+ "tags": [
+  "Miracle on Ice",
+  "1980 Olympics",
+  "Lake Placid",
+  "Herb Brooks",
+  "Team USA hockey",
+  "Do you believe in miracles",
+  "sports history",
+  "Cold War",
+  "80s"
+ ],
+ "thumb": [
+  "COLLEGE KIDS",
+  "*VS. THE SOVIETS*"
+ ],
+ "links": [
+  {
+   "name": "History.com: The Miracle on Ice",
+   "url": "https://www.history.com/news/miracle-on-ice-hockey-olympic-game"
+  },
+  {
+   "name": "MNopedia (Minnesota Historical Society): Miracle on Ice",
+   "url": "https://www.mnhs.org/mnopedia/search/index/event/miracle-ice"
+  },
+  {
+   "name": "Wikipedia: Miracle on Ice",
+   "url": "https://en.wikipedia.org/wiki/Miracle_on_Ice"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Lake Placid, New York. February twenty second, nineteen eighty. Ten minutes left in the third period, and the score's tied, |three to *three*.",
+   "kicker": "Feb. 22, 1980",
+   "value": 3,
+   "suffix": " to 3",
+   "label": "ten minutes to go",
+   "tone": "gold",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "photo",
+   "say": "On one side, the Soviet Union. Four straight Olympic gold medals. |On the other side, a bunch of American college *kids*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USA_-_Soviet_Union_1980_match.jpg",
+   "caption": "USA vs. the Soviet Union, 1980",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "And then the captain, Mike Eruzione, winds up and shoots. |And the whole country's about to lose its *mind*.",
+   "lines": [
+    "The",
+    "*shot*"
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "title",
+   "say": "This is how a team that wasn't supposed to win a medal pulled off the Miracle on *Ice*.",
+   "text": "The Miracle on Ice: How College Kids Beat the Soviets",
+   "line": "Lake Placid, 1980"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you need to know who these guys were. |Chapter one. |The *kids*.",
+   "number": 1,
+   "title": "The Kids",
+   "line": "*Summer 1979*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "say": "The coach was Herb Brooks. MNopedia says he was from St. Paul, |and he'd coached the University of Minnesota from nineteen seventy two to seventy *nine*.",
+   "base": "world",
+   "view": [
+    -98,
+    36,
+    -66,
+    50
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -93.09,
+      44.95
+     ],
+     "label": "St. Paul, Minnesota"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. MNopedia, Minnesota Historical",
+   "date": "1972 to 1979"
+  },
+  {
+   "type": "card",
+   "say": "In the summer of nineteen seventy nine, MNopedia says, Brooks put together a twenty man Olympic team. |Twelve of them were from Minnesota. And nine had played for him at the *university*.",
+   "lines": [
+    "12 from",
+    "*Minnesota*"
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "photo",
+   "say": "Those Minnesota Gophers had won three national titles in six years, MNopedia says. And History dot com says Brooks had just won another *one*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Herb_Brooks_1983.JPG",
+   "caption": "Herb Brooks, 1983",
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "quote",
+   "say": "Herb Brooks was eccentric, entertaining and really old school",
+   "text": "Herb Brooks was eccentric, entertaining and really old school",
+   "by": "Kevin Allen, USA Today, to History.com",
+   "reader": "man",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says the average age on that team was |twenty one and a *half*.",
+   "kicker": "Team USA, 1980",
+   "value": 21.5,
+   "decimals": 1,
+   "label": "average age",
+   "tone": "gold",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "This team isn't talented enough to win on talent alone.",
+   "text": "This team isn't talented enough to win on talent alone.",
+   "by": "Herb Brooks, as quoted by History.com",
+   "reader": "man",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "stat",
+   "say": "So Brooks worked them hard. MNopedia says they played a long run of exhibition games, against college teams, pro teams, and teams from Europe. And they finished |forty two, sixteen, and *two*.",
+   "kicker": "Exhibition season",
+   "value": 42,
+   "suffix": "-16-2",
+   "label": "wins, losses, ties",
+   "tone": "gold",
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "card",
+   "say": "But the team they'd face wasn't a college team. And Wikipedia says that during the nineteen seventy nine season, Soviet club teams even went five, three and one against N H L *teams*.",
+   "lines": [
+    "Beating",
+    "*the pros*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "History dot com asked USA Today's hockey writer Kevin Allen about the Soviet team. Here's what he *said*.",
+   "lines": [
+    "Who they",
+    "*really were*"
+   ],
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "Some of the guys on the Soviet team were players that should have been NHL stars",
+   "text": "Some of the guys on the Soviet team were players that should have been NHL stars",
+   "by": "Kevin Allen, USA Today, to History.com",
+   "reader": "man",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "chapter",
+   "say": "And just before the Olympics, the two teams met. |Chapter two. |Ten to *three*.",
+   "number": 2,
+   "title": "Ten to Three",
+   "line": "*February 9, 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "bars",
+   "say": "History dot com says the Soviets had won the last four Olympic hockey tournaments. They'd beaten the Americans in all twelve meetings since nineteen sixty. |And they'd outscored them a hundred seventeen goals, |to twenty *six*.",
+   "title": "USSR vs. USA, 1960 to 1980",
+   "items": [
+    {
+     "label": "Soviet goals",
+     "value": 117,
+     "tone": "red"
+    },
+    {
+     "label": "American goals",
+     "value": 26,
+     "tone": "teal"
+    }
+   ],
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that in the four Olympics after nineteen sixty, the Soviets went twenty seven wins, one loss, one tie. And they hadn't lost a single Olympic game since nineteen sixty *eight*. |Not *one*.",
+   "kicker": "Soviet Olympic hockey",
+   "value": 27,
+   "suffix": "-1-1",
+   "label": "in four Olympics",
+   "tone": "red",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "And a year earlier, Wikipedia says, the Soviet national team had beaten a team of N H L all stars. |Two games to *one*.",
+   "lines": [
+    "They beat",
+    "*the NHL*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "atlas",
+   "say": "Then on February ninth, nineteen eighty, the two teams played an exhibition game, |at Madison Square Garden, in New *York*.",
+   "base": "world",
+   "view": [
+    -98,
+    36,
+    -66,
+    50
+   ],
+   "held": [
+    {
+     "pin": [
+      -93.09,
+      44.95
+     ],
+     "label": "St. Paul"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -73.99,
+      40.75
+     ],
+     "label": "Madison Square Garden"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. MNopedia, Minnesota Historical",
+   "date": "Feb. 9, 1980"
+  },
+  {
+   "type": "stat",
+   "say": "And the Soviets didn't just win. They won |ten to *three*.",
+   "kicker": "Feb. 9, 1980, exhibition",
+   "value": 10,
+   "suffix": " to 3",
+   "label": "Soviet Union over USA",
+   "tone": "red",
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "card",
+   "say": "MNopedia says the Americans went into the Olympics ranked seventh. |Nobody had them winning a medal. They weren't supposed to be *close*.",
+   "lines": [
+    "Ranked",
+    "*seventh*"
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "card",
+   "say": "Years later, Wikipedia says, the Soviet coach, Viktor Tikhonov, looked back on that big exhibition win. And he didn't call it a good *thing*.",
+   "lines": [
+    "A big",
+    "*problem*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "turned out to be a very big problem",
+   "text": "turned out to be a very big problem",
+   "by": "Viktor Tikhonov, Soviet coach, on the 10-3 win",
+   "reader": "man",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the Games began. |Chapter three. |Lake *Placid*.",
+   "number": 3,
+   "title": "Lake Placid",
+   "line": "*February 12 to 20, 1980*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "say": "The Winter Olympics opened at Lake Placid on February thirteenth, History dot com says. |Up in the mountains of northern New *York*.",
+   "base": "world",
+   "view": [
+    -98,
+    36,
+    -66,
+    50
+   ],
+   "held": [
+    {
+     "pin": [
+      -73.99,
+      40.75
+     ],
+     "label": "New York City"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -73.98,
+      44.28
+     ],
+     "label": "Lake Placid"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. History.com, the Miracle on Ic",
+   "date": "Feb. 13, 1980"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says it was the hundred and second day of the Iran hostage crisis. And the Soviet Union had just invaded *Afghanistan*.",
+   "lines": [
+    "A tough",
+    "*winter*"
+   ],
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "photo",
+   "say": "So America wasn't in a great mood that winter. And this hockey team was about to become a lot more than a hockey *team*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lake_Placid_Winter_Olympics_crowd.jpg",
+   "caption": "The crowd at Lake Placid, 1980"
+  },
+  {
+   "type": "card",
+   "say": "The very first game, on February twelfth, was against Sweden, MNopedia says. The Americans were losing. |Then, with twenty seven seconds left, a defenseman named Bill Baker tied it up. That's how close they came to losing the very first *game*.",
+   "lines": [
+    "27 seconds",
+    "*left*"
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "list",
+   "say": "And then they kept winning, MNopedia says. |They beat Czechoslovakia, the second seed. |Then Norway, Romania, and West *Germany*.",
+   "title": "Team USA's first round",
+   "points": [
+    "A tie with Sweden",
+    "A win over Czechoslovakia",
+    "Wins over Norway, Romania, West Germany"
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "card",
+   "say": "And that meant one thing. |Next up was the Soviet *Union*.",
+   "lines": [
+    "Next:",
+    "*the Soviets*"
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "chapter",
+   "say": "Friday, February twenty second. |Chapter four. |The *game*.",
+   "number": 4,
+   "title": "The Game",
+   "line": "*February 22, 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says eighty five hundred people packed the Olympic Center. That morning, Brooks told his players it was meant to *be*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ice_Hockey_Match,_Lake_Placid_1980.jpg",
+   "caption": "A hockey game at Lake Placid, 1980",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "It's meant to be. This is your moment and it's going to happen.",
+   "text": "It's meant to be. This is your moment and it's going to happen.",
+   "by": "Herb Brooks, the morning of the game",
+   "reader": "man",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "You were born to be a player. You were meant to be here. This moment is yours.",
+   "text": "You were born to be a player. You were meant to be here. This moment is yours.",
+   "by": "Herb Brooks, just before the game",
+   "reader": "man",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "timeline",
+   "say": "MNopedia lays out the first period. |The Soviets scored first. |Buzz Schneider tied it. |The Soviets went ahead again. |And then, with five seconds left, Mark Johnson knocked in a rebound off a long shot by Dave Christian. *Two to two*.",
+   "title": "The first period",
+   "events": [
+    {
+     "year": "USSR",
+     "text": "Krutov scores"
+    },
+    {
+     "year": "USA",
+     "text": "Schneider ties it"
+    },
+    {
+     "year": "USSR",
+     "text": "Makarov, 2 to 1"
+    },
+    {
+     "year": "USA",
+     "text": "Johnson, 5 seconds left"
+    }
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "card",
+   "say": "And then the Soviet coach did something nobody expected. He pulled his famous goalie, Vladislav Tretiak, History dot com *says*.",
+   "lines": [
+    "He pulled",
+    "*Tretiak*"
+   ],
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "the biggest mistake of my career",
+   "text": "the biggest mistake of my career",
+   "by": "Viktor Tikhonov, later, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "Even his own players thought so. Wikipedia says the Soviet star Viacheslav Fetisov later told Mark Johnson, Coach *crazy*.",
+   "lines": [
+    "Coach",
+    "*crazy*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "The Soviets still went ahead in the second period. Three to two. And the Americans got just two shots on goal that whole period, Wikipedia *says*.",
+   "lines": [
+    "Two shots",
+    "*all period*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how lopsided the game was. Wikipedia says the Soviets took |thirty nine shots on goal. |The Americans took *sixteen*.",
+   "title": "Shots on goal",
+   "items": [
+    {
+     "label": "Soviet Union",
+     "value": 39,
+     "tone": "red"
+    },
+    {
+     "label": "USA",
+     "value": 16,
+     "tone": "teal"
+    }
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "stat",
+   "say": "And the reason it was still close was the goalie, Jim Craig. History dot com says he made |thirty six *saves*.",
+   "kicker": "Jim Craig, Feb. 22",
+   "value": 36,
+   "label": "saves",
+   "tone": "gold",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "It's always going to be known as one of the great goalie performances of all time",
+   "text": "It's always going to be known as one of the great goalie performances of all time",
+   "by": "Kevin Allen, USA Today, to History.com",
+   "reader": "man",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "Then in the third period, MNopedia says, Mark Johnson tied it again. |Three to three. It's anybody's game now. And there's still plenty of time *left*.",
+   "lines": [
+    "Three",
+    "*to three*"
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "photo",
+   "say": "And with ten minutes left, Wikipedia says, the captain, Mike Eruzione, scored. MNopedia says Mark Pavelich and John Harrington set it up. |Four to *three*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mike_Eruzione_1984.jpg",
+   "caption": "Mike Eruzione, 1984",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "Then there's ten minutes left. And they've got to hold on. Wikipedia quotes a Soviet player, Sergei Starikov, who said that near the end, they were *panicking*.",
+   "lines": [
+    "They were",
+    "*panicking*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "Do you believe in miracles? Yes!",
+   "text": "Do you believe in miracles? Yes!",
+   "by": "Al Michaels, ABC, as the clock ran out",
+   "reader": "man",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "And after the game, Wikipedia says, Tikhonov told four of his own players, this is your *loss*.",
+   "lines": [
+    "Your",
+    "*loss*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "chapter",
+   "say": "But here's what most people forget. |Chapter five. |They hadn't won *anything* yet.",
+   "number": 5,
+   "title": "The Gold",
+   "line": "*February 24, 1980*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the medal round was a round robin. Beating the Soviets didn't win the gold. The Americans could still finish anywhere from first to fourth. So they had to play again. Just two days *later*.",
+   "lines": [
+    "Not the",
+    "*final*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "stat",
+   "say": "Two days later, MNopedia says, they played Finland. And going into the last period, they were losing, |two to *one*.",
+   "kicker": "vs. Finland, Feb. 24",
+   "value": 2,
+   "suffix": " to 1",
+   "label": "Finland, after two periods",
+   "tone": "red",
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "card",
+   "say": "Then Phil Verchota tied it. And Rob McClanahan scored the winner. |History dot com says it ended four to *two*.",
+   "lines": [
+    "Four",
+    "*to two*"
+   ],
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "card",
+   "say": "That's the game that actually won the gold. And it's the one a lot of people don't *remember*.",
+   "lines": [
+    "The game",
+    "*that won it*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And the college kids had the gold medal. That's their goalie, Jim Craig, holding an American *flag*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jim_Craig_holding_flag.jpg",
+   "caption": "Goalie Jim Craig, Lake Placid, 1980",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "And most people didn't even see the Soviet game live. History dot com says it started at five in the afternoon, but ABC showed it on tape delay at *eight*.",
+   "lines": [
+    "On tape",
+    "*delay*"
+   ],
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says ABC had asked to play it live at eight, but the Soviets complained it'd be four in the morning in Moscow. |Still, History dot com says a record thirty four point two million Americans *watched*.",
+   "kicker": "On tape delay",
+   "value": 34.2,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "viewers, per History.com",
+   "tone": "gold",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "It didn't need it. Everyone in America knew what happened.",
+   "text": "It didn't need it. Everyone in America knew what happened.",
+   "by": "photographer Heinz Kluetmeier, on the uncaptioned SI cover",
+   "reader": "man",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "The Soviets beat Sweden nine to two, and went home with silver. Wikipedia says the players didn't even turn their silver medals in to get their names *engraved*.",
+   "lines": [
+    "Silver,",
+    "*for once*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says that back home, Soviet media mostly skipped the hockey, and talked up the ten gold medals the Soviets won at those Games *instead*.",
+   "lines": [
+    "Not",
+    "*on the news*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says |thirteen of the twenty American players went on to play in the N H L. But the captain, Mike Eruzione, never played high level hockey again. He'd already scored the goal of his *life*.",
+   "kicker": "After Lake Placid",
+   "value": 13,
+   "suffix": " of 20",
+   "label": "went on to the NHL",
+   "tone": "gold",
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "photo",
+   "say": "In two thousand two, MNopedia says, the whole nineteen eighty team came back together to help open the Winter Olympics in Salt Lake *City*.",
+   "item": "https://commons.wikimedia.org/wiki/File:2002_Winter_Olympics_flame.jpg",
+   "caption": "The Olympic flame, Salt Lake City, 2002",
+   "source": "MNopedia, Minnesota Historical Society"
+  },
+  {
+   "type": "card",
+   "say": "Herb Brooks coached America again in two thousand two, and won silver, MNopedia says. He died in a car crash in August two thousand three, at sixty six, Wikipedia says. And in two thousand six, MNopedia says, he went into the Hockey Hall of *Fame*.",
+   "lines": [
+    "Herb Brooks,",
+    "*died 2003*"
+   ],
+   "source": "Wikipedia, Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com quotes Kevin Allen saying Sports Illustrated called it the greatest sports moment of the twentieth *century*.",
+   "lines": [
+    "The greatest",
+    "*sports moment*"
+   ],
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "quote",
+   "say": "America was looking for a reason to be reminded of the greatness that this country could achieve",
+   "text": "America was looking for a reason to be reminded of the greatness that this country could achieve",
+   "by": "Kevin Allen, USA Today, to History.com",
+   "reader": "man",
+   "source": "History.com, the Miracle on Ice"
+  },
+  {
+   "type": "card",
+   "say": "So a team ranked seventh, that lost ten to three two weeks before, beat the best team in the world. |And then it went out and won the *gold*.",
+   "lines": [
+    "Then",
+    "*the gold*"
+   ]
+  }
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:USA_-_Soviet_Union_1980_match.jpg"
+}
