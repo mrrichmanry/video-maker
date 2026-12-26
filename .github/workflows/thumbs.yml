@@ -33,9 +33,9 @@ jobs:
         run: |
           mkdir -p /tmp/chk && cp out/thumbs/_contact_sheet.jpg "/tmp/chk/sheet-${{ inputs.first }}-${{ inputs.last }}.jpg"
           git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
-          git fetch -q origin thumbs-check && git checkout -q thumbs-check || git checkout -q --orphan thumbs-check
-          git rm -rq --cached . 2>/dev/null || true; cp /tmp/chk/*.jpg . ; git add sheet-*.jpg
-          git commit -qm "sheet ${{ inputs.first }}-${{ inputs.last }}" && for i in 1 2 3 4; do git push -q origin thumbs-check && break; git pull -q --rebase origin thumbs-check; done || true
+          B="thumbs-check-${{ inputs.first }}-${{ inputs.last }}"
+          git checkout -q --orphan "$B" && git rm -rq --cached . 2>/dev/null || true
+          cp /tmp/chk/*.jpg . && git add sheet-*.jpg && git commit -qm "sheet ${{ inputs.first }}-${{ inputs.last }}" && git push -qf origin "HEAD:refs/heads/$B" || true
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.name }}-${{ github.run_number }}
