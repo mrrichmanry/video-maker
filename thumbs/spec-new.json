@@ -1154,5 +1154,36 @@
     "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_burning.jpg"
    }
   ]
+ },
+ {
+  "n": 92,
+  "title": "Everyone Told Him Inchon Was Impossible. He Landed There Anyway.",
+  "variants": [
+   {
+    "tag": "A",
+    "lines": [
+     "32-FOOT",
+     "TIDES"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Lopez_scaling_seawall.jpg",
+    "cut": false
+   },
+   {
+    "tag": "B",
+    "lines": [
+     "COULD THEY",
+     "LAND HERE?"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Stranded_Landing_Craft,_Inchon_Waterfront,_1950_(15904527956).jpg"
+   },
+   {
+    "tag": "C",
+    "lines": [
+     "70,000 MEN",
+     "230 SHIPS"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Landing_craft_approaching_Inchon,_Korea,_on_15_September_1950_(NH_42351).jpg"
+   }
+  ]
  }
 ]
