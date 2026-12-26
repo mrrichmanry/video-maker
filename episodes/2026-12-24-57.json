@@ -1,0 +1,702 @@
+{
+ "title": "America Built 2,700 Liberty Ships in 4 Years. Some Took Just Days.",
+ "description": "In January 1941, President Roosevelt announced 200 emergency cargo ships. The first Liberty ship, the Patrick Henry, was launched on September 27, 1941, and Roosevelt called it a real ugly duckling. With prefabrication from May 1942, 18 new shipyards and parts made in every state, the average build time fell to 42 days by 1944, and some took as little as four. Henry J. Kaiser's Richmond yards built 747 ships, and women, African Americans and out-of-state workers filled the yards. More than 9,000 merchant mariners died, a higher share than any armed service.\n\nSources: National Park Service; U.S. Maritime Administration.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Liberty ships",
+  "World War II",
+  "Henry J. Kaiser",
+  "Richmond shipyards",
+  "Rosie the Riveter",
+  "merchant marine",
+  "home front",
+  "American history"
+ ],
+ "thumb": [
+  "Liberty Ships",
+  "1943"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017860127/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "In nineteen forty-three, tugboats push brand new cargo ships around a shipyard in Baltimore. They're called Liberty ships. They weren't pretty, and they weren't meant to be. They were meant to be built fast.",
+   "item": "https://www.loc.gov/item/2017851925/",
+   "caption": "Tugs shifting Liberty ships, Baltimore, 1943",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Between nineteen forty-one and nineteen forty-five, America built more than |twenty-seven hundred of *them*. The exact count depends on who you ask, but every count is in the thousands.",
+   "kicker": "Liberty ships built",
+   "value": 2700,
+   "label": "more than",
+   "tone": "gold",
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "card",
+   "say": "That made them the largest class of ships ever *built*. No single design had ever been built in those numbers.",
+   "lines": [
+    "The largest",
+    "*class ever*"
+   ],
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "card",
+   "say": "At first, a Liberty ship took months to build. |By the end, some went together in as little as four *days*. It's a remarkable story of mass production.",
+   "lines": [
+    "Months to",
+    "*days*"
+   ],
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "list",
+   "say": "Here's how they did it. |The need. |The ugly duckling. |The speed. And |the *cost*. It's a story about steel, speed and the people who'd never done this kind of work before the war.",
+   "title": "The Liberty ships",
+   "points": [
+    "The *need*",
+    "The *ugly duckling*",
+    "The *speed*",
+    "The *cost*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It started before America was even in the war. |The |*need*.",
+   "number": 1,
+   "title": "The need",
+   "line": "1936 to *1941*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Merchant Marine Act of nineteen thirty-six |had already started a new shipbuilding *program*. It would end up producing about fifty-five hundred vessels.",
+   "lines": [
+    "The Merchant",
+    "*Marine Act*"
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "card",
+   "say": "By late nineteen forty, even before the United States entered the war, |the country was making defense *preparations*. War was spreading across Europe, and the Atlantic was dangerous.",
+   "lines": [
+    "Getting",
+    "*ready*"
+   ],
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "photo",
+   "say": "And every cargo ship lost at sea meant cargo that never arrived. The sailors who crewed those ships took the same risks. Britain was an island. It couldn't fight without those ships.",
+   "item": "https://www.loc.gov/item/2017843294/",
+   "caption": "A merchant seaman, New York, 1943"
+  },
+  {
+   "type": "card",
+   "say": "That winter, German U-boats and commerce raiders |were taking a heavy toll on ships at *sea*. Britain needed cargo ships, and it needed them badly.",
+   "lines": [
+    "U-boats",
+    "*at sea*"
+   ],
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "card",
+   "say": "And the Neutrality Act of nineteen thirty-nine |kept American ships out of the war zone, including British *waters*. So American ships couldn't carry the cargo themselves.",
+   "lines": [
+    "Stay",
+    "*out*"
+   ],
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "stat",
+   "say": "So a British trade mission signed up American shipbuilders to build |sixty cargo ships for *Britain*. They were christened the Ocean class.",
+   "kicker": "Ships ordered by Britain",
+   "value": 60,
+   "label": "the Ocean class",
+   "tone": "teal",
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "stat",
+   "say": "Then, on January third, nineteen forty-one, President Roosevelt announced that America would build |two hundred more of its *own*. That was eleven months before Pearl Harbor.",
+   "kicker": "Roosevelt's new ships",
+   "value": 200,
+   "label": "more ships",
+   "tone": "gold",
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "card",
+   "say": "They'd be simple, oil-fired cargo ships, |with the crew's quarters in one house in the middle of the *ship*. Nothing fancy. That's the point. They had to be built quickly, in big numbers.",
+   "lines": [
+    "Simple",
+    "*and fast*"
+   ],
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "photo",
+   "say": "This is what they'd look like on the building ways, with cranes all around them. Rows of them, all the same, all going up at once.",
+   "item": "https://www.loc.gov/item/2017860129/",
+   "caption": "Building Liberty ships, Terminal Island, 1943"
+  },
+  {
+   "type": "card",
+   "say": "The government called them E C twos. |The E stood for *emergency*. They were about the same size as a standard C two cargo ship.",
+   "lines": [
+    "E for",
+    "*emergency*"
+   ],
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "card",
+   "say": "And that first order for two hundred ships |was just the first of five *expansions*. It kept growing. And the yards couldn't slow down.",
+   "lines": [
+    "Just",
+    "*the start*"
+   ],
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the first one off the line. |The |*ugly duckling*.",
+   "number": 2,
+   "title": "The ugly duckling",
+   "line": "*1941*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On September twenty-seventh, nineteen forty-one, |the first Liberty ship was launched. It was named the Patrick *Henry*. Pearl Harbor hadn't happened yet. It was ten weeks away.",
+   "lines": [
+    "The Patrick",
+    "*Henry*"
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "quote",
+   "say": "I think this ship will do us very well. She'll carry a good load.",
+   "text": "I think this ship will do us very well. She'll carry a good load.",
+   "by": "President Franklin Roosevelt",
+   "reader": "man",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "quote",
+   "say": "A real ugly duckling.",
+   "text": "A real ugly duckling.",
+   "by": "President Franklin Roosevelt",
+   "reader": "man",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "photo",
+   "say": "And the name stuck. Here's the bow of a Liberty ship in Baltimore, dressed up for its launching ceremony. But a ship doesn't have to be pretty. It has to float. It has to carry cargo.",
+   "item": "https://www.loc.gov/item/2017851253/",
+   "caption": "A Liberty ship before its launching, 1943"
+  },
+  {
+   "type": "bars",
+   "say": "A Liberty ship was slightly over |four hundred forty-one feet long and |fifty-seven feet *wide*. That's longer than a football field. It's huge.",
+   "title": "Size of a Liberty ship (feet)",
+   "items": [
+    {
+     "label": "Length",
+     "value": 441,
+     "tone": "teal"
+    },
+    {
+     "label": "Width",
+     "value": 57,
+     "tone": "gold"
+    }
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "stat",
+   "say": "It had a |twenty-five hundred horsepower steam engine, good for about eleven *knots*. It wasn't fast. But it was simple. And it worked.",
+   "kicker": "Engine power",
+   "value": 2500,
+   "suffix": " hp",
+   "label": "steam engine",
+   "tone": "red",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "stat",
+   "say": "And each one could carry |ten thousand eight hundred deadweight tons of *cargo*. That's a lot of cargo. Tanks, trucks, food. All in one hull.",
+   "kicker": "Cargo per ship",
+   "value": 10800,
+   "suffix": " tons",
+   "label": "deadweight",
+   "tone": "gold",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "card",
+   "say": "They were among the first ships to be welded together completely, |instead of riveted. That was new. It's faster than riveting.",
+   "lines": [
+    "All",
+    "*welded*"
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "photo",
+   "say": "And welding needed welders. Lots of them. And many of the new welders were women.",
+   "item": "https://www.loc.gov/item/2017852887/",
+   "caption": "A woman arc welder, Baltimore, 1943"
+  },
+  {
+   "type": "card",
+   "say": "The ships were named after famous Americans, |explorers like Daniel Boone and Robert E. *Peary*. Every ship needed a name, and there were thousands of them.",
+   "lines": [
+    "Named for",
+    "*Americans*"
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "photo",
+   "say": "One of them was named for Frederick Douglass. Here's a woman welding on that ship in Baltimore. It was built at the Bethlehem-Fairfield yard.",
+   "item": "https://www.loc.gov/item/2017851706/",
+   "caption": "Welding the Liberty ship Frederick Douglass"
+  },
+  {
+   "type": "stat",
+   "say": "To build them all, the Maritime Commission set up |eighteen new *shipyards*. Eighteen new yards. One ship design. That's how you build thousands.",
+   "kicker": "New shipyards",
+   "value": 18,
+   "label": "for Liberty ships",
+   "tone": "teal",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "card",
+   "say": "And parts were made in every state in the *country*. Steel from one place, engines from another, all coming together on the coast.",
+   "lines": [
+    "Every",
+    "*state*"
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "photo",
+   "say": "Here's one of those yards, the California shipbuilding yards on Terminal Island. It was near Los Angeles, and it was busy around the clock.",
+   "item": "https://www.loc.gov/item/2017860127/",
+   "caption": "Building Liberty ships, Terminal Island, 1943"
+  },
+  {
+   "type": "chapter",
+   "say": "Building one ship wasn't the hard part. Building thousands was. |The |*speed*.",
+   "number": 3,
+   "title": "The speed",
+   "line": "1942 to *1945*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "The man who changed shipbuilding during the war |was Henry J. *Kaiser*.",
+   "lines": [
+    "Henry J.",
+    "*Kaiser*"
+   ],
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "card",
+   "say": "Starting in May nineteen forty-two, his yards used prefabrication. |Big sections were built first, then fitted *together*. It's the assembly line idea. But for something the size of a building.",
+   "lines": [
+    "Build it",
+    "*in pieces*"
+   ],
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "photo",
+   "say": "Cranes lifted those sections into place, piece by piece. Instead of building a ship from the keel up, they were putting it together like a kit.",
+   "item": "https://www.loc.gov/item/2017860128/",
+   "caption": "Building Liberty ships, Terminal Island, 1943"
+  },
+  {
+   "type": "card",
+   "say": "It cut the time and the cost of building a ship. |Building times dropped from several months to just a few *weeks*. And in a war, time's what matters most.",
+   "lines": [
+    "Months to",
+    "*weeks*"
+   ],
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "By nineteen forty-four, the average Liberty ship took |forty-two days to *build*. That's about six weeks, from the first piece of steel to a finished ship.",
+   "kicker": "Average build time, 1944",
+   "value": 42,
+   "label": "days",
+   "tone": "gold",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen forty-two, the John W. Brown was built in |forty-one days at the Bethlehem-Fairfield shipyard in *Baltimore*.",
+   "kicker": "The John W. Brown",
+   "value": 41,
+   "label": "days to build",
+   "tone": "teal",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "card",
+   "say": "It was launched on Labor Day, September seventh, nineteen forty-*two*. Today, it's one of the few Liberty ships still afloat.",
+   "lines": [
+    "Labor",
+    "*Day*"
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "photo",
+   "say": "The Bethlehem-Fairfield yard ran around the clock. This sign saluted the defense workers of the night shift. They didn't stop. Day and night.",
+   "item": "https://www.loc.gov/item/2017851060/",
+   "caption": "A salute to the night shift, Baltimore, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "And security was tight. Every employee had to display a badge. Nobody got in without one.",
+   "item": "https://www.loc.gov/item/2017851061/",
+   "caption": "Badge sign, Bethlehem-Fairfield, 1943"
+  },
+  {
+   "type": "card",
+   "say": "On the West Coast, Kaiser's four yards in Richmond, California, |became the most important shipbuilding operation on that *coast*. Richmond was picked because of its deepwater port, developed in nineteen twenty-nine.",
+   "lines": [
+    "Richmond",
+    "*California*"
+   ],
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "card",
+   "say": "Richmond's first yard was run at first by the Todd-California Shipbuilding *Corporation*, |and later by Kaiser's Permanente Metals. Before long, Kaiser's people were running all four.",
+   "lines": [
+    "Kaiser",
+    "*takes over*"
+   ],
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "stat",
+   "say": "During the war, the Richmond yards built |seven hundred forty-seven *ships*. That's more than a ship every two days, for four years.",
+   "kicker": "Ships built at Richmond",
+   "value": 747,
+   "label": "during the war",
+   "tone": "gold",
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "bars",
+   "say": "That included |five hundred nineteen Liberty ships, about a fifth of the country's total, and |one hundred forty-two Victory *ships*. The Victory ships were designed to replace the Liberty ships after nineteen forty-three.",
+   "title": "Built at Richmond",
+   "items": [
+    {
+     "label": "Liberty ships",
+     "value": 519,
+     "tone": "teal"
+    },
+    {
+     "label": "Victory ships",
+     "value": 142,
+     "tone": "gold"
+    }
+   ],
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "card",
+   "say": "To find enough workers, the yards recruited women, African Americans |and workers from out of *state*. The yards needed every pair of hands they could get.",
+   "lines": [
+    "A new",
+    "*workforce*"
+   ],
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "photo",
+   "say": "Women rode to the Richmond yards every day. Some were welders. Some were scalers.",
+   "item": "https://www.loc.gov/item/2017860131/",
+   "caption": "Women riding to the Richmond yards, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "This is Josie Lucille Owens, a welder-trainee at the Kaiser yards in Richmond. She was helping to build a Liberty ship.",
+   "item": "https://www.loc.gov/item/2017854462/",
+   "caption": "Welder-trainee Josie Lucille Owens, 1943"
+  },
+  {
+   "type": "card",
+   "say": "Jobs were split into narrow specialties, so new workers could move up fast. |The boilermaker trade alone had more than seventeen job *classifications*. You didn't have to learn everything. You learned one thing. You did it well.",
+   "lines": [
+    "Seventeen",
+    "*job types*"
+   ],
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "photo",
+   "say": "And this is Eastine Cowner. She'd been a waitress before the war. Now she was a scaler, helping to build a Liberty ship.",
+   "item": "https://www.loc.gov/item/2017854464/",
+   "caption": "Eastine Cowner, scaler, Richmond, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "The government's caption on this photo says she was one of a thousand skilled Black women working at the Kaiser yards.",
+   "item": "https://www.loc.gov/item/2017854465/",
+   "caption": "Kaiser shipyards, Richmond, 1943"
+  },
+  {
+   "type": "card",
+   "say": "And the yards helped with the rest of life too, |with housing, transportation and child *care*. If you wanted people working around the clock, you couldn't ignore the rest of their lives.",
+   "lines": [
+    "Housing",
+    "*and child care*"
+   ],
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "photo",
+   "say": "In Houston, the Maritime Commission ran buses to carry shipyard workers to the job. Gas and tires were rationed, so getting people to the yards was a job in itself.",
+   "item": "https://www.loc.gov/item/2017853751/",
+   "caption": "Maritime Commission bus, Houston, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "In Baltimore, women welders worked side by side in the fabricating shops. A few years earlier, jobs like these were almost always held by men.",
+   "item": "https://www.loc.gov/item/2017851111/",
+   "caption": "Women welders, fabricating shop, 1943"
+  },
+  {
+   "type": "card",
+   "say": "Kaiser's shipyards became the most productive in the world, |employing tens of thousands of *workers*. And they hired people who'd been shut out of jobs like these before.",
+   "lines": [
+    "The most",
+    "*productive*"
+   ],
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "Shipyards all over the South were hiring too, like this one in Beaumont, Texas. She's working at the Pennsylvania shipyards there.",
+   "item": "https://www.loc.gov/item/2017856282/",
+   "caption": "Woman welder, Beaumont, Texas, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "And Black workers built the ships alongside everyone else. The war needed everyone, and the shipyards hired them.",
+   "item": "https://www.loc.gov/item/2017851234/",
+   "caption": "Shipyard worker, Bethlehem-Fairfield, 1943"
+  },
+  {
+   "type": "card",
+   "say": "By late nineteen forty-two, the Richmond yards had |twenty-seven graving basins and dry *docks*. Each one could hold a ship while it was being built.",
+   "lines": [
+    "Twenty-seven",
+    "*docks*"
+   ],
+   "source": "National Park Service, Historic Richmond Shipyards"
+  },
+  {
+   "type": "photo",
+   "say": "Every launching was a ceremony. Here's a speaker from the Maritime Commission at a launching in Baltimore.",
+   "item": "https://www.loc.gov/item/2017851138/",
+   "caption": "Maritime Commission speaker at a launching"
+  },
+  {
+   "type": "chapter",
+   "say": "But somebody had to sail them, through enemy waters. |The |*cost*.",
+   "number": 4,
+   "title": "The cost",
+   "line": "1941 to *1945*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "The Liberty ships were crewed by the merchant marine, civilian sailors like this man in New York. They weren't in the Navy. But they didn't face any less danger.",
+   "item": "https://www.loc.gov/item/2017843285/",
+   "caption": "A merchant seaman, New York, 1943"
+  },
+  {
+   "type": "stat",
+   "say": "Nearly |a quarter of a million volunteer merchant mariners served during the *war*.",
+   "kicker": "Merchant mariners",
+   "value": 250000,
+   "label": "nearly",
+   "tone": "teal",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "stat",
+   "say": "More than |nine thousand of them *died*.",
+   "kicker": "Mariners killed",
+   "value": 9000,
+   "label": "more than",
+   "tone": "red",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "photo",
+   "say": "When they died at home, some got a military funeral, like this merchant seaman. Honor guards carried the flag, the same as for any soldier.",
+   "item": "https://www.loc.gov/item/2017856522/",
+   "caption": "Military funeral for a merchant seaman"
+  },
+  {
+   "type": "stat",
+   "say": "That's |three point nine percent, a higher share of deaths than any branch of the armed *forces*. It's one of the most dangerous jobs of the whole war.",
+   "kicker": "Share of mariners killed",
+   "value": 3.9,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "higher than any service",
+   "tone": "red",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "stat",
+   "say": "About |two hundred Liberty ships were lost during the war, to enemy action, weather and *accidents*. Out of nearly three thousand built.",
+   "kicker": "Liberty ships lost",
+   "value": 200,
+   "label": "about",
+   "tone": "red",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "card",
+   "say": "Some were turned into troop transports, |carrying up to four hundred fifty soldiers at a *time*. So the same plain cargo ship could carry soldiers as well as supplies.",
+   "lines": [
+    "Four hundred",
+    "*fifty soldiers*"
+   ],
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "card",
+   "say": "The Jeremiah O'Brien supported the D-Day invasions, |ferrying supplies between Britain and Normandy eleven *times*. It's still afloat today. You can visit it in San Francisco.",
+   "lines": [
+    "Eleven",
+    "*trips*"
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "photo",
+   "say": "New sailors trained hard. These cadets in San Mateo, California, are learning to tie knots. Every new ship needed a crew. And they didn't have long to learn.",
+   "item": "https://www.loc.gov/item/2017872138/",
+   "caption": "Merchant Marine cadets, San Mateo, 1943"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen forty-four, a faster ship took over. |The first Victory ship was launched on February twenty-eighth, nineteen forty-*four*. It was named the United Victory.",
+   "lines": [
+    "The Victory",
+    "*ship*"
+   ],
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "About |five hundred thirty-four Victory ships were built between nineteen forty-four and nineteen forty-*six*. They were longer, at about four hundred fifty-five feet, and they were faster.",
+   "kicker": "Victory ships built",
+   "value": 534,
+   "label": "about",
+   "tone": "gold",
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "By nineteen forty-five, the Maritime Commission had built more than |six thousand vessels *in all*. Including more than twenty-six hundred Liberty ships.",
+   "kicker": "Ships built, all types",
+   "value": 6000,
+   "label": "more than",
+   "tone": "teal",
+   "source": "U.S. Maritime Administration, Emergency Shipbuilding Program"
+  },
+  {
+   "type": "quote",
+   "say": "American merchant shipyards have built four ships for every prewar ship we had.",
+   "text": "American merchant shipyards have built four ships for every prewar ship we had.",
+   "by": "War Shipping Administration, 1945",
+   "reader": "woman",
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "photo",
+   "say": "And none of it happened without the people in the yards. They came from all over the country.",
+   "item": "https://www.loc.gov/item/2017851181/",
+   "caption": "Shipyard workers, Bethlehem-Fairfield, 1943"
+  },
+  {
+   "type": "card",
+   "say": "The Patrick Henry, the very first Liberty ship, |was sent to the scrap yard in October nineteen fifty-*eight*. It had done its job. It had carried the war across the ocean.",
+   "lines": [
+    "Scrapped",
+    "*1958*"
+   ],
+   "source": "National Park Service, Liberty Ships and Victory Ships, America's Lifeline in War"
+  },
+  {
+   "type": "card",
+   "say": "But a few survived. You can still visit the John W. Brown in Baltimore |and the Jeremiah O'Brien in San *Francisco*. The Red Oak Victory is still in Richmond, too.",
+   "lines": [
+    "Still",
+    "*afloat*"
+   ],
+   "source": "National Park Service, Ships from the Home Front"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen forty-one, the Patrick Henry is launched. |Nineteen forty-two, prefabrication begins. |Nineteen forty-four, the Victory ships arrive. And |nineteen forty-five, the war *ends*.",
+   "title": "The Liberty ships, start to finish",
+   "events": [
+    {
+     "year": "1941",
+     "text": "First Liberty"
+    },
+    {
+     "year": "1942",
+     "text": "Prefab begins"
+    },
+    {
+     "year": "1944",
+     "text": "Victory ships"
+    },
+    {
+     "year": "1945",
+     "text": "War ends"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Simple designs scale. |New workers can learn fast. And |speed can win a *war*. The Liberty ships taught all three, and the whole world felt the result.",
+   "title": "Three lessons from the Liberty ships",
+   "points": [
+    "Simple *scales*",
+    "Workers *learn fast*",
+    "Speed *wins*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "An ugly duckling, built by people from all over the country. And they built them faster than anyone thought possible.",
+   "item": "https://www.loc.gov/item/2017853267/",
+   "caption": "Shipyard workers, Bethlehem-Fairfield, 1943"
+  }
+ ]
+}

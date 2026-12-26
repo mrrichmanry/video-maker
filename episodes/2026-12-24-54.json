@@ -1,0 +1,764 @@
+{
+ "title": "In 1943, Americans Needed Coupons to Buy Sugar, Shoes and Gas",
+ "description": "During World War II, the Office of Price Administration rationed tires, gasoline, cars, bicycles, sugar, coffee, meat, canned food, fats and shoes. Tires came first, in January 1942. Most drivers got an A sticker worth 2 to 4 gallons of gas a week, and the Victory Speed was 35 mph. Sugar was the first food rationed and the last to come off the list, in June 1947. By the end of the war, more than 100,000 volunteers ran about 5,600 local rationing boards.\n\nSources: National Park Service articles on food and non-food rationing on the World War II home front.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "World War II",
+  "rationing",
+  "home front",
+  "ration book",
+  "Office of Price Administration",
+  "victory garden",
+  "gas rationing",
+  "American history"
+ ],
+ "thumb": [
+  "Rationed",
+  "1943"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017857391/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "It's nineteen forty-three in Washington, and a crowd is waiting for a shoe store to open. Some have been waiting a while. Nobody's surprised.",
+   "item": "https://www.loc.gov/item/2017857391/",
+   "caption": "Waiting for a shoe store to open, 1943",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "They aren't there for a sale. |They're there because their shoe coupon is about to *expire*. If they don't use it today, it's gone, and so is their chance at a new pair of shoes.",
+   "lines": [
+    "The coupon",
+    "*expires*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "During the Second World War, Americans needed government coupons to buy shoes, sugar, coffee, meat, gas and even tires. It wasn't optional. And it didn't end quickly. It went on for years.",
+   "item": "https://www.loc.gov/item/2017850484/",
+   "caption": "Line at a rationing board, New Orleans, 1943"
+  },
+  {
+   "type": "stat",
+   "say": "By the end of the war, more than |one hundred thousand volunteers were running the whole *program*. Most of them were ordinary people in their own towns, deciding what their neighbors could buy.",
+   "kicker": "Rationing volunteers",
+   "value": 100000,
+   "label": "more than",
+   "tone": "gold",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it worked, one item at a time. |The tires. |The gas. |The sugar. And |the *points*.",
+   "title": "Rationing in America",
+   "points": [
+    "The *tires*",
+    "The *gas*",
+    "The *sugar*",
+    "The *points*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It started with the thing America needed most for war. |The |*tires*.",
+   "number": 1,
+   "title": "The tires",
+   "line": "1941 to *1945*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "When the war came, America's rubber stockpile was only enough for |a single year in *peacetime*. And a war uses a lot more rubber than peacetime does.",
+   "lines": [
+    "One year",
+    "*of rubber*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "And the military needed a lot of it. A single battleship took more than |seventy-five tons of *rubber*. Planes needed it. So did trucks.",
+   "kicker": "Rubber in one battleship",
+   "value": 75,
+   "suffix": " tons",
+   "label": "more than",
+   "tone": "red",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "Back home, about three quarters of all the rubber in the country |went into car *tires*. So if the military was going to get its rubber, the place to find it was on the family car.",
+   "kicker": "Rubber used for tires",
+   "value": 75,
+   "suffix": "%",
+   "label": "about",
+   "tone": "gold",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "So in the middle of December nineteen forty-one, |the government stopped the sale of tires *completely*. Not rationed. Stopped. You couldn't buy one at any price.",
+   "lines": [
+    "No more",
+    "*tires*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "And on January fifth, nineteen forty-two, |tire rationing began. Tires were the very first thing *rationed*. Everything else came after.",
+   "lines": [
+    "First on",
+    "*the list*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "Every county had a rationing board to decide who got one. Here's the chairman of the tire rationing board in Williams County, North Dakota. If you wanted new tires, you had to make your case to people like him.",
+   "item": "https://www.loc.gov/item/2017814588/",
+   "caption": "Tire board chairman, North Dakota, 1942"
+  },
+  {
+   "type": "stat",
+   "say": "And there was a limit on how many you could keep. |Five tires per *car*. Four on the car and one spare. That's it.",
+   "kicker": "Tires you could keep",
+   "value": 5,
+   "label": "four on the car, one spare",
+   "tone": "teal",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "If you had more than five, |you couldn't get your gas ration until you'd turned the extras *in*. The government didn't just ask nicely. It used the gas ration to make people give up their tires.",
+   "lines": [
+    "Turn in",
+    "*the extras*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "People hunted for old rubber everywhere. This Standard Oil truck was used in a rubber scrap drive near Detroit. Old hoses, boots, toys and garden mats all went into the pile.",
+   "item": "https://www.loc.gov/item/2017826063/",
+   "caption": "Truck in a rubber scrap drive, Detroit, 1942"
+  },
+  {
+   "type": "photo",
+   "say": "In Washington, the rubber piled up in a junk company's warehouse. It's a lot of rubber. It still wasn't enough.",
+   "item": "https://www.loc.gov/item/2017825361/",
+   "caption": "Rubber scrap in a Washington warehouse, 1942"
+  },
+  {
+   "type": "card",
+   "say": "And a tire back then didn't last long. |Under normal use, it was good for about two *years*. So every mile you drove was a mile you couldn't get back.",
+   "lines": [
+    "Two years",
+    "*at best*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "chapter",
+   "say": "Tires were only half the problem. |The |*gas*.",
+   "number": 2,
+   "title": "The gas",
+   "line": "1942 to *1945*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Gas rationing began on the East Coast in the middle of May, nineteen forty-*two*.",
+   "lines": [
+    "East Coast",
+    "*first*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "By December nineteen forty-two, |it had spread to the whole *country*.",
+   "lines": [
+    "Then",
+    "*everywhere*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "The point wasn't really to save gas. It was to save rubber, by keeping cars off the road. There was oil. There just wasn't rubber, and every mile wore down a tire.",
+   "item": "https://www.loc.gov/item/2017818564/",
+   "caption": "Gas station in Tracy, California, 1942"
+  },
+  {
+   "type": "card",
+   "say": "Every car got a sticker on the windshield. |And the letter on it decided how much gas you could *buy*. Everyone on the street could see which one you had.",
+   "lines": [
+    "A, B, C",
+    "*or X*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "bars",
+   "say": "Most drivers got an A sticker, good for |two to four gallons a week. A long commute to work got you a B sticker, |eight to ten *gallons*. Two to four gallons doesn't get you very far, and it had to last the whole week.",
+   "title": "Gallons a week, top of range",
+   "items": [
+    {
+     "label": "A sticker",
+     "value": 4,
+     "tone": "teal"
+    },
+    {
+     "label": "B sticker",
+     "value": 10,
+     "tone": "gold"
+    }
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "C stickers went to people with certain critical jobs, |and they could buy as much gas as they *needed*. Doctors and mail carriers, for example.",
+   "lines": [
+    "C for",
+    "*critical*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "And then there was the X sticker. |No limit at all. It went to *VIPs*. And people grumbled about who got them.",
+   "lines": [
+    "X for",
+    "*VIPs*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "So the gas station attendant had to check every car before he filled it up. No sticker, no gas. And you needed your coupons too.",
+   "item": "https://www.loc.gov/item/2017834270/",
+   "caption": "Gas attendant, Pennsylvania Turnpike, 1942"
+  },
+  {
+   "type": "stat",
+   "say": "And the back of each sticker had a reminder. Keep it under |thirty-five miles an *hour*. They called it the Victory Speed.",
+   "kicker": "The Victory Speed",
+   "value": 35,
+   "suffix": " mph",
+   "label": "the limit",
+   "tone": "red",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "Driving slower saved rubber. |A tire wore out twice as fast at sixty miles an *hour*. It saved gas too. That's a bonus.",
+   "lines": [
+    "Slow down",
+    "*save rubber*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "So people shared rides. These farmers in Montgomery County, Maryland, are sharing one car on market day. It was a lot cheaper than driving alone, and it saved a lot of rubber.",
+   "item": "https://www.loc.gov/item/2017839122/",
+   "caption": "Farmers sharing a car, Maryland, 1942"
+  },
+  {
+   "type": "photo",
+   "say": "And these men in Greenbelt, Maryland, took turns driving each other to work in Washington. One car, several riders, and everyone took a turn behind the wheel.",
+   "item": "https://www.loc.gov/item/2017832199/",
+   "caption": "Greenbelt men share cars to work, 1942"
+  },
+  {
+   "type": "card",
+   "say": "In February nineteen forty-two, |the government stopped making and selling new cars for *civilians*. The factories were building tanks and planes instead. If your car broke down, you kept fixing it.",
+   "lines": [
+    "No new",
+    "*cars*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "And every month, drivers had to buy a new tax stamp, costing as much as |five *dollars*. That's roughly seventy-six dollars in twenty twenty-three money, every single month.",
+   "kicker": "Monthly car tax stamp",
+   "value": 5,
+   "prefix": "$",
+   "label": "up to",
+   "tone": "gold",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "bars",
+   "say": "In nineteen forty-one, about |eighty-eight percent of households had a car. By nineteen forty-five, it was down to about |seventy-*three*. Some people simply gave up on owning a car at all.",
+   "title": "Households with a car",
+   "items": [
+    {
+     "label": "1941",
+     "value": 88,
+     "tone": "teal"
+    },
+    {
+     "label": "1945",
+     "value": 73,
+     "tone": "red"
+    }
+   ],
+   "suffix": "%",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "Downtown Washington was still full of parked cars, even after tire and gas rationing had started. Rationing didn't empty the roads overnight, but it slowed them down.",
+   "item": "https://www.loc.gov/item/2017822317/",
+   "caption": "Downtown parking after rationing, 1942"
+  },
+  {
+   "type": "card",
+   "say": "Even bicycles were rationed, |from July nineteen forty-two to September nineteen forty-*five*. Thousands of people rode them to their war jobs, and there weren't ever enough to go around.",
+   "lines": [
+    "Even",
+    "*bicycles*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "The new Victory bikes were made with less metal. They could weigh no more than |thirty-one *pounds*. About a third lighter than the bikes people rode before the war.",
+   "kicker": "Victory bike weight",
+   "value": 31,
+   "suffix": " lb",
+   "label": "no more than",
+   "tone": "teal",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "Gas rationing finally ended in August nineteen forty-*five*. Drivers could finally fill up as often as they liked.",
+   "lines": [
+    "Gas rationing",
+    "*ends*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "chapter",
+   "say": "Now for the kitchen. |The |*sugar*.",
+   "number": 3,
+   "title": "The sugar",
+   "line": "1942 to *1947*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Sugar was the first food to be rationed, |in May nineteen forty-*two*.",
+   "lines": [
+    "The first",
+    "*food*"
+   ],
+   "source": "National Park Service, Sugar: The First and Last Food Rationed on the WWII Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "To get sugar, you had to register first. This line in Detroit is waiting to sign up for sugar rationing books. Lines like this one showed up all over the country.",
+   "item": "https://www.loc.gov/item/2017844430/",
+   "caption": "Signing up for sugar books, Detroit, 1942"
+  },
+  {
+   "type": "photo",
+   "say": "Families signed up at local schools. Here's an applicant getting her sugar rationing card in Washington.",
+   "item": "https://www.loc.gov/item/2017825494/",
+   "caption": "Getting a sugar ration card, Washington, 1942"
+  },
+  {
+   "type": "stat",
+   "say": "At first, each person was allowed |twenty-six pounds of sugar a *year*.",
+   "kicker": "Sugar per person",
+   "value": 26,
+   "suffix": " lb",
+   "label": "per year, at first",
+   "tone": "gold",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "This is what the card looked like, with its rows of stamps. Tear one out, and you could buy your share. Lose the card, and you were out of luck.",
+   "item": "https://www.loc.gov/item/2017825490/",
+   "caption": "Sugar rationing card with stamps, 1942"
+  },
+  {
+   "type": "card",
+   "say": "That works out to about half a pound a week. |And it got *smaller*.",
+   "lines": [
+    "Half a pound",
+    "*a week*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "By nineteen forty-five, the ration went as low as |four and a half ounces a *week*. That's barely enough for a cake,",
+   "kicker": "Sugar per person, 1945",
+   "value": 4.5,
+   "suffix": " oz",
+   "decimals": 1,
+   "label": "per week",
+   "tone": "red",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "It wasn't always smooth. In Escambia Farms, Florida, a man tries to argue it out with the sugar ration board. The boards had the final say, and not everyone liked it.",
+   "item": "https://www.loc.gov/item/2017822585/",
+   "caption": "Arguing with the sugar board, Florida, 1942"
+  },
+  {
+   "type": "photo",
+   "say": "In Taos, New Mexico, people lined up to sign up for sugar and food rationing. Every town had to do the same thing, big or small.",
+   "item": "https://www.loc.gov/item/2017847024/",
+   "caption": "Signing up for rationing, Taos, 1943"
+  },
+  {
+   "type": "card",
+   "say": "Then came coffee. |It was rationed from November nineteen forty-two to July nineteen forty-*three*. Americans love their coffee. That one hurt.",
+   "lines": [
+    "Then",
+    "*coffee*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "At first you got one pound of coffee every five weeks. Soon it was |one pound every six *weeks*. People stretched it as far as it would go.",
+   "kicker": "Coffee per person",
+   "value": 1,
+   "suffix": " lb",
+   "label": "every six weeks",
+   "tone": "gold",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "And sugar was also the last food to come off the list. |It stayed rationed until June nineteen forty-*seven*. That's long after the war.",
+   "lines": [
+    "Last off",
+    "*1947*"
+   ],
+   "source": "National Park Service, Sugar: The First and Last Food Rationed on the WWII Home Front"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the government added almost everything else. |The |*points*.",
+   "number": 4,
+   "title": "The points",
+   "line": "1943 to *1945*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In March nineteen forty-three, |more than three hundred processed foods went on the ration *list*.",
+   "lines": [
+    "Three hundred",
+    "*foods*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "To get them, everyone needed a new book. These University of Wisconsin students are registering for ration book number two. It was a lot of paperwork, for a lot of people.",
+   "item": "https://www.loc.gov/item/2017846378/",
+   "caption": "Registering for ration book two, 1943"
+  },
+  {
+   "type": "card",
+   "say": "This time it wasn't just stamps. |It was points, and every food had a *price* in points. A can of peaches cost money and points. If you ran out of points, it didn't matter how much money you had.",
+   "lines": [
+    "Prices",
+    "*in points*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "Each person got |forty-eight blue points a month, for canned and processed *food*.",
+   "kicker": "Blue points a month",
+   "value": 48,
+   "label": "per person",
+   "tone": "teal",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "So a family of four had |one hundred ninety-two blue points to *share*. They had to decide together what was worth spending them on.",
+   "kicker": "Family of four",
+   "value": 192,
+   "label": "blue points a month",
+   "tone": "teal",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "And the grocer had to keep track of it all. Here's a store in San Augustine, Texas. Every sale now came with a second price, in points, on top of the money.",
+   "item": "https://www.loc.gov/item/2017852505/",
+   "caption": "Grocery store, San Augustine, Texas, 1943"
+  },
+  {
+   "type": "card",
+   "say": "Meat and canned fish went on the list in March nineteen forty-*three* as well. |So did cheese, canned milk and fats.",
+   "lines": [
+    "Meat",
+    "*too*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "For those, each person got |sixty-four red points a *month*. Red points covered meat, cheese, butter and fats.",
+   "kicker": "Red points a month",
+   "value": 64,
+   "label": "per person",
+   "tone": "red",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "Butter needed more points than margarine. |So a lot of families switched to *margarine*.",
+   "lines": [
+    "Butter",
+    "*costs more*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "But margarine couldn't be sold yellow. |It came with a packet of yellow dye you mixed in *yourself*.",
+   "lines": [
+    "Mix in",
+    "*the color*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "At the butcher's counter, any meat that was rationed now cost points as well as money.",
+   "item": "https://www.loc.gov/item/2017857749/",
+   "caption": "Arcade butcher shop, Washington, 1943"
+  },
+  {
+   "type": "bars",
+   "say": "The military needed canned fish too. In nineteen forty-three, it took |eighty percent of the canned sardines and mackerel, and |sixty percent of the canned *salmon*. It was easy to ship, and it didn't spoil.",
+   "title": "Canned fish taken by the military, 1943",
+   "items": [
+    {
+     "label": "Sardines and mackerel",
+     "value": 80,
+     "tone": "red"
+    },
+    {
+     "label": "Salmon",
+     "value": 60,
+     "tone": "gold"
+    }
+   ],
+   "suffix": "%",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "Then there was the grease from your frying pan. |The government wanted it back, because fats made glycerin, a key ingredient in *explosives*. You took it to your butcher, and the military still never had enough of it.",
+   "lines": [
+    "Save",
+    "*your fat*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "Here's part of the fat salvage campaign in New York.",
+   "item": "https://www.loc.gov/item/2017867489/",
+   "caption": "Fat salvage campaign, New York, 1942"
+  },
+  {
+   "type": "stat",
+   "say": "In December nineteen forty-three, every pound of waste fat you turned in |got you two red *points*. Plus four cents in cash. That's a real reason to save your grease.",
+   "kicker": "Per pound of waste fat",
+   "value": 2,
+   "label": "red points, plus four cents",
+   "tone": "gold",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "And tin cans were saved too. Here's a pile of them in San Francisco, waiting to be stripped of their tin. The tin was taken off and used again.",
+   "item": "https://www.loc.gov/item/2017860137/",
+   "caption": "Salvaged tin cans, San Francisco, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "Children brought in scrap of every kind. These kids in Chicago are carrying theirs to a civilian defense office. Metal, paper, rubber and rags all counted.",
+   "item": "https://www.loc.gov/item/2017871756/",
+   "caption": "Children bring in scrap, Chicago, 1942"
+  },
+  {
+   "type": "card",
+   "say": "And millions planted their own food, so they'd need fewer points. |People called them victory *gardens*. Backyards, empty lots and city parks all turned into gardens.",
+   "lines": [
+    "Victory",
+    "*gardens*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "One victory gardener in Washington plowed almost two acres with this hand plow. That's a lot of work, by hand.",
+   "item": "https://www.loc.gov/item/2017861290/",
+   "caption": "Victory gardener's hand plow, D.C., 1943"
+  },
+  {
+   "type": "chapter",
+   "say": "And then there were the shoes. |The |*shoes*.",
+   "number": 5,
+   "title": "The shoes",
+   "line": "1943 to *1945*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On February seventh, nineteen forty-three, with only a couple of days' notice, |leather shoes joined the ration *list*. There was barely time to get to the store.",
+   "lines": [
+    "Shoes",
+    "*rationed*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen forty-three, each person got |three shoe coupons for the *year*.",
+   "kicker": "Shoe coupons a year",
+   "value": 3,
+   "label": "per person",
+   "tone": "teal",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "Leather ran short. |So in March nineteen forty-four, it went down to two pairs a *year*.",
+   "lines": [
+    "Down to",
+    "*two pairs*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "Which brings us back to that Washington shoe store, crowded on the last day that coupon number seventeen could be used. You didn't want to waste one.",
+   "item": "https://www.loc.gov/item/2017857404/",
+   "caption": "Shoe store on coupon 17's last day, 1943"
+  },
+  {
+   "type": "photo",
+   "say": "The store even put up a sign about it. Crowds like this showed up every time a coupon was about to run out.",
+   "item": "https://www.loc.gov/item/2017857385/",
+   "caption": "Sign on a Washington shoe store, 1943"
+  },
+  {
+   "type": "card",
+   "say": "Typewriters were rationed. So were cooking stoves. |And so was fuel oil to heat your *house*. Coal was rationed too, from September nineteen forty-three.",
+   "lines": [
+    "Even",
+    "*typewriters*"
+   ],
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "quote",
+   "say": "All fuel is scarce, plan for winter now!",
+   "text": "All fuel is scarce, plan for winter now!",
+   "by": "Government poster, 1945",
+   "reader": "woman",
+   "source": "National Park Service, Rationing of Non-Food Items on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "And keeping it all honest fell to ordinary people. Here's a meeting of the rationing board in San Augustine, Texas. They heard every complaint and every hard-luck story, and they had to say no a lot.",
+   "item": "https://www.loc.gov/item/2017852664/",
+   "caption": "Rationing board meeting, San Augustine, 1943"
+  },
+  {
+   "type": "stat",
+   "say": "Across the country, the program ran through about |five thousand six hundred local *boards*. They weren't run from Washington. They were run by people from the neighborhood.",
+   "kicker": "Local rationing boards",
+   "value": 5600,
+   "label": "about",
+   "tone": "gold",
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "photo",
+   "say": "Volunteers like this woman in New York did the checking, store by store. They didn't get paid for it.",
+   "item": "https://www.loc.gov/item/2017867488/",
+   "caption": "A war effort volunteer, New York, 1942"
+  },
+  {
+   "type": "card",
+   "say": "The government printed five ration books. |But only four were ever *issued*.",
+   "lines": [
+    "Five printed",
+    "*four issued*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "card",
+   "say": "Book five was printed in nineteen forty-five. |Then the war ended, and nobody ever needed *it*. Gas, fuel oil and canned food all came off the list that August.",
+   "lines": [
+    "Never",
+    "*needed*"
+   ],
+   "source": "National Park Service, Food Rationing on the World War II Home Front"
+  },
+  {
+   "type": "timeline",
+   "say": "|Nineteen forty-two, tires, gas and sugar. |Nineteen forty-three, meat, canned food and shoes. |Nineteen forty-five, most rationing ends. And |nineteen forty-seven, the last of the sugar *ration*.",
+   "title": "Rationing, start to finish",
+   "events": [
+    {
+     "year": "1942",
+     "text": "Tires, gas, sugar"
+    },
+    {
+     "year": "1943",
+     "text": "Meat, food, shoes"
+    },
+    {
+     "year": "1945",
+     "text": "Most of it ends"
+    },
+    {
+     "year": "1947",
+     "text": "Sugar ends"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Scarcity has to be shared somehow. |Prices weren't allowed to do it, so coupons did. And |it only worked because millions of people *went along*. It wasn't loved, but it worked.",
+   "title": "Three lessons from rationing",
+   "points": [
+    "Scarcity gets *shared*",
+    "Coupons, *not prices*",
+    "It took *everyone*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "It was the biggest shopping list the government ever wrote. And for a few years, every family in America had to live by it.",
+   "item": "https://www.loc.gov/item/2017857382/",
+   "caption": "Waiting for a shoe store, Washington, 1943"
+  }
+ ]
+}

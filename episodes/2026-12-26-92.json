@@ -1,0 +1,625 @@
+{
+ "title": "There Was a Hole in the Sky. Then the Whole World Agreed to Fix It.",
+ "style": "clean",
+ "hook": "flashforward",
+ "description": "In 1985, British scientists in Antarctica found a hole in the ozone layer. From NASA, NOAA and EPA records: the spray-can chemicals behind it, the 1987 Montreal Protocol that every country signed, the record hole of 2006, the slow recovery, and NASA's model of the world we avoided.",
+ "tags": [
+  "ozone layer",
+  "ozone hole",
+  "Montreal Protocol",
+  "CFCs",
+  "science",
+  "NASA",
+  "Antarctica",
+  "climate",
+  "environment",
+  "history"
+ ],
+ "pronounce": {
+  "Molina": "moʊlˈinə",
+  "Rowland": "ɹˈoʊlənd",
+  "Dobson": "dˈɑbsən",
+  "Shanklin": "ʃˈæŋklɪn",
+  "Punta Arenas": "pˈuntə əɹˈeɪnəs",
+  "stratosphere": "stɹˈætəsfɪɹ"
+ },
+ "thumb": [
+  "A Hole",
+  "in the Sky"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Maximum_Ozone_Hole_Area_for_1985.jpg",
+ "links": [
+  {
+   "name": "NASA Ozone Watch: Ozone hole history",
+   "url": "https://ozonewatch.gsfc.nasa.gov/facts/history_SH.html"
+  },
+  {
+   "name": "NASA: From Discovery, to Solution, to Evolution",
+   "url": "https://www.nasa.gov/topics/earth/features/ozone-history.html"
+  },
+  {
+   "name": "NASA Knows: The Ozone Hole",
+   "url": "https://science.nasa.gov/earth/explore/nasa-knows-the-ozone-hole/"
+  },
+  {
+   "name": "NASA Earth Observatory: Ozone Hole Continues Healing in 2024",
+   "url": "https://science.nasa.gov/earth/earth-observatory/ozone-hole-continues-healing-in-2024-153523/"
+  },
+  {
+   "name": "Newman et al., NASA: What would have happened to the ozone layer",
+   "url": "https://ntrs.nasa.gov/api/citations/20080045511/downloads/20080045511.pdf"
+  },
+  {
+   "name": "EPA: Health and environmental effects of ozone depletion",
+   "url": "https://www.epa.gov/ozone-layer-protection/health-and-environmental-effects-ozone-layer-depletion"
+  },
+  {
+   "name": "EPA: The Montreal Protocol",
+   "url": "https://www.epa.gov/ozone-layer-protection/international-actions-montreal-protocol-substances-deplete-ozone-layer"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Picture a summer day in Washington, D C, in twenty sixty five. You step outside without sunscreen. |And in about five minutes, you've got a *sunburn*.",
+   "lines": [
+    "Sunburn",
+    "*in 5 minutes*"
+   ],
+   "source": "Newman et al., NASA, World Avoided"
+  },
+  {
+   "type": "stat",
+   "say": "That's not science fiction. It's what a NASA model showed for a world that never banned the chemicals eating the ozone layer. A midsummer U V index above |thirty. And sunburn in five minutes, not *fifteen*.",
+   "kicker": "UV index, D.C., 2065",
+   "value": 30,
+   "prefix": ">",
+   "label": "in NASA's world-without-a-ban model",
+   "tone": "red",
+   "source": "Newman et al., NASA, World Avoided"
+  },
+  {
+   "type": "photo",
+   "say": "It never happened, because in the nineteen eighties, the whole world did something it almost never does. It agreed. |And it started with numbers nobody believed, from the bottom of the *planet*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Maximum_Ozone_Hole_Area_for_1985.jpg",
+   "caption": "The ozone hole, October 1985, NASA",
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the hole in the sky, and how the world fixed it, from NASA, NOAA and the E P A.",
+   "text": "The Hole in the Sky",
+   "line": "1974 to now"
+  },
+  {
+   "type": "chapter",
+   "say": "First, a quick look at the thing we almost lost. You've never seen it, but you've been using it your whole life. |Chapter one. |The *shield*.",
+   "number": 1,
+   "title": "The Shield",
+   "line": "*1974*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Ozone's a molecule made of three oxygen atoms. NASA says the ozone layer sits in the stratosphere, about seven to thirty one miles above your *head*. Way higher than any plane you've ever been on.",
+   "lines": [
+    "Three oxygen",
+    "*atoms*"
+   ],
+   "source": "NASA Knows: The Ozone Hole"
+  },
+  {
+   "type": "card",
+   "say": "And it's got one very big job. The E P A says stratospheric ozone blocks most of the sun's U V B radiation from reaching the ground. |The stuff that gives you a *sunburn*.",
+   "lines": [
+    "Nature's",
+    "*sunscreen*"
+   ],
+   "source": "EPA, health effects of ozone depletion"
+  },
+  {
+   "type": "list",
+   "say": "Why does that matter? The E P A says U V B |causes non melanoma skin cancer, |plays a major role in melanoma, the deadliest kind, |and is linked to *cataracts*.",
+   "title": "What UVB does to people",
+   "points": [
+    "Non-melanoma skin cancer",
+    "A major role in melanoma",
+    "Linked to cataracts"
+   ],
+   "source": "EPA, health effects of ozone depletion"
+  },
+  {
+   "type": "stat",
+   "say": "And melanoma's no joke. It's the most lethal of the sun's health effects. The E P A says it causes nearly |eight thousand five hundred deaths a year in the United *States*.",
+   "kicker": "U.S. melanoma deaths",
+   "value": 8500,
+   "suffix": "/yr",
+   "label": "nearly, per the EPA",
+   "tone": "red",
+   "source": "EPA, health effects of ozone depletion"
+  },
+  {
+   "type": "list",
+   "say": "Now, enter the villain. And for once, it wasn't a bad guy. It was a miracle chemical. Chlorofluorocarbons, or C F Cs. NASA says they were used in |refrigerators, |air conditioners, |and aerosol spray *cans*.",
+   "title": "Where CFCs were used",
+   "points": [
+    "Refrigerators",
+    "Air conditioners",
+    "Aerosol spray cans"
+   ],
+   "source": "NASA Knows: The Ozone Hole"
+  },
+  {
+   "type": "card",
+   "say": "Spray paint. Your fridge. Your car's A C. Your office building. If it kept something cold or sprayed something out, there's a good chance C F Cs were *involved*.",
+   "lines": [
+    "They were",
+    "*everywhere*"
+   ],
+   "source": "NASA Knows: The Ozone Hole"
+  },
+  {
+   "type": "card",
+   "say": "Then, in nineteen seventy four, two chemists, Mario Molina and F Sherwood Rowland, came up with a scary idea. NASA says they theorized that chlorine from C F Cs could destroy *ozone*.",
+   "lines": [
+    "Molina",
+    "*and Rowland*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "photo",
+   "say": "If they were right, every spray can and leaky fridge on Earth was slowly chipping away at the planet's sunscreen. Which is a pretty unpopular thing to tell the people making them. |Or *buying* them.",
+   "item": "https://commons.wikimedia.org/wiki/File:2023_Ozone_Hole_Update_(SVS14449_-_ozone_geos5_2023264_print).jpg",
+   "caption": "Ozone loss mapped by NASA, 2023",
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "list",
+   "say": "Here's the idea, simply. |C F Cs drift up into the stratosphere. |Up there, chlorine gets freed. |And NASA says each chlorine atom comes out unchanged, ready to shred *more* ozone.",
+   "title": "How chlorine eats ozone",
+   "points": [
+    "CFCs drift up",
+    "Chlorine gets freed",
+    "It shreds ozone, again and again"
+   ],
+   "source": "NASA Knows: The Ozone Hole"
+  },
+  {
+   "type": "card",
+   "say": "It was just a theory, though. Nobody'd seen the ozone layer actually falling apart. And a lot of people liked their spray cans. |So the world waited for *proof*.",
+   "lines": [
+    "Waiting",
+    "*for proof*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "Fun fact. Way back in nineteen twelve, NASA's ozone history says, Antarctic explorers wrote down something odd. Veil type clouds, high in the polar stratosphere. |Nobody knew it yet, but that was a *clue*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ballooning_in_the_constant_sun_of_the_South_Pole_summer_(13991854852).jpg",
+   "caption": "Research in the South Pole summer, NASA",
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "chapter",
+   "say": "The proof came from one of the coldest, most remote places on Earth. And at first, nobody believed it. |Chapter two. |The *hole*.",
+   "number": 2,
+   "title": "The Hole",
+   "line": "*1956 to 1987*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen fifty six, NASA's ozone history says, the British Antarctic Survey set up an observatory at Halley Bay, in Antarctica. And starting in nineteen fifty seven, they measured the ozone over it, year after *year*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Brunt_Ice_Shelf_%26_Halley_Bay,_Antarctica_(34448093091).jpg",
+   "caption": "The Brunt Ice Shelf and Halley Bay, Antarctica",
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "card",
+   "say": "For decades, that was about as exciting as it sounds. Same instrument. Same spot. Same numbers. Every single year. |Then, in the early nineteen eighties, the October readings started *dropping*.",
+   "lines": [
+    "Then the",
+    "*numbers dropped*"
+   ],
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen eighty five, three British scientists, Joe Farman, Brian Gardiner and Jonathan Shanklin, published a paper in the journal Nature. NASA calls it the first paper on the springtime ozone losses over *Antarctica*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hugh_Broughton_Architects_-_Halley_VI_Centre_-_Photo_14.jpg",
+   "caption": "Halley VI, today's British station at Halley",
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "quote",
+   "say": "They did not know the extent of it because they only had data from one spot",
+   "text": "They did not know the extent of it because they only had data from one spot",
+   "by": "P.K. Bhartia, NASA scientist",
+   "reader": "man",
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "photo",
+   "say": "NASA had satellites watching the ozone from space, too. So the next question was simple. Did they see it? And a few months later, NASA says, its own team presented findings confirming the hole was *real*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hole_in_the_Ozone_Layer_Over_Antarctica_-_GPN-2002-000117.jpg",
+   "caption": "The ozone hole seen by NASA's satellite",
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "quote",
+   "say": "After that, all hell broke loose.",
+   "text": "After that, all hell broke loose.",
+   "by": "P.K. Bhartia, NASA, on what came next",
+   "reader": "man",
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen eighty six, NASA says, its satellite data showed the hole was a regional scale Antarctic phenomenon. Not a glitch at one station. A hole over the whole *region*.",
+   "lines": [
+    "Not a",
+    "*glitch*"
+   ],
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "photo",
+   "say": "So scientists went to see it up close. In nineteen eighty seven, NASA's history says, an expedition flew high altitude ER two and D C eight aircraft out of Punta Arenas, Chile, right into the polar *air*.",
+   "item": "https://commons.wikimedia.org/wiki/File:NASA_Lockheed_ER-2_in_flight_1.jpg",
+   "caption": "A NASA ER-2 high altitude research plane",
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "card",
+   "say": "Think about that job. Fly a plane up near the edge of space, into some of the coldest air on the planet, and sniff it for chlorine. |The data they brought back helped pin down exactly what was going *on*.",
+   "lines": [
+    "Sniffing",
+    "*the sky*"
+   ],
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "photo",
+   "say": "Why Antarctica, of all places? NASA explains. In the polar winter, a ring of freezing air called the polar vortex lets strange clouds form high in the *stratosphere*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Snapshot_of_the_Antarctic_Ozone_Hole_2010_(4994781316).jpg",
+   "caption": "The Antarctic ozone hole, 2010, NASA",
+   "source": "NASA Knows: The Ozone Hole"
+  },
+  {
+   "type": "card",
+   "say": "Those clouds give chlorine a surface to react on. Then, when the sun comes back in spring, the chlorine goes to work on the ozone. NASA says that's why the hole is worst in September and early *October*.",
+   "lines": [
+    "Worst in",
+    "*September*"
+   ],
+   "source": "NASA Knows: The Ozone Hole"
+  },
+  {
+   "type": "list",
+   "say": "Then scientists filled in the puzzle. |In nineteen eighty six, Michael McElroy's team found bromine plays a role. |Paul Crutzen and Frank Arnold proposed what the polar clouds were made of. |And in nineteen eighty eight, Mario and Luisa Molina described the fast chlorine *reactions*.",
+   "title": "Solving the puzzle",
+   "points": [
+    "1986: bromine's role",
+    "1986: what the clouds are",
+    "1988: the fast reactions"
+   ],
+   "source": "NASA Ozone Watch, ozone hole history"
+  },
+  {
+   "type": "stat",
+   "say": "NASA measures ozone in Dobson units. Normal Antarctic ozone in nineteen seventy nine was about two hundred twenty five. And NASA says anything below |two hundred twenty counts as a *hole*.",
+   "kicker": "What counts as a hole",
+   "value": 220,
+   "prefix": "<",
+   "suffix": " DU",
+   "label": "Dobson units, per NASA",
+   "tone": "gold",
+   "source": "NASA Knows: The Ozone Hole; NASA Earth Observatory, 2"
+  },
+  {
+   "type": "photo",
+   "say": "Compare it to nineteen seventy nine. Back then, the ozone over Antarctica was mostly intact. By the mid eighties, a huge low spot showed up every spring, right over the *Pole*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Southern_Hemisphere_Ozone_Hole,_1979_(50700749826).png",
+   "caption": "Southern Hemisphere ozone, 1979, NOAA",
+   "source": "NASA Ozone Watch, ozone hole history; NASA Earth Observatory, 2"
+  },
+  {
+   "type": "chapter",
+   "say": "So the theory was right, and the hole was real. Now came the hard part. Getting every country on Earth to agree. |Chapter three. |The *deal*.",
+   "number": 3,
+   "title": "The Deal",
+   "line": "*1987*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "NASA says that by nineteen eighty five, nations recognized that C F Cs were a threat to the ozone layer. And by nineteen eighty seven, a treaty to regulate them was ready for *signing*.",
+   "lines": [
+    "Ready",
+    "*to sign*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "card",
+   "say": "Think about how fast that is. The Nature paper came out in nineteen eighty five. Two years later, the treaty was ready. For governments, that's practically the speed of *light*.",
+   "lines": [
+    "Two",
+    "*years*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer; NASA Ozone Watch, oz"
+  },
+  {
+   "type": "photo",
+   "say": "It's called the Montreal Protocol on Substances that Deplete the Ozone Layer. The E P A says its signing is marked every year on September sixteenth. The United States signed in nineteen eighty *seven*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ozone_Hole,_1987_(50700749751).jpg",
+   "caption": "The ozone hole in 1987, NOAA",
+   "source": "EPA, the Montreal Protocol"
+  },
+  {
+   "type": "card",
+   "say": "The idea's simple. Phase down the chemicals that eat ozone. Not overnight, but on a schedule, country by country. |And here's the amazing part. They actually *did* it.",
+   "lines": [
+    "They actually",
+    "*did it*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "stat",
+   "say": "The E P A says the Montreal Protocol has been signed by |one hundred ninety seven countries. It's the first treaty in the history of the United Nations to be ratified by every single one of *them*.",
+   "kicker": "Countries on board",
+   "value": 197,
+   "label": "the first UN treaty ratified by all",
+   "tone": "teal",
+   "source": "EPA, the Montreal Protocol"
+  },
+  {
+   "type": "card",
+   "say": "Every country. Think about the last time you got every member of your family to agree on where to eat. |Now do that with the whole *planet*.",
+   "lines": [
+    "The whole",
+    "*planet*"
+   ],
+   "source": "EPA, the Montreal Protocol"
+  },
+  {
+   "type": "quote",
+   "say": "considered by many the most successful environmental global action",
+   "text": "Considered by many the most successful environmental global action",
+   "by": "EPA, on the Montreal Protocol",
+   "reader": "woman",
+   "source": "EPA, the Montreal Protocol"
+  },
+  {
+   "type": "stat",
+   "say": "And there was money to help countries make the switch. The E P A says a fund set up in nineteen ninety one has approved activities worth more than |three billion *dollars*.",
+   "kicker": "Multilateral Fund",
+   "prefix": "$",
+   "value": 3,
+   "suffix": " billion+",
+   "label": "approved since 1991, per the EPA",
+   "tone": "gold",
+   "source": "EPA, the Montreal Protocol"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen ninety five, Molina and Rowland, the two chemists who'd sounded the alarm back in nineteen seventy four, shared the Nobel Prize. NASA's history notes it. |Twenty one years, from scary idea to *Nobel*.",
+   "lines": [
+    "The Nobel",
+    "*Prize*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "photo",
+   "say": "In the U S, the Clean Air Act of nineteen ninety even made NASA and NOAA keep watch on the ozone hole. NASA's history says it required them to monitor *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ballooning_in_the_constant_sun_of_the_South_Pole_summer_(13971957746).jpg",
+   "caption": "A research balloon launch at the South Pole",
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "card",
+   "say": "And the U N even gave the ozone layer its own day. In nineteen ninety five, the E P A says, September sixteenth became the International Day for the Protection of the Ozone *Layer*.",
+   "lines": [
+    "Ozone",
+    "*Day*"
+   ],
+   "source": "EPA, the Montreal Protocol"
+  },
+  {
+   "type": "chapter",
+   "say": "So did it work? The answer's yes. But the sky doesn't heal overnight. |Chapter four. |The long *recovery*.",
+   "number": 4,
+   "title": "The Recovery",
+   "line": "*2006 to 2066*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Here's the catch. A ban doesn't clean the sky overnight. The hole kept getting bigger for years after the deal. And it hit its worst in two thousand *six*.",
+   "lines": [
+    "The worst",
+    "*year*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer; NASA Earth Observatory, 2"
+  },
+  {
+   "type": "photo",
+   "say": "Through the late nineties and into the two thousands, the hole kept showing up, huge, every single September. This is what it looked like in September two thousand. |And it still wasn't the *worst*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Largest_ever_Ozone_hole_sept2000.jpg",
+   "caption": "The ozone hole, September 2000, NASA",
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "photo",
+   "say": "In two thousand six, NASA says, the Antarctic ozone hole reached its largest recorded size, more than eleven million square miles. And over the South Pole, the ozone dropped to a record low of ninety two Dobson *units*.",
+   "item": "https://commons.wikimedia.org/wiki/File:NASA_and_NOAA_Announce_Ozone_Hole_is_a_Double_Record_Breaker.png",
+   "caption": "The record ozone hole of 2006, NASA",
+   "source": "NASA, Observing Earth's Ozone Layer; NASA Earth Observatory, 2"
+  },
+  {
+   "type": "line",
+   "say": "Here's the lowest ozone over the South Pole, in Dobson units. About two twenty five in nineteen seventy nine. Ninety two in two thousand six. And a hundred nine in twenty twenty *four*.",
+   "title": "Lowest ozone, South Pole (DU)",
+   "points": [
+    [
+     1979,
+     225
+    ],
+    [
+     2006,
+     92
+    ],
+    [
+     2024,
+     109
+    ]
+   ],
+   "min": 0,
+   "max": 260,
+   "decimals": 0,
+   "source": "NASA Earth Observatory, 2024"
+  },
+  {
+   "type": "card",
+   "say": "That doesn't sound like much of a comeback. It's slow. Really slow. But NASA says the ozone isn't declining anymore, because the chemicals that destroy it have stopped *increasing*.",
+   "lines": [
+    "No longer",
+    "*declining*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "photo",
+   "say": "And twenty twenty four was a good year. NASA says the hole was the seventh smallest since recovery began in nineteen ninety two. It still averaged about eight million square miles. Nearly three times the lower forty eight *states*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ozone_Hole_2015.jpg",
+   "caption": "The ozone hole, 2015, NASA Earth Observatory",
+   "source": "NASA Earth Observatory, 2024"
+  },
+  {
+   "type": "quote",
+   "say": "The twenty twenty four Antarctic hole is smaller than ozone holes seen in the early two thousands",
+   "text": "The 2024 Antarctic hole is smaller than ozone holes seen in the early 2000s",
+   "by": "Paul Newman, NASA",
+   "reader": "man",
+   "source": "NASA Earth Observatory, 2024"
+  },
+  {
+   "type": "card",
+   "say": "And the finish line? NASA and NOAA scientists project the ozone layer over Antarctica will fully recover by about twenty sixty six. |That's a long wait. But it's a *finish line*.",
+   "lines": [
+    "Fully healed",
+    "*by about 2066*"
+   ],
+   "source": "NASA Earth Observatory, 2024"
+  },
+  {
+   "type": "card",
+   "say": "It's not done yet. NASA says the twenty twenty four hole still peaked at about eight and a half million square miles. And the E P A says U V B over Antarctica can roughly double while the hole is *open*.",
+   "lines": [
+    "Not done",
+    "*yet*"
+   ],
+   "source": "NASA Earth Observatory, 2024; EPA, health effects "
+  },
+  {
+   "type": "quote",
+   "say": "the ozone layer is still far from being fully healed",
+   "text": "The ozone layer is still far from being fully healed",
+   "by": "Stephen Montzka, NOAA",
+   "reader": "man",
+   "source": "NASA Earth Observatory, 2024"
+  },
+  {
+   "type": "quote",
+   "say": "We shouldn't relax.",
+   "text": "We shouldn't relax.",
+   "by": "DeLand, Science Systems and Applications, Inc.",
+   "reader": "man",
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "bars",
+   "say": "Now, back to that world we avoided. NASA's model asked what would've happened with no ban at all. |By twenty twenty, seventeen percent of the world's ozone gone. |By twenty sixty five, sixty seven *percent*.",
+   "title": "Ozone destroyed with no ban, NASA model",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "2020",
+     "value": 17,
+     "tone": "gold"
+    },
+    {
+     "label": "2065",
+     "value": 67,
+     "tone": "red"
+    }
+   ],
+   "source": "Newman et al., NASA, World Avoided"
+  },
+  {
+   "type": "photo",
+   "say": "In that model, NASA says, the Arctic gets its own ozone hole by twenty twenty. And the authors are clear that it's one simulation, not a prediction. |But it shows how close we *came*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Arctic_Ozone_hole_2011.png",
+   "caption": "Arctic ozone loss in 2011, NASA",
+   "source": "Newman et al., NASA, World Avoided"
+  },
+  {
+   "type": "card",
+   "say": "That Arctic image is real, by the way. NASA says that in the unusually cold winter of twenty eleven, ozone loss over the Arctic was large. Even with the ban in place. |Cold air plus leftover chlorine is still a bad *mix*.",
+   "lines": [
+    "Cold air,",
+    "*leftover chlorine*"
+   ],
+   "source": "NASA, Observing Earth's Ozone Layer"
+  },
+  {
+   "type": "stat",
+   "say": "And the U V that damages D N A? In NASA's no ban world, the paper estimates it would've risen about |six hundred fifty percent between nineteen eighty and twenty sixty *five*.",
+   "kicker": "DNA-damaging UV, no ban",
+   "value": 650,
+   "suffix": "%",
+   "label": "1980 to 2065, NASA model",
+   "tone": "red",
+   "source": "Newman et al., NASA, World Avoided"
+  },
+  {
+   "type": "stat",
+   "say": "And the benefit is real, too. The E P A estimates the Montreal Protocol will prevent about |four hundred forty three million skin cancer cases, for Americans born between eighteen ninety and twenty one *hundred*.",
+   "kicker": "Skin cancers prevented",
+   "value": 443,
+   "suffix": " million",
+   "label": "Americans born 1890 to 2100, per EPA",
+   "tone": "teal",
+   "source": "EPA, health effects of ozone depletion"
+  },
+  {
+   "type": "card",
+   "say": "Plus, the E P A says, about two point three million skin cancer deaths, and sixty three million cataract cases. |From a deal about spray *cans*.",
+   "lines": [
+    "From a deal",
+    "*about spray cans*"
+   ],
+   "source": "EPA, health effects of ozone depletion"
+  },
+  {
+   "type": "card",
+   "say": "So next time someone says the whole world can't agree on anything, you've got a comeback. Scientists found the problem, and leaders actually listened. It did, once. For the sky over your *head*.",
+   "lines": [
+    "It did,",
+    "*once*"
+   ],
+   "source": "EPA, the Montreal Protocol"
+  },
+  {
+   "type": "title",
+   "say": "That was the hole in the sky. The problem the whole world agreed to fix.",
+   "text": "The Hole in the Sky",
+   "line": "1974 to now"
+  }
+ ]
+}

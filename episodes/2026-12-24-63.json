@@ -1,0 +1,1136 @@
+{
+ "title": "In 1946, America Secretly Offered $100 Million in Gold for Greenland",
+ "style": "clean",
+ "hook": "number",
+ "description": "In December 1946, Secretary of State James Byrnes offered Denmark $100 million in gold for Greenland. The offer stayed secret until 1991. Animated maps show America's land deals (Louisiana, the Gadsden strip, Alaska, the Virgin Islands), Germany's invasion of Denmark and the 1941 defense agreement, the Alaska land-swap idea near Point Barrow, Thule Air Base (now Pituffik Space Base), and Greenland's real size.\n\nSources: NPR; U.S. State Department Office of the Historian; Foreign Relations of the United States; U.S. Department of the Interior; Deseret News (1991); The American Presidency Project; U.S. Air Force; Nordic Council of Ministers.\nMaps: Natural Earth (public domain), today's borders. Photos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Greenland",
+  "Truman",
+  "buy Greenland",
+  "Denmark",
+  "Alaska Purchase",
+  "Louisiana Purchase",
+  "Thule Air Base",
+  "Pituffik",
+  "American history",
+  "economic history",
+  "maps"
+ ],
+ "thumb": [
+  "$100 Million",
+  "in Gold",
+  "for Greenland"
+ ],
+ "thumb_item": "https://www.loc.gov/item/90708375/",
+ "scenes": [
+  {
+   "type": "atlas",
+   "say": "One hundred million dollars, in gold. |That's what the United States quietly offered for Greenland, in December nineteen forty six. |The offer went to Denmark, which still handles Greenland's foreign policy today. |And the public didn't hear about it for decades.",
+   "base": "world",
+   "view": [
+    -76,
+    57,
+    -8,
+    82
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Greenland"
+     ],
+     "tone": "gold",
+     "from": [
+      -51.72,
+      64.18
+     ]
+    },
+    {
+     "text": [
+      -41,
+      73
+     ],
+     "label": "$100 million",
+     "tone": "gold",
+     "size": 74
+    },
+    {
+     "pin": [
+      12.57,
+      55.68
+     ],
+     "label": "Copenhagen",
+     "sub": "Denmark",
+     "view": [
+      -80,
+      48,
+      30,
+      82
+     ]
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. NPR fact check, Aug. 22, 2019; Nordic Council of Mini",
+   "date": "Dec. 1946",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The Associated Press revealed the offer in nineteen ninety one, |nearly forty five years *later*. Until then, it was buried in government files.",
+   "lines": [
+    "Secret until",
+    "*1991*"
+   ],
+   "source": "NPR fact check, Aug. 22, 2019"
+  },
+  {
+   "type": "card",
+   "say": "But Greenland wasn't the first land America tried to buy. |Not even *close*. America has been buying land for more than two centuries.",
+   "lines": [
+    "Not the",
+    "*first time*"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "This is the story of America's land deals, and the one that got away.",
+   "text": "The Island America Tried to Buy",
+   "line": "1803 to today"
+  },
+  {
+   "type": "chapter",
+   "say": "Let's start with the deals that worked. |Chapter one. |The *deals*.",
+   "number": 1,
+   "title": "The Deals",
+   "line": "*1803 to 1917*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Start with the big ones. In eighteen oh three, |the United States bought Louisiana from France. In eighteen fifty four, |a strip of northern Mexico became part of Arizona and New Mexico. In eighteen sixty seven, |Russia sold Alaska. And in nineteen seventeen, |Denmark sold its islands in the *Caribbean*. Each one was a deal with a European power, or with Mexico, and each one got signed.",
+   "base": "us",
+   "view": [
+    -172,
+    12,
+    -58,
+    72
+   ],
+   "held": [],
+   "steps": [
+    {
+     "text": [
+      -98,
+      42
+     ],
+     "label": "Louisiana, 1803",
+     "tone": "gold",
+     "size": 46
+    },
+    {
+     "text": [
+      -110,
+      31.9
+     ],
+     "label": "Gadsden, 1854",
+     "tone": "gold",
+     "size": 34
+    },
+    {
+     "fill": [
+      "Alaska"
+     ],
+     "tone": "gold",
+     "from": [
+      -150,
+      61.2
+     ]
+    },
+    {
+     "pin": [
+      -64.93,
+      18.34
+     ],
+     "label": "Virgin Islands",
+     "sub": "1917"
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. U.S. State Department, Office of the Historian;"
+  },
+  {
+   "type": "bars",
+   "say": "Here's the price list. |Louisiana, fifteen million. |The Gadsden land, ten million. |Alaska, seven point two million. And |the Virgin Islands, twenty five *million*. Those are the prices paid at the time, not today's dollars.",
+   "title": "What America paid",
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Louisiana, 1803",
+     "value": 15,
+     "tone": "teal"
+    },
+    {
+     "label": "Gadsden, 1854",
+     "value": 10,
+     "tone": "teal"
+    },
+    {
+     "label": "Alaska, 1867",
+     "value": 7.2,
+     "tone": "gold"
+    },
+    {
+     "label": "Virgin Islands, 1917",
+     "value": 25,
+     "tone": "red"
+    }
+   ],
+   "source": "U.S. State Department, Office of the Historian; U.S. Department of the Interior"
+  },
+  {
+   "type": "photo",
+   "say": "For Louisiana, Thomas Jefferson had sent Robert Livingston and James Monroe to France, which had just gotten the territory from Spain. It was an offer France was ready to make.",
+   "item": "https://www.loc.gov/item/2006675741/",
+   "caption": "Thomas Jefferson",
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "atlas",
+   "say": "So the deal was made in France. |Livingston and Monroe worked from Paris, |an ocean away from the land they were buying, |and the river port at New Orleans that Jefferson really *wanted*.",
+   "base": "world",
+   "view": [
+    -100,
+    22,
+    10,
+    55
+   ],
+   "held": [],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       -50,
+       44
+      ],
+      [
+       -20,
+       47
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris"
+    },
+    {
+     "text": [
+      -95,
+      41
+     ],
+     "label": "Louisiana",
+     "tone": "gold",
+     "size": 46
+    },
+    {
+     "pin": [
+      -90.07,
+      29.95
+     ],
+     "label": "New Orleans"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "They'd been sent to buy New Orleans and West Florida, for up to ten million dollars. |They came home with far *more*. It's one of the biggest bargains in history.",
+   "lines": [
+    "They got",
+    "*far more*"
+   ],
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "stat",
+   "say": "Louisiana added about |five hundred thirty million *acres*. That's the biggest single deal on this list, by far.",
+   "kicker": "Louisiana, 1803",
+   "value": 530000000,
+   "label": "acres, for $15 million",
+   "tone": "gold",
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "atlas",
+   "say": "The Gadsden deal was about trains. |The strip gave the United States a route for a southern railroad to the Pacific. |And it set the southern border that's still there *today*. It's a small strip on the map, but it mattered.",
+   "base": "us",
+   "view": [
+    -118.5,
+    28.5,
+    -101.5,
+    37.5
+   ],
+   "held": [],
+   "steps": [
+    {
+     "area": [
+      [
+       -114.8,
+       32.5
+      ],
+      [
+       -111.07,
+       31.33
+      ],
+      [
+       -108.21,
+       31.33
+      ],
+      [
+       -108.21,
+       31.78
+      ],
+      [
+       -106.53,
+       31.78
+      ],
+      [
+       -106.6,
+       32.2
+      ],
+      [
+       -108.2,
+       32.65
+      ],
+      [
+       -111.0,
+       32.85
+      ],
+      [
+       -114.7,
+       32.75
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "line": [
+      [
+       -117.2,
+       32.7
+      ],
+      [
+       -114.6,
+       32.7
+      ],
+      [
+       -110.97,
+       32.22
+      ],
+      [
+       -106.5,
+       31.8
+      ],
+      [
+       -103,
+       31.5
+      ]
+     ],
+     "tone": "blue",
+     "dash": true
+    },
+    {
+     "text": [
+      -110.5,
+      30.2
+     ],
+     "label": "Mexico",
+     "size": 44
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. area approximate. U.S. State Department, Office"
+  },
+  {
+   "type": "card",
+   "say": "James Gadsden first signed for forty five thousand square miles, at fifteen million. |The Senate cut it to about twenty nine thousand six hundred seventy square miles, for ten *million*. Even then, it didn't settle every fight with Mexico.",
+   "lines": [
+    "Cut to",
+    "*$10 million*"
+   ],
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "President Franklin Pierce had sent Gadsden to deal with Mexico's president, |Antonio Lopez de Santa *Anna*. They first met on September twenty fifth, eighteen fifty three.",
+   "lines": [
+    "Gadsden and",
+    "*Santa Anna*"
+   ],
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "photo",
+   "say": "Alaska was William Seward's deal. He was secretary of state, and he agreed to the purchase on March thirtieth, eighteen sixty seven. President Andrew Johnson signed the treaty in May. It was a big bet on a faraway place.",
+   "item": "https://www.loc.gov/item/2004672783/",
+   "caption": "William H. Seward",
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "Skeptics had a name for it. |Seward's *Folly*. It didn't sound like a smart buy at the time. History would be kinder to Seward.",
+   "lines": [
+    "Seward's",
+    "*Folly*"
+   ],
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "Why did Russia sell? It had first offered back in eighteen fifty nine. |It couldn't afford to settle or defend the land, and losing the Crimean War had cooled its *interest*. For Russia, it was land it couldn't use.",
+   "lines": [
+    "Why Russia",
+    "*sold*"
+   ],
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "atlas",
+   "say": "Russia also hoped America would push back against Britain in the Pacific. |Alaska sat right next to |British territory, in what's now *Canada*. Britain controlled the land right next door. Russia saw the Americans as a useful balance against the British.",
+   "base": "us",
+   "view": [
+    -175,
+    45,
+    -55,
+    75
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Alaska"
+     ],
+     "tone": "gold",
+     "from": [
+      -150,
+      61.2
+     ]
+    },
+    {
+     "fill": [
+      "Canada"
+     ],
+     "tone": "gray"
+    },
+    {
+     "text": [
+      -105,
+      58
+     ],
+     "label": "British",
+     "size": 56
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. borders are today's. U.S. State Department, Off"
+  },
+  {
+   "type": "card",
+   "say": "So when Russia offered again in eighteen sixty seven, Seward said yes. The Senate approved the treaty on April ninth. |Remember that date. April ninth comes up *again*.",
+   "lines": [
+    "April 9,",
+    "*1867*"
+   ],
+   "source": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "photo",
+   "say": "Denmark's Caribbean islands came last, in nineteen seventeen. The Interior Department says the U.S. bought them mainly for strategic reasons. So by nineteen seventeen, America had already done business with Denmark once.",
+   "item": "https://www.loc.gov/item/vi0117/",
+   "caption": "Christiansted, St. Croix, Virgin Islands",
+   "source": "U.S. Department of the Interior"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the world went to war again. |Chapter two. |The *war*.",
+   "number": 2,
+   "title": "The War",
+   "line": "*1940 to 1945*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "On April ninth, nineteen forty, |Germany invaded |Denmark. That left Greenland cut off from the government that ran it. Exactly one year later, |the United States signed an agreement with Denmark's minister in Washington. |It brought Greenland into America's defense of the *hemisphere*. Denmark couldn't defend its own island anymore.",
+   "base": "world",
+   "view": [
+    -82,
+    34,
+    30,
+    82
+   ],
+   "held": [
+    {
+     "fill": [
+      "Greenland"
+     ],
+     "tone": "gold"
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "Germany"
+     ],
+     "tone": "red"
+    },
+    {
+     "arrow": [
+      [
+       10.5,
+       52.3
+      ],
+      [
+       9.6,
+       54.6
+      ],
+      [
+       9.4,
+       56.4
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Denmark"
+     ],
+     "tone": "red",
+     "from": [
+      9.5,
+      55.0
+     ],
+     "date": "April 1940"
+    },
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "date": "April 1941"
+    },
+    {
+     "line": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       -62,
+       48
+      ],
+      [
+       -51.72,
+       64.18
+      ]
+     ],
+     "tone": "blue",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. The American Presidency Project, FDR statement, Apr. "
+  },
+  {
+   "type": "card",
+   "say": "Roosevelt explained why. Under the circumstances, |the Danish government couldn't act for its territory in the Western *Hemisphere*. So Washington and Denmark's man in Washington made the deal themselves.",
+   "lines": [
+    "Denmark",
+    "*couldn't act*"
+   ],
+   "source": "The American Presidency Project, FDR statement, Apr. 10, 1941"
+  },
+  {
+   "type": "photo",
+   "say": "Franklin Roosevelt announced it the next day. He said the plan was for Greenland to remain a Danish colony once the invasion was over. It wasn't a takeover. It was a promise to protect it until Denmark was free again.",
+   "item": "https://www.loc.gov/item/2017876006/",
+   "caption": "Franklin D. Roosevelt",
+   "source": "The American Presidency Project, FDR statement, Apr. 10, 1941"
+  },
+  {
+   "type": "card",
+   "say": "In other words, America would guard it. |Not *keep* it. At least, that was the promise.",
+   "lines": [
+    "Guard it,",
+    "*not keep it*"
+   ],
+   "source": "The American Presidency Project, FDR statement, Apr. 10, 1941"
+  },
+  {
+   "type": "card",
+   "say": "And notice the date. April ninth. The same day the Senate had approved buying Alaska, |seventy four years *earlier*. It's a strange coincidence, but that's what the records say.",
+   "lines": [
+    "April 9,",
+    "*again*"
+   ],
+   "source": "American Presidency Project; State Dept. historian"
+  },
+  {
+   "type": "photo",
+   "say": "Greenland mattered because of where it sits, on the short way between North America and Europe. In the age of long range planes and, later, missiles, that's prime real estate.",
+   "item": "https://www.loc.gov/item/2001696804/",
+   "caption": "Peary's base in North Greenland, 1909"
+  },
+  {
+   "type": "chapter",
+   "say": "After the war, Washington decided it wanted more. |Chapter three. |The *offer*.",
+   "number": 3,
+   "title": "The Offer",
+   "line": "*1946*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In November nineteen forty five, Senator Owen Brewster of Maine said military and naval leaders favored buying Greenland. |He called it a military *necessity*. It's the first public hint of what was coming.",
+   "lines": [
+    "A military",
+    "*necessity*"
+   ],
+   "source": "Deseret News, May 2, 1991, on National Archives records"
+  },
+  {
+   "type": "photo",
+   "say": "Then, on December fourteenth, nineteen forty six, Secretary of State James Byrnes met Denmark's foreign minister, Gustav Rasmussen, in New York. It was a quiet meeting, far from cameras. Byrnes handed him a memo.",
+   "item": "https://www.loc.gov/item/2017870863/",
+   "caption": "James F. Byrnes, 1943",
+   "source": "NPR fact check, Aug. 22, 2019"
+  },
+  {
+   "type": "list",
+   "say": "Byrnes laid out three options. |America could buy Greenland outright. |It could get long term military bases, with Denmark keeping sovereignty. |Or it could sign a defense treaty in exchange for base *rights*. Only the first one meant buying. The other two meant renting, in effect.",
+   "title": "Byrnes's three options",
+   "points": [
+    "Buy Greenland",
+    "Long-term bases",
+    "A defense treaty for bases"
+   ],
+   "source": "Foreign Relations of the United States, 1947"
+  },
+  {
+   "type": "stat",
+   "say": "The price on the table? |One hundred million dollars, in *gold*. That's a lot of gold to put on the table, for an island most Americans had never seen.",
+   "kicker": "The offer, 1946",
+   "value": 100,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "in gold, for all of Greenland",
+   "tone": "gold",
+   "source": "NPR fact check, Aug. 22, 2019"
+  },
+  {
+   "type": "bars",
+   "say": "To put that in perspective, add up the four deals from chapter one. Together they came to |about fifty seven million dollars. The Greenland offer was |one hundred million, by *itself*. Those are different eras. But it's still a striking gap.",
+   "title": "Four deals vs. one offer",
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "All four deals",
+     "value": 57.2,
+     "tone": "teal"
+    },
+    {
+     "label": "Greenland offer",
+     "value": 100,
+     "tone": "gold"
+    }
+   ],
+   "source": "Our calculation, from State Dept. and Interior figures; NPR"
+  },
+  {
+   "type": "atlas",
+   "say": "There was a stranger idea too. |America could trade land near Point Barrow, in Alaska, |for the parts of Greenland it wanted for the military. And Denmark would get |the rights to any oil found there, but would have to sell that oil to the United *States*. It's a land swap that sounds made up, but it's in the records.",
+   "base": "us",
+   "view": [
+    -175,
+    50,
+    -10,
+    80
+   ],
+   "held": [
+    {
+     "fill": [
+      "Greenland"
+     ],
+     "tone": "gold"
+    },
+    {
+     "fill": [
+      "Alaska"
+     ],
+     "tone": "teal"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -156.79,
+      71.29
+     ],
+     "label": "Point Barrow",
+     "sub": "Alaska"
+    },
+    {
+     "arrow": [
+      [
+       -156.79,
+       71.29
+      ],
+      [
+       -125,
+       76
+      ],
+      [
+       -85,
+       77
+      ],
+      [
+       -68.7,
+       76.53
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "text": [
+      -153,
+      67.5
+     ],
+     "label": "Oil rights",
+     "tone": "gold",
+     "size": 52
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. Deseret News, May 2, 1991, on National Archives"
+  },
+  {
+   "type": "stat",
+   "say": "That land wasn't empty. In nineteen sixty seven, oil was struck at Prudhoe Bay, |about two hundred miles east of Point Barrow. It was the richest strike in American *history*. Nobody knew that in nineteen forty six.",
+   "kicker": "Prudhoe Bay, 1967",
+   "value": 200,
+   "suffix": " mi",
+   "label": "east of Point Barrow",
+   "tone": "gold",
+   "source": "Deseret News, May 2, 1991, on National Archives records"
+  },
+  {
+   "type": "card",
+   "say": "According to Byrnes, the idea seemed to come as a shock to Rasmussen. |But he didn't say no on the *spot*. He said he'd study the memo.",
+   "lines": [
+    "A shock,",
+    "*not a no*"
+   ],
+   "source": "NPR fact check, Aug. 22, 2019"
+  },
+  {
+   "type": "card",
+   "say": "By June nineteen forty seven, Denmark's ambassador made it clear. |A sale was out of the *question*. Denmark wasn't going to sell, at any price.",
+   "lines": [
+    "Out of the",
+    "*question*"
+   ],
+   "source": "Foreign Relations of the United States, 1947"
+  },
+  {
+   "type": "atlas",
+   "say": "The ambassador, Henrik Kauffmann, thought a joint base deal might work, |especially if Canada or other American countries joined *in*. A regional defense deal would be easier to sell at home, he said. He also asked Washington to explain why Greenland mattered so much.",
+   "base": "world",
+   "view": [
+    -130,
+    25,
+    -10,
+    82
+   ],
+   "held": [
+    {
+     "fill": [
+      "Greenland"
+     ],
+     "tone": "gold"
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "United States of America"
+     ],
+     "tone": "blue"
+    },
+    {
+     "fill": [
+      "Canada"
+     ],
+     "tone": "teal"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Foreign Relations of the United States, 1947"
+  },
+  {
+   "type": "photo",
+   "say": "So the Truman administration never got its purchase. But America still got the military bases it wanted. That's the part that's still true today. The deal fell through, but the planes came anyway.",
+   "item": "https://www.loc.gov/item/90708375/",
+   "caption": "Harry S. Truman, 1945",
+   "source": "Deseret News, May 2, 1991, on National Archives records"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen ninety one, the U.S. Air Force ran two bases in Greenland. |Thule, and *Sondestrom*. Denmark kept the island. America kept the bases.",
+   "lines": [
+    "Two bases,",
+    "*no sale*"
+   ],
+   "source": "Deseret News, May 2, 1991, on National Archives records"
+  },
+  {
+   "type": "chapter",
+   "say": "Which brings us to the top of the world. |Chapter four. |The *base*.",
+   "number": 4,
+   "title": "The Base",
+   "line": "*1951 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "In nineteen fifty one, the United States built an air base in northwest Greenland, called Thule. |It has the military's northernmost deep water port, and a ten thousand foot runway. It's about seven hundred fifty miles north of |the Arctic Circle. |Far to the south is Nuuk, Greenland's *capital*. It's about as remote as a military base gets.",
+   "base": "world",
+   "view": [
+    -78,
+    58,
+    -16,
+    80.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "Greenland"
+     ],
+     "tone": "gold"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -68.7,
+      76.53
+     ],
+     "label": "Thule",
+     "sub": "Built 1951"
+    },
+    {
+     "unit": [
+      [
+       -66,
+       74.5
+      ],
+      [
+       -68.2,
+       76.1
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 1,
+     "trail": false
+    },
+    {
+     "line": [
+      [
+       -78,
+       66.56
+      ],
+      [
+       -60,
+       66.56
+      ],
+      [
+       -45,
+       66.56
+      ],
+      [
+       -30,
+       66.56
+      ],
+      [
+       -16,
+       66.56
+      ]
+     ],
+     "tone": "white",
+     "dash": true
+    },
+    {
+     "pin": [
+      -51.72,
+      64.18
+     ],
+     "label": "Nuuk",
+     "sub": "Capital"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. U.S. Air Force, DVIDS, April 2023"
+  },
+  {
+   "type": "card",
+   "say": "In April twenty twenty three, it got a new name, from the traditional Greenlandic name for the area. |Pituffik Space *Base*. It's pronounced bee doo feek.",
+   "lines": [
+    "Pituffik",
+    "*Space Base*"
+   ],
+   "source": "U.S. Air Force, DVIDS, April 2023"
+  },
+  {
+   "type": "list",
+   "say": "Its jobs today include |early warning of ballistic missile launches, |tracking satellites, |and supporting research in the *Arctic*. It's a lookout post at the top of the world.",
+   "title": "Pituffik's jobs",
+   "points": [
+    "Missile early warning",
+    "Satellite tracking",
+    "Arctic research support"
+   ],
+   "source": "U.S. Air Force, DVIDS, April 2023"
+  },
+  {
+   "type": "card",
+   "say": "It also runs the northernmost of seven satellite tracking stations in the Air Force's worldwide network. |The unit there reports to a base group in Colorado *Springs*. A space base group runs it day to day.",
+   "lines": [
+    "Northernmost",
+    "*tracking station*"
+   ],
+   "source": "U.S. Air Force, DVIDS, April 2023"
+  },
+  {
+   "type": "card",
+   "say": "In the nineteen sixties, B fifty two bombers carrying nuclear weapons flew patrols near the base, called the Thule Monitor. |In January nineteen sixty eight, one caught fire in the cockpit. The crew bailed out, and the bomber crashed on the *ice*.",
+   "lines": [
+    "A crash on the ice,",
+    "*1968*"
+   ],
+   "source": "NPR fact check, Aug. 22, 2019"
+  },
+  {
+   "type": "atlas",
+   "say": "It happened just outside the base. |The crash spread radioactive material across the ice, and the cleanup cost American taxpayers tens of millions of *dollars*. It's one of the darker chapters in the base's history.",
+   "base": "world",
+   "view": [
+    -75,
+    75.2,
+    -62,
+    77.8
+   ],
+   "held": [
+    {
+     "fill": [
+      "Greenland"
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -68.7,
+      76.53
+     ],
+     "label": "Thule"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -69.2,
+      76.55
+     ],
+     "label": "B-52 crash",
+     "sub": "January 1968",
+     "date": "Jan. 1968"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. crash site approximate. NPR fact check, Aug. 22, 2019"
+  },
+  {
+   "type": "chapter",
+   "say": "So what exactly was America trying to buy? |Chapter five. |The *island*.",
+   "number": 5,
+   "title": "The Island",
+   "line": "*Today*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "On a map like this one, Greenland looks gigantic. That's partly the map. |This kind of projection stretches everything near the poles. Its real area is |about two point one seven million square kilometers. That's roughly eight hundred thirty six thousand square *miles*. It's still enormous. Just not as big as it looks here.",
+   "base": "world",
+   "view": [
+    -100,
+    5,
+    60,
+    82
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Greenland"
+     ],
+     "tone": "gold",
+     "from": [
+      -51.72,
+      64.18
+     ]
+    },
+    {
+     "text": [
+      -42,
+      74
+     ],
+     "label": "2.17M sq km",
+     "tone": "gold",
+     "size": 60
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Nordic Council of Ministers, Facts about Greenland"
+  },
+  {
+   "type": "share",
+   "say": "And |almost eighty percent of it is covered by ice and *glaciers*. Most of the island is one huge frozen sheet.",
+   "title": "Covered by ice",
+   "value": 80,
+   "label": "of Greenland, about",
+   "tone": "teal",
+   "source": "Nordic Council of Ministers, Facts about Greenland"
+  },
+  {
+   "type": "stat",
+   "say": "The ice and glaciers alone cover |about one point seven six million square *kilometers*. That's most of the island, buried under ice. Only the coasts are open land.",
+   "kicker": "Under ice",
+   "value": 1755637,
+   "label": "square kilometers of ice and glaciers",
+   "tone": "teal",
+   "source": "Nordic Council of Ministers, Facts about Greenland"
+  },
+  {
+   "type": "stat",
+   "say": "Only about |fifty six thousand five hundred people live there. On an island that size, that's a tiny population. Most of it is ice, after all.",
+   "kicker": "Greenlanders, 2025",
+   "value": 56542,
+   "label": "people",
+   "tone": "gold",
+   "source": "Nordic Council of Ministers, Facts about Greenland"
+  },
+  {
+   "type": "card",
+   "say": "About a third of them live in the capital, |*Nuuk*. Nuuk has just under twenty thousand people.",
+   "lines": [
+    "A third",
+    "*in Nuuk*"
+   ],
+   "source": "Nordic Council of Ministers, Facts about Greenland"
+  },
+  {
+   "type": "card",
+   "say": "Greenland is part of the Kingdom of Denmark, but it got much wider self rule in two thousand nine. |Foreign policy, security and money still go through *Copenhagen*. It's self rule, but not full independence.",
+   "lines": [
+    "Wider self-rule",
+    "*in 2009*"
+   ],
+   "source": "Nordic Council of Ministers, Facts about Greenland"
+  },
+  {
+   "type": "photo",
+   "say": "Its people have made a living from the sea for centuries. Sealing, whaling, fishing and hunting are still the main sources of income. Most towns sit along the coast, facing the water.",
+   "item": "https://www.loc.gov/item/2009634184/",
+   "caption": "Upernavik, Greenland, July 1881",
+   "source": "Nordic Council of Ministers, Facts about Greenland"
+  },
+  {
+   "type": "atlas",
+   "say": "Put America's shopping trips on one map. |Alaska, from Russia. |The Virgin Islands, from Denmark. |And the island Denmark wouldn't sell. |Not for *sale*. Some deals happen. Some don't. And some come back around decades later.",
+   "base": "us",
+   "view": [
+    -176,
+    10,
+    30,
+    82
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Alaska"
+     ],
+     "tone": "gold",
+     "from": [
+      -150,
+      61.2
+     ]
+    },
+    {
+     "pin": [
+      -64.93,
+      18.34
+     ],
+     "label": "Virgin Islands"
+    },
+    {
+     "fill": [
+      "Greenland"
+     ],
+     "tone": "red",
+     "from": [
+      -51.72,
+      64.18
+     ]
+    },
+    {
+     "text": [
+      -42,
+      74
+     ],
+     "label": "Not for sale",
+     "tone": "red",
+     "size": 58
+    }
+   ],
+   "source": "Map: Natural Earth, today's state borders. U.S. State Department, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "In twenty nineteen, the idea came back. The Wall Street Journal reported that President Trump wanted to buy Greenland. |Denmark's prime minister called the idea *absurd*. It turned into a public spat between two allies. President Trump called her nasty.",
+   "lines": [
+    "Called it",
+    "*absurd*"
+   ],
+   "source": "NPR fact check, Aug. 22, 2019"
+  },
+  {
+   "type": "card",
+   "say": "Greenland is back in the news again. |But the first offer came from Harry Truman, *quietly*. And now you know it isn't a new idea at all.",
+   "lines": [
+    "First, it was",
+    "*Truman*"
+   ],
+   "source": "NPR fact check, Aug. 22, 2019"
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more history where this came from.",
+   "text": "Thanks for watching",
+   "line": "Subscribe for more"
+  }
+ ]
+}

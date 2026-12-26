@@ -1,0 +1,979 @@
+{
+ "title": "Everyone Told Him Inchon Was Impossible. He Landed There Anyway.",
+ "style": "clean",
+ "hook": "stakes",
+ "description": "September 1950: UN forces are pinned at Pusan, and Douglas MacArthur wants to land behind the North Korean army at Inchon, a port with 32-foot tides, mud flats and sea walls. From the Naval History and Heritage Command: the plan nobody liked, the lieutenant who relit a lighthouse, the two tides of September 15, and the race back to Seoul.",
+ "tags": [
+  "Inchon",
+  "Korean War",
+  "1950",
+  "MacArthur",
+  "Operation Chromite",
+  "amphibious landing",
+  "Marines",
+  "war map",
+  "military history",
+  "Seoul"
+ ],
+ "pronounce": {
+  "Inchon": "ˈɪntʃɑn",
+  "Wolmi": "wˈʌlmi",
+  "Yonghung": "jˈʌŋhʊŋ",
+  "Palmi": "pˈɑlmi",
+  "Pusan": "pˈuːsɑn",
+  "Pohang": "pˈoʊhɑŋ",
+  "Kimpo": "kˈɪmpoʊ",
+  "Chromite": "kɹˈoʊmaɪt"
+ },
+ "thumb": [
+  "32-Foot",
+  "Tides"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Lopez_scaling_seawall.jpg",
+ "links": [
+  {
+   "name": "NHHC: Assault from the Sea",
+   "url": "https://www.history.navy.mil/content/dam/nhhc/research/publications/Publication-PDF/Assault%20from%20Sea%20508.pdf"
+  },
+  {
+   "name": "NHHC: H-Gram 054",
+   "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-054/h-054-1.html"
+  },
+  {
+   "name": "NHHC: Operation Chromite",
+   "url": "https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/korean-war/korea-operations/operation-chromite.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "atlas",
+   "say": "September nineteen fifty. The North Korean army has pushed almost all the way down the Korean peninsula. |What's left of the U N forces is crammed into one corner, around the port of *Pusan*. |Their backs are to the *sea*.",
+   "base": "world",
+   "view": [
+    124.3,
+    33.6,
+    130.2,
+    39.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Korea",
+      "South Korea"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       128.0,
+       34.9
+      ],
+      [
+       128.25,
+       35.4
+      ],
+      [
+       128.4,
+       35.9
+      ],
+      [
+       128.55,
+       36.25
+      ],
+      [
+       129.0,
+       36.3
+      ],
+      [
+       129.45,
+       36.05
+      ],
+      [
+       129.45,
+       35.0
+      ],
+      [
+       128.6,
+       34.85
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      129.04,
+      35.1
+     ],
+     "label": "Pusan"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. NHHC, H-Gram 054",
+   "date": "Sept. 1950"
+  },
+  {
+   "type": "card",
+   "say": "The Naval History and Heritage Command says that by late August, the U N forces were pinned with their backs to the sea. |And one general had a plan so risky that almost everyone told him *no*.",
+   "lines": [
+    "Pinned",
+    "*against the sea*"
+   ],
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "quote",
+   "say": "We shall land at Inchon, and I shall crush them.",
+   "text": "We shall land at Inchon, and I shall crush them.",
+   "by": "Gen. Douglas MacArthur, August 23, 1950",
+   "reader": "man",
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the landing at Inchon, from the records of the Naval History and Heritage Command.",
+   "text": "Inchon: The Impossible Landing",
+   "line": "Korea, September 15, 1950"
+  },
+  {
+   "type": "chapter",
+   "say": "To see why this was such a gamble, start with how bad things had gotten. |Chapter one. |The *perimeter*.",
+   "number": 1,
+   "title": "The Perimeter",
+   "line": "*June to August 1950*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On June twenty fifth, nineteen fifty, North Korea invaded South Korea. Three days later, the Navy's history says, communist forces were in *Seoul*.",
+   "lines": [
+    "June 25,",
+    "*1950*"
+   ],
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "atlas",
+   "say": "And they kept coming south. |By late summer, the defenders held only a small box in the southeast. People called it the Pusan *Perimeter*. |Everything else on the peninsula was in North Korean *hands*.",
+   "base": "world",
+   "view": [
+    124.3,
+    33.6,
+    130.2,
+    39.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Korea",
+      "South Korea"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       126.98,
+       38.3
+      ],
+      [
+       127.4,
+       36.8
+      ],
+      [
+       127.9,
+       35.6
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "area": [
+      [
+       128.0,
+       34.9
+      ],
+      [
+       128.25,
+       35.4
+      ],
+      [
+       128.4,
+       35.9
+      ],
+      [
+       128.55,
+       36.25
+      ],
+      [
+       129.0,
+       36.3
+      ],
+      [
+       129.45,
+       36.05
+      ],
+      [
+       129.45,
+       35.0
+      ],
+      [
+       128.6,
+       34.85
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      127.2,
+      36.5
+     ],
+     "label": "North Korean advance"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. NHHC, H-Gram 054",
+   "date": "Aug. 1950"
+  },
+  {
+   "type": "photo",
+   "say": "The Marines rushed in to help hold the line. The Navy's history says the First Provisional Marine Brigade arrived by sea and helped the perimeter *hold*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Marines_carrying_wounded_-_Pusan.jpg",
+   "caption": "Marines carry a wounded man, Pusan, 1950",
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "card",
+   "say": "Then, on the night of August thirty first, North Korea launched its biggest attack yet. The Navy's history says senior American commanders called the situation critical. |It was hanging by a *thread*.",
+   "lines": [
+    "Hanging",
+    "*by a thread*"
+   ],
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "stat",
+   "say": "Navy and Marine pilots flew everything they had at it. On September second, the H Gram says, |ninety nine Navy aircraft bombed under positive control, helping the troops on the *ground*.",
+   "kicker": "Navy aircraft, Sept. 2",
+   "value": 99,
+   "label": "bombing under positive control",
+   "tone": "gold",
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "card",
+   "say": "And slowly, the lines stiffened. North Korea broke into the town of Pohang but couldn't take its airfield. The Navy's history calls that the high water mark of the *offensive*.",
+   "lines": [
+    "The high",
+    "*water mark*"
+   ],
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "photo",
+   "say": "But holding on isn't winning. Douglas MacArthur, the American commander, wanted something bolder. Not to push north from Pusan, inch by inch. |To land behind the enemy, on the other side of the peninsula, and cut them off *completely*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Puller_MacArthur_Smith_and_Struble_following_Inchon_Landings.jpg",
+   "caption": "MacArthur with his commanders, after Inchon",
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "card",
+   "say": "He picked Inchon. The Navy says it was Korea's second largest port, about fifteen miles from Seoul. Planners also looked at a closer, safer port called Kunsan. MacArthur wanted *Inchon*.",
+   "lines": [
+    "Not Kunsan.",
+    "*Inchon.*"
+   ],
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the idea. |Sail around the peninsula, to a port called Inchon, on the west coast. |Land there, and take Seoul, just up the road. |And the North Koreans down south suddenly have an army *behind* them.",
+   "base": "world",
+   "view": [
+    124.3,
+    33.6,
+    130.2,
+    39.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Korea",
+      "South Korea"
+     ],
+     "tone": "red"
+    },
+    {
+     "area": [
+      [
+       128.0,
+       34.9
+      ],
+      [
+       128.25,
+       35.4
+      ],
+      [
+       128.4,
+       35.9
+      ],
+      [
+       128.55,
+       36.25
+      ],
+      [
+       129.0,
+       36.3
+      ],
+      [
+       129.45,
+       36.05
+      ],
+      [
+       129.45,
+       35.0
+      ],
+      [
+       128.6,
+       34.85
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      126.98,
+      37.57
+     ],
+     "label": "Seoul"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       128.6,
+       34.4
+      ],
+      [
+       125.4,
+       34.6
+      ],
+      [
+       125.3,
+       36.9
+      ],
+      [
+       126.63,
+       37.46
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 3
+    },
+    {
+     "pin": [
+      126.63,
+      37.46
+     ],
+     "label": "Inchon"
+    },
+    {
+     "arrow": [
+      [
+       126.63,
+       37.46
+      ],
+      [
+       126.98,
+       37.57
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "text": [
+      127.6,
+      36.2
+     ],
+     "label": "Cut off"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. NHHC, Chromite"
+  },
+  {
+   "type": "chapter",
+   "say": "There was just one problem. Inchon might've been the worst place in Korea to land an army. |Chapter two. |Every *handicap*.",
+   "number": 2,
+   "title": "Every Handicap",
+   "line": "*August 1950*",
+   "mood": "tense"
+  },
+  {
+   "type": "quote",
+   "say": "We drew up a list of every natural and geographic handicap.",
+   "text": "We drew up a list of every natural and geographic handicap.",
+   "by": "Lt. Cmdr. Arlie Capps, Navy planner, on Inchon",
+   "reader": "man",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "stat",
+   "say": "Number one on that list was the tide. The Navy's history says the tide at Inchon had a range of |thirty two feet. That's about a three story *building*.",
+   "kicker": "Tidal range at Inchon",
+   "value": 32,
+   "suffix": " ft",
+   "label": "about a three story building",
+   "tone": "red",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "At low tide, the water drained away and left wide mud flats in front of the city. Landing craft would just sit in the mud. |Stuck. Sitting *ducks*.",
+   "lines": [
+    "Wide",
+    "*mud flats*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "photo",
+   "say": "This is what that looks like. Landing craft sitting high and dry on the Inchon waterfront, with the water gone. Imagine that, with the enemy shooting at *you*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Stranded_Landing_Craft,_Inchon_Waterfront,_1950_(15904527956).jpg",
+   "caption": "Stranded landing craft, Inchon waterfront",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "So the timing had to be perfect. The Navy's history says the tides allowed a daylight landing on only three or four days a month. And September fifteenth had the highest tides of *September*.",
+   "lines": [
+    "3 or 4 days",
+    "*a month*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "list",
+   "say": "And the tide wasn't the only problem. |The only ways in were narrow channels, which the enemy could block with mines. |An island called Wolmi do sat right in the harbor, guarding the way. |And the beaches weren't beaches. They were sea *walls*.",
+   "title": "What else was wrong with Inchon",
+   "points": [
+    "Narrow channels, easy to mine",
+    "Wolmi-do island in the way",
+    "Sea walls, not beaches"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "photo",
+   "say": "The man who'd command the landing force, Rear Admiral James Doyle, studied it hard. At the big briefing, the Navy's history says, the most he'd offer was *this*.",
+   "item": "https://commons.wikimedia.org/wiki/File:80-G-420027_Inchon_Invasion,_September_1950.jpg",
+   "caption": "Landing ships at Inchon, September 1950",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "quote",
+   "say": "the best I can say is that Inchon is not impossible",
+   "text": "The best I can say is that Inchon is not impossible",
+   "by": "Rear Adm. James Doyle, at the Inchon briefing",
+   "reader": "man",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "Not impossible. That's the vote of confidence from the guy in charge of getting everybody ashore. |But MacArthur wouldn't budge. And by early September, the plan was *approved*.",
+   "lines": [
+    "Not",
+    "*impossible*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "stat",
+   "say": "It was called Operation Chromite. The Navy says it involved nearly |seventy thousand men, and two hundred thirty *ships*.",
+   "kicker": "Operation Chromite",
+   "value": 70000,
+   "suffix": " men",
+   "label": "and about 230 ships, per NHHC",
+   "tone": "gold",
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "card",
+   "say": "Fun detail. The Navy's page says the plan was originally called Operation Bluehearts. And the Army corps that would do the landing, X Corps, was only activated twenty days before it went *in*.",
+   "lines": [
+    "Operation",
+    "*Bluehearts*"
+   ],
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "photo",
+   "say": "The man in charge of the whole naval side was Vice Admiral Arthur Struble. The Navy's history says he commanded Joint Task Force Seven, formed just days before the landing. Every ship, every plane, every landing craft, his *problem*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Arthur_Dewey_Struble.jpg",
+   "caption": "Vice Adm. Arthur Struble",
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "card",
+   "say": "And a lot of the soldiers were Korean. The Navy's history says the U S Army's Seventh Infantry Division included about eight thousand hastily trained Korean troops, folded right into American *units*.",
+   "lines": [
+    "8,000",
+    "*Korean troops*"
+   ],
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "photo",
+   "say": "The firepower came from ships like the cruiser U S S Toledo, shelling targets at Inchon. And the Navy's page says the ships came from seven different *navies*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_Toledo_(CA-133)_fires_at_targets_at_Inchon,_in_September_1950.jpg",
+   "caption": "USS Toledo fires at Inchon, September 1950",
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "chapter",
+   "say": "Before the fleet could sail in, somebody had to go and look. Quietly. |Chapter three. |The *lighthouse*.",
+   "number": 3,
+   "title": "The Lighthouse",
+   "line": "*Sept. 1 to 15*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "That somebody was Navy Lieutenant Eugene Clark. On September first, the Navy's history says, he took a small team to an island called Yonghung do, right in the approaches to *Inchon*.",
+   "lines": [
+    "Lt. Eugene",
+    "*Clark*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "list",
+   "say": "For two weeks, he scouted and reported back. |How the tides actually behaved. |How deep the mud really was. |How high the sea walls stood. |And what guns the enemy had on Wolmi *do*.",
+   "title": "What Clark reported",
+   "points": [
+    "The tides",
+    "The mud flats",
+    "The sea walls",
+    "Wolmi-do's defenses"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't a quiet two weeks. On September seventh, the Navy's history says, his team fought off a North Korean force with a fifty caliber machine gun. |He'd later get the Silver *Star*.",
+   "lines": [
+    "The Silver",
+    "*Star*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "And then, the finishing touch. Just after midnight on September fifteenth, Clark climbed a lighthouse on the island of Palmi do and switched the beacon back on. |A light, to guide the whole fleet *in*.",
+   "lines": [
+    "He turned",
+    "*the light on*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "The fleet hadn't been idle, either. Destroyers had been pounding Wolmi do for days. On September thirteenth, the Navy's history says, Lieutenant junior grade David Swenson was killed, and eight more men were wounded, in the bombardment *group*.",
+   "item": "https://commons.wikimedia.org/wiki/File:U.S._Navy_destroyers_bombard_Wolmi-Do_island,_Korea,_on_13_September_1950_(80-G-419905).jpg",
+   "caption": "Destroyers bombard Wolmi-do, Sept. 13, 1950",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's what the fleet was steering for. |The narrow channel past Palmi do and its lighthouse. |Then Wolmi do, the island fortress in the harbor. |And behind it, the city of *Inchon*.",
+   "base": "world",
+   "view": [
+    125.5,
+    36.7,
+    127.6,
+    38.1
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      126.45,
+      37.33
+     ],
+     "label": "Palmi-do lighthouse"
+    },
+    {
+     "unit": [
+      [
+       126.2,
+       37.2
+      ],
+      [
+       126.45,
+       37.33
+      ],
+      [
+       126.6,
+       37.48
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 3
+    },
+    {
+     "pin": [
+      126.6,
+      37.48
+     ],
+     "label": "Wolmi-do"
+    },
+    {
+     "pin": [
+      126.63,
+      37.46
+     ],
+     "label": "Inchon"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. NHHC, Assault from the Sea (Ut"
+  },
+  {
+   "type": "chapter",
+   "say": "September fifteenth. The tide's coming in, and the clock's running. |Chapter four. |Two *tides*.",
+   "number": 4,
+   "title": "Two Tides",
+   "line": "*September 15, 1950*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "MacArthur watched from the command ship, Mount McKinley. And the first target was Wolmi do. The island that guarded the *harbor*.",
+   "item": "https://commons.wikimedia.org/wiki/File:IncheonLandingMcArthur.jpg",
+   "caption": "MacArthur watches the landing, Sept. 15, 1950",
+   "source": "NHHC, H-Gram 054"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how the morning went, per the Navy's history. |Six thirty three, Marines land on Wolmi do, at a spot called Green Beach. |Six fifty five, they take the island's highest hill. |And by eight, Wolmi do's reported *secured*.",
+   "title": "Wolmi-do, morning of Sept. 15",
+   "events": [
+    {
+     "year": "6:33",
+     "text": "Marines land"
+    },
+    {
+     "year": "6:55",
+     "text": "Radio Hill taken"
+    },
+    {
+     "year": "8:00",
+     "text": "Island secured"
+    }
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "Then they cleared what was left of Wolmi do. The island's Radio Hill, the Navy says, rose three hundred fifteen feet, and it was in Marine hands before most people had finished *breakfast*.",
+   "lines": [
+    "Radio Hill,",
+    "*315 feet*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "stat",
+   "say": "The Navy's history counts the cost on Wolmi do. |Seventeen wounded. For an island fortress, that's an astonishingly small *number*.",
+   "kicker": "Wounded taking Wolmi-do",
+   "value": 17,
+   "label": "per NHHC",
+   "tone": "teal",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "And then, the strangest part of the whole day. Nothing. |The tide went out, and the main landing had to wait, all day, for the evening *tide*.",
+   "lines": [
+    "Then",
+    "*waiting*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. You've just announced exactly where you're landing. And now you have to sit there for hours while the water drains out, and hope the enemy doesn't use the *time*.",
+   "lines": [
+    "Hours",
+    "*to wait*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "photo",
+   "say": "At five thirty that evening, the second wave went in, at Red Beach. The first landing craft hit the sea wall at five thirty one, the Navy says. And the Marines climbed up with *ladders*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Carrying_scaling_ladders,_U.S._Marines_in_landing_crafts_head_for_the_seawall_at_Inchon_HD-SN-99-03077.jpg",
+   "caption": "Marines head for the sea wall with ladders",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "photo",
+   "say": "And the landing craft kept coming, wave after wave, into the smoke. Every one of them racing the tide, which would start going out again in just a few *hours*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Landing_craft_approaching_Inchon,_Korea,_on_15_September_1950_(NH_42351).jpg",
+   "caption": "Landing craft head for Inchon, Sept. 15, 1950",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "Ladders with hooks, and sledgehammers to set grappling hooks into the wall. The Navy's history describes it. A sea wall assault, like something out of a castle siege. |In nineteen *fifty*.",
+   "lines": [
+    "A castle",
+    "*siege*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "photo",
+   "say": "One of the Marines going over that wall was First Lieutenant Baldomero Lopez. Minutes later, the Navy's history says, he died on a grenade to save his *men*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lopez_scaling_seawall.jpg",
+   "caption": "1st Lt. Baldomero Lopez goes over the wall",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "bars",
+   "say": "At Red Beach, the Navy counts |eight Marines killed in front of Cemetery Hill, |and twenty eight *wounded*.",
+   "title": "Red Beach, Sept. 15",
+   "items": [
+    {
+     "label": "Killed",
+     "value": 8,
+     "tone": "red"
+    },
+    {
+     "label": "Wounded",
+     "value": 28,
+     "tone": "gold"
+    }
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, at Blue Beach, the Navy says, amphibious tractors carried the First Marines across two miles of mud flats. Two miles. Of *mud*.",
+   "lines": [
+    "Two miles",
+    "*of mud*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "photo",
+   "say": "It worked. The Navy's history says one battalion there killed fifty North Korean soldiers, captured fifteen, and took the big hill east of Inchon. Its cost, one Marine killed and nineteen *wounded*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Marines_on_LVT_at_Inchon_1950.jpg",
+   "caption": "Marines on an amphibious tractor at Inchon",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "share",
+   "say": "And here's the surprise. Doyle's staff had expected around three hundred wounded. The task force's real count, through September fifteenth, was a hundred seventy four. That's |fifty eight percent of what they *feared*.",
+   "title": "Wounded vs. the planners' fear",
+   "value": 58,
+   "label": "174 wounded, vs. 300 expected",
+   "tone": "teal",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "And one landing ship, the Navy says, turned into a floating hospital, with an improvised operating room. It treated forty two military patients, and thirty two *civilians*.",
+   "lines": [
+    "A floating",
+    "*hospital*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "quote",
+   "say": "Doyle is a great commander and is the best amphibious naval officer I have ever met.",
+   "text": "Doyle is a great commander and is the best amphibious naval officer I have ever met.",
+   "by": "Gen. Lemuel Shepherd, U.S. Marine Corps",
+   "reader": "man",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "chapter",
+   "say": "So the landing worked. Now the question was whether the trap would close. |Chapter five. |Back to *Seoul*.",
+   "number": 5,
+   "title": "Back to Seoul",
+   "line": "*Sept. 16 to 28*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The day after the landing, the Navy's history says, Marine Corsairs and Pershing tanks destroyed or badly damaged six North Korean T thirty four tanks heading for *Inchon*.",
+   "lines": [
+    "Six",
+    "*T-34s*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "stat",
+   "say": "And the supplies poured in. The Navy's history says that by September twenty second, they'd landed |fifty three thousand, eight hundred eighty two troops, plus thousands of vehicles and tons of *cargo*.",
+   "kicker": "Troops ashore, Sept. 22",
+   "value": 53882,
+   "label": "plus 6,629 vehicles, per NHHC",
+   "tone": "gold",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "By September twentieth, Marines were crossing the Han River in amphibious tractors, on the way into Seoul. The city they'd lost in June was almost in *sight*.",
+   "lines": [
+    "Across",
+    "*the Han*"
+   ],
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "photo",
+   "say": "And inside Seoul, while the fighting still raged around the compound, a Marine raised the American flag over the U S consulate. The Navy says the city was taken by September twenty *eighth*.",
+   "item": "https://commons.wikimedia.org/wiki/File:U.S._Marine_raises_flag_at_American_consulate_in_Seoul,_Korea.jpg",
+   "caption": "A Marine raises the flag in Seoul",
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "atlas",
+   "say": "Then the trap closed. |Kimpo airfield, taken by September nineteenth. |On the twenty seventh, the Army troops coming up from Pusan linked up with them. |And on the twenty eighth, Seoul was back in U N *hands*.",
+   "base": "world",
+   "view": [
+    124.3,
+    33.6,
+    130.2,
+    39.2
+   ],
+   "held": [
+    {
+     "fill": [
+      "North Korea"
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      126.63,
+      37.46
+     ],
+     "label": "Inchon"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      126.79,
+      37.56
+     ],
+     "label": "Kimpo, Sept. 19"
+    },
+    {
+     "arrow": [
+      [
+       128.6,
+       36.2
+      ],
+      [
+       127.8,
+       36.8
+      ],
+      [
+       127.2,
+       37.2
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "battle": [
+      126.98,
+      37.57
+     ],
+     "label": "Seoul retaken",
+     "sub": "Sept. 28"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. NHHC, Assault from the Sea (Ut",
+   "date": "Sept. 1950"
+  },
+  {
+   "type": "bars",
+   "say": "The cost, per the Naval History and Heritage Command. |About three thousand five hundred losses for X Corps. |And about fourteen thousand North Korean casualties, with about seven thousand taken *prisoner*.",
+   "title": "Inchon to Seoul, losses",
+   "items": [
+    {
+     "label": "X Corps",
+     "value": 3500,
+     "tone": "teal"
+    },
+    {
+     "label": "North Korean",
+     "value": 14000,
+     "tone": "red"
+    }
+   ],
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "card",
+   "say": "The North Korean army in the south was in serious trouble. The Navy's history says only a battered remnant escaped the trap. |MacArthur's gamble had *paid*.",
+   "lines": [
+    "The gamble",
+    "*paid*"
+   ],
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "card",
+   "say": "Far away, people noticed. The Navy's page says that on September thirtieth, Stalin got word that the North Korean army had retreated and Seoul had fallen. The same day, Kim Il sung asked for direct military *assistance*.",
+   "lines": [
+    "Moscow",
+    "*noticed*"
+   ],
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "stat",
+   "say": "But the story didn't end there. The Navy's page notes that before the war ended, three years later, Seoul changed hands |six *times*.",
+   "kicker": "Seoul changed hands",
+   "value": 6,
+   "label": "before the war ended, per NHHC",
+   "tone": "red",
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "card",
+   "say": "And the next big decision, to cross the thirty eighth parallel into North Korea, was MacArthur's too. A historian quoted by the Navy says it led to a stalemate, and nearly three more years of *bloodshed*.",
+   "lines": [
+    "Across the",
+    "*38th parallel*"
+   ],
+   "source": "NHHC, Chromite"
+  },
+  {
+   "type": "photo",
+   "say": "But for those two weeks in September nineteen fifty, a list of every handicap, a thirty two foot tide, and one lighthouse turned a war around. |Not impossible, after *all*.",
+   "item": "https://commons.wikimedia.org/wiki/File:United_Nations_troops_fighting_in_the_streets_of_Seoul,_Korea_HD-SN-99-03081.jpg",
+   "caption": "U.N. troops in the streets of Seoul, 1950",
+   "source": "NHHC, Assault from the Sea (Utz)"
+  },
+  {
+   "type": "title",
+   "say": "That was Inchon. The landing nobody wanted to try.",
+   "text": "Inchon: The Impossible Landing",
+   "line": "Korea, September 15, 1950"
+  }
+ ]
+}

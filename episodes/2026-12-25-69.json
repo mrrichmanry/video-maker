@@ -1,0 +1,1374 @@
+{
+ "title": "MH370 Flew for Six Hours After It Vanished. A Satellite Saw It.",
+ "style": "clean",
+ "hook": "number",
+ "description": "On March 8, 2014, Malaysia Airlines Flight 370 vanished with 239 people on board. Radar lost it over the Andaman Sea, but an Inmarsat satellite logged seven handshakes that showed it kept flying for almost six more hours, south into the Indian Ocean. Animated maps follow the turn, the satellite arcs, the 1,046-day search, the wing part on Réunion, the 2018 report that couldn't find a cause, and the new search that resumed in December 2026.",
+ "tags": [
+  "MH370",
+  "Malaysia Airlines 370",
+  "missing plane",
+  "aviation mystery",
+  "Inmarsat",
+  "seventh arc",
+  "Ocean Infinity",
+  "Indian Ocean",
+  "unsolved mystery",
+  "2026 search"
+ ],
+ "thumb": [
+  "It Kept",
+  "Flying"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Fugro_Equator_operating_in_the_search_area_in_the_southern_Indian_Ocean_(1).jpg",
+ "links": [
+  {
+   "name": "ATSB: The Operational Search for MH370, final report (Oct. 3, 2017)",
+   "url": "https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf"
+  },
+  {
+   "name": "ATSB: MH370 search overview",
+   "url": "https://www.atsb.gov.au/mh370/"
+  },
+  {
+   "name": "NBC News: MH370 safety report unable to determine real cause (July 30, 2018)",
+   "url": "https://www.nbcnews.com/storyline/missing-jet/mh370-safety-report-unable-determine-real-cause-disappearance-n895691"
+  },
+  {
+   "name": "NPR: French investigators confirm wing fragment came from MH370 (Sept. 4, 2015)",
+   "url": "https://www.npr.org/sections/thetwo-way/2015/09/04/437539081/french-investigators-confirm-wing-fragment-came-from-flight-mh370"
+  },
+  {
+   "name": "Free Malaysia Today: Transport ministry confirms MH370 search resumed (Dec. 7, 2026)",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/transport-ministry-confirms-mh370-search-resumed-for-3rd-phase"
+  },
+  {
+   "name": "Al Jazeera: Search for missing flight MH370 resumes (Dec. 7, 2026)",
+   "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+  },
+  {
+   "name": "Natural Earth map data (public domain)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "|Two hundred thirty nine people. A Boeing seven seven seven. And after more than twelve years, nobody knows exactly where it *is*.",
+   "kicker": "On board MH370",
+   "value": 239,
+   "label": "227 passengers, 12 crew",
+   "tone": "red",
+   "source": "ATSB, The Operational Search for MH370, 2017",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The plane didn't just vanish. It kept flying for hours after radar lost it. |And the only witness was a satellite that didn't even know it was *watching*.",
+   "lines": [
+    "The only witness:",
+    "*a satellite*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "And this month, a ship is back out on the southern Indian Ocean, |searching one more *time*.",
+   "lines": [
+    "December 2026:",
+    "*the search is back*"
+   ],
+   "source": "Malaysia Ministry of Transport, Dec. 2026"
+  },
+  {
+   "type": "title",
+   "say": "This is how they worked out where Malaysia Airlines flight three seventy went, why it still hasn't been found, and what the new search is looking for.",
+   "text": "The Plane That Flew Into Silence",
+   "line": "Malaysia Airlines Flight 370"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts as the most ordinary flight in the world. |Chapter one. |The *turn*.",
+   "number": 1,
+   "title": "The Turn",
+   "line": "*March 8, 2014*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Just after midnight on March eighth, two thousand fourteen, |flight three seventy took off from Kuala Lumpur. |It was supposed to be heading north, to *Beijing*. Overnight flights like this one leave all the time.",
+   "base": "world",
+   "view": [
+    92,
+    -2,
+    120,
+    42
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      101.71,
+      2.74
+     ],
+     "label": "Kuala Lumpur",
+     "date": "Mar. 8, 2014"
+    },
+    {
+     "pin": [
+      116.4,
+      39.9
+     ],
+     "label": "Beijing"
+    },
+    {
+     "line": [
+      [
+       101.71,
+       2.74
+      ],
+      [
+       108,
+       20
+      ],
+      [
+       116.4,
+       39.9
+      ]
+     ],
+     "tone": "gray",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. ATSB, The Operational Search for MH370"
+  },
+  {
+   "type": "card",
+   "say": "On board were two hundred twenty seven passengers and twelve crew. |The last radio call came about thirty seven minutes after *takeoff*.",
+   "lines": [
+    "227 passengers,",
+    "*12 crew*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "quote",
+   "say": "Good night Malaysia Three Seven Zero.",
+   "text": "Good night Malaysia Three Seven Zero.",
+   "by": "The last radio call from MH370, 1:19 a.m. local time",
+   "reader": "man",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "atlas",
+   "say": "Near a waypoint called IGARI, out over the sea, |the Australian report says the plane appears to have turned right, |then made a hundred eighty degree turn to the *left*.",
+   "base": "world",
+   "view": [
+    96,
+    1,
+    108,
+    10
+   ],
+   "held": [
+    {
+     "pin": [
+      101.71,
+      2.74
+     ],
+     "label": "Kuala Lumpur"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       101.71,
+       2.74
+      ],
+      [
+       102.6,
+       4.6
+      ],
+      [
+       103.58,
+       6.94
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      103.58,
+      6.94
+     ],
+     "label": "IGARI"
+    },
+    {
+     "arrow": [
+      [
+       103.58,
+       6.94
+      ],
+      [
+       102.8,
+       6.6
+      ],
+      [
+       102.0,
+       6.1
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. ATSB, The Operational Search for MH370"
+  },
+  {
+   "type": "card",
+   "say": "Around then, at one twenty in the morning, local time, |the plane's transponder, the box that tells radar who it is, stopped showing up on Malaysian air traffic *radar*.",
+   "lines": [
+    "The transponder",
+    "*goes dark*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "atlas",
+   "say": "Then it flew almost straight back across Malaysia, |toward Penang Island, |and out over the Strait of *Malacca*.",
+   "base": "world",
+   "view": [
+    94,
+    1,
+    108,
+    10
+   ],
+   "held": [
+    {
+     "pin": [
+      101.71,
+      2.74
+     ],
+     "label": "Kuala Lumpur"
+    },
+    {
+     "pin": [
+      103.58,
+      6.94
+     ],
+     "label": "IGARI"
+    },
+    {
+     "line": [
+      [
+       101.71,
+       2.74
+      ],
+      [
+       102.6,
+       4.6
+      ],
+      [
+       103.58,
+       6.94
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       103.58,
+       6.94
+      ],
+      [
+       102.2,
+       6.2
+      ],
+      [
+       100.33,
+       5.41
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      100.33,
+      5.41
+     ],
+     "label": "Penang"
+    },
+    {
+     "line": [
+      [
+       100.33,
+       5.41
+      ],
+      [
+       98.8,
+       6.0
+      ],
+      [
+       96.4,
+       6.8
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. ATSB, The Operational Search for MH370"
+  },
+  {
+   "type": "atlas",
+   "say": "Primary radar, the kind that sees a plane even when it's silent, was still picking up a blip. And that blip wasn't where it should've been. |The last radar position came at two twenty two in the morning, northwest of Malaysia, |about ten nautical miles past a waypoint called *MEKAR*.",
+   "base": "world",
+   "view": [
+    92,
+    1,
+    106,
+    11
+   ],
+   "held": [
+    {
+     "line": [
+      [
+       103.58,
+       6.94
+      ],
+      [
+       102.2,
+       6.2
+      ],
+      [
+       100.33,
+       5.41
+      ],
+      [
+       98.8,
+       6.0
+      ],
+      [
+       96.4,
+       6.8
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      100.33,
+      5.41
+     ],
+     "label": "Penang"
+    }
+   ],
+   "steps": [
+    {
+     "date": "2:22 a.m."
+    },
+    {
+     "battle": [
+      96.4,
+      6.8
+     ],
+     "label": "Last radar contact",
+     "sub": "2:22 a.m. local"
+    },
+    {
+     "text": [
+      95.0,
+      9.6
+     ],
+     "label": "About 10 NM past MEKAR",
+     "tone": "white",
+     "size": 26
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. ATSB, The Operational Search for MH370"
+  },
+  {
+   "type": "card",
+   "say": "And then, nothing. No radar. No radio. No *transponder*. |To the people watching the screens, the plane was simply *gone*.",
+   "lines": [
+    "Then,",
+    "*nothing*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "But somewhere in a satellite company's computers, the plane had left a trail of tiny electronic fingerprints. |Those records would turn out to be the only clue to where it *went*.",
+   "lines": [
+    "A hidden",
+    "*trail*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "chapter",
+   "say": "So how do you track a plane nobody can see? |Chapter two. |The *pings*.",
+   "number": 2,
+   "title": "The Pings",
+   "line": "*Seven handshakes*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "The plane had a satellite link, the kind airlines use for messages and data. It talked to an Inmarsat satellite, high above the Indian Ocean.",
+   "item": "https://commons.wikimedia.org/wiki/File:Inmarsat-3_crop.jpg",
+   "caption": "An Inmarsat-3 satellite",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "Even with no messages to send, the system kept checking in. |The satellite network would ask, are you still there? And the plane would answer. They call that a *handshake*.",
+   "lines": [
+    "Are you there?",
+    "*Yes.*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "stat",
+   "say": "Inmarsat's records showed |seven of these handshakes after the plane disappeared from radar, plus two phone calls from the ground that nobody *answered*.",
+   "kicker": "Handshakes logged",
+   "value": 7,
+   "label": "plus two unanswered calls",
+   "tone": "gold",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "The last handshake came from the plane itself, at eight nineteen in the morning, local time. |Six hours after it vanished from *radar*.",
+   "lines": [
+    "8:19 a.m.,",
+    "*one last ping*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "quote",
+   "say": "This information showed that the flight continued for almost six hours after the last radar return.",
+   "text": "This information showed that the flight continued for almost six hours after the last radar return.",
+   "by": "ATSB final report",
+   "reader": "man",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "Here's the clever part. None of this was built to find a plane, and it wasn't designed to track anything. |But each handshake carried two clues hidden inside the *timing*.",
+   "lines": [
+    "Two clues,",
+    "*in the timing*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "The first is called B T O, the burst timing offset. |The report says that, though it wasn't meant for this, it could be used to work out the distance between the plane and the *satellite*.",
+   "lines": [
+    "Clue one:",
+    "*distance*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "atlas",
+   "say": "Distance from one point in space doesn't give you a spot. It gives you a circle on the Earth. |So every handshake put the plane somewhere on a giant ring around the point under the satellite, |called an *arc*. Seven handshakes, seven rings, each one a little farther out.",
+   "base": "world",
+   "view": [
+    50,
+    -45,
+    125,
+    20
+   ],
+   "held": [
+    {
+     "battle": [
+      96.4,
+      6.8
+     ],
+     "label": "Last radar contact"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      64.5,
+      0
+     ],
+     "label": "Under the satellite"
+    },
+    {
+     "line": [
+      [
+       95,
+       18
+      ],
+      [
+       101,
+       0
+      ],
+      [
+       100,
+       -15
+      ],
+      [
+       94,
+       -28
+      ],
+      [
+       84,
+       -36
+      ]
+     ],
+     "tone": "gray",
+     "dash": true
+    },
+    {
+     "line": [
+      [
+       108.5,
+       -24.0
+      ],
+      [
+       104.5,
+       -30.0
+      ],
+      [
+       99.5,
+       -35.0
+      ],
+      [
+       93.5,
+       -38.5
+      ],
+      [
+       87.5,
+       -41.0
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. ATSB, The Operational Search for MH370"
+  },
+  {
+   "type": "card",
+   "say": "The second clue is called B F O, the burst frequency offset. |The report says it was affected by the plane's speed relative to the satellite, a bit like how a siren changes pitch as it drives *past*.",
+   "lines": [
+    "Clue two:",
+    "*speed and direction*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "Put the two together, and investigators could rule out whole directions. That's how they knew where not to look. |The rings told them how far. The frequency told them which *way*.",
+   "lines": [
+    "How far,",
+    "*and which way*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "atlas",
+   "say": "The answer was chilling. |The plane hadn't gone north toward Beijing at all. |It'd flown south, deep into the empty southern Indian *Ocean*.",
+   "base": "world",
+   "view": [
+    70,
+    -45,
+    125,
+    15
+   ],
+   "held": [
+    {
+     "battle": [
+      96.4,
+      6.8
+     ],
+     "label": "Last radar contact"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       96.4,
+       6.8
+      ],
+      [
+       96.5,
+       -5
+      ],
+      [
+       99,
+       -20
+      ],
+      [
+       100,
+       -33
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "text": [
+      85,
+      -15
+     ],
+     "label": "Southern Indian Ocean",
+     "tone": "white",
+     "size": 34
+    },
+    {
+     "line": [
+      [
+       108.5,
+       -24.0
+      ],
+      [
+       104.5,
+       -30.0
+      ],
+      [
+       99.5,
+       -35.0
+      ],
+      [
+       93.5,
+       -38.5
+      ],
+      [
+       87.5,
+       -41.0
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. ATSB, The Operational Search for MH370"
+  },
+  {
+   "type": "quote",
+   "say": "the aircraft probably impacted the ocean relatively close to the time this last transmission was made",
+   "text": "The aircraft probably impacted the ocean relatively close to the time this last transmission was made",
+   "by": "ATSB final report, on the seventh arc",
+   "reader": "man",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "And the timing fit the fuel. The plane had enough fuel to stay in the air until about eight twelve in the *morning*. |The last handshake came just a few minutes *later*. That's when the engines would have stopped.",
+   "lines": [
+    "The fuel",
+    "*ran out*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "Think about what that means. A satellite system built to carry messages had, without anyone planning it, |recorded the rough path of a missing *airliner*.",
+   "lines": [
+    "An accident",
+    "*of engineering*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "photo",
+   "say": "So they knew roughly where to look. A long, thin line across one of the loneliest oceans on Earth. Search planes gathered in Perth, on Australia's west coast. Now they just had to find a plane at the bottom of the ocean.",
+   "item": "https://commons.wikimedia.org/wiki/File:Three_P-8A_Poseidon_aircraft_from_Patrol_Squadron_(VP)_16,_at_Perth_Airport.jpg",
+   "caption": "U.S. Navy P-8A planes at Perth Airport",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "chapter",
+   "say": "Which turned out to be the hardest part. |Chapter three. |The *search*.",
+   "number": 3,
+   "title": "The Search",
+   "line": "*1,046 days*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "First came the surface search. Planes flew out over the water, looking for anything floating. This is a U S Navy crew on one of the search flights in March two thousand fourteen.",
+   "item": "https://commons.wikimedia.org/wiki/File:Searches_the_water_for_debris_on_a_P-8A_Poseidon_during_a_mission_to_assist_in_search_and_rescue_operations_for_Malaysia_Airlines_flight_MH370_March_20_140320-N-XY761-105.jpg",
+   "caption": "Searching from a U.S. Navy P-8A, March 2014",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "stat",
+   "say": "The first Australian led search area was |six hundred thousand square kilometers of ocean. Twenty one aircraft and nineteen ships took *part*.",
+   "kicker": "First search area",
+   "value": 600000,
+   "suffix": " km²",
+   "label": "21 aircraft, 19 ships",
+   "tone": "gold",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "They searched for forty two days, from March eighteenth to April twenty ninth. |Over thirty pieces of debris were picked up. The report says none of them were likely to be from the *plane*.",
+   "lines": [
+    "42 days,",
+    "*nothing from the plane*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "At the same time, ships were listening. |Australia's Ocean Shield, Britain's H M S Echo and China's Haixun zero one joined an acoustic search, |listening for a signal from the plane's flight *recorders*.",
+   "lines": [
+    "Listening",
+    "*for the black box*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "stat",
+   "say": "So the hunt moved to the seafloor. The report says the water there was up to |six thousand meters deep, with unknown currents, over a seafloor nobody had ever properly *mapped*.",
+   "kicker": "Water depth, up to",
+   "value": 6000,
+   "suffix": " m",
+   "label": "unknown currents, unmapped seafloor",
+   "tone": "red",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "photo",
+   "say": "Search ships towed sonar back and forth across the bottom, through some of the roughest seas on the planet. This was the view from one of them, the Fugro Discovery. Sometimes the waves broke right over the bow.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fugro_Discovery_encounters_rough_conditions_in_the_Southern_Indian_Ocean_as_the_search_for_MH370_continues_through_the_winter_months_(2).jpg",
+   "caption": "Fugro Discovery in the southern Indian Ocean",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "stat",
+   "say": "Along the way, they mapped |seven hundred ten thousand square kilometers of the Indian Ocean *floor*.",
+   "kicker": "Seafloor mapped",
+   "value": 710000,
+   "suffix": " km²",
+   "label": "of Indian Ocean seafloor",
+   "tone": "teal",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "At first, the plan was to search sixty thousand square kilometers of seafloor. |In April two thousand fifteen, with nothing found, that area was doubled.",
+   "lines": [
+    "Then they",
+    "*doubled it*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "stat",
+   "say": "The underwater search area itself grew to |one hundred twenty thousand square kilometers. That's about the size of the whole state of *Pennsylvania*.",
+   "kicker": "Underwater search area",
+   "value": 120000,
+   "suffix": " km²",
+   "label": "searched by sonar",
+   "tone": "gold",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "Then, more than a year in, the ocean finally gave something back. You'd think it'd lead them straight to the plane. |It didn't. It washed up nowhere near the search *area*.",
+   "lines": [
+    "The ocean",
+    "*gives something back*"
+   ],
+   "source": "French investigators, Sept. 2015, via NPR"
+  },
+  {
+   "type": "atlas",
+   "say": "In July two thousand fifteen, a piece of a wing called a flaperon washed up on Réunion, |a French island east of *Madagascar*. |Thousands of kilometers from where the ships were *looking*.",
+   "base": "world",
+   "view": [
+    40,
+    -45,
+    125,
+    10
+   ],
+   "held": [
+    {
+     "fill": [
+      "Madagascar"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      55.5,
+      -21.1
+     ],
+     "label": "Réunion",
+     "sub": "July 2015",
+     "date": "July 2015"
+    },
+    {
+     "line": [
+      [
+       108.5,
+       -24.0
+      ],
+      [
+       104.5,
+       -30.0
+      ],
+      [
+       99.5,
+       -35.0
+      ],
+      [
+       93.5,
+       -38.5
+      ],
+      [
+       87.5,
+       -41.0
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "arrow": [
+      [
+       95,
+       -36
+      ],
+      [
+       75,
+       -30
+      ],
+      [
+       57,
+       -22
+      ]
+     ],
+     "tone": "teal"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. French investigators, Sept. 2015, via "
+  },
+  {
+   "type": "card",
+   "say": "French investigators matched serial numbers on it to maintenance records. |In September two thousand fifteen, they said they knew with certainty that it came from the missing *plane*. For the first time, there was physical proof the plane had ended up in the Indian Ocean.",
+   "lines": [
+    "Serial numbers",
+    "*match*"
+   ],
+   "source": "French investigators, Sept. 2015, via NPR"
+  },
+  {
+   "type": "atlas",
+   "say": "More pieces turned up later, |on the shores of other Indian Ocean islands |and along the coast of East *Africa*. |All of them on the far western side of the Indian Ocean, a long way from the search *area*.",
+   "base": "world",
+   "view": [
+    25,
+    -45,
+    125,
+    10
+   ],
+   "held": [
+    {
+     "pin": [
+      55.5,
+      -21.1
+     ],
+     "label": "Réunion"
+    },
+    {
+     "line": [
+      [
+       108.5,
+       -24.0
+      ],
+      [
+       104.5,
+       -30.0
+      ],
+      [
+       99.5,
+       -35.0
+      ],
+      [
+       93.5,
+       -38.5
+      ],
+      [
+       87.5,
+       -41.0
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "Mozambique",
+      "Tanzania"
+     ],
+     "tone": "teal"
+    },
+    {
+     "fill": [
+      "Madagascar",
+      "Mauritius"
+     ],
+     "tone": "teal"
+    },
+    {
+     "text": [
+      40,
+      -5
+     ],
+     "label": "East Africa",
+     "tone": "white",
+     "size": 30
+    },
+    {
+     "arrow": [
+      [
+       95,
+       -36
+      ],
+      [
+       70,
+       -28
+      ],
+      [
+       42,
+       -20
+      ]
+     ],
+     "tone": "teal"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. ATSB, The Operational Search for MH370"
+  },
+  {
+   "type": "card",
+   "say": "But a wing part on a beach can't tell you exactly where the rest of the plane sank. |And under the water, the search kept coming up *empty*. Currents had carried it for more than a year.",
+   "lines": [
+    "Still",
+    "*empty*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "stat",
+   "say": "On January seventeenth, two thousand seventeen, after |one thousand forty six days, Malaysia, China and Australia suspended the underwater *search*.",
+   "kicker": "Days of searching",
+   "value": 1046,
+   "label": "ended Jan. 17, 2017",
+   "tone": "red",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "stat",
+   "say": "The report put the cost of the Australian led underwater search at |about one hundred ninety eight million Australian *dollars*.",
+   "kicker": "Underwater search cost",
+   "value": 198,
+   "prefix": "A$",
+   "suffix": "M",
+   "label": "to June 30, 2017",
+   "tone": "gold",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "quote",
+   "say": "It is almost inconceivable and certainly societally unacceptable in the modern aviation era",
+   "text": "It is almost inconceivable and certainly societally unacceptable in the modern aviation era",
+   "by": "ATSB final report, on not finding MH370",
+   "reader": "man",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "bars",
+   "say": "Look how the target kept shrinking. The first surface search covered |six hundred thousand square kilometers. The seafloor search, |one hundred twenty thousand. The report's best guess, |under twenty five *thousand*.",
+   "title": "Search areas, square kilometers",
+   "items": [
+    {
+     "label": "Surface, 2014",
+     "value": 600000,
+     "tone": "ink"
+    },
+    {
+     "label": "Seafloor, 2017",
+     "value": 120000,
+     "tone": "gold"
+    },
+    {
+     "label": "Best guess",
+     "value": 25000,
+     "tone": "red"
+    }
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "But the report ended with a clue. |Investigators had narrowed down an area of less than twenty five thousand square kilometers with the highest chance of holding the *plane*.",
+   "lines": [
+    "Less than",
+    "*25,000 km²*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "chapter",
+   "say": "So why'd it happen at all? |Chapter four. |The *questions*.",
+   "number": 4,
+   "title": "The Questions",
+   "line": "*Still unanswered*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In July two thousand eighteen, Malaysia's safety investigators released their report. |It ran four hundred ninety five pages. Everyone hoped it would finally explain what happened.",
+   "lines": [
+    "495 pages",
+    "*of findings*"
+   ],
+   "source": "Malaysian safety investigation, 2018, via NBC News"
+  },
+  {
+   "type": "quote",
+   "say": "The team is unable to determine the real cause for disappearance of M H three seventy.",
+   "text": "The team is unable to determine the real cause for disappearance of MH370.",
+   "by": "Malaysian safety investigation, 2018",
+   "reader": "man",
+   "source": "Malaysian safety investigation, 2018, via NBC News"
+  },
+  {
+   "type": "card",
+   "say": "It couldn't say why the transponder stopped. |It couldn't say whether the plane broke up in the air, or stayed whole until the *end*. Those are the two questions people still argue about most.",
+   "lines": [
+    "No answer",
+    "*on the transponder*"
+   ],
+   "source": "Malaysian safety investigation, 2018, via NBC News"
+  },
+  {
+   "type": "card",
+   "say": "And on the biggest question, who was flying the plane after the turn, |the report said it could not determine whether anyone other than the pilots had flown *it*.",
+   "lines": [
+    "Who was",
+    "*flying?*"
+   ],
+   "source": "Malaysian safety investigation, 2018, via NBC News"
+  },
+  {
+   "type": "quote",
+   "say": "The possibility of intervention by a third party cannot be excluded.",
+   "text": "The possibility of intervention by a third party cannot be excluded.",
+   "by": "Malaysian safety investigation, 2018",
+   "reader": "man",
+   "source": "Malaysian safety investigation, 2018, via NBC News"
+  },
+  {
+   "type": "card",
+   "say": "Without the wreck, and without the flight recorders, there's no way to close those doors. |The answers are almost certainly sitting on the bottom of the *ocean*.",
+   "lines": [
+    "The answers are",
+    "*on the seafloor*"
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "photo",
+   "say": "And for the families, that's the hardest part of all. The Australian report opened by offering its deepest sympathies to the families of everyone on board.",
+   "item": "https://commons.wikimedia.org/wiki/File:View_to_the_stern_of_Fugro_Discovery_in_the_southern_Indian_Ocean_(2).jpg",
+   "caption": "A search ship in the southern Indian Ocean",
+   "source": "ATSB, The Operational Search for MH370, 2017"
+  },
+  {
+   "type": "card",
+   "say": "For years, that's where the story stopped. A plane, a ring across the ocean, and no wreck. |Then, this month, the ships went back *out*.",
+   "lines": [
+    "Then this month,",
+    "*the ships went back*"
+   ],
+   "source": "Malaysia Ministry of Transport, Dec. 2026"
+  },
+  {
+   "type": "chapter",
+   "say": "Which brings us to right now. |Chapter five. |One more *try*.",
+   "number": 5,
+   "title": "One More Try",
+   "line": "*December 2026*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "A private company called Ocean Infinity has tried before. |It searched in two thousand eighteen, and again in March two thousand twenty five. Both times, it came back *empty*.",
+   "lines": [
+    "Twice before,",
+    "*empty*"
+   ],
+   "source": "Al Jazeera, Dec. 7, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "The deal with Malaysia is called no find, no fee. The government pays |seventy million U S dollars, but only if the wreckage is *found*.",
+   "kicker": "Paid only if found",
+   "value": 70,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "no find, no fee",
+   "tone": "gold",
+   "source": "Malaysia Ministry of Transport, Dec. 2026"
+  },
+  {
+   "type": "card",
+   "say": "On December sixth, two thousand twenty six, the search started up again. |Malaysia's transport ministry says it will run on and off for a total of sixty *days*.",
+   "lines": [
+    "60 days,",
+    "*on and off*"
+   ],
+   "source": "Malaysia Ministry of Transport, Dec. 2026"
+  },
+  {
+   "type": "atlas",
+   "say": "A ship called Armada eighty six oh five is working an area of about seven thousand five hundred square kilometers, |picked as the place the plane was most likely to *be*.",
+   "base": "world",
+   "view": [
+    80,
+    -45,
+    120,
+    -20
+   ],
+   "held": [
+    {
+     "pin": [
+      115.86,
+      -31.95
+     ],
+     "label": "Perth"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       108.5,
+       -24.0
+      ],
+      [
+       104.5,
+       -30.0
+      ],
+      [
+       99.5,
+       -35.0
+      ],
+      [
+       93.5,
+       -38.5
+      ],
+      [
+       87.5,
+       -41.0
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "area": [
+      [
+       96,
+       -33
+      ],
+      [
+       99,
+       -33.5
+      ],
+      [
+       98,
+       -36
+      ],
+      [
+       95,
+       -35.5
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "text": [
+      104,
+      -37
+     ],
+     "label": "About 7,500 km²",
+     "tone": "white",
+     "size": 32
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. Malaysia Ministry of Transport, Dec. 2"
+  },
+  {
+   "type": "card",
+   "say": "The contract now runs until June thirtieth, two thousand twenty seven. |So if this round comes up empty too, there's still a little time *left*. It's not over yet.",
+   "lines": [
+    "Contract until",
+    "*June 2027*"
+   ],
+   "source": "Al Jazeera, Dec. 7, 2026"
+  },
+  {
+   "type": "card",
+   "say": "The families wrote that they remain hopeful this renewed search will bring them closer to the answers they've all been waiting *for*.",
+   "lines": [
+    "Still",
+    "*hoping*"
+   ],
+   "source": "Al Jazeera, Dec. 7, 2026"
+  },
+  {
+   "type": "timeline",
+   "say": "|Twenty fourteen, it disappears. |Twenty fifteen, the wing part. |Twenty seventeen, the search stops. |Twenty eighteen, no cause. |And twenty twenty five and twenty six, two more *tries*.",
+   "title": "Twelve years, so far",
+   "events": [
+    {
+     "year": "2014",
+     "text": "MH370 vanishes"
+    },
+    {
+     "year": "2015",
+     "text": "Flaperon on Réunion"
+    },
+    {
+     "year": "2017",
+     "text": "Search suspended"
+    },
+    {
+     "year": "2018",
+     "text": "No cause found"
+    },
+    {
+     "year": "2025-26",
+     "text": "New searches"
+    }
+   ],
+   "source": "ATSB, The Operational Search for MH370, 2017; Al Jazeera"
+  },
+  {
+   "type": "atlas",
+   "say": "So here's what we know. |A turn back over Malaysia. |A last radar blip northwest of Malaysia. |Six more hours, traced only by a satellite. |And a ring across the ocean that still hasn't given up its *secret*.",
+   "base": "world",
+   "view": [
+    70,
+    -45,
+    125,
+    15
+   ],
+   "held": [
+    {
+     "pin": [
+      101.71,
+      2.74
+     ],
+     "label": "Kuala Lumpur"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       103.58,
+       6.94
+      ],
+      [
+       102.2,
+       6.2
+      ],
+      [
+       100.33,
+       5.41
+      ],
+      [
+       98.8,
+       6.0
+      ],
+      [
+       96.4,
+       6.8
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "battle": [
+      96.4,
+      6.8
+     ],
+     "label": "Last radar"
+    },
+    {
+     "arrow": [
+      [
+       96.4,
+       6.8
+      ],
+      [
+       96.5,
+       -5
+      ],
+      [
+       99,
+       -20
+      ],
+      [
+       100,
+       -33
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "line": [
+      [
+       108.5,
+       -24.0
+      ],
+      [
+       104.5,
+       -30.0
+      ],
+      [
+       99.5,
+       -35.0
+      ],
+      [
+       93.5,
+       -38.5
+      ],
+      [
+       87.5,
+       -41.0
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth. Positions and arcs approximate. ATSB, The Operational Search for MH370"
+  },
+  {
+   "type": "title",
+   "say": "Subscribe, and you'll be here if the new search finds anything. Thanks for watching.",
+   "text": "Thanks for watching",
+   "line": "Subscribe for more"
+  }
+ ]
+}
