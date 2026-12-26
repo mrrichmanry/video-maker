@@ -1,0 +1,727 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "The Fall of Saigon: The Last Helicopters Out",
+ "description": "April 29, 1975. A fake weather report and a Christmas song tell every American in Saigon to get out. Animated maps of the North's spring offensive, Operation Babylift, Option Four, the helicopters pushed into the sea, Major Buang's Bird Dog landing on USS Midway, and the last helicopter off the embassy roof.",
+ "tags": [
+  "Fall of Saigon",
+  "Vietnam War",
+  "1975",
+  "Operation Frequent Wind",
+  "USS Midway",
+  "helicopters",
+  "history",
+  "war map",
+  "Vietnam veterans"
+ ],
+ "thumb": [
+  "HELICOPTERS",
+  "*INTO THE SEA*"
+ ],
+ "links": [
+  {
+   "name": "Naval History and Heritage Command: Frequent Wind delivered thousands to freedom",
+   "url": "https://history.navy.mil/content/history/museums/nnam/education/articles/history-up-close/frequent-wind-delivered-thousands-to-freedom.html"
+  },
+  {
+   "name": "Texas Tech Vietnam Center: The Fall of Saigon, evacuation",
+   "url": "https://www.vietnam.ttu.edu/exhibits/saigon/Evacuation.php"
+  },
+  {
+   "name": "Wikipedia: Operation Frequent Wind",
+   "url": "https://en.wikipedia.org/wiki/Operation_Frequent_Wind"
+  },
+  {
+   "name": "Wikipedia: Fall of Saigon",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "April twenty ninth, nineteen seventy five. Saigon. On Armed Forces Radio, Wikipedia says, an announcer reads what sounds like a weather report. |The temperature in Saigon is one hundred five degrees, and *rising*.",
+   "lines": [
+    "105 degrees",
+    "*and rising*"
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "card",
+   "say": "And then the station plays a song. |I'm Dreaming of a White Christmas. |In *April*.",
+   "lines": [
+    "White",
+    "*Christmas*"
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "photo",
+   "say": "It wasn't a weather report. It's a code. And it meant one thing to every American still in the city. |It's time to go. *Now*.",
+   "item": "https://commons.wikimedia.org/wiki/File:VNAF_C-130A_burns_at_Tan_Son_Nhut_29_April_1975.JPG",
+   "caption": "A C-130 burns at Tan Son Nhut, April 29, 1975",
+   "source": "U.S. Marine Corps photo, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Saigon's last two days. |And the helicopters that ended up in the *sea*.",
+   "text": "The Fall of Saigon: The Last Helicopters Out",
+   "line": "March to April 1975"
+  },
+  {
+   "type": "chapter",
+   "say": "And when it came apart, it came apart fast. |Chapter one. |The *collapse*.",
+   "number": 1,
+   "title": "The Collapse",
+   "line": "*March to April 1975*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "By early nineteen seventy five, Vietnam's still split in two, and it's still at war. |The communist North, with its capital in Hanoi. |And the South, with its capital in *Saigon*.",
+   "base": "world",
+   "view": [
+    99.5,
+    7.5,
+    113,
+    23.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "Vietnam"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       106.55,
+       17.0
+      ],
+      [
+       107.1,
+       17.0
+      ]
+     ],
+     "tone": "ink",
+     "dash": true
+    },
+    {
+     "pin": [
+      105.85,
+      21.03
+     ],
+     "label": "Hanoi"
+    },
+    {
+     "pin": [
+      106.66,
+      10.78
+     ],
+     "label": "Saigon"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Fall of Saigon",
+   "date": "Early 1975",
+   "title": "Vietnam, 1975"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says that on March tenth, the North's army attacked in the Central Highlands, at a town called Ban Me Thuot. |Then the cities on the coast started to go. |Hue fell on March twenty fifth. |Da Nang, three days *later*.",
+   "base": "world",
+   "view": [
+    104.5,
+    10,
+    111,
+    18.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "Vietnam"
+     ],
+     "tone": "red"
+    },
+    {
+     "line": [
+      [
+       106.55,
+       17.0
+      ],
+      [
+       107.1,
+       17.0
+      ]
+     ],
+     "tone": "ink",
+     "dash": true
+    },
+    {
+     "pin": [
+      106.66,
+      10.78
+     ],
+     "label": "Saigon"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      108.05,
+      12.67
+     ],
+     "label": "Ban Me Thuot",
+     "sub": "March 10"
+    },
+    {
+     "arrow": [
+      [
+       106.9,
+       17.2
+      ],
+      [
+       107.59,
+       16.46
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "battle": [
+      107.59,
+      16.46
+     ],
+     "label": "Hue",
+     "sub": "March 25"
+    },
+    {
+     "battle": [
+      108.22,
+      16.05
+     ],
+     "label": "Da Nang",
+     "sub": "March 28"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Fall of Saigon",
+   "date": "March 1975"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says that when Da Nang fell, there were |more than three hundred thousand refugees *there*.",
+   "kicker": "Da Nang, March 28",
+   "value": 300000,
+   "suffix": "+",
+   "label": "refugees, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Fall of Saigon"
+  },
+  {
+   "type": "card",
+   "say": "On April fourteenth, Wikipedia says, the North's leaders gave the push a new name. The Ho Chi Minh Campaign. |They wanted it done before his birthday, on May *nineteenth*.",
+   "lines": [
+    "Before",
+    "*May 19*"
+   ],
+   "source": "Wikipedia, Fall of Saigon"
+  },
+  {
+   "type": "atlas",
+   "say": "There was one last real stand, on the road to Saigon, at a town called Xuan Loc. Wikipedia says the South's eighteenth Division held it |for eleven *days*.",
+   "base": "world",
+   "view": [
+    103.8,
+    8.3,
+    110.6,
+    13.8
+   ],
+   "held": [
+    {
+     "fill": [
+      "Vietnam"
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      106.66,
+      10.78
+     ],
+     "label": "Saigon"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      107.4,
+      10.93
+     ],
+     "label": "Xuan Loc",
+     "sub": "April 9 to 20"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Fall of Saigon",
+   "date": "April 1975"
+  },
+  {
+   "type": "card",
+   "say": "On April twentieth, Wikipedia says, the division pulled back. And the next day, South Vietnam's president, Nguyen Van Thieu, *resigned*.",
+   "lines": [
+    "The president",
+    "*resigns*"
+   ],
+   "source": "Wikipedia, Fall of Saigon"
+  },
+  {
+   "type": "quote",
+   "say": "to do an impossible thing, like filling up the oceans with stones.",
+   "text": "to do an impossible thing, like filling up the oceans with stones.",
+   "by": "President Nguyen Van Thieu, April 21, 1975, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Fall of Saigon"
+  },
+  {
+   "type": "chapter",
+   "say": "So the Americans started getting people out. By plane, while they still could. |Chapter two. |The *airlift*.",
+   "number": 2,
+   "title": "The Airlift",
+   "line": "*April 1975*",
+   "mood": "slow"
+  },
+  {
+   "type": "list",
+   "say": "Texas Tech's Vietnam Center says the plan had four levels. |First, airlines. |Then, military planes. |Then boats from Saigon's ports. |And last, if nothing else worked, helicopters out to Navy *ships*.",
+   "title": "The evacuation plan",
+   "points": [
+    "Commercial flights",
+    "Military planes",
+    "Boats from the port",
+    "Helicopters to Navy ships"
+   ],
+   "source": "Texas Tech Vietnam Center, the evacuation"
+  },
+  {
+   "type": "card",
+   "say": "It started with children. The Vietnam Center says that on April fourth, a giant Air Force C five cargo plane took off for Operation Babylift. On board were two hundred fifty orphans, and fifty *staff*.",
+   "lines": [
+    "Operation",
+    "*Babylift*"
+   ],
+   "source": "Texas Tech Vietnam Center, the evacuation"
+  },
+  {
+   "type": "card",
+   "say": "The center says the plane's rear doors broke away in flight. It couldn't stay up. It crashed. |And only one hundred seventy five people *survived*.",
+   "lines": [
+    "175",
+    "*survived*"
+   ],
+   "source": "Texas Tech Vietnam Center, the evacuation"
+  },
+  {
+   "type": "photo",
+   "say": "The flights kept going anyway. This is President Gerald Ford on one of the Babylift planes, holding a baby, after it landed in San *Francisco*. The National Archives keeps the photo.",
+   "item": "https://commons.wikimedia.org/wiki/File:President_Gerald_R._Ford_Holding_a_Refugee_Baby_and_Talking_with_Nurses_on_an_Operation_Babylift_Plane_After_Its_Arrival_at_San_Francisco_International_Airport_from_South_Vietnam_-_NARA_-_23869161.jpg",
+   "caption": "President Ford on a Babylift plane, 1975",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "On April twentieth, the center says, the rules changed. Any American could sponsor a Vietnamese family just by signing a statement. |And then five thousand to ten thousand people a day were getting *out*.",
+   "lines": [
+    "10,000",
+    "*a day*"
+   ],
+   "source": "Texas Tech Vietnam Center, the evacuation"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that before the helicopters, planes flying out of Tan Son Nhut airport carried |fifty thousand, four hundred ninety three people. That included two thousand six hundred seventy eight *orphans*.",
+   "kicker": "By plane, before Apr. 29",
+   "value": 50493,
+   "label": "people flown out, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "card",
+   "say": "By the last day, the center says, planes were leaving packed with up to two hundred sixty people each. |And nobody knew it yet, but the airport's time was almost *up*.",
+   "lines": [
+    "Up to 260",
+    "*per plane*"
+   ],
+   "source": "Texas Tech Vietnam Center, the evacuation"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the rockets hit the airport. |Chapter three. |Option *four*.",
+   "number": 3,
+   "title": "Option Four",
+   "line": "*April 29, 1975*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In the early hours of April twenty ninth, a rocket hit a guard post next to the airport. Wikipedia puts it at three thirty in the morning. The Vietnam Center says three fifty eight. |It killed two U S *Marines*.",
+   "lines": [
+    "Before",
+    "*dawn*"
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "card",
+   "say": "Their names were Corporal Charles McMahon, and Corporal Darwin Judge. |And the center says that after the shelling, the runways couldn't be used *anymore*.",
+   "lines": [
+    "No more",
+    "*runways*"
+   ],
+   "source": "Texas Tech Vietnam Center, the evacuation"
+  },
+  {
+   "type": "stat",
+   "say": "That left one way out. At ten forty eight that morning, Wikipedia says, the ambassador, Graham Martin, asked for it. And just |three minutes later, it was ordered. Option four. It'd be *helicopters*.",
+   "kicker": "10:51 a.m., April 29",
+   "value": 3,
+   "label": "minutes later, Option 4 is ordered",
+   "tone": "red",
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "atlas",
+   "say": "The Navy had ships waiting off the coast. |And the helicopters would fly people from Saigon, |out over the South China *Sea*.",
+   "base": "world",
+   "view": [
+    105.6,
+    8.9,
+    108.6,
+    11.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "Vietnam"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       107.8,
+       9.7
+      ],
+      [
+       107.4,
+       9.5
+      ],
+      [
+       108.1,
+       9.9
+      ]
+     ],
+     "kind": "ship",
+     "tone": "blue",
+     "count": 3,
+     "label": "Navy ships"
+    },
+    {
+     "arrow": [
+      [
+       106.66,
+       10.78
+      ],
+      [
+       107.0,
+       10.2
+      ],
+      [
+       107.6,
+       9.8
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      106.66,
+      10.78
+     ],
+     "label": "Saigon"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Operation Frequent ",
+   "date": "April 29, 1975"
+  },
+  {
+   "type": "bars",
+   "say": "Wikipedia says most people were picked up in two places. |The Defense Attache Office compound, next to the airport, where four thousand eight hundred seventy got out. |And the U S Embassy, downtown, where about two thousand one hundred *did*.",
+   "title": "Out by helicopter, by pickup point",
+   "items": [
+    {
+     "label": "DAO compound",
+     "value": 4870,
+     "tone": "gold"
+    },
+    {
+     "label": "U.S. Embassy",
+     "value": 2098,
+     "tone": "teal"
+    }
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "card",
+   "say": "The Navy says about eighty helicopters were readied for the job. And Wikipedia says Air America, which flew for the U S government there, sent in twenty four of its twenty eight *helicopters*.",
+   "lines": [
+    "80",
+    "*helicopters*"
+   ],
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "photo",
+   "say": "All day and into the night, the helicopters went back and forth. Out to the ships, and back for more *people*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Vietnamese_refugees_on_US_carrier,_Operation_Frequent_Wind.jpg",
+   "caption": "Evacuees on a U.S. carrier, April 1975",
+   "source": "U.S. Navy photo, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And not everyone came by air. Navy photos from those days show boats and barges, packed with people, heading out to the *ships*.",
+   "lines": [
+    "Out by",
+    "*boat*"
+   ],
+   "source": "U.S. Navy photos, April 1975"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a tug, pushing a barge full of refugees through the South China Sea, in late April nineteen seventy *five*.",
+   "item": "https://commons.wikimedia.org/wiki/File:A_tug_pushes_a_barge_full_of_Vietnamese_refugees_in_the_South_China_Sea_during_Operation_Frequent_Wind,_in_late_April_1975.jpg",
+   "caption": "A barge of refugees, late April 1975",
+   "source": "U.S. Navy photo, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Out on the ships, there's a new problem. And it's a big one. |Chapter four. |No *room*.",
+   "number": 4,
+   "title": "No Room",
+   "line": "*USS Midway*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "South Vietnamese pilots were flying their own helicopters out to the fleet, full of family and friends. The Navy says one Huey landed on the carrier Midway with about fifty people on board. |It was built for far *fewer*.",
+   "lines": [
+    "About 50",
+    "*on board*"
+   ],
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "card",
+   "say": "And the decks filled up fast. If you can't clear the deck, the next helicopter can't land. And it's got nowhere else to go. |So the crews did something hard to *watch*.",
+   "lines": [
+    "No room",
+    "*to land*"
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "photo",
+   "say": "They pushed the helicopters over the side. |Wikipedia says about forty five Hueys, and at least one big Chinook, went into the *sea*.",
+   "item": "https://commons.wikimedia.org/wiki/File:RVNAF_UH-1_is_pushed_overboard_from_USS_Blue_Ridge.jpg",
+   "caption": "A Huey pushed off USS Blue Ridge, 1975",
+   "source": "U.S. Navy photo, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the crew of the Midway alone pushed about |ten million dollars' worth of helicopters into the South China *Sea*.",
+   "kicker": "USS Midway",
+   "prefix": "$",
+   "value": 10,
+   "suffix": "M",
+   "label": "in helicopters, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "card",
+   "say": "Then a small plane showed up over the Midway. A two seat Cessna, called a Bird Dog. It wasn't built for a carrier. And the Navy says it didn't have a *tailhook*.",
+   "lines": [
+    "A Bird",
+    "*Dog*"
+   ],
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "photo",
+   "say": "The pilot was a South Vietnamese major. Wikipedia spells his name Buang. The Navy spells it Bung Ly. He'd never landed on a carrier. And the Navy says his wife and five children were crammed in the plane with *him*.",
+   "item": "https://commons.wikimedia.org/wiki/File:VNAF_Major_Bung_Ly_aboard_USS_Midway_(CVA-41)_in_1975.jpg",
+   "caption": "Major Bung Ly aboard USS Midway, 1975",
+   "source": "U.S. Navy photo, public domain"
+  },
+  {
+   "type": "card",
+   "say": "He had a note for the crew. Wikipedia says part of it read, |please rescue *me*.",
+   "lines": [
+    "Please",
+    "*rescue me*"
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "card",
+   "say": "The Navy says the captain, Lawrence Chambers, cleared the deck. Scores of sailors volunteered to push more helicopters overboard. And to keep a plane with no tailhook on the deck, the Navy says, he needed about forty knots of wind blowing across *it*.",
+   "lines": [
+    "Clear",
+    "*the deck*"
+   ],
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "photo",
+   "say": "And he made it. He didn't bounce. He didn't go over the side. Wikipedia says he was the first South Vietnamese Air Force pilot to land a fixed wing plane on a *carrier*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Major_Buang_lands_his_Cessna_O-1_on_USS_Midway.jpg",
+   "caption": "Major Buang lands on USS Midway",
+   "source": "U.S. Navy photo, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This is the crew, standing around him and his family, right there on the *deck*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Midway_crew_surround_Major_Buang_and_his_family.jpg",
+   "caption": "Midway's crew with Major Buang's family",
+   "source": "U.S. Navy photo, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "The Vietnamese who landed were thankful, relieved and scared,",
+   "text": "The Vietnamese who landed were thankful, relieved and scared,",
+   "by": "Capt. Ed Ellis, Midway's legal officer, via the Navy",
+   "reader": "man",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "stat",
+   "say": "The Navy says the Midway alone took on |three thousand seventy three people. And it served up more than six thousand *meals*.",
+   "kicker": "USS Midway",
+   "value": 3073,
+   "label": "evacuees, per the Navy",
+   "tone": "gold",
+   "source": "Naval History and Heritage Command"
+  },
+  {
+   "type": "chapter",
+   "say": "And back in Saigon, the clock's running out. |Chapter five. |The *roof*.",
+   "number": 5,
+   "title": "The Roof",
+   "line": "*April 30, 1975*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "At four fifty eight in the morning on April thirtieth, Wikipedia says, Ambassador Martin got on a Marine helicopter called Lady Ace zero nine. It flew him out to the command ship, Blue *Ridge*.",
+   "lines": [
+    "The ambassador",
+    "*leaves*"
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "stat",
+   "say": "That left the Marines who'd been guarding the embassy. At seven fifty three, Wikipedia says, the last helicopter lifted off the roof, with Major James Kean and |the last ten Marines on *board*.",
+   "kicker": "7:53 a.m., April 30",
+   "value": 10,
+   "label": "Marines on the last helicopter",
+   "tone": "gold",
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says about four hundred people were still waiting at the embassy when it ended. |More than one hundred of them were from South *Korea*.",
+   "lines": [
+    "About 400",
+    "*left behind*"
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "quote",
+   "say": "to cease hostilities in calm and to stay where they are.",
+   "text": "to cease hostilities in calm and to stay where they are.",
+   "by": "President Duong Van Minh, April 30, 1975, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Fall of Saigon"
+  },
+  {
+   "type": "card",
+   "say": "That was at ten twenty four, Wikipedia says. South Vietnam's last president had been in office for just two days. |And around noon, a tank from the North crashed through the gate of the Presidential *Palace*.",
+   "lines": [
+    "Through",
+    "*the gate*"
+   ],
+   "source": "Wikipedia, Fall of Saigon"
+  },
+  {
+   "type": "quote",
+   "say": "You have nothing to hand over but your unconditional surrender to us.",
+   "text": "You have nothing to hand over but your unconditional surrender to us.",
+   "by": "Lt. Col. Bui Van Tung, to President Minh, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Fall of Saigon"
+  },
+  {
+   "type": "share",
+   "say": "Add it up, and Wikipedia's numbers say that out of everyone the helicopters carried in those two days, |about four out of five were Vietnamese, or people from other countries. Not *Americans*.",
+   "title": "Out by helicopter, April 29 to 30",
+   "value": 80,
+   "label": "Vietnamese and others, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "timeline",
+   "say": "Wikipedia lays out how it ended. |On April thirtieth, the South surrendered. |On May second, the fleet sailed for the Philippines and Guam, full of refugees. |And on July second, nineteen seventy six, Saigon got a new name. Ho Chi Minh *City*.",
+   "title": "How it ended",
+   "events": [
+    {
+     "year": "Apr. 30",
+     "text": "the South surrenders"
+    },
+    {
+     "year": "May 2",
+     "text": "the fleet sails"
+    },
+    {
+     "year": "1976",
+     "text": "Ho Chi Minh City"
+    }
+   ],
+   "source": "Wikipedia, Fall of Saigon"
+  },
+  {
+   "type": "card",
+   "say": "Two more Americans wouldn't come home. Wikipedia says a CH forty six went down in the sea that night. Its pilots, Captain William Nystul and First Lieutenant Michael Shea, were never *found*.",
+   "lines": [
+    "Never",
+    "*found*"
+   ],
+   "source": "Wikipedia, Operation Frequent Wind"
+  },
+  {
+   "type": "card",
+   "say": "So remember that strange weather report. One hundred five degrees and rising. A Christmas song in April. |For thousands of people, it was the last thing they heard before they left home, for *good*.",
+   "lines": [
+    "For",
+    "*good*"
+   ]
+  }
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:RVNAF_UH-1_is_pushed_overboard_from_USS_Blue_Ridge.jpg"
+}

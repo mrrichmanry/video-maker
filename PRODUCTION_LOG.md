@@ -171,6 +171,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-22.json | AOL: How America Got Online, and Then Logged Off | clean v1 + atlas maps (2), tech/company rise and fall, CNN Money x2 + History.com + NPR + AP + Wikipedia, 5 photos (PD, CC BY), hook: number | rendering | | |
 | episodes/2026-12-28-23.json | Exxon Valdez: The Night the Oil Hit Alaska | clean v1 + atlas maps (3), disaster/environment, NOAA x2 + History.com + Alaska DEC + ABA Journal + Wikipedia, 5 photos (NOAA/EPA/Navy PD), hook: flashforward | rendering | | |
 | episodes/2026-12-28-24.json | RadioShack: The Store on Every Corner That Went Broke Twice | clean v1 + atlas maps (3), retail rise-and-fall, Wikipedia + Fast Company + NPR x2, 4 photos (CC0, PD, CC BY), hook: question | rendering | | |
+| episodes/2026-12-28-25.json | The Fall of Saigon: The Last Helicopters Out | clean v1 + atlas maps (4), war, Wikipedia x2 + Naval History and Heritage Command + Texas Tech Vietnam Center, 8 photos (USN/USMC/NARA PD), hook: scene | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
