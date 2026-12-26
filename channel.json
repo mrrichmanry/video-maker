@@ -1,0 +1,17 @@
+{
+  "channel_brief": "American economic history and the rise and fall of companies, for viewers aged 35 to 70. Also wars told through maps, supply and money. Calm, curious, specific. Every episode answers one question with real numbers and one non-obvious insight of its own.",
+  "never": "Current markets, investment advice, securities, companies' current prospects, living private individuals, graphic violence, health or legal advice.",
+  "words": [
+    1750,
+    2150
+  ],
+  "minutes": [
+    8,
+    13
+  ],
+  "wpm": 200,
+  "speed": 0.96,
+  "pronounce": {
+    "Spiegel": "spˈiɡᵊl"
+  }
+}
