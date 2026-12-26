@@ -1,0 +1,728 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "Mount St. Helens 1980: The Day the Mountain Moved",
+ "description": "At 8:32 a.m. on May 18, 1980, a magnitude 5.1 earthquake shook Mount St. Helens, and the whole north side of the mountain slid away. From the first quakes in March and the bulge that grew five feet a day, to the largest debris avalanche in recorded history, the sideways blast, and ash in 11 states. Plus the two men America remembers: USGS geologist David Johnston, six miles away at Coldwater II, and Harry R. Truman, 83, who wouldn't leave his lodge on Spirit Lake.",
+ "tags": [
+  "Mount St. Helens",
+  "1980",
+  "volcano",
+  "eruption",
+  "Washington state",
+  "USGS",
+  "David Johnston",
+  "Harry Truman",
+  "science history",
+  "disaster"
+ ],
+ "thumb": [
+  "IT LOST",
+  "*1,300 FEET*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80.jpg",
+ "links": [
+  {
+   "name": "USGS Volcano Watch: Huge eruption of Mount St. Helens recalled",
+   "url": "https://www.usgs.gov/news/volcano-watch-huge-eruption-mount-st-helens-recalled"
+  },
+  {
+   "name": "USGS: Volcanoes of the United States, Mount St. Helens",
+   "url": "https://pubs.usgs.gov/gip/volcus/page20.html"
+  },
+  {
+   "name": "USGS photo: David Johnston at Coldwater II",
+   "url": "https://www.usgs.gov/media/images/david-johnston-coldwater-ii-1900-hours-may-17-1980-dave-did"
+  },
+  {
+   "name": "Wikipedia: 1980 eruption of Mount St. Helens",
+   "url": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens"
+  },
+  {
+   "name": "Wikipedia: David A. Johnston",
+   "url": "https://en.wikipedia.org/wiki/David_A._Johnston"
+  },
+  {
+   "name": "Wikipedia: Harry R. Truman",
+   "url": "https://en.wikipedia.org/wiki/Harry_R._Truman"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Eight thirty two in the morning. Sunday, May eighteenth, nineteen eighty. In southwest Washington, a magnitude |five point one earthquake shakes a mountain that's been swelling for *weeks*.",
+   "kicker": "8:32 a.m., May 18, 1980",
+   "value": 5.1,
+   "prefix": "M ",
+   "decimals": 1,
+   "label": "the earthquake that set it off",
+   "tone": "red",
+   "source": "USGS, Volcanoes of the United States"
+  },
+  {
+   "type": "photo",
+   "say": "Within seconds, the U S G S says, the whole north side of the mountain's sliding away. |And what comes out from behind it moves at nearly the speed of *sound*.",
+   "item": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80.jpg",
+   "caption": "Mount St. Helens, May 18, 1980",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "card",
+   "say": "Fifty seven people died. Forests nineteen miles away were flattened. |And the man who'd warned everyone, the hardest, was standing six miles *away*.",
+   "lines": [
+    "57",
+    "*lives*"
+   ],
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "title",
+   "say": "This is the day Mount St Helens blew its top, from the records of the U S Geological Survey.",
+   "text": "Mount St. Helens: The Day the Mountain Moved",
+   "line": "Washington, May 18, 1980"
+  },
+  {
+   "type": "chapter",
+   "say": "For most of the twentieth century, it was one of the prettiest mountains in Washington. And it'd been quiet. |Chapter one. |The *wakeup*.",
+   "number": 1,
+   "title": "The Wakeup",
+   "line": "*March 1980*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's where we are. |Mount St Helens, in the Cascade Range, in southwest Washington. |And right below its north face, a beautiful lake, called Spirit *Lake*.",
+   "base": "us",
+   "view": [
+    -125.2,
+    44.8,
+    -115.8,
+    49.3
+   ],
+   "held": [
+    {
+     "fill": [
+      "Washington"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -122.33,
+      47.61
+     ],
+     "label": "Seattle"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -122.18,
+      46.2
+     ],
+     "label": "Mount St. Helens"
+    },
+    {
+     "view": [
+      -122.75,
+      45.95,
+      -121.65,
+      46.55
+     ]
+    },
+    {
+     "pin": [
+      -122.14,
+      46.27
+     ],
+     "label": "Spirit Lake"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Wikipedia, 1980 eruption of Mount St. He"
+  },
+  {
+   "type": "card",
+   "say": "Then, on March twentieth, nineteen eighty, Wikipedia says, a magnitude four point two earthquake hit right under the mountain's north *side*.",
+   "lines": [
+    "March 20:",
+    "*the first quake*"
+   ],
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "card",
+   "say": "A week later, on March twenty seventh, it started erupting. Small steam blasts. Wikipedia says the first one opened a crater about two hundred fifty feet *wide*.",
+   "lines": [
+    "March 27:",
+    "*a new crater*"
+   ],
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "stat",
+   "say": "And the earthquakes kept coming. The U S G S says there were more than |ten thousand of them, in about two *months*.",
+   "kicker": "Quakes before May 18",
+   "value": 10000,
+   "suffix": "+",
+   "label": "in about two months",
+   "tone": "red",
+   "source": "USGS, Volcanoes of the United States"
+  },
+  {
+   "type": "photo",
+   "say": "People came from all over to watch. And honestly? It looked like a show. Puffs of ash, a little steam, |and a pretty mountain wearing a gray *hat*.",
+   "item": "https://commons.wikimedia.org/wiki/File:MSH80_early_eruption_st_helens_from_NE_04-10-80.jpg",
+   "caption": "An early eruption, April 10, 1980",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "card",
+   "say": "But scientists weren't watching the ash. They'd spotted something scarier. |The mountain was changing *shape*.",
+   "lines": [
+    "The mountain",
+    "*changed shape*"
+   ],
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "chapter",
+   "say": "On the north side, something was pushing the mountain outward, from the inside. |Chapter two. |The *bulge*.",
+   "number": 2,
+   "title": "The Bulge",
+   "line": "*April to May 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "Magma was forcing its way up into the volcano. And the U S G S says that in twenty days, the north flank swelled about |eighty five *feet*.",
+   "kicker": "The north flank bulge",
+   "value": 85,
+   "suffix": " ft",
+   "label": "in 20 days",
+   "tone": "red",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that through late April and early May, the bulge grew five to six feet a *day*.",
+   "lines": [
+    "5 to 6 feet",
+    "*a day*"
+   ],
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "photo",
+   "say": "Think about that. A mountain that's growing like a balloon, a few feet every single day. The U S G S warned that a major eruption wasn't just possible. It was *likely*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mount_St._Helens,_one_day_before_the_devastating_eruption.jpg",
+   "caption": "The mountain, May 17, 1980",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "photo",
+   "say": "One of the scientists watching it most closely was a young U S G S geologist named David Johnston. Wikipedia says he helped keep people away from the volcano, |and pushed back hard when others wanted the area *reopened*.",
+   "item": "https://commons.wikimedia.org/wiki/File:MSH80_David_Johnston_at_camp_05-17-80_med_II.jpg",
+   "caption": "David Johnston, May 17, 1980",
+   "source": "Wikipedia, David A. Johnston"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says he was one of the first volcanologists on the mountain that spring, and he went on to lead the team measuring its volcanic *gases*.",
+   "lines": [
+    "Measuring",
+    "*the gases*"
+   ],
+   "source": "Wikipedia, David A. Johnston"
+  },
+  {
+   "type": "stat",
+   "say": "He was thirty years old. And on the night of May seventeenth, he was at an observation post called Coldwater two. That's about |six miles north of the *mountain*.",
+   "kicker": "Coldwater II",
+   "value": 6,
+   "suffix": " miles",
+   "label": "north of the mountain",
+   "tone": "gold",
+   "source": "Wikipedia, David A. Johnston"
+  },
+  {
+   "type": "card",
+   "say": "He wasn't even supposed to be there. Wikipedia says another scientist was due to take that shift, and asked Johnston to fill in. |He said *yes*.",
+   "lines": [
+    "He wasn't supposed",
+    "*to be there*"
+   ],
+   "source": "Wikipedia, David A. Johnston"
+  },
+  {
+   "type": "photo",
+   "say": "And down at Spirit Lake, there was a man who flat out refused to leave. His name was Harry R Truman. He'd run the Mount St Helens Lodge for fifty two *years*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sthelensharrytruman.jpg",
+   "caption": "Harry R. Truman, Spirit Lake",
+   "source": "Wikipedia, Harry R. Truman"
+  },
+  {
+   "type": "quote",
+   "say": "If the mountain goes, I'm going with it.",
+   "text": "If the mountain goes, I'm going with it.",
+   "by": "Harry R. Truman, 83, Mount St. Helens Lodge",
+   "reader": "man",
+   "source": "Wikipedia, Harry R. Truman"
+  },
+  {
+   "type": "card",
+   "say": "He'd been there since the mid nineteen twenties, Wikipedia says, when he leased land overlooking the lake. To him, leaving would've meant leaving his whole *life*.",
+   "lines": [
+    "Since",
+    "*the 1920s*"
+   ],
+   "source": "Wikipedia, Harry R. Truman"
+  },
+  {
+   "type": "list",
+   "say": "He became a celebrity, and Wikipedia says it's easy to see why. |He wouldn't leave. |He'd talk about his sixteen cats to anyone who'd listen. |And schoolkids in Michigan wrote him letters that moved him to *tears*.",
+   "title": "Why America loved Harry Truman",
+   "points": [
+    "He wouldn't leave",
+    "His 16 cats",
+    "Letters from schoolkids"
+   ],
+   "source": "Wikipedia, Harry R. Truman"
+  },
+  {
+   "type": "card",
+   "say": "Students in Salem, Oregon, sent him banners that read, Harry, we love you. Wikipedia says that on May fourteenth, just four days before the eruption, |he flew in by helicopter to visit *them*.",
+   "lines": [
+    "Harry,",
+    "*we love you*"
+   ],
+   "source": "Wikipedia, Harry R. Truman"
+  },
+  {
+   "type": "chapter",
+   "say": "Sunday morning. Clear skies. And at eight thirty two, everything happened at once. |Chapter three. |Eight thirty *two*.",
+   "number": 3,
+   "title": "8:32 a.m.",
+   "line": "*May 18, 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The earthquake hit. And the U S G S says that within seconds, the entire north flank, the bulge and all, |was *moving*.",
+   "lines": [
+    "The whole north side",
+    "*started moving*"
+   ],
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "quote",
+   "say": "Vancouver! Vancouver! This is it!",
+   "text": "Vancouver! Vancouver! This is it!",
+   "by": "David Johnston, on the radio, 8:32 a.m.",
+   "reader": "man",
+   "source": "Wikipedia, David A. Johnston"
+  },
+  {
+   "type": "card",
+   "say": "Those were the last words anyone's heard from David Johnston. Coldwater two was later renamed Johnston Ridge, in his *honor*.",
+   "lines": [
+    "Johnston",
+    "*Ridge*"
+   ],
+   "source": "USGS photo caption, Coldwater II"
+  },
+  {
+   "type": "stat",
+   "say": "The landslide was the largest debris avalanche in recorded history. The U S G S says it raced down the North Fork Toutle River at about |one hundred eighty miles an *hour*.",
+   "kicker": "The debris avalanche",
+   "value": 180,
+   "suffix": " mph",
+   "label": "largest in recorded history",
+   "tone": "red",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "card",
+   "say": "It ran thirteen miles down the valley, the U S G S says, and buried it as much as one hundred fifty feet *deep*.",
+   "lines": [
+    "13 miles,",
+    "*150 feet deep*"
+   ],
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "photo",
+   "say": "And with the side of the mountain gone, all that gas rich magma was suddenly uncorked. |It blew out *sideways*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Computer_animation_showing_May_18,_1980_St_Helens_landslide.png",
+   "caption": "USGS animation of the landslide",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "stat",
+   "say": "And it was fast. The U S G S says the blast moved at up to eleven hundred kilometers an hour. That's about |six hundred eighty miles an *hour*.",
+   "kicker": "Lateral blast speed",
+   "value": 680,
+   "suffix": " mph",
+   "label": "up to 1,100 km/h, per USGS",
+   "tone": "red",
+   "source": "USGS, Volcanoes of the United States"
+  },
+  {
+   "type": "atlas",
+   "say": "This was the lateral blast. A wave of hot gas and ash, racing north. |The U S G S says it flattened forests up to nineteen miles *away*. |Right across Spirit Lake. |And right over Coldwater *two*.",
+   "base": "us",
+   "view": [
+    -122.75,
+    45.95,
+    -121.65,
+    46.55
+   ],
+   "held": [
+    {
+     "pin": [
+      -122.18,
+      46.2
+     ],
+     "label": "Mount St. Helens"
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       -122.18,
+       46.2
+      ],
+      [
+       -122.55,
+       46.33
+      ],
+      [
+       -122.5,
+       46.43
+      ],
+      [
+       -122.3,
+       46.5
+      ],
+      [
+       -122.05,
+       46.5
+      ],
+      [
+       -121.85,
+       46.42
+      ],
+      [
+       -121.83,
+       46.3
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "text": [
+      -122.2,
+      46.43
+     ],
+     "label": "Blast zone"
+    },
+    {
+     "pin": [
+      -122.14,
+      46.27
+     ],
+     "label": "Spirit Lake"
+    },
+    {
+     "pin": [
+      -122.22,
+      46.28
+     ],
+     "label": "Coldwater II"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. USGS Volcano Watch, 1980 eruption recall",
+   "date": "May 18, 1980"
+  },
+  {
+   "type": "stat",
+   "say": "How hot? The U S G S says the blast reached up to three hundred degrees Celsius. That's about |five hundred seventy degrees *Fahrenheit*.",
+   "kicker": "The lateral blast",
+   "value": 570,
+   "suffix": "°F",
+   "label": "up to 300 °C, per USGS",
+   "tone": "red",
+   "source": "USGS, Volcanoes of the United States"
+  },
+  {
+   "type": "card",
+   "say": "Down at Spirit Lake, Harry Truman's lodge wasn't there anymore. Wikipedia says the site ended up under one hundred fifty feet of landslide debris. |Authorities never searched for his *remains*.",
+   "lines": [
+    "Under 150 feet",
+    "*of debris*"
+   ],
+   "source": "Wikipedia, Harry R. Truman"
+  },
+  {
+   "type": "bars",
+   "say": "And the mountain itself? It lost its top. |Wikipedia says the summit went from nine thousand six hundred seventy seven feet, |to eight thousand three hundred sixty three. More than thirteen hundred feet of mountain, *gone*.",
+   "title": "Summit height, feet",
+   "items": [
+    {
+     "label": "Before",
+     "value": 9677,
+     "tone": "teal"
+    },
+    {
+     "label": "After",
+     "value": 8363,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "chapter",
+   "say": "And it wasn't over. Not even close. The ash hadn't even *started*. |Chapter four. |The *ash*.",
+   "number": 4,
+   "title": "The Ash",
+   "line": "*May 18 to 25*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The ash column shot up fast. The U S G S says the plume reached about twelve miles within minutes. And Wikipedia says it eventually topped |eighty thousand *feet*.",
+   "kicker": "The ash column",
+   "value": 80000,
+   "suffix": " ft",
+   "label": "about 15 miles high",
+   "tone": "red",
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "atlas",
+   "say": "Then the wind took it east. |Up to two inches fell on towns in eastern Washington, the U S G S says. |And the interstate from Seattle to Spokane closed for a *week*.",
+   "base": "us",
+   "view": [
+    -125.2,
+    44.8,
+    -115.8,
+    49.3
+   ],
+   "held": [
+    {
+     "fill": [
+      "Washington"
+     ],
+     "tone": "teal"
+    },
+    {
+     "pin": [
+      -122.18,
+      46.2
+     ],
+     "label": "Mount St. Helens"
+    },
+    {
+     "pin": [
+      -122.33,
+      47.61
+     ],
+     "label": "Seattle"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -122.18,
+       46.2
+      ],
+      [
+       -120.51,
+       46.6
+      ],
+      [
+       -119.0,
+       47.0
+      ],
+      [
+       -117.43,
+       47.66
+      ]
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -120.51,
+      46.6
+     ],
+     "label": "Yakima"
+    },
+    {
+     "pin": [
+      -117.43,
+      47.66
+     ],
+     "label": "Spokane"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. USGS Volcano Watch, 1980 eruption recall"
+  },
+  {
+   "type": "photo",
+   "say": "Imagine it. A Sunday in May, and gray powder piling up on your car, your roof, your *lawn*. Two inches of it.",
+   "item": "https://commons.wikimedia.org/wiki/File:060_Ash_from_Mt_St_Helens_eruption_blankets_Yakima,_WA_5-18-1980_(36209261665).jpg",
+   "caption": "Ash in Yakima, May 18, 1980",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the ash landed in |eleven U S states, and parts of Canada. The U S G S puts the total at about five hundred forty million *tons*.",
+   "kicker": "Where the ash fell",
+   "value": 11,
+   "suffix": " states",
+   "label": "plus parts of Canada",
+   "tone": "teal",
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "photo",
+   "say": "Back near the mountain, mudflows started by midmorning. The U S G S says local rivers crested twenty feet above *normal*.",
+   "item": "https://commons.wikimedia.org/wiki/File:WA-504_St._Helens_Bridge_after_1980_eruption.jpg",
+   "caption": "A bridge after the mudflows",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "card",
+   "say": "That afternoon, the U S G S says, came pyroclastic flows. Avalanches of hot ash and rock, pouring down the mountain's *side*.",
+   "lines": [
+    "Then came",
+    "*pyroclastic flows*"
+   ],
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "list",
+   "say": "And when it was all counted, Wikipedia says the eruption destroyed |about two hundred houses, |dozens of bridges, |fifteen miles of railroad, |and one hundred eighty five miles of *highway*.",
+   "title": "What the eruption destroyed",
+   "points": [
+    "About 200 houses",
+    "Dozens of bridges",
+    "15 miles of railroad",
+    "185 miles of highway"
+   ],
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "stat",
+   "say": "The damage came to about |one point one billion dollars, Wikipedia says. That's about three point five billion in today's *money*, and that's a lot of rebuilding.",
+   "kicker": "Damage, 1980 dollars",
+   "value": 1.1,
+   "prefix": "$",
+   "suffix": " billion",
+   "decimals": 1,
+   "label": "about $3.5 billion today",
+   "tone": "red",
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "card",
+   "say": "President Jimmy Carter flew in to see it. Wikipedia says he described the area as more desolate than a *moonscape*.",
+   "lines": [
+    "More desolate than",
+    "*a moonscape*"
+   ],
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "photo",
+   "say": "And the wildlife took the worst of it. The U S G S says thousands of wild animals and birds died, and more than two hundred square miles of forest were *destroyed*.",
+   "item": "https://commons.wikimedia.org/wiki/File:MSH80_blowdown_smith_creek_09-24-80.jpg",
+   "caption": "Flattened forest, September 1980",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "chapter",
+   "say": "When the ash finally settled, people started counting what it'd cost. And what it'd left behind. |Chapter five. |The *aftermath*.",
+   "number": 5,
+   "title": "The Aftermath",
+   "line": "*1980 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "How much energy are we talking about? It's hard to picture. Wikipedia says the eruption released about |twenty four megatons of thermal energy. Roughly sixteen hundred times the Hiroshima *bomb*.",
+   "kicker": "Thermal energy released",
+   "value": 24,
+   "suffix": " megatons",
+   "label": "about 1,600 times Hiroshima",
+   "tone": "red",
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "card",
+   "say": "And yet, it could've been so much worse. The area had been kept closed for weeks. Wikipedia credits Johnston as one of the people who helped keep the public *out*.",
+   "lines": [
+    "It could've been",
+    "*much worse*"
+   ],
+   "source": "Wikipedia, David A. Johnston"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia notes that amateur radio operator Gerry Martin radioed that the cars south of him were covered. |And that the blast would reach him *too*.",
+   "lines": [
+    "Gerry Martin's",
+    "*last report*"
+   ],
+   "source": "Wikipedia, 1980 eruption of Mount St. Helens"
+  },
+  {
+   "type": "timeline",
+   "say": "And the mountain didn't stop. It wasn't done. |From October nineteen eighty, the U S G S says, it built a new lava dome inside the crater. |Sixteen dome building eruptions, |through October nineteen eighty *six*.",
+   "title": "The mountain rebuilds",
+   "events": [
+    {
+     "year": "1980",
+     "text": "dome building begins in October"
+    },
+    {
+     "year": "1980-86",
+     "text": "16 dome-building eruptions"
+    },
+    {
+     "year": "1986",
+     "text": "the dome stops in October"
+    }
+   ],
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "stat",
+   "say": "That dome is now nearly |thirty five hundred feet across, and eleven hundred fifty feet high, the U S G S says. A new mountain, growing inside the old *one*.",
+   "kicker": "The new lava dome",
+   "value": 3500,
+   "suffix": " ft",
+   "label": "across, and 1,150 ft high",
+   "tone": "gold",
+   "source": "USGS Volcano Watch, 1980 eruption recalled"
+  },
+  {
+   "type": "card",
+   "say": "If you watched the news in May nineteen eighty, you saw a mountain lose its top in real time. |And maybe you still remember the name Harry *Truman*.",
+   "lines": [
+    "Remember",
+    "*Harry Truman?*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And if you're ever out that way, you can stand on Johnston Ridge. Six miles from the crater. |Right where he made that last *call*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Johnston_Ridge_Observatory-theater.jpg",
+   "caption": "Johnston Ridge Observatory",
+   "source": "USGS photo caption, Coldwater II"
+  }
+ ]
+}
