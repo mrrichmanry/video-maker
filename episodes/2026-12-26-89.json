@@ -2,7 +2,7 @@
  "title": "Eggs Hit a Record $6.23 a Dozen. Here's What Really Happened.",
  "style": "clean",
  "hook": "number",
- "description": "In March 2025, a dozen large eggs averaged a record $6.23 in the U.S. Using USDA and Bureau of Labor Statistics data, plus CDC records on bird flu, this follows the two waves of avian influenza that cost America nearly a hundred million laying hens, why prices jumped faster than supply fell, the crash of 2023, bird flu in dairy cows, the $8.53 wholesale record, USDA's $1 billion plan, and why eggs still aren't back to 2019 prices.",
+ "description": "In March 2025, a dozen eggs averaged a record $6.23 in the U.S. Using USDA, BLS and CDC data: the two waves of bird flu that cost nearly a hundred million hens, the crash of 2023, bird flu in cows, and why eggs still cost more than in 2019.",
  "tags": [
   "egg prices",
   "bird flu",
@@ -26,43 +26,43 @@
  "thumb_item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0717).jpg",
  "links": [
   {
-   "name": "BLS: CPI average price data (eggs, grade A, large)",
+   "name": "BLS: average prices",
    "url": "https://www.bls.gov/charts/consumer-price-index/consumer-price-index-average-price-data.htm"
   },
   {
-   "name": "USDA ERS: Avian influenza drove egg prices to record highs in 2022",
+   "name": "USDA ERS: egg prices, 2022",
    "url": "https://www.ers.usda.gov/data-products/charts-of-note/105576"
   },
   {
-   "name": "USDA ERS: Wholesale egg prices tumble as supplies recover",
+   "name": "USDA ERS: egg prices, 2023",
    "url": "https://www.ers.usda.gov/data-products/charts-of-note/106845"
   },
   {
-   "name": "USDA ERS: Livestock, Dairy, and Poultry Outlook, March 2025",
+   "name": "USDA ERS: outlook, March 2025",
    "url": "https://www.ers.usda.gov/media/10705/ldp-m-369.pdf"
   },
   {
-   "name": "USDA ERS: Retail egg prices fall",
+   "name": "USDA ERS: egg prices, 2025",
    "url": "https://www.ers.usda.gov/data-products/charts-of-note/112677"
   },
   {
-   "name": "USDA: Up to $1 billion to combat avian flu",
+   "name": "USDA: $1 billion plan",
    "url": "https://www.usda.gov/about-usda/news/press-releases/2025/02/26/usda-invests-1-billion-combat-avian-flu-and-reduce-egg-prices"
   },
   {
-   "name": "USDA APHIS: Bird flu strategy update",
+   "name": "USDA APHIS: update",
    "url": "https://www.aphis.usda.gov/news/agency-announcements/secretary-rollins-provides-update-bird-flu-strategy-egg-prices-continue"
   },
   {
-   "name": "CDC: Avian influenza timeline, 2020s",
+   "name": "CDC: timeline",
    "url": "https://www.cdc.gov/bird-flu/avian-timeline/2020s.html"
   },
   {
-   "name": "CDC: Bird flu in wild birds",
+   "name": "CDC: wild birds",
    "url": "https://www.cdc.gov/bird-flu/situation-summary/wildbirds.html"
   },
   {
-   "name": "USDA: HPAI and trade considerations",
+   "name": "USDA: HPAI and trade",
    "url": "https://www.usda.gov/sites/default/files/documents/2023aof-Padilla.pdf"
   }
  ],
@@ -76,7 +76,7 @@
    "decimals": 2,
    "label": "U.S. average, per BLS",
    "tone": "red",
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "card",
@@ -85,14 +85,14 @@
     "$1.55",
     "*to $6.23*"
    ],
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "photo",
    "say": "It's a virus. Bird flu. And the U S D A says that since twenty twenty two, it's cost America tens of millions of egg laying *hens*.",
    "item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0717).jpg",
    "caption": "Laying hens on a farm",
-   "source": "USDA ERS, egg outlooks, 2023 and 2025"
+   "source": "USDA ERS, Jan. 2023"
   },
   {
    "type": "title",
@@ -137,7 +137,7 @@
    "min": 0,
    "max": 7,
    "decimals": 2,
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "card",
@@ -146,7 +146,7 @@
     "Boring.",
     "*On purpose.*"
    ],
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "photo",
@@ -160,7 +160,7 @@
    "say": "Meanwhile, up in the sky, there's a different story. The C D C says wild water birds, like ducks, geese and swans, are natural hosts for bird flu viruses. |And most of them don't even look *sick*.",
    "item": "https://commons.wikimedia.org/wiki/File:Mallard_Ducks_at_D_C_Booth_Historic_National_Fish_Hatchery_(51237316564).jpg",
    "caption": "Mallards, natural hosts of bird flu",
-   "source": "CDC, Bird Flu in Wild Birds"
+   "source": "CDC, bird flu in wild birds"
   },
   {
    "type": "card",
@@ -169,14 +169,14 @@
     "Feathered",
     "*delivery trucks*"
    ],
-   "source": "CDC, Bird Flu in Wild Birds"
+   "source": "CDC, bird flu in wild birds"
   },
   {
    "type": "photo",
    "say": "Which is a problem, because they travel. A lot. Every spring and every fall, they migrate. And the C D C says that as infected birds migrate, the virus spreads to new places right along with *them*.",
    "item": "https://commons.wikimedia.org/wiki/File:Spring_Geese_Migration_Huron_Wetland_Management_District_(52777371329).jpg",
    "caption": "Geese on spring migration, South Dakota",
-   "source": "CDC, Bird Flu in Wild Birds"
+   "source": "CDC, bird flu in wild birds"
   },
   {
    "type": "timeline",
@@ -196,14 +196,14 @@
      "text": "Egg-laying hens"
     }
    ],
-   "source": "CDC, Highlights in the History of Avian Influenza, 2020s; USDA ERS, Avian infl"
+   "source": "CDC bird flu timeline; USDA ERS, Jan. 2023"
   },
   {
    "type": "photo",
    "say": "And this isn't a mild cold for a chicken. The flu is called highly pathogenic for a reason. Turkey flocks were hit hard too. |But for egg prices, the real damage came from what happened *next*.",
    "item": "https://commons.wikimedia.org/wiki/File:Turkey_populations_heavily_impacted_or_devastated_by_the_H5N1_avian_influenza_outbreak_-_1.jpg",
    "caption": "Turkeys, one of the flocks hit by H5N1",
-   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+   "source": "USDA ERS, Jan. 2023"
   },
   {
    "type": "chapter",
@@ -220,7 +220,7 @@
     "Lost to the virus,",
     "*or to depopulation*"
    ],
-   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+   "source": "USDA ERS, Jan. 2023"
   },
   {
    "type": "bars",
@@ -239,7 +239,7 @@
     }
    ],
    "decimals": 1,
-   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+   "source": "USDA ERS, Jan. 2023"
   },
   {
    "type": "stat",
@@ -249,14 +249,14 @@
    "suffix": " million+",
    "label": "per USDA ERS",
    "tone": "red",
-   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+   "source": "USDA ERS, Jan. 2023"
   },
   {
    "type": "photo",
    "say": "Fewer hens means fewer eggs. That's just math. The U S D A says that by the last week of December, egg inventories were twenty nine percent lower than at the start of the year. |And then everybody started baking for the *holidays*.",
    "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220921-AMS-RC-0039).jpg",
    "caption": "Eggs on a grading line, Georgia, 2022",
-   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+   "source": "USDA ERS, Jan. 2023"
   },
   {
    "type": "stat",
@@ -266,7 +266,7 @@
    "suffix": "%",
    "label": "higher than at the start of the year",
    "tone": "red",
-   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+   "source": "USDA ERS, Jan. 2023"
   },
   {
    "type": "card",
@@ -275,7 +275,7 @@
     "You still",
     "*need the cake*"
    ],
-   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+   "source": "USDA ERS, Jan. 2023"
   },
   {
    "type": "card",
@@ -284,7 +284,7 @@
     "A first",
     "*human case*"
    ],
-   "source": "CDC, Highlights in the History of Avian Influenza, 2020s"
+   "source": "CDC bird flu timeline"
   },
   {
    "type": "stat",
@@ -295,14 +295,14 @@
    "decimals": 2,
    "label": "per dozen, per USDA ERS",
    "tone": "red",
-   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+   "source": "USDA ERS, July 2023"
   },
   {
    "type": "photo",
    "say": "Then the shelf price caught up. It's always a little late. The B L S says a dozen large eggs averaged four eighty two in January twenty twenty three. That's when people started noticing. |And started *joking*.",
    "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220921-AMS-RC-0043).jpg",
    "caption": "Cartons of eggs, Georgia, 2022",
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "card",
@@ -311,7 +311,7 @@
     "Exports",
     "*down 47%*"
    ],
-   "source": "USDA, HPAI and Trade Considerations, 2023 Outlook Forum"
+   "source": "USDA Outlook Forum, 2023"
   },
   {
    "type": "chapter",
@@ -328,7 +328,7 @@
     "No new",
     "*outbreaks*"
    ],
-   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+   "source": "USDA ERS, July 2023"
   },
   {
    "type": "stat",
@@ -339,7 +339,7 @@
    "decimals": 2,
    "label": "per dozen, per USDA ERS",
    "tone": "teal",
-   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+   "source": "USDA ERS, July 2023"
   },
   {
    "type": "card",
@@ -348,7 +348,7 @@
     "Nobody bakes",
     "*in July*"
    ],
-   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+   "source": "USDA ERS, July 2023"
   },
   {
    "type": "stat",
@@ -358,7 +358,7 @@
    "suffix": "%",
    "label": "wholesale, late June 2023, per USDA",
    "tone": "teal",
-   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+   "source": "USDA ERS, July 2023"
   },
   {
    "type": "card",
@@ -367,21 +367,21 @@
     "Up like a rocket,",
     "*down like a feather*"
    ],
-   "source": "USDA ERS, Retail egg prices fall, following wholesale prices, June 2025"
+   "source": "USDA ERS, June 2025"
   },
   {
    "type": "photo",
    "say": "It took a while, but they did come down. By August twenty twenty three, the B L S says, a dozen averaged about two dollars and four cents. Phew. |Back to *boring*.",
    "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220922-AMS-RC-0009).jpg",
    "caption": "An egg inspector at work, Georgia, 2022",
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "photo",
    "say": "But the virus hadn't gone anywhere. In March twenty twenty four, the C D C says, bird flu was reported in dairy cows for the first time, on farms in Kansas and *Texas*.",
    "item": "https://commons.wikimedia.org/wiki/File:Cow_in_Stall_and_H5N1_Micrograph.jpg",
    "caption": "A dairy cow, with an H5N1 micrograph",
-   "source": "CDC, Highlights in the History of Avian Influenza, 2020s"
+   "source": "CDC bird flu timeline"
   },
   {
    "type": "card",
@@ -390,7 +390,7 @@
     "Bird flu,",
     "*in cows*"
    ],
-   "source": "CDC, Highlights in the History of Avian Influenza, 2020s"
+   "source": "CDC bird flu timeline"
   },
   {
    "type": "list",
@@ -401,7 +401,7 @@
     "May: two in Michigan",
     "July: one in Colorado"
    ],
-   "source": "CDC, Highlights in the History of Avian Influenza, 2020s"
+   "source": "CDC bird flu timeline"
   },
   {
    "type": "card",
@@ -410,7 +410,7 @@
     "Creeping",
     "*back up*"
    ],
-   "source": "BLS, CPI average price data, eggs, grade A, large",
+   "source": "BLS average price data",
    "beat": true
   },
   {
@@ -430,7 +430,7 @@
    "suffix": " million",
    "label": "Oct. 2024 to Mar. 2025, per USDA",
    "tone": "red",
-   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+   "source": "USDA ERS, March 2025"
   },
   {
    "type": "card",
@@ -439,14 +439,14 @@
     "One",
     "*winter*"
    ],
-   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025; USDA ERS, Avian infl"
+   "source": "USDA ERS, March 2025"
   },
   {
    "type": "photo",
    "say": "And the young birds that were supposed to replace them? The U S D A says another one point eight million pullets were lost too. Pullets are the young hens, the next generation of egg *layers*.",
    "item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0668).jpg",
    "caption": "Hens out in the field, USDA photo",
-   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+   "source": "USDA ERS, March 2025"
   },
   {
    "type": "stat",
@@ -457,7 +457,7 @@
    "suffix": " million",
    "label": "down 5.8% from a year before",
    "tone": "gold",
-   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+   "source": "USDA ERS, March 2025"
   },
   {
    "type": "stat",
@@ -468,7 +468,7 @@
    "decimals": 2,
    "label": "per dozen, New York, per USDA",
    "tone": "red",
-   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+   "source": "USDA ERS, March 2025"
   },
   {
    "type": "card",
@@ -477,14 +477,14 @@
     "California,",
     "*60% higher*"
    ],
-   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+   "source": "USDA, Feb. 26, 2025"
   },
   {
    "type": "photo",
    "say": "Then came the shelf price. The B L S says a dozen averaged four ninety five in January, five ninety in February, and six twenty three in March. |That's our *record*.",
    "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220921-AMS-RC0007).jpg",
    "caption": "Weighing a carton, USDA grading, 2022",
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "card",
@@ -493,7 +493,7 @@
     "A national",
     "*headache*"
    ],
-   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+   "source": "USDA, Feb. 26, 2025"
   },
   {
    "type": "bars",
@@ -516,7 +516,7 @@
      "tone": "ink"
     }
    ],
-   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+   "source": "USDA, Feb. 26, 2025"
   },
   {
    "type": "share",
@@ -525,7 +525,7 @@
    "value": 83,
    "label": "per USDA, February 2025",
    "tone": "red",
-   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+   "source": "USDA, Feb. 26, 2025"
   },
   {
    "type": "card",
@@ -534,7 +534,7 @@
     "Keep the ducks",
     "*away*"
    ],
-   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+   "source": "USDA, Feb. 26, 2025"
   },
   {
    "type": "card",
@@ -543,14 +543,14 @@
     "Up to 75%",
     "*of the fix*"
    ],
-   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+   "source": "USDA, Feb. 26, 2025"
   },
   {
    "type": "photo",
    "say": "And to fill the gap? Imports. The U S D A says egg and egg product imports came to three point eight million dozen in January, and more than a third of that came from *Mexico*.",
    "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220922-AMS-RC-0040).jpg",
    "caption": "Eggs on a processing line, Georgia, 2022",
-   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+   "source": "USDA ERS, March 2025"
   },
   {
    "type": "card",
@@ -559,7 +559,7 @@
     "67 million",
     "*dozen*"
    ],
-   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+   "source": "USDA ERS, March 2025"
   },
   {
    "type": "chapter",
@@ -576,7 +576,7 @@
     "$8.20",
     "*to $3.74*"
    ],
-   "source": "USDA ERS, Retail egg prices fall, following wholesale prices, June 2025"
+   "source": "USDA ERS, June 2025"
   },
   {
    "type": "stat",
@@ -587,7 +587,7 @@
    "decimals": 2,
    "label": "per dozen, per USDA ERS",
    "tone": "gold",
-   "source": "USDA ERS, Retail egg prices fall, following wholesale prices, June 2025"
+   "source": "USDA ERS, June 2025"
   },
   {
    "type": "stat",
@@ -597,7 +597,7 @@
    "suffix": "%",
    "label": "by June 2025, per USDA",
    "tone": "teal",
-   "source": "USDA APHIS, Bird flu strategy update, June 26, 2025"
+   "source": "USDA, June 26, 2025"
   },
   {
    "type": "bars",
@@ -626,7 +626,7 @@
     }
    ],
    "decimals": 2,
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "card",
@@ -635,14 +635,14 @@
     "Cheaper.",
     "*Not boring.*"
    ],
-   "source": "BLS, CPI average price data, eggs, grade A, large"
+   "source": "BLS average price data"
   },
   {
    "type": "photo",
    "say": "Because the real cause hasn't gone anywhere. It's still out there. Flying south every fall, north every spring, looking perfectly healthy. Your egg prices basically depend on a duck you'll never *meet*.",
    "item": "https://commons.wikimedia.org/wiki/File:Mallard_Lake_Andes_Wetland_Management_District_South_Dakota_(52372254169).jpg",
    "caption": "A mallard, South Dakota",
-   "source": "CDC, Bird Flu in Wild Birds"
+   "source": "CDC, bird flu in wild birds"
   },
   {
    "type": "card",
@@ -651,7 +651,7 @@
     "Check",
     "*the sky*"
    ],
-   "source": "CDC, Bird Flu in Wild Birds"
+   "source": "CDC, bird flu in wild birds"
   },
   {
    "type": "title",

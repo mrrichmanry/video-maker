@@ -142,3 +142,4 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
 - Lesson: the 5,000-character description limit is only checked at build time. Long Commons credits (NASA SVS, Smithsonian) push it over; count credits before pushing.
+- Lesson (Dec 26): run desclen only after the photos are merged into photos.json. Without their credits it reads ~1,000 characters short (egg episode failed its first build at 5,551).
