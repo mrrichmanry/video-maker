@@ -147,6 +147,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-27-97.json | The Dot-Com Crash: $5 Trillion, Gone | clean v1, money/company rise-and-fall, Federal Reserve (Greenspan 1996 speech) + Wikipedia (dot-com bubble, Pets.com, Webvan) + CNBC, 3 real photos (Fed portrait, CC0 modem, CC0 AOL CDs), hook: myth | done | 10:28 | run 51994809601 |
 | episodes/2026-12-27-98.json | Battle of the Bulge: Hitler's Last Gamble, on the Map | clean v1 + atlas maps (5: plan, bulge, Malmedy, St. Vith/Bastogne, Third Army), WWII war map, U.S. Army + National Archives + National WWII Museum + History.com (2), 7 Signal Corps PD photos, hook: scene | done | 10:46 | run 51995300886 |
 | episodes/2026-12-27-99.json | New Coke: The 79 Days America Revolted | clean v1, company story, Coca-Cola Company history + History.com (2) + Wikipedia, 2 photos (Peter Jennings CC BY, New Coke bottle PD), hook: flashforward | rendering | | |
+| episodes/2026-12-28-01.json | Y2K: The $300 Billion Bug | clean v1, recent history/tech, TIME + NPR + Wikipedia, 3 photos (Koskinen gov portrait PD, two CC BY Y2K labels), hook: question | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.

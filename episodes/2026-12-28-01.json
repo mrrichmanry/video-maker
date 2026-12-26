@@ -1,0 +1,549 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "Y2K: The $300 Billion Bug",
+ "description": "In 1999, the world spent a fortune getting ready for a computer bug, and then midnight came and almost nothing happened. Was Y2K a hoax? The two-digit shortcut behind it, the warnings starting in 1958, the 23 million lines of air traffic code, the stockpiles and drills, the real glitches on January 1, 2000, and what the people who fixed it say now.",
+ "tags": [
+  "Y2K",
+  "Year 2000 problem",
+  "millennium bug",
+  "1999",
+  "New Year's Eve 2000",
+  "computer history",
+  "90s nostalgia",
+  "tech history"
+ ],
+ "thumb": [
+  "WAS Y2K",
+  "*A HOAX?*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:KVM_Switch_-_Y2K_(524668420).jpg",
+ "links": [
+  {
+   "name": "TIME: The Y2K bug and what really happened",
+   "url": "https://time.com/5752129/y2k-bug-history/"
+  },
+  {
+   "name": "NPR: How America prepared for Y2K",
+   "url": "https://www.npr.org/2024/12/28/nx-s1-5116271/y2k-year-2000-preparations"
+  },
+  {
+   "name": "Wikipedia: Year 2000 problem",
+   "url": "https://en.wikipedia.org/wiki/Year_2000_problem"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Back in nineteen ninety nine, the world spent a fortune getting ready for a computer bug. Then midnight came, |and almost nothing happened. So here's the question. |Was Y two K a *hoax*?",
+   "lines": [
+    "Was Y2K",
+    "*a hoax*?"
+   ],
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the total cost of getting ready probably topped |three hundred billion *dollars*. And the people who actually did the work have an answer that might surprise you.",
+   "kicker": "Getting ready for Y2K",
+   "value": 300,
+   "prefix": "$",
+   "suffix": "B+",
+   "label": "spent, by one estimate",
+   "tone": "red",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Y two K. The bug, the panic, and what really happened at *midnight*.",
+   "text": "Y2K: The $300 Billion Bug",
+   "line": "1958 to January 1, 2000"
+  },
+  {
+   "type": "chapter",
+   "say": "It all started with a shortcut. A sensible one. |Chapter one. |The *shortcut*.",
+   "number": 1,
+   "title": "The Shortcut",
+   "line": "*1950s to 1990s*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Early computers didn't have much memory, and TIME says memory was expensive. So programmers saved space wherever they could. |Including the *year*.",
+   "lines": [
+    "Memory was",
+    "*expensive*"
+   ],
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "stat",
+   "say": "How expensive? Wikipedia says that in nineteen seventy five, memory cost anywhere from about ten dollars to more than |a hundred dollars per *kilobyte*.",
+   "kicker": "Computer memory, 1975",
+   "value": 100,
+   "prefix": "$",
+   "suffix": "+",
+   "label": "per kilobyte",
+   "tone": "gold",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says IBM's popular fourteen oh one computer could ship with as little as |two kilobytes of memory. That's less than a short email *today*.",
+   "kicker": "The IBM 1401",
+   "value": 2,
+   "suffix": "KB",
+   "label": "of memory, at the low end",
+   "tone": "teal",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "card",
+   "say": "So instead of nineteen sixty eight, the computer just stored sixty eight. Two digits. |It saved space, and for decades, it worked *fine*.",
+   "lines": [
+    "19",
+    "*68*"
+   ],
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "card",
+   "say": "But think about what happens when the calendar flips. |Ninety nine becomes zero zero. |And TIME says a computer could read that as nineteen *hundred*.",
+   "lines": [
+    "99 becomes 00",
+    "*1900?*"
+   ],
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "list",
+   "say": "TIME says the results could've been ugly. |Wildly wrong mortgage calculations. |And some people feared blackouts, or damage to the systems that keep the country *running*.",
+   "title": "What could go wrong",
+   "points": [
+    "Wildly wrong mortgage math",
+    "Feared blackouts and breakdowns"
+   ],
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "card",
+   "say": "And somebody saw it coming, a long time ago. Wikipedia says a programmer named Bob Bemer noticed the problem in nineteen fifty eight. |He spent about twenty years trying to get people to *listen*.",
+   "lines": [
+    "Bob Bemer,",
+    "*1958*"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "chapter",
+   "say": "Then, in the nineties, the alarm finally went off. |Chapter two. |The *alarm*.",
+   "number": 2,
+   "title": "The Alarm",
+   "line": "*1993 to 1999*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety three, Wikipedia says, a man named Peter de Jager wrote a three page article in the magazine Computerworld. |He called it Doomsday Two *Thousand*.",
+   "lines": [
+    "Doomsday",
+    "*2000*"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "quote",
+   "say": "The vast majority of people have absolutely no clue how computers work.",
+   "text": "The vast majority of people have absolutely no clue how computers work.",
+   "by": "Peter de Jager, to TIME",
+   "reader": "man",
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "timeline",
+   "say": "And the warnings piled up. |Nineteen fifty eight, Bemer spots it. |Nineteen eighty five, Wikipedia says, it shows up online. |Nineteen ninety three, Doomsday Two Thousand. |And in nineteen ninety five, David Eddy names it in an email. Y two *K*.",
+   "title": "How Y2K got its name",
+   "events": [
+    {
+     "year": "1958",
+     "text": "Bob Bemer spots the problem"
+    },
+    {
+     "year": "1985",
+     "text": "first recorded post online"
+    },
+    {
+     "year": "1993",
+     "text": "Doomsday 2000 article"
+    },
+    {
+     "year": "1995",
+     "text": "David Eddy coins Y2K"
+    }
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "stat",
+   "say": "Some places didn't wait. Wikipedia says the New York Stock Exchange had already spent more than |twenty million dollars on it by nineteen eighty seven, and hired a hundred *programmers*.",
+   "kicker": "New York Stock Exchange",
+   "value": 20,
+   "prefix": "$",
+   "suffix": "M+",
+   "label": "spent on Y2K by 1987",
+   "tone": "gold",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "card",
+   "say": "There'd been a warm up scare, too. Wikipedia says September ninth, nineteen ninety nine, worried people too, |because some old programs used nine nine nine nine to mean an unknown *date*.",
+   "lines": [
+    "9/9/99,",
+    "*the warm-up scare*"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "quote",
+   "say": "the single largest technology management challenge in history",
+   "text": "the single largest technology management challenge in history",
+   "by": "The Clinton administration, on Y2K",
+   "reader": "man",
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "photo",
+   "say": "Clinton's man in charge was John Koskinen, head of the President's Council on Year Two Thousand Conversion. |TIME calls him Clinton's Y two K *czar*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Koskinen.jpg",
+   "caption": "John Koskinen, in a later official portrait",
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "card",
+   "say": "And it went global. Wikipedia says that after a United Nations meeting in December nineteen ninety eight, with coordinators from more than a hundred twenty countries, |an International Y two K Cooperation Center opened in *Washington*.",
+   "lines": [
+    "120+ countries,",
+    "*one deadline*"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "stat",
+   "say": "And the size of the job was hard to believe. NPR says the FAA's air traffic control system alone had |twenty three million lines of code to *check*.",
+   "kicker": "Air traffic control",
+   "value": 23,
+   "suffix": "M",
+   "label": "lines of code to check",
+   "tone": "red",
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "card",
+   "say": "Congress got involved too. Wikipedia says Senator Bob Bennett's Y two K disclosure bill passed both the Senate and the House, |and President Clinton signed it on October nineteenth, nineteen ninety *eight*.",
+   "lines": [
+    "Signed,",
+    "*October 19, 1998*"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "photo",
+   "say": "And Wikipedia says the White House even held an internet Y two K roundtable, on July thirtieth, nineteen ninety *nine*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Y2K_tested_(2885615442).jpg",
+   "caption": "A Y2K tested sticker",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "share",
+   "say": "And the banks? NPR says that in November nineteen ninety nine, the Federal Reserve reported that |more than ninety nine percent of the banks it inspected got a satisfactory *rating*.",
+   "title": "Banks the Fed inspected",
+   "value": 99,
+   "label": "rated satisfactory, Nov. 1999",
+   "tone": "teal",
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "chapter",
+   "say": "But for regular folks, the question wasn't about code. It was simpler. Is the power going to stay on? |Chapter three. |The *panic*.",
+   "number": 3,
+   "title": "The Panic",
+   "line": "*1999*",
+   "mood": "tense"
+  },
+  {
+   "type": "list",
+   "say": "NPR talked to a California programmer named Scott Olmstead, who got ready for the worst. |He bought a mobile home. |A year's supply of dehydrated food. |And a propane *generator*.",
+   "title": "One programmer's Y2K plan",
+   "points": [
+    "A mobile home",
+    "A year of dehydrated food",
+    "A propane generator"
+   ],
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "card",
+   "say": "NPR says he even thought about moving his savings into gold, silver and cash. And he wasn't alone. Dozens of towns formed Y two K preparedness groups. |In Boulder, Colorado, one offered videos and food storage *exhibits*.",
+   "lines": [
+    "Y2K",
+    "*preparedness groups*"
+   ],
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "card",
+   "say": "And in Charlotte, North Carolina, NPR says, a man named Jack Pentes filled fifty big soda bottles with tap *water*. |Just in *case*.",
+   "lines": [
+    "50 bottles",
+    "*of tap water*"
+   ],
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "quote",
+   "say": "The Y two K problem is the electronic equivalent of the El Niño.",
+   "text": "The Y2K problem is the electronic equivalent of the El Niño.",
+   "by": "John Hamre, Deputy Secretary of Defense",
+   "reader": "man",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "card",
+   "say": "The power companies ran drills. NPR says plants all over the country practiced keeping the lights on, |in case glitches knocked out their *communications*.",
+   "lines": [
+    "Keeping",
+    "*the lights on*"
+   ],
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "stat",
+   "say": "And for New Year's Eve, TIME says, one power company in Buffalo, New York, planned to have |more than one thousand workers on *duty*.",
+   "kicker": "Niagara Mohawk, Buffalo",
+   "value": 1000,
+   "suffix": "+",
+   "label": "staff on duty, New Year's Eve",
+   "tone": "gold",
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "card",
+   "say": "And NPR says one bank in Olathe, Kansas, did something unusual. |It decided to open its doors on New Year's *Day*.",
+   "lines": [
+    "Open on",
+    "*New Year's Day*"
+   ],
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the night everybody had been counting down to. |Chapter four. |*Midnight*.",
+   "number": 4,
+   "title": "Midnight",
+   "line": "*December 31, 1999*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On December thirty first, TIME says, Koskinen got on a plane to New York. He timed it so he'd be up in the air when the clock hit two thousand. |To show people the country was *ready*.",
+   "lines": [
+    "In the air",
+    "*at midnight*"
+   ],
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "quote",
+   "say": "If nobody had done anything, I wouldn't have taken the flight.",
+   "text": "If nobody had done anything, I wouldn't have taken the flight.",
+   "by": "John Koskinen, to TIME",
+   "reader": "man",
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "card",
+   "say": "So what happened? NPR says the date change passed without widespread disruption. No systemwide breakdowns in the air. |Just small stuff, like an internet slowdown, and clocks acting *up*.",
+   "lines": [
+    "No widespread",
+    "*disruption*"
+   ],
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "quote",
+   "say": "I'm pleasantly surprised.",
+   "text": "I'm pleasantly surprised.",
+   "by": "John Koskinen, to NPR, Jan. 1, 2000",
+   "reader": "man",
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "quote",
+   "say": "We expected that we would see more difficulties early on, particularly around the world.",
+   "text": "We expected that we would see more difficulties early on, particularly around the world.",
+   "by": "John Koskinen, to NPR, Jan. 1, 2000",
+   "reader": "man",
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "list",
+   "say": "But it wasn't nothing. Wikipedia lists some real glitches. |The U S Naval Observatory's website showed the year as nineteen one hundred. |And about thirty thousand cash registers in Greece printed receipts dated nineteen *hundred*.",
+   "title": "Real Y2K glitches",
+   "points": [
+    "Naval Observatory: the year 19100",
+    "Greek receipts dated 1900"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says a video store in New York ran up a late fee of |ninety one thousand two hundred fifty dollars. For a tape it thought was a hundred years *overdue*.",
+   "kicker": "A New York video store",
+   "value": 91250,
+   "prefix": "$",
+   "label": "late fee, 100 years overdue",
+   "tone": "red",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just New York. Wikipedia says a video store in Gwangju, South Korea, did almost the same thing, |charging about eight million won, roughly seven thousand dollars, for a tape it thought was a century *late*.",
+   "lines": [
+    "A century",
+    "*overdue*"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "stat",
+   "say": "Some glitches were more serious. Wikipedia says that on New Year's Eve, a fix itself made computers at Fort Belvoir, Virginia, stop processing data from |five spy *satellites*. It wasn't back to normal until January second.",
+   "kicker": "Fort Belvoir, Virginia",
+   "value": 5,
+   "label": "spy satellites, data stopped",
+   "tone": "red",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "card",
+   "say": "And in Japan, Wikipedia says, radiation monitoring equipment at the Shika nuclear plant failed seconds after midnight. |Officials found no extra radiation. And TIME mentions a malfunction at a nuclear plant in *Tennessee*, too.",
+   "lines": [
+    "Seconds",
+    "*after midnight*"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "list",
+   "say": "And the bug wasn't done at midnight. Wikipedia says |on leap day, Montreal's tax system thought it was nineteen hundred, and had to be shut down. |And a year later, Connecticut's DMV sent duplicate tax bills to twenty three thousand *people*.",
+   "title": "The aftershocks",
+   "points": [
+    "Leap day: Montreal taxes shut down",
+    "2001: 23,000 duplicate DMV bills"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "chapter",
+   "say": "So, was it all a big waste of money? That's what a lot of people thought. |Chapter five. |The *verdict*.",
+   "number": 5,
+   "title": "The Verdict",
+   "line": "*2000 and after*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "TIME says that after a short sense of relief, Y two K became a punch line. Critics called it a hoax. |They said all that work was a waste of *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:KVM_Switch_-_Y2K_(524668420).jpg",
+   "caption": "A Y2K compliant label, late 1990s",
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "quote",
+   "say": "We had a problem. For the most part, we fixed it. The notion that nothing happened is somewhat ludicrous.",
+   "text": "We had a problem. For the most part, we fixed it. The notion that nothing happened is somewhat ludicrous.",
+   "by": "Peter de Jager, to TIME",
+   "reader": "man",
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "card",
+   "say": "NPR also quoted Stephanie Moore, then an analyst at Giga Information Group, who said the whole mess would've been avoidable, |if computers had used four digit years from the *start*.",
+   "lines": [
+    "Four digits",
+    "*from the start*"
+   ],
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "bars",
+   "say": "And the bill was real. Wikipedia says the research firm I D C estimated America spent |about one hundred thirty four billion dollars getting ready, |and thirteen billion more fixing problems in two thousand and two thousand *one*.",
+   "title": "U.S. Y2K spending, per IDC",
+   "prefix": "$",
+   "suffix": "B",
+   "items": [
+    {
+     "label": "Getting ready",
+     "value": 134,
+     "tone": "gold"
+    },
+    {
+     "label": "Fixing problems, 2000 to 2001",
+     "value": 13,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "quote",
+   "say": "better to be an anonymous success than a public failure",
+   "text": "better to be an anonymous success than a public failure",
+   "by": "Paul Saffo, Stanford futurist, to TIME",
+   "reader": "man",
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "card",
+   "say": "A University of Washington professor, Mark Haselkorn, put it in perspective for NPR. |The Industrial Revolution's roads and rails took three hundred to five hundred years to build. |Computers had had about *fifty*.",
+   "lines": [
+    "300 years",
+    "*vs. 50*"
+   ],
+   "source": "NPR, Y2K preparations, 2024"
+  },
+  {
+   "type": "card",
+   "say": "And the programmers who did all that work? TIME talked to one whose company's five year Y two K project earned him |lunch and a *pen*.",
+   "lines": [
+    "Lunch",
+    "*and a pen*"
+   ],
+   "source": "TIME, the history of the Y2K bug"
+  },
+  {
+   "type": "quote",
+   "say": "the first challenge of the twenty first century successfully met",
+   "text": "the first challenge of the twenty first century successfully met",
+   "by": "President Bill Clinton, on Y2K",
+   "reader": "man",
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "card",
+   "say": "And it isn't totally over. Wikipedia says some older systems that count time a certain way can't handle times after three fourteen in the morning, January nineteenth, twenty thirty *eight*. |Programmers already have a name for that one *too*.",
+   "lines": [
+    "The next one:",
+    "*2038*"
+   ],
+   "source": "Wikipedia, Year 2000 problem"
+  },
+  {
+   "type": "card",
+   "say": "So was Y two K a hoax? The people who fixed it would say no. |It's just hard to get credit for a disaster that never *happens*.",
+   "lines": [
+    "The disaster",
+    "*that never happened*"
+   ]
+  }
+ ]
+}
