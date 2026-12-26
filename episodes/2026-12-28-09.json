@@ -1,0 +1,669 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "Polaroid: The Instant Picture and Its Long Goodbye",
+ "description": "In 1944, Edwin Land's three-year-old daughter asked why she had to wait to see a picture. Four years later, the first Polaroid camera sold out at Jordan Marsh in Boston. The one-minute print, the SX-70, the fight with Kodak and the $909.5 million ruling, two bankruptcies, and the film that came back.",
+ "tags": [
+  "Polaroid",
+  "Edwin Land",
+  "instant camera",
+  "SX-70",
+  "Kodak",
+  "photography history",
+  "company history",
+  "70s nostalgia",
+  "business history"
+ ],
+ "thumb": [
+  "IT TOOK",
+  "*60 SECONDS*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_Land_Camera_-_MIT_Museum_-_DSC03773.JPG",
+ "links": [
+  {
+   "name": "Wikipedia: Polaroid Corporation",
+   "url": "https://en.wikipedia.org/wiki/Polaroid_Corporation"
+  },
+  {
+   "name": "Harvard Business School Baker Library: Instant photography is launched",
+   "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/polaroid-from-concept-to-product/instant-photography-is-launched"
+  },
+  {
+   "name": "WGBH: American Experience, Mr. Polaroid, 10 fun facts",
+   "url": "https://www.wgbh.org/foundation/highlights/2025-05-05/american-experience-mr-polaroid10-fun-facts-about-polaroid"
+  },
+  {
+   "name": "PBS NewsHour: How Polaroid pioneered the instant photography revolution",
+   "url": "https://www.pbs.org/newshour/show/how-polaroid-pioneered-the-instant-photography-revolution"
+  },
+  {
+   "name": "Harvard Business School: A Polaroid timeline, 1932 to 1977",
+   "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/polaroid-from-concept-to-product/a-polaroid-timeline-1932-1977"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "In nineteen seventy eight, Wikipedia says, Polaroid had twenty one thousand employees, and a camera in millions of American homes. |So how'd the company that made pictures appear in a minute end up *bankrupt*?",
+   "lines": [
+    "How did Polaroid",
+    "*go bankrupt?*"
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says Polaroid's revenue peaked in nineteen ninety one, at |three billion dollars. Ten years later, it'd filed for *bankruptcy*.",
+   "kicker": "Polaroid, 1991",
+   "value": 3,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "peak revenue",
+   "tone": "gold",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Polaroid, and the man who made a picture appear in about a *minute*.",
+   "text": "Polaroid: The Instant Picture and Its Long Goodbye",
+   "line": "1937 to 2020"
+  },
+  {
+   "type": "chapter",
+   "say": "It all started with a little girl's question. |Chapter one. |The *question*.",
+   "number": 1,
+   "title": "The Question",
+   "line": "*1937 to 1944*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "It's during World War Two. WGBH says Edwin Land's busy taking pictures of his three year old daughter. |And she asks him why she can't see them *now*.",
+   "lines": [
+    "Why do",
+    "*I have to wait?*"
+   ],
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "stat",
+   "say": "Most fathers would've just laughed. But WGBH says that within |one hour, Land had worked out most of what an instant camera would *need*.",
+   "kicker": "Land's answer",
+   "value": 1,
+   "label": "hour to imagine it",
+   "tone": "gold",
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "photo",
+   "say": "Land was already an inventor. Harvard's Polaroid timeline says that in nineteen thirty two, he and a partner, George Wheelwright, started a lab making synthetic polarizers. |Polaroid itself came in nineteen thirty *seven*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Edwin_H._Land,_founder,_Polaroid_(cropped).jpg",
+   "caption": "Edwin Land",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "list",
+   "say": "And the name? WGBH says it came from polarizing plastics. |Land first worked on them to cut down headlight glare, |after he nearly got into a car accident as a *teenager*.",
+   "title": "Where the name came from",
+   "points": [
+    "Polarizing plastics",
+    "To cut headlight glare"
+   ],
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "card",
+   "say": "And when the war came, the timeline says, Polaroid signed contracts with the U S military in nineteen forty one. |In nineteen forty five, it hired a Smith College graduate named Meroë *Morse*.",
+   "lines": [
+    "Wartime",
+    "*contracts*"
+   ],
+   "source": "Harvard Business School, Polaroid timeline"
+  },
+  {
+   "type": "quote",
+   "say": "Between Harvard and MIT.",
+   "text": "Between Harvard and MIT.",
+   "by": "Edwin Land, asked where Polaroid was",
+   "reader": "man",
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "card",
+   "say": "Everybody called him Doctor Land. But WGBH says he didn't even finish his undergraduate *degree*.",
+   "lines": [
+    "Dr. Land,",
+    "*no degree*"
+   ],
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "stat",
+   "say": "He didn't need it. WGBH says Land got more than |five hundred patents in his *lifetime*.",
+   "kicker": "Edwin Land",
+   "value": 500,
+   "suffix": "+",
+   "label": "patents",
+   "tone": "gold",
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "card",
+   "say": "And there's a road named after him today. WGBH says Edwin Land Boulevard runs right through *Cambridge*.",
+   "lines": [
+    "Edwin Land",
+    "*Boulevard*"
+   ],
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "quote",
+   "say": "you just have to have a feel for this",
+   "text": "you just have to have a feel for this",
+   "by": "Deborah Douglas, MIT Museum, on Land's view of marketing",
+   "reader": "woman",
+   "source": "PBS NewsHour, how Polaroid pioneered instant photos"
+  },
+  {
+   "type": "chapter",
+   "say": "And then he showed the world what he'd built. |Chapter two. |One *minute*.",
+   "number": 2,
+   "title": "One Minute",
+   "line": "*1947 to 1950*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On February twenty first, nineteen forty seven, Harvard's Baker Library says, Land stood up at a meeting of the Optical Society of America in New York. |He had his picture taken. And about a minute later, he peeled the print *apart*.",
+   "lines": [
+    "One minute",
+    "*later*"
+   ],
+   "source": "Harvard Business School, Baker Library"
+  },
+  {
+   "type": "card",
+   "say": "The library says one of his colleagues, Howard Rogers, remembered the audience *gasping*. They'd never seen anything like it.",
+   "lines": [
+    "The audience",
+    "*gasped*"
+   ],
+   "source": "Harvard Business School, Baker Library"
+  },
+  {
+   "type": "quote",
+   "say": "telescopes all the developing, fixing and stabilizing operations of ordinary photography into a single, one minute step",
+   "text": "telescopes all the developing, fixing and stabilizing operations of ordinary photography into a single, one minute step",
+   "by": "Polaroid brochure, 1948 to 1949",
+   "reader": "woman",
+   "source": "Harvard Business School, Baker Library"
+  },
+  {
+   "type": "card",
+   "say": "What nobody in that room knew? Polaroid was in trouble. The timeline says sales had fallen from about sixteen point eight million dollars in nineteen forty five, |to about one and a half million in nineteen forty *seven*.",
+   "lines": [
+    "Sales",
+    "*collapsed*"
+   ],
+   "source": "Harvard Business School, Polaroid timeline"
+  },
+  {
+   "type": "stat",
+   "say": "And that year, the year of the big demo, the timeline says Polaroid lost |nine hundred fifty four thousand *dollars*. That's almost a million dollars, gone.",
+   "kicker": "Polaroid, 1947",
+   "value": 954,
+   "prefix": "$",
+   "suffix": "K",
+   "label": "net loss",
+   "tone": "red",
+   "source": "Harvard Business School, Polaroid timeline"
+  },
+  {
+   "type": "card",
+   "say": "Then, on November twenty sixth, nineteen forty eight, the library says, the Land Camera Model Ninety Five went on sale at Jordan Marsh, a department store in Boston. |It's the day after *Thanksgiving*.",
+   "lines": [
+    "Black Friday,",
+    "*1948*"
+   ],
+   "source": "Harvard Business School, Baker Library"
+  },
+  {
+   "type": "bars",
+   "say": "The library says the camera cost |eighty nine dollars and seventy five cents. |And a roll of film, a dollar seventy *five*.",
+   "title": "The first Polaroid, 1948",
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Model 95 camera",
+     "value": 89.75,
+     "tone": "gold"
+    },
+    {
+     "label": "Type 40 film",
+     "value": 1.75,
+     "tone": "teal"
+    }
+   ],
+   "source": "Harvard Business School, Baker Library"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't exactly tiny. The library says the Model Ninety Five weighed four pounds, two *ounces*.",
+   "lines": [
+    "Four pounds,",
+    "*two ounces*"
+   ],
+   "source": "Harvard Business School, Baker Library"
+  },
+  {
+   "type": "stat",
+   "say": "Didn't matter. The library says all |fifty six cameras sold out that very *day*.",
+   "kicker": "Jordan Marsh, Boston",
+   "value": 56,
+   "label": "cameras, sold out in a day",
+   "tone": "red",
+   "source": "Harvard Business School, Baker Library"
+  },
+  {
+   "type": "card",
+   "say": "WGBH says that Macy's in New York sold more than four thousand of them in its first *week*.",
+   "lines": [
+    "4,000 at Macy's,",
+    "*in a week*"
+   ],
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "card",
+   "say": "The timeline says that in nineteen forty nine, Ansel Adams himself started consulting for Polaroid. |And Meroë Morse was his link inside the *company*.",
+   "lines": [
+    "Ansel Adams,",
+    "*1949*"
+   ],
+   "source": "Harvard Business School, Polaroid timeline"
+  },
+  {
+   "type": "stat",
+   "say": "WGBH says those first prints came out a brownish sepia, in about |sixty seconds. And people shook them, to help them *dry*.",
+   "kicker": "The first prints",
+   "value": 60,
+   "suffix": " sec",
+   "label": "from click to picture",
+   "tone": "teal",
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "card",
+   "say": "Here's a funny one. WGBH says Polaroid doesn't actually want you shaking them. |And a pop song in two thousand three got everybody shaking them all over *again*.",
+   "lines": [
+    "Don't",
+    "*shake it*"
+   ],
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "list",
+   "say": "And the products kept coming, the timeline says. |In nineteen fifty, black and white film. |In nineteen fifty two, a camera for professionals. |And in nineteen fifty three, Polaroid started building its own plant, on Route One Twenty Eight in Waltham, *Massachusetts*.",
+   "title": "Polaroid in the 1950s",
+   "points": [
+    "1950: black-and-white film",
+    "1952: a pro camera",
+    "1953: the Waltham plant"
+   ],
+   "source": "Harvard Business School, Polaroid timeline"
+  },
+  {
+   "type": "stat",
+   "say": "And it caught on fast. Wikipedia says that by nineteen fifty, about |forty four hundred dealers across the country were selling Polaroid cameras and *film*.",
+   "kicker": "By 1950",
+   "value": 4400,
+   "label": "dealers selling Polaroid",
+   "tone": "teal",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "chapter",
+   "say": "And then Land made something even better. |Chapter three. |The magic *camera*.",
+   "number": 3,
+   "title": "Magic Camera",
+   "line": "*1963 to 1978*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says instant color film, called Polacolor, came out in nineteen sixty *three*.",
+   "lines": [
+    "Color,",
+    "*1963*"
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "stat",
+   "say": "And by nineteen sixty, the timeline says, photography made up |ninety seven percent of Polaroid's income. In nineteen sixty three, it made the Fortune five *hundred*.",
+   "kicker": "Polaroid, 1960",
+   "value": 97,
+   "suffix": "%",
+   "label": "of its income from photography",
+   "tone": "gold",
+   "source": "Harvard Business School, Polaroid timeline"
+  },
+  {
+   "type": "photo",
+   "say": "And in nineteen seventy two came the SX Seventy. Wikipedia says the print didn't need pulling. It came out all by itself. |It was the first fully integrated instant single lens reflex *camera*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_Land_Camera_-_MIT_Museum_-_DSC03773.JPG",
+   "caption": "A Polaroid SX-70, MIT Museum",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "quote",
+   "say": "A Genius and His Magic Camera",
+   "text": "A Genius and His Magic Camera",
+   "by": "LIFE magazine cover, 1972",
+   "reader": "woman",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "card",
+   "say": "And the name SX Seventy? PBS NewsHour asked Deborah Douglas at the MIT Museum. |She said it like *this*.",
+   "lines": [
+    "Why",
+    "*SX-70?*"
+   ],
+   "source": "PBS NewsHour, how Polaroid pioneered instant photos"
+  },
+  {
+   "type": "quote",
+   "say": "It's called SX Seventy, S for secret, X for experimental, and seventy because that's the number.",
+   "text": "It's called SX Seventy, S for secret, X for experimental, and seventy because that's the number.",
+   "by": "Deborah Douglas, MIT Museum, to PBS NewsHour",
+   "reader": "woman",
+   "source": "PBS NewsHour, how Polaroid pioneered instant photos"
+  },
+  {
+   "type": "photo",
+   "say": "Land wasn't happy with just snapshots. He wanted real artists using it. WGBH says he offered photographers like Ansel Adams and Andy Warhol free film and studio *space*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Edwin_H._Land_with_new_Polaroid,_cropped.jpg",
+   "caption": "Edwin Land with a new Polaroid",
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "stat",
+   "say": "In return, they gave Polaroid pictures. WGBH says the collection grew to more than |sixteen thousand prints, including four hundred forty three by Ansel *Adams*.",
+   "kicker": "The Polaroid Collection",
+   "value": 16000,
+   "suffix": "+",
+   "label": "prints by 120 masters",
+   "tone": "gold",
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "quote",
+   "say": "It freed you up from all those chemicals and the processes in the labs.",
+   "text": "It freed you up from all those chemicals and the processes in the labs.",
+   "by": "Artist Tom Norton, to PBS NewsHour",
+   "reader": "man",
+   "source": "PBS NewsHour, how Polaroid pioneered instant photos"
+  },
+  {
+   "type": "quote",
+   "say": "It was a very small thing you could hold in the hand, but you had to participate in the making of the picture.",
+   "text": "It was a very small thing you could hold in the hand, but you had to participate in the making of the picture.",
+   "by": "Curator William Ewing, to PBS NewsHour",
+   "reader": "man",
+   "source": "PBS NewsHour, how Polaroid pioneered instant photos"
+  },
+  {
+   "type": "card",
+   "say": "And Land's influence went beyond pictures. Douglas told PBS NewsHour that he inspired a young Steve Jobs. |She says the rainbow stripes on the first Apple logos were a deliberate nod to *Land*.",
+   "lines": [
+    "Steve Jobs",
+    "*took notes*"
+   ],
+   "source": "PBS NewsHour, how Polaroid pioneered instant photos"
+  },
+  {
+   "type": "card",
+   "say": "And WGBH says Land went out of his way to hire women scientists. A chemist named Meroë Morse helped with some of the company's biggest *breakthroughs*.",
+   "lines": [
+    "Meroë",
+    "*Morse*"
+   ],
+   "source": "WGBH, American Experience: Mr. Polaroid"
+  },
+  {
+   "type": "bars",
+   "say": "And the money rolled in. The timeline shows net sales of |about thirteen million dollars in nineteen fifty two. |About ninety nine million in nineteen sixty. |And four hundred sixty six million by nineteen sixty *nine*.",
+   "title": "Polaroid net sales, in millions",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "1952",
+     "value": 13.4,
+     "tone": "teal"
+    },
+    {
+     "label": "1960",
+     "value": 99.4,
+     "tone": "gold"
+    },
+    {
+     "label": "1969",
+     "value": 465.6,
+     "tone": "red"
+    }
+   ],
+   "source": "Harvard Business School, Polaroid timeline"
+  },
+  {
+   "type": "stat",
+   "say": "And by nineteen seventy seven, the timeline says, Polaroid had turned out more than |fifteen billion prints since nineteen forty *eight*.",
+   "kicker": "Polaroid prints, 1948-77",
+   "value": 15,
+   "suffix": "B+",
+   "label": "prints made",
+   "tone": "teal",
+   "source": "Harvard Business School, Polaroid timeline"
+  },
+  {
+   "type": "stat",
+   "say": "By nineteen seventy eight, Wikipedia says, Polaroid had |twenty one thousand *employees*.",
+   "kicker": "Polaroid at its peak",
+   "value": 21000,
+   "label": "employees, 1978",
+   "tone": "teal",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "chapter",
+   "say": "But Polaroid wasn't the only big name in pictures. And the other one wasn't going to sit still. |Chapter four. |The *fight*.",
+   "number": 4,
+   "title": "The Fight",
+   "line": "*1976 to 1991*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventy six, Wikipedia says, Kodak announced instant cameras of its own. |And Polaroid sued for patent *infringement*.",
+   "lines": [
+    "Polaroid",
+    "*vs. Kodak*"
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "bars",
+   "say": "The instant camera business was booming. Wikipedia says sales went from |seven point four million cameras in nineteen seventy six, |to ten point three million, |to fourteen point three million in nineteen seventy *eight*.",
+   "title": "Instant cameras sold, in millions",
+   "suffix": "M",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "1976",
+     "value": 7.4,
+     "tone": "teal"
+    },
+    {
+     "label": "1977",
+     "value": 10.3,
+     "tone": "gold"
+    },
+    {
+     "label": "1978",
+     "value": 14.3,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Polaroid asked for twelve billion dollars. |The court ruled for Polaroid, and ordered Kodak out of the instant picture *business*.",
+   "lines": [
+    "Kodak,",
+    "*out*"
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says Kodak was ordered to pay |nine hundred nine point five million *dollars*.",
+   "kicker": "Polaroid vs. Kodak",
+   "value": 909.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "Kodak was ordered to pay",
+   "tone": "gold",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "card",
+   "say": "But Polaroid wasn't perfect either. In nineteen seventy seven, Wikipedia says, it launched something called Polavision. |It later wrote off eighty nine million dollars on *it*.",
+   "lines": [
+    "Polavision,",
+    "*$89 million*"
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says Land himself was eventually pushed out, after four decades as chairman. |He died in nineteen ninety *one*.",
+   "lines": [
+    "Land,",
+    "*pushed out*"
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, the pictures started to fade. |Chapter five. |The *fade*.",
+   "number": 5,
+   "title": "The Fade",
+   "line": "*1991 to 2008*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says revenue peaked in nineteen ninety one, at three billion dollars. |But it couldn't *last*.",
+   "lines": [
+    "The peak,",
+    "*1991*"
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "card",
+   "say": "On October eleventh, two thousand one, Wikipedia says, Polaroid filed for bankruptcy. |The next summer, nearly everything it owned was *sold*.",
+   "lines": [
+    "Bankrupt,",
+    "*2001*"
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "stat",
+   "say": "And then the film. On February eighth, two thousand eight, Wikipedia says, Polaroid announced it'd stop making instant film. That December, the new company filed for bankruptcy *too*. |Twice in *seven* years.",
+   "kicker": "Polaroid bankruptcies",
+   "value": 2,
+   "label": "in seven years",
+   "tone": "red",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "timeline",
+   "say": "So here's how it went. |Nineteen forty eight, the first camera. |Nineteen seventy two, the SX Seventy. |Two thousand one, bankruptcy. |Two thousand eight, the end of the *film*.",
+   "title": "Polaroid, rise and fall",
+   "events": [
+    {
+     "year": "1948",
+     "text": "the first camera"
+    },
+    {
+     "year": "1972",
+     "text": "the SX-70"
+    },
+    {
+     "year": "2001",
+     "text": "bankruptcy"
+    },
+    {
+     "year": "2008",
+     "text": "the end of the film"
+    }
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "chapter",
+   "say": "But that wasn't quite the end. |Chapter six. |The *comeback*.",
+   "number": 6,
+   "title": "The Comeback",
+   "line": "*2008 to 2020*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says a man named Florian Kaps bought about |five hundred thousand packs of the last film. And he started something called the Impossible *Project*.",
+   "kicker": "The Impossible Project",
+   "value": 500000,
+   "label": "packs of the last film",
+   "tone": "gold",
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's what happened next, Wikipedia says. |In two thousand ten, brand new instant film. |In two thousand seventeen, Polaroid Originals. |And in March two thousand twenty, the old name came back. |*Polaroid*.",
+   "title": "The comeback",
+   "events": [
+    {
+     "year": "2008",
+     "text": "the Impossible Project"
+    },
+    {
+     "year": "2010",
+     "text": "new instant film"
+    },
+    {
+     "year": "2017",
+     "text": "Polaroid Originals"
+    },
+    {
+     "year": "2020",
+     "text": "Polaroid again"
+    }
+   ],
+   "source": "Wikipedia, Polaroid Corporation"
+  },
+  {
+   "type": "card",
+   "say": "So if you've still got an old shoebox full of square pictures with white borders, you've got a piece of this story. |And it all started because a three year old didn't want to *wait*.",
+   "lines": [
+    "She didn't",
+    "*want to wait*"
+   ]
+  }
+ ]
+}
