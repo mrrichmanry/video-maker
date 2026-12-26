@@ -1,0 +1,700 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "Silver Thursday: The Brothers Who Bet Billions on Silver",
+ "description": "In January 1980, silver hit $49.45 an ounce. Ten weeks later it was $10.80, and Nelson Bunker Hunt and William Herbert Hunt couldn't meet their margin calls. How the Hunt brothers piled up silver, how Comex changed the rules, what happened on Silver Thursday, and what the courts decided.",
+ "tags": [
+  "Silver Thursday",
+  "Hunt brothers",
+  "silver",
+  "1980",
+  "Comex",
+  "market history",
+  "commodities",
+  "Paul Volcker",
+  "finance history"
+ ],
+ "thumb": [
+  "$49 TO",
+  "*$10*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Johnson_Matthey_500_grammes_silver_bullion.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Silver Thursday",
+   "url": "https://en.wikipedia.org/wiki/Silver_Thursday"
+  },
+  {
+   "name": "ABA Journal: A tale of two silver markets and two disasters",
+   "url": "https://abajournal.com/magazine/article/panic-1893-hunt-brothers-1980"
+  },
+  {
+   "name": "Fortune Classics, July 28, 1980: Who guards whom at the Commodity Exchange",
+   "url": "https://fortune.com/2011/05/08/who-guards-whom-at-the-commodity-exchange-fortune-classics-1980"
+  },
+  {
+   "name": "Christian Science Monitor, April 1, 1980: The silver meltdown that wasn't",
+   "url": "https://www.csmonitor.com/1980/0401/040135.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "On January eighteenth, nineteen eighty, the ABA Journal says, silver hit |forty nine dollars and forty five cents an *ounce*.",
+   "kicker": "Silver, Jan. 18, 1980",
+   "value": 49.45,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "an ounce",
+   "tone": "gold",
+   "source": "ABA Journal, the Hunt brothers and 1980"
+  },
+  {
+   "type": "card",
+   "say": "Ten weeks later, it was ten dollars and eighty cents. |And two of the richest men in America couldn't cover their *bills*.",
+   "lines": [
+    "$49.45",
+    "*to $10.80*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "Even the jewelers at Tiffany were furious. Wikipedia says their newspaper ad that March had a one word headline. |*Unconscionable*.",
+   "lines": [
+    "One word.",
+    "*Unconscionable*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Hunt brothers, and the day the silver market fell apart. |They called it Silver *Thursday*.",
+   "text": "Silver Thursday: The Brothers Who Bet Billions on Silver",
+   "line": "1973 to 1989"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a Texas oil family. |Chapter one. |The *brothers*.",
+   "number": 1,
+   "title": "The Brothers",
+   "line": "*1973 to 1977*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the two main players were Nelson Bunker Hunt and William Herbert Hunt. |They were sons of H L Hunt, a Texas oil *billionaire*.",
+   "lines": [
+    "Bunker",
+    "*and Herbert*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "Their brother Lamar Hunt was in it too, Wikipedia says. |But he wasn't in nearly as *deep*.",
+   "lines": [
+    "And",
+    "*Lamar*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "stat",
+   "say": "And they didn't start small. Not even close. The SEC estimated that in late nineteen seventy three, Bunker Hunt bought about |twenty million ounces of *silver*.",
+   "kicker": "Late 1973, per the SEC",
+   "value": 20,
+   "suffix": "M oz",
+   "label": "of silver",
+   "tone": "gold",
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "By early nineteen seventy four, Wikipedia says, Bunker and Herbert had about fifty million ounces between *them*. That's a lot of silver to keep somewhere.",
+   "lines": [
+    "Fifty million",
+    "*ounces*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "And here's what made them different. The ABA Journal says most traders never take the actual metal. |The Hunts *did*.",
+   "lines": [
+    "They took",
+    "*the metal*"
+   ],
+   "source": "ABA Journal, the Hunt brothers and 1980"
+  },
+  {
+   "type": "photo",
+   "say": "So where'd they keep it? The journal says a lot of it went into vaults in *Switzerland*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Johnson_Matthey_500_grammes_silver_bullion.jpg",
+   "caption": "A silver bullion bar",
+   "source": "ABA Journal, the Hunt brothers and 1980"
+  },
+  {
+   "type": "card",
+   "say": "And silver wasn't their only bet. The ABA Journal says that in April nineteen seventy seven, the family controlled about a third of America's soybean *crop*.",
+   "lines": [
+    "A third",
+    "*of the soybeans*"
+   ],
+   "source": "ABA Journal, the Hunt brothers and 1980"
+  },
+  {
+   "type": "stat",
+   "say": "The journal says regulators at the Commodity Futures Trading Commission fined them |five hundred thousand dollars over *that*.",
+   "kicker": "Soybeans, 1977",
+   "value": 500,
+   "prefix": "$",
+   "suffix": "K",
+   "label": "fine",
+   "tone": "red",
+   "source": "ABA Journal, the Hunt brothers and 1980"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, in nineteen seventy nine, they went all in. |Chapter two. |The *climb*.",
+   "number": 2,
+   "title": "The Climb",
+   "line": "*1979*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that until August nineteen seventy nine, silver was still under ten dollars an *ounce*. It wouldn't stay there.",
+   "lines": [
+    "Under",
+    "*$10*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "The ABA Journal says the Hunts kept borrowing against their silver as it went up. |And they used that money to buy even *more*.",
+   "lines": [
+    "Borrow,",
+    "*buy more*"
+   ],
+   "source": "ABA Journal, the Hunt brothers and 1980"
+  },
+  {
+   "type": "bars",
+   "say": "Look at how fast it grew. Wikipedia says that on July thirty first, they had |about a hundred twenty three million ounces. |And by New Year's Day, about one hundred ninety five *million*.",
+   "title": "The Hunts' silver, in millions of ounces",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "July 31, 1979",
+     "value": 123,
+     "tone": "teal"
+    },
+    {
+     "label": "Jan. 1, 1980",
+     "value": 195,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "stat",
+   "say": "And on paper, Wikipedia says, that position went from about one point one billion dollars to |six point eight billion *dollars*.",
+   "kicker": "By Jan. 1, 1980",
+   "value": 6.8,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "on paper",
+   "tone": "gold",
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "Fortune magazine's estimate back then was even higher. It estimated their holdings at up to thirteen billion *dollars*.",
+   "lines": [
+    "Up to",
+    "*$13 billion*"
+   ],
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "card",
+   "say": "But Wikipedia says about half of it wasn't metal at all. |It was futures contracts. Promises to buy silver *later*.",
+   "lines": [
+    "Half of it,",
+    "*futures*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "stat",
+   "say": "And somebody was on the other side of all those promises. Fortune says that by October nineteen seventy nine, one big dealer, Mocatta, owed |four hundred million dollars on its bet that silver would *fall*.",
+   "kicker": "Mocatta, Oct. 1979",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "owed on its short bet",
+   "tone": "red",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "stat",
+   "say": "And the price kept running. Wikipedia says that on New Year's Eve, nineteen seventy nine, silver closed at |thirty four dollars and forty five *cents*.",
+   "kicker": "Dec. 31, 1979",
+   "value": 34.45,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "an ounce",
+   "tone": "red",
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "Not everybody was thrilled. Wikipedia says Tiffany and Company took out an ad in the New York Times. |It attacked the hoarding of billions of dollars' worth of *silver*.",
+   "lines": [
+    "Tiffany",
+    "*fights back*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "chapter",
+   "say": "So the people who ran the market changed the rules. |Chapter three. |The *rules*.",
+   "number": 3,
+   "title": "The Rules",
+   "line": "*January 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On January seventh, nineteen eighty, Wikipedia says, the Comex exchange in New York put limits on how much silver anyone could hold in *futures*.",
+   "lines": [
+    "Position",
+    "*limits*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "bars",
+   "say": "And Fortune says Comex raised the margin, the money you've got to put down, from |two thousand dollars, |to sixty thousand *dollars*.",
+   "title": "Comex silver margin, per contract",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Before",
+     "value": 2000,
+     "tone": "teal"
+    },
+    {
+     "label": "After",
+     "value": 60000,
+     "tone": "red"
+    }
+   ],
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "card",
+   "say": "But silver didn't stop. The ABA Journal says it peaked on January eighteenth. |Forty nine dollars and forty five *cents*.",
+   "lines": [
+    "The",
+    "*peak*"
+   ],
+   "source": "ABA Journal, the Hunt brothers and 1980"
+  },
+  {
+   "type": "card",
+   "say": "Then on January twenty first, Wikipedia says, Comex said traders could only sell to close out what they had. |No new *buying*.",
+   "lines": [
+    "Selling",
+    "*only*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "stat",
+   "say": "The very next day, Wikipedia says, silver fell about ten dollars, to |thirty four dollars an *ounce*.",
+   "kicker": "Jan. 22, 1980",
+   "value": 34,
+   "prefix": "$",
+   "label": "an ounce",
+   "tone": "red",
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "Now, Fortune says something odd. that while silver was climbing, nine of the twenty three people on Comex's board were betting it'd go *down*.",
+   "lines": [
+    "Nine of",
+    "*twenty three*"
+   ],
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "stat",
+   "say": "Fortune says, citing government data, those nine dealers and traders were short about |seventy five million ounces between *them*.",
+   "kicker": "Comex board, per Fortune",
+   "value": 75,
+   "suffix": "M oz",
+   "label": "bet against silver",
+   "tone": "red",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "quote",
+   "say": "We merely executed our authority within parameters that we always had a right to do.",
+   "text": "We merely executed our authority within parameters that we always had a right to do.",
+   "by": "Comex president Lee Berendt, to Fortune",
+   "reader": "man",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "card",
+   "say": "And Comex wouldn't hand over the minutes of those board meetings. Fortune says its president told a lawyer the information was *confidential*.",
+   "lines": [
+    "Confidential",
+    "*minutes*"
+   ],
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "card",
+   "say": "Fortune says that lawyer, Philip Bloom, wanted to know if the board members who were betting against silver had stepped aside from those votes. |He never got to *see*.",
+   "lines": [
+    "Did they",
+    "*step aside?*"
+   ],
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "quote",
+   "say": "The only emergency was the financial crisis incurred by the shorts.",
+   "text": "The only emergency was the financial crisis incurred by the shorts.",
+   "by": "Attorney Philip Bloom, to Fortune (shortened)",
+   "reader": "man",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the margin calls. |Chapter four. |Silver *Thursday*.",
+   "number": 4,
+   "title": "Silver Thursday",
+   "line": "*March 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "By March tenth, Wikipedia says, silver was down to twenty nine seventy five. |And every dollar it dropped meant the Hunts owed their brokers *more*. That's how margin works. When the price falls, you've got to put up more cash.",
+   "lines": [
+    "$29.75,",
+    "*and falling*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "stat",
+   "say": "And it kept sliding. Financial Advisor magazine says that by March eighteenth, silver was down to |sixteen dollars and sixty *cents*.",
+   "kicker": "March 18, 1980",
+   "value": 16.6,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "an ounce",
+   "tone": "red",
+   "source": "Financial Advisor magazine, Hunt's silver wager"
+  },
+  {
+   "type": "atlas",
+   "say": "The magazine says Bunker Hunt tried to raise money by selling bonds backed by the silver itself. |He went to France. |And to Saudi *Arabia*.",
+   "base": "world",
+   "view": [
+    -105,
+    12,
+    58,
+    58
+   ],
+   "held": [
+    {
+     "pin": [
+      -96.8,
+      32.78
+     ],
+     "label": "Dallas"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -96.8,
+       32.78
+      ],
+      [
+       -40,
+       52
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "arrow": [
+      [
+       2.35,
+       48.86
+      ],
+      [
+       30,
+       38
+      ],
+      [
+       46.7,
+       24.7
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Financial Advisor magazine, Hu",
+   "date": "March 1980"
+  },
+  {
+   "type": "card",
+   "say": "On March twenty fifth and twenty sixth, Wikipedia says, Herbert Hunt told creditors and brokers the brothers didn't have enough cash or collateral to *pay*.",
+   "lines": [
+    "Not",
+    "*enough cash*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "And Financial Advisor magazine says the one man who could sign off on moving the money, Bunker Hunt, was overseas. |So the cash didn't *come*.",
+   "lines": [
+    "Bunker was",
+    "*overseas*"
+   ],
+   "source": "Financial Advisor magazine, Hunt's silver wager"
+  },
+  {
+   "type": "quote",
+   "say": "All Hunt had to do was make a phone call.",
+   "text": "All Hunt had to do was make a phone call.",
+   "by": "Jeffrey Christian, CPM Group, via Financial Advisor",
+   "reader": "man",
+   "source": "Financial Advisor magazine, Hunt's silver wager"
+  },
+  {
+   "type": "card",
+   "say": "So on Thursday, March twenty seventh, Wikipedia says, their broker, Bache, sold off the Hunt *positions*.",
+   "lines": [
+    "Bache",
+    "*sells*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "stat",
+   "say": "Fortune says Bache sold about |twenty five million ounces of the Hunts' silver that had been put up as *collateral*.",
+   "kicker": "Bache, March 27",
+   "value": 25,
+   "suffix": "M oz",
+   "label": "of collateral sold",
+   "tone": "red",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "stat",
+   "say": "And by the close, Wikipedia says, silver was down to |ten dollars and eighty cents an *ounce*.",
+   "kicker": "Silver Thursday",
+   "value": 10.8,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "an ounce, March 27, 1980",
+   "tone": "red",
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "The panic spread. The Christian Science Monitor says the stock market dropped twenty five points that day. |And the SEC stopped trading in Bache's own stock, Wikipedia says, until April *first*.",
+   "lines": [
+    "The panic",
+    "*spreads*"
+   ],
+   "source": "Christian Science Monitor, April 1, 1980"
+  },
+  {
+   "type": "card",
+   "say": "Fortune says Merrill Lynch was holding about twenty million ounces of Hunt silver too, plus forty million dollars in Treasury *bills*.",
+   "lines": [
+    "Merrill Lynch,",
+    "*20 million ounces*"
+   ],
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says that at Thursday's prices, the Hunt accounts at Bache were still about |a hundred twenty two million dollars in the *hole*.",
+   "kicker": "Bache, March 27",
+   "value": 122,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "unsecured debit",
+   "tone": "red",
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "list",
+   "say": "Meanwhile, the Monitor says, the top regulators were meeting at the Federal Reserve. |The CFTC's chairman, James Stone. |The SEC's chairman, Harold Williams. |And Fed chairman Paul Volcker, in his own office, from about one thirty until five *thirty*.",
+   "title": "At the Fed, March 27",
+   "points": [
+    "CFTC chairman James Stone",
+    "SEC chairman Harold Williams",
+    "Fed chairman Paul Volcker"
+   ],
+   "source": "Christian Science Monitor, April 1, 1980"
+  },
+  {
+   "type": "card",
+   "say": "Later, the Monitor says, Stone called it a close thing, when he testified to Congress. |And the SEC chairman *agreed*.",
+   "lines": [
+    "A close",
+    "*thing*"
+   ],
+   "source": "Christian Science Monitor, April 1, 1980"
+  },
+  {
+   "type": "card",
+   "say": "Then word came that the Hunts had enough ready assets to cover the emergency after all. |The Monitor says stocks bounced back, and silver came up a *little*.",
+   "lines": [
+    "A",
+    "*bounce*"
+   ],
+   "source": "Christian Science Monitor, April 1, 1980"
+  },
+  {
+   "type": "chapter",
+   "say": "So who paid for it? |Chapter five. |The *bill*.",
+   "number": 5,
+   "title": "The Bill",
+   "line": "*1980 to 1989*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Fortune says the Hunts lost an estimated |one point seven billion dollars in all of *this*.",
+   "kicker": "The Hunts, per Fortune",
+   "value": 1.7,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "lost, estimated",
+   "tone": "red",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "card",
+   "say": "But they weren't finished yet. They didn't go under right away. Wikipedia says thirteen banks put together a one point one billion dollar loan, to the family's Placid Oil *company*.",
+   "lines": [
+    "$1.1 billion",
+    "*loan*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "stat",
+   "say": "Fortune says that loan meant they wouldn't have to dump the |ninety three million ounces they still *had*.",
+   "kicker": "After the rescue",
+   "value": 93,
+   "suffix": "M oz",
+   "label": "of silver they kept",
+   "tone": "gold",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says they settled another debt, with the metals firm Engelhard, by handing over oil exploration interests, |and letting it keep the silver they'd put *up*.",
+   "lines": [
+    "Oil,",
+    "*for silver*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "photo",
+   "say": "Washington wanted answers, and it wasn't patient. Fortune says Paul Volcker himself testified to Congress about it on May twenty *ninth*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Paulvolcker.jpg",
+   "caption": "Paul Volcker, Fed chairman",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "quote",
+   "say": "the futures market more closely resembled a demolition derby",
+   "text": "the futures market more closely resembled a demolition derby",
+   "by": "Sen. William Proxmire, via Fortune",
+   "reader": "man",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "quote",
+   "say": "The Hunts should not have been able to take a vast supply of a vital commodity off the market.",
+   "text": "The Hunts should not have been able to take a vast supply of a vital commodity off the market.",
+   "by": "CFTC chairman James Stone, via Fortune",
+   "reader": "man",
+   "source": "Fortune, July 28, 1980"
+  },
+  {
+   "type": "card",
+   "say": "And the legal bill came later. In August nineteen eighty eight, Wikipedia says, a federal jury found the defendants had conspired to corner the silver *market*.",
+   "lines": [
+    "A federal",
+    "*jury*"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia says the judgment came to about a hundred thirty four million dollars. |A month later, Bunker and Herbert filed for bankruptcy. |And in nineteen eighty nine, they settled with the CFTC, and were fined and banned from trading *commodities*.",
+   "title": "How it ended",
+   "points": [
+    "1988: $134 million judgment",
+    "1988: Chapter 11",
+    "1989: fined, barred from trading"
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "timeline",
+   "say": "So that's the whole ride. |Under ten dollars an ounce in nineteen seventy nine. |Forty nine forty five in January nineteen eighty. |And ten eighty on Silver *Thursday*.",
+   "title": "Silver, an ounce",
+   "events": [
+    {
+     "year": "1979",
+     "text": "under $10"
+    },
+    {
+     "year": "Jan 1980",
+     "text": "$49.45"
+    },
+    {
+     "year": "Mar 1980",
+     "text": "$10.80"
+    }
+   ],
+   "source": "Wikipedia, Silver Thursday"
+  },
+  {
+   "type": "card",
+   "say": "Two brothers tried to buy up a mountain of silver. And for a few weeks, it looked like they had the whole world's attention. |Then the rules changed, the money ran out, and it all fell in a single *Thursday*.",
+   "lines": [
+    "A single",
+    "*Thursday*"
+   ]
+  }
+ ]
+}
