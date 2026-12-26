@@ -209,17 +209,6 @@
    "mood": "light"
   },
   {
-   "type": "stat",
-   "say": "CNN's timeline says that by nineteen sixty six, sales topped |one billion dollars a year. The company ran nine hundred fifteen stores, and a hundred sixty two of them were *Kmarts*.",
-   "kicker": "1966",
-   "prefix": "$",
-   "value": 1,
-   "suffix": "B",
-   "label": "in sales",
-   "tone": "gold",
-   "source": "CNN Money, a Kmart timeline"
-  },
-  {
    "type": "card",
    "say": "And in nineteen sixty five, Wikipedia says, Kmart came up with the thing a lot of you probably remember. |A flashing blue light, on a *pole*.",
    "lines": [
@@ -229,21 +218,24 @@
    "source": "Wikipedia, Kmart"
   },
   {
-   "type": "quote",
-   "say": "Attention, Kmart shoppers",
-   "text": "Attention, Kmart shoppers",
-   "by": "the Blue Light Special announcement",
-   "reader": "woman",
-   "source": "Wikipedia, Kmart"
-  },
-  {
    "type": "card",
-   "say": "The AP says stores would flash that blue light, and someone would come on the store's speakers. And there'd be a sale, right *then*.",
+   "say": "The AP says stores would flash that blue light, and a voice would come over the speakers. Attention, Kmart shoppers. |And there'd be a sale, right *then*.",
    "lines": [
-    "Right",
-    "*then*"
+    "Attention,",
+    "*Kmart shoppers*"
    ],
    "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "stat",
+   "say": "CNN's timeline says that by nineteen sixty six, sales topped |one billion dollars a year. The company ran nine hundred fifteen stores, and a hundred sixty two of them were *Kmarts*.",
+   "kicker": "1966",
+   "prefix": "$",
+   "value": 1,
+   "suffix": "B",
+   "label": "in sales",
+   "tone": "gold",
+   "source": "CNN Money, a Kmart timeline"
   },
   {
    "type": "card",
@@ -746,6 +738,14 @@
    "item": "https://commons.wikimedia.org/wiki/File:Cromwell,_CT_Kmart_02.jpg",
    "caption": "A Kmart in Cromwell, Connecticut",
    "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "quote",
+   "say": "Attention, Kmart shoppers, the end is near!",
+   "text": "Attention, Kmart shoppers, the end is near!",
+   "by": "the AP, September 2024",
+   "reader": "woman",
+   "source": "AP via ABC News, Kmart's blue light fades"
   },
   {
    "type": "card",
