@@ -1,0 +1,867 @@
+{
+ "title": "America Stopped Making the Penny. Here's What Changes When You Pay Cash.",
+ "style": "clean",
+ "hook": "stakes",
+ "description": "On November 12, 2025, the U.S. Mint struck its final circulating penny after 232 years. Each one cost 3.69 cents to make. Here's the whole story: the 1943 steel cent, the 1974 copper scare when Americans hid 30 billion pennies in jars, the 1982 switch to zinc, the 1990 study that said keep it, and what the new rounding rules mean at the register, plus what Canada learned when it dropped its own penny.",
+ "tags": [
+  "penny",
+  "end of the penny",
+  "US Mint",
+  "rounding",
+  "cash",
+  "coins",
+  "1943 steel penny",
+  "Lincoln cent",
+  "Treasury",
+  "nickel",
+  "money history"
+ ],
+ "thumb": [
+  "The Last",
+  "Penny"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:2025_Lincoln_cent_obverse,_uncirculated,_Philadelphia_mint.jpg",
+ "links": [
+  {
+   "name": "U.S. Mint: final production of the circulating one-cent coin (Nov. 12, 2025)",
+   "url": "https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin"
+  },
+  {
+   "name": "U.S. Treasury: penny production cessation FAQs",
+   "url": "https://home.treasury.gov/news/featured-stories/penny-production-cessation-faqs"
+  },
+  {
+   "name": "St. Louis Fed: When a penny costs more than a penny (2026)",
+   "url": "https://www.stlouisfed.org/publications/page-one-economics/2026/may/penny-costs-more-than-penny-economics-behind-ending-the-cent"
+  },
+  {
+   "name": "St. Louis Fed: Making sense of not making cents (2026)",
+   "url": "https://www.stlouisfed.org/open-vault/2026/jan/making-sense-of-not-making-cents"
+  },
+  {
+   "name": "U.S. Mint: the penny",
+   "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/penny"
+  },
+  {
+   "name": "Atlanta Fed: the 1943 steel penny",
+   "url": "https://www.atlantafed.org/economy-matters/banking-and-finance/clash-of-the-coins/coin-11_steel-penny"
+  },
+  {
+   "name": "U.S. Mint: the 1974 experimental aluminum cent project",
+   "url": "https://www.usmint.gov/news/inside-the-mint/the-1974-experimental-aluminum-cent-project"
+  },
+  {
+   "name": "U.S. Mint: Mint appeals for return of the penny (1974)",
+   "url": "https://www.usmint.gov/learn/history/historical-documents/mint-appeals-for-return-of-the-penny"
+  },
+  {
+   "name": "Minneapolis Fed: Small change (1992)",
+   "url": "https://minneapolisfed.org/article/1992/small-change"
+  },
+  {
+   "name": "Government of Canada: farewell to the Canadian penny (2013)",
+   "url": "https://www.canada.ca/en/news/archive/2013/02/government-canada-royal-canadian-mint-bid-farewell-canadian-penny.html"
+  },
+  {
+   "name": "Natural Earth map data (public domain)",
+   "url": "https://www.naturalearthdata.com/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Somewhere in your house, there's probably a jar of these. And the coin inside it just changed in a way that touches every cash purchase you make.",
+   "item": "https://commons.wikimedia.org/wiki/File:2025_Lincoln_cent_obverse,_uncirculated,_Philadelphia_mint.jpg",
+   "caption": "A 2025 Lincoln cent",
+   "mood": "tense",
+   "source": "U.S. Mint, Nov. 12, 2025"
+  },
+  {
+   "type": "stat",
+   "say": "Every one of these pennies cost the government |three point six nine cents to *make*.",
+   "kicker": "Cost to make one penny",
+   "value": 3.69,
+   "decimals": 2,
+   "suffix": "¢",
+   "label": "for a coin worth one cent",
+   "tone": "red",
+   "source": "U.S. Mint, Nov. 12, 2025"
+  },
+  {
+   "type": "card",
+   "say": "So in November two thousand twenty five, America stopped making them. |After two hundred thirty two *years*.",
+   "lines": [
+    "After 232 years,",
+    "*no more pennies*"
+   ],
+   "source": "U.S. Mint, Nov. 12, 2025"
+  },
+  {
+   "type": "card",
+   "say": "That means the price you pay at the register, the change in your pocket, and the coins in that jar |all work a little differently *now*.",
+   "lines": [
+    "Your change",
+    "*is changing*"
+   ],
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "title",
+   "say": "Here's why the penny died, why it almost died fifty years ago, and what it means for your money.",
+   "text": "Why America Stopped Making the Penny",
+   "line": "And what it means for you"
+  },
+  {
+   "type": "chapter",
+   "say": "Let's start at the end. |Chapter one. |The last *penny*.",
+   "number": 1,
+   "title": "The Last Penny",
+   "line": "*Nov. 12, 2025*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "On November twelfth, two thousand twenty five, at the Mint's facility in Philadelphia, the Treasurer of the United States, Brandon Beach, struck the final circulating penny. The Mint's acting director said the penny's legacy lives on.",
+   "item": "https://commons.wikimedia.org/wiki/File:U.S._Mint,_Philadelphia,_Pa.jpg",
+   "caption": "The U.S. Mint in Philadelphia (older photo)",
+   "source": "U.S. Mint, Nov. 12, 2025"
+  },
+  {
+   "type": "card",
+   "say": "The Mint called it the official end of the penny's two hundred thirty two year run as a circulating *coin*.",
+   "lines": [
+    "232 years,",
+    "*over*"
+   ],
+   "source": "U.S. Mint, Nov. 12, 2025"
+  },
+  {
+   "type": "card",
+   "say": "It'll still make a small number of special pennies for collectors. |But no more for your *change*.",
+   "lines": [
+    "Collectors only",
+    "*from now on*"
+   ],
+   "source": "U.S. Mint, Nov. 12, 2025"
+  },
+  {
+   "type": "bars",
+   "say": "The reason is simple math. Over about a decade, Treasury says the cost of making one penny rose |from one point three cents |to three point six nine. Every penny cost more than three times what it was worth.",
+   "title": "Cost to make one penny",
+   "suffix": "¢",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "About 10 years ago",
+     "value": 1.3,
+     "tone": "gold"
+    },
+    {
+     "label": "2025",
+     "value": 3.69,
+     "tone": "red"
+    }
+   ],
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "share",
+   "say": "And the Mint was making a lot of them. In fiscal two thousand twenty four, pennies were |fifty seven percent of all the coins it made for *circulation*.",
+   "title": "Share of new coins that were pennies",
+   "value": 57,
+   "label": "fiscal 2024, of 5.6 billion coins",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "That's more than three billion pennies in a single year. And on those, the government lost |eighty five point three million *dollars*.",
+   "kicker": "Loss on pennies, 2024",
+   "value": 85.3,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "in one fiscal year",
+   "tone": "red",
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "Treasury says stopping production saves |about fifty six million dollars a year, just in *materials*.",
+   "kicker": "Yearly savings",
+   "value": 56,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "in material costs, Treasury says",
+   "tone": "teal",
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "card",
+   "say": "Here's a strange one. Nobody quite agrees on how many pennies are out there. |Treasury says roughly one hundred fourteen billion *exist*.",
+   "lines": [
+    "Treasury:",
+    "*114 billion*"
+   ],
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "card",
+   "say": "But the Mint's own announcement estimated three hundred billion pennies in *circulation*. |Either way, that's way more than anyone *needs*.",
+   "lines": [
+    "The Mint:",
+    "*300 billion*"
+   ],
+   "source": "U.S. Mint, Nov. 12, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "And a lot of them aren't moving at all. They're sitting in jars, drawers, and coffee cans, which is part of the story we'll get to. Treasury is asking people to spend them, so they get back into use.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lot_of_1_Cent_coins_of_the_US,_from_a_personal_collection,_photographed_on_June_8,_2023.jpg",
+   "caption": "A pile of U.S. one-cent coins"
+  },
+  {
+   "type": "chapter",
+   "say": "To see how we got here, let's go back to the beginning. |Chapter two. |A penny's *life*.",
+   "number": 2,
+   "title": "A Penny's Life",
+   "line": "*1793 to 2025*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "The penny was authorized by the Coinage Act of seventeen ninety two. It was one of the first coins the brand new Mint struck, in seventeen ninety three.",
+   "item": "https://commons.wikimedia.org/wiki/File:First_United_States_Mint_(1904).jpg",
+   "caption": "The first U.S. Mint building, 1904 photo",
+   "source": "U.S. Mint, penny history"
+  },
+  {
+   "type": "card",
+   "say": "Those first pennies were big, and made of pure copper. |The design showed a woman with flowing hair, a symbol of *liberty*.",
+   "lines": [
+    "Big,",
+    "*pure copper*"
+   ],
+   "source": "U.S. Mint, penny history"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen fifty seven, the penny got smaller, and switched to a mix of copper and nickel. |That same year, the Mint stopped making the half cent. The new one was eighty eight percent copper and twelve percent nickel.",
+   "lines": [
+    "1857:",
+    "*smaller penny*"
+   ],
+   "source": "U.S. Mint, penny history; Federal Reserve Bank of St. Lo"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the parade of designs. |Seventeen ninety three, Flowing Hair. |Eighteen fifty seven, the Flying Eagle. |Eighteen fifty nine, the Indian Head. |And nineteen oh nine, *Lincoln*.",
+   "title": "The penny's faces",
+   "events": [
+    {
+     "year": "1793",
+     "text": "Flowing Hair"
+    },
+    {
+     "year": "1857",
+     "text": "Flying Eagle"
+    },
+    {
+     "year": "1859",
+     "text": "Indian Head"
+    },
+    {
+     "year": "1909",
+     "text": "Lincoln"
+    }
+   ],
+   "source": "U.S. Mint, penny history"
+  },
+  {
+   "type": "stat",
+   "say": "Think about that half cent. The St. Louis Fed says it was worth |more than eight cents in today's *money*.",
+   "kicker": "The 1857 half cent",
+   "value": 8,
+   "suffix": "¢+",
+   "label": "in today's money",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen oh nine, Abraham Lincoln showed up on the penny, for his one hundredth birthday. From then until nineteen fifty eight, the back showed two stalks of wheat.",
+   "item": "https://commons.wikimedia.org/wiki/File:1944_Lincoln_Wheat_Cent.jpg",
+   "caption": "A 1944 Lincoln wheat cent",
+   "source": "U.S. Mint, penny history"
+  },
+  {
+   "type": "card",
+   "say": "That Lincoln portrait was designed by Victor David Brenner. |And the Mint says it's still the face on the penny *today*.",
+   "lines": [
+    "Same face",
+    "*since 1909*"
+   ],
+   "source": "U.S. Mint, penny history"
+  },
+  {
+   "type": "photo",
+   "say": "Then came the war. In December nineteen forty two, Congress approved a penny that would save copper. For nineteen forty three, the Mint made pennies out of steel, coated in zinc.",
+   "item": "https://commons.wikimedia.org/wiki/File:1943_steel_cent_reverse.JPG",
+   "caption": "A 1943 steel cent",
+   "source": "Federal Reserve Bank of Atlanta; U.S. Mint, penny his"
+  },
+  {
+   "type": "card",
+   "say": "The Atlanta Fed says that saved enough copper for |one point two five million shells for big field *guns*.",
+   "lines": [
+    "Copper for",
+    "*1.25M shells*"
+   ],
+   "source": "Federal Reserve Bank of Atlanta"
+  },
+  {
+   "type": "card",
+   "say": "It's also the only regular American coin a magnet can pick *up*. |And about forty copper pennies got made that year by mistake, from blanks left in a *hopper*.",
+   "lines": [
+    "Magnetic,",
+    "*and 40 mistakes*"
+   ],
+   "source": "Federal Reserve Bank of Atlanta"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen fifty nine, the back of the penny changed to the Lincoln Memorial, for Lincoln's one hundred fiftieth birthday. That design lasted until two thousand eight.",
+   "item": "https://commons.wikimedia.org/wiki/File:2005_Penny_Rev_Unc_D.png",
+   "caption": "The Lincoln Memorial reverse",
+   "source": "U.S. Mint, penny history"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand nine, the Mint made four special Lincoln pennies for his two hundredth birthday. |And from two thousand ten, the back showed a *shield*.",
+   "lines": [
+    "2009: four designs,",
+    "*2010: the shield*"
+   ],
+   "source": "U.S. Mint, penny history"
+  },
+  {
+   "type": "stat",
+   "say": "And today's penny? It weighs two and a half grams, and it's |only two point five percent copper. The rest is *zinc*.",
+   "kicker": "Copper in today's penny",
+   "value": 2.5,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "the rest is zinc",
+   "tone": "gold",
+   "source": "U.S. Mint, penny history"
+  },
+  {
+   "type": "chapter",
+   "say": "But the penny almost died once before. |Chapter three. |The copper *scare*.",
+   "number": 3,
+   "title": "Copper Scare",
+   "line": "*1973 to 1982*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen seventy three, copper had gotten so expensive |that the metal in a penny was worth almost as much as the penny *itself*.",
+   "lines": [
+    "Metal worth",
+    "*almost a cent*"
+   ],
+   "source": "U.S. Mint, 1974 aluminum cent project"
+  },
+  {
+   "type": "share",
+   "say": "So the Mint tested a replacement. Its researchers decided the best option was a penny made of an alloy that was |ninety six percent *aluminum*.",
+   "title": "Aluminum in the test penny",
+   "value": 96,
+   "label": "the Mint's best replacement, 1974",
+   "tone": "gold",
+   "source": "U.S. Mint, 1974 aluminum cent project"
+  },
+  {
+   "type": "card",
+   "say": "In March nineteen seventy four, a bill to allow aluminum pennies was introduced in the House. |Congress never passed *it*.",
+   "lines": [
+    "The bill",
+    "*never passed*"
+   ],
+   "source": "U.S. Mint, 1974 aluminum cent project"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, people started hoarding pennies. And in May nineteen seventy four, the director of the Mint, Mary Brooks, went public with an appeal. Speculators were part of it. She said they'd created a shortage in some parts of the country, even though the Mint had plenty.",
+   "item": "https://www.loc.gov/item/2011636028/",
+   "caption": "U.S. Mint headquarters, Washington, 1980",
+   "source": "U.S. Mint press release, May 21, 1974"
+  },
+  {
+   "type": "bars",
+   "say": "She said about |thirty billion pennies were out in circulation doing their job. |And more than thirty billion others were hidden away, in drawers and *jars*.",
+   "title": "Pennies in 1974, Mint estimate",
+   "suffix": "B",
+   "items": [
+    {
+     "label": "In circulation",
+     "value": 30,
+     "tone": "teal"
+    },
+    {
+     "label": "Hidden away",
+     "value": 30,
+     "tone": "red"
+    }
+   ],
+   "source": "U.S. Mint press release, May 21, 1974"
+  },
+  {
+   "type": "stat",
+   "say": "Brooks said the Mint had made |sixty two billion pennies in the previous fifteen years, using about two hundred two thousand tons of *copper*.",
+   "kicker": "Made in 15 years",
+   "value": 62,
+   "suffix": "B",
+   "label": "using about 202,000 tons of copper",
+   "tone": "red",
+   "source": "U.S. Mint press release, May 21, 1974"
+  },
+  {
+   "type": "card",
+   "say": "It was turning out about thirty five million pennies every working day. |And copper had just closed at a dollar fifteen a *pound*.",
+   "lines": [
+    "35 million",
+    "*a day*"
+   ],
+   "source": "U.S. Mint press release, May 21, 1974"
+  },
+  {
+   "type": "stat",
+   "say": "Her pitch to the public was about money. If people returned fifteen billion pennies, she said, the Mint could stop making them for almost two years, and save |a hundred fifty million *dollars*.",
+   "kicker": "If 15B came back",
+   "value": 150,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "saved, the Mint said",
+   "tone": "teal",
+   "source": "U.S. Mint press release, May 21, 1974"
+  },
+  {
+   "type": "card",
+   "say": "She also warned about something you'll hear again in a minute. |If pennies ran short, stores might round prices up to the next *nickel*.",
+   "lines": [
+    "Round up",
+    "*to a nickel*"
+   ],
+   "source": "U.S. Mint press release, May 21, 1974"
+  },
+  {
+   "type": "stat",
+   "say": "The Mint asked banks to welcome returned pennies that June. And for every |twenty five dollars in pennies cashed in, it offered a Treasury *certificate*. Schools, churches and charities were urged to collect them too.",
+   "kicker": "Per certificate",
+   "value": 25,
+   "prefix": "$",
+   "label": "in pennies cashed at a bank",
+   "tone": "gold",
+   "source": "U.S. Mint press release, May 21, 1974"
+  },
+  {
+   "type": "card",
+   "say": "The scare passed. By the end of nineteen seventy four, copper prices fell after the government released its stockpiled copper. Nobody ever had to use an aluminum penny.",
+   "lines": [
+    "Copper",
+    "*fell again*"
+   ],
+   "source": "U.S. Mint, 1974 aluminum cent project"
+  },
+  {
+   "type": "photo",
+   "say": "But when copper rose again in nineteen eighty two, the Mint made the switch for good, to a zinc penny with a thin copper coat.",
+   "item": "https://commons.wikimedia.org/wiki/File:Philadelphia_US_Mint_Interior_(1984).jpg",
+   "caption": "Inside the Philadelphia Mint, 1984",
+   "source": "U.S. Mint, 1974 aluminum cent project"
+  },
+  {
+   "type": "share",
+   "say": "The Minneapolis Fed says the new penny was |ninety seven point six percent zinc, and about nineteen percent lighter.",
+   "title": "Zinc in the 1982 penny",
+   "value": 97.6,
+   "label": "the rest is a thin copper coat",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of Minneapolis, 1992"
+  },
+  {
+   "type": "bars",
+   "say": "Using nineteen eighty eight figures, the old copper penny cost about |eight tenths of a cent to make. The zinc one cost about |six *tenths*.",
+   "title": "Cost to make a penny, 1988",
+   "suffix": "¢",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Copper penny",
+     "value": 0.8,
+     "tone": "red"
+    },
+    {
+     "label": "Zinc penny",
+     "value": 0.6,
+     "tone": "teal"
+    }
+   ],
+   "source": "Federal Reserve Bank of Minneapolis, 1992"
+  },
+  {
+   "type": "stat",
+   "say": "And it worked, for a while. In nineteen eighty nine, the Minneapolis Fed says, making pennies actually earned the Treasury about |forty two million *dollars*.",
+   "kicker": "Penny profit, 1989",
+   "value": 42.4,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "for the Treasury",
+   "tone": "teal",
+   "source": "Federal Reserve Bank of Minneapolis, 1992"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety, a government study looked at getting rid of the penny. |It concluded there was no compelling reason to eliminate *it*.",
+   "lines": [
+    "1990: no reason",
+    "*to kill it*"
+   ],
+   "source": "Federal Reserve Bank of Minneapolis, 1992"
+  },
+  {
+   "type": "card",
+   "say": "Back then, the Minneapolis Fed wrote, dropping the penny wouldn't have saved the Treasury money. |And some groups warned that rounding could hit poorer families *hardest*.",
+   "lines": [
+    "Rounding worries,",
+    "*even then*"
+   ],
+   "source": "Federal Reserve Bank of Minneapolis, 1992"
+  },
+  {
+   "type": "bars",
+   "say": "Now compare. In nineteen eighty nine, pennies earned |about forty two million dollars. In two thousand twenty four, they lost |about eighty five *million*.",
+   "title": "What pennies made the government",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "1989 profit",
+     "value": 42.4,
+     "tone": "teal"
+    },
+    {
+     "label": "2024 loss",
+     "value": 85.3,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve Bank of Minneapolis, 1992; Federal Reserve Bank of St. Lo"
+  },
+  {
+   "type": "chapter",
+   "say": "So what happens at the checkout now? |Chapter four. |The *rounding*.",
+   "number": 4,
+   "title": "The Rounding",
+   "line": "*What you pay*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "First, the good news. Treasury says the penny is still legal tender, and it keeps its value forever. Stores can still price things down to the cent. You'll still get pennies in change, as long as stores have them.",
+   "item": "https://www.loc.gov/item/2017657574/",
+   "caption": "A cash register, 1957",
+   "source": "U.S. Treasury, penny FAQs; U.S. Mint,"
+  },
+  {
+   "type": "card",
+   "say": "But as pennies leave circulation, Treasury says stores will need to |round cash totals to the nearest five *cents*.",
+   "lines": [
+    "Nearest",
+    "*five cents*"
+   ],
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "list",
+   "say": "Treasury points to a common approach. |If your total ends in one, two, six or seven cents, it rounds *down*. |If it ends in three, four, eight or nine, it rounds *up*. |Totals ending in zero or five don't change.",
+   "title": "Rounding cash totals",
+   "points": [
+    "Ends in 1, 2, 6, 7: round down",
+    "Ends in 3, 4, 8, 9: round up",
+    "Ends in 0 or 5: no change"
+   ],
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "card",
+   "say": "So a total of a dollar fifty seven becomes a dollar fifty five. |And a dollar fifty three also becomes a dollar fifty *five*.",
+   "lines": [
+    "$1.57 → $1.55",
+    "*$1.53 → $1.55*"
+   ],
+   "source": "Department of Finance Canada, Feb. 4, 2013"
+  },
+  {
+   "type": "stat",
+   "say": "There's one odd case. Treasury notes that a total of just one or two cents might get rounded up to |five *cents*.",
+   "kicker": "A 1¢ or 2¢ total",
+   "value": 5,
+   "suffix": "¢",
+   "label": "might round up to this",
+   "tone": "gold",
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "card",
+   "say": "And this only applies to cash. |Treasury says cards, checks and other non cash payments stay exact, to the *penny*.",
+   "lines": [
+    "Cards stay",
+    "*exact*"
+   ],
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "card",
+   "say": "Each state can decide how sales tax fits into all this. |So the rules may differ depending on where you *shop*.",
+   "lines": [
+    "States decide",
+    "*the details*"
+   ],
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "stat",
+   "say": "Does rounding cost you money? The Richmond Fed estimated a so called rounding tax of |about six million dollars a year for American *consumers*.",
+   "kicker": "Estimated rounding tax",
+   "value": 6,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "a year, for all U.S. consumers",
+   "tone": "gold",
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "card",
+   "say": "Spread across the whole country, that's tiny. |And Treasury says over time, prices should round down about as often as they round *up*.",
+   "lines": [
+    "Down as often",
+    "*as up*"
+   ],
+   "source": "U.S. Treasury, penny FAQs; Federal Reserve Bank of St. Lo"
+  },
+  {
+   "type": "card",
+   "say": "But studies don't fully agree. One look at Canadian grocery stores found the stores came out a bit ahead. |A study of an American convenience store chain found the effect was tiny, and slightly favored *shoppers*.",
+   "lines": [
+    "Studies",
+    "*disagree*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "bars",
+   "say": "Who notices most? People who still pay cash. In twenty twenty four, cash was |fourteen percent of all transactions. For people fifty five and older, |nineteen percent. For eighteen to twenty four year olds, |just ten.",
+   "title": "Share of payments made in cash, 2024",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "All adults",
+     "value": 14,
+     "tone": "gold"
+    },
+    {
+     "label": "Age 55+",
+     "value": 19,
+     "tone": "red"
+    },
+    {
+     "label": "Age 18 to 24",
+     "value": 10,
+     "tone": "teal"
+    }
+   ],
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "card",
+   "say": "So if you're over fifty five and still like paying cash, |this change touches you more than *most*.",
+   "lines": [
+    "Paying cash?",
+    "*This is you*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "chapter",
+   "say": "And America isn't the first to do this. |Chapter five. |Life after the *penny*.",
+   "number": 5,
+   "title": "After the Penny",
+   "line": "*Who went first*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "base": "world",
+   "say": "New Zealand dropped its smallest coin in |nineteen ninety. |Australia followed in nineteen ninety two. |Canada in two thousand twelve. |And now the United *States*.",
+   "view": [
+    -180,
+    -50,
+    180,
+    72
+   ],
+   "steps": [
+    {
+     "date": "1990"
+    },
+    {
+     "fill": [
+      "New Zealand"
+     ],
+     "tone": "teal"
+    },
+    {
+     "fill": [
+      "Australia"
+     ],
+     "tone": "teal",
+     "date": "1992"
+    },
+    {
+     "fill": [
+      "Canada"
+     ],
+     "tone": "teal",
+     "date": "2012"
+    },
+    {
+     "fill": [
+      "United States of America"
+     ],
+     "tone": "gold",
+     "date": "2025"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Richmond Fed 2025, via St. Louis Fed"
+  },
+  {
+   "type": "atlas",
+   "base": "world",
+   "say": "Canada is the closest example. Its last penny was struck on May fourth, two thousand twelve, |at the Mint's plant in Winnipeg. |Then on February fourth, two thousand thirteen, the Mint stopped sending pennies out to *banks*. Canada's Mint had made pennies for the country since nineteen oh eight.",
+   "view": [
+    -125,
+    40,
+    -60,
+    62
+   ],
+   "held": [
+    {
+     "fill": [
+      "Canada"
+     ],
+     "tone": "teal"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -97.14,
+      49.9
+     ],
+     "label": "Winnipeg",
+     "sub": "Last penny, May 4, 2012"
+    },
+    {
+     "date": "Feb. 4, 2013",
+     "text": [
+      -80,
+      56
+     ],
+     "label": "No more pennies",
+     "size": 46
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Department of Finance Canada, Feb. 4, 2013"
+  },
+  {
+   "type": "photo",
+   "say": "Canada used the same rounding rule that Treasury points to. And here's the last Canadian circulating penny, on display at the Bank of Canada Museum.",
+   "item": "https://commons.wikimedia.org/wiki/File:Canada's_%22Last_Circulating_Penny%22_on_display_at_the_Bank_of_Canada_Museum.jpg",
+   "caption": "Canada's last circulating penny",
+   "source": "Department of Finance Canada, Feb. 4, 2013"
+  },
+  {
+   "type": "stat",
+   "say": "Canada said each penny cost it |nearly one point six cents to make, and that dropping it would save about eleven million dollars a *year*.",
+   "kicker": "Canada's penny cost",
+   "value": 1.6,
+   "decimals": 1,
+   "suffix": "¢",
+   "label": "nearly, per penny",
+   "tone": "gold",
+   "source": "Department of Finance Canada, Feb. 4, 2013"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, the pennies that are already out there will keep going around. |Treasury says the Federal Reserve will keep recirculating them for as long as *possible*.",
+   "lines": [
+    "Still in use,",
+    "*for now*"
+   ],
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "photo",
+   "say": "So what should you do with your jar? Treasury's advice is simple. Spend the pennies, or take them to a bank. Some banks may ask you to roll them first. Treasury also asks stores to keep accepting them.",
+   "item": "https://commons.wikimedia.org/wiki/File:United_States_penny,_obverse,_2002.jpg",
+   "caption": "A 2002 Lincoln cent",
+   "source": "U.S. Treasury, penny FAQs"
+  },
+  {
+   "type": "card",
+   "say": "One thing you shouldn't do is melt them down. |The Mint says melting legal tender for the value of its metal is *illegal*.",
+   "lines": [
+    "Don't",
+    "*melt them*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "And here's the next question. The St. Louis Fed's numbers show each nickel cost |thirteen point eight cents to make in two thousand twenty *four*.",
+   "kicker": "Cost to make a nickel",
+   "value": 13.8,
+   "decimals": 1,
+   "suffix": "¢",
+   "label": "for a five-cent coin, 2024",
+   "tone": "red",
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "card",
+   "say": "That year, the Mint shipped out two hundred two million nickels, |and lost about seventeen point seven million dollars on *them*.",
+   "lines": [
+    "Nickels lost",
+    "*$17.7 million*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "card",
+   "say": "So the coin that's taking over the penny's job loses money too. |The penny might not be the last coin to *go*.",
+   "lines": [
+    "Is the nickel",
+    "*next?*"
+   ],
+   "source": "Federal Reserve Bank of St. Louis, 2026"
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you've got a jar of pennies at home, now you know its story. Subscribe for more.",
+   "text": "Thanks for watching",
+   "line": "Subscribe for more"
+  }
+ ]
+}
