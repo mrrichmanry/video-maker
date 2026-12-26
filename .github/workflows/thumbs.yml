@@ -7,6 +7,7 @@ on:
       first: {description: "first episode number", required: false, default: "1"}
       last: {description: "last episode number", required: false, default: "999"}
       name: {description: "artifact name", required: false, default: "thumbnails"}
+      only: {description: "just these choices, like 37A,46A", required: false, default: ""}
 permissions:
   contents: write
 jobs:
@@ -28,6 +29,7 @@ jobs:
           bash get_model.sh cutout
           npm ci --no-audit --no-fund; npx remotion browser ensure
       - name: Make
+        env: {ONLY: "${{ inputs.only }}"}
         run: python -u thumbs.py "${{ inputs.spec }}" "${{ inputs.first }}" "${{ inputs.last }}"
       - name: Contact sheet for checking (branch thumbs-check)
         run: |
@@ -36,7 +38,8 @@ jobs:
           B="thumbs-check-${{ inputs.first }}-${{ inputs.last }}"
           git checkout -q --orphan "$B" && git rm -rq --cached . 2>/dev/null || true
           cp /tmp/chk/*.jpg . && git add sheet-*.jpg && git commit -qm "sheet ${{ inputs.first }}-${{ inputs.last }}" && git push -qf origin "HEAD:refs/heads/$B" || true
-      - uses: actions/upload-artifact@v4
+      - if: inputs.name != 'check'
+        uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.name }}-${{ github.run_number }}
           path: out/thumbs/

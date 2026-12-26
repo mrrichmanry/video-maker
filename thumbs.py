@@ -1,6 +1,6 @@
 """python thumbs.py thumbs/spec.json [first last]   three thumbnail choices per episode, for YouTube's Test & Compare.
 Photos come only from the Library of Congress or free-licensed Commons files, fetched and checked the same way as for the videos."""
-import json, re, subprocess, sys
+import json, os, re, subprocess, sys, time
 from pathlib import Path
 from PIL import Image, ImageFilter
 import episode as E
@@ -10,6 +10,7 @@ ROOT = Path(__file__).parent
 spec = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 lo, hi = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 10 ** 6)
 spec = [e for e in spec if lo <= e["n"] <= hi]
+only = set(os.environ.get("ONLY", "").split(",")) - {""}  # like 37A,46A: remake just these choices
 out, pub = ROOT / "out/thumbs", ROOT / "public/thumbs"
 out.mkdir(parents=True, exist_ok=True); pub.mkdir(parents=True, exist_ok=True)
 known, jobs, made = E.index(), [], {}
@@ -34,9 +35,14 @@ def photo(item, want_cut):
 
 for e in spec:
     for v in e["variants"]:
-        try:
-            p = photo(v["item"], v.get("cut", False))
-        except BaseException as x:  # a photo that cannot be used skips that one choice, not the batch
+        if only and f"{e['n']}{v['tag']}" not in only:
+            continue
+        for tries in range(4):  # Commons and LOC often answer 503 for a minute
+            try:
+                p = photo(v["item"], v.get("cut", False)); x = None; break
+            except BaseException as err:
+                x = err; time.sleep(30 * (tries + 1))
+        if x:  # a photo that cannot be used skips that one choice, not the batch
             print(f"skip {e['n']} {v['tag']}: {x}"); continue
         jobs.append({"out": f"{e['n']:02d} - {safe(e['title'])} - {v['tag']}.png", "props": {"thumb": v["lines"], "clean": True} | p})
 (out / "jobs.json").write_text(json.dumps(jobs))
