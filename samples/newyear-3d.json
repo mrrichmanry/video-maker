@@ -8,7 +8,7 @@
    "say": "Roman tradition says their oldest calendar had just ten months, and the year opened in March. |That's why September still carries the Latin word for seven."},
   {"type": "three", "shot": "pile", "kicker": "Julius Caesar's fix", "from": 365, "value": 445, "label": "DAYS IN 46 BC", "tone": "gold",
    "say": "Then Julius Caesar inherited a calendar that had drifted months away from the seasons. |To drag it back, he made one single year four hundred forty five days long."},
-  {"type": "three", "shot": "calendar", "kicker": "Britain, 1752", "line": "Eleven days, gone", "month": "SEPTEMBER 1752", "days": 30, "start": 2, "gone": [3, 13], "tone": "red",
+  {"type": "three", "shot": "calendar", "kicker": "Britain, 1752", "line": "Eleven days, gone", "month": "SEPTEMBER 1752", "days": 30, "weekday": 2, "gone": [3, 13], "tone": "red",
    "say": "And in seventeen fifty two, Britain and its American colonies did something even wilder. |People went to bed on September second and woke up on September fourteenth."},
   {"type": "three", "shot": "countdown", "kicker": "How we got here", "from": 3, "to": 1, "word": "JAN 1", "tone": "gold",
    "say": "So how did a two faced Roman god, eleven vanished days and a ball made of iron and wood turn this one night into the biggest party on Earth? |Let's count it down."}

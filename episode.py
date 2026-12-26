@@ -77,7 +77,7 @@ SPEC["atlas"] = "atlas"  # checked by check_atlas
 CLEAN_TYPES.add("three"); SPEC["three"] = "three"  # real 3D shots, checked by THREE_SHOTS
 THREE_BASE = {"shot": "s12", "kicker": "s30?", "line": "s60?", "tone": "tone?"}
 THREE_SHOTS = {"countdown": {"from": "i", "to": "i", "word": "s12?"}, "dial": {"labels": ["s5", 4, 16], "first": "i", "then": "i?"},
-               "pile": {"from": "i?", "value": "i", "label": "s28?"}, "calendar": {"month": "s20?", "days": "i", "start": "i?", "gone": ["i", 0, 31]}, "ball": {"word": "s12?"}}
+               "pile": {"from": "i?", "value": "i", "label": "s28?"}, "calendar": {"month": "s20?", "days": "i", "weekday": "i?", "gone": ["i", 0, 31]}, "ball": {"word": "s12?"}}
 ATLAS_MAIN = ("fill", "area", "arrow", "line", "unit", "battle", "pin", "text", "view", "date")
 ATLAS_KEYS = set(ATLAS_MAIN) | {"tone", "from", "label", "sub", "kind", "count", "dash", "size", "trail", "fade"}
 ATLAS_TONES = ["red", "gold", "teal", "ink", "blue", "gray", "green", "white"]

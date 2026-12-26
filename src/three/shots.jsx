@@ -141,10 +141,10 @@ const Pile = ({f, t, d, from = 0, value = 100, label = "", tone = "gold", cues})
 };
 
 // a month laid out as tiles; some days drop away into the dark and the rest close the gap
-const Calendar = ({t, d, month = "", days = 30, start = 0, gone = [], tone = "red", cues}) => {
+const Calendar = ({t, d, month = "", days = 30, weekday = 0, gone = [], tone = "red", cues}) => {  // weekday: 0 = the 1st is a Sunday
   const drop = at(cues, 0, d * 0.35), close = at(cues, 1, drop + 2.4), lost = new Set(gone.length === 2 ? Array.from({length: gone[1] - gone[0] + 1}, (_, i) => gone[0] + i) : gone);
   const after = []; for (let k = 1; k <= days; k++) if (!lost.has(k)) after.push(k);
-  const cellOf = (idx) => [((idx + start) % 7) * 1.5 - 4.5, -Math.floor((idx + start) / 7) * 1.5 + 2.6];
+  const cellOf = (idx) => [((idx + weekday) % 7) * 1.5 - 4.5, -Math.floor((idx + weekday) / 7) * 1.5 + 2.6];
   const c = span(t, close, close + 1.3), intro = span(t, 0, 1.2);
   return (
     <>
