@@ -1,0 +1,761 @@
+{
+ "style": "clean",
+ "hook": "stakes",
+ "title": "Challenger: The Warning the Night Before",
+ "description": "On the night of January 27, 1986, engineers at Morton Thiokol told NASA not to launch the space shuttle Challenger in the cold. By the end of the call the answer was yes. The teacher in space, the O-rings, the phone call, the 73 seconds, Reagan's speech and what the Rogers Commission found.",
+ "tags": [
+  "Challenger",
+  "Space Shuttle Challenger",
+  "1986",
+  "Christa McAuliffe",
+  "NASA history",
+  "O-rings",
+  "Rogers Commission",
+  "80s history",
+  "space history"
+ ],
+ "thumb": [
+  "THEY SAID",
+  "*DON'T LAUNCH*"
+ ],
+ "links": [
+  {
+   "name": "NASA: 35 years ago, remembering Challenger and her crew",
+   "url": "https://www.nasa.gov/history/35-years-ago-remembering-challenger-and-her-crew"
+  },
+  {
+   "name": "National Archives, Prologue: Roger, go at throttle up",
+   "url": "https://prologue.blogs.archives.gov/2021/01/27/roger-go-at-throttle-up-the-35th-anniversary-of-the-space-shuttle-challenger-disaster"
+  },
+  {
+   "name": "Reagan Library: Address to the Nation on the Challenger",
+   "url": "https://www.reaganlibrary.gov/research/speeches/12886b"
+  },
+  {
+   "name": "NPR (via GPB): 40 years after Challenger, lingering guilt and lessons learned",
+   "url": "https://www.gpb.org/news/2026/01/25/40-years-after-challenger-lingering-guilt-and-lessons-learned"
+  },
+  {
+   "name": "Wikipedia: Space Shuttle Challenger disaster",
+   "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "It's the night before a launch. Seven people are going to climb into a space shuttle in the morning. One of them's a schoolteacher.",
+   "lines": [
+    "Seven",
+    "*aboard*"
+   ],
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "stat",
+   "say": "And on a phone call that night, NPR says, the engineers who built its rockets tell NASA not to launch below |fifty three degrees. And it's going to be *freezing*.",
+   "kicker": "The night before",
+   "value": 53,
+   "suffix": "°F",
+   "label": "or don't launch",
+   "tone": "red",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "By the end of the call, their own bosses have changed the answer to yes. |And the next morning, a whole country watches what's about to *happen*.",
+   "lines": [
+    "The answer",
+    "*changed*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the warning before the *Challenger*.",
+   "text": "Challenger: The Warning the Night Before",
+   "line": "January 28, 1986"
+  },
+  {
+   "type": "chapter",
+   "say": "First, the teacher. |Chapter one. |The *teacher*.",
+   "number": 1,
+   "title": "The Teacher",
+   "line": "*1984 to 1985*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On August twenty seventh, nineteen eighty four, NASA says, President Reagan announced that the first person in a new program for private citizens to fly on the shuttle would be a *teacher*.",
+   "lines": [
+    "A teacher",
+    "*in space*"
+   ],
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says |more than ten thousand teachers applied. It picked ten finalists, and brought them to the Johnson Space Center for interviews and *screening*.",
+   "kicker": "Teacher in Space",
+   "value": 10000,
+   "suffix": "+",
+   "label": "teachers applied",
+   "tone": "gold",
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "photo",
+   "say": "On July nineteenth, nineteen eighty five, NASA says, Vice President George Bush announced the winner. A New Hampshire teacher named Christa *McAuliffe*.",
+   "item": "https://commons.wikimedia.org/wiki/File:ChristaMcAuliffe.jpg",
+   "caption": "Christa McAuliffe, Teacher in Space",
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "list",
+   "say": "And she had a plan, NASA says. Two live lessons from orbit, on the sixth day. |One called The Ultimate Field Trip, about daily life in space. |And one about where we're going, and *why*.",
+   "title": "Lessons from orbit",
+   "points": [
+    "The Ultimate Field Trip",
+    "Where we're going, and why"
+   ],
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says NASA arranged for lots of students across America to watch the launch live, at school, with their *teachers*.",
+   "lines": [
+    "Live",
+    "*in class*"
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "list",
+   "say": "And she wasn't flying alone. NASA lists the crew. |Commander Dick Scobee. Pilot Michael Smith, the only rookie. |Mission specialists Judith Resnik, Ronald McNair, and Ellison Onizuka. |And Gregory Jarvis, who worked for *Hughes*.",
+   "title": "The crew of Challenger",
+   "points": [
+    "Scobee and Smith, at the controls",
+    "Resnik, McNair, Onizuka",
+    "Jarvis, from Hughes"
+   ],
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "photo",
+   "say": "It was the twenty fifth flight of the shuttle program, NASA says, and Challenger's tenth. The main job was launching a satellite. |And the crew was going to study Halley's *Comet*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Challenger_flight_51-l_crew.jpg",
+   "caption": "The crew of mission 51-L",
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "chapter",
+   "say": "But this flight kept getting pushed back. |Chapter two. |The *cold*.",
+   "number": 2,
+   "title": "The Cold",
+   "line": "*January 1986*",
+   "mood": "tense"
+  },
+  {
+   "type": "timeline",
+   "say": "Wikipedia lists the delays. |In December, it slipped to January twenty third. |Then dust storms at a landing site in Africa. |Then a storm forecast. |And then a stuck bolt on the crew *door*.",
+   "title": "Delay after delay",
+   "events": [
+    {
+     "year": "Dec. 23",
+     "text": "moved to Jan. 23"
+    },
+    {
+     "year": "Jan. 22",
+     "text": "dust in Dakar"
+    },
+    {
+     "year": "Jan. 26",
+     "text": "storm forecast"
+    },
+    {
+     "year": "Jan. 27",
+     "text": "a stuck bolt"
+    }
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "card",
+   "say": "NPR says the launch had been delayed five times. |And Thiokol's NASA contract, worth eight hundred million dollars, was up for renewal that *year*.",
+   "lines": [
+    "Five",
+    "*delays*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "photo",
+   "say": "But there was something else coming to Florida that week. |Cold. Real *cold*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ice_on_the_Pad_on_the_Day_of_STS-51-L's_Launch_-_GPN-2004-00011.jpg",
+   "caption": "Ice on the launch pad, January 28, 1986",
+   "source": "National Archives, Prologue blog"
+  },
+  {
+   "type": "atlas",
+   "say": "The shuttle sat at Kennedy Space Center, on the Florida coast. And the Archives says that overnight, temperatures fell below *freezing*.",
+   "base": "world",
+   "view": [
+    -88,
+    24,
+    -77,
+    32
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -80.6,
+      28.6
+     ],
+     "label": "Kennedy Space Center"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National Archives, Prologue bl",
+   "date": "Jan. 27, 1986"
+  },
+  {
+   "type": "stat",
+   "say": "NPR says the forecast low that night was |eighteen to twenty six degrees. Icicles formed on the launch pad, the Archives *says*.",
+   "kicker": "The overnight forecast",
+   "value": 18,
+   "suffix": "°F",
+   "label": "the low end, per NPR",
+   "tone": "teal",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "Now, here's why the cold mattered. The shuttle's two big booster rockets were built in pieces. And the joints between the pieces were sealed with rubber rings, called O *rings*.",
+   "lines": [
+    "The O",
+    "*rings*"
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "card",
+   "say": "And here's the problem with cold. Wikipedia says it makes that rubber stiff. |And if a ring doesn't seal, hot gas can get *through*.",
+   "lines": [
+    "Stiff",
+    "*in the cold*"
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "stat",
+   "say": "That night, Wikipedia says, NASA's ice team measured the boosters. The left one was twenty five degrees. And the right one was |just eight *degrees*.",
+   "kicker": "Right booster, overnight",
+   "value": 8,
+   "suffix": "°F",
+   "label": "measured by the ice team",
+   "tone": "teal",
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "card",
+   "say": "NPR says the problem wasn't new. Hot gas getting past the O rings, called blow by, had first shown up on the second shuttle flight, back in nineteen eighty *one*.",
+   "lines": [
+    "Seen",
+    "*before*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "And six months before Challenger, NPR says, a Thiokol engineer named Roger Boisjoly wrote a memo. |It warned of a catastrophe of the highest *order*.",
+   "lines": [
+    "A memo,",
+    "*six months early*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "quote",
+   "say": "loss of human life.",
+   "text": "loss of human life.",
+   "by": "Roger Boisjoly's memo, 1985, via NPR",
+   "reader": "man",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "chapter",
+   "say": "So the night before launch, they got on the phone. |Chapter three. |The *call*.",
+   "number": 3,
+   "title": "The Call",
+   "line": "*January 27, 1986*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "On the evening of January twenty seventh, Wikipedia says, there was a three way teleconference. Engineers from Morton Thiokol, the company that built the boosters. |And NASA managers, including at Marshall Space Flight *Center*.",
+   "base": "world",
+   "view": [
+    -125,
+    22,
+    -65,
+    50
+   ],
+   "held": [
+    {
+     "pin": [
+      -80.6,
+      28.6
+     ],
+     "label": "Kennedy"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -86.65,
+      34.65
+     ],
+     "label": "NASA Marshall"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Challenger disaster",
+   "date": "Jan. 27, evening"
+  },
+  {
+   "type": "stat",
+   "say": "And Thiokol's answer was clear. Allan McDonald told NPR they recommended not launching below |fifty three degrees. And they put it in *writing*.",
+   "kicker": "Thiokol's limit",
+   "value": 53,
+   "suffix": "°F",
+   "label": "or don't launch",
+   "tone": "red",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "bars",
+   "say": "Look at the numbers NPR gives. Blow by had shown up even on a launch at |seventy five degrees. Thiokol drew its line at |fifty three. And the forecast low that night was |*eighteen*.",
+   "title": "Temperatures, °F",
+   "items": [
+    {
+     "label": "Blow-by seen",
+     "value": 75,
+     "tone": "teal"
+    },
+    {
+     "label": "Thiokol's limit",
+     "value": 53,
+     "tone": "gold"
+    },
+    {
+     "label": "Forecast low",
+     "value": 18,
+     "tone": "red"
+    }
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "But the NASA side pushed back, NPR says. They argued the engineers couldn't prove the O rings would *fail*.",
+   "lines": [
+    "Prove",
+    "*it fails*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "quote",
+   "say": "It's impossible to prove that it's unsafe.",
+   "text": "It's impossible to prove that it's unsafe.",
+   "by": "Thiokol engineer Brian Russell, to NPR",
+   "reader": "man",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "According to engineer Bob Ebeling, NPR says, NASA manager Lawrence Mulloy asked a sharp question on the call. |And Mulloy didn't deny *saying* it.",
+   "lines": [
+    "A sharp",
+    "*question*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "quote",
+   "say": "My God, Thiokol, when do you want me to launch, next April?",
+   "text": "My God, Thiokol, when do you want me to launch, next April?",
+   "by": "Lawrence Mulloy, as Bob Ebeling recalled, via NPR",
+   "reader": "man",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "Mulloy later told the commission he didn't believe he was applying *pressure*.",
+   "lines": [
+    "Not",
+    "*pressure?*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "timeline",
+   "say": "Then it turned. |First, Thiokol's engineers said no. |Then Thiokol asked for a break, and its executives talked it over by themselves. |And when the call came back on, Wikipedia says, the answer had *changed*.",
+   "title": "One phone call",
+   "events": [
+    {
+     "year": "First",
+     "text": "engineers: no"
+    },
+    {
+     "year": "Break",
+     "text": "executives talk"
+    },
+    {
+     "year": "After",
+     "text": "the answer is yes"
+    }
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "card",
+   "say": "And NPR says that during that break, a Thiokol executive named Jerry Mason told engineering manager Bob Lund to set aside his engineering view, and take a management view. |Lund voted to *go*.",
+   "lines": [
+    "Take a",
+    "*management view*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "NPR says that in the morning, launch control said Thiokol had reached a consensus to fly. |Russell, Ebeling and Boisjoly didn't agree with *that*.",
+   "lines": [
+    "A",
+    "*consensus?*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "quote",
+   "say": "He said the Challenger's going to blow up.",
+   "text": "He said the Challenger's going to blow up.",
+   "by": "Leslie Ebeling, on her father that morning, via NPR",
+   "reader": "woman",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, the morning. |Chapter four. |Seventy three *seconds*.",
+   "number": 4,
+   "title": "73 Seconds",
+   "line": "*January 28, 1986*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "By launch time, Wikipedia says, the air had warmed to thirty six degrees. |That's still way below Thiokol's fifty three *degrees*.",
+   "lines": [
+    "36°F",
+    "*at launch*"
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "card",
+   "say": "At eleven thirty eight in the morning, NASA says, Challenger lifted off from pad thirty nine *B*.",
+   "lines": [
+    "11:38 a.m.",
+    "*liftoff*"
+   ],
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "quote",
+   "say": "Challenger, go at throttle up",
+   "text": "Challenger, go at throttle up",
+   "by": "Richard Covey, mission control",
+   "reader": "man",
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "quote",
+   "say": "Roger, go at throttle up",
+   "text": "Roger, go at throttle up",
+   "by": "Commander Dick Scobee, the last call to the ground",
+   "reader": "man",
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "photo",
+   "say": "Seventy three seconds after liftoff, NASA says, controllers lost all data from the shuttle. And on their screens, they saw a *fireball*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg",
+   "caption": "January 28, 1986",
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia puts the altitude at about forty six thousand feet. The Archives says roughly forty thousand. |Either way, it's all over in *seconds*.",
+   "lines": [
+    "Gone",
+    "*in seconds*"
+   ],
+   "source": "National Archives, Prologue blog"
+  },
+  {
+   "type": "quote",
+   "say": "Obviously a major malfunction.",
+   "text": "Obviously a major malfunction.",
+   "by": "Steve Nesbitt, NASA launch commentator",
+   "reader": "man",
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "card",
+   "say": "And because NASA had set schools up to watch, a lot of the people who saw it live were *kids*.",
+   "lines": [
+    "Kids were",
+    "*watching*"
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "quote",
+   "say": "It was so far away that the sound was just a pop",
+   "text": "It was so far away that the sound was just a pop",
+   "by": "John Weller, who watched at age eleven",
+   "reader": "man",
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "card",
+   "say": "All seven of them were gone. The commander, the pilot, three mission specialists, an engineer from Hughes. |And the *teacher*.",
+   "lines": [
+    "All",
+    "*seven*"
+   ],
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the shuttle fleet didn't fly again for almost three years. But first, the country had to *grieve*.",
+   "lines": [
+    "A country",
+    "*grieves*"
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "chapter",
+   "say": "That night, the President was supposed to give a very different speech. |Chapter five. |The *answer*.",
+   "number": 5,
+   "title": "The Answer",
+   "line": "*1986 to 1988*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Reagan Library says that at five that afternoon, the President spoke from the Oval Office, live on radio and *TV*.",
+   "lines": [
+    "From the",
+    "*Oval Office*"
+   ],
+   "source": "Reagan Library, Challenger address"
+  },
+  {
+   "type": "quote",
+   "say": "Ladies and gentlemen, I'd planned to speak to you tonight to report on the state of the Union",
+   "text": "Ladies and gentlemen, I'd planned to speak to you tonight to report on the state of the Union",
+   "by": "Ronald Reagan, January 28, 1986",
+   "reader": "man",
+   "source": "Reagan Library, Challenger address"
+  },
+  {
+   "type": "quote",
+   "say": "Today is a day for mourning and remembering.",
+   "text": "Today is a day for mourning and remembering.",
+   "by": "Ronald Reagan, January 28, 1986",
+   "reader": "man",
+   "source": "Reagan Library, Challenger address"
+  },
+  {
+   "type": "card",
+   "say": "He spoke straight to the schoolchildren who'd watched. He told them, I know it is hard to understand, but sometimes painful things like this *happen*.",
+   "lines": [
+    "To the",
+    "*kids*"
+   ],
+   "source": "Reagan Library, Challenger address"
+  },
+  {
+   "type": "card",
+   "say": "And he said the future doesn't belong to the fainthearted. |It belongs to the *brave*.",
+   "lines": [
+    "It belongs",
+    "*to the brave*"
+   ],
+   "source": "Reagan Library, Challenger address"
+  },
+  {
+   "type": "quote",
+   "say": "We will never forget them, nor the last time we saw them, this morning",
+   "text": "We will never forget them, nor the last time we saw them, this morning",
+   "by": "Ronald Reagan, that evening",
+   "reader": "man",
+   "source": "Reagan Library, Challenger address"
+  },
+  {
+   "type": "quote",
+   "say": "slipped the surly bonds of earth",
+   "text": "slipped the surly bonds of earth",
+   "by": "Ronald Reagan, quoting John Gillespie Magee",
+   "reader": "man",
+   "source": "Reagan Library, Challenger address"
+  },
+  {
+   "type": "card",
+   "say": "On February third, the Archives says, Reagan signed the order creating a commission to find out what went wrong. It was chaired by former Secretary of State William *Rogers*.",
+   "lines": [
+    "The Rogers",
+    "*Commission*"
+   ],
+   "source": "National Archives, Prologue blog"
+  },
+  {
+   "type": "timeline",
+   "say": "And it moved fast. |On February eleventh, Wikipedia says, the physicist Richard Feynman showed on TV that cold made the O ring rubber lose its bounce. |On May twentieth, a memorial was dedicated at Arlington. |And on June sixth, the report came *out*.",
+   "title": "The answer",
+   "events": [
+    {
+     "year": "Feb. 11",
+     "text": "Feynman's demo"
+    },
+    {
+     "year": "May 20",
+     "text": "Arlington memorial"
+    },
+    {
+     "year": "June 6",
+     "text": "the report"
+    }
+   ],
+   "source": "Wikipedia, Challenger disaster"
+  },
+  {
+   "type": "list",
+   "say": "The Archives says it found that |the O rings in the booster failed in the cold, |hot gas burned through to the fuel tank, |and the engineers' warnings didn't reach the people at the top. Chairman Rogers said four key NASA launch officials weren't *aware*.",
+   "title": "What the commission found",
+   "points": [
+    "The O-rings failed in the cold",
+    "Hot gas reached the tank",
+    "Warnings didn't reach the top"
+   ],
+   "source": "National Archives, Prologue blog"
+  },
+  {
+   "type": "stat",
+   "say": "It sent the President, Congress and NASA |nine recommendations, the Archives says. Including independent safety oversight, and better *communication*.",
+   "kicker": "The Rogers Commission",
+   "value": 9,
+   "label": "recommendations",
+   "tone": "gold",
+   "source": "National Archives, Prologue blog"
+  },
+  {
+   "type": "timeline",
+   "say": "NASA says shuttle flights stopped for thirty two months. |In September nineteen eighty eight, they flew again. |In nineteen ninety, the teacher program was canceled. |And in August two thousand seven, Christa's backup, the Idaho teacher Barbara Morgan, finally flew into *space*.",
+   "title": "After Challenger",
+   "events": [
+    {
+     "year": "1988",
+     "text": "shuttles fly again"
+    },
+    {
+     "year": "1990",
+     "text": "teacher program ends"
+    },
+    {
+     "year": "2007",
+     "text": "her backup flies"
+    }
+   ],
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "photo",
+   "say": "NASA says their seven names are engraved on the Space Mirror Memorial, at the Kennedy Space Center visitor *complex*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Space_Mirror_Memorial_-_Kennedy_Space_Center_-_Cape_Canaveral,_Florida_-_DSC02474.jpg",
+   "caption": "The Space Mirror Memorial",
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "stat",
+   "say": "The families started the Challenger Center in nineteen eighty six, NASA says. It's reached more than |five and a half million *students*.",
+   "kicker": "The Challenger Center",
+   "value": 5500000,
+   "suffix": "+",
+   "label": "students reached",
+   "tone": "gold",
+   "source": "NASA, remembering Challenger and her crew"
+  },
+  {
+   "type": "card",
+   "say": "Years later, the engineers still carried that call. Brian Russell told NPR he wishes he'd spoken up and said there was a dissenting view *there*.",
+   "lines": [
+    "A dissenting",
+    "*view*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "Roger Boisjoly saw it another way. Here's what he said in nineteen eighty seven, NPR *says*.",
+   "lines": [
+    "Boisjoly,",
+    "*1987*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "quote",
+   "say": "There's nothing I could have done further because you have to realize we were talking to the right people.",
+   "text": "There's nothing I could have done further because you have to realize we were talking to the right people.",
+   "by": "Roger Boisjoly, 1987, via NPR",
+   "reader": "man",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "But Bob Ebeling blamed himself. Decades later, he told NPR *this*.",
+   "lines": [
+    "Decades",
+    "*later*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "quote",
+   "say": "I should have done more. I could have done more.",
+   "text": "I should have done more. I could have done more.",
+   "by": "Bob Ebeling, Thiokol engineer, to NPR",
+   "reader": "man",
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "NPR says Ebeling carried that guilt for about thirty years. He died in twenty sixteen. |And today, NASA says it welcomes dissenting *opinion*.",
+   "lines": [
+    "Dissent",
+    "*welcome*"
+   ],
+   "source": "NPR, 40 years after Challenger"
+  },
+  {
+   "type": "card",
+   "say": "So the night before Challenger, the people who knew the rocket best said no. |The hardest part of the story is that they'd been *right*.",
+   "lines": [
+    "They were",
+    "*right*"
+   ]
+  }
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg"
+}
