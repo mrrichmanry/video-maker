@@ -1,0 +1,821 @@
+{
+ "title": "America's 1930 Tariff Hit 59%. Here's What Happened Next.",
+ "style": "clean",
+ "hook": "number",
+ "description": "In 1930, Herbert Hoover signed the Smoot-Hawley Tariff, written by Senator Reed Smoot and Representative Willis Hawley. It started as a limited farm tariff and grew into rates on nearly 3,300 items, despite a petition from more than a thousand economists and Henry Ford calling it an economic stupidity. Trading partners hit back, US exports to Europe fell from $2.3 billion to $784 million by 1932, and world trade shrank by about two-thirds by 1934. Smoot and Hawley lost their seats in 1932, and in 1934 Roosevelt signed the Reciprocal Trade Agreements Act. Scholars still argue about how much the tariff deepened the Depression.\n\nSources: Office of the Historian, U.S. State Department; U.S. Senate Historical Office; Pew Research Center; Council on Foreign Relations; American Heritage; U.S. International Trade Commission; Office of the U.S. Trade Representative; Living New Deal.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Smoot-Hawley",
+  "tariffs",
+  "Great Depression",
+  "Herbert Hoover",
+  "trade war",
+  "Cordell Hull",
+  "economic history",
+  "American history",
+  "Reciprocal Trade Agreements Act"
+ ],
+ "thumb": [
+  "Tariffs 1930",
+  "What Really",
+  "Happened"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2016889264/",
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "By nineteen thirty two, America's tariffs came to |fifty nine point one percent of the value of the imports it *taxed*.",
+   "kicker": "US tariffs, 1932",
+   "value": 59.1,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "of the value of taxed imports",
+   "tone": "red",
+   "source": "Pew Research Center, 2018",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "That's the highest level since eighteen *thirty*.",
+   "lines": [
+    "The highest",
+    "since *1830*"
+   ],
+   "source": "Pew Research Center, 2018"
+  },
+  {
+   "type": "photo",
+   "say": "And these are the two men whose names are on the law behind it. Willis Hawley, on the left, and Reed Smoot. They posed for this picture as its authors.",
+   "item": "https://www.loc.gov/item/2016889264/",
+   "caption": "Willis Hawley and Reed Smoot, 1929"
+  },
+  {
+   "type": "share",
+   "say": "Between nineteen twenty nine and nineteen thirty four, world trade shrank by |roughly two *thirds*.",
+   "title": "World trade, 1929 to 1934",
+   "value": 66,
+   "label": "of it, *gone*",
+   "tone": "red",
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "card",
+   "say": "Tariffs are back in the news. So is this law. Here's what really happened, |and what people still argue *about*.",
+   "lines": [
+    "What really",
+    "*happened*"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Smoot Hawley Tariff.",
+   "text": "The 1930 Tariff That Economists Still Argue About",
+   "line": "Smoot-Hawley, 1930"
+  },
+  {
+   "type": "card",
+   "say": "First, a quick definition. A tariff is a tax on goods coming into the country. The importer pays it at the border, and that cost can end up in the price you *pay*.",
+   "lines": [
+    "A tax on",
+    "*imports*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It began with a promise. |To |*farmers*.",
+   "number": 1,
+   "title": "A Farm Promise",
+   "line": "1922 to *1929*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "To understand nineteen thirty, you've got to start eight years earlier, in nineteen twenty *two*. Because this story didn't come out of nowhere.",
+   "lines": [
+    "Start in",
+    "*1922*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "That year, the Fordney McCumber Tariff Act |raised tariffs above where they'd been in nineteen *thirteen*. Republicans were back in charge, and they liked high tariffs.",
+   "lines": [
+    "Fordney",
+    "*McCumber*"
+   ],
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "stat",
+   "say": "It also let the president |raise or lower a given rate by up to fifty *percent*. So the White House could nudge rates without a whole new law.",
+   "kicker": "The president's leeway",
+   "value": 50,
+   "suffix": "%",
+   "label": "up or down, on any rate",
+   "tone": "gold",
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "card",
+   "say": "And it had a side effect nobody wanted. |It made it harder for Europe to earn the dollars it needed to pay its war *debts*.",
+   "lines": [
+    "Harder to",
+    "*pay debts*"
+   ],
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "photo",
+   "say": "Then came Herbert Hoover. During the nineteen twenty eight campaign, he pledged to raise tariffs on farm goods. That's all. Just farm goods.",
+   "item": "https://www.loc.gov/item/2017678383/",
+   "caption": "Herbert Hoover, 1919",
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "photo",
+   "say": "The idea was simple. Keep foreign crops out, and American farmers like this one get a better price. That was the theory, anyway.",
+   "item": "https://www.loc.gov/item/2017790264/",
+   "caption": "A wheat farmer, Washington, 1941"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen twenty nine, the new president called Congress into a special session |to deal with the farm *economy*. He wanted it done quickly.",
+   "lines": [
+    "A special",
+    "*session*"
+   ],
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "photo",
+   "say": "That same year, he signed a farm relief bill, with leaders of Congress gathered around his desk. Farm relief was the headline. The tariff was supposed to be part of the same push.",
+   "item": "https://www.loc.gov/item/2002712153/",
+   "caption": "Hoover signs the Farm Relief Bill, 1929"
+  },
+  {
+   "type": "card",
+   "say": "He asked for what he called a |limited revision of tariffs on farm imports. Limited. Remember that *word*.",
+   "lines": [
+    "A *limited*",
+    "revision"
+   ],
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "photo",
+   "say": "The tariff itself went to two committee chairmen. In the Senate, it was Reed Smoot of Utah. He ran the Finance Committee. He'd been in the Senate for decades.",
+   "item": "https://www.loc.gov/item/2016827424/",
+   "caption": "Senator Reed Smoot of Utah",
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "photo",
+   "say": "In the House, it was Willis Hawley of Oregon. He chaired Ways and Means, the committee that writes tax bills. So the two men split the work, one in each chamber of Congress.",
+   "item": "https://www.loc.gov/item/2016836151/",
+   "caption": "Representative Willis Hawley of Oregon",
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "list",
+   "say": "Then the bill started to grow. |Other industries wanted protection too. |The stock market crashed. And |it all turned into a free for *all*. What began with crops ended up covering almost everything.",
+   "title": "How a farm bill grew",
+   "points": [
+    "Other *industries* asked too",
+    "The *crash* of October 1929",
+    "A *free-for-all* in Congress"
+   ],
+   "source": "American Heritage"
+  },
+  {
+   "type": "photo",
+   "say": "That crash came in October nineteen twenty nine. After it, it seemed like everybody wanted a wall around their own business. Protection sounded like safety.",
+   "item": "https://www.loc.gov/item/99471695/",
+   "caption": "Outside the stock exchange, October 1929",
+   "source": "American Heritage"
+  },
+  {
+   "type": "bars",
+   "say": "The House version raised rates on |eight hundred forty five products. It lowered them on just |eighty *two*. So for every rate it cut, it raised about ten.",
+   "title": "House version: tariff changes",
+   "items": [
+    {
+     "label": "Raised",
+     "value": 845,
+     "tone": "red"
+    },
+    {
+     "label": "Lowered",
+     "value": 82,
+     "tone": "teal"
+    }
+   ],
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "type": "bars",
+   "say": "The Senate's version raised |eight hundred ninety and lowered |two hundred thirty *five*.",
+   "title": "Senate version: tariff changes",
+   "items": [
+    {
+     "label": "Raised",
+     "value": 890,
+     "tone": "red"
+    },
+    {
+     "label": "Lowered",
+     "value": 235,
+     "tone": "teal"
+    }
+   ],
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "type": "stat",
+   "say": "The Senate Finance Committee alone heard from |one thousand and four witnesses. Their testimony ran more than eight thousand pages.",
+   "kicker": "Senate witnesses",
+   "value": 1004,
+   "label": "8,618 pages of testimony",
+   "tone": "gold",
+   "source": "U.S. International Trade Commission"
+  },
+  {
+   "type": "card",
+   "say": "Low tariff Democrats and progressive Republicans fought it line by line. |The bargaining dragged on for fifteen *months*. Every industry wanted its own rate, and every rate was a fight.",
+   "lines": [
+    "Fifteen",
+    "*months*"
+   ],
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "stat",
+   "say": "The finished law ran nearly two hundred pages. It set tariffs on nearly |thirty three hundred *items*. Imagine reading all of that.",
+   "kicker": "Items with a tariff",
+   "value": 3300,
+   "label": "in nearly 200 pages",
+   "tone": "gold",
+   "source": "U.S. International Trade Commission"
+  },
+  {
+   "type": "card",
+   "say": "And here's a detail that matters later. Most of the changes set duties as fixed amounts of money, |not as a percent of the *price*.",
+   "lines": [
+    "Dollars,",
+    "not *percent*"
+   ],
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "type": "chapter",
+   "say": "Not everyone thought this was a good idea. |Chapter two. |The *warning*.",
+   "number": 2,
+   "title": "The Warning",
+   "line": "May to *June 1930*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In May nineteen thirty, more than a thousand economists signed a letter. |They asked Hoover to veto the *bill*. That's a lot of economists agreeing on anything.",
+   "lines": [
+    "A thousand",
+    "*economists*"
+   ],
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "type": "photo",
+   "say": "The petition was drafted by Paul Douglas, an economist from Chicago. That's him on the right, years later, before a Senate committee. He wasn't alone in worrying.",
+   "item": "https://www.loc.gov/item/2016878028/",
+   "caption": "Paul Douglas, right, in 1938",
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "card",
+   "say": "Douglas didn't stay in the classroom forever. |He later became a United States senator *himself*. From Illinois.",
+   "lines": [
+    "Later, a",
+    "*senator*"
+   ],
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "photo",
+   "say": "Business leaders weighed in too. Henry Ford spent an evening at the White House, trying to explain to Hoover what he thought the bill was. He called it this.",
+   "item": "https://www.loc.gov/item/94506959/",
+   "caption": "Henry Ford",
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "type": "quote",
+   "say": "An economic stupidity.",
+   "text": "An economic stupidity.",
+   "by": "Henry Ford, on the tariff bill",
+   "reader": "man",
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "type": "card",
+   "say": "It didn't *matter*. Congress kept going.",
+   "lines": [
+    "It didn't",
+    "*matter*"
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "On June thirteenth, the Senate passed it by just two votes, |forty four to forty *two*. That's about as close as it gets.",
+   "title": "Senate vote, June 1930",
+   "items": [
+    {
+     "label": "Yes",
+     "value": 44,
+     "tone": "red"
+    },
+    {
+     "label": "No",
+     "value": 42,
+     "tone": "ink"
+    }
+   ],
+   "source": "American Heritage"
+  },
+  {
+   "type": "bars",
+   "say": "In the House, it passed |two hundred twenty two to |one hundred fifty *three*.",
+   "title": "House vote, 1930",
+   "items": [
+    {
+     "label": "Yes",
+     "value": 222,
+     "tone": "red"
+    },
+    {
+     "label": "No",
+     "value": 153,
+     "tone": "ink"
+    }
+   ],
+   "source": "American Heritage"
+  },
+  {
+   "type": "photo",
+   "say": "And four days later, on June seventeenth, nineteen thirty, Herbert Hoover signed it into law. He'd been asked to veto it. He didn't.",
+   "item": "https://www.loc.gov/item/2016889483/",
+   "caption": "President Hoover, 1929",
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "card",
+   "say": "Supporters were sure it would fix what the crash had broken. |The Senate's Republican leader said that within a *year*,",
+   "lines": [
+    "Within",
+    "*a year*"
+   ],
+   "source": "American Heritage"
+  },
+  {
+   "type": "quote",
+   "say": "We shall have regained the peak of prosperity.",
+   "text": "We shall have regained the peak of prosperity.",
+   "by": "The Senate's Republican leader, 1930",
+   "reader": "man",
+   "source": "American Heritage"
+  },
+  {
+   "type": "card",
+   "say": "It didn't go that *way*. Not even close.",
+   "lines": [
+    "It didn't",
+    "go *that way*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Because other countries weren't going to sit still. |Chapter three. |The world *answers*.",
+   "number": 3,
+   "title": "The World Answers",
+   "line": "1930 to *1933*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "America's trading partners answered with tariffs of their *own*. That's how tariff fights usually go. One side moves, and the other side answers.",
+   "lines": [
+    "They hit",
+    "*back*"
+   ],
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "card",
+   "say": "Take Switzerland. It put tariffs and quotas on American cars, |machinery, produce, oil and *coal*. Those were things Americans sold abroad.",
+   "lines": [
+    "Switzerland",
+    "*hits back*"
+   ],
+   "source": "American Heritage"
+  },
+  {
+   "type": "bars",
+   "say": "By nineteen thirty two, Swiss exports to America had fallen |fifty five percent. American exports to Switzerland were down |forty five *percent*.",
+   "title": "Fall in trade, 1929 to 1932",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Swiss exports to the US",
+     "value": 55,
+     "tone": "red"
+    },
+    {
+     "label": "US exports to Switzerland",
+     "value": 45,
+     "tone": "gold"
+    }
+   ],
+   "source": "American Heritage"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just the Swiss. |The same pattern played out around the *world*. Country after country put up its own walls.",
+   "lines": [
+    "Around",
+    "the *world*"
+   ],
+   "source": "American Heritage"
+  },
+  {
+   "type": "photo",
+   "say": "Trade isn't just numbers on a chart. Somebody has to load and unload every crate, and get paid for it. When trade shrinks, those jobs shrink too.",
+   "item": "https://www.loc.gov/item/2017769689/",
+   "caption": "Longshoremen, San Francisco, 1937"
+  },
+  {
+   "type": "bars",
+   "say": "America's imports from Europe fell from |about one point three billion dollars in nineteen twenty nine to |three hundred ninety million in nineteen thirty *two*.",
+   "title": "US imports from Europe",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "1929",
+     "value": 1334,
+     "tone": "teal"
+    },
+    {
+     "label": "1932",
+     "value": 390,
+     "tone": "red"
+    }
+   ],
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "bars",
+   "say": "And exports to Europe dropped from |two point three billion to |seven hundred eighty four *million*.",
+   "title": "US exports to Europe",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "1929",
+     "value": 2341,
+     "tone": "teal"
+    },
+    {
+     "label": "1932",
+     "value": 784,
+     "tone": "red"
+    }
+   ],
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "photo",
+   "say": "Every one of those exports had to leave the country through docks like this one, in Houston. Cotton, wheat, machines. All of it.",
+   "item": "https://www.loc.gov/item/2017784625/",
+   "caption": "Cotton docks, Houston, 1939"
+  },
+  {
+   "type": "stat",
+   "say": "Add up every country, and America's exports fell from five point four billion dollars in nineteen twenty nine |to two point one billion, three years after the law took *effect*.",
+   "kicker": "US exports, 1933",
+   "value": 2.1,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "down from $5.4 billion in 1929",
+   "tone": "red",
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "type": "photo",
+   "say": "At home, the Depression kept getting deeper. Lines for free bread stretched under the Brooklyn Bridge. Men waited for hours for a meal.",
+   "item": "https://www.loc.gov/item/2017760112/",
+   "caption": "Breadline under the Brooklyn Bridge"
+  },
+  {
+   "type": "photo",
+   "say": "In New York, police handed out eggs and bread to people in need. They called it the first city dole. Police officers, handing out groceries.",
+   "item": "https://www.loc.gov/item/95514429/",
+   "caption": "Police hand out eggs and bread, 1930"
+  },
+  {
+   "type": "card",
+   "say": "So did the tariff cause the Great Depression? |No. The crash came first, eight months *earlier*. The Depression had already started.",
+   "lines": [
+    "Did it cause",
+    "the *Depression*?"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "The Red Cross ran relief work for the unemployed in forty seven states. Whatever the cause, the need was real.",
+   "item": "https://www.loc.gov/item/90714430/",
+   "caption": "Red Cross relief for the unemployed"
+  },
+  {
+   "type": "card",
+   "say": "Did it make the Depression worse? |That's the part scholars still argue *about*. And honestly, the answer depends on who you ask.",
+   "lines": [
+    "Did it make",
+    "it *worse*?"
+   ],
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "card",
+   "say": "Remember those fixed money duties? Here's why they mattered. When prices fell, the same duty took a bigger bite out of each item's *price*.",
+   "lines": [
+    "Prices fell.",
+    "The bite *grew*"
+   ],
+   "source": "Council on Foreign Relations"
+  },
+  {
+   "type": "bars",
+   "say": "A ten cent duty on a dollar item is |ten percent. If that item drops to fifty cents, the same dime is |twenty *percent*. Nobody voted for that increase. Falling prices did it on their own.",
+   "title": "The same ten-cent duty",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "On a $1 item",
+     "value": 10,
+     "tone": "teal"
+    },
+    {
+     "label": "On a 50-cent item",
+     "value": 20,
+     "tone": "red"
+    }
+   ],
+   "source": "Our calculation, a simple example"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, the voters got their say. |Chapter four. |The *reckoning*.",
+   "number": 4,
+   "title": "The Reckoning",
+   "line": "1932 to *1934*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen thirty two, Hoover was running for a second term. It didn't go well. Roosevelt won in a landslide.",
+   "item": "https://www.loc.gov/item/2003668058/",
+   "caption": "Herbert Hoover speaking, 1932"
+  },
+  {
+   "type": "card",
+   "say": "Most of the progressive Republican senators who'd backed Hoover in nineteen twenty eight |endorsed Franklin Roosevelt *instead*. Their own party's president, and they walked away.",
+   "lines": [
+    "They switched",
+    "*sides*"
+   ],
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "list",
+   "say": "Voters handed the Democrats |large majorities in both houses of Congress. Big ones. And |both Reed Smoot and Willis Hawley lost their *seats*.",
+   "title": "The 1932 election",
+   "points": [
+    "Democrats win *both houses*",
+    "Smoot and Hawley *lose their seats*"
+   ],
+   "source": "U.S. Senate Historical Office"
+  },
+  {
+   "type": "card",
+   "say": "The two names on the law were out of a *job*.",
+   "lines": [
+    "Out of",
+    "*a job*"
+   ],
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "Roosevelt picked Cordell Hull as his secretary of state. Hull took office on March fourth, nineteen thirty three. And Hull had big ideas about trade.",
+   "item": "https://www.loc.gov/item/2016879381/",
+   "caption": "Cordell Hull, 1931",
+   "source": "Office of the Historian, Cordell Hull biography"
+  },
+  {
+   "type": "card",
+   "say": "Hull saw high tariff walls as a pressing problem. He believed they'd helped bring on the Depression, |and even the rise of *fascism*. To him, trade walls and war were connected.",
+   "lines": [
+    "Tariffs and",
+    "*fascism*"
+   ],
+   "source": "Office of the Historian, Cordell Hull biography"
+  },
+  {
+   "type": "photo",
+   "say": "On June twelfth, nineteen thirty four, Roosevelt signed a new trade law. This picture shows him signing a different bill, that same year.",
+   "item": "https://www.loc.gov/item/2016883429/",
+   "caption": "Roosevelt signs a bill, 1934",
+   "source": "Office of the U.S. Trade Representative"
+  },
+  {
+   "type": "card",
+   "say": "It was called the Reciprocal Trade Agreements Act. |And Hull helped get it *passed*. Reciprocal means both sides give something. You lower yours, we'll lower ours.",
+   "lines": [
+    "Reciprocal",
+    "*Trade Act*"
+   ],
+   "source": "Office of the Historian, Cordell Hull biography"
+  },
+  {
+   "type": "card",
+   "say": "It let the president negotiate tariff cuts with other countries, |one deal at a time, without asking Congress *first*. Congress still had to renew that power every three years.",
+   "lines": [
+    "One deal",
+    "*at a time*"
+   ],
+   "source": "Living New Deal"
+  },
+  {
+   "type": "stat",
+   "say": "Between nineteen thirty four and nineteen thirty nine, America signed |nineteen new trade *agreements*. Slowly, the walls started coming down.",
+   "kicker": "Trade deals, 1934-1939",
+   "value": 19,
+   "label": "new trade agreements",
+   "tone": "teal",
+   "source": "Office of the U.S. Trade Representative"
+  },
+  {
+   "type": "photo",
+   "say": "Hull stayed on as secretary of state until late nineteen forty four. A year later, he won the Nobel Peace Prize for his work creating the United Nations.",
+   "item": "https://www.loc.gov/item/2016877171/",
+   "caption": "Cordell Hull, 1940",
+   "source": "Office of the Historian, Cordell Hull biography"
+  },
+  {
+   "type": "card",
+   "say": "And Smoot Hawley turned out to be the last tariff Congress passed itself |before handing that power to the *president*.",
+   "lines": [
+    "The last",
+    "*of its kind*"
+   ],
+   "source": "U.S. International Trade Commission"
+  },
+  {
+   "type": "timeline",
+   "say": "So here's the whole arc. |Nineteen twenty two. |Nineteen thirty. |Nineteen thirty two. |And nineteen thirty *four*.",
+   "title": "From Fordney-McCumber to trade deals",
+   "events": [
+    {
+     "year": "1922",
+     "text": "Fordney-McCumber raises tariffs"
+    },
+    {
+     "year": "1930",
+     "text": "Smoot-Hawley is signed"
+    },
+    {
+     "year": "1932",
+     "text": "Smoot and Hawley lose"
+    },
+    {
+     "year": "1934",
+     "text": "Trade agreements act"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "One more number, to be fair. Measured against everything coming in, including all the duty free goods, |duties in nineteen thirty two came to nineteen point six *percent*.",
+   "kicker": "Duties on all imports",
+   "value": 19.6,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "in 1932, highest since before WWI",
+   "tone": "gold",
+   "source": "Pew Research Center, 2018"
+  },
+  {
+   "type": "card",
+   "say": "That's because about two thirds of imported goods paid no duty at all. |The fifty nine percent figure only counts the goods that were *taxed*.",
+   "lines": [
+    "Two thirds",
+    "paid *nothing*"
+   ],
+   "source": "Pew Research Center, 2018"
+  },
+  {
+   "type": "chapter",
+   "say": "So what does any of this mean today? |Chapter five. |Then and *now*.",
+   "number": 5,
+   "title": "Then and Now",
+   "line": "What *1930* teaches",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In the decades after that, American tariffs came down a long *way*. Deal by deal, rate by rate.",
+   "lines": [
+    "A long",
+    "way *down*"
+   ],
+   "source": "Pew Research Center, 2018"
+  },
+  {
+   "type": "stat",
+   "say": "By twenty sixteen, the average applied U S tariff across all products was about |one point six *percent*. That's tiny next to the nineteen thirties.",
+   "kicker": "Avg US tariff, 2016",
+   "value": 1.61,
+   "decimals": 2,
+   "suffix": "%",
+   "label": "across all products",
+   "tone": "teal",
+   "source": "Pew Research Center, citing the World Bank"
+  },
+  {
+   "type": "photo",
+   "say": "Henry Ford, here with Thomas Edison in nineteen thirty, lost his argument with Hoover. But the argument itself never really went away.",
+   "item": "https://www.loc.gov/item/2016818175/",
+   "caption": "Henry Ford and Thomas Edison, 1930"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen thirty, traders still packed the stock exchange floor. Nobody there knew yet how long the slump would last. Neither did the people who wrote the tariff.",
+   "item": "https://www.loc.gov/item/2006675696/",
+   "caption": "Stock exchange floor, 1930"
+  },
+  {
+   "type": "list",
+   "say": "So what can nineteen thirty teach us? |Other countries hit back. |Fixed duties grow heavier when prices fall. And |rebuilding trade took *years*.",
+   "title": "Three lessons from 1930",
+   "points": [
+    "Other countries *hit back*",
+    "Fixed duties *grow* when prices fall",
+    "Rebuilding took *years*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "But be careful with easy stories. |Scholars still disagree about how much the tariff deepened the *Depression*. The tariff gets blamed for a lot.",
+   "lines": [
+    "Careful with",
+    "*easy stories*"
+   ],
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "card",
+   "say": "Some argue it turned a bad slump into a disaster. Others say its role was smaller than its *reputation*. You'll hear both, often from people who agree on almost everything else.",
+   "lines": [
+    "A disaster",
+    "or *a scapegoat*?"
+   ],
+   "source": "Office of the Historian, U.S. State Department"
+  },
+  {
+   "type": "photo",
+   "say": "And the farmers it was supposed to protect? They still needed buyers, at home and abroad. If buyers overseas stop buying, protection at home only goes so far.",
+   "item": "https://www.loc.gov/item/2017732387/",
+   "caption": "Hauling wheat, Ohio, 1938"
+  },
+  {
+   "type": "card",
+   "say": "That's the real lesson of Smoot Hawley. A tariff isn't a wall. It's the first move in a game, |and the other side gets to *move*.",
+   "lines": [
+    "The other side",
+    "*moves too*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "So the next time you hear someone mention Smoot Hawley on the news, |you'll know the story they *mean*.",
+   "lines": [
+    "Now you",
+    "*know the story*"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "Thanks for watching. If you liked this one, subscribe. There's a lot more history where this came *from*.",
+   "text": "Thanks for Watching",
+   "line": "More American history soon"
+  }
+ ]
+}

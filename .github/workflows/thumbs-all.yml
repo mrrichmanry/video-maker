@@ -1,0 +1,32 @@
+name: thumbs-all
+# Gathers finished thumbnail artifacts into one download. Later entries replace files with the same name, so fixes win.
+on:
+  workflow_dispatch:
+    inputs:
+      runs: {description: "space-separated run_id:artifact_name, oldest first", required: true}
+      name: {description: "artifact name", required: false, default: "thumbnails-all"}
+permissions:
+  actions: read
+  contents: read
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Gather
+        env: {GH_TOKEN: "${{ github.token }}", RUNS: "${{ inputs.runs }}"}
+        run: |
+          mkdir -p all
+          i=0
+          for x in $RUNS; do
+            i=$((i+1)); id="${x%%:*}"; n="${x#*:}"
+            gh run download "$id" -R "$GITHUB_REPOSITORY" -n "$n" -D "part$i"
+            find "part$i" -name '*.jpg' ! -name '_contact_sheet.jpg' -exec cp -f {} all/ \;
+          done
+          ls all | wc -l
+          ls all | sed 's/ - .*//' | sort | uniq -c | awk '$1!=3' || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.name }}
+          path: all/
+          retention-days: 14
