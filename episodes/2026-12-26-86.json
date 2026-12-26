@@ -1,0 +1,873 @@
+{
+ "title": "The Soviets Cut Off 2 Million People. So America Fed Them From the Sky.",
+ "style": "clean",
+ "hook": "stakes",
+ "description": "In June 1948, the Soviets blockaded West Berlin. Using the Air Force Historical Support Division, the State Department's Office of the Historian, a U.S. Army fact sheet and Air Force accounts of the Candy Bomber, this follows the currency fight that started it, the three 20-mile air corridors, William Tunner's landing-a-minute goal, Gail Halvorsen's handkerchief parachutes, the 13,000-ton Easter day, and the end of the blockade. Maps show zones and corridors approximately.",
+ "tags": [
+  "Berlin Airlift",
+  "Berlin Blockade",
+  "Cold War",
+  "Operation Vittles",
+  "Candy Bomber",
+  "Gail Halvorsen",
+  "Tempelhof",
+  "U.S. Air Force history",
+  "1948",
+  "Germany history"
+ ],
+ "pronounce": {
+  "Tempelhof": "tˈɛmpəlhoʊf",
+  "Gatow": "ɡˈɑtoʊ",
+  "Tegel": "tˈeɪɡəl",
+  "Halvorsen": "hˈælvɚsən",
+  "Tunner": "tˈʌnɚ",
+  "Deutschmark": "dˈɔɪtʃmɑɹk",
+  "Ostmark": "ˈɔstmɑɹk",
+  "Reichstag": "ɹˈaɪkstɑɡ",
+  "Havel": "hˈɑfəl",
+  "Vittles": "vˈɪtəlz",
+  "Luftbrucke": "lˈʊftbɹʏkə"
+ },
+ "thumb": [
+  "2 Million",
+  "People.",
+  "Fed by Air."
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:C-47s_at_Tempelhof_Airport_Berlin_1948.jpg",
+ "links": [
+  {
+   "name": "Air Force Historical Support Division: The Berlin Airlift",
+   "url": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458961/the-berlin-airlift"
+  },
+  {
+   "name": "U.S. State Department, Office of the Historian: The Berlin Airlift",
+   "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift"
+  },
+  {
+   "name": "U.S. Army Garrison Wiesbaden: Berlin Airlift 75 fact sheet",
+   "url": "https://home.army.mil/wiesbaden/3617/1508/3557/BAL_75_Factsheet_2024_-_ENGLISH_Final_v3.pdf"
+  },
+  {
+   "name": "U.S. Air Force: 'Candy Bomber' passes away at 101",
+   "url": "https://www.af.mil/News/Article-Display/Article/2940059/candy-bomber-passes-away-at-101/"
+  },
+  {
+   "name": "National Museum of the U.S. Air Force: the Candy Bomber",
+   "url": "https://www.nationalmuseum.af.mil/Upcoming/Press-Room/News/Article-Display/Article/610032/learn-about-berlin-airlift-candy-bomber-in-honor-of-national-candy-month/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "atlas",
+   "say": "June nineteen forty eight. Berlin's deep inside the Soviet zone of Germany. |And the Soviets have just cut every road, rail line and canal into the city's western *half*. |Two million people. The only way in is the *sky*.",
+   "base": "world",
+   "view": [
+    4,
+    47,
+    19,
+    56
+   ],
+   "held": [],
+   "steps": [
+    {
+     "area": [
+      [
+       10.9,
+       54.2
+      ],
+      [
+       14.2,
+       53.9
+      ],
+      [
+       14.6,
+       51.0
+      ],
+      [
+       12.1,
+       50.3
+      ],
+      [
+       10.4,
+       50.4
+      ],
+      [
+       10.6,
+       51.5
+      ],
+      [
+       11.0,
+       53.0
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      13.4,
+      52.52
+     ],
+     "label": "West Berlin, cut off"
+    },
+    {
+     "line": [
+      [
+       10.0,
+       53.55
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Zone and corridors approximate. U.S. State Department"
+  },
+  {
+   "type": "card",
+   "say": "So the Americans and the British tried something astonishing. Feed a whole city, coal and all, by *airplane*. |Nobody knew if it could *work*.",
+   "lines": [
+    "Feed a city",
+    "*by air*"
+   ],
+   "source": "Air Force Historical Support Division, The Berlin Airlift; U.S. State Departmen"
+  },
+  {
+   "type": "photo",
+   "say": "For almost a year, the planes came. Day and night, rain or snow. And by the end, a kind of miracle had happened in the skies over *Berlin*.",
+   "item": "https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg",
+   "caption": "A C-54 lands at Tempelhof, 1948",
+   "source": "Henry Ries, U.S. Air Force photograph"
+  },
+  {
+   "type": "title",
+   "say": "This is the Berlin Airlift, from the U S Air Force's own history and the State Department's records.",
+   "text": "The Berlin Airlift",
+   "line": "June 1948 to September 1949"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with money. Literally, a new kind of money. |Chapter one. |The *blockade*.",
+   "number": 1,
+   "title": "The Blockade",
+   "line": "*June 1948*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "After World War Two, Germany was split into four occupation zones, American, British, French and Soviet. Berlin, inside the Soviet zone, was split four ways *too*.",
+   "lines": [
+    "Four zones,",
+    "*four sectors*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the problem. |The Soviet zone surrounded the whole city. |So everything West Berlin needed would've had to cross Soviet territory to get *there*.",
+   "base": "world",
+   "view": [
+    4,
+    47,
+    19,
+    56
+   ],
+   "held": [],
+   "steps": [
+    {
+     "area": [
+      [
+       10.9,
+       54.2
+      ],
+      [
+       14.2,
+       53.9
+      ],
+      [
+       14.6,
+       51.0
+      ],
+      [
+       12.1,
+       50.3
+      ],
+      [
+       10.4,
+       50.4
+      ],
+      [
+       10.6,
+       51.5
+      ],
+      [
+       11.0,
+       53.0
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      13.4,
+      52.52
+     ],
+     "label": "Berlin"
+    },
+    {
+     "text": [
+      12.4,
+      51.2
+     ],
+     "label": "Soviet zone"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Zone and corridors approximate. U.S. State Department"
+  },
+  {
+   "type": "timeline",
+   "say": "The State Department lays it out. |In early nineteen forty eight, the West secretly planned a new West German state. |In March, the Soviets quit the Allied Control Council. |In June, a new currency, the Deutschmark, arrived. The Soviets weren't told *first*.",
+   "title": "The road to the blockade",
+   "events": [
+    {
+     "year": "Early 48",
+     "text": "West plans a new state"
+    },
+    {
+     "year": "Mar 1948",
+     "text": "Soviets quit the Council"
+    },
+    {
+     "year": "Jun 1948",
+     "text": "The Deutschmark"
+    }
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "The Soviets answered with a currency of their own, the Ostmark. And then they blocked all the major road, rail and canal links into West *Berlin*.",
+   "lines": [
+    "Roads, rails,",
+    "*canals: closed*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "stat",
+   "say": "The blockade began on June twenty fourth, nineteen forty eight. The Air Force's history says the western sectors held |some two million *people*.",
+   "kicker": "People in West Berlin",
+   "value": 2,
+   "suffix": " million",
+   "label": "some two million, per the Air Force",
+   "tone": "red",
+   "source": "Air Force Historical Support Division, The Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "And they needed a lot. A U S Army fact sheet says the target was at least fifteen hundred calories a day, per *person*. |For two million people, every single *day*.",
+   "lines": [
+    "1,500 calories",
+    "*a day*"
+   ],
+   "source": "U.S. Army Garrison Wiesbaden, Berlin Airlift 75 fact sheet"
+  },
+  {
+   "type": "list",
+   "say": "And the clock was ticking. The U S Air Forces in Europe says that when the blockade began, West Berlin had |food for about thirty six days. |And coal for about forty *five*.",
+   "title": "What West Berlin had left",
+   "points": [
+    "Food: about 36 days",
+    "Coal: about 45 days"
+   ],
+   "source": "U.S. Air Forces in Europe, Lessons from the Berlin Airlift, 75 Years Later"
+  },
+  {
+   "type": "card",
+   "say": "And the coal was the scary part. The Air Force's own history says that before the blockade, two thirds of Berlin's coal had come in by barge. Now the canals were *closed*.",
+   "lines": [
+    "Two thirds",
+    "*by barge*"
+   ],
+   "source": "U.S. Air Force history, To Save a City (DTIC)"
+  },
+  {
+   "type": "stat",
+   "say": "How much would a city need? The Air Force history says American experts estimated about |three thousand four hundred seventy five tons a day, for August through October. Every day, by *air*.",
+   "kicker": "Estimated daily need",
+   "value": 3475,
+   "suffix": " tons",
+   "label": "for August to October 1948",
+   "tone": "red",
+   "source": "U.S. Air Force history, To Save a City (DTIC)"
+  },
+  {
+   "type": "card",
+   "say": "Washington had to decide, and it couldn't wait. Get out of Berlin, or find a way in. Back on June thirteenth, the State Department says, the American military governor, General Lucius Clay, had reported that staying was essential to American *prestige*.",
+   "lines": [
+    "Stay,",
+    "*or leave?*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "The answer? The air. The State Department says the thinking was that if the Soviets used force against the planes, they'd be attacking an unarmed humanitarian mission. And the U S sent B twenty nine bombers, capable of carrying nuclear weapons, to *Britain*.",
+   "lines": [
+    "An unarmed",
+    "*mission*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Two days after the blockade began, the first planes landed. |Chapter two. |Operation *Vittles*.",
+   "number": 2,
+   "title": "Operation Vittles",
+   "line": "*June 26, 1948*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "On June twenty sixth, the Air Force's history says, C forty sevens made thirty two flights into Berlin, carrying |eighty tons, mostly powdered milk, flour and *medicine*.",
+   "kicker": "Day one, by air",
+   "value": 80,
+   "suffix": " tons",
+   "label": "powdered milk, flour and medicine",
+   "tone": "gold",
+   "source": "Air Force Historical Support Division, The Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "The Americans called it Operation Vittles. The British followed two days later with their own, Operation *Plainfare*.",
+   "lines": [
+    "Vittles",
+    "*and Plainfare*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "timeline",
+   "say": "So in just four days, everything changed. |On June twenty fourth, the blockade begins. |On the twenty sixth, the American planes start. |And on the twenty eighth, the British *join*.",
+   "title": "Four days in June 1948",
+   "events": [
+    {
+     "year": "Jun 24",
+     "text": "Blockade begins"
+    },
+    {
+     "year": "Jun 26",
+     "text": "Operation Vittles"
+    },
+    {
+     "year": "Jun 28",
+     "text": "Operation Plainfare"
+    }
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "atlas",
+   "say": "And the planes couldn't just fly anywhere. The Soviets had granted the Western Allies three air corridors into Berlin, each just twenty miles *wide*. |One from the north, near Hamburg. |One through the middle. |And one from the south, near *Frankfurt*.",
+   "base": "world",
+   "view": [
+    4,
+    47,
+    19,
+    56
+   ],
+   "held": [
+    {
+     "area": [
+      [
+       10.9,
+       54.2
+      ],
+      [
+       14.2,
+       53.9
+      ],
+      [
+       14.6,
+       51.0
+      ],
+      [
+       12.1,
+       50.3
+      ],
+      [
+       10.4,
+       50.4
+      ],
+      [
+       10.6,
+       51.5
+      ],
+      [
+       11.0,
+       53.0
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      13.4,
+      52.52
+     ],
+     "label": "Berlin"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       10.0,
+       53.55
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "line": [
+      [
+       9.05,
+       52.27
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "line": [
+      [
+       8.68,
+       50.11
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Zone and corridors approximate. Air Force Historical "
+  },
+  {
+   "type": "photo",
+   "say": "The American planes landed at Tempelhof. The British used Gatow. These are C forty sevens lined up at Tempelhof in nineteen forty eight.",
+   "item": "https://commons.wikimedia.org/wiki/File:C-47s_at_Tempelhof_Airport_Berlin_1948.jpg",
+   "caption": "C-47s at Tempelhof, 1948",
+   "source": "Air Force Historical Support Division, The Berlin Airlift"
+  },
+  {
+   "type": "list",
+   "say": "But the numbers weren't good. At the start, the Air Force says, the U S had |a hundred and two C forty sevens, each carrying about three tons. |And just two of the bigger C fifty fours, carrying about ten *tons*.",
+   "title": "What the U.S. had at first",
+   "points": [
+    "102 C-47s: about 3 tons each",
+    "2 C-54s: about 10 tons each"
+   ],
+   "source": "Air Force Historical Support Division, The Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "Do the math, and it doesn't come close. It isn't even *near*. Two million people, and planes carrying three tons at a time. |On paper, it looked *hopeless*.",
+   "lines": [
+    "It doesn't",
+    "*add up*"
+   ],
+   "source": "Air Force Historical Support Division, The Berlin Airlift; U.S. State Departmen"
+  },
+  {
+   "type": "card",
+   "say": "The early plans weren't much better. The Air Force history says one projection, from June twenty eighth, hoped to reach fifteen hundred tons a day by July tenth. Less than half of what experts said the city *needed*.",
+   "lines": [
+    "1,500 tons,",
+    "*less than half*"
+   ],
+   "source": "U.S. Air Force history, To Save a City (DTIC)"
+  },
+  {
+   "type": "bars",
+   "say": "But the fleet grew. Over the course of the airlift, the U S Air Forces in Europe says, a hundred two C forty sevens took part. And two hundred twenty four of the bigger C fifty fours. The bigger plane became the *workhorse*.",
+   "title": "U.S. planes used in the airlift",
+   "items": [
+    {
+     "label": "C-47s",
+     "value": 102,
+     "tone": "ink"
+    },
+    {
+     "label": "C-54s",
+     "value": 224,
+     "tone": "gold"
+    }
+   ],
+   "source": "U.S. Air Forces in Europe, Lessons from the Berlin Airlift, 75 Years Later"
+  },
+  {
+   "type": "photo",
+   "say": "Here's Tempelhof from the air, with C fifty fours lined up to be unloaded. It's a factory floor, laid out on an *airfield*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_view_from_north_end_of_Tempelhof_Air_Base,_Berlin_-_USACE-p15141coll5-124.jpeg",
+   "caption": "Tempelhof from the air",
+   "source": "U.S. Army Signal Corps photograph"
+  },
+  {
+   "type": "photo",
+   "say": "So the Allies used everything they'd got. British Sunderland flying boats even landed on the Havel, a lake inside Berlin itself.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sunderland_201_Sqn_on_Havel_during_Berlin_Airlift_1948.jpg",
+   "caption": "RAF Sunderland on the Havel, 1948",
+   "source": "Royal Air Force photograph"
+  },
+  {
+   "type": "share",
+   "say": "The British were in it all the way. The Air Force's history says |about seventy five percent of the cargo came in on American planes. The rest, the U S Air Forces in Europe says, came from the British and French air *forces*.",
+   "title": "Cargo flown by U.S. aircraft",
+   "value": 75,
+   "label": "the rest by Britain and France",
+   "tone": "teal",
+   "source": "Air Force Historical Support Division, The Berlin Airlift; U.S. Air Forces in E"
+  },
+  {
+   "type": "photo",
+   "say": "It's easy to forget them, but they flew the same corridors, through the same weather, for the same *city*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Berlin_Airlift_1948_-_1949_HU98409.jpg",
+   "caption": "Berlin Airlift, 1948 to 1949",
+   "source": "Imperial War Museum photograph, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And the cargo wasn't just food. The Army's figures say more than one and a half million tons of coal came in by air. Here, flour comes off a giant C seventy four Globemaster at Gatow, with children watching.",
+   "item": "https://commons.wikimedia.org/wiki/File:C-74_Globemaster_unloading_flour_at_Berlin_Gatow_during_Operation_Vittles.jpg",
+   "caption": "Unloading flour at Gatow",
+   "source": "U.S. Army Garrison Wiesbaden, Berlin Airlift 75 fact sheet; USDA photo"
+  },
+  {
+   "type": "chapter",
+   "say": "To make it work, they needed a man who thought about airlifts the way a factory thinks about assembly lines. |Chapter three. |The *Whip*.",
+   "number": 3,
+   "title": "The Whip",
+   "line": "*Summer 1948 to 1949*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "His name was William Tunner. The Air Force's history says he took command of the airlift and earned a nickname. Willie the *Whip*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lt_Gen_William_H_Tunner_(5066032).jpg",
+   "caption": "Lt. Gen. William H. Tunner",
+   "source": "Air Force Historical Support Division, The Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "Tunner set a goal that sounded crazy. It wasn't. A landing in Berlin every single minute, whenever the weather *allowed*.",
+   "lines": [
+    "A landing",
+    "*every minute*"
+   ],
+   "source": "Air Force Historical Support Division, The Berlin Airlift",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "It didn't stop at night. This is Tempelhof after dark, a pattern of lights from the planes being unloaded.",
+   "item": "https://commons.wikimedia.org/wiki/File:Night_scene_at_Tempelhof_is_a_pattern_of_lights_-_USACE-p15141coll5-61.jpeg",
+   "caption": "Tempelhof at night",
+   "source": "U.S. Air Force photograph"
+  },
+  {
+   "type": "card",
+   "say": "They didn't always make it. But the Air Force says planes at times touched down just three minutes apart. And the State Department says that at the height of the airlift, a plane landed at Tempelhof every forty five *seconds*.",
+   "lines": [
+    "Every 45",
+    "*seconds*"
+   ],
+   "source": "Air Force Historical Support Division, The Berlin Airlift; U.S. State Departmen"
+  },
+  {
+   "type": "stat",
+   "say": "It took a small army. The U S Air Forces in Europe says |more than fifty thousand airmen were involved over about fifteen months. Many were sent for twenty three days, and ended up staying seven months or *longer*.",
+   "kicker": "Airmen involved",
+   "value": 50000,
+   "suffix": "+",
+   "label": "over about 15 months",
+   "tone": "teal",
+   "source": "U.S. Air Forces in Europe, Lessons from the Berlin Airlift, 75 Years Later"
+  },
+  {
+   "type": "photo",
+   "say": "And the city needed more runways. It didn't have enough. At Tegel, German laborers unloaded bricks from bombed out ruins, to use as the foundation for a new runway. The rubble of the war became part of the *rescue*.",
+   "item": "https://commons.wikimedia.org/wiki/File:German_laborers_unloading_bricks_from_ruins_at_Tegel_1_-_USACE-p15141coll5-313.jpeg",
+   "caption": "Bricks from ruins for a runway at Tegel",
+   "source": "U.S. Army Signal Corps photograph"
+  },
+  {
+   "type": "photo",
+   "say": "And here's the payoff. The first C fifty four about to land at the new Tegel airstrip, in Berlin. Built, in part, out of the city's own *rubble*.",
+   "item": "https://commons.wikimedia.org/wiki/File:First_C-54_about_to_land_at_Tegel_Airstrip,_Berlin_-_USACE-p15141coll5-417.jpeg",
+   "caption": "First C-54 landing at Tegel",
+   "source": "U.S. Army Signal Corps photograph"
+  },
+  {
+   "type": "stat",
+   "say": "Berliners didn't just wait, either. In September nineteen forty eight, the State Department says, |three hundred thousand West Berliners gathered at the *Reichstag*.",
+   "kicker": "Rally at the Reichstag",
+   "value": 300000,
+   "label": "September 1948",
+   "tone": "teal",
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "And the State Department says that crowd helped convince the West to keep going. Keep the airlift, and keep the new *currency*.",
+   "lines": [
+    "Keep",
+    "*going*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "The Soviets made an offer. They'd lift the blockade, the State Department says, if the West pulled the Deutschmark out of West Berlin. |The Allies said *no*.",
+   "lines": [
+    "The Allies",
+    "*said no*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "Christmas came in the middle of it. The U S Air Forces in Europe says that on December twentieth, nineteen forty eight, Operation Santa Claus brought gifts for |ten thousand Berlin *children*.",
+   "kicker": "Operation Santa Claus",
+   "value": 10000,
+   "label": "children given gifts, Dec. 20, 1948",
+   "tone": "gold",
+   "source": "U.S. Air Forces in Europe, Lessons from the Berlin Airlift, 75 Years Later"
+  },
+  {
+   "type": "chapter",
+   "say": "And then one pilot started dropping something besides coal. |Chapter four. |The candy *bomber*.",
+   "number": 4,
+   "title": "The Candy Bomber",
+   "line": "*1948 to 1949*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "It started with a young American pilot, Lieutenant Gail Halvorsen. The Air Force museum says he was impressed by some kids he saw at *Tempelhof*.",
+   "lines": [
+    "Lieutenant",
+    "*Gail Halvorsen*"
+   ],
+   "source": "National Museum of the U.S. Air Force, the Candy Bomber"
+  },
+  {
+   "type": "quote",
+   "say": "a group of polite German youngsters watching the airlift operations from outside the fence of the Tempelhof airdrome",
+   "text": "A group of polite German youngsters watching the airlift operations from outside the fence of the Tempelhof airdrome",
+   "by": "National Museum of the U.S. Air Force",
+   "reader": "man",
+   "source": "National Museum of the U.S. Air Force, the Candy Bomber"
+  },
+  {
+   "type": "card",
+   "say": "He promised he'd drop them candy. And to make it float down gently, he tied the candy to little parachutes, made from handkerchiefs and scraps of *cloth*.",
+   "lines": [
+    "Handkerchief",
+    "*parachutes*"
+   ],
+   "source": "National Museum of the U.S. Air Force, the Candy Bomber; U.S. Air Force, 'Can"
+  },
+  {
+   "type": "card",
+   "say": "So the kids would know which plane was his, he rocked his wings on the way in. The Air Force says the children called him Uncle Wiggly *Wings*.",
+   "lines": [
+    "Uncle",
+    "*Wiggly Wings*"
+   ],
+   "source": "U.S. Air Force, 'Candy Bomber' passes away at 101",
+   "beat": true
+  },
+  {
+   "type": "stat",
+   "say": "It caught on. People couldn't get enough of it. It became Operation Little Vittles. The Air Force museum says that by January nineteen forty nine, |more than two hundred fifty thousand little parachutes with treats had been *dropped*.",
+   "kicker": "Candy parachutes",
+   "value": 250000,
+   "suffix": "+",
+   "label": "by January 1949",
+   "tone": "gold",
+   "source": "National Museum of the U.S. Air Force, the Candy Bomber"
+  },
+  {
+   "type": "stat",
+   "say": "By the end of the airlift, the Air Force says, twenty five plane crews had dropped |twenty three tons of chocolate, gum and other candy over *Berlin*.",
+   "kicker": "Candy dropped",
+   "value": 23,
+   "suffix": " tons",
+   "label": "by 25 crews",
+   "tone": "gold",
+   "source": "U.S. Air Force, 'Candy Bomber' passes away at 101"
+  },
+  {
+   "type": "photo",
+   "say": "Berlin's kids even turned the airlift into a game. The Air Force caption calls this the Luftbrucke game. Luftbrucke, the air bridge, is what Germans called the *airlift*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Berlin_Children_Playing_Luftbrucke_Game.jpg",
+   "caption": "Berlin children playing an airlift game",
+   "source": "U.S. Air Force photograph"
+  },
+  {
+   "type": "card",
+   "say": "Halvorsen didn't stop flying for decades. The Air Force says he retired in nineteen seventy four, with more than eight thousand flying hours. He lived to be a hundred and *one*.",
+   "lines": [
+    "He lived",
+    "*to 101*"
+   ],
+   "source": "U.S. Air Force, 'Candy Bomber' passes away at 101"
+  },
+  {
+   "type": "photo",
+   "say": "Here he is in two thousand nine, decades after the candy drops. By then, the world knew him by one name. The Candy *Bomber*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Gail_Halvorsen_2009.jpg",
+   "caption": "Gail Halvorsen, 2009",
+   "source": "U.S. Air Force, 'Candy Bomber' passes away at 101"
+  },
+  {
+   "type": "card",
+   "say": "But the airlift's biggest day was still ahead. And it came, fittingly, on Easter *Sunday*.",
+   "lines": [
+    "The biggest",
+    "*day*"
+   ],
+   "source": "Air Force Historical Support Division, The Berlin Airlift"
+  },
+  {
+   "type": "stat",
+   "say": "On April seventeenth, nineteen forty nine, the Air Force says, the airlift delivered |thirteen thousand tons in a single day. It called that the equivalent of six hundred railroad cars of *coal*.",
+   "kicker": "One day's delivery",
+   "value": 13000,
+   "suffix": " tons",
+   "label": "April 17, 1949: 600 rail cars of coal",
+   "tone": "gold",
+   "source": "Air Force Historical Support Division, The Berlin Airlift"
+  },
+  {
+   "type": "stat",
+   "say": "An Army fact sheet gives the record for flights, too. |Thirteen hundred ninety eight in twenty four hours. That's nearly one a minute, around the *clock*.",
+   "kicker": "Flights in 24 hours",
+   "value": 1398,
+   "label": "the record, per the Army",
+   "tone": "gold",
+   "source": "U.S. Army Garrison Wiesbaden, Berlin Airlift 75 fact sheet"
+  },
+  {
+   "type": "card",
+   "say": "Less than three weeks later, on May fifth, the Air Force says, the Soviets signed an agreement that lifted the *blockade*.",
+   "lines": [
+    "The blockade",
+    "*ends*"
+   ],
+   "source": "Air Force Historical Support Division, The Berlin Airlift",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "The U S Air Forces in Europe gives May twelfth as the day the blockade was lifted. But the planes kept flying anyway, building up supplies, until September thirtieth, nineteen forty *nine*.",
+   "lines": [
+    "Flying until",
+    "*September 30*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift; Air Force Historical"
+  },
+  {
+   "type": "list",
+   "say": "The Air Force's totals are staggering. |More than two point three million tons of cargo. |More than a hundred eighty nine thousand flights. |And more than ninety two million miles *flown*.",
+   "title": "The airlift, by the numbers",
+   "points": [
+    "2.3 million+ tons of cargo",
+    "189,000+ flights",
+    "92 million+ miles"
+   ],
+   "source": "Air Force Historical Support Division, The Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "Those who'd flown it weren't forgotten. The U S Air Forces in Europe says the Medal for Humane Action was authorized in July nineteen forty nine, for people who'd served at least a hundred and twenty days supporting the *airlift*.",
+   "lines": [
+    "A medal for",
+    "*humane action*"
+   ],
+   "source": "U.S. Air Forces in Europe, Lessons from the Berlin Airlift, 75 Years Later"
+  },
+  {
+   "type": "stat",
+   "say": "It wasn't free. The Air Force says thirty American servicemen and one civilian died, in twelve crashes. Counts that include other nations run higher. An Army fact sheet says |eighty six. Another Air Force count says a hundred and *one*.",
+   "kicker": "Lives lost, all nations",
+   "value": 86,
+   "label": "per Army; USAFE counts 101",
+   "tone": "red",
+   "source": "Air Force Historical Support Division, The Berlin Airlift; U.S. Army Garrison W"
+  },
+  {
+   "type": "timeline",
+   "say": "And the world moved on around it. |On April fourth, nineteen forty nine, NATO's treaty was signed. |On May twelfth, the blockade was lifted. |On May twenty third, West Germany was founded. |And on September thirtieth, the last airlift flights *ended*.",
+   "title": "Spring to fall, 1949",
+   "events": [
+    {
+     "year": "Apr 4",
+     "text": "NATO treaty"
+    },
+    {
+     "year": "May 12",
+     "text": "Blockade lifted"
+    },
+    {
+     "year": "May 23",
+     "text": "West Germany founded"
+    },
+    {
+     "year": "Sep 30",
+     "text": "Airlift ends"
+    }
+   ],
+   "source": "U.S. Air Forces in Europe, Lessons from the Berlin Airlift, 75 Years Later"
+  },
+  {
+   "type": "card",
+   "say": "The airlift didn't just change Berlin. The State Department says the West created NATO shortly before the blockade ended. And West Germany was founded just two weeks after it *ended*.",
+   "lines": [
+    "NATO, and",
+    "*West Germany*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift"
+  },
+  {
+   "type": "card",
+   "say": "East Germany followed soon after. And Berlin, the State Department says, became a symbol. Democracy on one side, communism on the *other*.",
+   "lines": [
+    "A city",
+    "*as a symbol*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Berlin Airlift",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "Two million people, three narrow corridors, and a sky that never went quiet. That was the Berlin Airlift.",
+   "text": "The Berlin Airlift",
+   "line": "1948 to 1949"
+  }
+ ]
+}
