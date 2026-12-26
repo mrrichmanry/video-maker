@@ -1,0 +1,807 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "D-Day: The Storm, the Beaches and the Note in Ike's Wallet",
+ "description": "On June 5, 1944, Dwight Eisenhower penciled a note taking the blame if the invasion of France failed, and put it in his wallet. The weather forecast that delayed D-Day by a day, the fleet, the night drop, Omaha Beach, the Rangers at Pointe du Hoc, and what happened to the note.",
+ "tags": [
+  "D-Day",
+  "Normandy",
+  "World War II",
+  "Eisenhower",
+  "Omaha Beach",
+  "Pointe du Hoc",
+  "WWII history",
+  "1944",
+  "military history"
+ ],
+ "thumb": [
+  "MINE",
+  "*ALONE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+ "links": [
+  {
+   "name": "The National WWII Museum: D-Day fact sheet",
+   "url": "https://www.nationalww2museum.org/sites/default/files/2024-05/D-Day%20Fact%20Sheet.pdf"
+  },
+  {
+   "name": "History.com: D-Day facts",
+   "url": "https://www.history.com/articles/d-day-normandy-wwii-facts"
+  },
+  {
+   "name": "History.com: The weather forecast that saved D-Day",
+   "url": "https://history.com/articles/the-weather-forecast-that-saved-d-day"
+  },
+  {
+   "name": "National Archives, Prologue: Ike's two D-Day messages",
+   "url": "https://www.archives.gov/publications/prologue/2004/summer/ike-two-d-day-messages"
+  },
+  {
+   "name": "National Archives: D-Day, 1944",
+   "url": "https://www.archives.gov/exhibits/american_originals_iv/sections/text_d-day.html"
+  },
+  {
+   "name": "NPR: The speech Eisenhower never gave",
+   "url": "https://www.npr.org/2013/06/08/189535104/the-speech-eisenhower-never-gave-on-the-normandy-invasion"
+  },
+  {
+   "name": "UK National Archives: James Stagg, the weatherman who turned the tide of D-Day",
+   "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/james-stagg-the-weatherman-who-turned-the-tide-of-d-day/"
+  },
+  {
+   "name": "ABMC: The history of Pointe du Hoc",
+   "url": "https://www.abmc.gov/history/discover-the-history-of-pointe-du-hoc-ranger-monument"
+  },
+  {
+   "name": "ABMC: Normandy American Cemetery brochure",
+   "url": "https://abmc.gov/sites/default/files/2024-11/EN_NOAC_Brochure_2024-05.pdf"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "June fifth, nineteen forty four. A drafty cottage in the south of England. NPR says General Dwight Eisenhower picks up a pencil and a small pad. |And he writes a note he hopes nobody will ever *read*.",
+   "lines": [
+    "A note",
+    "*nobody should read*"
+   ],
+   "source": "NPR, the speech Eisenhower never gave"
+  },
+  {
+   "type": "quote",
+   "say": "If any blame or fault attaches to the attempt it is mine alone.",
+   "text": "If any blame or fault attaches to the attempt it is mine alone.",
+   "by": "Dwight Eisenhower, note of June 5, 1944",
+   "reader": "man",
+   "source": "National Archives, Prologue, Ike's two D-Day messages"
+  },
+  {
+   "type": "photo",
+   "say": "It's his statement in case the invasion of France fails. NPR says he folds it up, and puts it in his *wallet*. |Because tomorrow is *D-Day*.",
+   "item": "https://commons.wikimedia.org/wiki/File:\"In_Case_of_Failure\"_Message_Drafted_by_General_Dwight_Eisenhower_in_Case_the_D-Day_Invasion_Failed_-_NARA_-_186470.jpg",
+   "caption": "Eisenhower's note, National Archives",
+   "source": "NPR, the speech Eisenhower never gave"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of D-Day. The storm that almost stopped it, the beaches, the cliffs, |and the note that never got *used*.",
+   "text": "D-Day: The Storm, the Beaches and the Note in Ike's Wallet",
+   "line": "June 3 to June 6, 1944"
+  },
+  {
+   "type": "chapter",
+   "say": "But first, it almost didn't happen at all. |Chapter one. |The *storm*.",
+   "number": 1,
+   "title": "The Storm",
+   "line": "*June 3 to 5, 1944*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Britain's National Archives says the invasion was first set for June fifth. |And on Saturday, June third, the weathermen started meeting the generals at a country house called Southwick *House*.",
+   "lines": [
+    "Southwick",
+    "*House*"
+   ],
+   "source": "UK National Archives, James Stagg"
+  },
+  {
+   "type": "card",
+   "say": "The man in charge of the forecast was Group Captain James Stagg, the chief weather officer at Eisenhower's headquarters. |And he didn't like what he's *seeing*.",
+   "lines": [
+    "James",
+    "*Stagg*"
+   ],
+   "source": "UK National Archives, James Stagg"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says that at |four fifteen in the morning on June fourth, Stagg told Eisenhower to wait. And Ike agreed, to put it off by one *day*.",
+   "kicker": "Southwick House, June 4",
+   "value": 24,
+   "suffix": " hrs",
+   "label": "the delay",
+   "tone": "red",
+   "source": "History.com, the weather forecast that saved D-Day"
+  },
+  {
+   "type": "atlas",
+   "say": "So where'd the good news come from? History dot com says one weather station sat in a post office, at Blacksod Point, way out in western *Ireland*. |And it picked up a break in the *storms*.",
+   "base": "world",
+   "view": [
+    -12.5,
+    46.0,
+    8.0,
+    57.0
+   ],
+   "held": [
+    {
+     "fill": [
+      "United Kingdom"
+     ],
+     "tone": "blue"
+    },
+    {
+     "fill": [
+      "France"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -10.06,
+      54.1
+     ],
+     "label": "Blacksod Point"
+    },
+    {
+     "pin": [
+      -1.1,
+      50.87
+     ],
+     "label": "Southwick House"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. History.com, the weather forec",
+   "date": "June 4, 1944"
+  },
+  {
+   "type": "card",
+   "say": "Britain's National Archives says there were also eight British and American weather ships out in the Atlantic, |watching the sky that *week*.",
+   "lines": [
+    "Eight",
+    "*weather ships*"
+   ],
+   "source": "UK National Archives, James Stagg"
+  },
+  {
+   "type": "card",
+   "say": "On the night of June fourth, the archives say, Stagg's team told the generals a short break was likely on June sixth. |And History dot com says the next chance after that was nearly two weeks *away*.",
+   "lines": [
+    "A short",
+    "*break*"
+   ],
+   "source": "History.com, the weather forecast that saved D-Day"
+  },
+  {
+   "type": "quote",
+   "say": "Well boys, there it is, I don't see how we can possibly do anything else.",
+   "text": "Well boys, there it is, I don't see how we can possibly do anything else.",
+   "by": "Dwight Eisenhower, as Britain's National Archives reports it",
+   "reader": "man",
+   "source": "UK National Archives, James Stagg"
+  },
+  {
+   "type": "card",
+   "say": "And early on June fifth, America's National Archives says, he gave the final order. |Three short *words*.",
+   "lines": [
+    "The final",
+    "*order*"
+   ],
+   "source": "National Archives, American Originals, D-Day"
+  },
+  {
+   "type": "quote",
+   "say": "OK, let's go.",
+   "text": "OK, let's go.",
+   "by": "Dwight Eisenhower, early June 5, 1944",
+   "reader": "man",
+   "source": "National Archives, American Originals, D-Day"
+  },
+  {
+   "type": "card",
+   "say": "Across the water, the Germans saw the same storm. History dot com says their forecasters didn't expect it to clear until the middle of June. |So a lot of their commanders weren't even at the *coast*. They'd gone off to war games.",
+   "lines": [
+    "The Germans",
+    "*relaxed*"
+   ],
+   "source": "History.com, the weather forecast that saved D-Day"
+  },
+  {
+   "type": "card",
+   "say": "And Field Marshal Erwin Rommel? History dot com says he'd gone home. |To give his wife a pair of shoes from Paris, for her *birthday*.",
+   "lines": [
+    "Rommel",
+    "*went home*"
+   ],
+   "source": "History.com, the weather forecast that saved D-Day"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the biggest invasion fleet anyone had ever seen. |Chapter two. |The *armada*.",
+   "number": 2,
+   "title": "The Armada",
+   "line": "*June 5, 1944*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The National World War Two Museum says the fleet had more than |seven thousand vessels. Four thousand landing craft, and twelve hundred *warships*.",
+   "kicker": "The D-Day fleet",
+   "value": 7000,
+   "suffix": "+",
+   "label": "vessels",
+   "tone": "teal",
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "stat",
+   "say": "And the museum says about |twelve thousand aircraft were there to back it *up*.",
+   "kicker": "Above the fleet",
+   "value": 12000,
+   "label": "aircraft",
+   "tone": "gold",
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "card",
+   "say": "Waiting on the other side was what History dot com calls the Atlantic Wall. |Rommel finished it in nineteen forty three. Two thousand four hundred miles of it.",
+   "lines": [
+    "The Atlantic",
+    "*Wall*"
+   ],
+   "source": "History.com, D-Day facts"
+  },
+  {
+   "type": "stat",
+   "say": "And History dot com estimates there were about |four million landmines on Normandy's *beaches*.",
+   "kicker": "Normandy, 1944",
+   "value": 4,
+   "suffix": "M",
+   "label": "landmines, estimated",
+   "tone": "red",
+   "source": "History.com, D-Day facts"
+  },
+  {
+   "type": "atlas",
+   "say": "The Germans thought they knew where the attack would come. History dot com says a fake army, |commanded by General George Patton, was there to fool them. |But the real target was *Normandy*.",
+   "base": "world",
+   "view": [
+    -5.5,
+    48.4,
+    3.0,
+    51.9
+   ],
+   "held": [
+    {
+     "fill": [
+      "United Kingdom"
+     ],
+     "tone": "blue"
+    },
+    {
+     "fill": [
+      "France"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      1.86,
+      50.95
+     ],
+     "label": "Pas de Calais"
+    },
+    {
+     "arrow": [
+      [
+       -1.1,
+       50.87
+      ],
+      [
+       -1.0,
+       50.1
+      ],
+      [
+       -0.8,
+       49.5
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      -0.87,
+      49.37
+     ],
+     "label": "Normandy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. History.com, D-Day facts",
+   "date": "June 1944"
+  },
+  {
+   "type": "card",
+   "say": "And the practice runs were deadly too. History dot com says that two months before D-Day, in a rehearsal called Exercise Tiger, |seven hundred forty nine Americans were *killed*.",
+   "lines": [
+    "Exercise",
+    "*Tiger*"
+   ],
+   "source": "History.com, D-Day facts"
+  },
+  {
+   "type": "card",
+   "say": "And Eisenhower wrote one more message, the National Archives says. Not for the newspapers, but for the troops. |His Order of the *Day*.",
+   "lines": [
+    "The Order",
+    "*of the Day*"
+   ],
+   "source": "National Archives, Prologue, Ike's two D-Day messages"
+  },
+  {
+   "type": "quote",
+   "say": "You are about to embark on the Great Crusade",
+   "text": "You are about to embark on the Great Crusade",
+   "by": "Eisenhower's Order of the Day, June 1944",
+   "reader": "man",
+   "source": "National Archives, Prologue, Ike's two D-Day messages"
+  },
+  {
+   "type": "quote",
+   "say": "The eyes of the world are upon you.",
+   "text": "The eyes of the world are upon you.",
+   "by": "Eisenhower's Order of the Day, June 1944",
+   "reader": "man",
+   "source": "National Archives, Prologue, Ike's two D-Day messages"
+  },
+  {
+   "type": "chapter",
+   "say": "But before the ships even landed, the first soldiers dropped out of the sky. |Chapter three. |The *night*.",
+   "number": 3,
+   "title": "The Night",
+   "line": "*June 5 to 6, 1944*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "NPR says that on the evening of June fifth, the fleet started out through heavy swells in the Channel. |And paratroopers flew through heavy gales, to jump in the *dark*.",
+   "lines": [
+    "Into",
+    "*the dark*"
+   ],
+   "source": "NPR, the speech Eisenhower never gave"
+  },
+  {
+   "type": "stat",
+   "say": "The museum says |twenty three thousand four hundred airborne troops went into Normandy, from eight hundred twenty two planes and *gliders*.",
+   "kicker": "Airborne, June 6",
+   "value": 23400,
+   "label": "airborne troops",
+   "tone": "teal",
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "photo",
+   "say": "NPR says they'd blacked their faces with ash, soot and tea, |and stuck twigs and leaves in their *helmets*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Paratroopers_just_before_They_Took_off_for_the_Initial_Assault_of_D-Day.jpg",
+   "caption": "Paratroopers before takeoff, June 1944",
+   "source": "NPR, the speech Eisenhower never gave"
+  },
+  {
+   "type": "photo",
+   "say": "And Eisenhower wasn't sure. NPR says he'd told his generals he didn't like it, but they had to go. |And to his driver, Kay Summersby, he said *this*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Eisenhower_d-day.jpg",
+   "caption": "Eisenhower with paratroopers, June 5, 1944",
+   "source": "NPR, the speech Eisenhower never gave"
+  },
+  {
+   "type": "quote",
+   "say": "I hope to God I'm right.",
+   "text": "I hope to God I'm right.",
+   "by": "Dwight Eisenhower, to his driver Kay Summersby",
+   "reader": "man",
+   "source": "NPR, the speech Eisenhower never gave"
+  },
+  {
+   "type": "stat",
+   "say": "Meanwhile, History dot com says, about |one thousand British bombers hit the German gun batteries in Normandy, with five thousand tons of *bombs*.",
+   "kicker": "The night of June 5",
+   "value": 1000,
+   "label": "British bombers",
+   "tone": "red",
+   "source": "History.com, D-Day facts"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the sun came up, on five beaches. |Chapter four. |The *beaches*.",
+   "number": 4,
+   "title": "The Beaches",
+   "line": "*June 6, 1944*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The museum says the landings stretched along fifty miles of the Normandy coast, on five beaches. From west to east. |Utah. |Omaha. |Gold. |Juno. |And *Sword*.",
+   "base": "world",
+   "view": [
+    -2.4,
+    48.65,
+    0.8,
+    50.05
+   ],
+   "held": [
+    {
+     "pin": [
+      -0.37,
+      49.18
+     ],
+     "label": "Caen"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -1.18,
+      49.42
+     ],
+     "label": "Utah"
+    },
+    {
+     "pin": [
+      -0.87,
+      49.37
+     ],
+     "label": "Omaha"
+    },
+    {
+     "pin": [
+      -0.57,
+      49.34
+     ],
+     "label": "Gold"
+    },
+    {
+     "pin": [
+      -0.42,
+      49.33
+     ],
+     "label": "Juno"
+    },
+    {
+     "pin": [
+      -0.28,
+      49.29
+     ],
+     "label": "Sword"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. The National WWII Museum, D-Da",
+   "date": "June 6, 1944"
+  },
+  {
+   "type": "card",
+   "say": "The Americans took Utah and Omaha. The British and Canadians took the other three. |And the museum says troops from twelve other Allied nations were there too.",
+   "lines": [
+    "Twelve",
+    "*more nations*"
+   ],
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "card",
+   "say": "How many men landed that day? It depends who's counting. The museum says nearly a hundred sixty thousand. |History dot com, citing the D-Day Center, says a hundred fifty six thousand one hundred *fifteen*.",
+   "lines": [
+    "About",
+    "*160,000 men*"
+   ],
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "quote",
+   "say": "No exact figures are possible, either for the number of men landed or for casualties, for D-Day alone.",
+   "text": "No exact figures are possible, either for the number of men landed or for casualties, for D-Day alone.",
+   "by": "Historian Stephen Ambrose, via the National WWII Museum",
+   "reader": "man",
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "photo",
+   "say": "And Omaha was the worst. The museum says it was the costliest beach of all. |And the cemetery's commission says the men had to cross up to two hundred yards of open sand, then climb steep *bluffs*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+   "caption": "Omaha Beach, June 6, 1944",
+   "source": "American Battle Monuments Commission, Normandy cemetery"
+  },
+  {
+   "type": "card",
+   "say": "The tanks that were supposed to help? History dot com says only two of twenty nine floating tanks at Omaha made it to shore on their *own*.",
+   "lines": [
+    "Two",
+    "*of twenty nine*"
+   ],
+   "source": "History.com, D-Day facts"
+  },
+  {
+   "type": "stat",
+   "say": "The museum says more than |thirty four thousand Americans came ashore at Omaha that *day*.",
+   "kicker": "Omaha Beach, June 6",
+   "value": 34000,
+   "suffix": "+",
+   "label": "Americans ashore",
+   "tone": "teal",
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "bars",
+   "say": "And the price? The museum, citing the Fifth Corps history, puts it at two thousand three hundred seventy four men. |One thousand one hundred ninety from the First Division. |Seven hundred forty three from the Twenty Ninth. |And four hundred forty one corps *troops*.",
+   "title": "Omaha losses, by unit",
+   "items": [
+    {
+     "label": "1st Division",
+     "value": 1190,
+     "tone": "red"
+    },
+    {
+     "label": "29th Division",
+     "value": 743,
+     "tone": "gold"
+    },
+    {
+     "label": "Corps troops",
+     "value": 441,
+     "tone": "teal"
+    }
+   ],
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "card",
+   "say": "By the end of the day, the cemetery's commission says, the Americans were holding on to Omaha, |but only *barely*.",
+   "lines": [
+    "Holding on,",
+    "*barely*"
+   ],
+   "source": "American Battle Monuments Commission, Normandy cemetery"
+  },
+  {
+   "type": "list",
+   "say": "It wasn't easy anywhere. |History dot com says fourteen Comanche code talkers came ashore at Utah. |And at Juno, about half of the first Canadian wave were *casualties*.",
+   "title": "Elsewhere on June 6",
+   "points": [
+    "Utah: 14 Comanche code talkers",
+    "Juno: about 50% early losses"
+   ],
+   "source": "History.com, D-Day facts"
+  },
+  {
+   "type": "chapter",
+   "say": "And just west of Omaha, there was a cliff. |Chapter five. |The *Rangers*.",
+   "number": 5,
+   "title": "The Rangers",
+   "line": "*Pointe du Hoc*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Between Utah and Omaha sat a point of land called Pointe du Hoc. |The American Battle Monuments Commission says German guns up there could hit both *beaches*.",
+   "base": "world",
+   "view": [
+    -2.4,
+    48.65,
+    0.8,
+    50.05
+   ],
+   "held": [
+    {
+     "pin": [
+      -1.18,
+      49.42
+     ],
+     "label": "Utah"
+    },
+    {
+     "pin": [
+      -0.87,
+      49.37
+     ],
+     "label": "Omaha"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -0.99,
+      49.4
+     ],
+     "label": "Pointe du Hoc"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. American Battle Monuments Comm",
+   "date": "June 6, 1944"
+  },
+  {
+   "type": "photo",
+   "say": "The commission says Lieutenant Colonel James Rudder's Second Ranger Battalion got the job. |Climb the cliffs, and knock out the *guns*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Cliffs_at_Pointe_du_Hoc_01.jpg",
+   "caption": "The cliffs at Pointe du Hoc, 1944",
+   "source": "American Battle Monuments Commission, Pointe du Hoc"
+  },
+  {
+   "type": "stat",
+   "say": "And these weren't small cliffs. They're steep. The commission says they were |a hundred feet *high*.",
+   "kicker": "Pointe du Hoc",
+   "value": 100,
+   "suffix": " ft",
+   "label": "cliffs",
+   "tone": "red",
+   "source": "American Battle Monuments Commission, Pointe du Hoc"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how the morning went, the commission says. |Five fifty, the navy starts shelling. |Six thirty, the Rangers were supposed to land. |Seven ten, they finally hit the beach. |Seven forty, most of them are on *top*.",
+   "title": "Pointe du Hoc, June 6",
+   "events": [
+    {
+     "year": "5:50",
+     "text": "the shelling starts"
+    },
+    {
+     "year": "6:30",
+     "text": "planned landing"
+    },
+    {
+     "year": "7:10",
+     "text": "Rangers land"
+    },
+    {
+     "year": "7:40",
+     "text": "most reach the top"
+    }
+   ],
+   "source": "American Battle Monuments Commission, Pointe du Hoc"
+  },
+  {
+   "type": "card",
+   "say": "But when they got up there, the guns weren't where they were supposed to be. |The commission says the Germans had moved them *south*.",
+   "lines": [
+    "The guns",
+    "*were gone*"
+   ],
+   "source": "American Battle Monuments Commission, Pointe du Hoc"
+  },
+  {
+   "type": "photo",
+   "say": "So the Rangers went looking. And at nine thirty that morning, the commission says, they found the guns, |and destroyed *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Rangers-pointe-du-hoc.jpg",
+   "caption": "Rangers at Pointe du Hoc",
+   "source": "American Battle Monuments Commission, Pointe du Hoc"
+  },
+  {
+   "type": "stat",
+   "say": "Then they had to hold on, for two days. The commission says that when help finally came on June eighth, about |ninety Rangers were still *standing*.",
+   "kicker": "Pointe du Hoc, June 8",
+   "value": 90,
+   "label": "Rangers still standing",
+   "tone": "gold",
+   "source": "American Battle Monuments Commission, Pointe du Hoc"
+  },
+  {
+   "type": "chapter",
+   "say": "So what did it all cost, and what happened to that note? |Chapter six. |The *note*.",
+   "number": 6,
+   "title": "The Note",
+   "line": "*1944 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The museum says Allied casualties on D-Day were more than ten thousand three hundred. |Killed, wounded or *missing*.",
+   "lines": [
+    "10,300+",
+    "*casualties*"
+   ],
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "stat",
+   "say": "And History dot com says that at least |four thousand four hundred thirteen of them didn't come *home*.",
+   "kicker": "Allied dead, June 6",
+   "value": 4413,
+   "label": "killed, at least",
+   "tone": "red",
+   "source": "History.com, D-Day facts"
+  },
+  {
+   "type": "photo",
+   "say": "But it worked. History dot com says all five beaches were secured by June eleventh. |And the museum says that by late June, more than eight hundred fifty thousand troops had *landed*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1944_NormandyLST_clean.jpg",
+   "caption": "Unloading at Normandy, 1944",
+   "source": "The National WWII Museum, D-Day fact sheet"
+  },
+  {
+   "type": "stat",
+   "say": "And it wasn't over. History dot com says the Battle of Normandy went on until August, |with more than two hundred twenty six thousand Allied casualties. Germany surrendered on May seventh, nineteen forty *five*.",
+   "kicker": "Battle of Normandy",
+   "value": 226000,
+   "suffix": "+",
+   "label": "Allied casualties",
+   "tone": "red",
+   "source": "History.com, D-Day facts"
+  },
+  {
+   "type": "card",
+   "say": "Weeks later, History dot com says, Eisenhower read Stagg's memo saying a later landing would've run into the Channel's worst weather in twenty years. |And he wrote this on *it*.",
+   "lines": [
+    "Weeks",
+    "*later*"
+   ],
+   "source": "History.com, the weather forecast that saved D-Day"
+  },
+  {
+   "type": "quote",
+   "say": "I thank the Gods of War we went when we did.",
+   "text": "I thank the Gods of War we went when we did.",
+   "by": "Dwight Eisenhower, on Stagg's memo",
+   "reader": "man",
+   "source": "History.com, the weather forecast that saved D-Day"
+  },
+  {
+   "type": "stat",
+   "say": "Today, the commission says, the American cemetery above Omaha Beach has |nine thousand three hundred eighty eight headstones. Including forty five sets of *brothers*.",
+   "kicker": "Normandy U.S. Cemetery",
+   "value": 9388,
+   "label": "headstones",
+   "tone": "teal",
+   "source": "American Battle Monuments Commission, Normandy cemetery"
+  },
+  {
+   "type": "card",
+   "say": "And the commission says one thousand five hundred fifty seven more names are carved there too. |Men who were never *found*.",
+   "lines": [
+    "1,557",
+    "*never found*"
+   ],
+   "source": "American Battle Monuments Commission, Normandy cemetery"
+  },
+  {
+   "type": "card",
+   "say": "And the note? America's National Archives says an aide found it, after Eisenhower threw it out. |And he'd dated it wrong. July fifth, not June *fifth*.",
+   "lines": [
+    "July 5,",
+    "*not June 5*"
+   ],
+   "source": "National Archives, Prologue, Ike's two D-Day messages"
+  },
+  {
+   "type": "list",
+   "say": "And NPR says that if you look closely, you'll see two things. |He'd crossed out the words, this particular operation, and written, my decision to attack. |And he'd drawn a long, hard line under two words. *Mine alone*.",
+   "title": "What the note shows",
+   "points": [
+    "Crossed out: this particular operation",
+    "Underlined: mine alone"
+   ],
+   "source": "NPR, the speech Eisenhower never gave"
+  },
+  {
+   "type": "card",
+   "say": "So the man in charge of the biggest invasion in history had his blame ready, folded up in his pocket. |He just never had to use *it*.",
+   "lines": [
+    "He never",
+    "*had to use it*"
+   ]
+  }
+ ]
+}

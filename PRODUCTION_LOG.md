@@ -155,6 +155,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-06.json | Chosin: The Frozen Breakout, on the Map | clean v1 + atlas maps (7), Korean War, Naval History and Heritage Command + PBS American Experience + USMC Forces Reserve + History.com, 6 USMC/NARA photos, hook: number | done | 10:34 | run 52003848839 |
 | episodes/2026-12-28-07.json | The Berlin Wall: The Night It Fell | clean v1 + atlas maps (3), Cold War, State Dept historian + Imperial War Museums + History.com + Wikipedia, 3 photos (NARA 1961, IWM, Reagan 1987 NARA), hook: flashforward | rendering | | |
 | episodes/2026-12-28-08.json | The 1973 Oil Shock: When America Ran Out of Gas | clean v1, economic history, Federal Reserve History + State Dept historian + Wikipedia + History.com + Smithsonian, 2 NARA Documerica photos, hook: scene | rendering | | |
+| episodes/2026-12-28-10.json | D-Day: The Storm, the Beaches and the Note in Ike's Wallet | clean v1 + atlas maps (4), WWII, National WWII Museum + National Archives (2) + UK National Archives + ABMC (2) + NPR + History.com (2), 7 NARA/Army/Navy/Coast Guard photos, hook: scene | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
