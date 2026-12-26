@@ -182,7 +182,7 @@ const Ball = ({f, t, d, word = "", tone = "gold", cues}) => {
         <mesh castShadow><icosahedronGeometry args={[1.05, 2]} /><meshStandardMaterial color="#DDE6FF" metalness={0.95} roughness={0.08} flatShading emissive={TONE3[tone]} emissiveIntensity={0.5 + 0.4 * Math.sin(t * 6) ** 2 + land * 1.5} /></mesh>
         <pointLight intensity={40 + land * 120} distance={14} color={TONE3[tone]} />
       </group>
-      {word && <group position={[0, lerp(-2, 7.6, land), 1]} scale={lerp(0.3, 1, land)}><Title3D text={word} size={1.5} depth={0.45} color={TONE3[tone]} metal={0.9} rough={0.18} emissive={TONE3[tone]} ei={0.45} /></group>}
+      {word && <group position={[0, lerp(1, 5.3, land), 2.5]} scale={lerp(0.3, 1, land)}><Title3D text={word} size={1.5} depth={0.45} color={TONE3[tone]} metal={0.9} rough={0.18} emissive={TONE3[tone]} ei={0.45} /></group>}
       <Burst t={t} t0={end + 0.2} at={[-4, 8, -6]} seed={2} power={5} />
       <Burst t={t} t0={end + 0.45} at={[4.5, 9, -7]} color={RED} seed={3} power={5} />
       <Burst t={t} t0={end + 0.7} at={[0, 10.5, -10]} color={TEAL} seed={4} power={6} />
@@ -197,11 +197,11 @@ const Ball = ({f, t, d, word = "", tone = "gold", cues}) => {
 const SHOTS = {countdown: Countdown, dial: Dial, pile: Pile, calendar: Calendar, ball: Ball};
 const SOUND = {countdown: ["appear-burst", 0.1], dial: ["whoosh-fast-soft", 0.3], pile: ["data-number-land", 1], calendar: ["impact-medium-soft", 1.2], ball: ["impact-medium-soft", 0.5]};
 
-export const Three = ({shot, kicker, line, frames, cues = [], ...rest}) => {
+export const Three = ({shot, kicker, line, frames, n, cues = [], ...rest}) => {
   const f = useCurrentFrame(), {width, height} = useVideoConfig(), t = f / FPS, d = frames / FPS, probe = useContext(Probe), Shot = SHOTS[shot];
   if (!Shot) throw new Error(`Unknown 3D shot: ${shot}`);
   const sounds = SOUND[shot] ? <Sfx id={SOUND[shot][0]} at={SOUND[shot][1]} vol={0.22} /> : null;
-  if (probe) return <><i data-f={f} />{sounds}</>; // every frame of a 3D shot is its own picture
+  if (probe) return <><i data-f={f} data-n={n} data-shot={shot} />{sounds}</>; // every frame of a 3D shot is its own picture
   return (
     <AbsoluteFill style={{background: BG}}>
       <ThreeCanvas width={width} height={height} shadows linear={false} gl={{antialias: true, preserveDrawingBuffer: true, toneMapping: THREE.ACESFilmicToneMapping}} camera={{fov: 35, near: 0.1, far: 200, position: [0, 2, 12]}}>
