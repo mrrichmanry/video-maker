@@ -145,6 +145,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-27-95.json | Cuban Missile Crisis: The 13 Days, on the Map | clean v1 + atlas maps (4: R-12 range, quarantine, Turkey), Cold War war map, State Dept OH + JFK Library + NGA + History.com + Wikipedia, hook: stakes | rendering | | |
 | episodes/2026-12-27-96.json | Mount St. Helens 1980: The Day the Mountain Moved | clean v1 + atlas maps (3), science disaster, USGS Volcano Watch + USGS + Wikipedia (eruption, Johnston, Truman), 10 USGS photos, hook: number | rendering | | |
 | episodes/2026-12-27-97.json | The Dot-Com Crash: $5 Trillion, Gone | clean v1, money/company rise-and-fall, Federal Reserve (Greenspan 1996 speech) + Wikipedia (dot-com bubble, Pets.com, Webvan) + CNBC, 3 real photos (Fed portrait, CC0 modem, CC0 AOL CDs), hook: myth | rendering | | |
+| episodes/2026-12-27-98.json | Battle of the Bulge: Hitler's Last Gamble, on the Map | clean v1 + atlas maps (5: plan, bulge, Malmedy, St. Vith/Bastogne, Third Army), WWII war map, U.S. Army + National Archives + National WWII Museum + History.com (2), 7 Signal Corps PD photos, hook: scene | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.

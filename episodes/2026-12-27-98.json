@@ -1,0 +1,971 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "Battle of the Bulge: Hitler's Last Gamble, on the Map",
+ "description": "On December 16, 1944, more than 200,000 German troops and nearly 1,000 tanks came out of the fog in the Ardennes. On the map: the plan to reach Antwerp, the bulge in the American line, Malmedy, St. Vith and Bastogne, McAuliffe's one-word answer, and Patton's Third Army turning north. More than 600,000 Americans fought in the largest battle in U.S. Army history.",
+ "tags": [
+  "Battle of the Bulge",
+  "World War II",
+  "WWII",
+  "Bastogne",
+  "Patton",
+  "McAuliffe",
+  "Nuts",
+  "Ardennes",
+  "war map",
+  "1944"
+ ],
+ "thumb": [
+  "ONE WORD:",
+  "*NUTS!*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:BG_Anthony_McAuliffe.jpg",
+ "links": [
+  {
+   "name": "U.S. Army: Battle of the Bulge",
+   "url": "https://www.army.mil/botb/index.html"
+  },
+  {
+   "name": "National Archives, Prologue: The Battle of the Bulge, 70 years later",
+   "url": "https://www.archives.gov/publications/prologue/2014/winter/battle-of-the-bulge-70-years"
+  },
+  {
+   "name": "National WWII Museum: The Battle of the Bulge",
+   "url": "https://www.nationalww2museum.org/war/articles/battle-bulge"
+  },
+  {
+   "name": "History.com: 8 things you may not know about the Battle of the Bulge",
+   "url": "https://www.history.com/news/8-things-you-may-not-know-about-the-battle-of-the-bulge"
+  },
+  {
+   "name": "History.com: The Battle of the Bulge",
+   "url": "https://www.history.com/news/battle-bulge-american-defeat-hitler"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "atlas",
+   "say": "Early on the morning of December sixteenth, nineteen forty four. A quiet, misty stretch of forest on the border of Belgium and Germany. |It's supposed to be a quiet part of the front. |Then, the Army's history says, more than two hundred thousand German troops come out of the *fog*.",
+   "base": "world",
+   "view": [
+    3.6,
+    49.3,
+    7.4,
+    51.4
+   ],
+   "held": [
+    {
+     "fill": [
+      "Germany"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       6.35,
+       50.75
+      ],
+      [
+       6.25,
+       50.45
+      ],
+      [
+       6.15,
+       50.15
+      ],
+      [
+       6.25,
+       49.85
+      ],
+      [
+       6.45,
+       49.65
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "arrow": [
+      [
+       6.6,
+       50.3
+      ],
+      [
+       6.0,
+       50.3
+      ],
+      [
+       5.5,
+       50.2
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Army, Battle of the Bulge",
+   "date": "Dec. 16, 1944",
+   "title": "The Ardennes"
+  },
+  {
+   "type": "card",
+   "say": "It became the biggest battle the U S Army has ever fought. And it was decided, in a lot of places, by small groups of men who refused to *move*.",
+   "lines": [
+    "The biggest battle",
+    "*the U.S. Army ever fought*"
+   ],
+   "source": "National WWII Museum, Battle of the Bulge"
+  },
+  {
+   "type": "title",
+   "say": "This is the Battle of the Bulge, on the map, from the U S Army and the National Archives.",
+   "text": "The Battle of the Bulge",
+   "line": "December 1944 to January 1945"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand the surprise, you have to understand how good things looked that December. |Chapter one. |The *gamble*.",
+   "number": 1,
+   "title": "The Gamble",
+   "line": "*Fall 1944*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "By late nineteen forty four, the Allies had pushed all the way to Germany's border. Germany's army in the west was on the *defensive*.",
+   "lines": [
+    "Germany",
+    "*on the defensive*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "But Hitler wasn't finished. He had other plans. The National Archives says he quietly moved troops and weapons from other fronts. |Getting ready for one last big *punch*.",
+   "lines": [
+    "One last",
+    "*punch*"
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "stat",
+   "say": "Even his own generals had doubts. History dot com says Field Marshal Walther Model reportedly gave the plan |no more than a ten percent chance of *success*.",
+   "kicker": "Model's odds",
+   "value": 10,
+   "suffix": "%",
+   "label": "chance of success, at most",
+   "tone": "red",
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "atlas",
+   "say": "Here was the plan. |Break through the Ardennes forest. |Race all the way to the port of Antwerp, in Belgium. |And split the British and American armies in two, the National World War Two Museum *says*.",
+   "base": "world",
+   "view": [
+    -2,
+    47.5,
+    10,
+    53
+   ],
+   "held": [
+    {
+     "fill": [
+      "Germany"
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      5.72,
+      50.0
+     ],
+     "label": "Ardennes"
+    },
+    {
+     "arrow": [
+      [
+       6.5,
+       50.3
+      ],
+      [
+       5.3,
+       50.6
+      ],
+      [
+       4.4,
+       51.22
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      4.4,
+      51.22
+     ],
+     "label": "Antwerp"
+    },
+    {
+     "text": [
+      3.0,
+      51.6
+     ],
+     "label": "Split the Allies"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National WWII Museum, Battle o"
+  },
+  {
+   "type": "card",
+   "say": "Why the Ardennes? The Army's history describes it as a seventy five mile stretch of front, with dense woods and few roads. |A quiet sector, where nobody expected a big *attack*.",
+   "lines": [
+    "Dense woods,",
+    "*few roads*"
+   ],
+   "source": "U.S. Army, Battle of the Bulge"
+  },
+  {
+   "type": "card",
+   "say": "And how did the Allies miss it? History dot com says their codebreakers were reading German radio traffic. But inside their own borders, the Germans mostly used *telephones*.",
+   "lines": [
+    "They used",
+    "*the phone*"
+   ],
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "list",
+   "say": "And who was holding it? The Army says just four American divisions. |Some brand new to combat. |Others worn out from heavy fighting, |sent to the quiet Ardennes to *rest*.",
+   "title": "Holding the Ardennes",
+   "points": [
+    "Four U.S. divisions",
+    "Some brand new to combat",
+    "Others sent there to rest"
+   ],
+   "source": "U.S. Army, Battle of the Bulge"
+  },
+  {
+   "type": "stat",
+   "say": "Against them, the Army's history says, came more than two hundred thousand German troops, and nearly |one thousand *tanks*.",
+   "kicker": "The German attack",
+   "value": 1000,
+   "label": "tanks, and 200,000+ troops",
+   "tone": "red",
+   "source": "U.S. Army, Battle of the Bulge"
+  },
+  {
+   "type": "chapter",
+   "say": "And on the morning of December sixteenth, it hit. |Chapter two. |The *breakthrough*.",
+   "number": 2,
+   "title": "Breakthrough",
+   "line": "*Dec. 16 to 20*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The National Archives says the attack surprised Allied troops and their commanders, all the way up to General Dwight Eisenhower *himself*.",
+   "lines": [
+    "Even Eisenhower",
+    "*was surprised*"
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "card",
+   "say": "And it moved fast. History dot com says within twenty four hours, German tanks had broken through the thin center of the line. |They're rolling west, toward the Meuse *River*.",
+   "lines": [
+    "Within 24 hours,",
+    "*a breakthrough*"
+   ],
+   "source": "History.com, how the Bulge was won"
+  },
+  {
+   "type": "stat",
+   "say": "One brand new American division got hit hardest. History dot com says the hundred and sixth had only arrived on December eleventh. Within days, two of its regiments were surrounded, and more than |six thousand eight hundred Americans were taken *prisoner*.",
+   "kicker": "The 106th Division",
+   "value": 6800,
+   "suffix": "+",
+   "label": "Americans taken prisoner",
+   "tone": "red",
+   "source": "History.com, how the Bulge was won"
+  },
+  {
+   "type": "card",
+   "say": "And part of it came down to a bad phone line. History dot com says the division's commander misunderstood a garbled call with his corps commander. |So he didn't pull his men back. |He kept them right where they *were*.",
+   "lines": [
+    "A bad",
+    "*phone line*"
+   ],
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "quote",
+   "say": "I've lost a division faster than any other commander in the U.S. Army.",
+   "text": "I've lost a division faster than any other commander in the U.S. Army.",
+   "by": "Maj. Gen. Alan W. Jones, 106th Infantry Division",
+   "reader": "man",
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "atlas",
+   "say": "And on the map, you can see where the name came from. |The German advance pushed a huge bend into the American lines. |A *bulge*.",
+   "base": "world",
+   "view": [
+    3.6,
+    49.3,
+    7.4,
+    51.4
+   ],
+   "held": [
+    {
+     "fill": [
+      "Germany"
+     ],
+     "tone": "red"
+    },
+    {
+     "line": [
+      [
+       6.35,
+       50.75
+      ],
+      [
+       6.25,
+       50.45
+      ],
+      [
+       6.15,
+       50.15
+      ],
+      [
+       6.25,
+       49.85
+      ],
+      [
+       6.45,
+       49.65
+      ]
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       6.35,
+       50.6
+      ],
+      [
+       5.9,
+       50.5
+      ],
+      [
+       5.3,
+       50.35
+      ],
+      [
+       4.95,
+       50.25
+      ],
+      [
+       5.2,
+       50.05
+      ],
+      [
+       5.75,
+       49.85
+      ],
+      [
+       6.2,
+       49.9
+      ],
+      [
+       6.3,
+       50.2
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "text": [
+      5.6,
+      50.25
+     ],
+     "label": "The Bulge"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National Archives, Prologue, 2",
+   "date": "Late Dec. 1944"
+  },
+  {
+   "type": "list",
+   "say": "That's literally how it got its name. But the National Archives says it's had more than one. |The Allies called it the Ardennes Counteroffensive. |The Germans called it Operation Watch on the Rhine. |And everybody else? The Battle of the Bulge, because of the *map*.",
+   "title": "One battle, three names",
+   "points": [
+    "Allies: Ardennes Counteroffensive",
+    "Germans: Watch on the Rhine",
+    "Everyone: the Battle of the Bulge"
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "card",
+   "say": "And they had a trick. History dot com says commando leader Otto Skorzeny sent English speaking German soldiers behind American lines, in captured U S uniforms and *jeeps*.",
+   "lines": [
+    "Germans in",
+    "*American uniforms*"
+   ],
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "card",
+   "say": "So American guards started quizzing everybody. Baseball. Movie stars. History dot com says one guard even held General Omar Bradley, because Bradley said Illinois's capital was Springfield. |The guard thought it was *Chicago*.",
+   "lines": [
+    "Illinois's capital?",
+    "*Springfield*"
+   ],
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "atlas",
+   "say": "And it turned brutal fast. |The National World War Two Museum says that on December seventeenth, near the Belgian town of Malmedy, a German unit overtook a group of American *prisoners*.",
+   "base": "world",
+   "view": [
+    3.6,
+    49.3,
+    7.4,
+    51.4
+   ],
+   "held": [
+    {
+     "fill": [
+      "Germany"
+     ],
+     "tone": "red"
+    },
+    {
+     "area": [
+      [
+       6.35,
+       50.6
+      ],
+      [
+       5.9,
+       50.5
+      ],
+      [
+       5.3,
+       50.35
+      ],
+      [
+       4.95,
+       50.25
+      ],
+      [
+       5.2,
+       50.05
+      ],
+      [
+       5.75,
+       49.85
+      ],
+      [
+       6.2,
+       49.9
+      ],
+      [
+       6.3,
+       50.2
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      6.03,
+      50.43
+     ],
+     "label": "Malmedy"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National WWII Museum, Battle o",
+   "date": "Dec. 17, 1944"
+  },
+  {
+   "type": "stat",
+   "say": "The museum says that in the massacre that followed, more than |eighty men were *murdered*.",
+   "kicker": "Malmedy, Dec. 17, 1944",
+   "value": 80,
+   "suffix": "+",
+   "label": "American prisoners murdered",
+   "tone": "red",
+   "source": "National WWII Museum, Battle of the Bulge"
+  },
+  {
+   "type": "atlas",
+   "say": "Two road junctions became everything. |St Vith, in the north. |And Bastogne, in the south. The Army says American tankers and paratroopers fought off attack after attack at *both*.",
+   "base": "world",
+   "view": [
+    3.6,
+    49.3,
+    7.4,
+    51.4
+   ],
+   "held": [
+    {
+     "fill": [
+      "Germany"
+     ],
+     "tone": "red"
+    },
+    {
+     "area": [
+      [
+       6.35,
+       50.6
+      ],
+      [
+       5.9,
+       50.5
+      ],
+      [
+       5.3,
+       50.35
+      ],
+      [
+       4.95,
+       50.25
+      ],
+      [
+       5.2,
+       50.05
+      ],
+      [
+       5.75,
+       49.85
+      ],
+      [
+       6.2,
+       49.9
+      ],
+      [
+       6.3,
+       50.2
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      6.13,
+      50.28
+     ],
+     "label": "St. Vith"
+    },
+    {
+     "pin": [
+      5.72,
+      50.0
+     ],
+     "label": "Bastogne"
+    },
+    {
+     "battle": [
+      5.72,
+      50.0
+     ],
+     "label": "Bastogne"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Army, Battle of the Bulge"
+  },
+  {
+   "type": "chapter",
+   "say": "And then Bastogne was cut off. Completely surrounded. |Chapter three. |*Nuts*.",
+   "number": 3,
+   "title": "Nuts!",
+   "line": "*Bastogne, December 1944*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "The National Archives says thousands of Allied troops were surrounded at Bastogne. Eisenhower had sent in the hundred and first Airborne Division, and other *units*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SC_329953_-_101st_Airborne_Division_on_the_road_between_Bastogne_and_Houffalize,_Belgium,_as_they_move_up_to_stem_German_drive._19_December,_1944._(52593814444).jpg",
+   "caption": "101st Airborne near Bastogne, Dec. 19, 1944",
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "photo",
+   "say": "And the weather? It's terrible. The Army's history describes fighting in deep snow *drifts*.",
+   "item": "https://commons.wikimedia.org/wiki/File:American_290th_Infantry_Regiment_infantrymen_fighting_in_snow_during_the_Battle_of_the_Bulge.jpg",
+   "caption": "Infantrymen in the snow, the Bulge",
+   "source": "U.S. Army, Battle of the Bulge"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says dense fog and snow kept Allied planes on the ground. No air support, no supply drops. |And thousands of Americans were treated for frostbite and trench *foot*.",
+   "lines": [
+    "Fog and snow,",
+    "*no planes*"
+   ],
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "quote",
+   "say": "Weather was a weapon the German army used with success.",
+   "text": "Weather was a weapon the German army used with success.",
+   "by": "Field Marshal Gerd von Rundstedt",
+   "reader": "man",
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "card",
+   "say": "Then, on December twenty second, the Germans sent a demand. Surrender, |or be *destroyed*.",
+   "lines": [
+    "Surrender,",
+    "*or else*"
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "photo",
+   "say": "The American commander in Bastogne was Brigadier General Anthony McAuliffe. And the National Archives says he'd answer with exactly one *word*.",
+   "item": "https://commons.wikimedia.org/wiki/File:BG_Anthony_McAuliffe.jpg",
+   "caption": "Brig. Gen. Anthony McAuliffe",
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "quote",
+   "say": "To the German Commander. Nuts!",
+   "text": "To the German Commander. Nuts!",
+   "by": "Brig. Gen. Anthony McAuliffe, Dec. 22, 1944",
+   "reader": "man",
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "card",
+   "say": "The National Archives notes the German officers weren't quite sure what that meant. |They took it as a no. They were *right*.",
+   "lines": [
+    "They took it",
+    "*as a no*"
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "photo",
+   "say": "So the men of Bastogne dug in and held. Cold, hungry, surrounded. |They'd even spend Christmas there, waiting to see if anybody could reach them in *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Brig._Gen._Anthony_McAuliffe_and_his_staff_gathered_inside_Bastogne's_Heintz_Barracks_for_Christmas_dinner_Dec._25th,_1944.jpg",
+   "caption": "McAuliffe's staff, Christmas 1944, Bastogne",
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "photo",
+   "say": "Then, on December twenty third, History dot com says, the skies finally cleared. And the planes came. |Bombers dropping supplies, right into *Bastogne*.",
+   "item": "https://commons.wikimedia.org/wiki/File:C-47_which_crash-landed_after_dropping_supplies_to_the_101st_Airborne_in_Bastogne.jpg",
+   "caption": "A C-47 downed after a Bastogne supply drop",
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "chapter",
+   "say": "Somebody was coming. And he was moving an entire army to get there. |Chapter four. |*Patton*.",
+   "number": 4,
+   "title": "Patton",
+   "line": "*Dec. 19 to 26*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "General George S Patton's Third Army had been facing east. The Army's history says it turned north and counterattacked |within *days*.",
+   "item": "https://commons.wikimedia.org/wiki/File:George_Smith_Patton_-_1944.jpg",
+   "caption": "Gen. George S. Patton",
+   "source": "U.S. Army, Battle of the Bulge"
+  },
+  {
+   "type": "stat",
+   "say": "That's not a small thing. The National Archives says Patton's Third Army was about |two hundred thirty thousand men. Turning that many soldiers around, in winter, almost *overnight*.",
+   "kicker": "Patton's Third Army",
+   "value": 230000,
+   "label": "men, turned north",
+   "tone": "gold",
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the move. |Third Army swung up from the south. |And the National Archives says its units broke through the German lines the day after *Christmas*.",
+   "base": "world",
+   "view": [
+    3.6,
+    49.3,
+    7.4,
+    51.4
+   ],
+   "held": [
+    {
+     "fill": [
+      "Germany"
+     ],
+     "tone": "red"
+    },
+    {
+     "area": [
+      [
+       6.35,
+       50.6
+      ],
+      [
+       5.9,
+       50.5
+      ],
+      [
+       5.3,
+       50.35
+      ],
+      [
+       4.95,
+       50.25
+      ],
+      [
+       5.2,
+       50.05
+      ],
+      [
+       5.75,
+       49.85
+      ],
+      [
+       6.2,
+       49.9
+      ],
+      [
+       6.3,
+       50.2
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      5.72,
+      50.0
+     ],
+     "label": "Bastogne"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       6.13,
+       49.61
+      ],
+      [
+       5.9,
+       49.8
+      ],
+      [
+       5.72,
+       50.0
+      ]
+     ],
+     "kind": "soldier",
+     "tone": "blue",
+     "count": 3,
+     "label": "Third Army"
+    },
+    {
+     "arrow": [
+      [
+       6.0,
+       49.6
+      ],
+      [
+       5.8,
+       49.85
+      ],
+      [
+       5.72,
+       50.0
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "date": "Dec. 26, 1944"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National Archives, Prologue, 2"
+  },
+  {
+   "type": "photo",
+   "say": "December twenty sixth. Bastogne was reached. The siege was broken. |And the men who'd answered nuts weren't alone *anymore*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SC_329954_-_General_Patton's_armored_forces_who_relieved_101st_Airborne_men_who_held_Bastogne_for_10_days,_begin_their_drive_beyond_Bastogne._(52593837999).jpg",
+   "caption": "Patton's armor, beyond Bastogne",
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "card",
+   "say": "But the battle wasn't over. Not even close. The Germans still held the bulge, and it'd take weeks of hard winter fighting to push them *back*.",
+   "lines": [
+    "Still",
+    "*weeks to go*"
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "stat",
+   "say": "And the Germans were running out of the one thing tanks can't do without. History dot com says Germany set aside nearly |five million gallons of fuel, but poor roads meant much of it never reached the *front*.",
+   "kicker": "German fuel, set aside",
+   "value": 5,
+   "suffix": "M",
+   "label": "gallons, much never arrived",
+   "tone": "red",
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "card",
+   "say": "And the Allies made sure it wouldn't end up in German tanks. History dot com says Allied troops burned or hauled away millions of gallons of their own *gas*.",
+   "lines": [
+    "Burned",
+    "*or hauled away*"
+   ],
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "stat",
+   "say": "In fact, History dot com says German infantry divisions were using about |fifty thousand horses to move their supplies. In nineteen forty *four*.",
+   "kicker": "German transport",
+   "value": 50000,
+   "label": "horses",
+   "tone": "gold",
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "chapter",
+   "say": "Pushing the bulge back flat cost more American lives than any other battle of the war. |Chapter five. |The *cost*.",
+   "number": 5,
+   "title": "The Cost",
+   "line": "*To January 25, 1945*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Army's history says the battle lasted about forty one days, from December sixteenth to January twenty fifth, nineteen forty *five*.",
+   "lines": [
+    "41 days",
+    "*of fighting*"
+   ],
+   "source": "U.S. Army, Battle of the Bulge"
+  },
+  {
+   "type": "stat",
+   "say": "And the size of it. The National World War Two Museum says more than |six hundred thousand American troops took part. It's still the largest battle ever fought by the U S *Army*.",
+   "kicker": "Americans in the battle",
+   "value": 600000,
+   "suffix": "+",
+   "label": "the largest in U.S. Army history",
+   "tone": "gold",
+   "source": "National WWII Museum, Battle of the Bulge"
+  },
+  {
+   "type": "bars",
+   "say": "And the cost. The National Archives says the U S suffered seventy five thousand casualties. |And about nineteen thousand Americans were killed, |more than in any other battle of the *war*.",
+   "title": "U.S. losses, per the National Archives",
+   "items": [
+    {
+     "label": "Casualties",
+     "value": 75000,
+     "tone": "gold"
+    },
+    {
+     "label": "Killed",
+     "value": 19276,
+     "tone": "red"
+    }
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "card",
+   "say": "And the Germans? The National Archives, citing the Army's Center of Military History, puts their casualties at eighty thousand to one hundred thousand *men*.",
+   "lines": [
+    "German losses:",
+    "*80,000 to 100,000*"
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "list",
+   "say": "History dot com says about twenty five hundred Black soldiers fought. |The nine hundred sixty ninth Field Artillery won a unit citation, the first for a Black outfit. |The seven sixty first, the first Black tank unit in combat, fought under *Patton*.",
+   "title": "Black soldiers at the Bulge",
+   "points": [
+    "About 2,500 took part",
+    "969th Field Artillery: a first citation",
+    "761st: first Black tanks in combat"
+   ],
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "card",
+   "say": "And as the fighting went on, several thousand more Black soldiers volunteered. |That's in an Army that wasn't officially desegregated until nineteen forty *eight*.",
+   "lines": [
+    "Volunteers,",
+    "*by the thousands*"
+   ],
+   "source": "History.com, 8 things about the Bulge"
+  },
+  {
+   "type": "quote",
+   "say": "undoubtedly the greatest American battle of the war",
+   "text": "undoubtedly the greatest American battle of the war",
+   "by": "Winston Churchill, on the Battle of the Bulge",
+   "reader": "man",
+   "source": "U.S. Army, Battle of the Bulge"
+  },
+  {
+   "type": "card",
+   "say": "By the end of January, the National Archives says, the Allies had taken back all the ground they'd lost.",
+   "lines": [
+    "All the ground",
+    "*taken back*"
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "timeline",
+   "say": "And from there, it was a matter of months. |January twenty fifth, nineteen forty five, the battle ends. |April thirtieth, Hitler's dead. |And on May eighth, the war in Europe is officially *over*.",
+   "title": "After the Bulge",
+   "events": [
+    {
+     "year": "Jan 25",
+     "text": "the battle ends"
+    },
+    {
+     "year": "Apr 30",
+     "text": "Hitler dies"
+    },
+    {
+     "year": "May 8",
+     "text": "war in Europe ends"
+    }
+   ],
+   "source": "National Archives, Prologue, 2014"
+  },
+  {
+   "type": "card",
+   "say": "So if your dad, or your grandfather, ever mentioned the Ardennes, or Bastogne, or a cold Christmas in Belgium. |Now you know what he lived *through*.",
+   "lines": [
+    "Bastogne,",
+    "*Christmas 1944*"
+   ]
+  }
+ ]
+}
