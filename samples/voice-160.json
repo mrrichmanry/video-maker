@@ -1,0 +1,85 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "voice speed check",
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Stick around, and you'll learn why September means seven, who invented resolutions, and how a fireworks ban gave us the *ball*.",
+   "lines": [
+    "September = 7?",
+    "*the ball?*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "We start about four thousand years ago, in a city you've heard of but probably never pictured having a party. |Chapter one. |Spring *first*.",
+   "number": 1,
+   "title": "Spring First",
+   "line": "*Babylon and Rome*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says New Year's celebrations go back some four thousand years, to ancient Babylon. And the Babylonians didn't pick January. |They picked the first new moon after the spring *equinox*.",
+   "lines": [
+    "Babylon",
+    "*first new moon of spring*"
+   ],
+   "source": "History.com, New Year's"
+  },
+  {
+   "type": "stat",
+   "say": "Which makes a lot of sense, if you think about it. Spring's when things start growing again. The festival was called Akitu. And it didn't last one night. |It lasted eleven *days*.",
+   "kicker": "Akitu festival",
+   "value": 11,
+   "suffix": " days",
+   "label": "a different ritual every day",
+   "tone": "gold",
+   "source": "History.com, New Year's"
+  },
+  {
+   "type": "list",
+   "say": "Here's the part you'll recognize. The Babylonians reportedly made promises to their gods at the new year. |Pay off your debts. |Return the farm tools you borrowed. |Sound *familiar*?",
+   "title": "The first resolutions",
+   "points": [
+    "Make a promise to the gods",
+    "Pay off your debts",
+    "Return borrowed farm tools"
+   ],
+   "source": "History.com, New Year's"
+  },
+  {
+   "type": "list",
+   "say": "And it doesn't stop there. October, |from octo, eight. |November, from novem, nine. |December, from decem, ten. They're all off by two, because January and February ended up *ahead* of them.",
+   "title": "Month names that lie",
+   "points": [
+    "September: seven",
+    "October: eight",
+    "November: nine",
+    "December: ten"
+   ],
+   "source": "Wikipedia, Roman calendar"
+  },
+  {
+   "type": "stat",
+   "say": "So what about winter? Under that old calendar, the year only had |three hundred four days. The rest of winter was just an unassigned span of days. Nobody bothered counting *them*.",
+   "kicker": "The first Roman year",
+   "value": 304,
+   "suffix": " days",
+   "label": "and winter didn't count",
+   "tone": "red",
+   "source": "Royal Observatory of Belgium, Roman and Julian calendars"
+  },
+  {
+   "type": "list",
+   "say": "Tradition credits a later king, Numa Pompilius, with filling that gap by adding two new months. |January |and *February*.",
+   "title": "Numa's two new months",
+   "points": [
+    "January",
+    "February"
+   ],
+   "source": "Wikipedia, Roman calendar"
+  }
+ ]
+}
