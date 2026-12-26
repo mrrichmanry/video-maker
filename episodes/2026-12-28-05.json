@@ -1,0 +1,729 @@
+{
+ "style": "clean",
+ "hook": "myth",
+ "title": "Three Mile Island: Five Days That Scared America",
+ "description": "At 4 a.m. on March 28, 1979, a stuck valve at Three Mile Island's Unit 2 set off the most serious accident in U.S. commercial nuclear power. More than half the core was destroyed or melted, about 140,000 people left, and the President came to see it. Yet the NRC says people nearby got an average extra dose of about 1 millirem. What really happened, day by day.",
+ "tags": [
+  "Three Mile Island",
+  "TMI",
+  "nuclear accident",
+  "1979",
+  "Pennsylvania",
+  "Jimmy Carter",
+  "Dick Thornburgh",
+  "70s history",
+  "nuclear power"
+ ],
+ "thumb": [
+  "5 DAYS",
+  "*OF FEAR*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Aerial_of_Three_Mile_Island_-_NARA_-_540012.tif",
+ "links": [
+  {
+   "name": "U.S. NRC: Backgrounder on the Three Mile Island accident",
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html"
+  },
+  {
+   "name": "History.com: Nuclear accident at Three Mile Island",
+   "url": "https://www.history.com/this-day-in-history/march-28/nuclear-accident-at-three-mile-island"
+  },
+  {
+   "name": "PBS American Experience: Dick Thornburgh and Three Mile Island",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/three-dick-thornburgh/"
+  },
+  {
+   "name": "Pennsylvania Historical and Museum Commission: Accident at Three Mile Island",
+   "url": "https://www.phmc.state.pa.us/portal/communities/documents/1946-1979/three-mile-island.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Say Three Mile Island, and a lot of people picture a nuclear disaster. Radiation everywhere. People getting sick. |But the government's own numbers tell a different *story*.",
+   "lines": [
+    "What really happened",
+    "*at Three Mile Island?*"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "stat",
+   "say": "The NRC says the two million people living around the plant got an average extra dose of about |one millirem. A chest X ray is about *six*.",
+   "kicker": "The average extra dose",
+   "value": 1,
+   "label": "millirem, about a sixth of a chest X-ray",
+   "tone": "teal",
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "photo",
+   "say": "And yet, History dot com says, more than half of the reactor's core was destroyed or melted. |So how can both of those things be *true*?",
+   "item": "https://commons.wikimedia.org/wiki/File:Three_Mile_Island_plant_from_Goldsboro,_Pennsylvania._-_NARA_-_540022.tif",
+   "caption": "Three Mile Island, seen from Goldsboro",
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "title",
+   "say": "This is what really happened at Three Mile Island, in March nineteen seventy *nine*.",
+   "text": "Three Mile Island: Five Days That Scared America",
+   "line": "March 28 to April 1, 1979"
+  },
+  {
+   "type": "chapter",
+   "say": "It started in the middle of the night, with something small. |Chapter one. |Four in the *morning*.",
+   "number": 1,
+   "title": "4 A.M.",
+   "line": "*Wednesday, March 28, 1979*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The plant's near Middletown, Pennsylvania, the NRC says. |And just a few miles up the river, there's the state capital. *Harrisburg*.",
+   "base": "us",
+   "view": [
+    -77.15,
+    39.95,
+    -76.35,
+    40.4
+   ],
+   "held": [
+    {
+     "fill": [
+      "Pennsylvania"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -76.731,
+      40.198
+     ],
+     "label": "Middletown"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -76.725,
+      40.153
+     ],
+     "label": "Three Mile Island"
+    },
+    {
+     "pin": [
+      -76.884,
+      40.264
+     ],
+     "label": "Harrisburg"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. NRC, Three Mile Island backgrounder",
+   "title": "Pennsylvania"
+  },
+  {
+   "type": "list",
+   "say": "At about four in the morning on Wednesday, March twenty eighth, something went wrong in Unit Two. The NRC says |the main feedwater pumps stopped. |A relief valve opened to let out pressure. |And then it got stuck *open*.",
+   "title": "Unit 2, 4 a.m.",
+   "points": [
+    "The feedwater pumps stop",
+    "A relief valve opens",
+    "It sticks open"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "card",
+   "say": "And here's what made it so much worse. The NRC says the instruments in the control room showed that valve as *closed*.",
+   "lines": [
+    "It said",
+    "*closed*"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "card",
+   "say": "There wasn't even an instrument that showed how much water was covering the core, the NRC says. |So the operators didn't realize they were losing cooling *water*.",
+   "lines": [
+    "Losing water,",
+    "*and nobody knew*"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "photo",
+   "say": "History dot com says the emergency cooling pumps kicked on automatically. |But the operators misread confusing readings, and shut the emergency water *off*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_of_Three_Mile_Island_-_NARA_-_540012.tif",
+   "caption": "Three Mile Island, from the air",
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "card",
+   "say": "It kept getting worse. The NRC says the big reactor coolant pumps started vibrating, so they were turned off. |And the emergency cooling flow was turned *down*.",
+   "lines": [
+    "Pumps off,",
+    "*cooling down*"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "stat",
+   "say": "So the core overheated. History dot com says that by the time the pumps were running again, |more than half the core had been destroyed or *melted*.",
+   "kicker": "The Unit 2 core",
+   "value": 50,
+   "suffix": "%+",
+   "label": "destroyed or molten",
+   "tone": "red",
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says the reactor had come within less than an hour of a complete *meltdown*.",
+   "lines": [
+    "Less than",
+    "*an hour*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the hard part started. Nobody could get a straight answer. |Chapter two. |The *confusion*.",
+   "number": 2,
+   "title": "The Confusion",
+   "line": "*March 28 and 29*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says news of the accident leaked out a little after eight that morning. |The utility, Metropolitan Edison, said no radiation had been detected off the plant's grounds. |But inspectors found slightly higher radiation nearby that same *day*.",
+   "lines": [
+    "No radiation,",
+    "*the utility said*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "stat",
+   "say": "Pennsylvania's governor, Dick Thornburgh, had been on the job for just |sixty eight days. PBS says he got the news that morning from Colonel Oran Henderson, head of the state's emergency *agency*.",
+   "kicker": "Gov. Dick Thornburgh",
+   "value": 68,
+   "label": "days in office",
+   "tone": "gold",
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "quote",
+   "say": "The minute I heard that there had been an accident at a nuclear facility, I knew we were in another dimension.",
+   "text": "The minute I heard that there had been an accident at a nuclear facility, I knew we were in another dimension.",
+   "by": "Gov. Dick Thornburgh, to PBS",
+   "reader": "man",
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "card",
+   "say": "PBS says the information he got from the plant, the utility and the NRC was often incomplete, contradictory and *confusing*.",
+   "lines": [
+    "Contradictory",
+    "*and confusing*"
+   ],
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "card",
+   "say": "On March twenty ninth, PBS says, Thornburgh told people there was no cause for alarm. |No reason to disrupt their daily routine. And he added *this*.",
+   "lines": [
+    "No cause",
+    "*for alarm*"
+   ],
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "quote",
+   "say": "virtually the entire last thirty six hours trying to separate fact from fiction about this situation",
+   "text": "virtually the entire last thirty six hours trying to separate fact from fiction about this situation",
+   "by": "Gov. Dick Thornburgh, March 29, 1979",
+   "reader": "man",
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "card",
+   "say": "His lieutenant governor, William Scranton, went to see the plant. PBS says he came back and reported that the problem seemed *fixable*.",
+   "lines": [
+    "It seemed",
+    "*fixable*"
+   ],
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, on Friday, things got scary. |Chapter three. |The *advisory*.",
+   "number": 3,
+   "title": "The Advisory",
+   "line": "*Friday, March 30, 1979*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "PBS says that the next day, a big release of radioactive gas was reported, and Washington recommended evacuating the area. |That report later turned out to be *overstated*.",
+   "lines": [
+    "A release,",
+    "*overstated*"
+   ],
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "card",
+   "say": "Then an air raid siren went off in Harrisburg. |Thornburgh remembered that moment for the rest of his *life*.",
+   "lines": [
+    "The siren",
+    "*in Harrisburg*"
+   ],
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "quote",
+   "say": "That siren was like a knife in my chest.",
+   "text": "That siren was like a knife in my chest.",
+   "by": "Gov. Dick Thornburgh, to PBS",
+   "reader": "man",
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "card",
+   "say": "On the advice of the NRC's chairman, Joseph Hendrie, PBS says, Thornburgh didn't order everyone out. |He made a narrower *call*.",
+   "lines": [
+    "A narrower",
+    "*call*"
+   ],
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "quote",
+   "say": "pregnant women and preschool age children to leave the area within a five mile radius",
+   "text": "pregnant women and preschool age children to leave the area within a five mile radius",
+   "by": "Gov. Dick Thornburgh's advisory, via History.com",
+   "reader": "man",
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "atlas",
+   "say": "Five miles. On the map, that's this circle around the plant. |And it takes in the town of *Middletown*.",
+   "base": "us",
+   "view": [
+    -77.15,
+    39.95,
+    -76.35,
+    40.4
+   ],
+   "held": [
+    {
+     "fill": [
+      "Pennsylvania"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -76.725,
+      40.153
+     ],
+     "label": "TMI"
+    },
+    {
+     "pin": [
+      -76.884,
+      40.264
+     ],
+     "label": "Harrisburg"
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       -76.6305,
+       40.153
+      ],
+      [
+       -76.63372000941568,
+       40.17176438076993
+      ],
+      [
+       -76.64316059934237,
+       40.18925
+      ],
+      [
+       -76.65817840917786,
+       40.20426524163602
+      ],
+      [
+       -76.67774999999999,
+       40.21578684177437
+      ],
+      [
+       -76.70054160023781,
+       40.22302962240595
+      ],
+      [
+       -76.725,
+       40.2255
+      ],
+      [
+       -76.74945839976218,
+       40.22302962240595
+      ],
+      [
+       -76.77225,
+       40.21578684177437
+      ],
+      [
+       -76.79182159082212,
+       40.20426524163602
+      ],
+      [
+       -76.80683940065762,
+       40.18925
+      ],
+      [
+       -76.8162799905843,
+       40.17176438076993
+      ],
+      [
+       -76.81949999999999,
+       40.153
+      ],
+      [
+       -76.8162799905843,
+       40.13423561923007
+      ],
+      [
+       -76.80683940065762,
+       40.116749999999996
+      ],
+      [
+       -76.79182159082212,
+       40.101734758363975
+      ],
+      [
+       -76.77225,
+       40.09021315822563
+      ],
+      [
+       -76.74945839976218,
+       40.082970377594044
+      ],
+      [
+       -76.725,
+       40.0805
+      ],
+      [
+       -76.70054160023781,
+       40.082970377594044
+      ],
+      [
+       -76.67774999999999,
+       40.09021315822563
+      ],
+      [
+       -76.65817840917786,
+       40.101734758363975
+      ],
+      [
+       -76.64316059934237,
+       40.116749999999996
+      ],
+      [
+       -76.63372000941568,
+       40.13423561923007
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -76.731,
+      40.198
+     ],
+     "label": "Middletown"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. PBS American Experience, Thornburgh",
+   "date": "March 30, 1979"
+  },
+  {
+   "type": "stat",
+   "say": "But a lot more people than that didn't wait around. PBS says that within days, about |one hundred forty thousand people left the *area*.",
+   "kicker": "Who left",
+   "value": 140000,
+   "label": "people, within days",
+   "tone": "red",
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says that same day, they found a hydrogen bubble inside the reactor. People nearby were told to stay indoors. |The state's history commission says worries about it hung on for days. Could it *explode*?",
+   "lines": [
+    "Could it",
+    "*explode?*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "card",
+   "say": "The NRC sent in one of its top people, Harold Denton, to oversee the company, and advise the officials in charge of public safety. |The state's history commission put it this *way*.",
+   "lines": [
+    "Harold",
+    "*Denton*"
+   ],
+   "source": "Pennsylvania Historical and Museum Commission"
+  },
+  {
+   "type": "quote",
+   "say": "Denton's technical expertise and unflappable manner finally provided an anchor in a sea of uncertainty.",
+   "text": "Denton's technical expertise and unflappable manner finally provided an anchor in a sea of uncertainty.",
+   "by": "Pennsylvania Historical and Museum Commission",
+   "reader": "woman",
+   "source": "Pennsylvania Historical and Museum Commission"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says the bubble had actually formed two days earlier, when exposed parts of the core reacted with superheated steam. |Some of that hydrogen even burned on the first day. It sounded like a ventilation door *closing*.",
+   "lines": [
+    "It sounded like",
+    "*a door closing*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "chapter",
+   "say": "And on Sunday, the President came to see it for himself. |Chapter four. |The *President*.",
+   "number": 4,
+   "title": "The President",
+   "line": "*Sunday, April 1, 1979*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On April first, History dot com says, Jimmy Carter visited the plant. |And he wasn't just any visitor. He'd been trained as a nuclear *engineer*.",
+   "lines": [
+    "A nuclear",
+    "*engineer*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says that back in the Navy, Carter had even helped take apart a damaged reactor, in *Canada*.",
+   "lines": [
+    "He'd done",
+    "*this before*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "photo",
+   "say": "PBS says Thornburgh toured the plant with him. They both hoped it'd lift people's spirits, at a time when nobody knew how this was going to *end*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Carter_leaving_Three_Mile_Island.jpg",
+   "caption": "Carter leaves Three Mile Island, April 1979",
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "card",
+   "say": "And that same day, History dot com says, experts agreed the hydrogen bubble wasn't in danger of exploding. |They bled the gas out slowly, as the reactor cooled *down*.",
+   "lines": [
+    "Not going",
+    "*to explode*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says Carter's visit helped calm the people who lived nearby, and the rest of the *country*.",
+   "lines": [
+    "A calmer",
+    "*country*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "stat",
+   "say": "And on April ninth, PBS says, Thornburgh felt confident enough to tell the pregnant women and young children they could come home. |*Twelve* days after it began.",
+   "kicker": "April 9, 1979",
+   "value": 12,
+   "label": "days after the accident",
+   "tone": "teal",
+   "source": "PBS American Experience, Thornburgh"
+  },
+  {
+   "type": "chapter",
+   "say": "So, how bad was it, really? |Chapter five. |The *aftermath*.",
+   "number": 5,
+   "title": "The Aftermath",
+   "line": "*1979 to 2019*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The NRC calls it the most serious accident in the history of U S commercial nuclear power. |But it says the radioactive releases were *small*.",
+   "lines": [
+    "Most serious,",
+    "*small releases*"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "bars",
+   "say": "Here's the NRC's comparison, in millirem. |The average extra dose for people nearby, about one. |A chest X ray, about six. |And the most anyone could've gotten, at the edge of the site, under a *hundred*.",
+   "title": "Radiation, in millirem, per the NRC",
+   "items": [
+    {
+     "label": "Average nearby",
+     "value": 1,
+     "tone": "teal"
+    },
+    {
+     "label": "A chest X-ray",
+     "value": 6,
+     "tone": "gold"
+    },
+    {
+     "label": "Site edge, under",
+     "value": 100,
+     "tone": "red"
+    }
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "card",
+   "say": "The NRC points to studies by Columbia University and the University of Pittsburgh. |Here's what they *found*.",
+   "lines": [
+    "What the",
+    "*studies found*"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "quote",
+   "say": "negligible effects on the physical health of individuals or the environment",
+   "text": "negligible effects on the physical health of individuals or the environment",
+   "by": "Columbia and Pittsburgh studies, via the NRC",
+   "reader": "woman",
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says workers inside the plant were exposed to unhealthy levels at the height of the crisis. |But no one outside was harmed, and no one *died*.",
+   "lines": [
+    "No one",
+    "*died*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "card",
+   "say": "The damage to trust wasn't small, though. History dot com says it badly eroded public faith in nuclear power. |And the state's history commission says applications for new plants fell *sharply*.",
+   "lines": [
+    "Trust,",
+    "*broken*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "list",
+   "say": "And the rules changed. The NRC says |plant design requirements got tougher. |Operator training was overhauled. |And every plant got at least two NRC inspectors on *site*.",
+   "title": "What changed after TMI",
+   "points": [
+    "Tougher design rules",
+    "New operator training",
+    "Two inspectors at every plant"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "card",
+   "say": "And the NRC says the industry set up its own watchdog, the Institute of Nuclear Power Operations. |Plants now have to tell the NRC about any significant *event*.",
+   "lines": [
+    "The industry's",
+    "*own watchdog*"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "stat",
+   "say": "And the NRC says its own operations center is now staffed |twenty four hours a day, every day of the year. Somebody's always on watch, in case it ever happens *again*.",
+   "kicker": "NRC Operations Center",
+   "value": 24,
+   "label": "hours a day, staffed",
+   "tone": "teal",
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "card",
+   "say": "The cleanup's first big step came in July nineteen eighty, the NRC says. About forty three thousand curies of krypton gas were vented, |and workers went inside the reactor building for the first *time*.",
+   "lines": [
+    "July 1980:",
+    "*the first entry*"
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "timeline",
+   "say": "And it took years. |In nineteen eighty four, the NRC says, crews lifted off the reactor's head. |In January nineteen ninety, the last of the fuel was out. |And in nineteen ninety three, they finished treating over two million gallons of contaminated *water*.",
+   "title": "Cleaning up Unit 2",
+   "events": [
+    {
+     "year": "1984",
+     "text": "the reactor head comes off"
+    },
+    {
+     "year": "1990",
+     "text": "fuel removal finished"
+    },
+    {
+     "year": "1993",
+     "text": "2.23 million gallons treated"
+    }
+   ],
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "stat",
+   "say": "And the bill kept coming. In nineteen ninety, the NRC says, the owner set up a plan to put |two hundred twenty nine million dollars in escrow, just to pay for taking the damaged reactor apart *someday*.",
+   "kicker": "Unit 2's future",
+   "value": 229,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "in escrow for teardown",
+   "tone": "gold",
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "card",
+   "say": "And the other reactor? History dot com says Unit One was shut down during the crisis, but wasn't damaged. |It ran again from nineteen eighty five, and the NRC says it closed for good in September two thousand *nineteen*.",
+   "lines": [
+    "Unit 1:",
+    "*closed in 2019*"
+   ],
+   "source": "History.com, Three Mile Island"
+  },
+  {
+   "type": "stat",
+   "say": "And Unit Two? It never ran again. The NRC says |ninety nine percent of its fuel has been removed. It's just sitting there, shut down for *good*.",
+   "kicker": "Unit 2 today",
+   "value": 99,
+   "suffix": "%",
+   "label": "of its fuel removed",
+   "tone": "teal",
+   "source": "NRC, Three Mile Island backgrounder"
+  },
+  {
+   "type": "card",
+   "say": "So was Three Mile Island a disaster? For the reactor, yes. More than half its core was ruined. |For the people around it, the NRC's numbers say the extra dose was a sixth of a chest X ray. |The fear spread farther than the *radiation*.",
+   "lines": [
+    "The fear spread",
+    "*farther*"
+   ]
+  }
+ ]
+}
