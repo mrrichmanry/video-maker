@@ -1,0 +1,663 @@
+{
+ "title": "Eggs Hit a Record $6.23 a Dozen. Here's What Really Happened.",
+ "style": "clean",
+ "hook": "number",
+ "description": "In March 2025, a dozen large eggs averaged a record $6.23 in the U.S. Using USDA and Bureau of Labor Statistics data, plus CDC records on bird flu, this follows the two waves of avian influenza that cost America nearly a hundred million laying hens, why prices jumped faster than supply fell, the crash of 2023, bird flu in dairy cows, the $8.53 wholesale record, USDA's $1 billion plan, and why eggs still aren't back to 2019 prices.",
+ "tags": [
+  "egg prices",
+  "bird flu",
+  "avian influenza",
+  "H5N1",
+  "inflation",
+  "grocery prices",
+  "USDA",
+  "economics",
+  "2025",
+  "food prices"
+ ],
+ "pronounce": {
+  "pullets": "pˈʊlɪts",
+  "biosecurity": "bˌaɪoʊsɪkjˈʊɹɪti"
+ },
+ "thumb": [
+  "$6.23",
+  "a Dozen"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0717).jpg",
+ "links": [
+  {
+   "name": "BLS: CPI average price data (eggs, grade A, large)",
+   "url": "https://www.bls.gov/charts/consumer-price-index/consumer-price-index-average-price-data.htm"
+  },
+  {
+   "name": "USDA ERS: Avian influenza drove egg prices to record highs in 2022",
+   "url": "https://www.ers.usda.gov/data-products/charts-of-note/105576"
+  },
+  {
+   "name": "USDA ERS: Wholesale egg prices tumble as supplies recover",
+   "url": "https://www.ers.usda.gov/data-products/charts-of-note/106845"
+  },
+  {
+   "name": "USDA ERS: Livestock, Dairy, and Poultry Outlook, March 2025",
+   "url": "https://www.ers.usda.gov/media/10705/ldp-m-369.pdf"
+  },
+  {
+   "name": "USDA ERS: Retail egg prices fall",
+   "url": "https://www.ers.usda.gov/data-products/charts-of-note/112677"
+  },
+  {
+   "name": "USDA: Up to $1 billion to combat avian flu",
+   "url": "https://www.usda.gov/about-usda/news/press-releases/2025/02/26/usda-invests-1-billion-combat-avian-flu-and-reduce-egg-prices"
+  },
+  {
+   "name": "USDA APHIS: Bird flu strategy update",
+   "url": "https://www.aphis.usda.gov/news/agency-announcements/secretary-rollins-provides-update-bird-flu-strategy-egg-prices-continue"
+  },
+  {
+   "name": "CDC: Avian influenza timeline, 2020s",
+   "url": "https://www.cdc.gov/bird-flu/avian-timeline/2020s.html"
+  },
+  {
+   "name": "CDC: Bird flu in wild birds",
+   "url": "https://www.cdc.gov/bird-flu/situation-summary/wildbirds.html"
+  },
+  {
+   "name": "USDA: HPAI and trade considerations",
+   "url": "https://www.usda.gov/sites/default/files/documents/2023aof-Padilla.pdf"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Six dollars and twenty three cents. The Bureau of Labor Statistics says that was the average price of a dozen large eggs in March twenty twenty five. |A *record*.",
+   "kicker": "A dozen eggs, March 2025",
+   "prefix": "$",
+   "value": 6.23,
+   "decimals": 2,
+   "label": "U.S. average, per BLS",
+   "tone": "red",
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "card",
+   "say": "In January twenty nineteen, it was a dollar fifty five. So what happened? Did the chickens go on strike? |Not exactly. The real answer has *wings*.",
+   "lines": [
+    "$1.55",
+    "*to $6.23*"
+   ],
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "photo",
+   "say": "It's a virus. Bird flu. And the U S D A says that since twenty twenty two, it's cost America tens of millions of egg laying *hens*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0717).jpg",
+   "caption": "Laying hens on a farm",
+   "source": "USDA ERS, egg outlooks, 2023 and 2025"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the great egg shortage, told with numbers from the U S D A and the Bureau of Labor Statistics.",
+   "text": "The Great Egg Shortage",
+   "line": "2022 to 2025"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you need to know how boring eggs used to be. Seriously boring. |Chapter one. |The *visitor*.",
+   "number": 1,
+   "title": "The Visitor",
+   "line": "*Before 2022*",
+   "mood": "light"
+  },
+  {
+   "type": "line",
+   "say": "Here's the price of a dozen eggs, from the Bureau of Labor Statistics. January twenty nineteen, a dollar fifty five. January twenty twenty one, about the same. Then January twenty three, almost five dollars. March twenty five, the record. And this fall, back near two *thirty*.",
+   "title": "Average price, dozen large eggs ($)",
+   "points": [
+    [
+     2019,
+     1.55
+    ],
+    [
+     2021,
+     1.47
+    ],
+    [
+     2023,
+     4.82
+    ],
+    [
+     2025,
+     6.23
+    ],
+    [
+     2026,
+     2.3
+    ]
+   ],
+   "min": 0,
+   "max": 7,
+   "decimals": 2,
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "card",
+   "say": "For years, the price barely moved. The B L S numbers sit under two dollars month after month. There's one blip, in April twenty twenty, the first spring of the pandemic, when it hit about two *dollars*. |Then it calmed right *down*.",
+   "lines": [
+    "Boring.",
+    "*On purpose.*"
+   ],
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "photo",
+   "say": "And why would it move? A hen lays an egg, somebody collects it, it goes in a carton, the carton goes in your fridge. For a long time, that was the whole exciting story of the *egg*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0729).jpg",
+   "caption": "Fresh eggs, USDA photo",
+   "source": "USDA photo"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, up in the sky, there's a different story. The C D C says wild water birds, like ducks, geese and swans, are natural hosts for bird flu viruses. |And most of them don't even look *sick*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mallard_Ducks_at_D_C_Booth_Historic_National_Fish_Hatchery_(51237316564).jpg",
+   "caption": "Mallards, natural hosts of bird flu",
+   "source": "CDC, Bird Flu in Wild Birds"
+  },
+  {
+   "type": "card",
+   "say": "Think of them as tiny, feathered delivery trucks. They don't feel sick, they don't slow down, and they definitely don't check whose farm they're flying *over*.",
+   "lines": [
+    "Feathered",
+    "*delivery trucks*"
+   ],
+   "source": "CDC, Bird Flu in Wild Birds"
+  },
+  {
+   "type": "photo",
+   "say": "Which is a problem, because they travel. A lot. Every spring and every fall, they migrate. And the C D C says that as infected birds migrate, the virus spreads to new places right along with *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Spring_Geese_Migration_Huron_Wetland_Management_District_(52777371329).jpg",
+   "caption": "Geese on spring migration, South Dakota",
+   "source": "CDC, Bird Flu in Wild Birds"
+  },
+  {
+   "type": "timeline",
+   "say": "Then, in twenty twenty two, it arrived. |January, the C D C says, wild birds, the first U S case since twenty sixteen. |February, a commercial turkey farm. |And that same month, the U S D A says, egg laying *hens*.",
+   "title": "How it arrived",
+   "events": [
+    {
+     "year": "Jan 2022",
+     "text": "Found in wild birds"
+    },
+    {
+     "year": "Feb 2022",
+     "text": "A turkey farm"
+    },
+    {
+     "year": "Feb 2022",
+     "text": "Egg-laying hens"
+    }
+   ],
+   "source": "CDC, Highlights in the History of Avian Influenza, 2020s; USDA ERS, Avian infl"
+  },
+  {
+   "type": "photo",
+   "say": "And this isn't a mild cold for a chicken. The flu is called highly pathogenic for a reason. Turkey flocks were hit hard too. |But for egg prices, the real damage came from what happened *next*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Turkey_populations_heavily_impacted_or_devastated_by_the_H5N1_avian_influenza_outbreak_-_1.jpg",
+   "caption": "Turkeys, one of the flocks hit by H5N1",
+   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+  },
+  {
+   "type": "chapter",
+   "say": "When a farm gets bird flu, it doesn't lose a few hens. It loses the whole barn. |Chapter two. |The first *wave*.",
+   "number": 2,
+   "title": "The First Wave",
+   "line": "*2022*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Here's how the U S D A counts the hens that've been lost. Some die from the disease. The rest are depopulated. That's the official word for putting down the whole flock, so the virus can't *spread*.",
+   "lines": [
+    "Lost to the virus,",
+    "*or to depopulation*"
+   ],
+   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+  },
+  {
+   "type": "bars",
+   "say": "Twenty twenty two came in two waves. |From February to June, the U S D A says, thirty point seven million hens were lost. |From September to December, another twelve point six *million*.",
+   "title": "Egg-laying hens lost in 2022 (millions)",
+   "items": [
+    {
+     "label": "Feb to June",
+     "value": 30.7,
+     "tone": "red"
+    },
+    {
+     "label": "Sept to Dec",
+     "value": 12.6,
+     "tone": "gold"
+    }
+   ],
+   "decimals": 1,
+   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+  },
+  {
+   "type": "stat",
+   "say": "Add it up, and that's more than |forty three million egg laying hens, gone in one year. That's a whole lot of omelets that never got *made*.",
+   "kicker": "Hens lost, 2022",
+   "value": 43,
+   "suffix": " million+",
+   "label": "per USDA ERS",
+   "tone": "red",
+   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+  },
+  {
+   "type": "photo",
+   "say": "Fewer hens means fewer eggs. That's just math. The U S D A says that by the last week of December, egg inventories were twenty nine percent lower than at the start of the year. |And then everybody started baking for the *holidays*.",
+   "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220921-AMS-RC-0039).jpg",
+   "caption": "Eggs on a grading line, Georgia, 2022",
+   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+  },
+  {
+   "type": "stat",
+   "say": "Here's what that did to the price. In the week before Christmas, the U S D A says, the average shell egg price was |two hundred sixty seven percent higher than at the start of the *year*.",
+   "kicker": "Week before Christmas",
+   "value": 267,
+   "suffix": "%",
+   "label": "higher than at the start of the year",
+   "tone": "red",
+   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+  },
+  {
+   "type": "card",
+   "say": "Now, hold on. Why did the price jump so much more than the supply fell? Think about how you buy eggs. You don't stop because they cost a dollar more. |You need them for the cake. So you just *pay*.",
+   "lines": [
+    "You still",
+    "*need the cake*"
+   ],
+   "source": "USDA ERS, Avian influenza outbreaks drove egg prices to record highs in 2022"
+  },
+  {
+   "type": "card",
+   "say": "And people got nervous for another reason. In April twenty twenty two, the C D C reported the first human case in the U S. Though it says that one may have been the virus contaminating someone's nose, rather than a real *infection*.",
+   "lines": [
+    "A first",
+    "*human case*"
+   ],
+   "source": "CDC, Highlights in the History of Avian Influenza, 2020s"
+  },
+  {
+   "type": "stat",
+   "say": "And the wholesale price, what stores pay farms, went through the roof. The U S D A says it hit |five dollars thirty seven a dozen in late December twenty twenty *two*.",
+   "kicker": "Wholesale, Dec. 2022",
+   "prefix": "$",
+   "value": 5.37,
+   "decimals": 2,
+   "label": "per dozen, per USDA ERS",
+   "tone": "red",
+   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+  },
+  {
+   "type": "photo",
+   "say": "Then the shelf price caught up. It's always a little late. The B L S says a dozen large eggs averaged four eighty two in January twenty twenty three. That's when people started noticing. |And started *joking*.",
+   "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220921-AMS-RC-0043).jpg",
+   "caption": "Cartons of eggs, Georgia, 2022",
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "card",
+   "say": "It didn't stop there. It even hit exports. A U S D A presentation says American shell egg exports were forty seven percent lower in twenty twenty two than the year before. |Fewer eggs at home meant fewer to *sell*.",
+   "lines": [
+    "Exports",
+    "*down 47%*"
+   ],
+   "source": "USDA, HPAI and Trade Considerations, 2023 Outlook Forum"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, almost as fast as it came, the shortage was over. Or was it? |Chapter three. |The *crash*.",
+   "number": 3,
+   "title": "The Crash",
+   "line": "*2023 to 2024*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Here's the good news for twenty twenty three. The U S D A says there were no new outbreaks reported that year, and the flock started growing *again*.",
+   "lines": [
+    "No new",
+    "*outbreaks*"
+   ],
+   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+  },
+  {
+   "type": "stat",
+   "say": "Watch what happened to the wholesale price. By the first week of May, the U S D A says, it had dropped to |eighty nine cents a dozen. From five thirty seven, in about four *months*.",
+   "kicker": "Wholesale, May 2023",
+   "prefix": "$",
+   "value": 0.89,
+   "decimals": 2,
+   "label": "per dozen, per USDA ERS",
+   "tone": "teal",
+   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+  },
+  {
+   "type": "card",
+   "say": "Part of that was the calendar. The U S D A says prices had a seasonal bump before Easter, and that egg demand usually levels off in summer, because people bake less. |Sorry, summer. Not your *season*.",
+   "lines": [
+    "Nobody bakes",
+    "*in July*"
+   ],
+   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+  },
+  {
+   "type": "stat",
+   "say": "By the end of June, the U S D A says, the wholesale price was a dollar twenty three. That's about |seventy seven percent below the highest weekly average of twenty twenty *two*.",
+   "kicker": "Below the 2022 high",
+   "value": 77,
+   "suffix": "%",
+   "label": "wholesale, late June 2023, per USDA",
+   "tone": "teal",
+   "source": "USDA ERS, Wholesale egg prices tumble as supplies recover, July 2023"
+  },
+  {
+   "type": "card",
+   "say": "So shelf prices dropped just as fast, right? Not quite. The U S D A says retail prices tend to lag behind wholesale ones, and they often stay high longer when wholesale prices *fall*.",
+   "lines": [
+    "Up like a rocket,",
+    "*down like a feather*"
+   ],
+   "source": "USDA ERS, Retail egg prices fall, following wholesale prices, June 2025"
+  },
+  {
+   "type": "photo",
+   "say": "It took a while, but they did come down. By August twenty twenty three, the B L S says, a dozen averaged about two dollars and four cents. Phew. |Back to *boring*.",
+   "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220922-AMS-RC-0009).jpg",
+   "caption": "An egg inspector at work, Georgia, 2022",
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "photo",
+   "say": "But the virus hadn't gone anywhere. In March twenty twenty four, the C D C says, bird flu was reported in dairy cows for the first time, on farms in Kansas and *Texas*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Cow_in_Stall_and_H5N1_Micrograph.jpg",
+   "caption": "A dairy cow, with an H5N1 micrograph",
+   "source": "CDC, Highlights in the History of Avian Influenza, 2020s"
+  },
+  {
+   "type": "card",
+   "say": "Cows. With bird flu. That's a sentence nobody's ready for. And the C D C reported the first case of the virus spreading from a cow to a person on April first. |And no, it wasn't an April Fools' *joke*.",
+   "lines": [
+    "Bird flu,",
+    "*in cows*"
+   ],
+   "source": "CDC, Highlights in the History of Avian Influenza, 2020s"
+  },
+  {
+   "type": "list",
+   "say": "Here's what the C D C reported that spring and summer. |April, a first person infected from a dairy cow. |May, two more cases in Michigan. |July, a fourth, in *Colorado*.",
+   "title": "Cases linked to dairy cows, 2024",
+   "points": [
+    "April: the first",
+    "May: two in Michigan",
+    "July: one in Colorado"
+   ],
+   "source": "CDC, Highlights in the History of Avian Influenza, 2020s"
+  },
+  {
+   "type": "card",
+   "say": "And all that time, the price of eggs was creeping back up. The B L S has it at two fifty two in January twenty twenty four, and over four dollars by December. |Then fall migration *hit*.",
+   "lines": [
+    "Creeping",
+    "*back up*"
+   ],
+   "source": "BLS, CPI average price data, eggs, grade A, large",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "If twenty twenty two was bad, the next winter was worse. Much worse. |Chapter four. |The second *wave*.",
+   "number": 4,
+   "title": "The Second Wave",
+   "line": "*Oct. 2024 to Mar. 2025*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The U S D A says that from mid October twenty twenty four to early March twenty twenty five, bird flu outbreaks led to the loss of |fifty point seven million laying *hens*.",
+   "kicker": "Laying hens lost",
+   "value": 50.7,
+   "decimals": 1,
+   "suffix": " million",
+   "label": "Oct. 2024 to Mar. 2025, per USDA",
+   "tone": "red",
+   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+  },
+  {
+   "type": "card",
+   "say": "Fifty point seven million, in about five months. That's more than the whole twenty twenty two disaster, squeezed into one *winter*.",
+   "lines": [
+    "One",
+    "*winter*"
+   ],
+   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025; USDA ERS, Avian infl"
+  },
+  {
+   "type": "photo",
+   "say": "And the young birds that were supposed to replace them? The U S D A says another one point eight million pullets were lost too. Pullets are the young hens, the next generation of egg *layers*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0668).jpg",
+   "caption": "Hens out in the field, USDA photo",
+   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+  },
+  {
+   "type": "stat",
+   "say": "So the flock shrank, and there wasn't a quick fix. On February first, twenty twenty five, the U S D A says, the country had |two hundred ninety one point five million table egg layers. Down almost six percent from a year *before*.",
+   "kicker": "Table egg layers, Feb. 1",
+   "value": 291.5,
+   "decimals": 1,
+   "suffix": " million",
+   "label": "down 5.8% from a year before",
+   "tone": "gold",
+   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+  },
+  {
+   "type": "stat",
+   "say": "And the wholesale price broke the old record. The U S D A says that on February twenty fifth, the New York wholesale price for large eggs hit |eight dollars fifty three a *dozen*.",
+   "kicker": "Wholesale, Feb. 25, 2025",
+   "prefix": "$",
+   "value": 8.53,
+   "decimals": 2,
+   "label": "per dozen, New York, per USDA",
+   "tone": "red",
+   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't the same everywhere. In late February, the U S D A said egg prices in California were sixty percent higher than in other *regions*.",
+   "lines": [
+    "California,",
+    "*60% higher*"
+   ],
+   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "Then came the shelf price. The B L S says a dozen averaged four ninety five in January, five ninety in February, and six twenty three in March. |That's our *record*.",
+   "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220921-AMS-RC0007).jpg",
+   "caption": "Weighing a carton, USDA grading, 2022",
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "card",
+   "say": "That's when eggs went from a grocery item to a national headache. Breakfast was suddenly a budget decision. |And the government stepped *in*.",
+   "lines": [
+    "A national",
+    "*headache*"
+   ],
+   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+  },
+  {
+   "type": "bars",
+   "say": "On February twenty sixth, the U S D A announced a plan worth up to a billion dollars. |Up to five hundred million for biosecurity. |Up to four hundred million in farmer relief. |And up to a hundred million for vaccines and *treatments*.",
+   "title": "USDA's plan, up to $1 billion ($ millions)",
+   "items": [
+    {
+     "label": "Biosecurity",
+     "value": 500,
+     "tone": "teal"
+    },
+    {
+     "label": "Farmer relief",
+     "value": 400,
+     "tone": "gold"
+    },
+    {
+     "label": "Vaccines",
+     "value": 100,
+     "tone": "ink"
+    }
+   ],
+   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+  },
+  {
+   "type": "share",
+   "say": "And here's the number that explains why biosecurity got the biggest slice. The U S D A says wild birds cause |eighty three percent of these bird flu *cases*.",
+   "title": "Bird flu cases caused by wild birds",
+   "value": 83,
+   "label": "per USDA, February 2025",
+   "tone": "red",
+   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+  },
+  {
+   "type": "card",
+   "say": "So the trick is keeping the ducks away from the chickens. And the U S D A says about a hundred fifty farms that followed its biosecurity steps had only one outbreak between *them*.",
+   "lines": [
+    "Keep the ducks",
+    "*away*"
+   ],
+   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+  },
+  {
+   "type": "card",
+   "say": "So the plan was to help farms seal up. The U S D A said it would pay up to seventy five percent of the cost of fixing a farm's riskiest weak spots, and send in twenty trained *epidemiologists*.",
+   "lines": [
+    "Up to 75%",
+    "*of the fix*"
+   ],
+   "source": "USDA, Up to $1 billion to combat avian flu, Feb. 26, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "And to fill the gap? Imports. The U S D A says egg and egg product imports came to three point eight million dozen in January, and more than a third of that came from *Mexico*.",
+   "item": "https://commons.wikimedia.org/wiki/File:AMS_EGG_Grading,_Egg_Tech_and_Poultry_Grading_GA_(20220922-AMS-RC-0040).jpg",
+   "caption": "Eggs on a processing line, Georgia, 2022",
+   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+  },
+  {
+   "type": "card",
+   "say": "For the whole year, the U S D A projected about sixty seven million dozen eggs in imports. That sounds like a lot. Spread across the whole country, it's more of a *patch* than a fix.",
+   "lines": [
+    "67 million",
+    "*dozen*"
+   ],
+   "source": "USDA ERS, Livestock, Dairy, and Poultry Outlook, March 2025"
+  },
+  {
+   "type": "chapter",
+   "say": "So eggs are cheap again now, right? Well. Sort of. |Chapter five. |The new *normal*.",
+   "number": 5,
+   "title": "The New Normal",
+   "line": "*2025 to now*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Then, finally, things didn't look so bad. The U S D A says the monthly wholesale price fell from eight twenty in February to three seventy four in April. |Retail followed, slowly, like it always *does*.",
+   "lines": [
+    "$8.20",
+    "*to $3.74*"
+   ],
+   "source": "USDA ERS, Retail egg prices fall, following wholesale prices, June 2025"
+  },
+  {
+   "type": "stat",
+   "say": "On the shelf, the U S D A says the average dozen fell to |five dollars and twelve cents in April. More than a dollar off the March peak. Still not *cheap*.",
+   "kicker": "Retail, April 2025",
+   "prefix": "$",
+   "value": 5.12,
+   "decimals": 2,
+   "label": "per dozen, per USDA ERS",
+   "tone": "gold",
+   "source": "USDA ERS, Retail egg prices fall, following wholesale prices, June 2025"
+  },
+  {
+   "type": "stat",
+   "say": "By June twenty sixth, twenty twenty five, the U S D A said wholesale egg prices had dropped |sixty four percent, and retail prices were down twenty seven percent from their *peak*.",
+   "kicker": "Wholesale price drop",
+   "value": 64,
+   "suffix": "%",
+   "label": "by June 2025, per USDA",
+   "tone": "teal",
+   "source": "USDA APHIS, Bird flu strategy update, June 26, 2025"
+  },
+  {
+   "type": "bars",
+   "say": "And it kept going. The B L S has a dozen at about three seventy eight in June, under three dollars by November, and around two thirty this *fall*.",
+   "title": "Dozen large eggs, average price ($)",
+   "items": [
+    {
+     "label": "Mar 2025",
+     "value": 6.23,
+     "tone": "red"
+    },
+    {
+     "label": "Jun 2025",
+     "value": 3.78,
+     "tone": "gold"
+    },
+    {
+     "label": "Nov 2025",
+     "value": 2.86,
+     "tone": "gold"
+    },
+    {
+     "label": "Nov 2026",
+     "value": 2.3,
+     "tone": "teal"
+    }
+   ],
+   "decimals": 2,
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "card",
+   "say": "But look closely. Two thirty is still a lot more than a dollar fifty five. Eggs got cheaper. |They just never quite got back to *boring*.",
+   "lines": [
+    "Cheaper.",
+    "*Not boring.*"
+   ],
+   "source": "BLS, CPI average price data, eggs, grade A, large"
+  },
+  {
+   "type": "photo",
+   "say": "Because the real cause hasn't gone anywhere. It's still out there. Flying south every fall, north every spring, looking perfectly healthy. Your egg prices basically depend on a duck you'll never *meet*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mallard_Lake_Andes_Wetland_Management_District_South_Dakota_(52372254169).jpg",
+   "caption": "A mallard, South Dakota",
+   "source": "CDC, Bird Flu in Wild Birds"
+  },
+  {
+   "type": "card",
+   "say": "So next time eggs get expensive, you'll know what to check. Not the grocery store. Not the farmer. |The *sky*.",
+   "lines": [
+    "Check",
+    "*the sky*"
+   ],
+   "source": "CDC, Bird Flu in Wild Birds"
+  },
+  {
+   "type": "title",
+   "say": "That was the great egg shortage. Two waves, nearly a hundred million hens, and one very expensive breakfast.",
+   "text": "The Great Egg Shortage",
+   "line": "2022 to 2025"
+  }
+ ]
+}
