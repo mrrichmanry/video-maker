@@ -158,6 +158,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-09.json | Polaroid: The Instant Picture and Its Long Goodbye | clean v1, company rise and fall, Wikipedia + Harvard Business School Baker Library (2) + WGBH + PBS NewsHour, 3 photos (Edwin Land LOC x2, MIT Museum SX-70 CC0), hook: question | rendering | | |
 | episodes/2026-12-28-10.json | D-Day: The Storm, the Beaches and the Note in Ike's Wallet | clean v1 + atlas maps (4), WWII, National WWII Museum + National Archives (2) + UK National Archives + ABMC (2) + NPR + History.com (2), 7 NARA/Army/Navy/Coast Guard photos, hook: scene | rendering | | |
 | episodes/2026-12-28-11.json | Silver Thursday: The Brothers Who Bet Billions on Silver | clean v1 + atlas map (1), market history, Wikipedia + ABA Journal + Fortune 1980 + Christian Science Monitor 1980 + Financial Advisor, 2 photos (silver bar PD, Volcker PD), hook: number | rendering | | |
+| episodes/2026-12-28-12.json | Able Archer 83: The War Game That Scared Moscow | clean v1 + atlas maps (4), Cold War, National Security Archive (2) + Wikipedia + CIA CSI, 5 photos (USAF report, Su-24 DoD, Perroots USAF, Reagan White House x2), hook: myth | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.

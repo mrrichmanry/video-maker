@@ -1,0 +1,747 @@
+{
+ "style": "clean",
+ "hook": "myth",
+ "title": "Able Archer 83: The War Game That Scared Moscow",
+ "description": "In November 1983, a NATO war game rehearsed the steps to nuclear war, and the Soviet Union put nuclear-capable forces on alert. Operation RYaN, KAL 007, Stanislav Petrov, the exercise itself, the officer who chose to wait, and the secret report that took 25 years to come out.",
+ "tags": [
+  "Able Archer 83",
+  "Cold War",
+  "1983",
+  "nuclear war",
+  "Reagan",
+  "Soviet Union",
+  "NATO",
+  "Cold War history",
+  "declassified"
+ ],
+ "thumb": [
+  "NUCLEAR WAR,",
+  "*ALMOST*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Able_Archer_83_After_Action_Report.jpg",
+ "links": [
+  {
+   "name": "National Security Archive: The Able Archer war scare declassified (PFIAB report)",
+   "url": "https://nsarchive2.gwu.edu/nukevault/ebb533-The-Able-Archer-War-Scare-Declassified-PFIAB-Report-Released/"
+  },
+  {
+   "name": "National Security Archive: Inside Able Archer 83",
+   "url": "https://nsarchive.gwu.edu/briefing-book/foia/2016-12-06/inside-able-archer-83-nuclear-war-game-put-us-soviet-relations-hair"
+  },
+  {
+   "name": "Wikipedia: Able Archer 83",
+   "url": "https://en.wikipedia.org/wiki/Able_Archer"
+  },
+  {
+   "name": "CIA Center for the Study of Intelligence: A Cold War Conundrum",
+   "url": "https://www.cia.gov/resources/csi/books-monographs/a-cold-war-conundrum"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Ask most people when the world came closest to nuclear war, and they'll say Cuba, nineteen sixty two. |But there's another answer, and for years it was *classified*.",
+   "lines": [
+    "Not",
+    "*Cuba*"
+   ]
+  },
+  {
+   "type": "quote",
+   "say": "the most dangerous Soviet American confrontation since the Cuban Missile Crisis",
+   "text": "the most dangerous Soviet American confrontation since the Cuban Missile Crisis",
+   "by": "The National Security Agency, on 1983",
+   "reader": "man",
+   "source": "National Security Archive, Inside Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "It happened in November nineteen eighty three, during a NATO war game. |And most Americans didn't hear about it for *decades*.",
+   "lines": [
+    "November",
+    "*1983*"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Able Archer eighty three. The war game that almost wasn't a *game*.",
+   "text": "Able Archer 83: The War Game That Scared Moscow",
+   "line": "1981 to 2015"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts two years earlier, in Moscow. |Chapter one. |The *fear*.",
+   "number": 1,
+   "title": "The Fear",
+   "line": "*1981 to 1983*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The CIA's own history says that in nineteen eighty one, Soviet intelligence went on alert. |They were watching for signs that America was getting ready for a surprise nuclear *attack*.",
+   "lines": [
+    "On",
+    "*alert*"
+   ],
+   "source": "CIA, A Cold War Conundrum"
+  },
+  {
+   "type": "card",
+   "say": "They even gave the whole effort a name. The National Security Archive says it was called RYaN, |a Russian acronym for nuclear missile *attack*.",
+   "lines": [
+    "Operation",
+    "*RYaN*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "stat",
+   "say": "And the Archive says the Soviets built a computer model to track it, using |forty thousand weighted *factors*.",
+   "kicker": "Operation RYaN",
+   "value": 40000,
+   "label": "weighted factors",
+   "tone": "teal",
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "The Archive says that by nineteen eighty four, that model figured Soviet power was down to forty five percent of America's. |And that scared *them*.",
+   "lines": [
+    "45%",
+    "*of America*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "And the Soviets weren't just watching. The Archive says their military buying went up five to ten percent in nineteen eighty *three*.",
+   "lines": [
+    "Up 5 to 10%",
+    "*in 1983*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "quote",
+   "say": "a potentially lethal combination of Reaganite rhetoric and Soviet paranoia",
+   "text": "a potentially lethal combination of Reaganite rhetoric and Soviet paranoia",
+   "by": "Oleg Gordievsky, on what drove RYaN",
+   "reader": "man",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "That's Oleg Gordievsky, and he'd know. The Archive says he was a British spy inside Soviet intelligence. |Remember that name. He's going to come back *later*.",
+   "lines": [
+    "Oleg",
+    "*Gordievsky*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came nineteen eighty three, one of the tensest years of the Cold War. |Chapter two. |The *year*.",
+   "number": 2,
+   "title": "The Year",
+   "line": "*1983*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On March twenty third, Wikipedia says, President Reagan announced the Strategic Defense Initiative. |A plan to shoot down missiles in *flight*.",
+   "lines": [
+    "Star",
+    "*Wars*"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "quote",
+   "say": "inventing new plans on how to unleash a nuclear war in the best way, with the hope of winning it",
+   "text": "inventing new plans on how to unleash a nuclear war in the best way, with the hope of winning it",
+   "by": "Soviet leader Yuri Andropov, on the plan",
+   "reader": "man",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "atlas",
+   "say": "Then, on September first, Wikipedia says, a Soviet fighter shot down Korean Air Lines Flight double oh seven, |over the Sea of *Japan*.",
+   "base": "world",
+   "view": [
+    125,
+    38,
+    152,
+    52
+   ],
+   "held": [
+    {
+     "fill": [
+      "Russia"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Japan"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      141.3,
+      46.6
+     ],
+     "label": "KAL 007"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Able Archer 83",
+   "date": "Sept. 1, 1983"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says all |two hundred sixty nine people on board were killed. Including a U S congressman, Larry *McDonald*.",
+   "kicker": "KAL 007",
+   "value": 269,
+   "label": "people killed",
+   "tone": "red",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "Twenty five days later, on September twenty sixth, Wikipedia says, a Soviet warning system reported an American missile launch. |An officer named Stanislav Petrov decided it was a *malfunction*.",
+   "lines": [
+    "A false",
+    "*alarm*"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "He was right. Wikipedia says the ground radars hadn't picked up any *launches*. There weren't any missiles. It was the system, not America.",
+   "lines": [
+    "He was",
+    "*right*"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "photo",
+   "say": "And on October tenth, Wikipedia says, Reagan watched a TV movie about nuclear war, called The Day After. |He wrote about it in his *diary*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Ronald_Reagan_on_The_Oval_Office_Patio_(cropped).jpg",
+   "caption": "President Ronald Reagan",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "quote",
+   "say": "left me greatly depressed",
+   "text": "left me greatly depressed",
+   "by": "Ronald Reagan's diary, on The Day After",
+   "reader": "man",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "chapter",
+   "say": "So that's where things stood that fall. An airliner shot down, a false alarm, and a president depressed by a TV movie. And then NATO started a war game. |Chapter three. |The *exercise*.",
+   "number": 3,
+   "title": "The Exercise",
+   "line": "*November 7 to 11, 1983*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says Able Archer eighty three ran from November seventh to eleventh. |It was run from NATO's headquarters in Belgium, |with war rooms in London, |and *Washington*.",
+   "base": "world",
+   "view": [
+    -95,
+    25,
+    45,
+    62
+   ],
+   "held": [
+    {
+     "fill": [
+      "United States of America",
+      "United Kingdom",
+      "Belgium"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      3.98,
+      50.5
+     ],
+     "label": "NATO HQ, Belgium"
+    },
+    {
+     "pin": [
+      -0.13,
+      51.5
+     ],
+     "label": "London"
+    },
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Able Archer 83",
+   "date": "Nov. 7, 1983"
+  },
+  {
+   "type": "photo",
+   "say": "It was a practice run, and nobody fired a real shot. The Archive says NATO used it to rehearse the steps for releasing nuclear weapons in wartime. |It was part of a bigger set of exercises called Autumn *Forge*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Able_Archer_83_After_Action_Report.jpg",
+   "caption": "The Able Archer 83 after action report",
+   "source": "National Security Archive, Inside Able Archer 83"
+  },
+  {
+   "type": "list",
+   "say": "But this one was different, Wikipedia says. |It used a new coded message format. |It had stretches of radio silence. |And heads of government were part of *it*.",
+   "title": "What was new",
+   "points": [
+    "A new coded message format",
+    "Radio silences",
+    "Heads of government taking part"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Margaret Thatcher and West Germany's Helmut Kohl both took part. |Reagan was supposed to join in too. His national security adviser said *no*.",
+   "lines": [
+    "Reagan",
+    "*stayed out*"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Vice President George Bush and Defense Secretary Caspar Weinberger had planned to take part too. |They didn't, *either*.",
+   "lines": [
+    "Bush and",
+    "*Weinberger*"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "quote",
+   "say": "These war games brought home to anybody the fantastically horrible events that would surround such a scenario.",
+   "text": "These war games brought home to anybody the fantastically horrible events that would surround such a scenario.",
+   "by": "Caspar Weinberger, on a 1983 briefing",
+   "reader": "man",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "timeline",
+   "say": "And the make believe war in the scenario got worse every day. The Archive says that on November eighth, |NATO asked for limited use of nuclear weapons, for the next day. |And by November eleventh, it carried out a second round of nuclear *strikes*.",
+   "title": "The war game, on paper",
+   "events": [
+    {
+     "year": "Nov. 8",
+     "text": "NATO asks for nukes"
+    },
+    {
+     "year": "Nov. 9",
+     "text": "first limited use"
+    },
+    {
+     "year": "Nov. 11",
+     "text": "a second round"
+    }
+   ],
+   "source": "National Security Archive, Inside Able Archer 83"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that on paper, the war game climbed all the way to |DEFCON one. That's the top of the scale. There's nothing *after* it.",
+   "kicker": "In the war game",
+   "value": 1,
+   "label": "DEFCON level, simulated",
+   "tone": "red",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "atlas",
+   "say": "And Wikipedia, citing the NSA, says there was a real airlift too. |About one hundred seventy flights, flown under radio silence, carrying nineteen thousand American soldiers to *Europe*.",
+   "base": "world",
+   "view": [
+    -95,
+    25,
+    45,
+    62
+   ],
+   "held": [
+    {
+     "fill": [
+      "United States of America"
+     ],
+     "tone": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       -40,
+       50
+      ],
+      [
+       3.98,
+       50.5
+      ]
+     ],
+     "tone": "blue"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Able Archer 83",
+   "date": "November 1983"
+  },
+  {
+   "type": "chapter",
+   "say": "But on the other side of the Iron Curtain, it didn't look like a game. |Chapter four. |The *response*.",
+   "number": 4,
+   "title": "The Response",
+   "line": "*November 1983*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The Archive says that from November fourth to the tenth, the Soviets stopped almost all their regular flights. |Only intelligence flights kept *going*.",
+   "lines": [
+    "Grounded,",
+    "*almost all*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "stat",
+   "say": "And the PFIAB report says there were more than |thirty six Soviet spy flights during the exercise. It says nobody'd seen anything like it *before*.",
+   "kicker": "Soviet intel flights",
+   "value": 36,
+   "suffix": "+",
+   "label": "unprecedented",
+   "tone": "red",
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says Soviet air units in East Germany and Poland were put on alert. |And the Archive says nuclear capable bombers had been sent to East Germany, Poland and *Hungary*.",
+   "base": "world",
+   "view": [
+    -12,
+    40,
+    45,
+    62
+   ],
+   "held": [
+    {
+     "fill": [
+      "Poland",
+      "Hungary",
+      "Czechia",
+      "Slovakia",
+      "Romania",
+      "Bulgaria"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Russia",
+      "Belarus",
+      "Ukraine"
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      13.4,
+      52.52
+     ],
+     "label": "East Germany"
+    },
+    {
+     "pin": [
+      3.98,
+      50.5
+     ],
+     "label": "NATO HQ"
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "Poland",
+      "Hungary"
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Able Archer 83",
+   "date": "Nov. 1983"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says the Soviet Fourth Air Army started loading nuclear warheads onto combat *planes*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Su-24_Fencer_left_side.jpg",
+   "caption": "A Soviet Su-24 bomber",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "list",
+   "say": "And the Archive says Warsaw Pact nuclear weapons were moved by helicopter. |Out of storage. |And out to the units that would use *them*.",
+   "title": "Moved by helicopter",
+   "points": [
+    "Out of storage",
+    "To the units that would use them"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "And for the first time, the Archive says, nuclear capable artillery was sent to front line units facing *NATO*.",
+   "lines": [
+    "For the",
+    "*first time*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Gordievsky later reported a flash telegram from Moscow, on November eighth or ninth. |It said American bases were on *alert*.",
+   "lines": [
+    "A flash",
+    "*telegram*"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "quote",
+   "say": "There is little doubt in our minds that the Soviets were genuinely worried by Able Archer",
+   "text": "There is little doubt in our minds that the Soviets were genuinely worried by Able Archer",
+   "by": "President's Foreign Intelligence Advisory Board, 1990",
+   "reader": "woman",
+   "source": "National Security Archive, Inside Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "The same report says the Warsaw Pact's reaction had no parallel, in its *scale*.",
+   "lines": [
+    "No",
+    "*parallel*"
+   ],
+   "source": "National Security Archive, Inside Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "Now think about that. The Archive says a CIA estimate later that decade found that if the Soviets ever had convincing evidence America was about to launch, |they'd try to strike *first*.",
+   "lines": [
+    "They'd strike",
+    "*first*"
+   ],
+   "source": "National Security Archive, Inside Able Archer 83"
+  },
+  {
+   "type": "chapter",
+   "say": "So why didn't it get any worse? A lot of it may come down to one American officer. |Chapter five. |The *officer*.",
+   "number": 5,
+   "title": "The Officer",
+   "line": "*Lt. Gen. Leonard Perroots*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "His name was Lieutenant General Leonard Perroots, the Air Force's top intelligence officer in Europe, the Archive says. |And he saw the Soviet moves *happening*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ltg_perroots.jpg",
+   "caption": "Lt. Gen. Leonard Perroots",
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "The normal move would've been to raise NATO's alert level too. |But Wikipedia says Perroots advised against it. He said wait until the exercise was *over*.",
+   "lines": [
+    "He",
+    "*waited*"
+   ],
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "If both sides had kept raising their alerts, nobody can say where it would've stopped. |Perroots didn't take that *step*.",
+   "lines": [
+    "One step",
+    "*not taken*"
+   ]
+  },
+  {
+   "type": "quote",
+   "say": "acted correctly out of instinct, not informed guidance",
+   "text": "acted correctly out of instinct, not informed guidance",
+   "by": "PFIAB report, on Perroots",
+   "reader": "woman",
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "The report called his choice fortunate, if ill informed. |Because nobody had told him how scared Moscow really *was*.",
+   "lines": [
+    "Fortunate,",
+    "*if ill-informed*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "stat",
+   "say": "In fact, the Archive says the Defense Intelligence Agency didn't even report the Soviet stand down until |a week after it *started*.",
+   "kicker": "A late warning",
+   "value": 7,
+   "suffix": " days",
+   "label": "before it was reported",
+   "tone": "red",
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "And the CIA's own estimate in nineteen eighty four, the Archive says, played down the *danger*.",
+   "lines": [
+    "Played",
+    "*down*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, just like that, it was over. But the story stayed secret for a very long time. |Chapter six. |The *secret*.",
+   "number": 6,
+   "title": "The Secret",
+   "line": "*1983 to 2015*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On November eighteenth, a week after the exercise ended, the Archive says, Reagan wrote in his journal that the Soviets seemed paranoid about being *attacked*.",
+   "lines": [
+    "Paranoid",
+    "*about an attack*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "quote",
+   "say": "Many people at the top of the Soviet hierarchy were genuinely afraid of America and Americans.",
+   "text": "Many people at the top of the Soviet hierarchy were genuinely afraid of America and Americans.",
+   "by": "Ronald Reagan, in his memoir",
+   "reader": "man",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "quote",
+   "say": "I don't see how they could believe that, but it's something to think about.",
+   "text": "I don't see how they could believe that, but it's something to think about.",
+   "by": "Ronald Reagan, on the Soviet reaction",
+   "reader": "man",
+   "source": "Wikipedia, Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "In June nineteen eighty four, the Archive says, CIA director William Casey sent a memo about a rather stunning array of warning signs. |And Reagan called the whole thing really *scary*.",
+   "lines": [
+    "Really",
+    "*scary*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "quote",
+   "say": "Do you think Soviet leaders really fear us, or is all the huffing and puffing just part of their propaganda?",
+   "text": "Do you think Soviet leaders really fear us, or is all the huffing and puffing just part of their propaganda?",
+   "by": "Ronald Reagan, to Ambassador Arthur Hartman",
+   "reader": "man",
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "photo",
+   "say": "And Gordievsky? The Archive says he's the British spy who revealed how dangerous Able Archer had been. |Reagan met him in nineteen eighty *seven*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Reagan_and_Gordievsky.jpg",
+   "caption": "Reagan meets Gordievsky, 1987",
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "timeline",
+   "say": "The full story took decades to come out. |In nineteen ninety, a secret report for the president. |In two thousand four, the National Security Archive asked for it. |And in two thousand fifteen, it was finally *released*.",
+   "title": "The secret report",
+   "events": [
+    {
+     "year": "1990",
+     "text": "PFIAB report written"
+    },
+    {
+     "year": "2004",
+     "text": "FOIA request filed"
+    },
+    {
+     "year": "2015",
+     "text": "finally released"
+    }
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "The Archive says it took a twelve year fight to get it. |And it had been stamped top secret, umbra, gamma, and a whole string of other code *words*.",
+   "lines": [
+    "Top",
+    "*secret*"
+   ],
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "quote",
+   "say": "especially grave error",
+   "text": "especially grave error",
+   "by": "The PFIAB report, on assuming Moscow thought like America",
+   "reader": "woman",
+   "source": "National Security Archive, PFIAB report"
+  },
+  {
+   "type": "card",
+   "say": "And the Archive says one Soviet marshal, Sergei Akhromeyev, said in nineteen ninety that he didn't even remember Able *Archer*.",
+   "lines": [
+    "He didn't",
+    "*remember*"
+   ],
+   "source": "National Security Archive, Inside Able Archer 83"
+  },
+  {
+   "type": "list",
+   "say": "He told the interviewer the Soviets worried more about two other NATO exercises. |One called Autumn Forge. |And one called *Reforger*.",
+   "title": "What worried Moscow more",
+   "points": [
+    "Autumn Forge",
+    "Reforger"
+   ],
+   "source": "National Security Archive, Inside Able Archer 83"
+  },
+  {
+   "type": "card",
+   "say": "So in the fall of nineteen eighty three, a practice war looked real enough to scare Moscow. |And one officer's choice to wait may be part of why it stayed a *practice*.",
+   "lines": [
+    "It stayed",
+    "*a practice*"
+   ]
+  }
+ ]
+}
