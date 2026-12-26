@@ -1,0 +1,585 @@
+{
+ "style": "clean",
+ "hook": "flashforward",
+ "title": "New Coke: The 79 Days America Revolted",
+ "description": "On April 23, 1985, Coca-Cola changed its formula for the first time in 99 years. Seventy-nine days later, after more than 40,000 angry calls and letters, protest groups and late-night jokes, the original came back as Coca-Cola Classic. The Pepsi Challenge, Project Kansas, nearly 200,000 taste tests, and why the research missed what people really felt.",
+ "tags": [
+  "New Coke",
+  "Coca-Cola",
+  "1985",
+  "Pepsi Challenge",
+  "Coca-Cola Classic",
+  "cola wars",
+  "marketing history",
+  "80s nostalgia",
+  "business history"
+ ],
+ "thumb": [
+  "79 DAYS",
+  "*THAT FAILED*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Newcokebottle2.jpg",
+ "links": [
+  {
+   "name": "The Coca-Cola Company: New Coke, the most memorable marketing blunder ever?",
+   "url": "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
+  },
+  {
+   "name": "History.com: Why Coca-Cola's New Coke flopped",
+   "url": "https://www.history.com/news/why-coca-cola-new-coke-flopped"
+  },
+  {
+   "name": "History.com: The cola wars and New Coke",
+   "url": "https://www.history.com/articles/cola-wars-pepsi-new-coke-failure"
+  },
+  {
+   "name": "Wikipedia: New Coke",
+   "url": "https://en.wikipedia.org/wiki/New_Coke"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "July eleventh, nineteen eighty five. General Hospital is on TV. And Wikipedia says ABC's Peter Jennings cuts in, with a special bulletin. Not a war. Not an election. |It's about a *soda*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Peter_Jennings_in_2002.jpg",
+   "caption": "ABC News anchor Peter Jennings",
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "stat",
+   "say": "Seventy nine days earlier, Coca Cola had changed the most famous drink on Earth. |Seventy nine *days*. That's how long it took America to make them change it back.",
+   "kicker": "New Coke, 1985",
+   "value": 79,
+   "label": "days",
+   "tone": "red",
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of New Coke, from the Coca Cola Company's own history, and the people who were *there*.",
+   "text": "New Coke: The 79 Days America Revolted",
+   "line": "April to July 1985"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand why they did it, you have to go back a few years. |Chapter one. |The *problem*.",
+   "number": 1,
+   "title": "The Problem",
+   "line": "*1945 to 1983*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Coca Cola had been around since eighteen eighty six. History dot com says the sweetener changed over the years, from cane sugar to beet sugar to corn syrup. |But the taste? It never *changed*.",
+   "lines": [
+    "Since 1886,",
+    "*the same taste*"
+   ],
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what was keeping Coke's bosses up at night. |Wikipedia says that after World War Two, Coca Cola held about sixty percent of the cola market. |By nineteen eighty three, it was under twenty four *percent*.",
+   "title": "Coca-Cola's share of the cola market",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "After World War II",
+     "value": 60,
+     "tone": "gold"
+    },
+    {
+     "label": "1983, under",
+     "value": 24,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "Coke was still the world's best selling soft drink, History dot com says. But Pepsi was gaining on it. |And Pepsi had a *weapon*.",
+   "lines": [
+    "Pepsi was",
+    "*gaining*"
+   ],
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "card",
+   "say": "Pepsi was the younger rival. History dot com says it started out in eighteen ninety three, as something called Brad's Drink. |By nineteen eighty five, its slogan was The Choice of a New *Generation*.",
+   "lines": [
+    "The Choice of",
+    "*a New Generation*"
+   ],
+   "source": "History.com, the cola wars"
+  },
+  {
+   "type": "list",
+   "say": "It was called the Pepsi Challenge, and History dot com says it launched in nineteen seventy five. |A blind taste test. |Two unmarked cups. |And people kept picking *Pepsi*.",
+   "title": "The Pepsi Challenge",
+   "points": [
+    "Launched in 1975",
+    "A blind taste test",
+    "People picked Pepsi"
+   ],
+   "source": "History.com, the cola wars"
+  },
+  {
+   "type": "quote",
+   "say": "The Pepsi Challenge was not just a marketing gimmick. It was true.",
+   "text": "The Pepsi Challenge was not just a marketing gimmick. It was true.",
+   "by": "David Greising, to History.com",
+   "reader": "man",
+   "source": "History.com, the cola wars"
+  },
+  {
+   "type": "card",
+   "say": "And here's the painful part. History dot com says Coke's own taste tests found the same thing. |People liked Pepsi's sweeter, more syrupy *flavor*.",
+   "lines": [
+    "Coke's own tests",
+    "*agreed*"
+   ],
+   "source": "History.com, the cola wars"
+  },
+  {
+   "type": "quote",
+   "say": "People were in love with the notion of Coca-Cola, but they weren't necessarily drinking Coca-Cola.",
+   "text": "People were in love with the notion of Coca-Cola, but they weren't necessarily drinking Coca-Cola.",
+   "by": "David Greising, to History.com",
+   "reader": "man",
+   "source": "History.com, the cola wars"
+  },
+  {
+   "type": "chapter",
+   "say": "So Coke decided to do something it hadn't done in ninety nine years. |Chapter two. |The *secret*.",
+   "number": 2,
+   "title": "The Secret",
+   "line": "*1982 to 1985*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Inside the company, Wikipedia says, the work had a code name. It came from an old photo of William Allen White, a famous Kansas newspaperman, drinking a Coke. |Project *Kansas*.",
+   "lines": [
+    "Project",
+    "*Kansas*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says it grew out of the work on Diet Coke, which came out in nineteen eighty two. |A sweeter formula, tested in *secret*.",
+   "lines": [
+    "A sweeter formula,",
+    "*in secret*"
+   ],
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "stat",
+   "say": "And they tested it. A lot. The Coca Cola Company says the new formula was picked after taste tests with nearly |two hundred thousand *consumers*.",
+   "kicker": "The research",
+   "value": 200000,
+   "label": "consumers, nearly, in taste tests",
+   "tone": "gold",
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "card",
+   "say": "And in those tests, the new taste won. It beat the old Coke, |and it beat *Pepsi*. On paper, this was a sure thing.",
+   "lines": [
+    "On paper,",
+    "*a sure thing*"
+   ],
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "share",
+   "say": "But Wikipedia says some testers were asked how they'd feel about a change. |About ten to twelve percent felt angry and alienated. That's a small number. It'd turn out to be a very loud *one*.",
+   "title": "Testers upset at the idea of a change",
+   "value": 12,
+   "label": "about 10 to 12 percent",
+   "tone": "red",
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "The C E O was Roberto Goizueta, who'd taken over in nineteen eighty. And Wikipedia says his choice was simple. |New Coke, or no *Coke*.",
+   "lines": [
+    "New Coke,",
+    "*or no Coke*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "chapter",
+   "say": "And on April twenty third, nineteen eighty five, they told the world. |Chapter three. |The *announcement*.",
+   "number": 3,
+   "title": "The Announcement",
+   "line": "*April 23, 1985*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "History dot com says the press conference was at Lincoln Center, in New York City. |And Coke's bosses weren't shy about *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Newcokebottle2.jpg",
+   "caption": "A bottle of New Coke",
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "quote",
+   "say": "Some may choose to call this the boldest single marketing move in the history of the packaged goods business.",
+   "text": "Some may choose to call this the boldest single marketing move in the history of the packaged goods business.",
+   "by": "Roberto Goizueta, Coca-Cola CEO",
+   "reader": "man",
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "quote",
+   "say": "I've never been as confident about a decision as I am about the one we're announcing today.",
+   "text": "I've never been as confident about a decision as I am about the one we're announcing today.",
+   "by": "Don Keough, Coca-Cola president",
+   "reader": "man",
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says the old recipe, the famous Formula seven X, went into a bank vault in Atlanta. |And Wikipedia says production of the old Coke stopped that same *week*.",
+   "lines": [
+    "Formula 7X,",
+    "*into the vault*"
+   ],
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "card",
+   "say": "Over at Pepsi, History dot com says, they gave their employees the day off. |And they ran full page newspaper ads, declaring *victory*.",
+   "lines": [
+    "Pepsi took",
+    "*the day off*"
+   ],
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "quote",
+   "say": "After eighty seven years of going at it eyeball to eyeball, the other guy just blinked.",
+   "text": "After eighty seven years of going at it eyeball to eyeball, the other guy just blinked.",
+   "by": "Pepsi's newspaper ad, 1985",
+   "reader": "man",
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "share",
+   "say": "And everybody heard about it. Wikipedia says surveys found that within days, |about eighty percent of the public knew about the *change*.",
+   "title": "Americans who knew within days",
+   "value": 80,
+   "label": "knew about the change",
+   "tone": "teal",
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "chapter",
+   "say": "And then America got a taste. |Chapter four. |The *revolt*.",
+   "number": 4,
+   "title": "The Revolt",
+   "line": "*May and June 1985*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the company got more than |forty thousand calls and letters of anger or *disappointment*.",
+   "kicker": "The mailbag",
+   "value": 40000,
+   "suffix": "+",
+   "label": "angry calls and letters",
+   "tone": "red",
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "bars",
+   "say": "And Coke's hotline lit up. |The Coca Cola Company says before the change, it got about four hundred calls a day. |By June, it was fifteen hundred a *day*.",
+   "title": "Calls a day to Coke's hotline",
+   "items": [
+    {
+     "label": "Before the change",
+     "value": 400,
+     "tone": "gold"
+    },
+    {
+     "label": "By June 1985",
+     "value": 1500,
+     "tone": "red"
+    }
+   ],
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "quote",
+   "say": "I don't think I'd be more upset if you were to burn the flag in our front yard.",
+   "text": "I don't think I'd be more upset if you were to burn the flag in our front yard.",
+   "by": "A Coke drinker's letter, 1985",
+   "reader": "woman",
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "card",
+   "say": "And people started hoarding. The company says one man in San Antonio bought a thousand dollars' worth of the old Coke. |Some folks stashed away as many as nine hundred *bottles*.",
+   "lines": [
+    "900 bottles,",
+    "*stashed away*"
+   ],
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "bars",
+   "say": "And the money told a story too. Wikipedia says that over the same stretch, compared with the year before, |Coke's sales were up eight percent. |Pepsi's were up fourteen *percent*.",
+   "title": "Sales growth, year over year",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Coca-Cola",
+     "value": 8,
+     "tone": "red"
+    },
+    {
+     "label": "Pepsi",
+     "value": 14,
+     "tone": "teal"
+    }
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "Then came the organized resistance. Wikipedia says a man named Gay Mullins started a group called the Old Cola Drinkers of America, on May twenty eighth. |He borrowed a hundred and twenty thousand dollars to do *it*.",
+   "lines": [
+    "Old Cola Drinkers",
+    "*of America*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "stat",
+   "say": "The Coca Cola Company says the group claimed it had signed up |one hundred thousand *people*.",
+   "kicker": "Old Cola Drinkers",
+   "value": 100000,
+   "label": "members, by its own claim",
+   "tone": "gold",
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says protesters poured New Coke into sewer drains. |And Wikipedia says Mullins even filed a class action suit. It was quickly *dismissed*.",
+   "lines": [
+    "Poured",
+    "*down the drain*"
+   ],
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "list",
+   "say": "Even the famous piled on. Wikipedia says |Johnny Carson and David Letterman made fun of it on late night TV. |And Fidel Castro called it a sign of American capitalist *decadence*.",
+   "title": "Everybody had an opinion",
+   "points": [
+    "Carson and Letterman joked",
+    "Fidel Castro weighed in"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "And here's the strange part. Wikipedia says that in surveys, three quarters of people said they'd buy New Coke again. |It wasn't really the taste. It was the idea of losing the old *one*.",
+   "lines": [
+    "It wasn't",
+    "*the taste*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "chapter",
+   "say": "So on July eleventh, Coke gave in. |Chapter five. |The *comeback*.",
+   "number": 5,
+   "title": "The Comeback",
+   "line": "*July 11, 1985*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Seventy nine days after New Coke came out, the company says, the original came back. |With a new name on the can. Coca Cola *Classic*.",
+   "lines": [
+    "Coca-Cola",
+    "*Classic*"
+   ],
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "card",
+   "say": "That's the day Peter Jennings broke into General Hospital. And Wikipedia says a United States senator, David Pryor, went to the Senate floor and called it a *moment*.",
+   "lines": [
+    "Even the Senate",
+    "*weighed in*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "quote",
+   "say": "a meaningful moment in U.S. history",
+   "text": "a meaningful moment in U.S. history",
+   "by": "Sen. David Pryor, on Coke's return",
+   "reader": "man",
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "stat",
+   "say": "And the phones rang again. The company says it got |thirty one thousand six hundred calls in just the two days after the *announcement*.",
+   "kicker": "Two days after July 11",
+   "value": 31600,
+   "label": "calls to the hotline",
+   "tone": "teal",
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "card",
+   "say": "Coke's president, Don Keough, admitted what the research had missed. History dot com says he called it the deep emotional attachment people had to the original. |And then he said this.",
+   "lines": [
+    "What the research",
+    "*missed*"
+   ],
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "quote",
+   "say": "Our boss is the consumer.",
+   "text": "Our boss is the consumer.",
+   "by": "Don Keough, Coca-Cola president",
+   "reader": "man",
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "card",
+   "say": "And Coca Cola Classic took off. History dot com says it quickly outsold New Coke, |and took the top spot back from *Pepsi*.",
+   "lines": [
+    "Classic",
+    "*took off*"
+   ],
+   "source": "History.com, why New Coke flopped"
+  },
+  {
+   "type": "stat",
+   "say": "And the new formula? Wikipedia says that by the end of nineteen eighty five, New Coke was down to a |three percent market *share*.",
+   "kicker": "New Coke, end of 1985",
+   "value": 3,
+   "suffix": "%",
+   "label": "market share",
+   "tone": "red",
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "And the old one roared back. Wikipedia says that six months after the comeback, Coke's sales were growing at twice the rate of *Pepsi's*.",
+   "lines": [
+    "Twice as fast",
+    "*as Pepsi*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "Of course, some people were sure the whole thing was a trick. A stunt, to make everyone fall back in love with the old Coke. Keough had an answer for *that*.",
+   "lines": [
+    "Was it",
+    "*a trick*?"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "quote",
+   "say": "We're not that dumb, and we're not that smart.",
+   "text": "We're not that dumb, and we're not that smart.",
+   "by": "Don Keough, Coca-Cola president",
+   "reader": "man",
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "Funny thing. Even the people who made it don't agree on how long it lasted. Wikipedia quotes Sergio Zyman, who helped lead Project Kansas, saying New Coke lasted |only seventy seven *days*.",
+   "lines": [
+    "79 days?",
+    "*Or 77?*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "chapter",
+   "say": "And the drink that started it all? It didn't just disappear. |Chapter six. |The *afterlife*.",
+   "number": 6,
+   "title": "The Afterlife",
+   "line": "*1990 to 2019*",
+   "mood": "slow"
+  },
+  {
+   "type": "timeline",
+   "say": "It hung around longer than you'd think. |Wikipedia says in nineteen ninety it was renamed Coke Two. |In two thousand two, it was gone for good. |And in two thousand nine, even the word Classic came off the *cans*.",
+   "title": "What happened to New Coke",
+   "events": [
+    {
+     "year": "1990",
+     "text": "renamed Coke II"
+    },
+    {
+     "year": "2002",
+     "text": "discontinued"
+    },
+    {
+     "year": "2009",
+     "text": "Classic dropped from the label"
+    }
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Coke Two even got a big test in Spokane, Washington, in nineteen ninety. Its share went up to four percent, |then slipped to two point three. People weren't coming *back*.",
+   "lines": [
+    "Coke II,",
+    "*Spokane, 1990*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "Then, in twenty nineteen, Wikipedia says, about half a million cans of New Coke were made for the third season of Stranger Things. |A show set in the eighties. For a lot of people, it was pure *nostalgia*.",
+   "lines": [
+    "Back for",
+    "*Stranger Things*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "quote",
+   "say": "We set out to change the dynamics of sugar colas in the United States, and we did exactly that.",
+   "text": "We set out to change the dynamics of sugar colas in the United States, and we did exactly that.",
+   "by": "Roberto Goizueta, 1995",
+   "reader": "man",
+   "source": "Coca-Cola Company, New Coke history"
+  },
+  {
+   "type": "card",
+   "say": "And Goizueta never stopped defending it. Wikipedia says he threw New Coke a tenth anniversary party in nineteen ninety five, |and he kept drinking it until he died in nineteen ninety *seven*.",
+   "lines": [
+    "A tenth",
+    "*birthday party*"
+   ],
+   "source": "Wikipedia, New Coke"
+  },
+  {
+   "type": "card",
+   "say": "So was New Coke a disaster? For seventy nine days, absolutely. |But it taught a whole industry something no taste test could measure. |People don't just drink a soda. They *remember* it.",
+   "lines": [
+    "They don't just drink it,",
+    "*they remember it*"
+   ]
+  }
+ ]
+}
