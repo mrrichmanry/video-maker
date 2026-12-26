@@ -1,0 +1,36 @@
+name: thumbs
+# Three thumbnail choices per episode (1280x720 JPG) for YouTube Test & Compare, from thumbs/spec.json.
+on:
+  workflow_dispatch:
+    inputs:
+      spec: {description: "spec file", required: false, default: "thumbs/spec.json"}
+      first: {description: "first episode number", required: false, default: "1"}
+      last: {description: "last episode number", required: false, default: "999"}
+      name: {description: "artifact name", required: false, default: "thumbnails"}
+permissions:
+  contents: read
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - uses: actions/setup-node@v7
+        with: {node-version: "22", cache: npm}
+      - uses: actions/cache@v6
+        with: {path: model, key: birefnet-tiny}
+      - name: Install
+        timeout-minutes: 15
+        run: |
+          pip install -q numpy pillow opencv-python-headless onnxruntime
+          bash get_model.sh cutout
+          npm ci --no-audit --no-fund; npx remotion browser ensure
+      - name: Make
+        run: python -u thumbs.py "${{ inputs.spec }}" "${{ inputs.first }}" "${{ inputs.last }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.name }}-${{ github.run_number }}
+          path: out/thumbs/
+          retention-days: 14
