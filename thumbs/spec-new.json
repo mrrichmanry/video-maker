@@ -41,7 +41,7 @@
      "1920"
     ],
     "item": "https://www.loc.gov/item/2014711360/",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -103,7 +103,7 @@
      "1943"
     ],
     "item": "https://www.loc.gov/item/2017860127/",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -180,8 +180,8 @@
    {
     "tag": "C",
     "lines": [
-     "50% DOWN",
-     "5-YEAR LOAN"
+     "1,000 HOMES",
+     "LOST A DAY"
     ],
     "item": "https://www.loc.gov/item/2017789547/"
    }
@@ -243,8 +243,8 @@
    {
     "tag": "C",
     "lines": [
-     "TIPPING WAS",
-     "ILLEGAL"
+     "$500 MILLION",
+     "IN TIPS, 1916"
     ],
     "item": "https://www.loc.gov/item/2017811585/"
    }
@@ -307,8 +307,8 @@
    {
     "tag": "C",
     "lines": [
-     "$100 MILLION",
-     "IN GOLD"
+     "A SECRET",
+     "1946 OFFER"
     ],
     "item": "https://www.loc.gov/item/2017876006/"
    }
@@ -338,8 +338,8 @@
    {
     "tag": "C",
     "lines": [
-     "$64.8 BILLION",
-     "FAKE"
+     "4,800",
+     "CLIENT ACCOUNTS"
     ],
     "item": "https://www.loc.gov/item/2016873308/"
    }
@@ -369,8 +369,8 @@
    {
     "tag": "C",
     "lines": [
-     "50 MILLION",
-     "IN THE DARK"
+     "263 PLANTS",
+     "OFFLINE"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Phase2_HVDC_Transmission_Line.jpg"
    }
@@ -418,7 +418,7 @@
      "GONE"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_1).jpg",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -431,8 +431,8 @@
    {
     "tag": "C",
     "lines": [
-     "BOTH ENGINES",
-     "DEAD"
+     "8-POUND GEESE",
+     "VS. A JET"
     ],
     "item": "https://www.loc.gov/item/2020736292/"
    }
@@ -480,7 +480,7 @@
      "FLYING"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Fugro_Equator_operating_in_the_search_area_in_the_southern_Indian_Ocean_(1).jpg",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -525,8 +525,8 @@
    {
     "tag": "C",
     "lines": [
-     "69 DAYS",
-     "UNDERGROUND"
+     "7 DRILLS",
+     "MISSED"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:12.10.2010_Rescatistas.jpg"
    }
@@ -556,8 +556,8 @@
    {
     "tag": "C",
     "lines": [
-     "SILENT",
-     "4 DAYS BEFORE"
+     "1 CHIP",
+     "FAILED"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Mounting-the-golden-record_30269499363_o.jpg"
    }
@@ -605,7 +605,7 @@
      "ON BOARD"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -636,7 +636,7 @@
      "ONE WORD"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Croatoan_Roanoke_image_from_page_258_of_Coast_watch_(1979).jpg",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -680,8 +680,8 @@
    {
     "tag": "C",
     "lines": [
-     "6 PLANES",
-     "VANISHED"
+     "27 MEN",
+     "LOST"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Three_General_Motors_TBM-3_Avenger_of_VT-6_in_flight,_in_1945.jpg"
    }
@@ -742,8 +742,8 @@
    {
     "tag": "C",
     "lines": [
-     "NO",
-     "CRATER"
+     "830 SQ MILES",
+     "FLATTENED"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Tunguska_and_Washington,_DC_(4092451981).jpg"
    }
@@ -773,8 +773,8 @@
    {
     "tag": "C",
     "lines": [
-     "306",
-     "VANISHED"
+     "540 FEET.",
+     "GONE."
     ],
     "item": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_(AC-4)-_Cross_Curves_of_Stability_-_NARA_-_88697600.jpg"
    }
@@ -804,8 +804,9 @@
    {
     "tag": "C",
     "lines": [
-     "NEVER",
-     "FOUND"
+     "72 HOURS",
+     "BEFORE ANYONE",
+     "NOTICED"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:RAF_Twinwood_Farm_-_28_Mar_1948_Airphoto.jpg"
    }
@@ -835,8 +836,8 @@
    {
     "tag": "C",
     "lines": [
-     "SENT BY",
-     "MAIL"
+     "115 CARATS",
+     "UNCUT"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Evalyn_Walsh_McLean_cph.3b18835.jpg"
    }
@@ -884,7 +885,7 @@
      "1 DAY."
     ],
     "item": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_is_hit_by_a_torpedo_on_4_June_1942.jpg",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -915,7 +916,7 @@
      "A SHARE"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:NYSE-floor.jpg",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -1010,7 +1011,7 @@
      "FED BY AIR."
     ],
     "item": "https://commons.wikimedia.org/wiki/File:C-47s_at_Tempelhof_Airport_Berlin_1948.jpg",
-    "cut": true
+    "cut": false
    },
    {
     "tag": "B",
@@ -1027,6 +1028,68 @@
      "45 SECONDS"
     ],
     "item": "https://commons.wikimedia.org/wiki/File:Lt_Gen_William_H_Tunner_(5066032).jpg"
+   }
+  ]
+ },
+ {
+  "n": 88,
+  "title": "One Ship Got Stuck Sideways. The World's Busiest Shortcut Stopped for 6 Days.",
+  "variants": [
+   {
+    "tag": "A",
+    "lines": [
+     "STUCK",
+     "SIDEWAYS"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Ever_Given_ship_stuck_in_the_Suez_Canal_(51329719336).png",
+    "cut": false
+   },
+   {
+    "tag": "B",
+    "lines": [
+     "HOW DO YOU MOVE",
+     "A 400M SHIP?"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg"
+   },
+   {
+    "tag": "C",
+    "lines": [
+     "$916 MILLION",
+     "BILL"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg"
+   }
+  ]
+ },
+ {
+  "n": 89,
+  "title": "An Oxygen Tank Exploded 200,000 Miles From Earth. Here's How Apollo 13 Got Home.",
+  "variants": [
+   {
+    "tag": "A",
+    "lines": [
+     "200,000 MILES",
+     "FROM HOME"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_-_Damaged_Service_Module_(46943243961).jpg",
+    "cut": false
+   },
+   {
+    "tag": "B",
+    "lines": [
+     "HOW DID THEY",
+     "GET HOME?"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Mission_Control_Center_(MCC)_View_-_Apollo_13_Oxygen_Cell_Failure_-_MSC_(S70-35012).jpg"
+   },
+   {
+    "tag": "C",
+    "lines": [
+     "SQUARE PEG,",
+     "ROUND HOLE"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Apollo_13_LM_with_Mailbox.jpg"
    }
   ]
  }
