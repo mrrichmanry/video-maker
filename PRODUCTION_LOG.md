@@ -162,10 +162,11 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-13.json | The War of the Worlds: The Panic That Maybe Wasn't | clean v1 + atlas map (1), media history, Smithsonian + Slate + NPR + NEH Humanities, 5 photos (1938 press PD, CBS studio, Mercury rehearsal, FSA listener, newsreel), hook: flashforward | rendering | | |
 | episodes/2026-12-28-14.json | Jimmy Hoffa: The Afternoon He Vanished | clean v1 + atlas maps (4), unsolved mystery, Wikipedia + NPR + CBS Detroit, 4 NYWTS/PD photos, hook: scene; no living suspects named | rendering | | |
 | episodes/2026-12-28-15.json | Toys R Us: How the Biggest Toy Store Went Broke | clean v1 + atlas maps (2), company rise and fall, Wikipedia + CNN Money + History.com + Fortune, 3 photos (Geoffrey 1965 PD, Times Square CC BY, 2018 closing CC BY), hook: question | rendering | | |
+| episodes/2026-12-28-16.json | Pearl Harbor: The Warning Nobody Believed | clean v1 + atlas maps, WWII, NHHC + NPS x3 + History.com + AF Museum + National Archives, 7 Navy/NARA photos (PD), hook: scene | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
 - Lesson: the 5,000-character description limit is only checked at build time. Long Commons credits (NASA SVS, Smithsonian) push it over; count credits before pushing.
 - Lesson (Dec 26): run desclen only after the photos are merged into photos.json. Without their credits it reads ~1,000 characters short (egg episode failed its first build at 5,551).
 
-- Lesson (Dec 27): at the 160 wpm voice (speed 0.78), real length is about 1.2x the preview estimate and about 134 words a minute overall (Blockbuster 1,529 words = 11:26).| 2026-12-28-16 | Pearl Harbor: The Warning Nobody Believed | scene | rendering | NHHC, NPS x3, History.com, AF Museum, National Archives |
+- Lesson (Dec 27): at the 160 wpm voice (speed 0.78), real length is about 1.2x the preview estimate and about 134 words a minute overall (Blockbuster 1,529 words = 11:26).
