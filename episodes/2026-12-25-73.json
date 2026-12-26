@@ -1,0 +1,905 @@
+{
+ "title": "10 People Vanished From This Ship. It Kept Sailing Without Them.",
+ "style": "clean",
+ "hook": "number",
+ "description": "In November 1872, the Mary Celeste left New York for Genoa with 10 people and 1,701 barrels of alcohol. A month later, the Dei Gratia found it sailing on its own near the Azores, with six months of food aboard and no one on it. This is what the salvage court found in Gibraltar, how Arthur Conan Doyle turned it into a legend, and the documentary team's answer: a bad clock, a clogged pump, and a ship that sailed itself.",
+ "tags": [
+  "Mary Celeste",
+  "ghost ship",
+  "unsolved mystery",
+  "maritime mystery",
+  "1872",
+  "Arthur Conan Doyle",
+  "Dei Gratia",
+  "Azores",
+  "Gibraltar",
+  "history"
+ ],
+ "pronounce": {
+  "Celeste": "səlˈɛst",
+  "Gratia": "ɡɹˈɑtiə",
+  "Deveau": "dəvˈoʊ",
+  "Habakuk": "hˈæbəkək",
+  "Jephson": "dʒˈɛfsən",
+  "Solly": "sˈɑli",
+  "Lorenzen": "lˈɔɹənzən",
+  "Lugosi": "luɡˈoʊsi"
+ },
+ "thumb": [
+  "Nobody",
+  "On Board"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
+ "links": [
+  {
+   "name": "Smithsonian: Abandoned Ship, the Mary Celeste",
+   "url": "https://www.smithsonianmag.com/history/abandoned-ship-mary-celeste-174488104/"
+  },
+  {
+   "name": "Royal Museums Greenwich: the mystery of the Mary Celeste",
+   "url": "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+  },
+  {
+   "name": "HISTORY: What happened to the Mary Celeste?",
+   "url": "https://www.history.com/articles/what-happened-to-the-mary-celeste"
+  },
+  {
+   "name": "HISTORY: This Day in History, Dec. 5",
+   "url": "https://www.history.com/this-day-in-history/december-5/the-mystery-of-the-mary-celeste"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "|Ten people set sail from New York in November eighteen seventy two. A month later, their ship was found in the middle of the Atlantic, still *sailing*. Not one of them was on *board*.",
+   "kicker": "People aboard",
+   "value": 10,
+   "label": "none were ever found",
+   "tone": "red",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The cargo was still there. The crew's belongings were still there. |And there was enough food and water on board for six more *months*.",
+   "lines": [
+    "Six months",
+    "*of food and water*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste; HISTORY.com,"
+  },
+  {
+   "type": "card",
+   "say": "For a hundred and fifty years, people have argued about what happened. Sea monsters. Pirates. Murder. |But the answer that fits the evidence best is a lot less *famous*.",
+   "lines": [
+    "The likeliest answer",
+    "*isn't the famous one*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "title",
+   "say": "This is the real story of the Mary Celeste, and the famous writer who turned it into a legend.",
+   "text": "The Ship That Sailed Itself",
+   "line": "The Mary Celeste, 1872"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts as a routine cargo run. |Chapter one. |The *voyage*.",
+   "number": 1,
+   "title": "The Voyage",
+   "line": "*November 7, 1872*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "This painting shows the ship in eighteen sixty one, entering the port of Marseilles. Back then, it wasn't called the Mary Celeste. Its name was the Amazon.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861.jpg",
+   "caption": "The brigantine Amazon at Marseilles, 1861",
+   "source": "HISTORY.com, What happened to the Mary Celeste?"
+  },
+  {
+   "type": "card",
+   "say": "HISTORY says the Amazon had a rough start. Its first captain fell ill suddenly and died. |Then it collided with another ship in the English *Channel*. Eventually, it got a new name.",
+   "lines": [
+    "A rough start,",
+    "*a new name*"
+   ],
+   "source": "HISTORY.com, What happened to the Mary Celeste?"
+  },
+  {
+   "type": "stat",
+   "say": "By eighteen seventy two it was the Mary Celeste, |a two hundred eighty two ton brigantine, a two masted merchant ship built to carry *cargo*.",
+   "kicker": "The Mary Celeste",
+   "value": 282,
+   "suffix": " tons",
+   "label": "a brigantine",
+   "tone": "ink",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "stat",
+   "say": "On this trip, the cargo was alcohol. |One thousand seven hundred one barrels of it, the industrial kind, not the kind you *drink*.",
+   "kicker": "Barrels of alcohol",
+   "value": 1701,
+   "label": "industrial, bound for Genoa",
+   "tone": "gold",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "atlas",
+   "say": "On November seventh, eighteen seventy two, it left New York City, |bound across the Atlantic |for Genoa, in *Italy*.",
+   "base": "world",
+   "view": [
+    -80,
+    22,
+    16,
+    52
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -74.0,
+      40.7
+     ],
+     "label": "New York",
+     "date": "Nov. 7, 1872"
+    },
+    {
+     "line": [
+      [
+       -74.0,
+       40.7
+      ],
+      [
+       -50,
+       40
+      ],
+      [
+       -25,
+       38
+      ],
+      [
+       -5.35,
+       36.14
+      ],
+      [
+       8.93,
+       44.41
+      ]
+     ],
+     "tone": "gray",
+     "dash": true
+    },
+    {
+     "pin": [
+      8.93,
+      44.41
+     ],
+     "label": "Genoa"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Smithsonian Magazine, Abandoned Ship: The Mary "
+  },
+  {
+   "type": "photo",
+   "say": "The captain was Benjamin Spooner Briggs. And this trip, he'd brought his family along.",
+   "item": "https://commons.wikimedia.org/wiki/File:Benjamin_Briggs_captain_of_Mary_Celeste.jpg",
+   "caption": "Capt. Benjamin S. Briggs",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "photo",
+   "say": "His wife Sarah came along, and so did their two year old daughter, Sophia. This is the two of them.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mary-celeste_briggs2.jpg",
+   "caption": "Sarah Briggs and Sophia",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste; Royal Museums Greenwich,"
+  },
+  {
+   "type": "list",
+   "say": "With seven crewmen, that made ten people on board. Royal Museums Greenwich lists the crew. |Two mates. |A steward. |And four seamen, including two brothers named *Lorenzen*.",
+   "title": "The crew of seven",
+   "points": [
+    "Two mates",
+    "A steward",
+    "Four seamen"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "And here's a strange detail. American Heritage says the captain of the ship that would later find them, David Morehouse, |may have had dinner with Briggs and his wife in New York the night before they *sailed*.",
+   "lines": [
+    "Dinner,",
+    "*the night before*"
+   ],
+   "source": "American Heritage, The Mystery of the Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "Then, on November twenty fifth, eighteen days after leaving New York, someone made one last entry on the ship's log *slate*.",
+   "lines": [
+    "November 25:",
+    "*the last entry*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste"
+  },
+  {
+   "type": "atlas",
+   "say": "It was written that morning. |The ship was about six miles from Santa Maria, |an island in the *Azores*. |After that, nothing. Not one more word, ever.",
+   "base": "world",
+   "view": [
+    -34,
+    30,
+    -10,
+    45
+   ],
+   "held": [],
+   "steps": [
+    {
+     "date": "Nov. 25, morning"
+    },
+    {
+     "pin": [
+      -25.1,
+      36.97
+     ],
+     "label": "Santa Maria",
+     "sub": "the Azores"
+    },
+    {
+     "text": [
+      -29,
+      34
+     ],
+     "label": "The last log entry",
+     "tone": "white",
+     "size": 28
+    },
+    {
+     "battle": [
+      -25.0,
+      36.88
+     ],
+     "label": "Last known spot"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Smithsonian Magazine, Abandoned Ship: The Mary ",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Nine days later, another ship spotted something strange on the horizon. |Chapter two. |The *find*.",
+   "number": 2,
+   "title": "The Find",
+   "line": "*December 1872*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In early December, the British brig Dei Gratia, under Captain David Morehouse, sighted a ship sailing an erratic course. |It was the Mary *Celeste*.",
+   "lines": [
+    "The Dei Gratia",
+    "*spots her*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste; Smithsonian Magazine"
+  },
+  {
+   "type": "atlas",
+   "say": "Smithsonian puts the spot about four hundred miles east of the Azores. |Hundreds of miles from where that last log entry was *written*.",
+   "base": "world",
+   "view": [
+    -34,
+    30,
+    -10,
+    45
+   ],
+   "held": [
+    {
+     "pin": [
+      -25.1,
+      36.97
+     ],
+     "label": "Santa Maria"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -17.5,
+      38.2
+     ],
+     "label": "Found, December 1872",
+     "sub": "about 400 miles east"
+    },
+    {
+     "arrow": [
+      [
+       -25.0,
+       36.88
+      ],
+      [
+       -21,
+       37.6
+      ],
+      [
+       -17.5,
+       38.2
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Smithsonian Magazine, Abandoned Ship: The Mary "
+  },
+  {
+   "type": "card",
+   "say": "Morehouse sent two men across, Oliver Deveau and John Wright. |They climbed aboard. And there was nobody *there*.",
+   "lines": [
+    "Two men",
+    "*go aboard*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste"
+  },
+  {
+   "type": "list",
+   "say": "Here's what they found. |No one, anywhere on board. |The ship's only lifeboat, gone. |One of the two pumps, taken apart. |And about three and a half feet of water in the *hold*.",
+   "title": "What they found",
+   "points": [
+    "No one aboard",
+    "The lifeboat, gone",
+    "A pump taken apart",
+    "3.5 feet of water in the hold"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "But it wasn't sinking. It was seaworthy. |The sails were partly set. Some were damaged, but it was still *moving*.",
+   "lines": [
+    "Not",
+    "*sinking*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste; HISTORY.com,"
+  },
+  {
+   "type": "card",
+   "say": "Below deck, the crew's belongings were still in their quarters, as if they'd just stepped out. |Smithsonian says charts were scattered around below *decks*.",
+   "lines": [
+    "Their things,",
+    "*left behind*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "photo",
+   "say": "In the captain's cabin stood a melodeon, a small pump organ. And American Heritage says the bed had been slept in, by a child, Deveau guessed. This is Sophia.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sophia_Briggs_daughter_of_Benjamin.JPG",
+   "caption": "Sophia Briggs, age two",
+   "source": "American Heritage, The Mystery of the Mary Celeste; Smithsonian Magazine"
+  },
+  {
+   "type": "list",
+   "say": "A few things were missing, and they tell a story. |The lifeboat. |The ship's papers. |And the captain's navigational *instruments*.",
+   "title": "What was missing",
+   "points": [
+    "The lifeboat",
+    "The ship's papers",
+    "The navigation instruments"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "Next to the pump, a sounding rod was lying on the deck, the tool sailors used to measure water in the hold. |And the cargo hatches had been lifted and left lying on the *deck*.",
+   "lines": [
+    "A sounding rod,",
+    "*left on deck*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "In the captain's cabin, they found a sword. |But Royal Museums Greenwich says there were no obvious signs of *violence*.",
+   "lines": [
+    "A sword,",
+    "*no violence*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "It looked like ten people had simply climbed into a small boat and rowed away from a perfectly good ship, in the middle of the Atlantic. Why would anyone do that?",
+   "item": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
+   "caption": "The Mary Celeste, in an old engraving",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste; Royal Museums Greenwich,"
+  },
+  {
+   "type": "chapter",
+   "say": "The man who had to answer that question decided it was murder. |Chapter three. |The *court*.",
+   "number": 3,
+   "title": "The Court",
+   "line": "*Gibraltar, 1873*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Deveau and two sailors took the Mary Celeste and sailed her |about six hundred nautical miles, |to *Gibraltar*.",
+   "base": "world",
+   "view": [
+    -34,
+    30,
+    -2,
+    45
+   ],
+   "held": [
+    {
+     "battle": [
+      -17.5,
+      38.2
+     ],
+     "label": "Found"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -17.5,
+       38.2
+      ],
+      [
+       -11,
+       37.0
+      ],
+      [
+       -5.35,
+       36.14
+      ]
+     ],
+     "tone": "teal"
+    },
+    {
+     "text": [
+      -12,
+      34
+     ],
+     "label": "About 600 nautical miles",
+     "tone": "white",
+     "size": 26
+    },
+    {
+     "pin": [
+      -5.35,
+      36.14
+     ],
+     "label": "Gibraltar",
+     "sub": "Dec. 13, 1872"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Royal Museums Greenwich, The mystery of the Mar"
+  },
+  {
+   "type": "photo",
+   "say": "They arrived on December thirteenth. There, a salvage court would decide who'd get paid for saving the ship. This is the waterfront in eighteen seventy eight.",
+   "item": "https://commons.wikimedia.org/wiki/File:Waterport_Wharf,_Gibraltar,_in_1878.jpg",
+   "caption": "Waterport Wharf, Gibraltar, 1878",
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "The court opened on December seventeenth, and it wouldn't wrap up until February twenty *fifth*. |More than three months of *questions*.",
+   "lines": [
+    "Dec. 17",
+    "*to Feb. 25*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste; Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "Leading the inquiry was Gibraltar's attorney general, Frederick Solly Flood. |And from start to finish, he was convinced there'd been foul *play*.",
+   "lines": [
+    "The prosecutor:",
+    "*it was murder*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste"
+  },
+  {
+   "type": "list",
+   "say": "His theory went like this. |The crew got drunk on the alcohol. |They murdered the Briggs family. |And they escaped in the lifeboat. Royal Museums Greenwich says the evidence against that idea grew over *time*.",
+   "title": "The prosecutor's theory",
+   "points": [
+    "The crew got drunk",
+    "They killed the family",
+    "They fled in the boat"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste; American Heritage"
+  },
+  {
+   "type": "card",
+   "say": "He pointed to stains on that sword. Blood, he said. |But American Heritage says chemical tests showed the stains were nothing of the *sort*.",
+   "lines": [
+    "Blood?",
+    "*Not even close*"
+   ],
+   "source": "American Heritage, The Mystery of the Mary Celeste"
+  },
+  {
+   "type": "stat",
+   "say": "And a survey of the cargo found that |out of one thousand seven hundred one barrels, not one had been tampered with. So much for a drunken *crew*.",
+   "kicker": "Barrels tampered with",
+   "value": 0,
+   "label": "out of 1,701",
+   "tone": "teal",
+   "source": "American Heritage, The Mystery of the Mary Celeste"
+  },
+  {
+   "type": "photo",
+   "say": "The newspapers ran with it anyway. This Boston Post report, reprinted in February eighteen seventy three, said the ship's officers were believed to have been murdered at sea.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_NYTimes_1873February26.png",
+   "caption": "A newspaper report, February 1873",
+   "source": "Boston Post, Feb. 1873, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "But if the crew killed everyone, why leave behind the cargo, the food and their own belongings? |Why take the papers? And where did they *go*?",
+   "lines": [
+    "Then where",
+    "*did they go*?"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste; Royal Museums Greenwich,"
+  },
+  {
+   "type": "stat",
+   "say": "In the end, Smithsonian says the court found no evidence of foul play. The salvagers got |one sixth of the ship's forty six thousand dollar insured *value*. American Heritage puts the award at one thousand seven hundred pounds.",
+   "kicker": "Salvage award",
+   "value": 6,
+   "prefix": "1/",
+   "label": "of a $46,000 insured value",
+   "tone": "gold",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "Case closed, at least in court. That's what everyone thought. But the story was only getting started. |Because a young writer was about to make it *famous*.",
+   "lines": [
+    "A young writer",
+    "*takes the story*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "And he'd change the story so much that people still repeat his mistakes. |Chapter four. |The *legend*.",
+   "number": 4,
+   "title": "The Legend",
+   "line": "*1884*",
+   "mood": "tense"
+  },
+  {
+   "type": "timeline",
+   "say": "|Eighteen seventy two, the ship is found. |Eighteen seventy three, the court case ends. |Eighteen eighty four, a short story appears in The Cornhill Magazine, called J Habakuk Jephson's Statement. |And eighteen ninety two, the world finds out who *wrote* it.",
+   "title": "From ship to story",
+   "events": [
+    {
+     "year": "1872",
+     "text": "The ship is found"
+    },
+    {
+     "year": "1873",
+     "text": "The court case ends"
+    },
+    {
+     "year": "1884",
+     "text": "A short story appears"
+    },
+    {
+     "year": "1892",
+     "text": "Its author is named"
+    }
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste; American Heritage"
+  },
+  {
+   "type": "card",
+   "say": "It didn't carry a name, and it claimed to be a true account from the ship's only survivor. |The author was Arthur Conan Doyle. Yes, the man who created Sherlock *Holmes*. And his tale had an ex slave taking revenge on the people *aboard*.",
+   "lines": [
+    "The author:",
+    "*Arthur Conan Doyle*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste; American Heritage; HISTORY.com,"
+  },
+  {
+   "type": "card",
+   "say": "Royal Museums Greenwich says it's full of factual errors. The most stubborn one is the name. Doyle called it the Marie Celeste. |People still call it that today. It was never the Marie. It was the *Mary*.",
+   "lines": [
+    "Not Marie.",
+    "*Mary.*"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste",
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "After that, the theories piled up. |Sea monsters, or even aliens. |Violence among the crew. |An insurance scam by the two captains. |Or an explosion from the alcohol in the *hold*.",
+   "title": "The theories",
+   "points": [
+    "Sea monsters, or aliens",
+    "Violence among the crew",
+    "An insurance scam",
+    "Alcohol vapors"
+   ],
+   "source": "Royal Museums Greenwich, The mystery of the Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "Most of them don't hold up for long. Pirates would've taken the cargo, but it was still there. |And Smithsonian says interviews with descendants made a drunken mutiny look *unlikely*.",
+   "lines": [
+    "Pirates?",
+    "*The cargo was there*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "stat",
+   "say": "The alcohol idea is more interesting. Smithsonian says |nine of the barrels were empty. And those nine were made of red oak, not white *oak*.",
+   "kicker": "Barrels found empty",
+   "value": 9,
+   "label": "all red oak, not white",
+   "tone": "red",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "Could fumes have scared the captain into ordering everyone off, afraid the ship might blow? |Maybe. But Smithsonian says no fumes were reported by the men who boarded *her*.",
+   "lines": [
+    "Fumes?",
+    "*None reported*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "stat",
+   "say": "Still, a two thousand six report from University College London says records show |about three hundred gallons of the alcohol had *leaked*.",
+   "kicker": "Alcohol that leaked",
+   "value": 300,
+   "suffix": " gal",
+   "label": "according to records",
+   "tone": "gold",
+   "source": "UCL News, May 2006"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand six, a chemist at University College London, Andrea Sella, tested that idea. |He built a model of the hold, used paper cubes in place of barrels, and filled it with butane gas.",
+   "lines": [
+    "A model",
+    "*of the hold*"
+   ],
+   "source": "UCL News, May 2006"
+  },
+  {
+   "type": "card",
+   "say": "When he lit it, there was a big blast and a ball of flame. |But it was followed by fairly cool air, and the paper cubes weren't even scorched. No soot. No burn *marks*.",
+   "lines": [
+    "A blast,",
+    "*no burn marks*"
+   ],
+   "source": "UCL News, May 2006"
+  },
+  {
+   "type": "quote",
+   "say": "pressure-wave type of explosion",
+   "text": "Pressure-wave type of explosion",
+   "by": "Andrea Sella, UCL chemist, 2006",
+   "reader": "man",
+   "source": "UCL News, May 2006"
+  },
+  {
+   "type": "card",
+   "say": "He thought it was the most compelling explanation. A terrifying bang that left no trace, and a crew that suddenly wanted off that ship, *fast*.",
+   "lines": [
+    "Scared off",
+    "*by a bang*?"
+   ],
+   "source": "UCL News, May 2006"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty five, there was even a movie, The Mystery of the Mary Celeste, starring Bela Lugosi. |The legend had a life of its own. The truth was still *missing*.",
+   "lines": [
+    "Hollywood",
+    "*takes over*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "stat",
+   "say": "It wasn't until |nineteen forty two that two books, by George Bryan and Charles Edey Fay, finally laid out the known facts. By then, the legend had a seventy year *head start*.",
+   "kicker": "The facts, finally",
+   "value": 70,
+   "suffix": " years",
+   "label": "after the ship was found, in 1942",
+   "tone": "gold",
+   "source": "American Heritage, The Mystery of the Mary Celeste"
+  },
+  {
+   "type": "chapter",
+   "say": "So what really happened? A documentary team thinks it found the answer in the weather. |Chapter five. |The *drift*.",
+   "number": 5,
+   "title": "The Drift",
+   "line": "*The likeliest answer*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand two, documentary maker Anne MacGregor started digging into the case, |because, as she put it, there's so much nonsense written about this *legend*.",
+   "lines": [
+    "So much",
+    "*nonsense*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "quote",
+   "say": "I felt compelled to find the truth.",
+   "text": "I felt compelled to find the truth.",
+   "by": "Anne MacGregor, documentary maker",
+   "reader": "woman",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "Her team used old weather and sea records, a huge data set of ocean observations going back to seventeen eighty four. |And an oceanographer from Woods Hole, Phil Richardson, helped plot how the ship *drifted*.",
+   "lines": [
+    "Old weather,",
+    "*new math*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "stat",
+   "say": "Here's what they found. Briggs was probably |about a hundred and twenty miles west of where he thought he was. Smithsonian says that was likely because of a faulty chronometer, the clock sailors used to work out their *position*.",
+   "kicker": "Off course by about",
+   "value": 120,
+   "suffix": " miles",
+   "label": "a faulty chronometer",
+   "tone": "red",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "And the pumps. The theory is that coal dust or debris from construction fouled them. |So Briggs couldn't tell how much water was really coming in. Remember the pump that was taken apart, and the sounding rod on the *deck*?",
+   "lines": [
+    "The pumps,",
+    "*clogged*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste; Royal Museums Greenwich,"
+  },
+  {
+   "type": "photo",
+   "say": "Picture it. A captain who thinks he's lost, with water in the hold he can't measure, and land in sight off Santa Maria. His wife and daughter are on board. So he orders everyone into the lifeboat.",
+   "item": "https://commons.wikimedia.org/wiki/File:Benjamin_briggs.jpg",
+   "caption": "Capt. Benjamin Briggs",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "If that's what happened, they never made it to shore. Nobody ever saw them again. And the ship they'd left behind didn't sink. |It kept going, all on its *own*.",
+   "lines": [
+    "The ship",
+    "*kept going*"
+   ],
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste; HISTORY.com,"
+  },
+  {
+   "type": "card",
+   "say": "An older theory from a writer named Oliver Cobb even explains how they lost the ship. |They tied the lifeboat to the ship with a long rope, so they could stay close. Then the wind filled the sails, and the line *snapped*.",
+   "lines": [
+    "The rope",
+    "*snapped*"
+   ],
+   "source": "American Heritage, The Mystery of the Mary Celeste"
+  },
+  {
+   "type": "stat",
+   "say": "American Heritage says Cobb pictured an inch thick rope, with |about four hundred feet of slack when the boat was cast off. Then a strong northerly breeze, the line snapped tight, and parted. And the little boat was *adrift*.",
+   "kicker": "Line to the lifeboat",
+   "value": 400,
+   "suffix": " ft",
+   "label": "Oliver Cobb's theory",
+   "tone": "ink",
+   "source": "American Heritage, The Mystery of the Mary Celeste"
+  },
+  {
+   "type": "quote",
+   "say": "We found out it basically just sailed itself.",
+   "text": "We found out it basically just sailed itself.",
+   "by": "Phil Richardson, Woods Hole Oceanographic Institution",
+   "reader": "man",
+   "source": "Smithsonian Magazine, Abandoned Ship: The Mary Celeste"
+  },
+  {
+   "type": "card",
+   "say": "HISTORY says it drifted on toward Genoa for eleven days, with no one at the *wheel*. |The documentary couldn't prove it. But it's the explanation that fits the *evidence*.",
+   "lines": [
+    "Eleven days,",
+    "*no one at the wheel*"
+   ],
+   "source": "HISTORY.com, This Day in History, Dec. 5; HISTORY.com,"
+  },
+  {
+   "type": "atlas",
+   "say": "And the Mary Celeste? HISTORY says it sailed for twelve more years, under different owners. |Then its last captain took it to the Caribbean, |and ran it aground in Haiti, on purpose, trying to cheat its *insurers*.",
+   "base": "world",
+   "view": [
+    -90,
+    5,
+    -55,
+    30
+   ],
+   "held": [],
+   "steps": [
+    {
+     "text": [
+      -80,
+      22
+     ],
+     "label": "The Caribbean",
+     "tone": "white",
+     "size": 28
+    },
+    {
+     "fill": [
+      "Haiti"
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -73.2,
+      18.8
+     ],
+     "label": "Haiti",
+     "sub": "wrecked on purpose"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. HISTORY.com, What happened to the Mary Celeste?"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand one, the novelist Clive Cussler said he'd found the wreck. |But tests on the timber showed the wood was still alive at least ten years after the Mary Celeste sank. Wrong *ship*.",
+   "lines": [
+    "The wreck?",
+    "*Wrong ship*"
+   ],
+   "source": "HISTORY.com, What happened to the Mary Celeste?"
+  },
+  {
+   "type": "photo",
+   "say": "A few things from the ship survived. This is Captain Briggs's lap desk, now in a museum collection. A captain's writing box, from a ship that wrote its last word on November twenty fifth.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lap_desk_of_Captain_Benjamin_Briggs_from_the_Mary_Celeste_(PEM_M6557)_01.jpg",
+   "caption": "Capt. Briggs's lap desk",
+   "source": "Wikimedia Commons, CC0; Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "Benjamin Briggs, Sarah, little Sophia, and the seven men who sailed with them were never found. |The ship came back. The people never *did*.",
+   "lines": [
+    "The ship came back.",
+    "*They didn't.*"
+   ],
+   "source": "HISTORY.com, This Day in History, Dec. 5",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "And a hundred and fifty years later, we're still talking about a boat that sailed itself across the Atlantic, with no one on board.",
+   "text": "Still Sailing",
+   "line": "The Mary Celeste, 1872"
+  }
+ ]
+}

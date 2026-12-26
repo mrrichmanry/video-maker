@@ -1,0 +1,758 @@
+{
+ "title": "America's Biggest Bandleader Got on a Small Plane in 1944. It Was Never Found.",
+ "style": "clean",
+ "hook": "myth",
+ "description": "On December 15, 1944, Maj. Glenn Miller boarded a single-engine UC-64 Norseman in England bound for Paris, and vanished over the English Channel. Using the Air Force's own history, the Library of Congress, the National WWII Museum and University of Colorado research, this follows his rise, the flight, the three days nobody noticed, and the theories, from a Paris rumor to falling bombs to frozen fuel lines.",
+ "tags": [
+  "Glenn Miller",
+  "Glenn Miller disappearance",
+  "World War II",
+  "Army Air Forces band",
+  "UC-64 Norseman",
+  "English Channel",
+  "big band",
+  "swing era",
+  "unsolved mystery",
+  "1944"
+ ],
+ "pronounce": {
+  "Baessell": "bˈɛsəl",
+  "Norseman": "nˈɔɹsmən",
+  "Twinwood": "twˈɪnwʊd",
+  "Spragg": "spɹˈæɡ",
+  "Anderton": "ˈændəɹtən",
+  "Orly": "ˈɔɹli"
+ },
+ "thumb": [
+  "Got on a plane.",
+  "Never found."
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Glen_miller.jpg",
+ "links": [
+  {
+   "name": "Maxwell Air Force Base: Glenn Miller",
+   "url": "https://www.maxwell.af.mil/News/Display/Article/704372/glenn-miller/"
+  },
+  {
+   "name": "Library of Congress: The Life and Legacy of Glenn Miller",
+   "url": "https://blogs.loc.gov/music/2021/04/the-chattanooga-choo-choo-that-could-the-life-and-legacy-of-glenn-miller/"
+  },
+  {
+   "name": "National Museum of the USAF: Noorduyn UC-64A Norseman",
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196265/noorduyn-uc-64a-norseman/"
+  },
+  {
+   "name": "National WWII Museum: Major Glenn Miller, The Loss of an Icon",
+   "url": "https://www.nationalww2museum.org/war/articles/major-glenn-miller-loss-icon"
+  },
+  {
+   "name": "University of Colorado Boulder: What really happened when Glenn Miller disappeared",
+   "url": "https://www.colorado.edu/music/2014/07/08/revealed-what-really-happened-when-glenn-miller-disappeared-1944"
+  },
+  {
+   "name": "Air & Space Forces Magazine: Mystery's never-ending song",
+   "url": "https://www.airandspaceforces.com/mysterysnever-endingsong"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "You may have heard the story. America's biggest bandleader didn't die over the English Channel at all. He died in Paris, and the Army covered it *up*.",
+   "lines": [
+    "The story",
+    "*you've heard*"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "It's not true. The University of Colorado reports it traces back to Nazi propaganda. |But the real story of what happened to Glenn Miller is strange enough on its *own*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Glen_miller.jpg",
+   "caption": "Maj. Glenn Miller, U.S. Army Air Forces",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "card",
+   "say": "A small plane. Three men. A freezing December afternoon. |And no trace of any of them, ever *found*.",
+   "lines": [
+    "Three men.",
+    "*No trace.*"
+   ],
+   "source": "National Museum of the USAF, UC-64A Norseman; Library of Congres"
+  },
+  {
+   "type": "title",
+   "say": "This is the disappearance of Glenn Miller, from the Air Force's own records, the Library of Congress, and the research that came after.",
+   "text": "The Bandleader Who Vanished",
+   "line": "December 15, 1944"
+  },
+  {
+   "type": "chapter",
+   "say": "Before the mystery, you've got to know how big he was. |Chapter one. |The *sound*.",
+   "number": 1,
+   "title": "The Sound",
+   "line": "*1904 to 1942*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "Glenn Miller was born on March first, nineteen oh four, in Iowa. He picked the trombone young, and the Library of Congress says he dropped out of college to chase *music*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Glenn_Miller_Billboard.jpg",
+   "caption": "Glenn Miller and his trombone",
+   "source": "Maxwell Air Force Base, Glenn Miller; Library of Congres"
+  },
+  {
+   "type": "card",
+   "say": "He freelanced for years. He arranged, he composed, he played in other people's bands, including for the Dorsey Brothers. |And in nineteen twenty eight, he married his college sweetheart, Helen *Burger*.",
+   "lines": [
+    "Helen",
+    "*1928*"
+   ],
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "stat",
+   "say": "Here's a detail you'll like. The University of Colorado says Miller spent |three semesters there, and got an incomplete in his only music *class*.",
+   "kicker": "Semesters at Colorado",
+   "value": 3,
+   "label": "an incomplete in his one music class",
+   "tone": "gold",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "card",
+   "say": "He became music director for the Dorsey Brothers, then put together an American band for the English bandleader Ray *Noble*. |And he studied with a music theorist named Joseph Schillinger. The Library of Congress says that shaped his signature *sound*.",
+   "lines": [
+    "Learning",
+    "*the sound*"
+   ],
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "timeline",
+   "say": "But success took its time. |In nineteen thirty five, his first records under his own name sold poorly. |About two years later he formed his first orchestra. Good reviews, but never the crowds. |By early nineteen thirty eight, he'd broken it *up*.",
+   "title": "The lean years",
+   "events": [
+    {
+     "year": "1935",
+     "text": "First records flop"
+    },
+    {
+     "year": "1937",
+     "text": "First orchestra"
+    },
+    {
+     "year": "1938",
+     "text": "Broken up"
+    }
+   ],
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "card",
+   "say": "He was struggling. So he asked one of the biggest names in swing, Benny Goodman, for *advice*.",
+   "lines": [
+    "Asking",
+    "*Benny Goodman*"
+   ],
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "quote",
+   "say": "What do you do? How do you make it?",
+   "text": "What do you do? How do you make it?",
+   "by": "Glenn Miller, to Benny Goodman",
+   "reader": "man",
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "quote",
+   "say": "I don't know, Glenn. You just stay with it.",
+   "text": "I don't know, Glenn. You just stay with it.",
+   "by": "Benny Goodman, recalling it in 1976",
+   "reader": "man",
+   "source": "Library of Congress, Music Division blog (2021)",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "So he stayed with it. Two months later, in March nineteen thirty eight, he put together a second orchestra. |And this time he knew exactly what he *wanted*.",
+   "lines": [
+    "Band number",
+    "*two*"
+   ],
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "quote",
+   "say": "A band ought to have a sound all its own. It ought to have a personality.",
+   "text": "A band ought to have a sound all its own. It ought to have a personality.",
+   "by": "Glenn Miller",
+   "reader": "man",
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "photo",
+   "say": "It worked. By nineteen thirty nine, his band was packing huge crowds, and played Carnegie Hall alongside Benny Goodman, Fred Waring and Paul Whiteman.",
+   "item": "https://commons.wikimedia.org/wiki/File:Glenn_Miller_Band.jpg",
+   "caption": "The Glenn Miller Orchestra, c. 1940",
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "stat",
+   "say": "The Air Force's own history of him counts the hits. In nineteen forty alone, he had |thirty one top ten records. Seventeen the year before. Eleven in each of the next *two*.",
+   "kicker": "Top 10 hits, 1940",
+   "value": 31,
+   "label": "17 in 1939, 11 in 1941 and 1942",
+   "tone": "gold",
+   "source": "Maxwell Air Force Base, Glenn Miller"
+  },
+  {
+   "type": "photo",
+   "say": "Moonlight Serenade. In the Mood. Tuxedo Junction. Pennsylvania six five thousand. And Chattanooga Choo Choo, which the Library of Congress says earned the first gold record ever from R C A Victor.",
+   "item": "https://commons.wikimedia.org/wiki/File:V_Disc_281A_Chattanooga_Choo_Choo_Glenn_Miller.jpg",
+   "caption": "Chattanooga Choo Choo, a wartime V-Disc",
+   "source": "Library of Congress, Music Division blog (2021); Maxwell Air Force Base, "
+  },
+  {
+   "type": "card",
+   "say": "The Library of Congress says the band even appeared in movies. He was the most popular bandleader in the country. And then, at the very top, he walked away from *it*.",
+   "lines": [
+    "And then",
+    "*he quit*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014; Library of Congres",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Because America was at war, and he wanted in. |Chapter two. |The *uniform*.",
+   "number": 2,
+   "title": "The Uniform",
+   "line": "*1942 to 1944*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "He didn't have to go. The Air Force says that at thirty eight, and wearing glasses, he wasn't going to be *drafted*. |The Library of Congress says the Navy even turned him *away*.",
+   "lines": [
+    "Too old,",
+    "*too nearsighted*"
+   ],
+   "source": "Maxwell Air Force Base, Glenn Miller; Library of Congres"
+  },
+  {
+   "type": "timeline",
+   "say": "So he pushed the Army to modernize its bands. |In November nineteen forty two, he got his commission in the Army Air Forces. |At Maxwell Field, Alabama, he played a Christmas Eve concert. |By March nineteen forty three, he had a whole band at *Yale*.",
+   "title": "Into the Army Air Forces",
+   "events": [
+    {
+     "year": "Nov 1942",
+     "text": "Commissioned"
+    },
+    {
+     "year": "Dec 1942",
+     "text": "Maxwell Field, Alabama"
+    },
+    {
+     "year": "Mar 1943",
+     "text": "418th AAF Band, Yale"
+    }
+   ],
+   "source": "Maxwell Air Force Base, Glenn Miller; Library of Congres"
+  },
+  {
+   "type": "card",
+   "say": "Along the way, he'd met Major General Walter Weaver, and pitched him an idea. Air Force bands, at bases everywhere. The Air Force history says that's where the bigger plan took *shape*.",
+   "lines": [
+    "Bands,",
+    "*at every base*"
+   ],
+   "source": "Maxwell Air Force Base, Glenn Miller"
+  },
+  {
+   "type": "photo",
+   "say": "They made Victory Discs, records pressed for the troops. This one is Moon Dreams, by Captain Glenn Miller and the Army Air Forces Training Command Orchestra. From January to May nineteen forty four, they also made radio broadcasts for military bases.",
+   "item": "https://commons.wikimedia.org/wiki/File:Moon_Dreams_Glenn_Miller_V_Disc_1944.jpg",
+   "caption": "A wartime V-Disc, 1944",
+   "source": "Maxwell Air Force Base, Glenn Miller"
+  },
+  {
+   "type": "card",
+   "say": "After D Day, General Hap Arnold approved sending a select group to England. The Air Force says they arrived in the middle of June, nineteen forty *four*.",
+   "lines": [
+    "June 1944:",
+    "*England*"
+   ],
+   "source": "Maxwell Air Force Base, Glenn Miller"
+  },
+  {
+   "type": "card",
+   "say": "Officially, the unit had a wonderfully dull Army name. The Casual Detachment, Glenn Miller's Band. Later, the Army Air Forces Band, *Special*.",
+   "lines": [
+    "The Casual",
+    "*Detachment*"
+   ],
+   "source": "Maxwell Air Force Base, Glenn Miller"
+  },
+  {
+   "type": "stat",
+   "say": "And they never stopped. The Air Force counts |three hundred live performances and five hundred radio broadcasts, for Allied troops.",
+   "kicker": "Live shows in Europe",
+   "value": 300,
+   "label": "plus 500 radio broadcasts",
+   "tone": "gold",
+   "source": "Maxwell Air Force Base, Glenn Miller"
+  },
+  {
+   "type": "quote",
+   "say": "Next to a letter from home, Capt. Miller, your organization is the greatest morale builder in the European Theater",
+   "text": "Next to a letter from home, Capt. Miller, your organization is the greatest morale builder in the European Theater",
+   "by": "Gen. Jimmy Doolittle, July 1944",
+   "reader": "man",
+   "source": "Maxwell Air Force Base, Glenn Miller"
+  },
+  {
+   "type": "card",
+   "say": "By the fall, Paris had been liberated. The University of Colorado says General Eisenhower asked Miller to lead a joint British and American radio team there. |The whole band would move to Paris. Miller would go ahead, to get things *ready*.",
+   "lines": [
+    "Next stop,",
+    "*Paris*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014; Maxwell Air Force Base, ",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "He'd fly across the Channel a few days before the others. |Chapter three. |The *flight*.",
+   "number": 3,
+   "title": "The Flight",
+   "line": "*December 15, 1944*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Miller's friend, Lieutenant Colonel Norman Baessell, offered him a seat on a flight to Paris. The National World War Two Museum says Miller took it without *hesitation*.",
+   "lines": [
+    "A seat",
+    "*on a small plane*"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon"
+  },
+  {
+   "type": "photo",
+   "say": "The plane was a U C sixty four A Norseman. A single engine utility transport, built in Montreal for rough bush flying, on wheels, floats or skis. It seated ten.",
+   "item": "https://commons.wikimedia.org/wiki/File:Noorduyn_UC-64A_Norseman.jpg",
+   "caption": "A UC-64A Norseman, U.S. Air Force photo",
+   "source": "National Museum of the USAF, UC-64A Norseman"
+  },
+  {
+   "type": "photo",
+   "say": "This is RAF Twinwood Farm, near Bedford, the airfield where Miller boarded. The museum says the Norseman landed there just before two in the afternoon.",
+   "item": "https://commons.wikimedia.org/wiki/File:RAF_Twinwood_Farm_-_28_Mar_1948_Airphoto.jpg",
+   "caption": "RAF Twinwood Farm, aerial photo, 1948",
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon"
+  },
+  {
+   "type": "card",
+   "say": "Lieutenant Don Haynes, Miller's administrative officer, had driven the two men to the airfield. |The pilot was Flight Officer John Morgan. The University of Colorado says he was twenty years *old*.",
+   "lines": [
+    "The pilot,",
+    "*20 years old*"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon; University of Colorado B"
+  },
+  {
+   "type": "stat",
+   "say": "The University of Colorado says |more than a dozen witnesses saw Miller climb aboard with Baessell. Three men. One engine. Off toward the Channel, and *France*.",
+   "kicker": "Saw him board",
+   "value": 12,
+   "suffix": "+",
+   "label": "witnesses, per CU research",
+   "tone": "gold",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "card",
+   "say": "The University of Colorado's researcher calls it a casual flight. It sat at the back of the line, behind combat planes and *bombers*. |Accounts differ on whether it was fully authorized. The museum says the two men had gone around the usual *channels*.",
+   "lines": [
+    "A casual",
+    "*flight*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014; National WWII Museum, "
+  },
+  {
+   "type": "card",
+   "say": "And the Norseman had just one engine. The Air Force museum lists a six hundred horsepower Pratt and Whitney radial. |If that engine quit over the water, there wasn't a second one to fall back *on*.",
+   "lines": [
+    "One engine,",
+    "*no backup*"
+   ],
+   "source": "National Museum of the USAF, UC-64A Norseman"
+  },
+  {
+   "type": "atlas",
+   "say": "The plan was simple. |Take off from Twinwood Farm, |cross the English Channel, |and land near *Paris*.",
+   "base": "world",
+   "view": [
+    -5,
+    47.6,
+    5.5,
+    53.6
+   ],
+   "held": [
+    {
+     "fill": [
+      "United Kingdom",
+      "France"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -0.44,
+      52.18
+     ],
+     "label": "Twinwood Farm"
+    },
+    {
+     "line": [
+      [
+       -0.44,
+       52.18
+      ],
+      [
+       0.2,
+       50.6
+      ],
+      [
+       1.4,
+       49.6
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    },
+    {
+     "text": [
+      -1.8,
+      50.15
+     ],
+     "label": "English Channel",
+     "tone": "white",
+     "size": 26
+    },
+    {
+     "pin": [
+      2.35,
+      48.86
+     ],
+     "label": "Paris"
+    }
+   ],
+   "source": "Map: Natural Earth. Route and positions approximate. National WWII Museum, "
+  },
+  {
+   "type": "card",
+   "say": "And here's where the accounts split. The National World War Two Museum describes the weather as cold and foggy, with the plane flying low, under the *clouds*.",
+   "lines": [
+    "Cold,",
+    "*and foggy?*"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon"
+  },
+  {
+   "type": "card",
+   "say": "But the University of Colorado's researcher says it wasn't foggy, and that the famous movie got that wrong. |Heavy cloud overhead forced the pilot to fly low, close to the water. And the temperature was below *freezing*.",
+   "lines": [
+    "Below",
+    "*freezing*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "The Norseman took off. It headed out over the water, flying low under the clouds. And no one ever saw it, or the three men inside, again.",
+   "item": "https://commons.wikimedia.org/wiki/File:C-64NorsemanAircraft.jpg",
+   "caption": "A C-64 Norseman, U.S. Army Air Forces photo",
+   "source": "National Museum of the USAF, UC-64A Norseman; University of Colorado B",
+   "pace": "slow"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, for three whole days, nobody noticed. |Chapter four. |The *silence*.",
+   "number": 4,
+   "title": "The Silence",
+   "line": "*December 16 to 24*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The very next morning, Germany launched the Battle of the Bulge. Everything was chaos. The University of Colorado says Miller's disappearance went unnoticed for |seventy two *hours*.",
+   "kicker": "Before anyone noticed",
+   "value": 72,
+   "suffix": " hours",
+   "label": "the Battle of the Bulge began",
+   "tone": "red",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "card",
+   "say": "On December eighteenth, the rest of the band landed at Orly, outside Paris. The museum says they were alarmed when Miller wasn't there to meet *them*.",
+   "lines": [
+    "Orly:",
+    "*no Miller*"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon"
+  },
+  {
+   "type": "card",
+   "say": "They contacted headquarters. And headquarters didn't even know he'd flown to *Paris*.",
+   "lines": [
+    "Nobody",
+    "*knew*"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon",
+   "beat": true
+  },
+  {
+   "type": "list",
+   "say": "The National World War Two Museum says |Miller wasn't on any official manifest. |Neither was Baessell. |A missing aircraft report was filed for the Norseman on December eighteenth, and it didn't list either of *them*.",
+   "title": "What the paperwork missed",
+   "points": [
+    "Miller, not on the manifest",
+    "Baessell, not either",
+    "The Dec. 18 report left both out"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon"
+  },
+  {
+   "type": "quote",
+   "say": "They've had it. I can mount a search but it won't matter.",
+   "text": "They've had it. I can mount a search but it won't matter.",
+   "by": "Orville Anderson, 8th Air Force",
+   "reader": "man",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "stat",
+   "say": "He was probably right. The University of Colorado's researcher says anyone who went into the Channel that day would have survived only about |twenty minutes in the cold *water*.",
+   "kicker": "Survival in the water",
+   "value": 20,
+   "suffix": " min",
+   "label": "in a December Channel",
+   "tone": "teal",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "card",
+   "say": "On Christmas Eve, the world found out. Supreme Allied headquarters announced that Glenn Miller was *missing*. |A telegram reached his wife, Helen, just before *Christmas*.",
+   "lines": [
+    "Christmas Eve,",
+    "*1944*"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon; University of Colorado B"
+  },
+  {
+   "type": "stat",
+   "say": "And the band? It played on, under Ray McKinley. By August nineteen forty five, the museum says, it had made more than three hundred appearances, for |more than one point two five million troops in *Europe*.",
+   "kicker": "Troops who heard them",
+   "value": 1250000,
+   "label": "by August 1945",
+   "tone": "gold",
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon"
+  },
+  {
+   "type": "card",
+   "say": "The orchestra finally broke up in November nineteen forty five. |And Captain Don Haynes' wartime diary, kept from June nineteen forty four to August nineteen forty five, is held today at the Library of *Congress*.",
+   "lines": [
+    "Haynes'",
+    "*diary*"
+   ],
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon; Library of Congres"
+  },
+  {
+   "type": "chapter",
+   "say": "So what actually brought the plane down? |Chapter five. |The *answer*.",
+   "number": 5,
+   "title": "The Answer?",
+   "line": "*Theories, and the files*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Theory number one is the one you've already heard. That he never got on the plane, and died in a Paris brothel. |The University of Colorado says Nazi propaganda broadcast that story after his death was *announced*.",
+   "lines": [
+    "Theory one:",
+    "*Paris*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "card",
+   "say": "Remember, more than a dozen people saw him board. That theory doesn't survive the witnesses.",
+   "lines": [
+    "A dozen",
+    "*witnesses*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "photo",
+   "say": "Theory number two came decades later. That British Lancaster bombers, coming back from a cancelled raid, dumped their bombs over the Channel, right on top of the little Norseman.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lancaster_I_NG128_Dropping_Blockbuster_-_Duisburg_-_Oct_14,_1944.jpg",
+   "caption": "An RAF Lancaster drops a bomb, Oct. 1944",
+   "source": "Air & Space Forces Magazine; National WWII Museum, "
+  },
+  {
+   "type": "stat",
+   "say": "But the University of Colorado says that story traces back to a Lancaster pilot's bar tale, in South Africa, in nineteen eighty four. For it to work, the Norseman would have to be |twenty degrees off course, and an hour off *schedule*.",
+   "kicker": "How far off course",
+   "value": 20,
+   "suffix": "°",
+   "label": "and an hour off schedule",
+   "tone": "red",
+   "source": "University of Colorado Boulder, July 8, 2014",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "And Air and Space Forces Magazine reports that a teenage plane spotter, Richard Anderton, logged an on course sighting of Miller's plane. It says that seemingly debunks the bomb *theory*. |He was seventeen. His family brought the notebook to a TV appraisal show, decades later.",
+   "lines": [
+    "A spotter's",
+    "*notebook*"
+   ],
+   "source": "Air & Space Forces Magazine"
+  },
+  {
+   "type": "card",
+   "say": "Which leaves theory number three. The weather, and the *plane*.",
+   "lines": [
+    "Theory three:",
+    "*the cold*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014; National WWII Museum, "
+  },
+  {
+   "type": "photo",
+   "say": "The National World War Two Museum says the Norseman's carburetor was known to freeze. And the University of Colorado says this model had been recalled over defective carburetor heaters.",
+   "item": "https://commons.wikimedia.org/wiki/File:Noorduyn_C-64A_Norseman_3-view_line_drawing.png",
+   "caption": "Noorduyn C-64A Norseman, U.S. military drawing",
+   "source": "National WWII Museum, Major Glenn Miller: The Loss of an Icon; University of Colorado B"
+  },
+  {
+   "type": "stat",
+   "say": "In twenty fourteen, researcher Dennis Spragg, at the University of Colorado, said he'd spent |more than four years digging through the *archives*.",
+   "kicker": "Years in the archives",
+   "value": 4,
+   "suffix": "+",
+   "label": "Dennis Spragg, CU Boulder",
+   "tone": "ink",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "card",
+   "say": "He made dozens of trips to Washington, London and Air Force archives, the university says, including the files at Maxwell Air Force Base, where Miller's Army music career had *started*.",
+   "lines": [
+    "Back where",
+    "*it started*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014; Maxwell Air Force Base, "
+  },
+  {
+   "type": "card",
+   "say": "His conclusion? The plane went down within seconds over the Channel, most likely because fuel lines from the wing tanks *froze*. |The wood and fabric plane broke apart, and the heavy engine *sank*.",
+   "lines": [
+    "Frozen",
+    "*fuel lines*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "quote",
+   "say": "The guy flew right into freezing conditions.",
+   "text": "The guy flew right into freezing conditions.",
+   "by": "Dennis Spragg, University of Colorado, 2014",
+   "reader": "man",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "card",
+   "say": "He says investigators reached that conclusion just days after the crash. But after the war, the documents were boxed up and locked *away*.",
+   "lines": [
+    "Boxed up,",
+    "*locked away*"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "quote",
+   "say": "It was right there all this time",
+   "text": "It was right there all this time",
+   "by": "Alan Cass, Glenn Miller Archive",
+   "reader": "man",
+   "source": "University of Colorado Boulder, July 8, 2014"
+  },
+  {
+   "type": "list",
+   "say": "So here's where it stands. |A Paris rumor that doesn't survive the witnesses. |A bomb story with the wrong time and the wrong place. |And a small, cold plane, flying low over a winter *sea*.",
+   "title": "Where it stands",
+   "points": [
+    "The Paris rumor: no",
+    "The bombs: unlikely",
+    "Ice and a small plane: likeliest"
+   ],
+   "source": "University of Colorado Boulder, July 8, 2014; Air & Space Forces Magazine"
+  },
+  {
+   "type": "card",
+   "say": "It's the most likely answer. But it isn't proof. The Air Force museum's own record of the flight ends with five words. |The aircraft was never *found*.",
+   "lines": [
+    "Never",
+    "*found*"
+   ],
+   "source": "National Museum of the USAF, UC-64A Norseman; University of Colorado B",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fifty three, Hollywood told his story in The Glenn Miller Story, with James Stewart. And Helen backed a new Glenn Miller Orchestra, so the sound would go *on*.",
+   "lines": [
+    "The sound",
+    "*goes on*"
+   ],
+   "source": "Library of Congress, Music Division blog (2021)"
+  },
+  {
+   "type": "photo",
+   "say": "And every December, his music comes back. In nineteen eighty two, Air University at Maxwell revived a Glenn Miller style Christmas concert in Montgomery, Alabama. It became a holiday tradition.",
+   "item": "https://commons.wikimedia.org/wiki/File:V_Disc_123B_In_the_Mood_Glenn_Miller.jpg",
+   "caption": "In the Mood, on a wartime V-Disc",
+   "source": "Maxwell Air Force Base, Glenn Miller"
+  },
+  {
+   "type": "card",
+   "say": "There's no grave with his body in it. The Library of Congress says his headstone at Arlington National Cemetery reads M I A. |Missing in action, eighty two years and counting.",
+   "lines": [
+    "Arlington:",
+    "*M.I.A.*"
+   ],
+   "source": "Library of Congress, Music Division blog (2021)",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "He flew out over the Channel on a freezing afternoon, and the music kept playing without him.",
+   "text": "Missing in Action",
+   "line": "Glenn Miller, 1904 to 1944"
+  }
+ ]
+}

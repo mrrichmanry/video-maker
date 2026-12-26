@@ -1,0 +1,780 @@
+{
+ "title": "Voyager 1 Went Silent 4 Days Before Making History. Here's How NASA Fixed It.",
+ "style": "clean",
+ "hook": "question",
+ "description": "On Nov. 14, 2026, Voyager 1 stopped sending data. Four days later it became the first spacecraft to reach one light-day from Earth. This is how a team at JPL brought a 49-year-old computer back using notes from 1981, plus the dead chip of 2023, the thrusters revived after 20 years, the instruments switched off to save power, and what happens when the plutonium runs out.",
+ "tags": [
+  "Voyager 1",
+  "NASA",
+  "JPL",
+  "interstellar space",
+  "one light-day",
+  "space exploration",
+  "Golden Record",
+  "Pale Blue Dot",
+  "Deep Space Network",
+  "science"
+ ],
+ "thumb": [
+  "It Went",
+  "Silent"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Voyager_1_reencapsulated.jpg",
+ "links": [
+  {
+   "name": "NASA JPL: Voyager 1 reaches one light-day",
+   "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+  },
+  {
+   "name": "NASA: Voyager 1 sending data again (Dec. 10)",
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+  },
+  {
+   "name": "NASA: Voyager 1 returns science data (Dec. 22)",
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+  },
+  {
+   "name": "NASA JPL: Voyager 1 conserves power (Oct. 2026)",
+   "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/"
+  },
+  {
+   "name": "NASA JPL: engineering updates resume (2024)",
+   "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/"
+  },
+  {
+   "name": "NASA: science data from two instruments (2024)",
+   "url": "https://science.nasa.gov/blogs/voyager/2024/05/22/voyager-1-resumes-sending-science-data-from-two-instruments"
+  },
+  {
+   "name": "NASA JPL: backup thrusters revived (2025)",
+   "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-revives-backup-thrusters-before-command-pause/"
+  },
+  {
+   "name": "NASA JPL: instrument shut off (April 2026)",
+   "url": "https://www.jpl.nasa.gov/news/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/"
+  },
+  {
+   "name": "ScienceDaily / NASA: power and the Big Bang plan",
+   "url": "https://sciencedaily.com/releases/2026/05/260504023835.htm"
+  },
+  {
+   "name": "NASA JPL: Voyager 2 Big Bang (Aug. 2026)",
+   "url": "https://www.jpl.nasa.gov/news/nasa-engineers-help-prolong-voyager-2s-science-mission/"
+  },
+  {
+   "name": "NASA History: Voyager 1 at 45",
+   "url": "https://www.nasa.gov/history/45-years-ago-voyager-1-begins-its-epic-journey-to-the-outer-planets-and-beyond/"
+  },
+  {
+   "name": "NASA History: Computers in Spaceflight, ch. 6",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch6-2.html"
+  },
+  {
+   "name": "NASA: 10 things about the Pale Blue Dot",
+   "url": "https://science.nasa.gov/solar-system/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "On November fourteenth, the most distant machine humans have ever built stopped talking to us. |Four days later, it crossed a line no spacecraft ever *had*.",
+   "lines": [
+    "November 14:",
+    "*silence*"
+   ],
+   "source": "NASA Voyager blog, Dec. 10, 2026",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "It's Voyager one. It was launched in nineteen seventy seven, and it's now |a full light day from Earth. Every message takes a whole day to get *there*.",
+   "kicker": "Distance from Earth",
+   "value": 1,
+   "suffix": " light-day",
+   "label": "about 16.1 billion miles",
+   "tone": "gold",
+   "source": "NASA JPL, Nov. 2026"
+  },
+  {
+   "type": "card",
+   "say": "So how do you fix a forty nine year old computer you can't see, can't touch, and that takes two days to answer every message? |And why does NASA keep pulling it *off*?",
+   "lines": [
+    "How do you fix",
+    "*that*?"
+   ],
+   "source": "NASA JPL, Nov. 2026"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the last few weeks, and the strange, almost fifty year old machine at the center of it.",
+   "text": "The Farthest Machine",
+   "line": "Voyager 1, 1977 to now"
+  },
+  {
+   "type": "chapter",
+   "say": "First, the problem. |Chapter one. |The *silence*.",
+   "number": 1,
+   "title": "The Silence",
+   "line": "*November 2026*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "NASA says that on November fourteenth, two thousand twenty six, Voyager one stopped sending data. |No science. No engineering. Nothing the team could *read*.",
+   "lines": [
+    "No science.",
+    "*No data.*"
+   ],
+   "source": "NASA Voyager blog, Dec. 10, 2026"
+  },
+  {
+   "type": "card",
+   "say": "But it wasn't dead. The spacecraft was still sending a carrier signal, the plain radio tone that normally carries all that data. |The radio's on. The words are *gone*.",
+   "lines": [
+    "A tone,",
+    "*with nothing in it*"
+   ],
+   "source": "NASA Voyager blog, Dec. 10, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "And the timing was awful. Voyager one was just |four days away from one of the biggest milestones in its whole *life*.",
+   "kicker": "Days to the milestone",
+   "value": 4,
+   "label": "from history",
+   "tone": "red",
+   "source": "NASA JPL, Nov. 2026"
+  },
+  {
+   "type": "stat",
+   "say": "On November eighteenth, at two sixteen in the morning Pacific time, it became the first spacecraft ever to reach one light day from Earth. That's |more than sixteen billion *miles*.",
+   "kicker": "Nov. 18, 2026",
+   "value": 16,
+   "suffix": " bn miles",
+   "label": "one light-day from Earth",
+   "tone": "gold",
+   "source": "NASA JPL, Nov. 2026"
+  },
+  {
+   "type": "list",
+   "say": "Here's how far that is. Sunlight reaches the Moon in |about one point three seconds. It reaches Neptune in |about four hours. And it needs |about twenty more hours to catch up with *Voyager*.",
+   "title": "How long sunlight takes to reach",
+   "points": [
+    "The Moon: 1.3 seconds",
+    "Neptune: about 4 hours",
+    "Voyager 1: about 20 hours more"
+   ],
+   "source": "NASA JPL, Nov. 2026"
+  },
+  {
+   "type": "card",
+   "say": "It's still moving at about thirty eight thousand miles an hour. |And it's getting farther away every single *second*.",
+   "lines": [
+    "38,000 mph,",
+    "*and still going*"
+   ],
+   "source": "NASA JPL, Nov. 2026"
+  },
+  {
+   "type": "quote",
+   "say": "If you want to say hello to Voyager, you send your message and then you go home and you wait two days before you finally get a response.",
+   "text": "If you want to say hello to Voyager, you send your message and then you go home and you wait two days before you finally get a response.",
+   "by": "Suzanne Dodd, Voyager project manager, JPL",
+   "reader": "woman",
+   "source": "NASA JPL, Oct. 29, 2026"
+  },
+  {
+   "type": "atlas",
+   "say": "Every one of those messages goes through NASA's Deep Space Network, giant dishes at three sites around the world. |Goldstone, in California. |Madrid, in Spain. |And Canberra, in *Australia*.",
+   "base": "world",
+   "view": [
+    -150,
+    -55,
+    170,
+    65
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -116.89,
+      35.43
+     ],
+     "label": "Goldstone",
+     "sub": "California"
+    },
+    {
+     "pin": [
+      -4.25,
+      40.43
+     ],
+     "label": "Madrid",
+     "sub": "Spain"
+    },
+    {
+     "pin": [
+      148.98,
+      -35.4
+     ],
+     "label": "Canberra",
+     "sub": "Australia"
+    },
+    {
+     "text": [
+      10,
+      -40
+     ],
+     "label": "Deep Space Network",
+     "tone": "white",
+     "size": 32
+    }
+   ],
+   "source": "Map: Natural Earth. NASA JPL, Nov. 2026; NASA JPL"
+  },
+  {
+   "type": "photo",
+   "say": "And here's a detail that'll matter later. Only one dish on the planet has enough power to send commands all the way out to the Voyagers. It's this one, in Canberra. It's called D S S forty three.",
+   "item": "https://commons.wikimedia.org/wiki/File:Deep_Space_Station_43_(DSS-43)_Antenna.png",
+   "caption": "DSS-43, Canberra, Australia",
+   "source": "NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "card",
+   "say": "So the team's stuck with a machine a light day away, talking in a tone with no words in it. |They'd need a clue. And they found one somewhere surprising. In records from nineteen eighty *one*.",
+   "lines": [
+    "The clue:",
+    "*1981*"
+   ],
+   "source": "NASA Voyager blog, Dec. 10, 2026",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "To understand why, you need to know what this thing actually is. |Chapter two. |The *machine*.",
+   "number": 2,
+   "title": "The Machine",
+   "line": "*1977*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Voyager one launched on September fifth, nineteen seventy seven, on a Titan three E Centaur rocket from Cape Canaveral, Florida. Its twin, Voyager two, had launched about two weeks *earlier*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Titan_3E_with_Voyager_1.jpg",
+   "caption": "Voyager 1's launch, Sept. 5, 1977",
+   "source": "NASA History, Voyager 1 at 45"
+  },
+  {
+   "type": "photo",
+   "say": "This is Voyager one being sealed inside its rocket's nose cone before launch. That big dish on top is the antenna it still uses to talk to Earth.",
+   "item": "https://commons.wikimedia.org/wiki/File:Voyager_1_reencapsulated.jpg",
+   "caption": "Voyager 1, before launch",
+   "source": "NASA History, Voyager 1 at 45"
+  },
+  {
+   "type": "card",
+   "say": "Inside are three computers, and each one has a backup. |One runs commands. One keeps the spacecraft pointed. And one, the flight data system, packages up everything it measures to send *home*.",
+   "lines": [
+    "Three computers,",
+    "*each with a twin*"
+   ],
+   "source": "NASA History, Computers in Spaceflight"
+  },
+  {
+   "type": "stat",
+   "say": "How much memory? NASA's own history says the command computer and the pointing computer each had |about four thousand words of memory, borrowed from the earlier Viking *program*.",
+   "kicker": "Memory, per computer",
+   "value": 4000,
+   "suffix": " words",
+   "label": "the command and pointing computers",
+   "tone": "teal",
+   "source": "NASA History, Computers in Spaceflight"
+  },
+  {
+   "type": "card",
+   "say": "The flight data computer could run about eighty thousand instructions a second. |Today's phones do billions. And yet that's the machine that's still talking to us from a light day *away*.",
+   "lines": [
+    "80,000 a second.",
+    "*Phones today: billions.*"
+   ],
+   "source": "NASA History, Computers in Spaceflight"
+  },
+  {
+   "type": "photo",
+   "say": "It wasn't built to go this far. It was built for Jupiter and Saturn. On March fifth, nineteen seventy nine, it made its closest pass by Jupiter. It sent back about nineteen thousand pictures, like this one of the Great Red Spot.",
+   "item": "https://commons.wikimedia.org/wiki/File:Great_Red_Spot_From_Voyager_1.jpg",
+   "caption": "Jupiter's Great Red Spot, Voyager 1, 1979",
+   "source": "NASA History, Voyager 1 at 45"
+  },
+  {
+   "type": "card",
+   "say": "Then, on November twelfth, nineteen eighty, it swept past Saturn. |It flew about four thousand miles from Saturn's moon Titan, and saw its thick orange haze up *close*.",
+   "lines": [
+    "Saturn,",
+    "*and Titan*"
+   ],
+   "source": "NASA History, Voyager 1 at 45"
+  },
+  {
+   "type": "photo",
+   "say": "And it carries something else. A gold plated copper record, twelve inches across, with sounds, music, and greetings in fifty five languages. Instructions for playing it are on the cover.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+   "caption": "The Golden Record's cover",
+   "source": "NASA History, Voyager 1 at 45; NASA JPL"
+  },
+  {
+   "type": "photo",
+   "say": "Here it is being mounted on the side of the spacecraft in nineteen seventy seven. A message in a bottle, for anyone who might find it.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mounting-the-golden-record_30269499363_o.jpg",
+   "caption": "Mounting the Golden Record, 1977",
+   "source": "NASA History, Voyager 1 at 45"
+  },
+  {
+   "type": "card",
+   "say": "Then came the picture most people remember. |In nineteen eighty one, Carl Sagan had the idea to turn Voyager's cameras back toward Earth. It took eight years and six requests to get it *approved*.",
+   "lines": [
+    "Eight years,",
+    "*six requests*"
+   ],
+   "source": "NASA, 10 things about the Pale Blue Dot"
+  },
+  {
+   "type": "photo",
+   "say": "On February fourteenth, nineteen ninety, from more than three point seven billion miles away, it took this. That tiny speck in the light beam is Earth. Barely a single pixel.",
+   "item": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot_from_Voyager_1_-_PIA23645.png",
+   "caption": "The Pale Blue Dot, Feb. 14, 1990, remastered",
+   "source": "NASA, 10 things about the Pale Blue Dot; NASA History"
+  },
+  {
+   "type": "card",
+   "say": "Right after that, Voyager one powered down its cameras forever. |It'd never take another *picture*. But it kept *flying*.",
+   "lines": [
+    "Cameras off,",
+    "*forever*"
+   ],
+   "source": "NASA, 10 things about the Pale Blue Dot"
+  },
+  {
+   "type": "card",
+   "say": "On August twenty fifth, two thousand twelve, it crossed the edge of the Sun's bubble and became the first spacecraft in interstellar *space*. |And its old computers kept *going*. Until one of them didn't.",
+   "lines": [
+    "2012:",
+    "*interstellar space*"
+   ],
+   "source": "NASA History, Voyager 1 at 45; NASA JPL"
+  },
+  {
+   "type": "chapter",
+   "say": "And the date it first broke is the kind of thing you wouldn't believe in a movie. |Chapter three. |The *chip*.",
+   "number": 3,
+   "title": "The Chip",
+   "line": "*2023 to 2024*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On November fourteenth, two thousand twenty three, exactly three years before this latest silence, |Voyager one stopped sending readable science and engineering *data*.",
+   "lines": [
+    "November 14,",
+    "*again*"
+   ],
+   "source": "NASA JPL, April 22, 2024",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "It'd still take commands, and it seemed to be running normally. |But what came back made no *sense*.",
+   "lines": [
+    "It's listening.",
+    "*It isn't making sense.*"
+   ],
+   "source": "NASA JPL, April 22, 2024"
+  },
+  {
+   "type": "stat",
+   "say": "It took until March to pin it down. Inside the flight data computer, |one chip that held part of its memory, and some of its software, had stopped working. You can't send a repairman fifteen billion miles. So they couldn't fix the *chip*.",
+   "kicker": "What failed",
+   "value": 1,
+   "suffix": " chip",
+   "label": "in the flight data computer",
+   "tone": "red",
+   "source": "NASA JPL, April 22, 2024"
+  },
+  {
+   "type": "list",
+   "say": "So they worked around it, in three steps. |Move the code to another part of memory. |Cut it into pieces, because no single free spot was big enough. |And rewrite every reference to where it used to live, so the pieces still work as *one*.",
+   "title": "The 2024 workaround",
+   "points": [
+    "Move the code",
+    "Split it into pieces",
+    "Fix every reference to it"
+   ],
+   "source": "NASA JPL, April 22, 2024"
+  },
+  {
+   "type": "stat",
+   "say": "On April eighteenth, two thousand twenty four, they sent the first piece. Back then, a command took twenty two and a half hours to get there, and the reply took just as long. That's |about forty five hours of *waiting*.",
+   "kicker": "Round trip, in 2024",
+   "value": 45,
+   "suffix": " hours",
+   "label": "22.5 hours each way",
+   "tone": "gold",
+   "source": "NASA JPL, April 22, 2024"
+  },
+  {
+   "type": "card",
+   "say": "On April twentieth, the answer came back. It'd worked. |For the first time in five months, they could check the health of their *spacecraft*.",
+   "lines": [
+    "April 20:",
+    "*it worked*"
+   ],
+   "source": "NASA JPL, April 22, 2024"
+  },
+  {
+   "type": "list",
+   "say": "On May seventeenth, they sent the commands to turn the science back on. By May twenty second, NASA said two instruments were sending usable data *again*. |The plasma wave instrument. |And the *magnetometer*.",
+   "title": "Back by May 22, 2024",
+   "points": [
+    "Plasma waves",
+    "Magnetometer"
+   ],
+   "source": "NASA Voyager blog, May 22, 2024"
+  },
+  {
+   "type": "card",
+   "say": "Problem solved. Except Voyager's running out of something no software patch can fix. |And next, it would need a part that had been considered dead for twenty *years*.",
+   "lines": [
+    "Dead",
+    "*for twenty years*"
+   ],
+   "source": "NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "chapter",
+   "say": "And that's where things got genuinely scary. |Chapter four. |*Miracle saves*.",
+   "number": 4,
+   "title": "Miracle Saves",
+   "line": "*2025 to 2026*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "To keep its antenna pointed at Earth, Voyager fires tiny thrusters. |But the fuel tubes inside them slowly clog with residue. NASA warned the ones it was using could quit as early as fall two thousand twenty *five*.",
+   "lines": [
+    "Thrusters,",
+    "*clogging*"
+   ],
+   "source": "NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "card",
+   "say": "It had been on its backup roll thrusters since two thousand four, when the main ones stopped working after two small heaters inside them lost power. |Engineers had written those heaters off as *unfixable*.",
+   "lines": [
+    "Written off",
+    "*in 2004*"
+   ],
+   "source": "NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "atlas",
+   "say": "And there was a deadline. That big dish in Canberra, the only one strong enough to send Voyager commands, |was going offline for upgrades, |from May two thousand twenty five to February two thousand twenty *six*.",
+   "base": "world",
+   "view": [
+    105,
+    -46,
+    165,
+    -8
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      148.98,
+      -35.4
+     ],
+     "label": "DSS-43, Canberra",
+     "sub": "the only dish for commands"
+    },
+    {
+     "date": "May 2025-Feb. 2026"
+    },
+    {
+     "text": [
+      128,
+      -24
+     ],
+     "label": "Offline for upgrades",
+     "tone": "white",
+     "size": 30
+    }
+   ],
+   "source": "Map: Natural Earth. NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "If the thrusters failed while this dish was down, the team might not be able to reach Voyager to fix it. So they went back to those dead heaters, and tried something risky.",
+   "item": "https://commons.wikimedia.org/wiki/File:NASA's_Deep_Space_Antenna_Upgrade_to_Affect_Voyager.jpg",
+   "caption": "The Canberra dish, before its upgrade",
+   "source": "NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "card",
+   "say": "NASA says if the heaters were still off when those old thrusters fired, |the result could be a small *explosion*.",
+   "lines": [
+    "Get it wrong:",
+    "*a small explosion*"
+   ],
+   "source": "NASA JPL, May 14, 2025",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "On March twentieth, two thousand twenty five, they sent the commands. Then they waited almost a day for the answer. |Within twenty minutes of the data arriving, they watched the heater temperature shoot *up*.",
+   "lines": [
+    "The heaters",
+    "*come back*"
+   ],
+   "source": "NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "quote",
+   "say": "These thrusters were considered dead.",
+   "text": "These thrusters were considered dead.",
+   "by": "Todd Barber, propulsion lead, JPL",
+   "reader": "man",
+   "source": "NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "quote",
+   "say": "It was yet another miracle save for Voyager.",
+   "text": "It was yet another miracle save for Voyager.",
+   "by": "Todd Barber, propulsion lead, JPL",
+   "reader": "man",
+   "source": "NASA JPL, May 14, 2025"
+  },
+  {
+   "type": "stat",
+   "say": "But the thing no one can fix is the power. Voyager runs on heat from decaying plutonium. And each spacecraft loses |about four watts every *year*.",
+   "kicker": "Power lost every year",
+   "value": 4,
+   "suffix": " watts",
+   "label": "per spacecraft",
+   "tone": "red",
+   "source": "NASA, April 2026, via ScienceDaily"
+  },
+  {
+   "type": "photo",
+   "say": "So on April seventeenth, two thousand twenty six, NASA turned off this. Voyager one's low energy charged particle instrument. It had been running almost without a break for almost forty nine years.",
+   "item": "https://commons.wikimedia.org/wiki/File:Low-Energy_Charged_Particle_Instrument_Assembly_PIA16487.jpg",
+   "caption": "A Voyager LECP instrument assembly",
+   "source": "NASA, April 2026, via ScienceDaily"
+  },
+  {
+   "type": "list",
+   "say": "That left Voyager one with just two working science instruments. |One listens to plasma waves. |The other measures magnetic fields. That's *it*.",
+   "title": "Still working on Voyager 1",
+   "points": [
+    "Plasma waves",
+    "Magnetic fields"
+   ],
+   "source": "NASA, April 2026, via ScienceDaily"
+  },
+  {
+   "type": "card",
+   "say": "Then came a bigger gamble the team nicknamed the Big Bang. |Turn off three power hungry devices, and switch on three lower power ones, all at once, |without letting the spacecraft get too *cold*.",
+   "lines": [
+    "The",
+    "*Big Bang*"
+   ],
+   "source": "NASA JPL, Oct. 29, 2026; NASA JPL"
+  },
+  {
+   "type": "timeline",
+   "say": "That came after April's shutdown. |They tried it on Voyager two first, this summer, because it has a bit more power and is closer to home. It worked. |In early September, they did it on Voyager *one*.",
+   "title": "The Big Bang, 2026",
+   "events": [
+    {
+     "year": "April",
+     "text": "An instrument goes dark"
+    },
+    {
+     "year": "Summer",
+     "text": "Voyager 2 goes first"
+    },
+    {
+     "year": "Sept.",
+     "text": "Voyager 1 follows"
+    }
+   ],
+   "source": "NASA JPL, Oct. 29, 2026; NASA JPL"
+  },
+  {
+   "type": "card",
+   "say": "NASA says without it, another instrument would probably have had to be shut off as early as summer two thousand twenty *seven*. |Then, in October, Voyager one *vanished*.",
+   "lines": [
+    "Then,",
+    "*it vanished*"
+   ],
+   "source": "NASA JPL, Oct. 29, 2026",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "On October eighteenth and nineteenth, the dishes couldn't find its signal at all. |On the twentieth, it came back. One group of thrusters had gone offline, and the backups had switched themselves *on*.",
+   "lines": [
+    "Two days of",
+    "*nothing*"
+   ],
+   "source": "NASA JPL, Oct. 29, 2026"
+  },
+  {
+   "type": "quote",
+   "say": "This is the first time we've seen the spacecraft do something like this, but we are also at a point in the mission where we have to expect the unexpected.",
+   "text": "This is the first time we've seen the spacecraft do something like this, but we are also at a point in the mission where we have to expect the unexpected.",
+   "by": "Kareem Badaruddin, Voyager mission manager",
+   "reader": "man",
+   "source": "NASA JPL, Oct. 29, 2026"
+  },
+  {
+   "type": "card",
+   "say": "Less than a month later, on November fourteenth, the data stopped *again*. |And that brings us back to where we *started*.",
+   "lines": [
+    "Back to",
+    "*November 14*"
+   ],
+   "source": "NASA Voyager blog, Dec. 10, 2026"
+  },
+  {
+   "type": "chapter",
+   "say": "So how do you fix it this time? |Chapter five. |*One light day*.",
+   "number": 5,
+   "title": "One Light Day",
+   "line": "*December 2026*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The team didn't start from scratch. They went back through the paperwork from two earlier times Voyager one went quiet but kept sending its tone. |Once in two thousand twenty three. And once, in nineteen eighty *one*.",
+   "lines": [
+    "2023,",
+    "*and 1981*"
+   ],
+   "source": "NASA Voyager blog, Dec. 10, 2026"
+  },
+  {
+   "type": "card",
+   "say": "The nineteen eighty one records pointed to something called state vectors, a list of settings inside the flight data computer. |Back then, those settings getting scrambled had cut the signal *before*.",
+   "lines": [
+    "The state",
+    "*vectors*"
+   ],
+   "source": "NASA Voyager blog, Dec. 10, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "So they reset the flight data computer, and put those settings back the way they should be. Every step took |a full day out, and a full day *back*.",
+   "kicker": "Each command, round trip",
+   "value": 2,
+   "suffix": " days",
+   "label": "one day out, one day back",
+   "tone": "gold",
+   "source": "NASA Voyager blog, Dec. 10, 2026"
+  },
+  {
+   "type": "timeline",
+   "say": "|On December eighth, Voyager one started sending engineering data again. |On December seventeenth, the team told it to start sending science. |And on December nineteenth, the first of that science reached the dishes on *Earth*.",
+   "title": "December 2026",
+   "events": [
+    {
+     "year": "Dec. 8",
+     "text": "Engineering data returns"
+    },
+    {
+     "year": "Dec. 17",
+     "text": "Science commanded on"
+    },
+    {
+     "year": "Dec. 19",
+     "text": "Science reaches Earth"
+    }
+   ],
+   "source": "NASA Voyager blog, Dec. 22, 2026"
+  },
+  {
+   "type": "card",
+   "say": "NASA says they fixed it using documentation from a similar problem forty five years earlier. |Forty five year old notes. And they still *worked*.",
+   "lines": [
+    "Notes from",
+    "*45 years ago*"
+   ],
+   "source": "NASA Voyager blog, Dec. 22, 2026"
+  },
+  {
+   "type": "card",
+   "say": "It's not over yet. Engineers expect the clock in the command computer is out of sync with the flight data computer. |And the timing of the stored sequence that aims the antenna needs fixing *too*.",
+   "lines": [
+    "Still",
+    "*out of sync*"
+   ],
+   "source": "NASA Voyager blog, Dec. 22, 2026"
+  },
+  {
+   "type": "quote",
+   "say": "A timing test we've uplinked to the spacecraft will tell us if we need to reset the clock,",
+   "text": "A timing test we've uplinked to the spacecraft will tell us if we need to reset the clock,",
+   "by": "Kareem Badaruddin, Voyager mission manager, JPL",
+   "reader": "man",
+   "source": "NASA Voyager blog, Dec. 22, 2026"
+  },
+  {
+   "type": "card",
+   "say": "Both fixes are planned for the first few weeks of the new year. |And NASA says Voyager can still aim well enough to talk to Earth, so it isn't lost in the *meantime*.",
+   "lines": [
+    "Early 2027",
+    "*fixes*"
+   ],
+   "source": "NASA Voyager blog, Dec. 22, 2026"
+  },
+  {
+   "type": "stat",
+   "say": "Next summer, both Voyagers turn |fifty. NASA says the Big Bang should keep their current instruments running until at least *then*.",
+   "kicker": "Summer 2027",
+   "value": 50,
+   "suffix": " years",
+   "label": "since launch",
+   "tone": "teal",
+   "source": "NASA JPL, Nov. 2026"
+  },
+  {
+   "type": "card",
+   "say": "But the plutonium keeps fading. One day, NASA says, Voyager one will stop talking to Earth for good. |Its project manager calls what comes next humanity's silent ambassador to the *stars*.",
+   "lines": [
+    "A silent",
+    "*ambassador*"
+   ],
+   "source": "NASA JPL, Nov. 2026"
+  },
+  {
+   "type": "photo",
+   "say": "And it'll still be carrying this. A record of Earth, with music and greetings, drifting out into the dark between the stars.",
+   "item": "https://commons.wikimedia.org/wiki/File:The-golden-record_30269492703_o.jpg",
+   "caption": "The Golden Record, 1977",
+   "source": "NASA History, Voyager 1 at 45"
+  },
+  {
+   "type": "card",
+   "say": "Think about what happened this month. A team in California sent instructions to a forty nine year old computer, a full light day away, using notes from nineteen eighty *one*. |And it *answered*.",
+   "lines": [
+    "And it",
+    "*answered*"
+   ],
+   "source": "NASA Voyager blog, Dec. 22, 2026",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "For now, it's still out there, still talking. One day at a time.",
+   "text": "Still Talking",
+   "line": "One light-day from home"
+  }
+ ]
+}

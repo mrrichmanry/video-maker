@@ -1,0 +1,1007 @@
+{
+ "title": "5 Navy Planes Vanished. Then the Plane Sent to Find Them Vanished Too. Flight 19.",
+ "style": "clean",
+ "hook": "question",
+ "description": "On Dec. 5, 1945, five Navy TBM Avengers of Flight 19 left Fort Lauderdale on a training flight and never came back. That night a PBM Mariner sent to search for them disappeared too: 27 men in all. Using the Naval History and Heritage Command's own account, this follows the flight minute by minute, from the broken compasses and the radio fix that was never sent to the burst of flames a tanker saw at sea, the Navy's verdict, and what NOAA says about the Bermuda Triangle.",
+ "tags": [
+  "Flight 19",
+  "Bermuda Triangle",
+  "Lost Patrol",
+  "TBM Avenger",
+  "PBM Mariner",
+  "US Navy history",
+  "unsolved mystery",
+  "1945",
+  "aviation mystery",
+  "Fort Lauderdale"
+ ],
+ "pronounce": {
+  "Kosnar": "kˈɑznəɹ",
+  "Smyrna": "smˈɜɹnə"
+ },
+ "thumb": [
+  "5 Planes.",
+  "Then 6."
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Charles_C._Taylor.jpg",
+ "links": [
+  {
+   "name": "Naval History and Heritage Command: H-Gram 057-4, Flight 19 and Training 49",
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-057/h-057-4.html"
+  },
+  {
+   "name": "NOAA Ocean Service: What is the Bermuda Triangle?",
+   "url": "https://oceanservice.noaa.gov/facts/bermudatri.html"
+  },
+  {
+   "name": "Smithsonian: How Flight 19 fueled the Bermuda Triangle legend",
+   "url": "https://www.smithsonianmag.com/history/how-the-disappearance-of-flight-19-a-navy-squadron-lost-in-1945-fueled-the-legend-of-the-bermuda-triangle-180987759/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "On one December afternoon in nineteen forty five, five Navy planes flew out over the ocean off Florida. |None of them came *back*.",
+   "lines": [
+    "Five planes",
+    "*flew out*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "That same night, a big flying boat went out to search for them. It vanished too. In all, |twenty seven men, gone, in a matter of *hours*.",
+   "kicker": "Men lost, Dec. 5, 1945",
+   "value": 27,
+   "label": "14 on Flight 19, 13 on the search plane",
+   "tone": "red",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "It's the story that launched the legend of the Bermuda Triangle. |So what does the Navy's own record actually say *happened*?",
+   "lines": [
+    "What really",
+    "*happened*?"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "title",
+   "say": "This is Flight Nineteen, minute by minute, from the Navy's own history of that day.",
+   "text": "The Lost Patrol",
+   "line": "Flight 19, December 5, 1945"
+  },
+  {
+   "type": "chapter",
+   "say": "It was supposed to be a training flight. A routine one. |Chapter one. |The *mission*.",
+   "number": 1,
+   "title": "The Mission",
+   "line": "*NAS Fort Lauderdale*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Flight Nineteen was five TBM Avenger torpedo bombers, from Naval Air Station Fort Lauderdale. These are Avengers flying in formation from that same air station during the war.",
+   "item": "https://commons.wikimedia.org/wiki/File:TBF's_flying_in_formation._Fort_Lauderdale,_Fla_-_NARA_-_520767.jpg",
+   "caption": "Avengers in formation, Fort Lauderdale",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "The war was over. These were training flights now. |The Navy's history says fourteen men went up that day, six from the Navy and eight Marines.",
+   "lines": [
+    "Fourteen men,",
+    "*six Navy, eight Marines*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "Originally there would've been fifteen. |A Marine corporal named Allan Kosnar had asked to be excused from the flight. He never got in the *plane*.",
+   "lines": [
+    "One man",
+    "*stayed behind*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "list",
+   "say": "The Navy's history lists the five planes and their pilots. |Taylor, in F T twenty eight. |Marine Captain Edward Powers. |Ensign Joseph Bossi. |Marine Captain George Stivers. |And Marine Second Lieutenant Forrest Gerber, whose plane flew with just two men, because Kosnar stayed *behind*.",
+   "title": "The five pilots",
+   "points": [
+    "Lt. Charles Taylor, FT-28",
+    "Capt. Edward Powers, FT-36",
+    "Ens. Joseph Bossi, FT-3",
+    "Capt. George Stivers, FT-117",
+    "2nd Lt. Forrest Gerber, FT-81"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "photo",
+   "say": "The flight leader was Lieutenant Charles Carroll Taylor, twenty eight years old. He was experienced, with more than two and a half thousand flying hours, about six hundred of them in the Avenger. Smithsonian says sixty one of those hours were in combat.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_C._Taylor.jpg",
+   "caption": "Lt. Charles C. Taylor",
+   "source": "Naval History and Heritage Command, H-Gram 057-4; Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "But he'd only just arrived from Naval Air Station Miami. |And the Navy's history says he'd never led this particular training problem *before*.",
+   "lines": [
+    "A new route,",
+    "*for the leader*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "stat",
+   "say": "The other four pilots were students. On average, they had |about three hundred flying hours, and only about sixty in the *Avenger*.",
+   "kicker": "Student pilots, average",
+   "value": 300,
+   "suffix": " hrs",
+   "label": "about 60 in the Avenger",
+   "tone": "gold",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "photo",
+   "say": "The plan was called Navigation Problem Number One. This is the Navy's chart of it. A triangle out over the Bahamas, and back.",
+   "item": "https://commons.wikimedia.org/wiki/File:Flight_19_Navigation_Problem-1_-_DPLA_-_17871b539c1345e92cdc55010cdb2701_(page_2).jpg",
+   "caption": "Navigation Problem No. 1, Navy chart",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "atlas",
+   "say": "Fly east about fifty six miles, |to a spot called Hens and Chicken Shoals, for some practice bombing. |Keep going east, sixty seven miles. |Turn north for seventy three miles. |Then head home, a hundred twenty miles, southwest. They had fuel for about five and a half hours. And not one of the five planes had a twenty four hour clock.",
+   "base": "world",
+   "view": [
+    -83,
+    22.5,
+    -73.5,
+    31.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "Bahamas"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -80.15,
+      26.07
+     ],
+     "label": "Fort Lauderdale"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -79.2,
+      26.05
+     ],
+     "label": "Hens and Chicken Shoals"
+    },
+    {
+     "line": [
+      [
+       -80.15,
+       26.07
+      ],
+      [
+       -79.2,
+       26.05
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "line": [
+      [
+       -79.2,
+       26.05
+      ],
+      [
+       -78.07,
+       26.0
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "line": [
+      [
+       -78.07,
+       26.0
+      ],
+      [
+       -78.35,
+       27.18
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "line": [
+      [
+       -78.35,
+       27.18
+      ],
+      [
+       -80.15,
+       26.07
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth. Route and positions approximate. Naval History and Heritage Command, H"
+  },
+  {
+   "type": "card",
+   "say": "And something odd happened before they left. |Taylor came late to the briefing, and asked for someone else to lead the flight. Nobody else was *available*.",
+   "lines": [
+    "He asked",
+    "*to be replaced*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "Why'd he ask? The Navy's account doesn't say. |Whatever the reason, the flight went ahead, and he'd be leading it *himself*.",
+   "lines": [
+    "The flight",
+    "*went anyway*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "chapter",
+   "say": "At ten past two, they took off. By twenty to four, something was very wrong. |Chapter two. |*Lost*.",
+   "number": 2,
+   "title": "Lost",
+   "line": "*3:40 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "It was scheduled to take off at one forty five. It actually launched at two ten, twenty five minutes late, and was expected back at about five twenty three. |For the first hour and a half, nothing seemed *wrong*.",
+   "lines": [
+    "2:10 p.m.:",
+    "*takeoff*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "Then, at about three forty, another instructor in the air, Lieutenant Robert Cox, picked up voices on the radio. |It was Flight Nineteen. And they sounded *lost*.",
+   "lines": [
+    "3:40 p.m.:",
+    "*voices on the radio*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "quote",
+   "say": "I don't know where we are. We must have got lost after that last turn.",
+   "text": "I don't know where we are. We must have got lost after that last turn.",
+   "by": "Capt. Edward Powers, USMC, Flight 19",
+   "reader": "man",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "quote",
+   "say": "Both my compasses are out and I am trying to find Fort Lauderdale, FL.",
+   "text": "Both my compasses are out and I am trying to find Fort Lauderdale, FL.",
+   "by": "Lt. Charles Taylor, to Lt. Robert Cox",
+   "reader": "man",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "Cox offered to fly toward him and help. Smithsonian Magazine says Taylor told him, don't come after me. |He thought he could find his own way *home*.",
+   "lines": [
+    "Don't come",
+    "*after me*"
+   ],
+   "source": "Smithsonian Magazine, Flight 19 and the Bermuda Triangle"
+  },
+  {
+   "type": "photo",
+   "say": "Taylor's plane also didn't have emergency I F F, the gear that could've helped radar on the ground pick him out from everyone else. These are Navy Avengers in flight in nineteen forty five.",
+   "item": "https://commons.wikimedia.org/wiki/File:Three_General_Motors_TBM-3_Avenger_of_VT-6_in_flight,_in_1945.jpg",
+   "caption": "Navy TBM-3 Avengers in flight, 1945",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "At four o'clock, Taylor said he could see ten to twelve miles. |But the surface wind was twenty two knots. The sea below was rough, and covered in *whitecaps*.",
+   "lines": [
+    "Rough seas,",
+    "*whitecaps*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "Here's where it gets painful. Taylor seemed to think he was over the Florida Keys, southwest of base. |The people on the ground judged that Flight Nineteen was actually over the *Bahamas*.",
+   "lines": [
+    "The Keys?",
+    "*Or the Bahamas?*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "atlas",
+   "say": "If he's right, home's to the northeast. |If the ground's right, home's to the west. |And the Navy's history says the lost planes were told to fly two seventy. Due west, toward the *sun*.",
+   "base": "world",
+   "view": [
+    -83,
+    22.5,
+    -73.5,
+    31.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "Bahamas",
+      "Cuba"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -80.15,
+      26.07
+     ],
+     "label": "Fort Lauderdale"
+    }
+   ],
+   "steps": [
+    {
+     "text": [
+      -82.1,
+      24.1
+     ],
+     "label": "The Keys?",
+     "tone": "white",
+     "size": 28
+    },
+    {
+     "text": [
+      -77.2,
+      25.0
+     ],
+     "label": "Or the Bahamas?",
+     "tone": "white",
+     "size": 28
+    },
+    {
+     "arrow": [
+      [
+       -77.5,
+       26.4
+      ],
+      [
+       -79.0,
+       26.3
+      ],
+      [
+       -80.0,
+       26.1
+      ]
+     ],
+     "tone": "teal"
+    }
+   ],
+   "source": "Map: Natural Earth. Route and positions approximate. Naval History and Heritage Command, H"
+  },
+  {
+   "type": "timeline",
+   "say": "At four twenty six, Air Sea Rescue started listening. |At four twenty eight, it suggested a plane with a working compass take the lead. Nobody did. |At four thirty, Taylor was asked to switch radio frequencies. |He *declined*.",
+   "title": "December 5, 1945",
+   "events": [
+    {
+     "year": "4:26",
+     "text": "Air-Sea Rescue listens in"
+    },
+    {
+     "year": "4:28",
+     "text": "Let another plane lead"
+    },
+    {
+     "year": "4:30",
+     "text": "Switch frequencies?"
+    },
+    {
+     "year": "4:30",
+     "text": "Taylor declines"
+    }
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "He said he'd fly a heading of zero three zero, a little east of north, for forty five minutes. Seven minutes later he changed it, to due *east*.",
+   "lines": [
+    "North,",
+    "*then east*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "photo",
+   "say": "Radio trouble made everything worse. The Navy's history says there were delays, and interference from Cuban stations, slowing the rescue. It's hard to guide planes you can't hear clearly.",
+   "item": "https://commons.wikimedia.org/wiki/File:TBM_Avengers_of_VT-88_in_flight_in_August_1945.jpg",
+   "caption": "Navy Avengers in flight, August 1945",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "Everybody could hear Flight Nineteen. |Nobody could *find* it.",
+   "lines": [
+    "Everyone could hear.",
+    "*No one could find.*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "stat",
+   "say": "And the sun was going down. They'd taken off at two ten with fuel for |five and a half hours. Do the math. By about seven forty, the tanks would be *empty*.",
+   "kicker": "Fuel on board",
+   "value": 330,
+   "suffix": " min",
+   "label": "gone by about 7:40 p.m.",
+   "tone": "red",
+   "source": "Our calc from Navy figures; NHHC"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, the one thing that could've saved them didn't get through. |Chapter three. |The *fix*.",
+   "number": 3,
+   "title": "The Fix",
+   "line": "*North of the Bahamas*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Radio direction finding stations along the coast were listening too. |Stations from the Gulf and the Eastern Sea Frontier took bearings on Taylor's transmissions, from six different *sites*.",
+   "lines": [
+    "Six stations,",
+    "*listening*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "atlas",
+   "say": "They put Flight Nineteen |north of the Bahamas, |east of Florida, within about a hundred *miles*. It was the best clue anyone had. The Navy's history says that fix was never sent to the flight.",
+   "base": "world",
+   "view": [
+    -83,
+    22.5,
+    -73.5,
+    31.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "Bahamas"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -80.15,
+      26.07
+     ],
+     "label": "Fort Lauderdale"
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       -79.5,
+       28.0
+      ],
+      [
+       -77.0,
+       28.0
+      ],
+      [
+       -77.0,
+       30.2
+      ],
+      [
+       -79.5,
+       30.2
+      ]
+     ],
+     "tone": "red",
+     "label": "The fix"
+    },
+    {
+     "text": [
+      -76.4,
+      27.2
+     ],
+     "label": "North of the Bahamas",
+     "tone": "white",
+     "size": 24
+    },
+    {
+     "text": [
+      -82.6,
+      30.7
+     ],
+     "label": "East of Florida",
+     "tone": "white",
+     "size": 24
+    }
+   ],
+   "source": "Map: Natural Earth. Route and positions approximate. Naval History and Heritage Command, H"
+  },
+  {
+   "type": "timeline",
+   "say": "Then the evening slipped away. |At five thirty six, the duty search plane was held back, because the weather was getting worse. |At six oh four, Taylor turned east *again*. |Later, a Coast Guard Catalina flying boat was out searching. It couldn't make contact with *them*.",
+   "title": "Evening, December 5",
+   "events": [
+    {
+     "year": "5:36",
+     "text": "Duty plane held back"
+    },
+    {
+     "year": "6:04",
+     "text": "Taylor turns east again"
+    },
+    {
+     "year": "Later",
+     "text": "Catalina, no contact"
+    }
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "It's worth pausing here. The ground had a position. The planes had a radio. |But the two never quite *connected*.",
+   "lines": [
+    "So close,",
+    "*never connected*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "quote",
+   "say": "All planes close up tight, we'll have to ditch unless landfall",
+   "text": "All planes close up tight, we'll have to ditch unless landfall",
+   "by": "The last, garbled transmission from Flight 19",
+   "reader": "man",
+   "source": "Naval History and Heritage Command, H-Gram 057-4",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "That was the last anyone heard from Taylor. Smithsonian says that at four minutes past seven, Ensign Joseph Bossi was still trying to raise him on the radio. |There was no *answer*.",
+   "lines": [
+    "7:04 p.m.:",
+    "*no answer*"
+   ],
+   "source": "Smithsonian Magazine, Flight 19 and the Bermuda Triangle"
+  },
+  {
+   "type": "quote",
+   "say": "tremendous seas and winds of high velocity",
+   "text": "Tremendous seas and winds of high velocity",
+   "by": "Report from the tanker Viscount Empire, in the area",
+   "reader": "man",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "Nobody knows exactly where, or when, Flight Nineteen went down. |And the night wasn't *over*.",
+   "lines": [
+    "And the night",
+    "*wasn't over*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "chapter",
+   "say": "Because a second plane was about to go missing. |Chapter four. |*Training forty nine*.",
+   "number": 4,
+   "title": "Training 49",
+   "line": "*7:30 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "From Naval Air Station Banana River, two big PBM Mariner flying boats were sent out to search. This is a PBM five, the same type, around nineteen forty five.",
+   "item": "https://commons.wikimedia.org/wiki/File:Martin_PBM-5_Mariner_in_flight_c1945.jpeg",
+   "caption": "A Martin PBM-5 Mariner, c. 1945",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "One of them was called Training Forty Nine. Its pilot was Lieutenant junior grade Walter Jeffrey. |On board were thirteen men. Three pilots, and ten *aircrewmen*.",
+   "lines": [
+    "Training 49:",
+    "*13 men*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "Here's the cruel part. Training Forty Nine wasn't lost. |It was out there looking for men who *were*.",
+   "lines": [
+    "Searching",
+    "*for the lost*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "stat",
+   "say": "Its preflight check showed fuel for |about twelve hours, and no gas fumes. That mattered, because the PBM had a nickname. The flying gas *tank*.",
+   "kicker": "Fuel aboard Training 49",
+   "value": 12,
+   "suffix": " hours",
+   "label": "no gas fumes found",
+   "tone": "gold",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "atlas",
+   "say": "They were headed for a search area |a hundred thirty miles east of New Smyrna, Florida. |The weather in the area was ugly. An overcast as low as eight hundred feet, very turbulent air, very rough *seas*.",
+   "base": "world",
+   "view": [
+    -83,
+    22.5,
+    -73.5,
+    31.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -80.93,
+      29.03
+     ],
+     "label": "New Smyrna"
+    },
+    {
+     "pin": [
+      -80.6,
+      28.24
+     ],
+     "label": "NAS Banana River"
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       -79.3,
+       28.6
+      ],
+      [
+       -78.1,
+       28.6
+      ],
+      [
+       -78.1,
+       29.5
+      ],
+      [
+       -79.3,
+       29.5
+      ]
+     ],
+     "tone": "teal",
+     "label": "Search area"
+    },
+    {
+     "text": [
+      -77.7,
+      30.3
+     ],
+     "label": "130 mi off New Smyrna",
+     "tone": "white",
+     "size": 22
+    }
+   ],
+   "source": "Map: Natural Earth. Route and positions approximate. Naval History and Heritage Command, H"
+  },
+  {
+   "type": "card",
+   "say": "Both Mariners were airborne by seven twenty seven. |At seven thirty, Training Forty Nine made its last radio call. One word. *Out*. It was never heard from again.",
+   "lines": [
+    "7:30 p.m.:",
+    "*Out.*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "But this time, somebody saw something. The tanker S S Gaines Mills reported that, at about seven fifty, its crew saw a burst of flames, apparently an explosion. |It leaped about a hundred feet high, and burned for ten *minutes*.",
+   "lines": [
+    "Flames,",
+    "*100 feet high*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "atlas",
+   "say": "The tanker gave the spot. |Twenty eight degrees fifty nine minutes north, eighty degrees twenty five minutes west, |off the coast of central *Florida*.",
+   "base": "world",
+   "view": [
+    -83,
+    22.5,
+    -73.5,
+    31.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -80.93,
+      29.03
+     ],
+     "label": "New Smyrna"
+    },
+    {
+     "pin": [
+      -80.15,
+      26.07
+     ],
+     "label": "Fort Lauderdale"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -80.42,
+      28.98
+     ],
+     "label": "Flames seen, 7:50 p.m.",
+     "sub": "SS Gaines Mills"
+    },
+    {
+     "text": [
+      -78.8,
+      29.6
+     ],
+     "label": "28°59'N, 80°25'W",
+     "tone": "white",
+     "size": 24
+    },
+    {
+     "pin": [
+      -80.6,
+      28.24
+     ],
+     "label": "NAS Banana River"
+    }
+   ],
+   "source": "Map: Natural Earth. Route and positions approximate. Naval History and Heritage Command, H"
+  },
+  {
+   "type": "card",
+   "say": "The escort carrier U S S Solomons had both Mariners on radar. |It watched Training Forty Nine split off from the other plane, and disappear from the screen, right at the spot the tanker *reported*.",
+   "lines": [
+    "Gone from",
+    "*the radar*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "The tanker's master said a plane had caught fire, crashed and exploded on impact. |The seas were so heavy nobody could find wreckage, or even mark the *spot*.",
+   "lines": [
+    "No wreckage,",
+    "*no survivors*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the search, the hearing, and the myth. |Chapter five. |The *verdict*.",
+   "number": 5,
+   "title": "The Verdict",
+   "line": "*1946 onward*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "The Navy launched a massive air and sea search over five days. Smithsonian says |more than two hundred planes were searching each day. They found old wrecks and floating junk. But no confirmed trace of any of the six *planes*.",
+   "kicker": "Search planes, each day",
+   "value": 200,
+   "suffix": "+",
+   "label": "for five days, no trace",
+   "tone": "ink",
+   "source": "Naval History and Heritage Command, H-Gram 057-4; Smithsonian Magazine"
+  },
+  {
+   "type": "card",
+   "say": "At one point, on December ninth, someone reported spotting six rafts. |Hope, for a moment. Then the report was taken *back*.",
+   "lines": [
+    "Six rafts?",
+    "*No.*"
+   ],
+   "source": "Smithsonian Magazine, Flight 19 and the Bermuda Triangle"
+  },
+  {
+   "type": "card",
+   "say": "Then a board of investigation went through it all. In January nineteen forty six, Smithsonian says, its report blamed Taylor's confusion, and said the search could have been coordinated better. |And its conclusion about Lieutenant Taylor was *brutal*.",
+   "lines": [
+    "The board's",
+    "*verdict*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "quote",
+   "say": "the leader of the flight became so hopelessly confused as to have suffered something akin to mental aberration",
+   "text": "The leader of the flight became so hopelessly confused as to have suffered something akin to mental aberration",
+   "by": "Navy board of investigation",
+   "reader": "man",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "quote",
+   "say": "We are not able to even make a good guess as to what happened.",
+   "text": "We are not able to even make a good guess as to what happened.",
+   "by": "Navy board of investigation",
+   "reader": "man",
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "As for Training Forty Nine, the board's questions kept circling back to gas fumes, and strict no smoking rules on the PBM. |Their line of questioning pointed to a fire in flight as the likely *cause*.",
+   "lines": [
+    "Fumes,",
+    "*and a fire*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "Taylor's mother, Katherine, a teacher in Texas, refused to accept the verdict on her son. |She fought it for years. Smithsonian says the Navy's own report called her emotionally *unstable*.",
+   "lines": [
+    "His mother",
+    "*fought back*"
+   ],
+   "source": "Smithsonian Magazine, Flight 19 and the Bermuda Triangle; NHHC"
+  },
+  {
+   "type": "quote",
+   "say": "I shall never give up until I find out why!",
+   "text": "I shall never give up until I find out why!",
+   "by": "Katherine Taylor, March 1946",
+   "reader": "woman",
+   "source": "Smithsonian Magazine, Flight 19 and the Bermuda Triangle"
+  },
+  {
+   "type": "card",
+   "say": "And she won. The Board for Correction of Naval Records found that an injustice had been done to his *record*.",
+   "lines": [
+    "An injustice,",
+    "*corrected*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "quote",
+   "say": "The cause of the accident remains unknown.",
+   "text": "The cause of the accident remains unknown.",
+   "by": "Board for Correction of Naval Records",
+   "reader": "man",
+   "source": "Naval History and Heritage Command, H-Gram 057-4",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "Unknown. That one word left a hole. |And over the years, people filled it with something much stranger than bad weather and a broken *compass*.",
+   "lines": [
+    "Unknown",
+    "*became a legend*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "The name came later. Smithsonian says a writer named Vincent Gaddis popularized the phrase Bermuda Triangle in a nineteen sixty four magazine story. |Ten years later, a bestselling book spread it *everywhere*.",
+   "lines": [
+    "1964:",
+    "*the name is born*"
+   ],
+   "source": "Smithsonian Magazine, Flight 19 and the Bermuda Triangle"
+  },
+  {
+   "type": "stat",
+   "say": "And it isn't even a fixed place. Smithsonian says the name gets used for anywhere from |five hundred thousand to one and a half million square miles of the North *Atlantic*.",
+   "kicker": "The Bermuda Triangle",
+   "value": 500000,
+   "suffix": "+ sq mi",
+   "label": "up to 1.5 million, depending who you ask",
+   "tone": "gold",
+   "source": "Smithsonian Magazine, Flight 19 and the Bermuda Triangle"
+  },
+  {
+   "type": "card",
+   "say": "The Navy's history calls Flight Nineteen the most significant event behind the Bermuda Triangle myth. |It even fed U F O stories. In the film Close Encounters of the Third Kind, the crew of Flight Nineteen comes back years later, not a day *older*.",
+   "lines": [
+    "The birth",
+    "*of a legend*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "list",
+   "say": "So what does science say about the Triangle? NOAA points to things that are very real. |Most Atlantic hurricanes pass through it. |The Gulf Stream can flip the weather fast. |There's a lot of shallow water. |And compasses can behave *differently* there.",
+   "title": "What NOAA says is real",
+   "points": [
+    "Hurricanes pass through",
+    "The Gulf Stream",
+    "Shallow water",
+    "Odd compass readings"
+   ],
+   "source": "NOAA Ocean Service, What is the Bermuda Triangle?"
+  },
+  {
+   "type": "quote",
+   "say": "There is no evidence that mysterious disappearances occur with any greater frequency in the Bermuda Triangle",
+   "text": "There is no evidence that mysterious disappearances occur with any greater frequency in the Bermuda Triangle",
+   "by": "NOAA",
+   "reader": "woman",
+   "source": "NOAA Ocean Service, What is the Bermuda Triangle?"
+  },
+  {
+   "type": "quote",
+   "say": "The U.S. Navy and U.S. Coast Guard contend that there are no supernatural explanations for disasters at sea.",
+   "text": "The U.S. Navy and U.S. Coast Guard contend that there are no supernatural explanations for disasters at sea.",
+   "by": "NOAA",
+   "reader": "woman",
+   "source": "NOAA Ocean Service, What is the Bermuda Triangle?"
+  },
+  {
+   "type": "card",
+   "say": "In April two thousand seventeen, a plaque was put up at the old seaplane ramp at Banana River, now Patrick Air Force Base. |It lists the thirteen men of Training Forty *Nine*.",
+   "lines": [
+    "Thirteen",
+    "*names*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "card",
+   "say": "And that night, a search plane nicknamed the flying gas tank went into rough weather, and a passing tanker saw a fireball. |Tragic. But not *supernatural*.",
+   "lines": [
+    "Tragic,",
+    "*not supernatural*"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4"
+  },
+  {
+   "type": "list",
+   "say": "So think about that afternoon. |A leader on a route he'd never led. |Two compasses he said were out. |A radio fix that never got sent. |And an ocean turning rough in the dark. No triangle *required*.",
+   "title": "What went wrong",
+   "points": [
+    "A new route for the leader",
+    "Compasses he said were out",
+    "A fix that was never sent",
+    "Rough seas, in the dark"
+   ],
+   "source": "Naval History and Heritage Command, H-Gram 057-4; NOAA",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "Twenty seven men went out over the water that day. Not one of them was ever found.",
+   "text": "Never Found",
+   "line": "Flight 19 and Training 49"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+"""Turns an old photo into collage material: a clean black and white print, a scissored cut-out, or a two-ink poster."""
+import os
+from functools import lru_cache
+from pathlib import Path
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageOps
+
+ROOT = Path(__file__).resolve().parent
+MODEL = Path(os.environ.get("CUT_MODEL", ROOT / "model/cutout.onnx"))
+
+
+def clean(path, long=1500):
+    """no film edges or pencilled negative numbers, full contrast, no colour cast"""
+    im = Image.open(path).convert("L")
+    c = round(min(im.size) * (0.085 if 0.85 < im.width / im.height < 1.18 else 0.05))
+    im = im.crop((c, c, im.width - c, im.height - c)); a = np.asarray(im, np.float32); box = [0, 0, im.width, im.height]
+    for ax, i, j in ((0, 0, 2), (1, 1, 3)):  # even strips along the edges are film or album page, not picture
+        sd = a.std(axis=ax); n = len(sd); lim = int(n * 0.16)
+        while box[i] < lim and sd[box[i]] < 11: box[i] += 1
+        while box[j] > n - lim and sd[box[j] - 1] < 11: box[j] -= 1
+        if box[i]: box[i] = min(lim, box[i] + 6)
+        if box[j] < n: box[j] = max(n - lim, box[j] - 6)
+    im = ImageOps.autocontrast(im.crop(box), cutoff=0.6)
+    k = long / max(im.size)
+    im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 70, 2))
+    x = np.asarray(im, np.float32) / 255
+    return Image.fromarray((np.clip(x + 0.16 * np.sin((x - 0.5) * 2 * np.pi) * 0.5, 0, 1) * 255).astype(np.uint8))
+
+
+@lru_cache(None)
+def cutter():
+    import onnxruntime as ort
+    o = ort.SessionOptions(); o.intra_op_num_threads = os.cpu_count() or 2; o.log_severity_level = 3; o.enable_cpu_mem_arena = False; o.enable_mem_pattern = False  # keeps memory low on small machines
+    return ort.InferenceSession(str(MODEL), o, providers=["CPUExecutionProvider"])
+
+
+def subject(im):
+    """0..1 map of the main subject (BiRefNet, MIT licence)"""
+    a = np.asarray(im.convert("RGB").resize((1024, 1024), Image.LANCZOS), np.float32) / 255
+    a = ((a - (0.485, 0.456, 0.406)) / (0.229, 0.224, 0.225)).transpose(2, 0, 1)[None].astype(np.float32)
+    s = cutter(); y = s.run(None, {s.get_inputs()[0].name: a})[-1][0, 0]
+    return np.asarray(Image.fromarray(1 / (1 + np.exp(-y))).resize(im.size, Image.BILINEAR))
+
+
+def cut(im, seed=0):
+    """-> (picture with a white scissored edge, facts about it: photo borders the subject touches, box in % of the photo, outline) or None when there is no clear subject"""
+    m = subject(im); w, h = im.size
+    solid = (m > 0.5).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(solid)
+    if n < 2:
+        return None
+    big = st[1:, 4].max(); solid = np.isin(lab, [i for i in range(1, n) if st[i, 4] > 0.06 * big]).astype(np.uint8)
+    cover, unsure = solid.mean(), ((m > 0.15) & (m < 0.85)).mean()
+    if not 0.05 < cover < 0.8 or unsure > 0.35 * cover:
+        return None
+    pad = 40
+    solid = cv2.copyMakeBorder(solid, pad, pad, pad, pad, cv2.BORDER_CONSTANT)
+    soft = cv2.copyMakeBorder((np.clip((m - 0.35) / 0.4, 0, 1) * 255).astype(np.uint8), pad, pad, pad, pad, cv2.BORDER_CONSTANT)
+    wide = cv2.dilate(solid, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (31, 31)))
+    wide = cv2.morphologyEx(wide, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (61, 61)))
+    rng, paper = np.random.default_rng(seed), Image.new("L", (w + 2 * pad, h + 2 * pad), 0)
+    for c in cv2.findContours(wide, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)[0]:
+        p = cv2.approxPolyDP(c, 7.0, True)[:, 0].astype(float)  # scissors cut in short straight snips
+        if len(p) > 2:
+            ImageDraw.Draw(paper).polygon([tuple(q) for q in p + rng.normal(0, 1.3, p.shape)], fill=255)
+    paper = paper.filter(ImageFilter.GaussianBlur(0.8))
+    tone = Image.new("L", paper.size, 255); tone.paste(im, (pad, pad), Image.fromarray(np.minimum(soft[pad:-pad, pad:-pad], solid[pad:-pad, pad:-pad] * 255)))
+    out = Image.merge("RGBA", (tone, tone, tone, paper))
+    touch = {"left": bool(solid[:, pad:pad + 6].any()), "right": bool(solid[:, -pad - 6:-pad].any()), "top": bool(solid[pad:pad + 6].any()), "bottom": bool(solid[-pad - 6:-pad].any())}
+    box = paper.getbbox()
+    if touch["bottom"]:
+        box = (box[0], box[1], box[2], h + pad - 4)
+    k = lambda v, n: round(100 * (v - pad) / n, 2)
+    out = out.crop(box); a = np.asarray(out.getchannel("A")) > 128; edges = []
+    for q in range(12):  # leftmost and rightmost point of the figure at twelve heights
+        x = np.flatnonzero(a[int((q + 0.5) / 12 * a.shape[0])]); edges.append([round(float(x[0] / a.shape[1]), 3), round(float(x[-1] / a.shape[1]), 3)] if len(x) else [0, 1])
+    return out, {"touch": touch, "cbox": [k(box[0], w), k(box[1], h), k(box[2], w), k(box[3], h)], "edges": edges}
+
+
+def poster(im, ink, paper, cell=7):
+    """two-colour halftone, dots at 45 degrees like a cheap flyer"""
+    im = ImageOps.fit(im, (1920, 1080), Image.LANCZOS, centering=(0.5, 0.35))
+    x = np.asarray(im, np.float32) / 255; yy, xx = np.mgrid[0:1080, 0:1920]
+    u, v = (xx + yy) * np.pi / cell / 1.414, (xx - yy) * np.pi / cell / 1.414
+    dots = (np.cos(u) * np.cos(v) + 1) / 2
+    k = np.clip((x * 0.86 + 0.10 - dots) * 5 + 0.5, 0, 1); k = 0.72 * k + 0.28 * x
+    rgb = lambda c: np.array([int(c[i:i + 2], 16) for i in (1, 3, 5)], np.float32)
+    return Image.fromarray((rgb(ink) + (rgb(paper) - rgb(ink)) * k[..., None]).astype(np.uint8))

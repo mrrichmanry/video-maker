@@ -1,0 +1,710 @@
+{
+ "title": "In 1920, a Horse-Drawn Wagon Exploded on Wall Street. It's Still Unsolved.",
+ "description": "At 12:01 p.m. on September 16, 1920, a horse-drawn wagon holding about 100 pounds of dynamite and 500 pounds of iron sash weights exploded outside J.P. Morgan & Co. at Wall and Broad Streets. Thirty people died at once and eight more later, and the blast did about $2 million in damage. Wall Street reopened the next day. It came after the 1919 mail bombs, the June 1919 attacks in eight cities and the Palmer Raids. The Bureau of Investigation suspected followers of Luigi Galleani, but the case was never solved.\n\nSources: FBI History; Hagley Museum and Library.\nPhotos: Library of Congress, no known restrictions.",
+ "tags": [
+  "Wall Street bombing",
+  "1920",
+  "J.P. Morgan",
+  "Palmer Raids",
+  "Red Scare",
+  "FBI history",
+  "New York history",
+  "American history"
+ ],
+ "thumb": [
+  "Wall Street",
+  "1920"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2014711360/",
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "This is the corner of Wall Street and Broad Street in New York, right in the middle of American finance. Bankers, brokers and messengers crossed it all day long.",
+   "item": "https://www.loc.gov/item/00650146/",
+   "caption": "Wall and Broad Streets, New York",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On September sixteenth, nineteen twenty, |a horse-drawn wagon stopped right *here*. Nobody paid it any attention. Wagons were still a normal sight on the street back then.",
+   "lines": [
+    "A wagon",
+    "*stops*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "stat",
+   "say": "Minutes later, at one minute past noon, it blew up, and |thirty people were dead *within moments*. It was lunch hour, and the street was packed.",
+   "kicker": "Killed within moments",
+   "value": 30,
+   "label": "people",
+   "tone": "red",
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "photo",
+   "say": "The bomb went off right in front of J.P. Morgan and Company, one of the biggest names in American banking. If somebody wanted to hit the heart of American money, this was the place to do it.",
+   "item": "https://www.loc.gov/item/2002712123/",
+   "caption": "Crowd outside J.P. Morgan & Co., 1920"
+  },
+  {
+   "type": "list",
+   "say": "Here's what happened, in order. |The warnings. |The blast. |The hunt. And |the *mystery*. It's a story about money, fear and a case that's never been closed.",
+   "title": "The Wall Street bombing",
+   "points": [
+    "The *warnings*",
+    "The *blast*",
+    "The *hunt*",
+    "The *mystery*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It didn't come out of nowhere. |The |*warnings*.",
+   "number": 1,
+   "title": "The warnings",
+   "line": "1919",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In the spring of nineteen nineteen, |radicals mailed bombs to the mayor of Seattle and to a U.S. *senator*. It was a wave of terror, and it was aimed at the people running the country.",
+   "lines": [
+    "Bombs",
+    "*in the mail*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "photo",
+   "say": "The mayor of Seattle at the time was Ole Hanson.",
+   "item": "https://www.loc.gov/item/2014708393/",
+   "caption": "Ole Hanson, mayor of Seattle in 1919"
+  },
+  {
+   "type": "card",
+   "say": "One of them went off, |and it blew the hands off the senator's domestic *worker*. It was a terrible thing to happen to someone who wasn't even the target.",
+   "lines": [
+    "A worker",
+    "*maimed*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "stat",
+   "say": "Then |sixteen more packages were caught before they went off, addressed to political and business *leaders*. That's a lot of bombs, aimed at a lot of powerful people. If they'd all gone off, it would've been a disaster.",
+   "kicker": "Bombs caught in the mail",
+   "value": 16,
+   "label": "more packages",
+   "tone": "gold",
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "card",
+   "say": "One of them was addressed to |the oil tycoon John D. *Rockefeller*. These weren't random targets. They were picked because of who they were.",
+   "lines": [
+    "To",
+    "*Rockefeller*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "card",
+   "say": "Then, on June second, nineteen nineteen, |a militant anarchist named Carlo Valdinoci blew up the front of the attorney general's *house*. It was a quiet street in Washington.",
+   "lines": [
+    "The attorney",
+    "*general's house*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "photo",
+   "say": "The attorney general was A. Mitchell Palmer. He'd only just been appointed. He was the country's top lawyer, and now he was a target.",
+   "item": "https://www.loc.gov/item/2015647040/",
+   "caption": "Attorney General A. Mitchell Palmer, 1919"
+  },
+  {
+   "type": "card",
+   "say": "The bomb went off too early, |and it killed the bomber *himself*. Palmer survived.",
+   "lines": [
+    "It went off",
+    "*too early*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "card",
+   "say": "Right across the street lived a young couple, Franklin and Eleanor Roosevelt. |They were shaken by the blast *too*. He was assistant secretary of the Navy back then. He'd be president fourteen years later.",
+   "lines": [
+    "The Roosevelts",
+    "*next door*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "stat",
+   "say": "And that same day, there were coordinated attacks on judges, politicians and police in |eight *cities*. It was all planned at once. Somebody was organized.",
+   "kicker": "Cities hit, June 1919",
+   "value": 8,
+   "label": "coordinated attacks",
+   "tone": "red",
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "photo",
+   "say": "Now the attorney general had a personal reason to go after the bombers.",
+   "item": "https://www.loc.gov/item/2016827780/",
+   "caption": "A. Mitchell Palmer, 1920"
+  },
+  {
+   "type": "card",
+   "say": "Palmer struck back. |He set up a small division to gather intelligence on *radicals*. He wasn't going to wait for the next bomb.",
+   "lines": [
+    "Palmer",
+    "*strikes back*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "card",
+   "say": "And he put a young Justice Department lawyer in charge of it. |His name was J. Edgar *Hoover*. He'd go on to run the FBI for almost fifty years.",
+   "lines": [
+    "J. Edgar",
+    "*Hoover*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "photo",
+   "say": "That fall, the Justice Department started arresting suspected radicals, including the famous anarchist Emma Goldman. They used new laws like the Sedition Act to do it.",
+   "item": "https://www.loc.gov/item/2014710080/",
+   "caption": "Emma Goldman, 1919"
+  },
+  {
+   "type": "photo",
+   "say": "And her longtime partner in the movement, Alexander Berkman.",
+   "item": "https://www.loc.gov/item/2001704476/",
+   "caption": "Alexander Berkman, 1919"
+  },
+  {
+   "type": "card",
+   "say": "The arrests were made under recently passed laws, |like the Sedition *Act*.",
+   "lines": [
+    "The Sedition",
+    "*Act*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "photo",
+   "say": "In December, a number of radicals were put on a ship and sent to Russia. The newspapers called it the Soviet Ark.",
+   "item": "https://www.loc.gov/item/2001704475/",
+   "caption": "The Buford, the Soviet Ark, 1919"
+  },
+  {
+   "type": "card",
+   "say": "In January nineteen twenty, |police in major cities arrested thousands of suspected *anarchists*.",
+   "lines": [
+    "Thousands",
+    "*arrested*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "photo",
+   "say": "People called them the Palmer Raids. And Palmer and Hoover were heavily criticized for them. A lot of people thought they'd gone too far.",
+   "item": "https://www.loc.gov/item/2016827763/",
+   "caption": "A. Mitchell Palmer, 1920"
+  },
+  {
+   "type": "card",
+   "say": "Many people asked whether the raids were even *constitutional*. |And the bombers were still out *there*. So the raids hadn't solved the problem. They'd only made a lot of people angry.",
+   "lines": [
+    "Still",
+    "*out there*"
+   ],
+   "source": "FBI History, Palmer Raids"
+  },
+  {
+   "type": "chapter",
+   "say": "Then, in the fall of nineteen twenty, came the worst one of all. |The |*blast*.",
+   "number": 2,
+   "title": "The blast",
+   "line": "September 16, *1920*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "This was Wall Street in those days, packed with bankers, brokers and clerks. It was narrow, crowded and very rich.",
+   "item": "https://www.loc.gov/item/2014703882/",
+   "caption": "Wall Street, New York"
+  },
+  {
+   "type": "card",
+   "say": "It was the money capital of the country, |and by nineteen twenty, Wall Street was where America raised its *money*.",
+   "lines": [
+    "The money",
+    "*capital*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And this was the home of J.P. Morgan and Company, on the corner of Wall and Broad. Everyone on the street knew whose building it was. If you wanted a symbol of American money, you couldn't find a better one.",
+   "item": "https://www.loc.gov/item/99471908/",
+   "caption": "J.P. Morgan & Co. building, Wall and Broad"
+  },
+  {
+   "type": "photo",
+   "say": "Across the street stood the United States Assay Office, where the government handled gold. So the wagon would be parked between the country's most famous bank and a government gold office.",
+   "item": "https://www.loc.gov/item/2014711466/",
+   "caption": "Guarding the Assay Office entrance, 1920"
+  },
+  {
+   "type": "card",
+   "say": "So J.P. Morgan and the government's gold office |sat right across the street from each *other*.",
+   "lines": [
+    "Face to",
+    "*face*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And right next door stood the Sub-Treasury building, on the spot where George Washington had become president.",
+   "item": "https://www.loc.gov/item/2017649859/",
+   "caption": "The Sub-Treasury building, Wall Street"
+  },
+  {
+   "type": "card",
+   "say": "Just before noon, a man drove a cart pulled by an old horse, |and stopped it in front of the Assay *Office*. Nobody stopped him. Nobody had any reason to.",
+   "lines": [
+    "An old",
+    "*horse*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "card",
+   "say": "He climbed down. |And he disappeared into the *crowd*. Nobody ever saw him again.",
+   "lines": [
+    "He walks",
+    "*away*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "bars",
+   "say": "Inside the wagon were about |one hundred pounds of dynamite, and about |five hundred pounds of heavy iron sash *weights*. The weights were there to do the killing. They'd act like shrapnel.",
+   "title": "What was in the wagon (pounds)",
+   "items": [
+    {
+     "label": "Dynamite",
+     "value": 100,
+     "tone": "red"
+    },
+    {
+     "label": "Iron sash weights",
+     "value": 500,
+     "tone": "gold"
+    }
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "card",
+   "say": "At twelve oh one in the afternoon, |the wagon *exploded*. There wasn't any warning.",
+   "lines": [
+    "Twelve",
+    "*oh one*"
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "photo",
+   "say": "The iron weights tore through the lunch-hour crowd outside the Morgan building.",
+   "item": "https://www.loc.gov/item/2014711360/",
+   "caption": "Wall Street explosion, 1920"
+  },
+  {
+   "type": "quote",
+   "say": "Enough to knock you out by itself.",
+   "text": "Enough to knock you out by itself.",
+   "by": "A witness, on the noise of the blast",
+   "reader": "man",
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "card",
+   "say": "Shrapnel reportedly flew as high as the thirty-fourth floor of a nearby *building*. That's how much force was packed into that little wagon.",
+   "lines": [
+    "Thirty-four",
+    "*floors up*"
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "card",
+   "say": "One piece of iron |landed on a ferry boat named the Washington, nearly three quarters of a mile *away*. It's hard to believe, but that's how far the blast threw it.",
+   "lines": [
+    "Three quarters",
+    "*of a mile*"
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "stat",
+   "say": "That piece of iron was |four inches long and half an inch *thick*. And it flew that far without hitting a single building in its path.",
+   "kicker": "Iron that hit the ferry",
+   "value": 4,
+   "suffix": " in",
+   "label": "long",
+   "tone": "gold",
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "card",
+   "say": "The report came by telephone that same day, |from Callender Leiper, a superintendent at the Pennsylvania *Railroad*.",
+   "lines": [
+    "A call from",
+    "*the railroad*"
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "card",
+   "say": "It cut a hole through the deck |and damaged some seats on the saloon *deck*. Then the railroad called it in.",
+   "lines": [
+    "A hole",
+    "*in the deck*"
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "photo",
+   "say": "Back on Wall Street, there was wreckage everywhere. Cars were wrecked and the street was covered in debris. People who'd been out for lunch a minute earlier were lying in the road.",
+   "item": "https://www.loc.gov/item/2014711458/",
+   "caption": "Wall Street after the bomb, 1920"
+  },
+  {
+   "type": "card",
+   "say": "Most of the dead were brokers, stenographers, clerks and *messengers*. They weren't the bankers the bomb was aimed at. They were the people who worked for them.",
+   "lines": [
+    "Ordinary",
+    "*workers*"
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "bars",
+   "say": "|Thirty people died almost at once. |Eight more died later of their *injuries*.",
+   "title": "Deaths from the bombing",
+   "items": [
+    {
+     "label": "Killed at once",
+     "value": 30,
+     "tone": "red"
+    },
+    {
+     "label": "Died later",
+     "value": 8,
+     "tone": "gold"
+    }
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "photo",
+   "say": "In all, thirty-eight people died. And many more were hurt. The death toll kept rising as the day went on.",
+   "item": "https://www.loc.gov/item/2003663321/",
+   "caption": "An overturned car after the blast, 1920"
+  },
+  {
+   "type": "stat",
+   "say": "The blast did about |two million dollars of damage to the buildings *nearby*. That's a lot of broken stone and glass.",
+   "kicker": "Property damage",
+   "value": 2,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "about",
+   "tone": "red",
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "photo",
+   "say": "Huge crowds gathered in front of the Morgan offices to see what had happened. Everybody wanted to see it for themselves.",
+   "item": "https://www.loc.gov/item/2015645595/",
+   "caption": "Crowd outside the Morgan offices, 1920"
+  },
+  {
+   "type": "photo",
+   "say": "This is the street in front of Morgan's office. It was a mess of glass, stone and twisted metal. It's hard to imagine a normal workday ending like this.",
+   "item": "https://www.loc.gov/item/2008677584/",
+   "caption": "The street in front of Morgan's office"
+  },
+  {
+   "type": "chapter",
+   "say": "Somebody had done this. Now the government had to find out who. |The |*hunt*.",
+   "number": 3,
+   "title": "The hunt",
+   "line": "1920 to *1921*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Crews worked all night to clean up the street. |And by the next morning, Wall Street was back in *business*. The bombers hadn't managed to shut it down for long. Whatever they'd wanted, they didn't get it.",
+   "lines": [
+    "Open",
+    "*the next day*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "photo",
+   "say": "Inside the Stock Exchange, the ticker machines kept clicking out prices, the same as always.",
+   "item": "https://www.loc.gov/item/2013647238/",
+   "caption": "Ticker machines at the Stock Exchange, 1922"
+  },
+  {
+   "type": "photo",
+   "say": "Guards were posted around the area while the investigators got to work. Nobody knew yet if there'd be another bomb.",
+   "item": "https://www.loc.gov/item/2014711464/",
+   "caption": "Wall Street after the bomb, 1920"
+  },
+  {
+   "type": "card",
+   "say": "The New York police and fire departments, |the Bureau of Investigation and the Secret Service all chased *leads*. It was a huge investigation.",
+   "lines": [
+    "Four agencies",
+    "*one case*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "card",
+   "say": "The Bureau of Investigation was the agency that later became the *FBI*. Back then it was much smaller.",
+   "lines": [
+    "The future",
+    "*FBI*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "photo",
+   "say": "Investigators collected the iron slugs from the bomb. This photo was labeled, death-dealing slugs in the Wall Street bomb. They were chunks of iron window weights, the kind used in ordinary sash windows.",
+   "item": "https://www.loc.gov/item/94509135/",
+   "caption": "Iron slugs from the Wall Street bomb"
+  },
+  {
+   "type": "card",
+   "say": "The police rebuilt the bomb and its fuse. |But the experts still argued about what explosive it *used*. They wanted to understand exactly how it worked.",
+   "lines": [
+    "Rebuilt",
+    "*the bomb*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "photo",
+   "say": "City chemists went to work analyzing the parts of the bomb. They wanted to know exactly what had been in that wagon.",
+   "item": "https://www.loc.gov/item/2008675780/",
+   "caption": "City chemists analyze the bomb parts, 1920"
+  },
+  {
+   "type": "card",
+   "say": "And the parts were ordinary. |You could get them almost *anywhere*. So the bomb itself didn't point to anybody.",
+   "lines": [
+    "Ordinary",
+    "*parts*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "card",
+   "say": "The Bureau interviewed hundreds of people. |But it learned almost nothing *useful*. Most of the leads went nowhere.",
+   "lines": [
+    "Hundreds",
+    "*of interviews*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "photo",
+   "say": "People remembered the wagon and the driver only vaguely. Nobody could say for sure what he looked like. It had all happened too fast.",
+   "item": "https://www.loc.gov/item/2014711457/",
+   "caption": "Wall Street after the bomb, 1920"
+  },
+  {
+   "type": "photo",
+   "say": "Every piece of debris in the street was a possible clue.",
+   "item": "https://www.loc.gov/item/2014711459/",
+   "caption": "Wall Street after the bomb, 1920"
+  },
+  {
+   "type": "card",
+   "say": "Then came the biggest clue. |Just before the blast, a letter carrier had found four *flyers*. They'd been sitting in the mail, waiting to be found.",
+   "lines": [
+    "Four",
+    "*flyers*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "card",
+   "say": "They were signed by a group calling itself the American Anarchist Fighters, |and they demanded the release of political *prisoners*. It's a name that told investigators almost nothing.",
+   "lines": [
+    "American Anarchist",
+    "*Fighters*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "photo",
+   "say": "Investigators combed the area around the Assay Office for anything the bomber had left behind.",
+   "item": "https://www.loc.gov/item/2014711465/",
+   "caption": "Wall Street after the bomb, 1920"
+  },
+  {
+   "type": "card",
+   "say": "They looked a lot like the flyers from the bombings of nineteen *nineteen*, |the work of Italian *anarchists*. So the bombing might be part of the same campaign.",
+   "lines": [
+    "Just like",
+    "*1919*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "card",
+   "say": "The Bureau tried to trace where the flyers had been printed, |up and down the East Coast. It didn't *work*. Nobody could find the printer.",
+   "lines": [
+    "The trail",
+    "*goes cold*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "chapter",
+   "say": "And that's where the story gets stuck. |The |*mystery*.",
+   "number": 4,
+   "title": "The mystery",
+   "line": "1920 to *today*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Bureau's first suspects were followers of an Italian anarchist |named Luigi *Galleani*. Because of the earlier bombings, they were the obvious suspects.",
+   "lines": [
+    "Luigi",
+    "*Galleani*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "card",
+   "say": "But the Bureau couldn't prove it. |And Galleani himself had already left the *country*. And without proof, there wasn't a case.",
+   "lines": [
+    "Already",
+    "*gone*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "photo",
+   "say": "Life on Wall Street went on. The Stock Exchange stood just down the block.",
+   "item": "https://www.loc.gov/item/93511787/",
+   "caption": "The New York Stock Exchange, 1921"
+  },
+  {
+   "type": "photo",
+   "say": "And the next year, the street looked much as it had before.",
+   "item": "https://www.loc.gov/item/00650326/",
+   "caption": "Stock Exchange and Wilks Building, 1921"
+  },
+  {
+   "type": "card",
+   "say": "The best evidence suggests the first suspicion was right, |that a small group of Italian anarchists did *it*. But suggesting isn't proving, and nobody's ever been able to prove it.",
+   "lines": [
+    "A small",
+    "*group*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "card",
+   "say": "Nobody was ever brought to justice for it. |The case is still *unsolved*. More than a hundred years later, it's never been closed. Whoever drove that wagon got away with it.",
+   "lines": [
+    "Still",
+    "*unsolved*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "photo",
+   "say": "The pictures from that day are about all we have left of it.",
+   "item": "https://www.loc.gov/item/2014711453/",
+   "caption": "Wall Street after the bomb, 1920"
+  },
+  {
+   "type": "card",
+   "say": "For the young Bureau, |it was one of the very first terrorism cases it ever *worked*.",
+   "lines": [
+    "An early",
+    "*terror case*"
+   ],
+   "source": "FBI History, Wall Street Bombing 1920"
+  },
+  {
+   "type": "photo",
+   "say": "Here's that same crowd again, gathered at the corner of Broad and Wall after the explosion. Most of them had come to work that morning like any other day.",
+   "item": "https://www.loc.gov/item/2002712124/",
+   "caption": "Many killed in Wall St. explosion, 1920"
+  },
+  {
+   "type": "card",
+   "say": "And if you walk past the old Morgan building today, |you can still see the damage the shrapnel left in its *marble*. It's a reminder of that lunch hour.",
+   "lines": [
+    "Scars in",
+    "*the marble*"
+   ],
+   "source": "Hagley Museum and Library, The Wall Street Bombing of 1920"
+  },
+  {
+   "type": "timeline",
+   "say": "|Spring nineteen nineteen, the mail bombs. |June nineteen nineteen, the attacks in eight cities. |January nineteen twenty, the Palmer Raids. And |September nineteen twenty, the Wall Street *bomb*.",
+   "title": "The bombings, start to finish",
+   "events": [
+    {
+     "year": "1919",
+     "text": "Mail bombs"
+    },
+    {
+     "year": "1919",
+     "text": "Eight cities"
+    },
+    {
+     "year": "1920",
+     "text": "Palmer Raids"
+    },
+    {
+     "year": "1920",
+     "text": "Wall Street"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": "So what's the lesson? |Money attracts attention, good and bad. |Fear makes governments overreach. And |some cases never *close*. The bomb didn't stop American finance for even a day. But it did show how fear can push a country in directions it might regret.",
+   "title": "Three lessons from Wall Street, 1920",
+   "points": [
+    "Money draws *attention*",
+    "Fear brings *overreach*",
+    "Some cases *never close*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "It was a September lunch hour on the busiest corner in American finance. And a hundred years later, we still don't know for sure who did it.",
+   "item": "https://www.loc.gov/item/2014711361/",
+   "caption": "Wall Street, 1920"
+  }
+ ]
+}

@@ -1,0 +1,841 @@
+{
+ "title": "One Ship Got Stuck Sideways. The World's Busiest Shortcut Stopped for 6 Days.",
+ "style": "clean",
+ "hook": "question",
+ "description": "In March 2021, the 400-meter container ship Ever Given wedged itself across the Suez Canal. Using satellite records from NASA, NOAA and the European Space Agency, plus AP and NPR reporting and the State Department's history of the 1956 Suez Crisis, this follows why the canal matters, how the ship got stuck, the queue of hundreds of ships, the tugs, dredgers and spring tide that freed it, and the $916 million bill that kept it in Egypt for months.",
+ "tags": [
+  "Ever Given",
+  "Suez Canal",
+  "2021",
+  "shipping",
+  "supply chain",
+  "container ship",
+  "Suez Crisis",
+  "satellite images",
+  "world trade",
+  "Egypt"
+ ],
+ "pronounce": {
+  "Suez": "sˈuɛz",
+  "Shoei Kisen Kaisha": "ʃˈoʊeɪ kˈisɛn kˈaɪʃə",
+  "Kantara": "kɑntˈɑɹə",
+  "Nasser": "nˈæsɚ",
+  "Ismailia": "ɪzmeɪlˈiə",
+  "Leth": "lˈɛθ"
+ },
+ "thumb": [
+  "Stuck",
+  "Sideways"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Ever_Given_ship_stuck_in_the_Suez_Canal_(51329719336).png",
+ "links": [
+  {
+   "name": "ESA: Suez Canal traffic jam seen from space",
+   "url": "https://www.esa.int/ESA_Multimedia/Images/2021/03/Suez_Canal_traffic_jam_seen_from_space"
+  },
+  {
+   "name": "NASA Earth Observatory: Traffic Jam on the Suez Canal",
+   "url": "https://science.nasa.gov/earth/earth-observatory/traffic-jam-on-the-suez-canal-148114/"
+  },
+  {
+   "name": "NOAA NESDIS: Cargo ship backup seen from space",
+   "url": "https://www.nesdis.noaa.gov/cargo-ship-backup-seen-space"
+  },
+  {
+   "name": "NASA JPL: Suez Canal Crisis",
+   "url": "https://www.jpl.nasa.gov/images/pia24553-suez-canal-crisis/"
+  },
+  {
+   "name": "PBS NewsHour (AP): Suez Canal releases Ever Given after settlement deal",
+   "url": "https://www.pbs.org/newshour/world/suez-canal-releases-hulking-ever-given-vessel-after-settlement-deal"
+  },
+  {
+   "name": "NPR: The Ever Given has set sail from the Suez Canal",
+   "url": "https://www.npr.org/2021/07/07/1013840787/the-ever-given-has-set-sail-from-the-suez-canal-months-after-it-blocked-the-wate"
+  },
+  {
+   "name": "State Department Office of the Historian: Suez Crisis, 1956",
+   "url": "https://history.state.gov/milestones/1953-1960/suez"
+  },
+  {
+   "name": "EIA: World Oil Transit Chokepoints",
+   "url": "https://www.eia.gov/international/analysis/regions-of-interest/World_Oil_Transit_Chokepoints"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "So here's a question. What happens when one ship gets stuck sideways in the most important shortcut on the planet? |In March twenty twenty one, the whole world found *out*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg",
+   "caption": "Ever Given in the canal, seen from the ISS",
+   "source": "NASA Johnson Space Center"
+  },
+  {
+   "type": "stat",
+   "say": "The ship was the Ever Given. The European Space Agency says it was |four hundred meters long. NOAA calls it a quarter mile long ship. Picture a skyscraper, lying on its *side*.",
+   "kicker": "Length of the Ever Given",
+   "value": 400,
+   "suffix": " m",
+   "label": "about a quarter mile, per NOAA",
+   "tone": "gold",
+   "source": "European Space Agency, Suez Canal traffic jam seen from space; NOAA NESDI"
+  },
+  {
+   "type": "card",
+   "say": "For six days, it wouldn't budge. Hundreds of ships piled up behind it. |And getting it out took diggers, tugboats, and some help from the *moon*.",
+   "lines": [
+    "Diggers, tugs,",
+    "*and the moon*"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "title",
+   "say": "This is the week a single ship blocked the Suez Canal, from the satellite records of NASA, NOAA and the European Space Agency.",
+   "text": "The Ship That Blocked the World",
+   "line": "Suez Canal, March 2021"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you need to know why this one ditch in the desert matters so much. |Chapter one. |The *shortcut*.",
+   "number": 1,
+   "title": "The Shortcut",
+   "line": "*1869 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "The Suez Canal runs through Egypt, from the Mediterranean down to the Red Sea. The State Department says it was built in eighteen sixty nine. This is it in the eighteen nineties, at a place called el Kantara.",
+   "item": "https://www.loc.gov/item/2017656987/",
+   "caption": "Suez Canal at el-Kantara, about 1890",
+   "source": "U.S. State Department, Office of the Historian, Suez Crisis"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's why it's such a big deal. Picture a ship going from Asia to Europe. |With the canal, it cuts through Egypt and straight into the *Mediterranean*. |Without it, the ship has to go all the way around *Africa*. |The Energy Information Administration says that detour adds about fifteen days, from the Arabian Sea to *Europe*.",
+   "base": "world",
+   "view": [
+    -25,
+    -42,
+    110,
+    58
+   ],
+   "held": [
+    {
+     "pin": [
+      32.55,
+      29.97
+     ],
+     "label": "Suez Canal"
+    },
+    {
+     "pin": [
+      103.8,
+      1.3
+     ],
+     "label": "Asia"
+    },
+    {
+     "pin": [
+      4.48,
+      51.92
+     ],
+     "label": "Rotterdam"
+    }
+   ],
+   "steps": [
+    {
+     "line": [
+      [
+       103.8,
+       1.3
+      ],
+      [
+       60,
+       14
+      ],
+      [
+       43,
+       12.5
+      ],
+      [
+       32.55,
+       29.97
+      ],
+      [
+       25,
+       34
+      ],
+      [
+       -6,
+       36
+      ],
+      [
+       4.48,
+       51.92
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "line": [
+      [
+       103.8,
+       1.3
+      ],
+      [
+       60,
+       -10
+      ],
+      [
+       18.47,
+       -34.36
+      ],
+      [
+       -5,
+       5
+      ],
+      [
+       -12,
+       40
+      ],
+      [
+       4.48,
+       51.92
+      ]
+     ],
+     "tone": "red",
+     "dash": true
+    },
+    {
+     "pin": [
+      18.47,
+      -34.36
+     ],
+     "label": "Cape of Good Hope"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. Energy Information Admini"
+  },
+  {
+   "type": "card",
+   "say": "So it's not surprising that people've fought over it. For almost ninety years, the State Department says, the canal was owned and run by the Suez Canal Company, a joint British and French *business*.",
+   "lines": [
+    "British and",
+    "*French*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Suez Crisis"
+  },
+  {
+   "type": "stat",
+   "say": "And it still matters. The Energy Information Administration says that in the first half of twenty twenty three, oil moving through these routes made up about |twelve percent of all the oil traded by *sea*.",
+   "kicker": "Share of seaborne oil",
+   "value": 12,
+   "suffix": "%",
+   "label": "first half of 2023, per EIA",
+   "tone": "gold",
+   "source": "U.S. Energy Information Administration, Today in Energy, Dec. 2023"
+  },
+  {
+   "type": "card",
+   "say": "There's even a backup for oil. A pipeline called SUMED runs across Egypt beside the canal. The E I A puts its capacity at two and a half million barrels a day. |But for container ships? There's no *pipeline*.",
+   "lines": [
+    "No pipeline",
+    "*for boxes*"
+   ],
+   "source": "U.S. Energy Information Administration, Today in Energy, Dec. 2023"
+  },
+  {
+   "type": "photo",
+   "say": "Then, on July twenty sixth, nineteen fifty six, Egypt's president, Gamal Abdel Nasser, announced he was nationalizing the canal company. He offered to pay for it in full. Britain and France weren't *amused*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Gamal_Abdel_Nasser_Hussein_Post_(at_the_time_of_grant)President_of_the_United_Arab_Republic.jpg",
+   "caption": "Gamal Abdel Nasser",
+   "source": "U.S. State Department, Office of the Historian, Suez Crisis"
+  },
+  {
+   "type": "timeline",
+   "say": "What came next was the Suez Crisis. |On October twenty ninth, Israeli forces attacked across the Sinai. |Days later, British and French troops landed too. They'd secretly planned it together. |And on November sixth, under heavy American pressure, they accepted a U N *ceasefire*.",
+   "title": "The Suez Crisis, 1956",
+   "events": [
+    {
+     "year": "Jul 26",
+     "text": "Nasser nationalizes"
+    },
+    {
+     "year": "Oct 29",
+     "text": "Israel attacks Sinai"
+    },
+    {
+     "year": "Nov",
+     "text": "British, French troops"
+    },
+    {
+     "year": "Nov 6",
+     "text": "UN ceasefire"
+    }
+   ],
+   "source": "U.S. State Department, Office of the Historian, Suez Crisis"
+  },
+  {
+   "type": "list",
+   "say": "And the Americans weren't happy with their allies. The State Department says Washington |didn't want to look like it backed European colonialism. |It worried the Soviets would step in. |So it pushed Britain and France hard, until they *stopped*.",
+   "title": "Why Washington pushed back",
+   "points": [
+    "Didn't want to look colonial",
+    "Feared the Soviets stepping in",
+    "Pushed for a UN ceasefire"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Suez Crisis"
+  },
+  {
+   "type": "card",
+   "say": "The U S even voted for U N resolutions condemning the invasion, and for a U N peacekeeping force. Against its own closest allies. The State Department says relations with Britain soured, and didn't recover until March nineteen fifty *seven*.",
+   "lines": [
+    "Allies,",
+    "*not friends*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Suez Crisis"
+  },
+  {
+   "type": "card",
+   "say": "And it didn't end well for Britain's prime minister, Anthony Eden. It cost him his job. The State Department says he resigned in January nineteen fifty seven. |So yes. This canal can bring down *governments*.",
+   "lines": [
+    "It can bring down",
+    "*governments*"
+   ],
+   "source": "U.S. State Department, Office of the Historian, Suez Crisis",
+   "beat": true
+  },
+  {
+   "type": "photo",
+   "say": "And it's narrow. Here's a ship passing through around nineteen fifty. Big ships have only a little water on either side. |Which brings us to March twenty twenty *one*.",
+   "item": "https://www.loc.gov/item/2019705703/",
+   "caption": "A ship in the Suez Canal, about 1950",
+   "source": "Library of Congress"
+  },
+  {
+   "type": "chapter",
+   "say": "Tuesday, March twenty third. A giant ship heading for the Netherlands. And then, a very bad turn. |Chapter two. |*Stuck*.",
+   "number": 2,
+   "title": "Stuck",
+   "line": "*March 23, 2021*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Let's go back to that Tuesday. It was supposed to be a normal trip. Asia to Europe, through the canal, like thousands of ships before it. Nobody on board was planning on making history that *morning*.",
+   "lines": [
+    "Just a",
+    "*normal trip*"
+   ],
+   "source": "Associated Press via PBS NewsHour, July 7, 2021"
+  },
+  {
+   "type": "card",
+   "say": "The Ever Given was flagged in Panama, owned by a Japanese company called Shoei Kisen Kaisha, and the Associated Press says it was headed for *Rotterdam*.",
+   "lines": [
+    "Next stop,",
+    "*Rotterdam*"
+   ],
+   "source": "Associated Press via PBS NewsHour, July 7, 2021"
+  },
+  {
+   "type": "atlas",
+   "say": "Then, on March twenty third, it didn't make the turn. It hit the bank. |The A P says it happened on a single lane stretch, about six kilometers north of the canal's southern entrance, near the city of *Suez*. |NPR says its bow ended up against the eastern wall, and its stern against the *western* one.",
+   "base": "world",
+   "view": [
+    31.6,
+    29.7,
+    33.4,
+    31.5
+   ],
+   "held": [
+    {
+     "pin": [
+      32.3,
+      31.27
+     ],
+     "label": "Port Said"
+    },
+    {
+     "pin": [
+      32.55,
+      29.97
+     ],
+     "label": "Suez"
+    },
+    {
+     "pin": [
+      32.38,
+      30.35
+     ],
+     "label": "Great Bitter Lake"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      32.58,
+      30.0
+     ],
+     "label": "Ever Given, March 23"
+    },
+    {
+     "text": [
+      32.45,
+      30.15
+     ],
+     "label": "single lane"
+    },
+    {
+     "battle": [
+      32.58,
+      30.0
+     ],
+     "label": "Wedged across",
+     "sub": "bow east, stern west"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Associated Press via PBS NewsH"
+  },
+  {
+   "type": "card",
+   "say": "Think of it like this. Say you're driving a truck down a one lane road, and somehow you end up parked across it, with the front bumper in one ditch, and the back bumper in the *other*.",
+   "lines": [
+    "Parked",
+    "*sideways*"
+   ],
+   "source": "NPR, The Ever Given has set sail, July 7, 2021"
+  },
+  {
+   "type": "card",
+   "say": "Now make it a lot bigger. Except the truck is four hundred meters long, and the European Space Agency says it weighs two hundred thousand *tonnes*.",
+   "lines": [
+    "200,000",
+    "*tonnes*"
+   ],
+   "source": "European Space Agency, Suez Canal traffic jam seen from space"
+  },
+  {
+   "type": "photo",
+   "say": "Satellites caught it right away. This image, from the European Copernicus program, shows the Ever Given jammed diagonally across the canal. You can see how the whole channel is *blocked*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ever_Given_ship_stuck_in_the_Suez_Canal_(51329719336).png",
+   "caption": "Ever Given wedged across the canal",
+   "source": "Sentinel Hub, Copernicus Sentinel data"
+  },
+  {
+   "type": "card",
+   "say": "The European Space Agency compared radar images from two days. On March twenty first, normal traffic. On March twenty fifth, ships stacking up on both sides of the *blockage*.",
+   "lines": [
+    "March 21",
+    "*vs. March 25*"
+   ],
+   "source": "European Space Agency, Suez Canal traffic jam seen from space"
+  },
+  {
+   "type": "card",
+   "say": "Here's the real problem. And nobody could go around. There wasn't room. On that stretch, there's no second lane. Every ship behind it was stuck, too. In both *directions*.",
+   "lines": [
+    "Nowhere",
+    "*to go*"
+   ],
+   "source": "Associated Press via PBS NewsHour, July 7, 2021; NASA Earth Observato",
+   "beat": true
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how the week went. |March twenty third, the ship gets stuck. |March twenty fifth, radar satellites see the jam on both sides. |March twenty seventh, the line is about forty five miles long. |And March twenty eighth, three hundred sixty seven ships are *waiting*.",
+   "title": "The worst week in Suez",
+   "events": [
+    {
+     "year": "Mar 23",
+     "text": "Ever Given grounds"
+    },
+    {
+     "year": "Mar 25",
+     "text": "Jam seen from space"
+    },
+    {
+     "year": "Mar 27",
+     "text": "Line about 45 miles"
+    },
+    {
+     "year": "Mar 28",
+     "text": "367 ships waiting"
+    }
+   ],
+   "source": "European Space Agency, Suez Ca; NASA Earth Observatory, Traffi"
+  },
+  {
+   "type": "chapter",
+   "say": "The world's most famous traffic jam was just getting started. |Chapter three. |The *queue*.",
+   "number": 3,
+   "title": "The Queue",
+   "line": "*March 24 to 28*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "Here's what it looked like from space. NASA's Landsat eight took this image on March twenty seventh. Each little white dot is a ship, waiting at the southern end of the canal, in the Gulf of *Suez*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_on_the_Suez_Canal_as_seen_by_Landsat_8.jpg",
+   "caption": "Ships waiting in the Gulf of Suez, March 27",
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "stat",
+   "say": "And the line kept growing. NASA cites a count from the canal service company Leth Agencies. As of March twenty eighth, |three hundred sixty seven ships were *waiting*.",
+   "kicker": "Ships waiting, March 28",
+   "value": 367,
+   "label": "per Leth Agencies, via NASA",
+   "tone": "red",
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "bars",
+   "say": "And they were everywhere. |A hundred fifty four up north, near Port Said. |Forty two in the Great Bitter Lake, in the middle of the canal. |And a hundred seventy one down south, in the Red *Sea*.",
+   "title": "Where the 367 ships waited",
+   "items": [
+    {
+     "label": "North, near Port Said",
+     "value": 154,
+     "tone": "gold"
+    },
+    {
+     "label": "Great Bitter Lake",
+     "value": 42,
+     "tone": "teal"
+    },
+    {
+     "label": "South, Red Sea side",
+     "value": 171,
+     "tone": "red"
+    }
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "atlas",
+   "say": "Let's put that on the map. |Ships piling up at the northern end, by Port Said. |Ships stuck in the Great Bitter Lake. |And a growing crowd in the Gulf of Suez. NASA says that line stretched about forty five miles by March *twenty seventh*.",
+   "base": "world",
+   "view": [
+    31.6,
+    28.9,
+    33.6,
+    31.7
+   ],
+   "held": [
+    {
+     "pin": [
+      32.58,
+      30.0
+     ],
+     "label": "Ever Given"
+    },
+    {
+     "pin": [
+      32.3,
+      31.27
+     ],
+     "label": "Port Said"
+    },
+    {
+     "pin": [
+      32.38,
+      30.35
+     ],
+     "label": "Great Bitter Lake"
+    }
+   ],
+   "steps": [
+    {
+     "unit": [
+      [
+       32.3,
+       31.6
+      ],
+      [
+       32.3,
+       31.35
+      ]
+     ],
+     "kind": "ship",
+     "tone": "gold",
+     "count": 4
+    },
+    {
+     "unit": [
+      [
+       32.45,
+       30.4
+      ],
+      [
+       32.4,
+       30.35
+      ]
+     ],
+     "kind": "ship",
+     "tone": "teal",
+     "count": 2
+    },
+    {
+     "unit": [
+      [
+       32.7,
+       29.3
+      ],
+      [
+       32.6,
+       29.8
+      ]
+     ],
+     "kind": "ship",
+     "tone": "red",
+     "count": 4
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. NASA Earth Observatory, Traffi"
+  },
+  {
+   "type": "photo",
+   "say": "It was even visible at night. NASA's V I I R S instrument picks up light from ships. On February first, the Gulf of Suez looks normal. By March twenty seventh and twenty ninth, it's crowded with *lights*.",
+   "item": "https://commons.wikimedia.org/wiki/File:VIIRS_view_of_the_2021_Suez_Canal_obstruction.jpg",
+   "caption": "Night view of waiting ships",
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "stat",
+   "say": "NOAA's satellite saw the same thing. In the early hours of March twenty ninth, under a full moon, it picked up |more than four hundred ships backed up on both sides of the *canal*.",
+   "kicker": "Ships seen, March 29",
+   "value": 400,
+   "suffix": "+",
+   "label": "by NOAA's satellite, by moonlight",
+   "tone": "red",
+   "source": "NOAA NESDIS, Cargo ship backup seen from space"
+  },
+  {
+   "type": "card",
+   "say": "Now think about what was on those ships. And it wasn't just container ships. NASA says the waiting ships included container ships, cargo carriers, crude oil tankers, and chemical *tankers*.",
+   "lines": [
+    "Oil tankers,",
+    "*chemical tankers*"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "card",
+   "say": "Some captains didn't wait. NPR says some ships took the long way, around the Cape of Good Hope. |Which, remember, adds about two weeks to a trip to *Europe*.",
+   "lines": [
+    "The long way",
+    "*around*"
+   ],
+   "source": "NPR, The Ever Given has set sail, July 7, 2021; U.S. Energy Informat",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "So how do you move a two hundred thousand tonne ship that doesn't want to move? |Chapter four. |The *rescue*.",
+   "number": 4,
+   "title": "The Rescue",
+   "line": "*March 23 to 29*",
+   "mood": "tense"
+  },
+  {
+   "type": "list",
+   "say": "NASA says engineers threw everything they'd got at it. |Tugboats, to pull. |Dredging equipment, to suck away the sand and mud. |And backhoes, digging at the bank where the bow was *jammed*.",
+   "title": "The rescue kit",
+   "points": [
+    "Tugboats",
+    "Dredgers",
+    "Backhoes"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "stat",
+   "say": "It was slow, dirty work. NOAA says the ship was wedged in muck and clay along the banks. And the dredging went on for |six days and six nights. Dig. Pull. Wait. Try *again*.",
+   "kicker": "Days of dredging",
+   "value": 6,
+   "label": "and six nights, per NOAA",
+   "tone": "gold",
+   "source": "NOAA NESDIS, Cargo ship backup seen from space"
+  },
+  {
+   "type": "card",
+   "say": "Here's where the story gets a little strange. But the crew had one more helper, and it was two hundred forty thousand miles away. |The *moon*.",
+   "lines": [
+    "One more",
+    "*helper*"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal; NOAA NESDI",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "NASA explains how it works. Around a full or new moon, the Earth, sun and moon line up, and tides run higher than usual. They're called spring tides. Nothing to do with *spring*.",
+   "lines": [
+    "Spring",
+    "*tides*"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "stat",
+   "say": "On March twenty ninth, NASA says, the tide rose about |forty six centimeters, about eighteen inches, above normal. Just enough to make the ship easier to float, and to *straighten*.",
+   "kicker": "Extra tide, March 29",
+   "value": 18,
+   "suffix": " in",
+   "label": "about 46 cm above normal",
+   "tone": "teal",
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "card",
+   "say": "Then the tide came in. And it worked. It's floating! NOAA says the Ever Given was refloated at about three in the afternoon, local time, on Monday, March twenty *ninth*.",
+   "lines": [
+    "Monday, 3 p.m.:",
+    "*afloat*"
+   ],
+   "source": "NOAA NESDIS, Cargo ship backup seen from space",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "Slowly, it started to move again. It moved north, into the Great Bitter Lake. That's the wide part of the canal. And the waiting ships finally started *moving*.",
+   "lines": [
+    "Into",
+    "*the Great Bitter Lake*"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "stat",
+   "say": "But clearing a jam of hundreds of ships doesn't happen in an afternoon. NASA says the canal authority warned it could take up to three days. On March thirtieth, |a hundred eighty four ships were still *waiting*.",
+   "kicker": "Still waiting, March 30",
+   "value": 184,
+   "label": "per Leth Agencies, via NASA",
+   "tone": "red",
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal"
+  },
+  {
+   "type": "card",
+   "say": "Think about that for a second. So in the end, the ship that blocked the world's busiest shortcut for six days needed just one good tide to slip free. Six days of digging, and the moon did the last *push*.",
+   "lines": [
+    "The moon's",
+    "*last push*"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal; NOAA NESDI"
+  },
+  {
+   "type": "chapter",
+   "say": "So the ship was free. Except, legally speaking, it really wasn't. |Chapter five. |The *bill*.",
+   "number": 5,
+   "title": "The Bill",
+   "line": "*April to July 2021*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "But hold on. Egypt wasn't done with it. The Associated Press says the Ever Given was held for more than three months, in the middle of a fight about *money*.",
+   "lines": [
+    "Free,",
+    "*but not free*"
+   ],
+   "source": "Associated Press via PBS NewsHour, July 7, 2021"
+  },
+  {
+   "type": "card",
+   "say": "It got worse. NPR says an Egyptian court had ordered the ship seized. And the canal authority wasn't letting it go until someone *paid*.",
+   "lines": [
+    "Seized",
+    "*by a court*"
+   ],
+   "source": "NPR, The Ever Given has set sail, July 7, 2021"
+  },
+  {
+   "type": "stat",
+   "say": "The Suez Canal Authority wanted compensation. The A P says its first demand was |nine hundred sixteen million *dollars*. Talk about a parking ticket.",
+   "kicker": "First demand",
+   "prefix": "$",
+   "value": 916,
+   "suffix": " million",
+   "label": "from the Suez Canal Authority",
+   "tone": "red",
+   "source": "Associated Press via PBS NewsHour, July 7, 2021"
+  },
+  {
+   "type": "list",
+   "say": "What was that money supposed to cover? The A P lists three things. |The cost of the salvage operation. |The cost of all that stalled traffic. |And the transit fees the canal lost during those six *days*.",
+   "title": "What Egypt wanted paid",
+   "points": [
+    "The salvage operation",
+    "Stalled traffic",
+    "Lost transit fees"
+   ],
+   "source": "Associated Press via PBS NewsHour, July 7, 2021"
+  },
+  {
+   "type": "card",
+   "say": "Later, the demand dropped to five hundred fifty million. It didn't go away, though. And then the two sides made a deal. The terms weren't made public, though local reports said the canal would also get a *tugboat*.",
+   "lines": [
+    "A deal,",
+    "*and a tugboat*"
+   ],
+   "source": "Associated Press via PBS NewsHour, July 7, 2021"
+  },
+  {
+   "type": "card",
+   "say": "The deal was signed in Ismailia, the canal authority's home city, by the authority, the ship's owner, and the insurers. NPR says the ship would get a dive survey in Port Said before heading *on*.",
+   "lines": [
+    "Signed",
+    "*in Ismailia*"
+   ],
+   "source": "NPR, The Ever Given has set sail, July 7, 2021; Associated Press via"
+  },
+  {
+   "type": "photo",
+   "say": "On Wednesday, July seventh, twenty twenty one, the A P says, the Ever Given finally sailed out of the Great Bitter Lake. More than three months after it got stuck. And the canal went back to doing what it's done since eighteen sixty *nine*.",
+   "item": "https://www.loc.gov/item/2014697964/",
+   "caption": "The Suez Canal, about 1910",
+   "source": "Associated Press via PBS NewsHour, July 7, 2021; Library of Congress"
+  },
+  {
+   "type": "photo",
+   "say": "Satellites kept watching to the very end. NASA's Terra satellite took this image of the canal on April fourth, after the ship had been freed. From up there, you'd never guess what had just happened.",
+   "item": "https://commons.wikimedia.org/wiki/File:Suez_Canal_Crisis_(ASTER).jpg",
+   "caption": "The canal seen by NASA's Terra, April 4, 2021",
+   "source": "NASA JPL, Suez Canal Crisis"
+  },
+  {
+   "type": "card",
+   "say": "So think about it. One ship. A few hundred meters of a canal built in eighteen sixty nine. And for six days, hundreds of ships, from oil tankers to cargo carriers, just sat and *waited*.",
+   "lines": [
+    "One ship,",
+    "*six days*"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal; U.S. State Departmen",
+   "pace": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "And remember, this is the same canal that once helped start a war, and cost a British prime minister his job. In twenty twenty one, nobody fired a shot. But for six days, one stuck ship had the whole world watching Egypt *again*.",
+   "item": "https://www.loc.gov/item/91727905/",
+   "caption": "Port Said, at the canal's north end, 1899",
+   "source": "U.S. State Department, Office of the Historian, Suez Crisis; Library of Congress"
+  },
+  {
+   "type": "card",
+   "say": "And the fix, in the end, came down to digging, pulling, and waiting for the right tide. Which is about the most old fashioned solution you could imagine, for a very modern *problem*.",
+   "lines": [
+    "An old fix,",
+    "*a modern problem*"
+   ],
+   "source": "NASA Earth Observatory, Traffic Jam on the Suez Canal; NOAA NESDI"
+  },
+  {
+   "type": "title",
+   "say": "One ship, parked sideways, in the busiest shortcut on Earth. That was the week the Ever Given got stuck.",
+   "text": "The Ship That Blocked the World",
+   "line": "March 23 to 29, 2021"
+  }
+ ]
+}

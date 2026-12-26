@@ -1,0 +1,952 @@
+{
+ "title": "Everyone Gets His Name Wrong. Nobody Knows Where He Landed. The D.B. Cooper Mystery.",
+ "style": "clean",
+ "hook": "myth",
+ "description": "On Nov. 24, 1971, a man who called himself Dan Cooper hijacked Northwest Orient Flight 305, collected $200,000 and four parachutes in Seattle, and jumped from the rear stairs into the night. The FBI says the name D.B. was a press myth. This is what the FBI's own records say about the note, the jump, the 800 suspects, the $5,800 a boy found on the Columbia River in 1980, the tie, and why the case stopped in 2016.",
+ "tags": [
+  "D.B. Cooper",
+  "Dan Cooper",
+  "unsolved mystery",
+  "hijacking",
+  "FBI",
+  "NORJAK",
+  "Flight 305",
+  "Columbia River",
+  "true crime history",
+  "1971"
+ ],
+ "pronounce": {
+  "NORJAK": "nˈɔɹdʒæk",
+  "Tena": "tˈinə",
+  "Ingram": "ˈɪŋɡɹəm"
+ },
+ "thumb": [
+  "Not D.B.",
+  "Dan."
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:D.B._Cooper_Composite_Sketch_B_-_Original.jpg",
+ "links": [
+  {
+   "name": "FBI: D.B. Cooper famous case",
+   "url": "https://www.fbi.gov/history/famous-cases/db-cooper-hijacking"
+  },
+  {
+   "name": "FBI Seattle: update on the investigation (2016)",
+   "url": "https://www.fbi.gov/seattle/press-releases/2016/update-on-investigation-of-1971-hijacking-by-d.b.-cooper"
+  },
+  {
+   "name": "FBI archive: A Byte Out of History (2006)",
+   "url": "https://archives.fbi.gov/archives/news/stories/2006/november/dbcooper_112406"
+  },
+  {
+   "name": "NPR: FBI is giving up on D.B. Cooper (2016)",
+   "url": "https://www.npr.org/sections/thetwo-way/2016/07/13/485839902/fbi-is-giving-up-on-solving-the-mystery-of-d-b-cooper"
+  },
+  {
+   "name": "HistoryLink: the 1980 money find",
+   "url": "https://www.historylink.org/file/23059"
+  },
+  {
+   "name": "HISTORY: Who was D.B. Cooper?",
+   "url": "https://www.history.com/articles/who-was-d-b-cooper"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Almost everybody knows this face, or at least the drawing of it. And almost everybody knows his name. D B Cooper. |There's just one problem. That's not the name he *gave*.",
+   "item": "https://commons.wikimedia.org/wiki/File:D.B._Cooper_Composite_Sketch_B_-_Original.jpg",
+   "caption": "FBI composite sketch",
+   "source": "FBI, D.B. Cooper famous case",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The FBI says D B was a myth, created by the press. |The ticket said Dan Cooper. And that's not even the strangest part of this *story*.",
+   "lines": [
+    "Not D.B.",
+    "*Dan.*"
+   ],
+   "source": "FBI, D.B. Cooper famous case; NPR"
+  },
+  {
+   "type": "stat",
+   "say": "He hijacked a passenger jet, collected |two hundred thousand dollars, jumped out the back into the dark, and the FBI never found *him*.",
+   "kicker": "Ransom",
+   "value": 200000,
+   "prefix": "$",
+   "label": "in twenty-dollar bills",
+   "tone": "red",
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "title",
+   "say": "So who was he, how did he pull it off, and why did a little boy digging on a riverbank make the mystery even deeper?",
+   "text": "The Man Who Jumped",
+   "line": "Flight 305, November 24, 1971"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts at an airline counter, the day before Thanksgiving. |Chapter one. |The *note*.",
+   "number": 1,
+   "title": "The Note",
+   "line": "*Portland, 1971*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "On the afternoon of November twenty fourth, nineteen seventy one, a man walked up to the Northwest Orient counter |in Portland, Oregon. |He paid cash for a one way ticket on flight three oh five, to *Seattle*.",
+   "base": "us",
+   "view": [
+    -125.5,
+    38.5,
+    -115,
+    49.5
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Oregon",
+      "Washington"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -122.68,
+      45.52
+     ],
+     "label": "Portland"
+    },
+    {
+     "pin": [
+      -122.31,
+      47.45
+     ],
+     "label": "Seattle",
+     "sub": "Flight 305"
+    }
+   ],
+   "source": "Map: Natural Earth. Jump area approximate. FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "card",
+   "say": "HistoryLink says he signed the name in red ink. |Dan Cooper. Not D B. *Dan*.",
+   "lines": [
+    "Signed in red:",
+    "*Dan Cooper*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "list",
+   "say": "The FBI's description was ordinary. |A man in his mid forties. |A business suit. |A white shirt, and a black *tie*.",
+   "title": "How the FBI described him",
+   "points": [
+    "Mid-forties",
+    "Business suit",
+    "White shirt, black tie"
+   ],
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "stat",
+   "say": "HISTORY quotes the FBI's wanted description. A white man, |six foot one, a hundred seventy to a hundred seventy five pounds, with brown eyes and black *hair*.",
+   "kicker": "FBI description",
+   "value": 6,
+   "suffix": " ft 1 in",
+   "label": "170 to 175 pounds, brown eyes",
+   "tone": "ink",
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "photo",
+   "say": "The plane was a Boeing seven twenty seven, like this Northwest Orient jet photographed in nineteen seventy. While it waited to take off, he ordered a bourbon and soda.",
+   "item": "https://commons.wikimedia.org/wiki/File:Northwest_Orient_Airlines_Boeing_727-251_N274US_at_Fort_Lauderdale_Int'l_Airport,_31_January_1970.jpg",
+   "caption": "A Northwest Orient 727, 1970",
+   "source": "HistoryLink.org, Essay 23059; FBI"
+  },
+  {
+   "type": "card",
+   "say": "Then, shortly after three in the afternoon, he handed a flight attendant a note. |It was short, and it was very *polite*.",
+   "lines": [
+    "A note",
+    "*for the flight attendant*"
+   ],
+   "source": "FBI, D.B. Cooper famous case; NPR"
+  },
+  {
+   "type": "quote",
+   "say": "Miss, I have a bomb here. I want you to sit by me.",
+   "text": "Miss, I have a bomb here. I want you to sit by me.",
+   "by": "The note, as quoted by NPR",
+   "reader": "man",
+   "source": "NPR, July 13, 2016"
+  },
+  {
+   "type": "card",
+   "say": "HistoryLink says a flight attendant named Tina Mucklow sat down beside him, |just like he'd *asked*.",
+   "lines": [
+    "She sat",
+    "*beside him*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "card",
+   "say": "Then he showed her what was inside his cheap briefcase. |Wires. A battery. And red *sticks*.",
+   "lines": [
+    "Wires, a battery,",
+    "*red sticks*"
+   ],
+   "source": "HistoryLink.org, Essay 23059; FBI"
+  },
+  {
+   "type": "list",
+   "say": "Then he made his demands. |Two hundred thousand dollars, in twenty dollar bills. |Four *parachutes*, delivered in Seattle. |And then a flight to *Mexico*.",
+   "title": "What he asked for",
+   "points": [
+    "$200,000 in $20 bills",
+    "Four parachutes",
+    "A flight to Mexico"
+   ],
+   "source": "FBI, D.B. Cooper famous case; HistoryLink"
+  },
+  {
+   "type": "card",
+   "say": "HistoryLink says two hundred thousand dollars back then would be about one and a half million in two thousand twenty four *money*.",
+   "lines": [
+    "About $1.5 million,",
+    "*today*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "card",
+   "say": "And here's the part that's always bothered investigators. |Why four parachutes, for one *man*?",
+   "lines": [
+    "Why four",
+    "*parachutes*?"
+   ],
+   "source": "FBI, D.B. Cooper famous case",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "Nobody's ever been sure. |Chapter two. |The *jump*.",
+   "number": 2,
+   "title": "The Jump",
+   "line": "*Seattle to the dark*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "In Seattle, the plane landed and the trade happened. The FBI says |thirty six passengers were let go, in exchange for the cash and the parachutes. But he kept some of the crew on *board*.",
+   "kicker": "Passengers released",
+   "value": 36,
+   "label": "the crew stayed aboard",
+   "tone": "gold",
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "card",
+   "say": "HISTORY says two of the six crew members were let go too. |That left four people on board with a man who said he had a *bomb*.",
+   "lines": [
+    "Four crew,",
+    "*one hijacker*"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "photo",
+   "say": "This is some of what he was handed. Twenty dollar bills, and the FBI had recorded their serial numbers. That detail will matter later. A lot.",
+   "item": "https://commons.wikimedia.org/wiki/File:Money_stolen_by_D._B._Cooper.jpg",
+   "caption": "Ransom bills, FBI photo",
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "card",
+   "say": "The plane was refueled, and it took off again. |He told the crew to head for Mexico *City*.",
+   "lines": [
+    "Next stop:",
+    "*Mexico City*"
+   ],
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "list",
+   "say": "HISTORY says the plan was a long one. |Refuel in Reno, Nevada. |Refuel again in Yuma, Arizona. |And then on to *Mexico*.",
+   "title": "The route he wanted",
+   "points": [
+    "Reno, Nevada",
+    "Yuma, Arizona",
+    "Mexico"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "card",
+   "say": "But he gave very specific instructions. |HistoryLink says the jet flew at about one hundred ninety six miles an hour, at roughly ten thousand feet, with the rear stairs *down*.",
+   "lines": [
+    "10,000 feet,",
+    "*stairs down*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "card",
+   "say": "The seven twenty seven had a set of stairs that folded down from under its tail. |And it turned out you could open them in *flight*.",
+   "lines": [
+    "Stairs",
+    "*under the tail*"
+   ],
+   "source": "HistoryLink.org, Essay 23059; HISTORY.com,"
+  },
+  {
+   "type": "atlas",
+   "say": "The plane headed south out of Seattle, |toward Portland, |and on toward Reno, *Nevada*, where it would land to refuel.",
+   "base": "us",
+   "view": [
+    -125.5,
+    38.5,
+    -115,
+    49.5
+   ],
+   "held": [
+    {
+     "fill": [
+      "Oregon",
+      "Washington"
+     ],
+     "tone": "gray"
+    },
+    {
+     "pin": [
+      -122.68,
+      45.52
+     ],
+     "label": "Portland"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -122.31,
+      47.45
+     ],
+     "label": "Seattle"
+    },
+    {
+     "line": [
+      [
+       -122.31,
+       47.45
+      ],
+      [
+       -122.5,
+       46.6
+      ],
+      [
+       -122.62,
+       45.9
+      ],
+      [
+       -122.4,
+       44.5
+      ],
+      [
+       -121.4,
+       42.0
+      ],
+      [
+       -119.81,
+       39.53
+      ]
+     ],
+     "tone": "red",
+     "dash": true
+    },
+    {
+     "pin": [
+      -119.81,
+      39.53
+     ],
+     "label": "Reno"
+    }
+   ],
+   "source": "Map: Natural Earth. Jump area approximate. FBI, D.B. Cooper famous case; HISTORY.com,"
+  },
+  {
+   "type": "card",
+   "say": "It was dark. It was cold. HistoryLink says the wind chill was well below zero. |And a little after eight o'clock, he went down those *stairs*.",
+   "lines": [
+    "A little after",
+    "*8 p.m.*"
+   ],
+   "source": "HistoryLink.org, Essay 23059; FBI"
+  },
+  {
+   "type": "card",
+   "say": "The FBI says he jumped out the back of the plane, with a parachute and the ransom money. |Somewhere between Seattle and *Reno*.",
+   "lines": [
+    "He",
+    "*jumped*"
+   ],
+   "source": "FBI, D.B. Cooper famous case",
+   "beat": true
+  },
+  {
+   "type": "atlas",
+   "say": "HistoryLink puts the jump at about twenty miles north of Portland. |But the FBI has never been able to pinpoint the spot. |Forests, rivers and lakes, in the dark, in the rain.",
+   "base": "us",
+   "view": [
+    -123.6,
+    45.2,
+    -121.6,
+    46.4
+   ],
+   "held": [
+    {
+     "pin": [
+      -122.68,
+      45.52
+     ],
+     "label": "Portland"
+    },
+    {
+     "pin": [
+      -122.66,
+      45.64
+     ],
+     "label": "Vancouver, Wash."
+    }
+   ],
+   "steps": [
+    {
+     "area": [
+      [
+       -122.95,
+       45.72
+      ],
+      [
+       -122.25,
+       45.72
+      ],
+      [
+       -122.25,
+       46.05
+      ],
+      [
+       -122.95,
+       46.05
+      ]
+     ],
+     "tone": "red",
+     "label": "Possible jump area"
+    },
+    {
+     "text": [
+      -123.0,
+      45.35
+     ],
+     "label": "No one knows exactly",
+     "tone": "white",
+     "size": 26
+    },
+    {
+     "pin": [
+      -122.45,
+      45.96
+     ],
+     "label": "Lake Merwin"
+    }
+   ],
+   "source": "Map: Natural Earth. Jump area approximate. HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "card",
+   "say": "One early FBI theory, HistoryLink says, was that he went down into Lake Merwin, on the Lewis River, and never came up. |But nobody ever found a body there.",
+   "lines": [
+    "Lake Merwin?",
+    "*No body*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "stat",
+   "say": "When the plane finally landed in Reno, the hijacker wasn't on it. He'd asked for four parachutes. The FBI says he took |two. And one of those had been sewn shut, for *training*.",
+   "kicker": "Parachutes he took",
+   "value": 2,
+   "label": "one was a sewn-shut dummy",
+   "tone": "red",
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "card",
+   "say": "Did he know it was a dummy? Did he care? |He used cord cut from another parachute to tie up the money *bag*.",
+   "lines": [
+    "Cord,",
+    "*for the money bag*"
+   ],
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "card",
+   "say": "And he left something behind on the plane. |A black clip on tie from J C Penney. Decades later, it'd give the FBI a sample of *DNA*.",
+   "lines": [
+    "He left",
+    "*his tie*"
+   ],
+   "source": "FBI, D.B. Cooper famous case; HISTORY.com,",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "So the manhunt began. |Chapter three. |The *hunt*.",
+   "number": 3,
+   "title": "The Hunt",
+   "line": "*NORJAK*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The FBI called the case NORJAK. |It'd go on for forty five *years*. And it'd never get a name.",
+   "lines": [
+    "Case name:",
+    "*NORJAK*"
+   ],
+   "source": "FBI Seattle, July 12, 2016"
+  },
+  {
+   "type": "photo",
+   "say": "Witnesses helped the FBI make sketches like this one, and they went out on wanted posters.",
+   "item": "https://commons.wikimedia.org/wiki/File:D.B._Cooper_FBI_Composite_A.jpg",
+   "caption": "FBI composite A",
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "card",
+   "say": "And that's where the name problem started. |Early on, the FBI questioned a man whose initials really were D B. He wasn't the hijacker. But the press mixed the names, and D B Cooper *stuck*.",
+   "lines": [
+    "How Dan became",
+    "*D.B.*"
+   ],
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "stat",
+   "say": "By the five year mark, the FBI had looked at |more than eight hundred suspects. It had ruled out all but about two *dozen*.",
+   "kicker": "Suspects considered",
+   "value": 800,
+   "suffix": "+",
+   "label": "by the five-year mark",
+   "tone": "gold",
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "card",
+   "say": "Less than five months after Cooper's flight, a man named Richard McCoy hijacked a plane and demanded five hundred thousand dollars and four parachutes. |Sound *familiar*?",
+   "lines": [
+    "A copycat,",
+    "*in April 1972*"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?; FBI"
+  },
+  {
+   "type": "card",
+   "say": "He was caught. But the FBI later decided he wasn't Cooper. |His description didn't match what two of the flight attendants remembered about the *hijacker*.",
+   "lines": [
+    "Ruled",
+    "*out*"
+   ],
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "timeline",
+   "say": "HISTORY tells the rest. |April nineteen seventy two, the hijacking. |Then a forty five year sentence. |August nineteen seventy four, he escapes. |And about three months later, he's killed in a shootout in *Virginia*.",
+   "title": "Richard McCoy",
+   "events": [
+    {
+     "year": "1972",
+     "text": "The copycat hijacking"
+    },
+    {
+     "year": "1972",
+     "text": "A 45-year sentence"
+    },
+    {
+     "year": "1974",
+     "text": "He escapes"
+    },
+    {
+     "year": "1974",
+     "text": "Killed in a shootout"
+    }
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "card",
+   "say": "And in two thousand twenty three, HISTORY says, McCoy's children handed a parachute and a logbook to an amateur investigator named Dan Gryder. |He called the parachute rig literally one in a *billion*.",
+   "lines": [
+    "A parachute,",
+    "*fifty years later*"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "photo",
+   "say": "Meanwhile, the planes changed. HISTORY says the F A A ordered all Boeing seven twenty sevens, like this Northwest jet, to get what's known as a Cooper vane. A latch that stops the rear stairs from opening in flight.",
+   "item": "https://commons.wikimedia.org/wiki/File:WASHINGTON_NATIONAL_NOVEMBER_1983_NORTHWEST_ORIENT_BOEING_727_N297US_(21590230932).jpg",
+   "caption": "A Northwest Orient 727, 1983",
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "list",
+   "say": "Over the years, investigators and amateur sleuths have pointed at other men, too. |McCoy, the copycat. |A former Northwest employee. |And a man named in a book. None of them was ever charged as *Cooper*.",
+   "title": "Names people have pointed to",
+   "points": [
+    "Richard McCoy",
+    "Kenneth Christiansen",
+    "Robert Rackstraw"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?; FBI Seattle,"
+  },
+  {
+   "type": "card",
+   "say": "One was Kenneth Christiansen, a former Northwest employee and military paratrooper. HISTORY says he bought a house with cash the year after the hijacking. |He died in nineteen ninety four. He was never charged as *Cooper*.",
+   "lines": [
+    "A paratrooper,",
+    "*a cash house*"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "card",
+   "say": "Another was Robert Rackstraw, named in a two thousand sixteen book. Rackstraw died in two thousand nineteen. He wasn't charged as Cooper *either*. |And his lawyer's reaction to the book was *blunt*.",
+   "lines": [
+    "Named in a book,",
+    "*never charged*"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "quote",
+   "say": "the stupidest thing I've ever heard.",
+   "text": "The stupidest thing I've ever heard.",
+   "by": "Rackstraw's lawyer, on the book's claim",
+   "reader": "man",
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventy six, the five year statute of limitations was about to run out. |So a grand jury in Portland indicted a man with no name. John Doe, also known as Dan *Cooper*.",
+   "lines": [
+    "John Doe,",
+    "*aka Dan Cooper*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "quote",
+   "say": "No experienced parachutist would have jumped in the pitch-black night, in the rain.",
+   "text": "No experienced parachutist would have jumped in the pitch-black night, in the rain.",
+   "by": "Larry Carr, FBI case agent, 2007",
+   "reader": "man",
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "card",
+   "say": "That's the view of the FBI's own case agent. Maybe he didn't survive the jump at all. |But if he died out there, where was the *money*?",
+   "lines": [
+    "Where's",
+    "*the money*?"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "card",
+   "say": "The serial numbers were on file. Agents knew exactly which bills to look for. |And then, eight years after the hijacking, a kid on a riverbank found *some*.",
+   "lines": [
+    "Eight years",
+    "*later*"
+   ],
+   "source": "FBI, D.B. Cooper famous case; HistoryLink",
+   "beat": true
+  },
+  {
+   "type": "chapter",
+   "say": "And what he found made everything stranger. |Chapter four. |The *money*.",
+   "number": 4,
+   "title": "The Money",
+   "line": "*February 10, 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On February tenth, nineteen eighty, an eight year old named Brian Ingram was on a family outing along the Columbia River. |He was playing on a sandy stretch of shore called Tena *Bar*.",
+   "lines": [
+    "An 8-year-old,",
+    "*digging in the sand*"
+   ],
+   "source": "HistoryLink.org, Essay 23059; NPR"
+  },
+  {
+   "type": "atlas",
+   "say": "Tena Bar is on the Washington side of the river, |about ten miles northwest of Vancouver, Washington. |Right across from Oregon, near *Portland*.",
+   "base": "us",
+   "view": [
+    -123.4,
+    45.3,
+    -122.1,
+    46.1
+   ],
+   "held": [
+    {
+     "fill": [
+      "Oregon",
+      "Washington"
+     ],
+     "tone": "gray"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -122.78,
+      45.72
+     ],
+     "label": "Tena Bar",
+     "sub": "money found, 1980"
+    },
+    {
+     "pin": [
+      -122.66,
+      45.64
+     ],
+     "label": "Vancouver, Wash."
+    },
+    {
+     "pin": [
+      -122.68,
+      45.52
+     ],
+     "label": "Portland"
+    }
+   ],
+   "source": "Map: Natural Earth. Jump area approximate. HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "card",
+   "say": "Just under the sand, he found three packs of rotting twenty dollar bills, still held together by rubber *bands*.",
+   "lines": [
+    "Three packs",
+    "*of $20 bills*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "stat",
+   "say": "They weren't in great shape. HistoryLink says some of the bills couldn't be read at all. The family figured only |about thirty were still in good *condition*.",
+   "kicker": "Bills in good shape",
+   "value": 30,
+   "label": "the family's estimate",
+   "tone": "ink",
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "stat",
+   "say": "The serial numbers matched the ransom. They'd finally found some of it. The FBI says the package held |five thousand eight hundred *dollars*.",
+   "kicker": "Found at Tena Bar",
+   "value": 5800,
+   "prefix": "$",
+   "label": "in ransom $20 bills",
+   "tone": "gold",
+   "source": "FBI, D.B. Cooper famous case"
+  },
+  {
+   "type": "list",
+   "say": "And here's what makes it so strange. HistoryLink says |there were two packs of a hundred bills, |and one of ninety, |still in the same order they were handed over in nineteen seventy *one*.",
+   "title": "What the boy found",
+   "points": [
+    "A pack of 100 bills",
+    "Another pack of 100",
+    "A pack of 90, in order"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "card",
+   "say": "That's the puzzle. If the money had been spent, it wouldn't be in packs. |And if Cooper had died with it in the forest, how'd just three packs end up on a riverbank, years *later*?",
+   "lines": [
+    "How did it",
+    "*get there*?"
+   ],
+   "source": "HistoryLink.org, Essay 23059; FBI"
+  },
+  {
+   "type": "list",
+   "say": "There are two main ideas. |It washed down a river and settled there. |Or someone buried it. Nobody's ever proved how it got *there*.",
+   "title": "How did it get there?",
+   "points": [
+    "It washed down a river",
+    "Someone buried it"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "card",
+   "say": "HistoryLink says an Army Corps of Engineers hydrologist looked at the rivers and named just one, the Washougal, that might've carried the money down to that *spot*.",
+   "lines": [
+    "One river",
+    "*that might fit*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "photo",
+   "say": "The family went to the FBI the next day. Agents dug up the beach looking for more. HistoryLink says agents found more fragments, and later brought in a backhoe. This is the Columbia near Vancouver, Washington.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Vancouver,_WA.jpg",
+   "caption": "The Columbia River at Vancouver, Wash.",
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "stat",
+   "say": "Think about the math. Two hundred thousand dollars in twenties is |ten thousand bills. And only two hundred ninety have ever turned *up*.",
+   "kicker": "Bills in the ransom",
+   "value": 10000,
+   "label": "only 290 ever found",
+   "tone": "red",
+   "source": "Our calc from FBI and HistoryLink figures"
+  },
+  {
+   "type": "card",
+   "say": "Nothing else turned up. |And the rest of the money, about one hundred ninety four thousand dollars, has never been *found*.",
+   "lines": [
+    "$194,200",
+    "*still missing*"
+   ],
+   "source": "Our calc from FBI figures"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen eighty six, a court let Brian Ingram keep about half of what he'd found. |Two thousand seven hundred sixty *dollars*.",
+   "lines": [
+    "He kept",
+    "*$2,760*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "stat",
+   "say": "Then in two thousand eight, fifteen of those bills sold at a Dallas auction for |about thirty seven thousand dollars. More than six times the face value of everything he'd *found*.",
+   "kicker": "15 bills, 2008 auction",
+   "value": 37000,
+   "prefix": "$",
+   "label": "the whole find was $5,800",
+   "tone": "gold",
+   "source": "HistoryLink.org, Essay 23059; HISTORY.com,"
+  },
+  {
+   "type": "card",
+   "say": "Then, on July eighth, two thousand sixteen, after forty five years, the FBI stopped actively investigating the *case*.",
+   "lines": [
+    "2016:",
+    "*the FBI stops*"
+   ],
+   "source": "FBI Seattle, July 12, 2016"
+  },
+  {
+   "type": "card",
+   "say": "By then, the FBI said, it had gotten an immense number of tips. |Theories. Lookalikes. And stories about someone who'd suddenly come into money nobody could *explain*.",
+   "lines": [
+    "Tips about",
+    "*sudden money*"
+   ],
+   "source": "FBI Seattle, July 12, 2016"
+  },
+  {
+   "type": "quote",
+   "say": "Following one of the longest and most exhaustive investigations in our history",
+   "text": "Following one of the longest and most exhaustive investigations in our history",
+   "by": "FBI spokesperson Ayn Dietrich-Williams, 2016",
+   "reader": "woman",
+   "source": "NPR, July 13, 2016"
+  },
+  {
+   "type": "list",
+   "say": "The FBI said none of the tips or new science had ever reached proof beyond a reasonable doubt. But it left one door open. Bring us one of two things. |The *parachutes*. |Or the *money*.",
+   "title": "What the FBI still wants",
+   "points": [
+    "The parachutes",
+    "The money"
+   ],
+   "source": "FBI Seattle, July 12, 2016"
+  },
+  {
+   "type": "card",
+   "say": "Everything else, the FBI said, would be kept for history at its headquarters in Washington, D C. |All of it, still waiting for an *answer*.",
+   "lines": [
+    "Kept",
+    "*for history*"
+   ],
+   "source": "FBI Seattle, July 12, 2016"
+  },
+  {
+   "type": "card",
+   "say": "NPR reported the hijacker didn't just leave a tie. He left fingerprints and D N A, |on a magazine he'd handled, and on parts of the *plane*.",
+   "lines": [
+    "Fingerprints,",
+    "*and DNA*"
+   ],
+   "source": "NPR, July 13, 2016"
+  },
+  {
+   "type": "stat",
+   "say": "And the tie keeps talking. HISTORY says FBI files released in two thousand twenty five describe |more than one hundred thousand tiny particles on it, including bismuth and pure *titanium*.",
+   "kicker": "Particles on the tie",
+   "value": 100000,
+   "suffix": "+",
+   "label": "including bismuth and titanium",
+   "tone": "teal",
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "card",
+   "say": "That's not what you'd expect to find on an ordinary man's office tie. |It's one more clue in a case that never ran out of *clues*.",
+   "lines": [
+    "Where had",
+    "*he been*?"
+   ],
+   "source": "HISTORY.com, Who Was D.B. Cooper?"
+  },
+  {
+   "type": "card",
+   "say": "In the little town of Ariel, Washington, HistoryLink says a tavern has thrown a D B Cooper party every November twenty fourth since nineteen seventy *six*.",
+   "lines": [
+    "A party,",
+    "*every Nov. 24*"
+   ],
+   "source": "HistoryLink.org, Essay 23059"
+  },
+  {
+   "type": "list",
+   "say": "So think about what's still out there. |A man whose real name nobody knows. |A landing spot nobody's ever found. |And a hundred ninety four thousand dollars that never came *back*.",
+   "title": "Still out there",
+   "points": [
+    "His real name",
+    "Where he landed",
+    "$194,200 in $20 bills"
+   ],
+   "source": "FBI, D.B. Cooper famous case; HistoryLink",
+   "pace": "slow"
+  },
+  {
+   "type": "title",
+   "say": "He jumped into the dark in nineteen seventy one. More than fifty years later, nobody can say for sure where he landed.",
+   "text": "He Was Never Found",
+   "line": "Flight 305, 1971"
+  }
+ ]
+}
