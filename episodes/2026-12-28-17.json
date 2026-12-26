@@ -1,0 +1,758 @@
+{
+ "style": "clean",
+ "hook": "flashforward",
+ "title": "DeLorean: The Car of the Future That Crashed",
+ "description": "On October 19, 1982, John DeLorean was arrested in a Los Angeles hotel after a government sting. The GM star who left to build his own car, the factory in Northern Ireland, the stainless steel DMC-12, the money that ran out, the entrapment verdict, and the movie that made the car a time machine.",
+ "tags": [
+  "DeLorean",
+  "John DeLorean",
+  "DMC-12",
+  "Back to the Future",
+  "car history",
+  "80s nostalgia",
+  "company history",
+  "Detroit",
+  "business history"
+ ],
+ "thumb": [
+  "THE CAR",
+  "*THAT CRASHED*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:DMC_DeLorean_(1981)_(55679672876).jpg",
+ "links": [
+  {
+   "name": "Wikipedia: DeLorean Motor Company",
+   "url": "https://en.wikipedia.org/wiki/DeLorean_Motor_Company"
+  },
+  {
+   "name": "Smithsonian: John Z. DeLorean thought he was designing the car of the future",
+   "url": "https://www.smithsonianmag.com/smart-news/john-z-delorean-thought-he-was-designing-car-future-180965302/"
+  },
+  {
+   "name": "History.com: John Z. DeLorean is arrested",
+   "url": "https://www.history.com/this-day-in-history/october-19/john-z-delorean-is-arrested-in-24-million-cocaine-deal"
+  },
+  {
+   "name": "ABA Journal: October 19, 1982, John DeLorean arrested",
+   "url": "https://www.abajournal.com/magazine/article/october_19_1982_john_delorean_arrested"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "October nineteenth, nineteen eighty two. A hotel in Los Angeles. The ABA Journal says a famous car maker named John DeLorean raises a glass, and makes a *toast*.",
+   "lines": [
+    "A toast,",
+    "*in L.A.*"
+   ],
+   "source": "ABA Journal, DeLorean arrested"
+  },
+  {
+   "type": "card",
+   "say": "Moments later, he's under arrest. |And the whole thing's been caught on a government surveillance *video*.",
+   "lines": [
+    "Under",
+    "*arrest*"
+   ],
+   "source": "ABA Journal, DeLorean arrested"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says the charge was conspiracy to get and sell |fifty five pounds of *cocaine*.",
+   "kicker": "October 19, 1982",
+   "value": 55,
+   "suffix": " lbs",
+   "label": "of cocaine, in the charges",
+   "tone": "red",
+   "source": "History.com, DeLorean is arrested"
+  },
+  {
+   "type": "title",
+   "say": "So how did the man who built the car of the future end up there? This is the story of the *DeLorean*.",
+   "text": "DeLorean: The Car of the Future That Crashed",
+   "line": "1975 to 1985"
+  },
+  {
+   "type": "chapter",
+   "say": "He was once the golden boy of Detroit. |Chapter one. |The *star*.",
+   "number": 1,
+   "title": "The Star",
+   "line": "*1960s to 1975*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Smithsonian says John DeLorean grew up in Detroit, and worked for Chrysler while he was still in college. |Then he went to General *Motors*.",
+   "lines": [
+    "A Detroit",
+    "*kid*"
+   ],
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "card",
+   "say": "He was an engineer first. Wikipedia says he got a master's in automotive engineering in nineteen fifty two. And a year later, Packard offered him a salary of fourteen thousand *dollars*.",
+   "lines": [
+    "An engineer",
+    "*first*"
+   ],
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "photo",
+   "say": "At G M, Smithsonian says, he's credited with helping develop the Pontiac Firebird, |and this. The *GTO*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1964_Pontiac_GTO_(9130478010).jpg",
+   "caption": "A 1964 Pontiac GTO",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "timeline",
+   "say": "And he climbed fast. |In nineteen fifty six, Wikipedia says, he joined Pontiac. |In sixty four, the GTO came out. |In sixty five, at forty, he was running all of Pontiac. |And in sixty nine, he got *Chevrolet*.",
+   "title": "The climb at GM",
+   "events": [
+    {
+     "year": "1956",
+     "text": "joins Pontiac"
+    },
+    {
+     "year": "1964",
+     "text": "the GTO"
+    },
+    {
+     "year": "1965",
+     "text": "runs Pontiac at 40"
+    },
+    {
+     "year": "1969",
+     "text": "runs Chevrolet"
+    }
+   ],
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "quote",
+   "say": "he was one of Detroit's biggest stars,",
+   "text": "he was one of Detroit's biggest stars,",
+   "by": "Ethan Trex, Mental Floss, via Smithsonian",
+   "reader": "man",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "photo",
+   "say": "And here he is in nineteen seventy one, running Chevrolet, next to the little Vega. He'd promised in Motor Trend it'd be the highest quality car Chevy ever *built*.",
+   "item": "https://commons.wikimedia.org/wiki/File:DeLorean_and_Vega_in_1971.jpg",
+   "caption": "DeLorean and the Chevrolet Vega, 1971",
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that made him the youngest division head General Motors ever had. |And on April second, nineteen seventy three, he announced he was *leaving*.",
+   "lines": [
+    "He walked",
+    "*away*"
+   ],
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "quote",
+   "say": "I want to do things in the social area.",
+   "text": "I want to do things in the social area.",
+   "by": "John DeLorean, leaving GM, 1973",
+   "reader": "man",
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "card",
+   "say": "A few years later, Wikipedia says, a book about his GM days came out, called On a Clear Day You Can See General Motors. |It sold about one point six million *copies*.",
+   "lines": [
+    "1.6 million",
+    "*copies*"
+   ],
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "quote",
+   "say": "wanted to build a car that was different and would last longer than the usual two or three years.",
+   "text": "wanted to build a car that was different and would last longer than the usual two or three years.",
+   "by": "Alex Nishimoto, Motortrend, via Smithsonian",
+   "reader": "man",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "atlas",
+   "say": "On October twenty fourth, nineteen seventy five, Wikipedia says, he started the DeLorean Motor Company, |in *Detroit*.",
+   "base": "world",
+   "view": [
+    -125,
+    20,
+    10,
+    62
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, DeLorean Motor Comp",
+   "date": "Oct. 24, 1975"
+  },
+  {
+   "type": "chapter",
+   "say": "But he didn't build it in Detroit. |Chapter two. |The *factory*.",
+   "number": 2,
+   "title": "The Factory",
+   "line": "*1978 to 1981*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "And here's where the money starts to matter. Because the Irish government had looked at a version of the plan, for a plant in Limerick. |And one minister wasn't *buying* it.",
+   "lines": [
+    "One minister",
+    "*wasn't sold*"
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "quote",
+   "say": "all too good to be true",
+   "text": "all too good to be true",
+   "by": "Desmond O'Malley, Irish industry minister",
+   "reader": "man",
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "atlas",
+   "say": "He built the factory across the ocean. Wikipedia says that in October nineteen seventy eight, construction started in Dunmurry, |near Belfast, in Northern *Ireland*.",
+   "base": "world",
+   "view": [
+    -125,
+    20,
+    10,
+    62
+   ],
+   "held": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    },
+    {
+     "pin": [
+      -6.0,
+      54.55
+     ],
+     "label": "Dunmurry, N. Ireland"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -83.05,
+       42.33
+      ],
+      [
+       -45,
+       55
+      ],
+      [
+       -6.0,
+       54.55
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, DeLorean Motor Comp",
+   "date": "October 1978"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says it was a |six hundred sixty thousand square foot plant. And it took sixteen months to *build*.",
+   "kicker": "The Dunmurry plant",
+   "value": 660000,
+   "suffix": " sq ft",
+   "label": "factory",
+   "tone": "teal",
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "card",
+   "say": "And a lot of the money wasn't his. The ABA Journal says the British government put in a hundred twenty million dollars, in loans and *grants*.",
+   "lines": [
+    "$120 million",
+    "*from Britain*"
+   ],
+   "source": "ABA Journal, DeLorean arrested"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia's page on DeLorean himself puts the Northern Ireland incentives at about a hundred million pounds. Either way, it was a lot of public *money*.",
+   "lines": [
+    "Public",
+    "*money*"
+   ],
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "bars",
+   "say": "And Wikipedia says that, according to The Times of London, the startup bill was about |two hundred million dollars. |And the British government's share was about a hundred *twenty*.",
+   "title": "Startup costs, per The Times",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "Total",
+     "value": 200,
+     "tone": "teal"
+    },
+    {
+     "label": "British government",
+     "value": 120,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "list",
+   "say": "And he hired the best names he could find, Wikipedia says. |The body shape came from the Italian designer Giorgetto Giugiaro. |The chassis came from Lotus, in England. |And the engine was a V six, built by *Renault*.",
+   "title": "Who built what",
+   "points": [
+    "Giugiaro: the body",
+    "Lotus: the chassis",
+    "Renault: the V6 engine"
+   ],
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "card",
+   "say": "So it was an American car, designed in Italy, engineered in England, with a French engine, built in Northern Ireland. |What could go *wrong*?",
+   "lines": [
+    "What could",
+    "*go wrong?*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "The cars were supposed to start coming off the line in nineteen seventy nine, Wikipedia says. |They didn't start until early nineteen eighty *one*.",
+   "lines": [
+    "Two years",
+    "*late*"
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the car finally showed up. |Chapter three. |The *car*.",
+   "number": 3,
+   "title": "The Car",
+   "line": "*1981*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "And here's what all that money built. A car that didn't look like anything else in America. |Wikipedia says it hit the market in January nineteen eighty *one*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1981_Delorean_DMC-12.jpg",
+   "caption": "A 1981 DeLorean DMC-12",
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "list",
+   "say": "It looked like nothing else on the road. |Stainless steel body, with no paint at all. |And doors that opened up, like *wings*.",
+   "title": "The DMC-12",
+   "points": [
+    "Unpainted stainless steel",
+    "Gull-wing doors"
+   ],
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "bars",
+   "say": "But it wasn't cheap. History dot com says a DeLorean cost |twenty five thousand dollars. |When the average car cost about ten *thousand*.",
+   "title": "Price, early 1980s",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "DeLorean",
+     "value": 25000,
+     "tone": "gold"
+    },
+    {
+     "label": "Average car",
+     "value": 10000,
+     "tone": "teal"
+    }
+   ],
+   "source": "History.com, DeLorean is arrested"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that's about eighty nine thousand dollars in today's *money*.",
+   "lines": [
+    "About $89,000",
+    "*today*"
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't fast either. Road and Track timed it at ten and a half seconds from zero to sixty, Wikipedia *says*.",
+   "lines": [
+    "0 to 60,",
+    "*10.5 seconds*"
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "stat",
+   "say": "The warranty, Wikipedia says, was |twelve months or twelve thousand miles. And owners would find out pretty quickly what that *covered*.",
+   "kicker": "The 1981 warranty",
+   "value": 12,
+   "suffix": " months",
+   "label": "or 12,000 miles",
+   "tone": "gold",
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "quote",
+   "say": "It's not a barn burner,",
+   "text": "It's not a barn burner,",
+   "by": "Road & Track, on the DeLorean",
+   "reader": "man",
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "card",
+   "say": "Smithsonian says the engine was small, and the stainless steel panels were heavy. |So it was slow, and *clumsy*.",
+   "lines": [
+    "Slow and",
+    "*clumsy*"
+   ],
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "photo",
+   "say": "And those doors? They looked amazing in a showroom. |But Smithsonian says they didn't always want to *open*.",
+   "item": "https://commons.wikimedia.org/wiki/File:DeLorean_DMC-12_Head_with_doors_open.png",
+   "caption": "Gull-wing doors, open",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "list",
+   "say": "And owners had other complaints, Smithsonian says. |Dye from the floor mats rubbed off on their shoes. |The gull wing doors got stuck. |And that bare steel was hard to keep *clean*.",
+   "title": "What owners said",
+   "points": [
+    "Floor mats that stained shoes",
+    "Doors that stuck",
+    "Steel that showed dirt"
+   ],
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "quote",
+   "say": "wasn't much of a car unless you sprung for the flux capacitor option.",
+   "text": "wasn't much of a car unless you sprung for the flux capacitor option.",
+   "by": "Ethan Trex, Mental Floss, via Smithsonian",
+   "reader": "man",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the money ran out. Fast. |Chapter four. |The *crash*.",
+   "number": 4,
+   "title": "The Crash",
+   "line": "*1982*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "But the slow engine wasn't what killed the company. |The math *was*.",
+   "lines": [
+    "The math",
+    "*killed it*"
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "Here was the problem, Wikipedia says. To break even, DeLorean needed to sell |ten to twelve thousand cars. |It sold about six *thousand*.",
+   "title": "DeLorean cars",
+   "items": [
+    {
+     "label": "Needed to break even",
+     "value": 10000,
+     "tone": "teal"
+    },
+    {
+     "label": "Sold",
+     "value": 6000,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "card",
+   "say": "In January nineteen eighty two, Wikipedia says, the SEC forced him to cancel a stock sale he'd hoped would raise about twenty seven million *dollars*.",
+   "lines": [
+    "$27 million,",
+    "*cancelled*"
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "card",
+   "say": "In March, Wikipedia says, Bank of America sued over defaulted loans, and asked for one thousand nine hundred seventy nine *cars*.",
+   "lines": [
+    "1,979",
+    "*cars*"
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "stat",
+   "say": "By February nineteen eighty two, Wikipedia says, the company was |a hundred seventy five million dollars in debt. And more than half of about seven thousand cars were still *unsold*.",
+   "kicker": "February 1982",
+   "prefix": "$",
+   "value": 175,
+   "suffix": "M",
+   "label": "in debt",
+   "tone": "red",
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "card",
+   "say": "That month, Wikipedia says, the Dunmurry factory went into receivership. |The ABA Journal puts it at about a year after the car came *out*.",
+   "lines": [
+    "Into",
+    "*receivership*"
+   ],
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "card",
+   "say": "Smithsonian says that by nineteen eighty two, DeLorean was trying to save his company with money from drug *dealers*.",
+   "lines": [
+    "Desperate",
+    "*money*"
+   ],
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the man who'd been the golden boy of Detroit. |Now he's looking for money anywhere he can *find* it.",
+   "item": "https://commons.wikimedia.org/wiki/File:John_DeLorean.jpg",
+   "caption": "John DeLorean",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "card",
+   "say": "He didn't know it, but the dealers were undercover agents. Smithsonian says a videotape showed him offering them company stock, for a cut of a cocaine *deal*.",
+   "lines": [
+    "The",
+    "*videotape*"
+   ],
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "card",
+   "say": "And on October nineteenth, History dot com says, he was arrested. ABA says it was right after that toast in the hotel. |What History dot com calls a twenty four million dollar *deal*.",
+   "lines": [
+    "$24",
+    "*million*"
+   ],
+   "source": "History.com, DeLorean is arrested"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says that on October twenty sixth, a week later, the company was finished. |About twenty five hundred jobs, gone, and more than a hundred million dollars in *investments*.",
+   "base": "world",
+   "view": [
+    -8.5,
+    53.8,
+    -5.2,
+    55.4
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -6.0,
+      54.55
+     ],
+     "label": "Dunmurry"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, DeLorean Motor Comp",
+   "date": "Oct. 26, 1982"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the trial, and the movie. |Chapter five. |The *time machine*.",
+   "number": 5,
+   "title": "Time Machine",
+   "line": "*1984 to today*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "His lawyers argued he'd been set up. History dot com says they told the jury the authorities knew he'd do anything to save his *business*.",
+   "lines": [
+    "Set",
+    "*up?*"
+   ],
+   "source": "History.com, DeLorean is arrested"
+  },
+  {
+   "type": "card",
+   "say": "In August nineteen eighty four, the ABA Journal says, the jury agreed. They found he'd been entrapped by overzealous investigators. |And he walked *out*.",
+   "lines": [
+    "Not",
+    "*guilty*"
+   ],
+   "source": "ABA Journal, DeLorean arrested"
+  },
+  {
+   "type": "quote",
+   "say": "Would you buy a used car from me?",
+   "text": "Would you buy a used car from me?",
+   "by": "John DeLorean, after his acquittal",
+   "reader": "man",
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "card",
+   "say": "But it was too late for the company. Smithsonian says he was acquitted, but the company was already *ruined*.",
+   "lines": [
+    "Too late",
+    "*for the car*"
+   ],
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "card",
+   "say": "And then in nineteen eighty five, a movie came out called Back to the Future. |And the car in it was a *DeLorean*.",
+   "lines": [
+    "Back to",
+    "*the Future*"
+   ],
+   "source": "Wikipedia, DeLorean Motor Company"
+  },
+  {
+   "type": "quote",
+   "say": "it made for a perfect time machine.",
+   "text": "it made for a perfect time machine.",
+   "by": "Suzanne Snider, Tokion, via Smithsonian",
+   "reader": "woman",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "photo",
+   "say": "It didn't matter that the car was slow. It didn't matter that the company was gone. |On screen, that steel body and those doors looked like the *future*.",
+   "item": "https://commons.wikimedia.org/wiki/File:DeLorean_DMC-12_(15704582713).jpg",
+   "caption": "A DeLorean DMC-12",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "stat",
+   "say": "Smithsonian says only about |eight thousand nine hundred DeLoreans were ever made. Wikipedia puts it closer to nine thousand, but says nobody's quite *sure*.",
+   "kicker": "DMC-12s ever built",
+   "value": 8900,
+   "suffix": "+",
+   "label": "cars, give or take",
+   "tone": "gold",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "atlas",
+   "say": "And the parts lived on. In nineteen ninety five, Wikipedia says, a man named Stephen Wynne started a separate DeLorean Motor Company, |in Humble, *Texas*.",
+   "base": "world",
+   "view": [
+    -125,
+    22,
+    -65,
+    52
+   ],
+   "held": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    },
+    {
+     "pin": [
+      -118.25,
+      34.05
+     ],
+     "label": "Los Angeles"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -95.26,
+      29.99
+     ],
+     "label": "Humble, Texas"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, DeLorean Motor Comp",
+   "date": "1995"
+  },
+  {
+   "type": "card",
+   "say": "Smithsonian says millions of parts were sold off in the bankruptcy. And a lot of them are still around, keeping the old cars *running*.",
+   "lines": [
+    "The parts",
+    "*lived on*"
+   ],
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "quote",
+   "say": "you can expect to still see them on the road for the foreseeable future.",
+   "text": "you can expect to still see them on the road for the foreseeable future.",
+   "by": "Alex Nishimoto, Motortrend, via Smithsonian",
+   "reader": "man",
+   "source": "Smithsonian, the car of the future"
+  },
+  {
+   "type": "timeline",
+   "say": "And for DeLorean himself, the trouble didn't stop. |In nineteen eighty five, Wikipedia says, he was charged with fraud and tax evasion, and acquitted again. |In ninety nine, he declared personal bankruptcy. |And in two thousand five, he died after a stroke, at *eighty*.",
+   "title": "After the trial",
+   "events": [
+    {
+     "year": "1985",
+     "text": "fraud charges, acquitted"
+    },
+    {
+     "year": "1999",
+     "text": "bankruptcy"
+    },
+    {
+     "year": "2005",
+     "text": "dies at 80"
+    }
+   ],
+   "source": "Wikipedia, John DeLorean"
+  },
+  {
+   "type": "card",
+   "say": "So John DeLorean wanted to build a car that would last. Wikipedia says the company lasted about seven years. |But the car? Thanks to a movie, it's still *famous*.",
+   "lines": [
+    "It's still",
+    "*famous*"
+   ]
+  }
+ ]
+}

@@ -163,6 +163,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-14.json | Jimmy Hoffa: The Afternoon He Vanished | clean v1 + atlas maps (4), unsolved mystery, Wikipedia + NPR + CBS Detroit, 4 NYWTS/PD photos, hook: scene; no living suspects named | rendering | | |
 | episodes/2026-12-28-15.json | Toys R Us: How the Biggest Toy Store Went Broke | clean v1 + atlas maps (2), company rise and fall, Wikipedia + CNN Money + History.com + Fortune, 3 photos (Geoffrey 1965 PD, Times Square CC BY, 2018 closing CC BY), hook: question | rendering | | |
 | episodes/2026-12-28-16.json | Pearl Harbor: The Warning Nobody Believed | clean v1 + atlas maps, WWII, NHHC + NPS x3 + History.com + AF Museum + National Archives, 7 Navy/NARA photos (PD), hook: scene | rendering | | |
+| episodes/2026-12-28-17.json | DeLorean: The Car of the Future That Crashed | clean v1 + atlas maps (4), company rise and fall, Wikipedia x2 + Smithsonian + History.com + ABA Journal, 7 photos (PD, CC0, CC BY), hook: flashforward | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
