@@ -1,0 +1,641 @@
+{
+ "title": "It Was the Biggest Aircraft Ever Built. It Burned in Less Than a Minute.",
+ "style": "clean",
+ "hook": "myth",
+ "description": "On May 6, 1937, the German airship Hindenburg burst into flames at Lakehurst, New Jersey. From the Smithsonian, the Library of Congress, the National Park Service and NASA: the flying hotel with a piano and a smoking lounge, why it flew on hydrogen, the radio report that wasn't live, the engineer who saved it, the investigations, and the argument about what really lit the fire.",
+ "tags": [
+  "Hindenburg",
+  "1937",
+  "airship",
+  "zeppelin",
+  "Lakehurst",
+  "Oh the humanity",
+  "history mystery",
+  "Herbert Morrison",
+  "aviation history",
+  "disaster"
+ ],
+ "pronounce": {
+  "Hindenburg": "hˈɪndənbɝɡ",
+  "Friedrichshafen": "fɹˈidɹɪkshɑfən",
+  "Nehlsen": "nˈɛlsən",
+  "Eckener": "ˈɛkənɚ",
+  "Lakehurst": "lˈeɪkhɝst"
+ },
+ "thumb": [
+  "Gone in",
+  "Under a Minute"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
+ "links": [
+  {
+   "name": "Library of Congress: Crash of the Hindenburg (National Recording Registry essay)",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Crash-of-the-Hindenburg_McCarthy.pdf"
+  },
+  {
+   "name": "Smithsonian NASM: Dealing with the Aftermath of the Hindenburg Disaster",
+   "url": "https://airandspace.si.edu/stories/editorial/aftermath-hindenburg"
+  },
+  {
+   "name": "Smithsonian NASM: Following the Hindenburg",
+   "url": "https://airandspace.si.edu/stories/editorial/following-hindenburg"
+  },
+  {
+   "name": "Smithsonian Postal Museum: Fire and Ice, Technologically Advanced",
+   "url": "https://postalmuseum.si.edu/exhibition/fire-ice-hindenburg-and-titanic-exhibition/technologically-advanced"
+  },
+  {
+   "name": "Smithsonian NASM: Garland Fulton on Airships and Lift Gases",
+   "url": "https://airandspace.si.edu/stories/editorial/garland-fulton-airships-and-lift-gases"
+  },
+  {
+   "name": "National Park Service: Hangar No. 1, Lakehurst Naval Air Station",
+   "url": "https://www.nps.gov/articles/hangar-no-1-lakehurst-naval-air-station.htm"
+  },
+  {
+   "name": "NASA NTRS: Hydrogen Lifting Gas (2025)",
+   "url": "https://ntrs.nasa.gov/api/citations/20250004774/downloads/Hydrogen%20Lifting%20Gas%202025-2.pdf"
+  },
+  {
+   "name": "FBI Records: The Vault, Hindenburg",
+   "url": "https://vault.fbi.gov/Hindenburg%20"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "quote",
+   "say": "It's burst into flames. It's a terrific crash, ladies and gentlemen. The smoke and the flames now. Oh, the humanity!",
+   "text": "It's burst into flames... It's a terrific crash, ladies and gentlemen... The smoke and the flames now... Oh, the humanity!",
+   "by": "Herbert Morrison, WLS radio, May 6, 1937",
+   "reader": "man",
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "card",
+   "say": "You've probably heard that, and you've probably been told it went out live, as it happened. |It didn't. The Library of Congress says it was recorded, and nobody heard it until the next *day*.",
+   "lines": [
+    "Not",
+    "*live*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "photo",
+   "say": "And that's not the only thing people get wrong about the night the Hindenburg burned. Even today, there's an argument about what actually started the *fire*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
+   "caption": "The Hindenburg burning, May 6, 1937",
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Hindenburg, from the Smithsonian, the Library of Congress and NASA.",
+   "text": "The Last Flight of the Hindenburg",
+   "line": "Lakehurst, May 6, 1937"
+  },
+  {
+   "type": "chapter",
+   "say": "First, forget everything you picture when you hear the word blimp. This thing was a palace. |Chapter one. |The flying *hotel*.",
+   "number": 1,
+   "title": "The Flying Hotel",
+   "line": "*1931 to 1936*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "The Smithsonian says the Hindenburg was the longest aircraft of any type, ever. |Eight hundred three feet long. The Library of Congress calls it nearly three football fields of *airship*.",
+   "kicker": "Length of the Hindenburg",
+   "value": 803,
+   "suffix": " ft",
+   "label": "245 meters, per the Smithsonian",
+   "tone": "gold",
+   "source": "Smithsonian NASM; Library of Congres"
+  },
+  {
+   "type": "photo",
+   "say": "It was built in Germany, at Friedrichshafen, from nineteen thirty one to nineteen thirty six. Its official name was L Z one twenty nine. The hundred twenty ninth design from the Zeppelin *Company*.",
+   "item": "https://commons.wikimedia.org/wiki/File:LZ_129_Hindenburg_with_RD-4_over_Lakehurst_May_1936.jpg",
+   "caption": "The Hindenburg over Lakehurst, May 1936",
+   "source": "Smithsonian Postal Museum"
+  },
+  {
+   "type": "card",
+   "say": "Its skeleton, the Postal Museum says, was thirty nine rings of duralumin, a light aluminum alloy, tied together with long girders. Then fabric was stretched over the whole frame. Basically, a giant and very fancy *kite*.",
+   "lines": [
+    "A very",
+    "*fancy kite*"
+   ],
+   "source": "Smithsonian Postal Museum"
+  },
+  {
+   "type": "list",
+   "say": "And inside? The Smithsonian lists the perks. |Gourmet meals. |Cabins with running water. |A smoking lounge, where you could order a Hindenburg Cocktail. |And a piano. Made of aluminum, covered in *pigskin*.",
+   "title": "On board the Hindenburg",
+   "points": [
+    "Gourmet meals",
+    "Running water in cabins",
+    "A smoking lounge",
+    "An aluminum piano"
+   ],
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "card",
+   "say": "Wait. A smoking lounge? On a ship full of flammable gas? |Yes, really. Hold on to that thought, because we'll come back to *it*.",
+   "lines": [
+    "A smoking",
+    "*lounge?*"
+   ],
+   "source": "Smithsonian NASM",
+   "beat": true
+  },
+  {
+   "type": "card",
+   "say": "The builders did sweat the details. The Postal Museum says the outer covering was painted silver to reflect heat and help save hydrogen. And the girders were full of holes, to make the ship *lighter*.",
+   "lines": [
+    "Painted",
+    "*silver*"
+   ],
+   "source": "Smithsonian Postal Museum"
+  },
+  {
+   "type": "photo",
+   "say": "Passengers watched the world go by through big slanted windows. The Smithsonian says it carried up to seventy passengers, plus a crew of forty to seventy *two*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_observation_windows_1936.jpg",
+   "caption": "The Hindenburg's observation windows, 1936",
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "list",
+   "say": "It wasn't fast, by today's standards. |Four diesel engines, a thousand fifty horsepower each. |A top speed of about eighty five miles an hour. |But it could fly up to eight thousand seven hundred miles without *stopping*.",
+   "title": "The Hindenburg by the numbers",
+   "points": [
+    "4 engines, 1,050 hp each",
+    "Up to 85 mph",
+    "Up to 8,700 miles"
+   ],
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "card",
+   "say": "And people loved it. The Postal Museum says its technology raised predictions that airships would replace ocean liners *altogether*.",
+   "lines": [
+    "Goodbye,",
+    "*ocean liners?*"
+   ],
+   "source": "Smithsonian Postal Museum"
+  },
+  {
+   "type": "photo",
+   "say": "In October nineteen thirty six, it even flew a ten hour trip over New England, just to look at the fall leaves. The Smithsonian says they called it the Millionaires' *Flight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_first_Lakehurst_landing_1936.jpg",
+   "caption": "The Hindenburg lands at Lakehurst, 1936",
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "card",
+   "say": "So here's the obvious question. If you're building a giant flying hotel, why fill it with hydrogen? The stuff that *burns*.",
+   "lines": [
+    "Why",
+    "*hydrogen?*"
+   ],
+   "source": "Smithsonian Postal Museum"
+  },
+  {
+   "type": "stat",
+   "say": "Because the other choice was helium, which doesn't burn. And the Postal Museum says the U S government banned exports of its helium. So the Hindenburg flew on |sixteen giant cells of *hydrogen*.",
+   "kicker": "Hydrogen gas cells",
+   "value": 16,
+   "label": "holding about 7 million cubic feet",
+   "tone": "red",
+   "source": "Smithsonian Postal Museum; Smithsonian NASM"
+  },
+  {
+   "type": "card",
+   "say": "That's about seven million cubic feet of hydrogen, the Smithsonian says. Flying over cities. With a smoking lounge on board. |What could possibly go *wrong*?",
+   "lines": [
+    "What could",
+    "*go wrong?*"
+   ],
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "chapter",
+   "say": "It's May nineteen thirty seven. The first flight of the new season. And it's running late. |Chapter two. |Seven twenty *five*.",
+   "number": 2,
+   "title": "Lakehurst",
+   "line": "*May 6, 1937*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The Library of Congress says the flight was delayed by several hours. First by headwinds over the Atlantic. Then by storms along the East *Coast*.",
+   "lines": [
+    "Running",
+    "*late*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "card",
+   "say": "That delay may have mattered a lot. The Library of Congress essay cites a book, The Hidden Hindenburg, which argues that if the ship had arrived three hours earlier, in clear weather, it could have landed *safely*.",
+   "lines": [
+    "Three hours",
+    "*earlier*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "photo",
+   "say": "Its stop was Naval Air Station Lakehurst, in New Jersey. The Park Service says the Navy's giant Hangar Number One there was nine hundred sixty one feet long. Plenty of room for an eight hundred three foot *airship*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_landing_May_6_1937.jpg",
+   "caption": "The Hindenburg arrives, May 6, 1937",
+   "source": "National Park Service"
+  },
+  {
+   "type": "card",
+   "say": "Lakehurst wasn't new to this. The Park Service says the Navy set it up in nineteen twenty one as its headquarters for lighter than air flight. And in nineteen twenty nine, the Graf Zeppelin stopped there on its first trip around the *world*.",
+   "lines": [
+    "Airship",
+    "*headquarters*"
+   ],
+   "source": "National Park Service"
+  },
+  {
+   "type": "share",
+   "say": "On board, the Smithsonian says, were thirty six passengers and sixty one crew. Ninety seven people. And |about thirty seven percent of them were *passengers*.",
+   "title": "Passengers among those aboard",
+   "value": 37,
+   "label": "36 passengers, 61 crew",
+   "tone": "gold",
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "card",
+   "say": "Down on the field, a radio announcer from Chicago was waiting with his engineer. His name was Herbert Morrison. He was thirty one. And he was there to record a routine *arrival*.",
+   "lines": [
+    "A routine",
+    "*arrival*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "card",
+   "say": "They'd brought a recording machine that weighed eighty seven pounds. The Library of Congress says it could record, but it couldn't even play back. So whatever they caught, they wouldn't hear until they got *home*.",
+   "lines": [
+    "87 pounds",
+    "*of recorder*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "photo",
+   "say": "And then, at seven twenty five in the evening, the Smithsonian says, the Hindenburg burst into flames while it was trying to *moor*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_burning.jpg",
+   "caption": "Fire breaks out over Lakehurst",
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "stat",
+   "say": "It went fast. Faster than you'd think. The Library of Congress says the whole airship burned and was gone in |less than a *minute*.",
+   "kicker": "Time to burn",
+   "value": 1,
+   "suffix": " min",
+   "prefix": "<",
+   "label": "per the Library of Congress",
+   "tone": "red",
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "photo",
+   "say": "Eight hundred feet of airship, folding down into the sand. This is one of the best known photos of that night, taken by Sam Shere. And look at the mooring mast. That's where it was supposed to *tie up*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster_(cropped).jpg",
+   "caption": "Photo by Sam Shere, May 6, 1937",
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "bars",
+   "say": "The Smithsonian has the count. |Thirteen passengers died. |Twenty two crew. |And one member of the ground crew, on the field *below*.",
+   "title": "Deaths in the Hindenburg fire",
+   "items": [
+    {
+     "label": "Passengers",
+     "value": 13,
+     "tone": "red"
+    },
+    {
+     "label": "Crew",
+     "value": 22,
+     "tone": "red"
+    },
+    {
+     "label": "Ground crew",
+     "value": 1,
+     "tone": "gold"
+    }
+   ],
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "card",
+   "say": "Thirty six people. Which is terrible. But here's the part that surprises most people. Out of ninety seven on board, most of them *survived*.",
+   "lines": [
+    "Most",
+    "*survived*"
+   ],
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "card",
+   "say": "The Library of Congress essay calls the Hindenburg the Titanic of its class. And it fits. The biggest, fanciest thing of its kind, right up until the night it *wasn't*.",
+   "lines": [
+    "The Titanic",
+    "*of its class*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "photo",
+   "say": "Some of the crew, after the fire. Think about where they'd just been, inside a burning ship made of hydrogen, and they walked *out*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Some_of_the_Hindenburg_crew_after_the_disaster_1937.jpg",
+   "caption": "Some of the Hindenburg's crew, after the fire",
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "card",
+   "say": "And it could've been worse. The Smithsonian points out that the Navy's airship Akron crashed in nineteen thirty three, off the New Jersey coast, and lost seventy three of its seventy six *crew*.",
+   "lines": [
+    "The Akron,",
+    "*1933*"
+   ],
+   "source": "Smithsonian NASM"
+  },
+  {
+   "type": "chapter",
+   "say": "Now, back to that radio announcer. Because the recording that made him famous almost didn't *exist*. |Chapter three. |Oh, the *humanity*.",
+   "number": 3,
+   "title": "The Recording",
+   "line": "*WLS, Chicago*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "When the Hindenburg exploded, the Library of Congress says, the shock wave knocked the needle right off the recording disk. |Game over, right? *Nope*.",
+   "lines": [
+    "The needle",
+    "*jumped*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "card",
+   "say": "His engineer, Charlie Nehlsen, put it back, and the machine kept going. That's the only reason we've got the recording at all. |One guy, keeping his cool, while the sky's on *fire*.",
+   "lines": [
+    "Charlie Nehlsen",
+    "*kept it going*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "list",
+   "say": "And Morrison kept talking. The Library of Congress says |he narrated for about forty minutes, |across five separate reports, |stepping away to help burned passengers and crew in *between*.",
+   "title": "Herbert Morrison's night",
+   "points": [
+    "About 40 minutes",
+    "Five reports",
+    "Helped the injured"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "photo",
+   "say": "Here's what he was looking at. The burning frame of the Hindenburg, on the field at Lakehurst. And he described it, out loud, as it *happened*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Burning_Hindenburg_wreckage_1937.jpg",
+   "caption": "The burning wreckage on the field",
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "card",
+   "say": "And remember, it wasn't live. The recording first aired the next day. And NBC, the Library of Congress says, broke its own rule against airing recorded material to play *it*.",
+   "lines": [
+    "NBC broke",
+    "*its own rule*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "photo",
+   "say": "Ever notice how high his voice sounds? Some sound specialists, the Library of Congress says, think the disks may not have been cut at the right speed. So the Morrison you hear may sound a bit squeakier than the real *one*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster_(1).jpg",
+   "caption": "Another view of the fire, by Arthur Cofod Jr.",
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "card",
+   "say": "That recording shaped radio. The Library of Congress says Orson Welles drew on it for the frantic style of his nineteen thirty eight War of the Worlds *broadcast*.",
+   "lines": [
+    "War of",
+    "*the Worlds*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "card",
+   "say": "And what did Morrison get for all that? The Library of Congress says a watch engraved by the station's owner, a bonus from NBC, and an honorable mention in Radio Guide magazine. |An honorable *mention*.",
+   "lines": [
+    "An honorable",
+    "*mention*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's what happened to it. |May seventh, nineteen thirty seven, it airs for the first time. |Later, the station gives the disks to the National Archives. |And in two thousand two, it's added to the National Recording *Registry*.",
+   "title": "The Morrison recording",
+   "events": [
+    {
+     "year": "1937",
+     "text": "First aired, a day late"
+    },
+    {
+     "year": "Later",
+     "text": "Disks to the National Archives"
+    },
+    {
+     "year": "2002",
+     "text": "National Recording Registry"
+    }
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "card",
+   "say": "Morrison lived until nineteen eighty nine. He was eighty three. Charlie Nehlsen, the engineer who saved the recording, died nine years before him, in nineteen *eighty*.",
+   "lines": [
+    "Morrison",
+    "*and Nehlsen*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "chapter",
+   "say": "So what actually lit the fire? Two governments looked into it. And people are still arguing. |Chapter four. |What lit the *spark*?",
+   "number": 4,
+   "title": "The Spark",
+   "line": "*1937 to now*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "First, the Navy had to secure the site. One sailor, Roger Laws, was about fifty miles away on a ship near Philadelphia. The Smithsonian has his letter home. He was sent to Lakehurst at *midnight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_wreckage_closeup_1937.jpg",
+   "caption": "The wreckage, close up",
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "quote",
+   "say": "I guess there were over fifteen hundred men here from the surrounding forts, Ships and marine bases.",
+   "text": "I guess there were over 1500 men here from the surrounding forts, Ships and marine bases.",
+   "by": "Roger Laws, U.S. Navy, letter to his wife",
+   "reader": "man",
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "card",
+   "say": "And why so many guards? Souvenir hunters. People wanted a piece of the Hindenburg. Laws grumbled about it in his letter, too. If there weren't so many curious people, he wrote, they wouldn't need them *there*.",
+   "lines": [
+    "Souvenir",
+    "*hunters*"
+   ],
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "photo",
+   "say": "It had happened before. The Smithsonian says that when the Navy's airship Shenandoah crashed over Ohio in nineteen twenty five, people walked off with pieces of that wreck *too*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Flaming_Hindenburg_wreckage_1937.jpg",
+   "caption": "The wreckage, still burning",
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "card",
+   "say": "Then came the investigations. Two of them. The Smithsonian says one was German, and one was by the U S Commerce Department. They interviewed witnesses and survivors, studied photos and film, and picked through the *wreckage*.",
+   "lines": [
+    "Two",
+    "*investigations*"
+   ],
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "quote",
+   "say": "a spark, possibly from static electricity, ignited the gas",
+   "text": "A spark, possibly from static electricity, ignited the gas",
+   "by": "Both investigations, as summarized by the Smithsonian",
+   "reader": "woman",
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "card",
+   "say": "The idea goes like this. A gas cell leaked. Hydrogen mixed with the outside air. And one spark, maybe from static electricity, was enough to light it. |Notice the word, though. *Possibly*.",
+   "lines": [
+    "Possibly",
+    "*static*"
+   ],
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "photo",
+   "say": "And of course, people wondered about sabotage. It was nineteen thirty seven. Tension with Nazi Germany was rising. The F B I kept its own file on the Hindenburg, and today it's public, in four parts, in its online *Vault*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_tail_as_seen_from_engine_room_1936.jpg",
+   "caption": "The Hindenburg's tail, seen in 1936",
+   "source": "FBI Vault"
+  },
+  {
+   "type": "card",
+   "say": "But the official answer pointed to a leak and a spark. In the Smithsonian's summary of both investigations, neither one blamed a *bomb*.",
+   "lines": [
+    "A leak,",
+    "*and a spark*"
+   ],
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "photo",
+   "say": "Then, decades later, a NASA hydrogen expert named Addison Bain took a fresh look. And NASA's own records show what he argued. The fire wasn't only about the *hydrogen*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster,_1937.jpg",
+   "caption": "Photo by Murray Becker, May 6, 1937",
+   "source": "NASA NTRS, 2025"
+  },
+  {
+   "type": "quote",
+   "say": "The dope impregnated canvas skins of nineteen thirties airships were chemically similar to the rocket fuel",
+   "text": "The dope-impregnated canvas skins of 1930's airships were chemically similar to the rocket fuel",
+   "by": "Addison Bain, NASA hydrogen program, 1997",
+   "reader": "man",
+   "source": "NASA NTRS, 2025"
+  },
+  {
+   "type": "card",
+   "say": "In other words, Bain said the skin itself, and the coated girders, were part of the problem. A NASA presentation from twenty twenty five sums it up. |Primary hazard was firebrands, not *hydrogen*.",
+   "lines": [
+    "Firebrands,",
+    "*not hydrogen?*"
+   ],
+   "source": "NASA NTRS, 2025"
+  },
+  {
+   "type": "photo",
+   "say": "So who's right? The honest answer is that the hydrogen burned, the skin burned, and nobody can say for sure what made the first spark. |Almost ninety years later, it's still a little bit of a *mystery*.",
+   "item": "https://commons.wikimedia.org/wiki/File:NH_57973_Airship_HINDENBURG_Disaster,_6_May_1937.png",
+   "caption": "The fire, in a U.S. Navy photo",
+   "source": "Smithsonian NASM, aftermath; NASA NTRS, 2025"
+  },
+  {
+   "type": "card",
+   "say": "One more twist. The Smithsonian says that right after the disaster, the Zeppelin Company's president, Hugo Eckener, tried to buy helium from the United *States*.",
+   "lines": [
+    "Now they",
+    "*wanted helium*"
+   ],
+   "source": "Smithsonian NASM, lift gases"
+  },
+  {
+   "type": "photo",
+   "say": "But the age of the passenger airship was over. The Smithsonian says the fire signaled the end of passenger airship travel. And the Park Service says it ended the use of hydrogen as a lifting gas, *too*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hindenburg_Disaster_Marker.jpg",
+   "caption": "The crash site marker at Lakehurst",
+   "source": "Smithsonian NASM; National Park Servic"
+  },
+  {
+   "type": "card",
+   "say": "And the wreck itself? The Smithsonian says it was cleared, and some of the valuable metals were shipped back to Germany for recycling. A permanent memorial went up at *Lakehurst*.",
+   "lines": [
+    "Shipped",
+    "*home*"
+   ],
+   "source": "Smithsonian NASM, aftermath"
+  },
+  {
+   "type": "stat",
+   "say": "Airships didn't vanish completely, though. The Navy kept using blimps. The Park Service says that during World War Two, its fleet of them grew from six to |a hundred twenty five. Then in nineteen sixty one, the Navy stopped *flying* them.",
+   "kicker": "Navy blimps in WWII",
+   "value": 125,
+   "label": "up from six, per the Park Service",
+   "tone": "teal",
+   "source": "National Park Service"
+  },
+  {
+   "type": "card",
+   "say": "Think about it. A flying hotel with a piano and a cocktail bar. Gone in less than a minute. |And the only reason we can still hear it is a guy named Charlie who put the needle *back*.",
+   "lines": [
+    "Put the",
+    "*needle back*"
+   ],
+   "source": "Library of Congress registry essay"
+  },
+  {
+   "type": "title",
+   "say": "That was the last flight of the Hindenburg. And the recording that almost didn't happen.",
+   "text": "The Last Flight of the Hindenburg",
+   "line": "Lakehurst, May 6, 1937"
+  }
+ ]
+}
