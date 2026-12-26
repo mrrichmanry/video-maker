@@ -1,0 +1,598 @@
+{
+ "style": "clean",
+ "hook": "stakes",
+ "title": "Enron: How America's Most Admired Company Fell",
+ "description": "In 2000, Enron had 21,000 employees, $111 billion in reported revenue and a stock at $90.75. A year later it was bankrupt, its shares were worth cents, and thousands of employees saw their retirement savings disappear. From the FBI's own case files: the hidden debt, the warning memo, the collapse, and the 22 convictions that followed.",
+ "tags": [
+  "Enron",
+  "Enron scandal",
+  "corporate fraud",
+  "401k",
+  "retirement",
+  "FBI",
+  "2001",
+  "business history",
+  "Wall Street"
+ ],
+ "thumb": [
+  "$90 TO",
+  "*26 CENTS*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Enron-Logo.png",
+ "links": [
+  {
+   "name": "FBI: Famous Cases and Criminals, Enron",
+   "url": "https://www.fbi.gov/history/famous-cases/enron"
+  },
+  {
+   "name": "Wikipedia: Enron scandal",
+   "url": "https://en.wikipedia.org/wiki/Enron_scandal"
+  },
+  {
+   "name": "History.com: Enron files for bankruptcy",
+   "url": "https://www.history.com/this-day-in-history/enron-files-for-bankruptcy"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "If you've got a retirement account, this story's about you. |Because in two thousand one, thousands of people lost theirs. And they worked at one of the most admired companies in *America*.",
+   "lines": [
+    "Your retirement,",
+    "*their warning*"
+   ],
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that in fifteen thousand employees' savings plans, about |sixty two percent was tied up in one stock. Their own company's. *Enron*.",
+   "kicker": "Enron employees' savings",
+   "value": 62,
+   "suffix": "%",
+   "label": "in a single stock",
+   "tone": "red",
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Enron, from the FBI's own case files and the court record.",
+   "text": "Enron: How America's Most Admired Company Fell",
+   "line": "1985 to 2006"
+  },
+  {
+   "type": "chapter",
+   "say": "It started as a gas pipeline business in Houston. |Chapter one. |The *rise*.",
+   "number": 1,
+   "title": "The Rise",
+   "line": "*1985 to 2000*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "History dot com says Enron was born in nineteen eighty five, when two gas companies merged. |Houston Natural Gas, and *InterNorth*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg",
+   "caption": "Enron's headquarters, Houston",
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "card",
+   "say": "Under its chairman and CEO, Kenneth Lay, History dot com says, Enron climbed all the way to number seven on Fortune's list of the biggest companies in *America*.",
+   "lines": [
+    "Number seven",
+    "*in America*"
+   ],
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "By two thousand, History dot com says, it had twenty one thousand employees, and reported |a hundred and eleven billion dollars in *revenue*.",
+   "kicker": "Enron in 2000",
+   "value": 111,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "in reported revenue",
+   "tone": "gold",
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just pipes anymore. Wikipedia says that on November twenty ninth, nineteen ninety nine, Enron opened a website for trading energy. |It's called *EnronOnline*.",
+   "lines": [
+    "Enron",
+    "*Online*"
+   ],
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "stat",
+   "say": "And at its peak, Wikipedia says, more than |six billion dollars in commodities changed hands on it every single *day*.",
+   "kicker": "EnronOnline, at its peak",
+   "value": 6,
+   "prefix": "$",
+   "suffix": "B+",
+   "label": "traded every day",
+   "tone": "teal",
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says Fortune magazine rated it the most innovative large company in America. |It wasn't just big. It was *cool*.",
+   "lines": [
+    "Most innovative",
+    "*in America*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "photo",
+   "say": "Even the logo was famous. Wikipedia says that tilted, three color E came out in January nineteen ninety seven. |It was one of the last designs by Paul Rand, the man behind I B M's *logo*. And Enron's name was even on the Astros' ballpark.",
+   "item": "https://commons.wikimedia.org/wiki/File:Enron-Logo.png",
+   "caption": "The tilted E",
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "stat",
+   "say": "Wall Street loved it. History dot com says Enron's stock hit |ninety dollars and seventy five cents a share, in August two *thousand*.",
+   "kicker": "Enron stock, Aug. 2000",
+   "value": 90.75,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "a share",
+   "tone": "teal",
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says that by the end of two thousand, the whole company was worth more than |sixty billion *dollars*.",
+   "kicker": "Enron's market value",
+   "value": 60,
+   "prefix": "$",
+   "suffix": "B+",
+   "label": "end of 2000",
+   "tone": "gold",
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "chapter",
+   "say": "But there was a problem nobody on the outside could see. |Chapter two. |The *trick*.",
+   "number": 2,
+   "title": "The Trick",
+   "line": "*The late 1990s*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "A report from Enron's own board later laid it out. The FBI says executives used side partnerships to create profits that weren't real, |and to hide *debt*.",
+   "lines": [
+    "Fake profits,",
+    "*hidden debt*"
+   ],
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "quote",
+   "say": "Enron was a company where it was OK to lie. It was OK to cheat as long as you were making money for the company.",
+   "text": "Enron was a company where it was OK to lie. It was OK to cheat as long as you were making money for the company.",
+   "by": "FBI Special Agent Michael E. Anderson",
+   "reader": "man",
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "photo",
+   "say": "So on paper, Enron kept growing. |But a lot of its money troubles were tucked away where investors couldn't see *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Enron_Code_of_Ethics_cover.jpg",
+   "caption": "Enron's own code of ethics",
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "card",
+   "say": "And Enron didn't stop at energy. It even tried the movie business. Wikipedia says it had a twenty year deal lined up with Blockbuster, to stream movies over the internet. |It was cancelled on March twelfth, two thousand *one*.",
+   "lines": [
+    "Enron",
+    "*and Blockbuster*"
+   ],
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says that over the next week, Enron's stock fell from eighty dollars a share to below |*sixty*.",
+   "kicker": "After Blockbuster",
+   "value": 60,
+   "prefix": "$",
+   "label": "a share, and falling",
+   "tone": "red",
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "card",
+   "say": "Out west, California's power grid was in crisis. Wikipedia says the state had thirty eight Stage Three rolling blackouts, |before federal regulators stepped in, in June two thousand *one*.",
+   "lines": [
+    "38 rolling",
+    "*blackouts*"
+   ],
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "stat",
+   "say": "And during that crisis, Wikipedia says, Enron's traders sold power at up to |twenty times its normal peak *value*.",
+   "kicker": "California's crisis",
+   "value": 20,
+   "suffix": "x",
+   "label": "normal peak price",
+   "tone": "red",
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "card",
+   "say": "In February two thousand one, History dot com says, Jeffrey Skilling became CEO. |He lasted until *August*.",
+   "lines": [
+    "CEO for",
+    "*six months*"
+   ],
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "And History dot com says that shortly after he resigned, he sold almost |sixty million dollars' worth of Enron *stock*.",
+   "kicker": "After resigning",
+   "value": 60,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "in Enron stock sold",
+   "tone": "red",
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "card",
+   "say": "That same month, Wikipedia says, an Enron executive named Sherron Watkins wrote a memo. |And it didn't mince *words*.",
+   "lines": [
+    "A memo,",
+    "*August 2001*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "quote",
+   "say": "I am incredibly nervous that we will implode in a wave of accounting scandals.",
+   "text": "I am incredibly nervous that we will implode in a wave of accounting scandals.",
+   "by": "Sherron Watkins, Enron, Aug. 15, 2001",
+   "reader": "woman",
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, that fall, it all came apart. Fast. |Chapter three. |The *fall*.",
+   "number": 3,
+   "title": "The Fall",
+   "line": "*October to December 2001*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The stock was already sliding. Wikipedia says that by the middle of August it'd fallen to forty two dollars. |By the end of October, it'd hit *fifteen*.",
+   "lines": [
+    "$42,",
+    "*then $15*"
+   ],
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "card",
+   "say": "On October sixteenth, two thousand one, Wikipedia says, Enron cut its earnings by six hundred thirteen million dollars, raised its liabilities by six hundred twenty eight million, |and cut shareholders' equity by one point two *billion*.",
+   "lines": [
+    "Equity:",
+    "*minus $1.2 billion*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "stat",
+   "say": "Six days later, the SEC said it was looking into suspicious deals. Wikipedia says the stock fell to |twenty dollars and sixty five *cents*.",
+   "kicker": "October 22, 2001",
+   "value": 20.65,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "a share",
+   "tone": "red",
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "card",
+   "say": "That same day, Wikipedia says, Fastow disclosed he'd been paid thirty million dollars from one of those side *partnerships*.",
+   "lines": [
+    "$30 million",
+    "*to the CFO*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "card",
+   "say": "In November, Wikipedia says, Enron restated its results going back to nineteen ninety seven, |by five hundred ninety one million *dollars*.",
+   "lines": [
+    "Back to 1997,",
+    "*restated*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "stat",
+   "say": "There was one last hope. A rival, Dynegy, had agreed to buy Enron. History dot com says the deal was worth |eight point four billion *dollars*.",
+   "kicker": "Dynegy's rescue deal",
+   "value": 8.4,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "planned buyout",
+   "tone": "gold",
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "card",
+   "say": "Then on November twenty eighth, Wikipedia says, Dynegy's board walked away. |The credit agencies cut Enron to junk. And the stock closed at sixty one *cents*.",
+   "lines": [
+    "Cut",
+    "*to junk*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "bars",
+   "say": "Put it side by side. |In August two thousand, ninety dollars and seventy five cents a share. |On November thirtieth, two thousand one, History dot com says, twenty six *cents*.",
+   "title": "Enron stock, per share",
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "August 2000",
+     "value": 90.75,
+     "tone": "teal"
+    },
+    {
+     "label": "Nov. 30, 2001",
+     "value": 0.26,
+     "tone": "red"
+    }
+   ],
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "photo",
+   "say": "On December second, two thousand one, History dot com says, Enron filed for bankruptcy, in a New York court. |Wikipedia says the board had voted the night *before*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Senator_Thompson_questions_former_SEC_Chairman_Arthur_Levitt_during_the_Governmental_Affairs_Committee's_opening_hearing_into_the_Enron_bankruptcy.jpg",
+   "caption": "A Senate hearing on the Enron bankruptcy",
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says Enron had |sixty three point four billion dollars in assets. The biggest corporate bankruptcy in U S history, until WorldCom, the very next *year*.",
+   "kicker": "The bankruptcy",
+   "value": 63.4,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "in assets",
+   "tone": "red",
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "chapter",
+   "say": "Behind the numbers were people. |Chapter four. |The *people*.",
+   "number": 4,
+   "title": "The People",
+   "line": "*2001 to 2005*",
+   "mood": "slow"
+  },
+  {
+   "type": "quote",
+   "say": "They lost their retirements, their health insurance, their livelihoods.",
+   "text": "They lost their retirements, their health insurance, their livelihoods.",
+   "by": "FBI Special Agent Michael E. Anderson",
+   "reader": "man",
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says almost |two point one billion dollars in pension plans was *liquidated*.",
+   "kicker": "Pension plans",
+   "value": 2.1,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "liquidated",
+   "tone": "red",
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "And History dot com says the collapse wiped out about |fifty six hundred *jobs*.",
+   "kicker": "Jobs lost",
+   "value": 5600,
+   "label": "per History.com",
+   "tone": "red",
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "card",
+   "say": "Remember that sixty two percent? Wikipedia says a lot of that Enron stock in employees' plans had been bought at about eighty three dollars a share, |in early two thousand *one*.",
+   "lines": [
+    "Bought at",
+    "*$83 a share*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "bars",
+   "say": "Former employees fought back in court. Wikipedia says that in May two thousand four, more than twenty thousand of them won |eighty five million dollars. |Over about two billion lost from their *pensions*.",
+   "title": "Enron pensions, in millions of dollars",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "Won in court, 2004",
+     "value": 85,
+     "tone": "gold"
+    },
+    {
+     "label": "Lost from pensions, about",
+     "value": 2000,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "card",
+   "say": "There was a separate class action over the four oh one K plans, too. Wikipedia says it settled in July two thousand five for three hundred fifty six million dollars. |It was later cut to thirty seven and a half *million*.",
+   "lines": [
+    "$356 million,",
+    "*then $37.5 million*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "quote",
+   "say": "We have all been Enroned.",
+   "text": "We have all been Enroned.",
+   "by": "John M. Cunningham, former Andersen director",
+   "reader": "man",
+   "source": "Wikipedia, Enron"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the FBI moved in. |Chapter five. |The *reckoning*.",
+   "number": 5,
+   "title": "The Reckoning",
+   "line": "*2002 to 2006*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The FBI says its Houston office started with just two agents. Within weeks, there were |forty five agents and support staff, working with the IRS, the SEC, and federal *prosecutors*.",
+   "kicker": "The Enron Task Force",
+   "value": 45,
+   "label": "agents and staff, within weeks",
+   "tone": "gold",
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "card",
+   "say": "In January two thousand two, the FBI says, agents spent nine days searching Enron's fifty story headquarters. |They hauled out more than four hundred boxes of *evidence*.",
+   "lines": [
+    "400 boxes,",
+    "*nine days*"
+   ],
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "card",
+   "say": "The next month, the FBI says, Enron's own board released the Powers Report, named for William Powers Junior. |It laid out the partnerships. And Agent Anderson said it *was*.",
+   "lines": [
+    "The Powers",
+    "*Report*"
+   ],
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "quote",
+   "say": "a gold mine",
+   "text": "a gold mine",
+   "by": "FBI Special Agent Michael E. Anderson, on the Powers Report",
+   "reader": "man",
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "list",
+   "say": "And that was just the start. Over the whole case, the FBI says, there were |more than three thousand boxes of evidence. |More than four terabytes of data, including the email of six hundred employees. |And over eighteen hundred *interviews*.",
+   "title": "The Enron case, by the numbers",
+   "points": [
+    "3,000+ boxes of evidence",
+    "4+ terabytes of data",
+    "1,800+ interviews"
+   ],
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "card",
+   "say": "Enron's auditor went down too. Wikipedia says Arthur Andersen was found guilty of obstruction of justice on June fifteenth, two thousand two. |The Supreme Court later overturned *it*.",
+   "lines": [
+    "Arthur Andersen,",
+    "*guilty*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "timeline",
+   "say": "And the rest played out over years. |July two thousand two, Congress passes the Sarbanes Oxley Act. |July two thousand four, Lay and Skilling are indicted. |January two thousand six, their trial begins in *Houston*.",
+   "title": "The road to the verdict",
+   "events": [
+    {
+     "year": "2002",
+     "text": "Sarbanes-Oxley passes"
+    },
+    {
+     "year": "2004",
+     "text": "Lay and Skilling indicted"
+    },
+    {
+     "year": "2006",
+     "text": "the trial begins in Houston"
+    }
+   ],
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "card",
+   "say": "Enron's chief financial officer, Andrew Fastow, pleaded guilty. Wikipedia says he got ten years, |in exchange for testifying against Lay and *Skilling*.",
+   "lines": [
+    "The CFO",
+    "*pleaded guilty*"
+   ],
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "card",
+   "say": "That May, History dot com says, both men were convicted. But Kenneth Lay never went to prison. |He died of heart disease about two months after the verdict, and a judge vacated the counts against *him*.",
+   "lines": [
+    "Convicted,",
+    "*May 2006*"
+   ],
+   "source": "History.com, Enron files for bankruptcy"
+  },
+  {
+   "type": "stat",
+   "say": "In October two thousand six, Skilling was sentenced to |more than twenty four years in prison. Wikipedia says a Justice Department deal in twenty thirteen cut ten years off that *sentence*.",
+   "kicker": "Jeffrey Skilling",
+   "value": 24,
+   "suffix": "+",
+   "label": "years, his sentence",
+   "tone": "red",
+   "source": "Wikipedia, Enron scandal"
+  },
+  {
+   "type": "stat",
+   "say": "In all, the FBI says, its five year investigation led to |twenty two convictions. Including the CEO, the president, the CFO, and the *treasurer*.",
+   "kicker": "The Enron Task Force",
+   "value": 22,
+   "label": "people convicted",
+   "tone": "gold",
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "card",
+   "say": "And the FBI says it seized more than a hundred sixty eight million dollars in assets. |More than a hundred five million went to help pay back the victims. That's still nowhere near what people *lost*.",
+   "lines": [
+    "$105 million",
+    "*for victims*"
+   ],
+   "source": "FBI, Famous Cases: Enron"
+  },
+  {
+   "type": "card",
+   "say": "So what's the lesson for the rest of us? Enron's employees trusted their company with their retirement. |When it fell, their savings fell with it. |That's why you'll hear one piece of advice over and over. Don't put all your eggs in one *basket*.",
+   "lines": [
+    "One basket,",
+    "*one company*"
+   ]
+  }
+ ]
+}
