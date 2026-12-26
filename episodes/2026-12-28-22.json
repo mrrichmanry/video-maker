@@ -1,0 +1,706 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "AOL: How America Got Online, and Then Logged Off",
+ "description": "At one point, half the CDs made in the world had an AOL logo. From GameLine for the Atari to Quantum Link, You've Got Mail, the $19.95 flat rate and the busy signals, the $182 billion Time Warner deal, the $98.7 billion loss, and the end of dial-up in 2025.",
+ "tags": [
+  "AOL",
+  "America Online",
+  "You've got mail",
+  "dial-up",
+  "AOL Time Warner",
+  "90s nostalgia",
+  "internet history",
+  "company history",
+  "Steve Case"
+ ],
+ "thumb": [
+  "YOU'VE GOT",
+  "*NO MAIL*"
+ ],
+ "links": [
+  {
+   "name": "CNN Money: AOL and Time Warner to merge (Jan. 10, 2000)",
+   "url": "https://money.cnn.com/2000/01/10/deals/aol_warner/"
+  },
+  {
+   "name": "CNN Money: AOL Time Warner posts record loss (Jan. 30, 2003)",
+   "url": "https://money.cnn.com/2003/01/30/technology/aol/index.htm"
+  },
+  {
+   "name": "History.com: AOL Time Warner formed",
+   "url": "https://www.history.com/this-day-in-history/january-10/aol-time-warner-formed"
+  },
+  {
+   "name": "NPR: Elwood Edwards, voice of AOL's You've got mail, dies at 74",
+   "url": "https://www.npr.org/2024/11/08/nx-s1-5183836/elwood-edwards-aol-youve-got-mail-dies"
+  },
+  {
+   "name": "AP via ABC7: AOL will stop offering dial-up internet service",
+   "url": "https://abc7.com/post/aol-will-stop-offering-dial-internet-service-more-30-years-business/17501349/"
+  },
+  {
+   "name": "Wikipedia: AOL",
+   "url": "https://en.wikipedia.org/wiki/AOL"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "share",
+   "say": "Wikipedia says that at one point, |half of all the C Ds made in the world had one company's logo on *them*.",
+   "title": "CDs made worldwide, at one point",
+   "value": 50,
+   "label": "had an AOL logo",
+   "tone": "gold",
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "card",
+   "say": "You probably got a few in the mail. Free hours. Just put it in and *connect*.",
+   "lines": [
+    "Free",
+    "*hours*"
+   ],
+   "source": "AP via ABC7, AOL ends dial-up"
+  },
+  {
+   "type": "card",
+   "say": "And a few years later, that same company made a deal CNN called the largest buyout in corporate history. |And then it lost almost a hundred billion dollars in a single *year*.",
+   "lines": [
+    "Then it",
+    "*lost it all*"
+   ],
+   "source": "CNN Money, AOL Time Warner loss, 2003"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of how AOL put America online. And then *fell off*.",
+   "text": "AOL: How America Got Online, and Then Logged Off",
+   "line": "1983 to 2025"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with video games. |Chapter one. |Game *Line*.",
+   "number": 1,
+   "title": "GameLine",
+   "line": "*1983 to 1985*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that in nineteen eighty three, a man named William von Meister started a company called Control Video. |Its one product was called GameLine. You'd download games for an Atari, over the phone *line*.",
+   "lines": [
+    "Games over",
+    "*the phone*"
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia says it cost |forty nine ninety five for the modem, |a fifteen dollar setup fee, |and then a dollar a *game*.",
+   "title": "GameLine, 1983",
+   "points": [
+    "$49.95 for the modem",
+    "$15 to set it up",
+    "$1 a game"
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "card",
+   "say": "That's how it started. Not with email. Not with the internet. With video games, over a phone *line*.",
+   "lines": [
+    "It started",
+    "*with games*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And in January nineteen eighty three, Wikipedia says, Control Video hired a young marketing consultant. |His name was Steve *Case*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Steve_Case.jpg",
+   "caption": "Steve Case, years later",
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "card",
+   "say": "That May, Wikipedia says, a man named Jim Kimsey came on too, as a manufacturing consultant. Those two would end up running the whole *thing*.",
+   "lines": [
+    "Enter",
+    "*Jim Kimsey*"
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "timeline",
+   "say": "But GameLine didn't last. |Von Meister left in early nineteen eighty five. |That May, Wikipedia says, Kimsey started a new company from what was left, called Quantum Computer Services. |And that November, it went *online*.",
+   "title": "From the ashes",
+   "events": [
+    {
+     "year": "Early 85",
+     "text": "von Meister leaves"
+    },
+    {
+     "year": "May 1985",
+     "text": "Quantum Computer Services"
+    },
+    {
+     "year": "Nov 1985",
+     "text": "Quantum Link goes online"
+    }
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "photo",
+   "say": "That first service was called Quantum Link, Wikipedia says. And it wasn't for PCs. It was for the Commodore sixty four and one twenty *eight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg",
+   "caption": "A Commodore 64",
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "atlas",
+   "say": "The company's home was northern Virginia. Years later, CNN says, Time Warner's boss joked about welcoming the suits |from *Virginia*.",
+   "base": "world",
+   "view": [
+    -90,
+    30,
+    -66,
+    46
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -77.45,
+      38.95
+     ],
+     "label": "Northern Virginia"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. CNN Money, AOL and Time Warner",
+   "date": "1985"
+  },
+  {
+   "type": "chapter",
+   "say": "And then it got a new name. |Chapter two. |The free *trial*.",
+   "number": 2,
+   "title": "Free Trial",
+   "line": "*1989 to 1996*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen eighty nine, Wikipedia says, the service was called America Online. And in nineteen ninety one, Steve Case became the *CEO*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Steve_Case_(6244482532).jpg",
+   "caption": "Steve Case",
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "card",
+   "say": "Also in nineteen eighty nine, NPR says, the company needed a voice for its software. A few short phrases. |And one employee's husband had a pretty good *voice*.",
+   "lines": [
+    "It needed",
+    "*a voice*"
+   ],
+   "source": "NPR, Elwood Edwards dies at 74"
+  },
+  {
+   "type": "stat",
+   "say": "His name was Elwood Edwards. NPR says he recorded the lines at home, on a cassette recorder. And he got paid |two hundred *dollars*.",
+   "kicker": "Elwood Edwards, 1989",
+   "prefix": "$",
+   "value": 200,
+   "label": "for the recordings",
+   "tone": "gold",
+   "source": "NPR, Elwood Edwards dies at 74"
+  },
+  {
+   "type": "card",
+   "say": "That's it. Two hundred bucks, for a few words that'd end up *famous*.",
+   "lines": [
+    "Just",
+    "*$200*"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "NPR lists what he recorded. |Welcome. |You've got mail. |Files done. |And *goodbye*.",
+   "title": "The voice of AOL",
+   "points": [
+    "Welcome",
+    "You've got mail!",
+    "Files done",
+    "Goodbye"
+   ],
+   "source": "NPR, Elwood Edwards dies at 74"
+  },
+  {
+   "type": "quote",
+   "say": "Edwards's voice made AOL feel a little friendlier, a little more welcoming",
+   "text": "Edwards's voice made AOL feel a little friendlier, a little more welcoming",
+   "by": "AOL, in a statement after his death, via NPR",
+   "reader": "woman",
+   "source": "NPR, Elwood Edwards dies at 74"
+  },
+  {
+   "type": "list",
+   "say": "Meanwhile, AOL kept growing, Wikipedia says. |In February nineteen ninety one, it came out for regular PCs running D O S. |In ninety three, it opened up Usenet, the internet's old discussion boards. |And that started a nickname. The Eternal *September*.",
+   "title": "AOL grows up",
+   "points": [
+    "1991: AOL for DOS PCs",
+    "1993: Usenet opens up",
+    "The Eternal September"
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "card",
+   "say": "And then came the discs. The AP says AOL regularly mailed people C Ds with free trial access. |So many, Wikipedia says, that the mailings got criticized for what they did to the *environment*.",
+   "lines": [
+    "In the",
+    "*mailbox*"
+   ],
+   "source": "AP via ABC7, AOL ends dial-up"
+  },
+  {
+   "type": "chapter",
+   "say": "And then AOL made a promise it couldn't keep. |Chapter three. |The busy *signal*.",
+   "number": 3,
+   "title": "Busy Signal",
+   "line": "*1996 to 1999*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Until then, Wikipedia says, AOL charged by the hour. But in December nineteen ninety six, it switched to one flat price.",
+   "lines": [
+    "One flat",
+    "*price*"
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says it was |nineteen ninety five a month. All you *want*.",
+   "kicker": "December 1996",
+   "prefix": "$",
+   "value": 19.95,
+   "decimals": 2,
+   "label": "a month, unlimited",
+   "tone": "gold",
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "card",
+   "say": "And everybody wanted it. That's the problem. So many people logged on that, Wikipedia says, the demand caused constant busy *signals*.",
+   "lines": [
+    "Busy",
+    "*signals*"
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "card",
+   "say": "You'd hear the dial up noise. You know the one. The AP calls it the tones, beeps and screeches. |And then, nothing. Try *again*.",
+   "lines": [
+    "Try",
+    "*again*"
+   ],
+   "source": "AP via ABC7, AOL ends dial-up"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen ninety seven, Wikipedia says, AOL launched its instant messenger. A I M. It'd run for |twenty years, until December twenty *seventeen*.",
+   "kicker": "AIM, 1997 to 2017",
+   "value": 20,
+   "label": "years of away messages",
+   "tone": "teal",
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "stat",
+   "say": "And in November nineteen ninety eight, Wikipedia says, AOL said it would buy Netscape, the web browser company, for |four point two billion *dollars*.",
+   "kicker": "Netscape, 1998",
+   "prefix": "$",
+   "value": 4.2,
+   "decimals": 1,
+   "suffix": "B",
+   "label": "for the browser company",
+   "tone": "gold",
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "card",
+   "say": "And that same year, NPR says, a movie came out called You've Got Mail. The same three words Elwood Edwards recorded for two hundred *bucks*.",
+   "lines": [
+    "You've Got",
+    "*Mail*"
+   ],
+   "source": "NPR, Elwood Edwards dies at 74"
+  },
+  {
+   "type": "card",
+   "say": "By the time of the big deal, CNN says, AOL and its CompuServe service had more than twenty million subscribers between them. That's a lot of busy *signals*.",
+   "lines": [
+    "20 million",
+    "*subscribers*"
+   ],
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the biggest deal anybody had ever seen. |Chapter four. |The *merger*.",
+   "number": 4,
+   "title": "The Merger",
+   "line": "*2000 to 2003*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "On January tenth, two thousand, CNN says, AOL announced it would buy Time Warner. |The old media giant in New *York*.",
+   "base": "world",
+   "view": [
+    -90,
+    30,
+    -66,
+    46
+   ],
+   "held": [
+    {
+     "pin": [
+      -77.45,
+      38.95
+     ],
+     "label": "AOL, Virginia"
+    },
+    {
+     "pin": [
+      -73.99,
+      40.75
+     ],
+     "label": "Time Warner, New York"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -77.45,
+       38.95
+      ],
+      [
+       -75.8,
+       40.0
+      ],
+      [
+       -73.99,
+       40.75
+      ]
+     ],
+     "tone": "gold"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. CNN Money, AOL and Time Warner",
+   "date": "Jan. 10, 2000"
+  },
+  {
+   "type": "stat",
+   "say": "CNN says the offer was about |a hundred eighty two billion dollars, in stock and debt. The largest buyout in corporate *history*.",
+   "kicker": "January 10, 2000",
+   "prefix": "$",
+   "value": 182,
+   "suffix": "B",
+   "label": "for Time Warner",
+   "tone": "gold",
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "card",
+   "say": "CNN says Steve Case had first gone to Time Warner's CEO, Gerald Levin, about a deal back in October nineteen ninety *nine*.",
+   "lines": [
+    "October",
+    "*1999*"
+   ],
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "quote",
+   "say": "either we would do something with AOL or we would build ourselves, but this is infinitely preferable.",
+   "text": "either we would do something with AOL or we would build ourselves, but this is infinitely preferable.",
+   "by": "Gerald Levin, Time Warner CEO, to CNN, 2000",
+   "reader": "man",
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "photo",
+   "say": "Time Warner's what you'd call the old guard. Movies, magazines, cable TV. CNN says it had more than thirteen million cable customers. |And now a dial up company was buying the whole *thing*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Time_Warner_Center_May_2010.JPG",
+   "caption": "The Time Warner Center, New York, 2010",
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "list",
+   "say": "And look what AOL was getting, CNN says. |Warner Brothers. |H B O and C N N. |Warner Music, and Time *magazine*.",
+   "title": "What Time Warner owned",
+   "points": [
+    "Warner Bros.",
+    "HBO and CNN",
+    "Warner Music and Time"
+   ],
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "card",
+   "say": "The new company would be worth three hundred fifty billion dollars, CNN says. And AOL's shareholders would own fifty five percent of *it*.",
+   "lines": [
+    "$350",
+    "*billion*"
+   ],
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "card",
+   "say": "And CNN says AOL's offer valued Time Warner at about double what its stock had been worth the Friday before. Time Warner's shareholders got one and a half shares of the new company for each share they *had*.",
+   "lines": [
+    "About",
+    "*double*"
+   ],
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "quote",
+   "say": "If their mantra is content, this alliance is unbeatable.",
+   "text": "If their mantra is content, this alliance is unbeatable.",
+   "by": "analyst Scott Ehrens, Bear Stearns, to CNN, 2000",
+   "reader": "man",
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "quote",
+   "say": "It's the deal that everyone will have to follow.",
+   "text": "It's the deal that everyone will have to follow.",
+   "by": "analyst Ben Rogoff, to CNN, 2000",
+   "reader": "man",
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "timeline",
+   "say": "Then it all moved fast, History dot com says. |In December two thousand, the government cleared it. |In January, the deal closed. |And by December two thousand one, Levin was out as CEO, and Richard Parsons was *in*.",
+   "title": "AOL Time Warner",
+   "events": [
+    {
+     "year": "Dec 2000",
+     "text": "the FTC clears it"
+    },
+    {
+     "year": "Jan 2001",
+     "text": "the deal closes"
+    },
+    {
+     "year": "Dec 2001",
+     "text": "Levin is out"
+    }
+   ],
+   "source": "History.com, AOL Time Warner formed"
+  },
+  {
+   "type": "card",
+   "say": "And the internet bubble had burst. History dot com says the money AOL expected to make selling Time Warner's shows and movies online never *materialized*.",
+   "lines": [
+    "Never",
+    "*happened*"
+   ],
+   "source": "History.com, AOL Time Warner formed"
+  },
+  {
+   "type": "card",
+   "say": "And here's the odd part. CNN said at the start that Time Warner would bring in about seventy percent of the new company's profits. The old media company was the one making the *money*.",
+   "lines": [
+    "70% of",
+    "*the profit*"
+   ],
+   "source": "CNN Money, AOL and Time Warner, 2000"
+  },
+  {
+   "type": "bars",
+   "say": "And then the bill came. CNN says that in two thousand two, AOL Time Warner lost |ninety eight point seven billion dollars. |Forty five and a half billion of it was written off in just one *quarter*.",
+   "title": "AOL Time Warner, 2002",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Lost in 2002",
+     "value": 98.7,
+     "tone": "red"
+    },
+    {
+     "label": "Written off in Q4",
+     "value": 45.5,
+     "tone": "red"
+    }
+   ],
+   "source": "CNN Money, AOL Time Warner loss, 2003"
+  },
+  {
+   "type": "card",
+   "say": "CNN called it the biggest loss in history for an American company. |And AOL's subscribers went down for the first time ever. To twenty six and a half *million*.",
+   "lines": [
+    "The biggest",
+    "*loss ever*"
+   ],
+   "source": "CNN Money, AOL Time Warner loss, 2003"
+  },
+  {
+   "type": "quote",
+   "say": "The charge signifies that AOL used its highly inflated stock to purchase hard assets,",
+   "text": "The charge signifies that AOL used its highly inflated stock to purchase hard assets,",
+   "by": "analyst Chuck Hill, First Call, to CNN, 2003",
+   "reader": "man",
+   "source": "CNN Money, AOL Time Warner loss, 2003"
+  },
+  {
+   "type": "card",
+   "say": "CNN says Ted Turner, the company's vice chairman, was stepping down. His stake had been worth about eight billion dollars at the merger. Now it was about *two*.",
+   "lines": [
+    "$8 billion",
+    "*to $2 billion*"
+   ],
+   "source": "CNN Money, AOL Time Warner loss, 2003"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand three, History dot com says, the company took AOL out of its own *name*.",
+   "lines": [
+    "Just",
+    "*Time Warner*"
+   ],
+   "source": "History.com, AOL Time Warner formed"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, the long goodbye. |Chapter five. |*Goodbye*.",
+   "number": 5,
+   "title": "Goodbye",
+   "line": "*2003 to 2025*",
+   "mood": "slow"
+  },
+  {
+   "type": "timeline",
+   "say": "Wikipedia lists what came next. |In two thousand nine, Time Warner spun AOL off on its own. |In twenty fifteen, Verizon bought it, for four point four billion dollars. |And in twenty twenty one, Verizon sold it to a private equity firm, Apollo, along with *Yahoo*.",
+   "title": "AOL changes hands",
+   "events": [
+    {
+     "year": "2009",
+     "text": "spun off"
+    },
+    {
+     "year": "2015",
+     "text": "Verizon, $4.4 billion"
+    },
+    {
+     "year": "2021",
+     "text": "Apollo, with Yahoo"
+    }
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "bars",
+   "say": "Look at that. In two thousand, CNN says, AOL valued Time Warner at |a hundred sixty four billion dollars. In twenty fifteen, Wikipedia says, Verizon paid |four point four billion for all of *AOL*.",
+   "title": "What it was worth, in billions",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Time Warner, 2000",
+     "value": 164.8,
+     "tone": "gold"
+    },
+    {
+     "label": "AOL, 2015",
+     "value": 4.4,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "stat",
+   "say": "And all that time, some people kept using the dial up. Wikipedia says there were still about |two point one million of them in twenty *fifteen*.",
+   "kicker": "Dial-up, 2015",
+   "value": 2.1,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "people still on AOL dial-up",
+   "tone": "teal",
+   "source": "Wikipedia, AOL"
+  },
+  {
+   "type": "stat",
+   "say": "The AP says that in twenty twenty three, census data still showed about |a hundred sixty thousand Americans going online through a phone *line*.",
+   "kicker": "Dial-up, 2023",
+   "value": 160000,
+   "label": "Americans still dialing up",
+   "tone": "teal",
+   "source": "AP via ABC7, AOL ends dial-up"
+  },
+  {
+   "type": "card",
+   "say": "And Elwood Edwards, the voice? NPR says he died in November twenty twenty four, at seventy four, at his home in New Bern, North *Carolina*.",
+   "lines": [
+    "The voice,",
+    "*gone at 74*"
+   ],
+   "source": "NPR, Elwood Edwards dies at 74"
+  },
+  {
+   "type": "card",
+   "say": "NPR says he'd gone on to work at a TV station in Cleveland, from two thousand two until he retired in twenty sixteen. And in twenty fifteen, he got to say his famous line on the Tonight *Show*.",
+   "lines": [
+    "On the",
+    "*Tonight Show*"
+   ],
+   "source": "NPR, Elwood Edwards dies at 74"
+  },
+  {
+   "type": "timeline",
+   "say": "Then came the end. |In August twenty twenty five, the AP says, AOL said it'd end dial up. |On September thirtieth, it went quiet. |And in January, Wikipedia says, Bending Spoons bought AOL, for about a billion and a half *dollars*.",
+   "title": "The last chapter",
+   "events": [
+    {
+     "year": "Aug 2025",
+     "text": "the notice"
+    },
+    {
+     "year": "Sept. 30",
+     "text": "dial-up ends"
+    },
+    {
+     "year": "Jan 2026",
+     "text": "sold again"
+    }
+   ],
+   "source": "AP via ABC7, AOL ends dial-up"
+  },
+  {
+   "type": "card",
+   "say": "The AP called the company a shell of itself. And it called the Time Warner deal a famously disastrous *acquisition*.",
+   "lines": [
+    "A shell",
+    "*of itself*"
+   ],
+   "source": "AP via ABC7, AOL ends dial-up"
+  },
+  {
+   "type": "card",
+   "say": "So a company that started out sending video games down a phone line ended up putting most of America online. |And then the internet it'd helped build left it *behind*.",
+   "lines": [
+    "Left",
+    "*behind*"
+   ]
+  }
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Time_Warner_Center_May_2010.JPG"
+}
