@@ -1,0 +1,671 @@
+{
+ "style": "clean",
+ "hook": "flashforward",
+ "title": "The War of the Worlds: The Panic That Maybe Wasn't",
+ "description": "On Halloween morning 1938, Orson Welles found himself on front pages across America after his radio play about Martians landing in New Jersey. How the broadcast was made, what the newspapers said, and what the numbers from that night say about the famous panic.",
+ "tags": [
+  "War of the Worlds",
+  "Orson Welles",
+  "1938",
+  "radio history",
+  "Mercury Theatre",
+  "Halloween",
+  "old time radio",
+  "media history",
+  "myth"
+ ],
+ "thumb": [
+  "DID AMERICA",
+  "*PANIC?*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Orson_Welles_War_of_the_Worlds_1938.jpg",
+ "links": [
+  {
+   "name": "Smithsonian: The infamous War of the Worlds radio broadcast was a magnificent fluke",
+   "url": "https://www.smithsonianmag.com/history/infamous-war-worlds-radio-broadcast-was-magnificent-fluke-180955180/"
+  },
+  {
+   "name": "Slate: The myth of the War of the Worlds panic",
+   "url": "https://www.slate.com/articles/arts/history/2013/10/orson_welles_war_of_the_worlds_panic_myth_the_infamous_radio_broadcast_did.single.html"
+  },
+  {
+   "name": "NPR: 75 years ago, War of the Worlds started a panic. Or did it?",
+   "url": "https://www.npr.org/sections/thetwo-way/2013/10/30/241797346/75-years-ago-war-of-the-worlds-started-a-panic-or-did-it"
+  },
+  {
+   "name": "NEH Humanities: Fake News, Orson Welles's War of the Worlds at 80",
+   "url": "https://www.neh.gov/article/fake-news-orson-welles-war-worlds-80"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Halloween morning, nineteen thirty eight. Smithsonian magazine says a twenty three year old named Orson Welles woke up and found his face and his name on front pages all over *America*.",
+   "lines": [
+    "Halloween",
+    "*morning, 1938*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "quote",
+   "say": "Radio Listeners in Panic, Taking War Drama as Fact",
+   "text": "Radio Listeners in Panic, Taking War Drama as Fact",
+   "by": "New York Times headline, 1938",
+   "reader": "woman",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "card",
+   "say": "The night before, he'd told America that Martians had landed in New Jersey. |And the story we've all heard since is that the whole country *panicked*.",
+   "lines": [
+    "Did America",
+    "*panic?*"
+   ],
+   "source": "NPR, 75 years ago"
+  },
+  {
+   "type": "card",
+   "say": "But when you look at the numbers from that night, |the panic starts to look a lot *smaller*.",
+   "lines": [
+    "The numbers",
+    "*don't add up*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of The War of the Worlds. The broadcast, |and the panic that maybe never *was*.",
+   "text": "The War of the Worlds: The Panic That Maybe Wasn't",
+   "line": "October 30, 1938"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you've got to know where the Martians came from. |Chapter one. |The *Martians*.",
+   "number": 1,
+   "title": "The Martians",
+   "line": "*1877 to 1938*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Smithsonian says that in eighteen seventy seven, an Italian astronomer named Schiaparelli saw lines on Mars. He called them canali. |And English speakers turned that into *canals*.",
+   "lines": [
+    "Canals",
+    "*on Mars?*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "card",
+   "say": "And in eighteen ninety eight, the magazine says, H G Wells published The War of the Worlds. A novel about Martians invading *England*.",
+   "lines": [
+    "H.G. Wells,",
+    "*1898*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "photo",
+   "say": "Forty years later, it landed in the hands of a theater group called the Mercury Theatre on the Air, |run by Orson Welles, on CBS *radio*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Orson-Welles-CBS-Radio-Studio-1938.jpg",
+   "caption": "Orson Welles at CBS, 1938",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "stat",
+   "say": "And they were still pretty new. They'd only just started. Smithsonian says that Halloween week was only their |seventeenth week on the air. And they still didn't have a *sponsor*.",
+   "kicker": "Mercury Theatre, 1938",
+   "value": 17,
+   "label": "weeks on the air",
+   "tone": "teal",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "card",
+   "say": "NEH Humanities says they moved the story from eighteen nineties England to nineteen thirties New Jersey. |And they told it the way the news would tell *it*.",
+   "lines": [
+    "Told",
+    "*like the news*"
+   ],
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "chapter",
+   "say": "And the script almost didn't get written. It's a miracle it did. |Chapter two. |The *script*.",
+   "number": 2,
+   "title": "The Script",
+   "line": "*October 25 to 27, 1938*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "The writer was Howard Koch. And on Tuesday, October twenty fifth, Smithsonian says, he told the producer, John Houseman, that the script was *hopeless*.",
+   "lines": [
+    "It's",
+    "*hopeless*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "stat",
+   "say": "Welles wasn't much help, either. The magazine says he'd been rehearsing a stage play called Danton's Death for |thirty six hours *straight*.",
+   "kicker": "Orson Welles, that week",
+   "value": 36,
+   "suffix": " hrs",
+   "label": "of rehearsal, straight",
+   "tone": "red",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "card",
+   "say": "Smithsonian quotes Richard Wilson, who worked with Welles, saying radio was the only medium with a discipline Orson would recognize. |*The clock*.",
+   "lines": [
+    "His only boss:",
+    "*the clock*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "timeline",
+   "say": "So here's how that week went, Smithsonian says. |Tuesday, Koch says the script is hopeless. |Wednesday, he finishes a full draft by sundown. |And Thursday, the cast rehearses it, without *Welles*.",
+   "title": "The week before",
+   "events": [
+    {
+     "year": "Tue.",
+     "text": "it's hopeless"
+    },
+    {
+     "year": "Wed.",
+     "text": "draft done by sundown"
+    },
+    {
+     "year": "Thu.",
+     "text": "rehearsal, no Welles"
+    }
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "quote",
+   "say": "Just between us, it's lousy.",
+   "text": "Just between us, it's lousy.",
+   "by": "A Mercury Theatre actor, as Smithsonian tells it",
+   "reader": "man",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "quote",
+   "say": "Very dull. Very dull.",
+   "text": "Very dull. Very dull.",
+   "by": "A CBS technician, as Welles told it",
+   "reader": "man",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came Sunday night. |Chapter three. |The *broadcast*.",
+   "number": 3,
+   "title": "The Broadcast",
+   "line": "*October 30, 1938*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "It opened like any other show, NEH Humanities says. With Tchaikovsky. Then dance music from a hotel ballroom in New York, |by Ramon Raquello and His *Orchestra*.",
+   "lines": [
+    "Ramon Raquello",
+    "*and His Orchestra*"
+   ],
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "card",
+   "say": "And then the music kept getting interrupted. News bulletins. A reporter on the scene. |And then, something that fell out of the sky in New *Jersey*.",
+   "lines": [
+    "We interrupt",
+    "*this program*"
+   ],
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "atlas",
+   "say": "NEH Humanities says the bulletins put it in a little place called Grovers Mill, New Jersey. |The show itself went out from CBS, in New *York*.",
+   "base": "world",
+   "view": [
+    -77.5,
+    38.6,
+    -70.0,
+    42.9
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -74.6,
+      40.31
+     ],
+     "label": "Grovers Mill"
+    },
+    {
+     "pin": [
+      -73.98,
+      40.76
+     ],
+     "label": "CBS, New York"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. NEH Humanities, Fake News",
+   "date": "Oct. 30, 1938"
+  },
+  {
+   "type": "card",
+   "say": "Grovers Mill wasn't made up. It's a real place, with real people. Smithsonian has a photo of a seventy six year old local man, William Dock, |posing with a *shotgun*.",
+   "lines": [
+    "William Dock,",
+    "*76*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "photo",
+   "say": "Smithsonian says the actor playing the reporter, Frank Readick, studied the recording of the Hindenburg disaster, |to get the panic in his voice just *right*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mercury-Theatre-Radio-Rehearsal-1938.jpg",
+   "caption": "A Mercury Theatre radio rehearsal, 1938",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "card",
+   "say": "And the sound effects came from CBS's team in New York, run by Ora Nichols. Smithsonian says Welles later thanked her in a note, |for the best job anybody could ever do for *anybody*.",
+   "lines": [
+    "Ora",
+    "*Nichols*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "stat",
+   "say": "And here's what made it work. Smithsonian says a show like this would normally have a station break around half past eight. This one didn't come until almost |forty minutes *in*.",
+   "kicker": "The station break",
+   "value": 40,
+   "suffix": " min",
+   "label": "before it came",
+   "tone": "red",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "card",
+   "say": "And the magazine says another actor, Kenneth Delmar, played the Secretary of the Interior. |He did it sounding a whole lot like President *Roosevelt*. You couldn't miss it.",
+   "lines": [
+    "Sounding",
+    "*like FDR*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "card",
+   "say": "The networks didn't allow that, Smithsonian says. Most shows weren't allowed to impersonate the president. |So he was the Secretary of the Interior *instead*.",
+   "lines": [
+    "Not",
+    "*the president*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "quote",
+   "say": "I had conceived the idea of doing a radio broadcast in such a manner that a crisis would actually seem to be happening.",
+   "text": "I had conceived the idea of doing a radio broadcast in such a manner that a crisis would actually seem to be happening.",
+   "by": "Orson Welles, in a 1960 deposition",
+   "reader": "man",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "quote",
+   "say": "We made a special effort to make our show as realistic as possible,",
+   "text": "We made a special effort to make our show as realistic as possible,",
+   "by": "Orson Welles, 1955",
+   "reader": "man",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "card",
+   "say": "At the end, NEH Humanities says, Welles stepped out of character. He called the whole thing a holiday *offering*.",
+   "lines": [
+    "A holiday",
+    "*offering*"
+   ],
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "quote",
+   "say": "It is Halloween.",
+   "text": "It is Halloween.",
+   "by": "Orson Welles, closing the broadcast",
+   "reader": "man",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "quote",
+   "say": "That grinning, glowing globular invader of your living room is an inhabitant of the pumpkin patch,",
+   "text": "That grinning, glowing globular invader of your living room is an inhabitant of the pumpkin patch,",
+   "by": "Orson Welles, signing off",
+   "reader": "man",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the newspapers got hold of it. |Chapter four. |The *headlines*.",
+   "number": 4,
+   "title": "The Headlines",
+   "line": "*October 31, 1938*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Slate says the New York Daily News put it on its front page. |And the New York Times called it a mix of blood curdling fiction and news *flashes*.",
+   "lines": [
+    "Blood-curdling",
+    "*fiction*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "stat",
+   "say": "Slate says a PBS documentary counted about |twelve thousand five hundred newspaper articles about it, in just two *weeks*.",
+   "kicker": "Per a PBS documentary",
+   "value": 12500,
+   "label": "articles in two weeks",
+   "tone": "gold",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "On Halloween, Welles faced the reporters. Smithsonian says he told them he couldn't have hurt his career any *worse*.",
+   "lines": [
+    "Welles",
+    "*faces the press*"
+   ],
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "quote",
+   "say": "If I'd planned to wreck my career, I couldn't have gone about it better.",
+   "text": "If I'd planned to wreck my career, I couldn't have gone about it better.",
+   "by": "Orson Welles, Oct. 31, 1938",
+   "reader": "man",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "photo",
+   "say": "Newsreel cameras were there that day too. And Welles had more to say, about what had gone *wrong*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Universal_Newsreel_October_31,_1938_WOTW_Welles.jpg",
+   "caption": "Welles on the newsreels, Oct. 31, 1938",
+   "source": "Smithsonian, a magnificent fluke"
+  },
+  {
+   "type": "quote",
+   "say": "We learned a terrible lesson.",
+   "text": "We learned a terrible lesson.",
+   "by": "Orson Welles, at his press conference",
+   "reader": "man",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "quote",
+   "say": "Radio is new, and we are learning about the effect it has on people.",
+   "text": "Radio is new, and we are learning about the effect it has on people.",
+   "by": "Orson Welles, at his press conference",
+   "reader": "man",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "card",
+   "say": "Years later, Welles told the director Peter Bogdanovich his own version of that night. NEH Humanities quotes *him*.",
+   "lines": [
+    "Welles's",
+    "*version*"
+   ],
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "quote",
+   "say": "Houses were emptying, churches were filling up",
+   "text": "Houses were emptying, churches were filling up",
+   "by": "Orson Welles, to Peter Bogdanovich",
+   "reader": "man",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "list",
+   "say": "And over the years, the stories got bigger. Slate says there were reports of a man in Baltimore dying of a heart attack during the show. |Of suicides. |But nobody ever verified a suicide, and at least one hospital story turned out to be *wrong*.",
+   "title": "The stories that grew",
+   "points": [
+    "A heart attack in Baltimore?",
+    "Suicides? None verified"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "timeline",
+   "say": "And the legend kept growing. |In nineteen fifty four, a memoir about empty Manhattan streets. |In fifty seven, a CBS TV drama about the panic. |And in two thousand five, NPR said listeners *panicked*.",
+   "title": "How the legend grew",
+   "events": [
+    {
+     "year": "1954",
+     "text": "a memoir of empty streets"
+    },
+    {
+     "year": "1957",
+     "text": "a TV drama about the panic"
+    },
+    {
+     "year": "2005",
+     "text": "NPR repeats it"
+    }
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "chapter",
+   "say": "So how many people actually panicked? |Chapter five. |The *myth*.",
+   "number": 5,
+   "title": "The Myth",
+   "line": "*1938 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Let's start with who was even listening. Slate says the big show that night was on NBC. Edgar Bergen's Chase and Sanborn *Hour*.",
+   "lines": [
+    "Over on",
+    "*NBC*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "stat",
+   "say": "And that night, Slate says, the ratings company C E Hooper phoned five thousand households. And only about |two percent said they were listening to the Welles show, or a play like *it*.",
+   "kicker": "Hooper survey, Oct. 30",
+   "value": 2,
+   "suffix": "%",
+   "label": "said they were listening",
+   "tone": "red",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "And none of them, Slate says, said they were listening to a news *broadcast*.",
+   "lines": [
+    "Nobody said",
+    "*news*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "photo",
+   "say": "Some people couldn't hear it at all. Slate says several CBS stations, including WEEI in Boston, ran their own local shows *instead*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1938_radio_listener_in_Westover,_West_Virginia_Library_of_Congress_fsa2000030730.jpg",
+   "caption": "A radio listener, 1938",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "So where'd the big panic come from? A lot of it, Slate says, comes from a Princeton study by Hadley Cantril, published in nineteen *forty*.",
+   "lines": [
+    "The",
+    "*Princeton study*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "stat",
+   "say": "Cantril estimated that about |one million people were frightened. But Slate says his survey was taken six weeks later, after all those *headlines*.",
+   "kicker": "Cantril, 1940",
+   "value": 1,
+   "suffix": "M",
+   "label": "frightened, he estimated",
+   "tone": "gold",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "quote",
+   "say": "over one hundred per cent higher than any other known measure of this audience",
+   "text": "over one hundred per cent higher than any other known measure of this audience",
+   "by": "Hadley Cantril, on his own survey's ratings",
+   "reader": "man",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "In other words, Cantril's survey said far more people were listening than any other count did. |Which makes his big number pretty *shaky*.",
+   "lines": [
+    "A shaky",
+    "*number*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "list",
+   "say": "And Slate says Cantril lumped three kinds of people together. |The frightened. |The disturbed. |And the people who were just plain excited. That's not the same thing as *panic*.",
+   "title": "Who Cantril counted",
+   "points": [
+    "The frightened",
+    "The disturbed",
+    "The excited"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "And Slate says Cantril's own team checked six New York City hospitals. |None of them had any cases from the *broadcast*.",
+   "lines": [
+    "Six hospitals,",
+    "*no cases*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "quote",
+   "say": "In many stores radios were going, yet I observed nothing whatsoever of the absurd supposed 'terror of the populace.'",
+   "text": "In many stores radios were going, yet I observed nothing whatsoever of the absurd supposed 'terror of the populace.'",
+   "by": "A reader's letter to the Washington Post, via Slate",
+   "reader": "woman",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "Now, not everyone agrees. NPR says the show Radiolab estimated about twelve million listeners, |and about one in twelve who thought it was *real*.",
+   "lines": [
+    "One",
+    "*in twelve?*"
+   ],
+   "source": "NPR, 75 years ago"
+  },
+  {
+   "type": "quote",
+   "say": "In the first place, most people didn't hear it",
+   "text": "In the first place, most people didn't hear it",
+   "by": "Frank Stanton, CBS",
+   "reader": "man",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "So why'd the papers push it so hard? Slate says radio had been taking advertising money away from newspapers all through the *Depression*.",
+   "lines": [
+    "Radio",
+    "*vs. the papers*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "And this was their chance, Slate says, to tell readers and advertisers that radio couldn't be trusted with the *news*.",
+   "lines": [
+    "Don't trust",
+    "*radio*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "quote",
+   "say": "The nation as a whole continues to face the danger of incomplete, misunderstood news",
+   "text": "The nation as a whole continues to face the danger of incomplete, misunderstood news",
+   "by": "Editor and Publisher, the newspaper trade journal",
+   "reader": "woman",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "stat",
+   "say": "Somebody did sue, though. It didn't go far. Slate says one listener asked CBS for |fifty thousand dollars for nervous shock. The case was quickly thrown *out*.",
+   "kicker": "The lawsuit",
+   "value": 50000,
+   "prefix": "$",
+   "label": "for nervous shock",
+   "tone": "teal",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "card",
+   "say": "And what about the government? Slate says there were no penalties at all. The F C C only got an informal promise not to use fake news flashes *again*.",
+   "lines": [
+    "No",
+    "*penalties*"
+   ],
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "quote",
+   "say": "Coverage of the broadcast faded quickly from the front pages, in most cases after just a day or two,",
+   "text": "Coverage of the broadcast faded quickly from the front pages, in most cases after just a day or two,",
+   "by": "W. Joseph Campbell, American University",
+   "reader": "man",
+   "source": "Slate, the War of the Worlds panic myth"
+  },
+  {
+   "type": "quote",
+   "say": "I think that the famous panic, one, is greatly exaggerated,",
+   "text": "I think that the famous panic, one, is greatly exaggerated,",
+   "by": "Director John Landis, to NEH Humanities",
+   "reader": "man",
+   "source": "NEH Humanities, Fake News"
+  },
+  {
+   "type": "card",
+   "say": "And Grovers Mill never forgot. NPR says that in nineteen eighty eight, for the fiftieth anniversary, a man showed up there dressed as a *Martian*.",
+   "lines": [
+    "Grovers Mill,",
+    "*1988*"
+   ],
+   "source": "NPR, 75 years ago"
+  },
+  {
+   "type": "card",
+   "say": "So Martians didn't really land in New Jersey that night, but they sure landed in the papers. And maybe the biggest panic wasn't in people's living rooms. |It was on the front *page*.",
+   "lines": [
+    "The panic was",
+    "*on the front page*"
+   ]
+  }
+ ]
+}
