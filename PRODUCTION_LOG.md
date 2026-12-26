@@ -162,9 +162,10 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-13.json | The War of the Worlds: The Panic That Maybe Wasn't | clean v1 + atlas map (1), media history, Smithsonian + Slate + NPR + NEH Humanities, 5 photos (1938 press PD, CBS studio, Mercury rehearsal, FSA listener, newsreel), hook: flashforward | done 10:44 (run 52009850120) | | |
 | episodes/2026-12-28-14.json | Jimmy Hoffa: The Afternoon He Vanished | clean v1 + atlas maps (4), unsolved mystery, Wikipedia + NPR + CBS Detroit, 4 NYWTS/PD photos, hook: scene; no living suspects named | done 10:52 (run 52010163904) | | |
 | episodes/2026-12-28-15.json | Toys R Us: How the Biggest Toy Store Went Broke | clean v1 + atlas maps (2), company rise and fall, Wikipedia + CNN Money + History.com + Fortune, 3 photos (Geoffrey 1965 PD, Times Square CC BY, 2018 closing CC BY), hook: question | rendering | | |
-| episodes/2026-12-28-16.json | Pearl Harbor: The Warning Nobody Believed | clean v1 + atlas maps, WWII, NHHC + NPS x3 + History.com + AF Museum + National Archives, 7 Navy/NARA photos (PD), hook: scene | rendering | | |
+| episodes/2026-12-28-16.json | Pearl Harbor: The Warning Nobody Believed | clean v1 + atlas maps, WWII, NHHC + NPS x3 + History.com + AF Museum + National Archives, 7 Navy/NARA photos (PD), hook: scene | done 10:12 (run 52011374256, re-run after flaky frame step) | | |
 | episodes/2026-12-28-17.json | DeLorean: The Car of the Future That Crashed | clean v1 + atlas maps (4), company rise and fall, Wikipedia x2 + Smithsonian + History.com + ABA Journal, 7 photos (PD, CC0, CC BY), hook: flashforward | rendering | | |
 | episodes/2026-12-28-18.json | Challenger: The Warning the Night Before | clean v1 + atlas maps (2), disaster/science, NASA + National Archives + Reagan Library + NPR + Wikipedia, 5 photos (NASA PD, CC0), hook: stakes | rendering | | |
+| episodes/2026-12-28-19.json | Kmart: How America's Store Disappeared | clean v1 + atlas maps (4), company rise and fall, CNN Money x2 + AP x3 + Wikipedia, 7 photos (LOC/DPLA PD, CC BY, CC0), hook: number | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
@@ -172,3 +173,5 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 - Lesson (Dec 26): run desclen only after the photos are merged into photos.json. Without their credits it reads ~1,000 characters short (egg episode failed its first build at 5,551).
 
 - Lesson (Dec 27): at the 160 wpm voice (speed 0.78), real length is about 1.2x the preview estimate and about 134 words a minute overall (Blockbuster 1,529 words = 11:26).
+
+- Lesson (Dec 27): stat and bars round to whole numbers unless you pass decimals. A $0.74 stock price showed as $1 in the Kmart preview; set decimals=2 (or 1 for $7.9B).

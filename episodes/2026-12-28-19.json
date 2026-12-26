@@ -1,0 +1,759 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "Kmart: How America's Store Disappeared",
+ "description": "In 1994 there were 2,486 Kmart stores. Today there are three. The dime store that became Kmart in 1962, the Blue Light Special, the year Walmart passed it, the 2002 bankruptcy, the Sears merger and the last big Kmart in Bridgehampton, New York.",
+ "tags": [
+  "Kmart",
+  "Blue Light Special",
+  "Kresge",
+  "Walmart",
+  "retail history",
+  "company history",
+  "Sears",
+  "nostalgia",
+  "80s"
+ ],
+ "thumb": [
+  "2,486 STORES",
+  "*TO 3*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:The_very_first_Kmart_in_Garden_City,_MI._(1962).jpg",
+ "links": [
+  {
+   "name": "CNN Money: Kmart files Chapter 11 (2002)",
+   "url": "https://money.cnn.com/2002/01/22/companies/kmart/"
+  },
+  {
+   "name": "CNN Money: A Kmart timeline (2002)",
+   "url": "https://money.cnn.com/2002/01/22/news/kmart_timeline/"
+  },
+  {
+   "name": "AP via ABC News: Kmart's blue light fades to black",
+   "url": "https://abcnews.go.com/US/wireStory/kmarts-blue-light-fades-black-shuttering-full-scale-113943338"
+  },
+  {
+   "name": "AP via ABC7: Kmart shoppers bid a wistful farewell",
+   "url": "https://abc7.com/post/kmart-shoppers-bid-wistful-farewell-last-outpost-beloved-mainstay/15445192/"
+  },
+  {
+   "name": "AP via Fortune: Kmart closes its last major U.S. store",
+   "url": "https://fortune.com/2024/09/24/kmart-which-once-had-over-2000-locations-just-closed-its-last-major-u-s-store/"
+  },
+  {
+   "name": "Wikipedia: Kmart",
+   "url": "https://en.wikipedia.org/wiki/Kmart"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "In nineteen ninety four, Wikipedia says, there were |two thousand four hundred eighty six Kmart stores around the *world*.",
+   "kicker": "Kmart at its peak, 1994",
+   "value": 2486,
+   "label": "stores",
+   "tone": "gold",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "stat",
+   "say": "Today, Wikipedia counts |*three*.",
+   "kicker": "Kmart today",
+   "value": 3,
+   "label": "stores left",
+   "tone": "red",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "One's in Miami. One's in Guam. And one's in the Virgin Islands. |So how do you lose more than two thousand stores? It didn't happen all at *once*.",
+   "lines": [
+    "Where did they",
+    "*all go?*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "title",
+   "say": "This is how Kmart went from everywhere to almost *nowhere*.",
+   "text": "Kmart: How America's Store Disappeared",
+   "line": "1897 to today"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a nickel and a dime. |Chapter one. |The dime *store*.",
+   "number": 1,
+   "title": "The Dime Store",
+   "line": "*1897 to 1962*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says that around eighteen ninety seven, a man named Sebastian Kresge put six thousand seven hundred dollars into a five and dime store, |in Memphis, *Tennessee*.",
+   "base": "world",
+   "view": [
+    -126,
+    23,
+    -64,
+    50
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -90.05,
+      35.15
+     ],
+     "label": "Memphis"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Kmart",
+   "date": "1897"
+  },
+  {
+   "type": "atlas",
+   "say": "The next year, Wikipedia says, he and a partner named John McCrory opened another one, |in downtown *Detroit*. And that's where Kresge's company grew up.",
+   "base": "world",
+   "view": [
+    -126,
+    23,
+    -64,
+    50
+   ],
+   "held": [
+    {
+     "pin": [
+      -90.05,
+      35.15
+     ],
+     "label": "Memphis"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Kmart",
+   "date": "1898"
+  },
+  {
+   "type": "photo",
+   "say": "It was called S S Kresge. And for decades, it was a chain of dime stores, like this one in Washington, D *C*.",
+   "item": "https://commons.wikimedia.org/wiki/File:S.S._Kresge_Store,_6th_St.,_Washington,_D.C.)_bldg_LCCN2016824805.jpg",
+   "caption": "An S. S. Kresge store, Washington, D.C.",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "CNN's timeline says Kresge went public on the New York Stock Exchange in nineteen *eighteen*.",
+   "lines": [
+    "On the",
+    "*stock exchange*"
+   ],
+   "source": "CNN Money, a Kmart timeline"
+  },
+  {
+   "type": "photo",
+   "say": "And in nineteen sixteen, Wikipedia says, a new Michigan company called S S Kresge took over the business. Here's one of its stores in nineteen twenty two. That's the same company that's still around today, just under a different *name*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SS_Kresge_Discount_Store_1922_CP00968_-_DPLA_-_1978ab500bce263f6775efbf313a4e83.jpg",
+   "caption": "A Kresge store, 1922",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventy two, CNN says, the headquarters moved to Troy, Michigan. But by then, Kresge's biggest bet had already been made, ten years *earlier*.",
+   "lines": [
+    "Kresge's",
+    "*big bet*"
+   ],
+   "source": "CNN Money, a Kmart timeline"
+  },
+  {
+   "type": "timeline",
+   "say": "Wikipedia says it all happened in nineteen sixty two. |In January, a small Kmart opened in California. |On March first, the first full size one opened in Michigan. |And about six months after that first Kmart, the first Walmart *opened*.",
+   "title": "1962",
+   "events": [
+    {
+     "year": "Jan. 25",
+     "text": "a small Kmart, California"
+    },
+    {
+     "year": "Mar. 1",
+     "text": "full size, Michigan"
+    },
+    {
+     "year": "Later",
+     "text": "the first Walmart"
+    }
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "photo",
+   "say": "This is that very first full size Kmart, in Garden City. |It's hard to believe now, but Kmart's head start on Walmart was only a few *months*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_very_first_Kmart_in_Garden_City,_MI._(1962).jpg",
+   "caption": "The first Kmart, Garden City, Michigan, 1962",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "chapter",
+   "say": "And for a long time, Kmart was winning. |Chapter two. |The blue *light*.",
+   "number": 2,
+   "title": "Blue Light",
+   "line": "*1962 to 1990*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "CNN's timeline says that by nineteen sixty six, sales topped |one billion dollars a year. The company ran nine hundred fifteen stores, and a hundred sixty two of them were *Kmarts*.",
+   "kicker": "1966",
+   "prefix": "$",
+   "value": 1,
+   "suffix": "B",
+   "label": "in sales",
+   "tone": "gold",
+   "source": "CNN Money, a Kmart timeline"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen sixty five, Wikipedia says, Kmart came up with the thing a lot of you probably remember. |A flashing blue light, on a *pole*.",
+   "lines": [
+    "A blue",
+    "*light*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "quote",
+   "say": "Attention, Kmart shoppers",
+   "text": "Attention, Kmart shoppers",
+   "by": "the Blue Light Special announcement",
+   "reader": "woman",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "The AP says stores would flash that blue light, and someone would come on the store's speakers. And there'd be a sale, right *then*.",
+   "lines": [
+    "Right",
+    "*then*"
+   ],
+   "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventy seven, CNN says, the company stopped calling itself Kresge. It changed its name to *Kmart*.",
+   "lines": [
+    "Kresge",
+    "*becomes Kmart*"
+   ],
+   "source": "CNN Money, a Kmart timeline"
+  },
+  {
+   "type": "atlas",
+   "say": "And it kept growing. In April nineteen eighty one, Wikipedia says, the two thousandth Kmart opened, |in Kearny, New *Jersey*. By that December, there were two thousand fifty five, across America and Canada.",
+   "base": "world",
+   "view": [
+    -126,
+    23,
+    -64,
+    50
+   ],
+   "held": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    },
+    {
+     "pin": [
+      -83.35,
+      42.32
+     ],
+     "label": "Garden City"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -74.15,
+      40.77
+     ],
+     "label": "Kearny, N.J."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Kmart",
+   "date": "April 1981"
+  },
+  {
+   "type": "list",
+   "say": "And Kmart started buying other chains, CNN's timeline says. |Waldenbooks in eighty four. |The Sports Authority in nineteen ninety. |OfficeMax in ninety one, and Borders books in ninety *two*.",
+   "title": "Kmart goes shopping",
+   "points": [
+    "Waldenbooks, 1984",
+    "The Sports Authority, 1990",
+    "OfficeMax and Borders, 1991 to 1992"
+   ],
+   "source": "CNN Money, a Kmart timeline"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen eighty seven, CNN says, Kmart signed up a spokeswoman and consultant you might know. |Martha *Stewart*.",
+   "lines": [
+    "Martha",
+    "*Stewart*"
+   ],
+   "source": "CNN Money, a Kmart timeline"
+  },
+  {
+   "type": "card",
+   "say": "So by the late eighties, Kmart's huge. Thousands of stores, a famous blue light, and a famous spokeswoman. |What could possibly go *wrong*?",
+   "lines": [
+    "What could",
+    "*go wrong?*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "Remember that store that opened in Arkansas, six months after the first Kmart? |Chapter three. |*Walmart*.",
+   "number": 3,
+   "title": "Walmart",
+   "line": "*1990 to 2002*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "In November nineteen ninety, Wikipedia says, Walmart passed Kmart. |It became the second biggest retailer in America, right behind *Sears*.",
+   "lines": [
+    "Walmart",
+    "*passes Kmart*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "Kmart still hit its peak store count four years later, Wikipedia says. But it wasn't the biggest anymore. And it wasn't the *cheapest*.",
+   "lines": [
+    "Not the",
+    "*cheapest*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "list",
+   "say": "And in the mid nineties, CNN's timeline says, Kmart sold off the chains it had bought. |Most of The Sports Authority. |Most of OfficeMax. |And Borders, spun off in ninety *five*.",
+   "title": "Selling it all off",
+   "points": [
+    "The Sports Authority",
+    "OfficeMax",
+    "Borders"
+   ],
+   "source": "CNN Money, a Kmart timeline"
+  },
+  {
+   "type": "card",
+   "say": "The AP says Kmart got squeezed from both sides. Walmart had lower prices. And Target had trendier *stuff*.",
+   "lines": [
+    "Squeezed",
+    "*both ways*"
+   ],
+   "source": "AP via Fortune, Kmart closes last big store"
+  },
+  {
+   "type": "quote",
+   "say": "Competing on price with Wal-Mart doesn't work.",
+   "text": "Competing on price with Wal-Mart doesn't work.",
+   "by": "retail analyst Kurt Barnard, to CNN Money, 2002",
+   "reader": "man",
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "card",
+   "say": "And analysts told CNN that's exactly what had hurt Kmart. Years of trying to beat Walmart and Target, selling the same kinds of brands, at the same kinds of *prices*.",
+   "lines": [
+    "Same brands,",
+    "*same prices*"
+   ],
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "card",
+   "say": "CNN says Kmart cut back on its promotions, right while Walmart and Target were adding *more*. |And the credit ratings agencies downgraded Kmart's debt. It even got dropped from the S and P five *hundred*.",
+   "lines": [
+    "Fewer",
+    "*sales*"
+   ],
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "timeline",
+   "say": "Then came a new plan. |In two thousand, CNN's timeline says, Charles Conaway took over as CEO. |That same year, Wikipedia says, Martha Stewart's kitchen line hit the shelves. |And in two thousand one, Kmart bought into the internet, with BlueLight dot *com*.",
+   "title": "A new plan",
+   "events": [
+    {
+     "year": "2000",
+     "text": "a new CEO"
+    },
+    {
+     "year": "2000",
+     "text": "Martha Stewart's kitchen line"
+    },
+    {
+     "year": "2001",
+     "text": "BlueLight.com"
+    }
+   ],
+   "source": "CNN Money, a Kmart timeline"
+  },
+  {
+   "type": "card",
+   "say": "And CNN says that a year before the bankruptcy, Kmart closed three hundred fifty *stores*.",
+   "lines": [
+    "350",
+    "*stores closed*"
+   ],
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, in January two thousand two, the food stopped coming. |Chapter four. |*Bankruptcy*.",
+   "number": 4,
+   "title": "Bankruptcy",
+   "line": "*2002 to 2005*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "CNN says Kmart's biggest food supplier, a company called Fleming, stopped shipping. Kmart had missed its weekly *payments*.",
+   "lines": [
+    "The trucks",
+    "*stop*"
+   ],
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "photo",
+   "say": "The next day, January twenty second, two thousand two, CNN says, Kmart filed for Chapter eleven *bankruptcy*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Kmart_Lake_Street_Minneapolis.jpg",
+   "caption": "A Kmart in Minneapolis",
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "card",
+   "say": "CNN says Kmart lined up two billion dollars in new financing to keep its stores open. And it hoped to be out of bankruptcy in about a *year*.",
+   "lines": [
+    "$2 billion",
+    "*to keep going*"
+   ],
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "bars",
+   "say": "CNN says Kmart had |seventeen billion dollars in assets. The biggest retail bankruptcy before that, Federated, in nineteen ninety, had |seven point nine billion. And Montgomery Ward, in ninety seven, had |four point *nine*.",
+   "title": "Biggest retail bankruptcies, by assets",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Kmart, 2002",
+     "value": 17,
+     "tone": "red"
+    },
+    {
+     "label": "Federated, 1990",
+     "value": 7.9,
+     "tone": "teal"
+    },
+    {
+     "label": "Montgomery Ward, 1997",
+     "value": 4.9,
+     "tone": "teal"
+    }
+   ],
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "card",
+   "say": "That made Kmart's the biggest retail bankruptcy in American history, up to that *point*.",
+   "lines": [
+    "Biggest",
+    "*ever*"
+   ],
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "stat",
+   "say": "And the stock? CNN says it fell a dollar in one day, |to seventy four *cents*.",
+   "kicker": "Jan. 22, 2002",
+   "prefix": "$",
+   "value": 0.74,
+   "decimals": 2,
+   "label": "a share",
+   "tone": "red",
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Kmart had two thousand one hundred fourteen stores when it filed. And about two hundred seventy five thousand people worked *there*.",
+   "lines": [
+    "275,000",
+    "*workers*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "quote",
+   "say": "We are determined to complete our reorganization as quickly and smoothly as possible",
+   "text": "We are determined to complete our reorganization as quickly and smoothly as possible",
+   "by": "CEO Charles Conaway, January 2002, via CNN Money",
+   "reader": "man",
+   "source": "CNN Money, Kmart files Chapter 11"
+  },
+  {
+   "type": "card",
+   "say": "In January two thousand three, Wikipedia says, Kmart closed three hundred twenty six more *stores*.",
+   "lines": [
+    "326",
+    "*more closed*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "stat",
+   "say": "That May, Kmart came out of bankruptcy, Wikipedia says. And a hedge fund run by an investor named Eddie Lampert now controlled |fifty three percent of *it*.",
+   "kicker": "Kmart, May 2003",
+   "value": 53,
+   "suffix": "%",
+   "label": "owned by Lampert's fund",
+   "tone": "gold",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "And then, Lampert's Kmart did something nobody saw coming. In November two thousand four, Wikipedia says, it announced it would buy *Sears*.",
+   "lines": [
+    "Kmart",
+    "*buys Sears*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the price was |eleven billion dollars. In two thousand five, the two became one company. Sears *Holdings*.",
+   "kicker": "Kmart plus Sears",
+   "prefix": "$",
+   "value": 11,
+   "suffix": "B",
+   "label": "deal",
+   "tone": "gold",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "chapter",
+   "say": "Two old giants, together. |Chapter five. |The last *store*.",
+   "number": 5,
+   "title": "The Last Store",
+   "line": "*2005 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The AP says that after the merger, Kmart had about fourteen hundred stores. And Lampert promised to bring both chains back to their former *greatness*.",
+   "lines": [
+    "Former",
+    "*greatness*"
+   ],
+   "source": "AP via Fortune, Kmart closes last big store"
+  },
+  {
+   "type": "card",
+   "say": "But then the two thousand eight recession hit, the AP says. And Amazon kept getting bigger. |And that plan fell *apart*.",
+   "lines": [
+    "Then",
+    "*2008*"
+   ],
+   "source": "AP via Fortune, Kmart closes last big store"
+  },
+  {
+   "type": "photo",
+   "say": "One by one, the Kmart stores went dark. Here's one in Virginia, with the closing signs *up*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Kmart_(Closing)_-_Tabb,_VA_(49067714262).jpg",
+   "caption": "A Kmart closing in Tabb, Virginia",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "quote",
+   "say": "I'm not sure Kmart on its own could ever be a great retailer",
+   "text": "I'm not sure Kmart on its own could ever be a great retailer",
+   "by": "Eddie Lampert, 2018, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "That's Kmart's own owner, saying that out loud about his own *store*.",
+   "lines": [
+    "The owner",
+    "*said it*"
+   ]
+  },
+  {
+   "type": "timeline",
+   "say": "On October fifteenth, twenty eighteen, Sears Holdings filed for bankruptcy too. |In twenty nineteen, Transformco bought two hundred two of the Kmarts that were left. |And in November twenty twenty one, the last Kmart in Michigan, the state where the first full size one opened, *closed*.",
+   "title": "The end of the line",
+   "events": [
+    {
+     "year": "2018",
+     "text": "Sears Holdings files"
+    },
+    {
+     "year": "2019",
+     "text": "Transformco buys it"
+    },
+    {
+     "year": "2021",
+     "text": "last Michigan Kmart"
+    }
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "atlas",
+   "say": "And then there was one big one left on the mainland. The AP says it was in Bridgehampton, New York, |out in the *Hamptons*.",
+   "base": "world",
+   "view": [
+    -126,
+    23,
+    -64,
+    50
+   ],
+   "held": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    },
+    {
+     "pin": [
+      -83.35,
+      42.32
+     ],
+     "label": "Garden City"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -72.3,
+      40.93
+     ],
+     "label": "Bridgehampton, N.Y."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. AP via ABC7, Kmart shoppers bi",
+   "date": "2024"
+  },
+  {
+   "type": "card",
+   "say": "The AP says that store opened in nineteen ninety nine, in an old Caldor store. And at the end, the back half of it was *empty*.",
+   "lines": [
+    "Half",
+    "*empty*"
+   ],
+   "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "photo",
+   "say": "The signs said seventy percent off. All sales final, the AP *says*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Store_closing_sale_(26367425430).jpg",
+   "caption": "A store closing sale",
+   "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "card",
+   "say": "And the AP says the closest Walmart and Target were about twenty five miles away. Around a forty five minute *drive*.",
+   "lines": [
+    "25 miles",
+    "*to Walmart*"
+   ],
+   "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "card",
+   "say": "One shopper told the AP that everything's very expensive out there, and that they'd needed a store like this. In the Hamptons, Kmart was where regular people could *shop*.",
+   "lines": [
+    "For regular",
+    "*people*"
+   ],
+   "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "quote",
+   "say": "It's the end of an era. We shopped here for Christmas every year. It was a mainstay out here.",
+   "text": "It's the end of an era. We shopped here for Christmas every year. It was a mainstay out here.",
+   "by": "a Bridgehampton shopper, to the AP",
+   "reader": "woman",
+   "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "card",
+   "say": "Other shoppers told the AP they'd always liked the prices. One woman said she remembered shopping there with her *dad*.",
+   "lines": [
+    "With",
+    "*dad*"
+   ],
+   "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "quote",
+   "say": "But now, like everyone else, I do a lot of my shopping online. It's a lot more convenient.",
+   "text": "But now, like everyone else, I do a lot of my shopping online. It's a lot more convenient.",
+   "by": "a Bridgehampton shopper, to the AP",
+   "reader": "woman",
+   "source": "AP via ABC7, Kmart shoppers bid farewell"
+  },
+  {
+   "type": "card",
+   "say": "That store closed on October twentieth, twenty twenty four, Wikipedia says. The last full size Kmart on the American *mainland*.",
+   "lines": [
+    "October 20,",
+    "*2024*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "And the Miami store that's left? Wikipedia says it got cut down to a smaller store back in March twenty twenty three. It isn't a full line Kmart anymore.",
+   "lines": [
+    "Smaller",
+    "*now*"
+   ],
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "photo",
+   "say": "And the blue light? Wikipedia says the Blue Light Special was retired in nineteen ninety one. It came back a few times, and got one last run in November twenty *fifteen*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Cromwell,_CT_Kmart_02.jpg",
+   "caption": "A Kmart in Cromwell, Connecticut",
+   "source": "Wikipedia, Kmart"
+  },
+  {
+   "type": "card",
+   "say": "So Kmart opened the same year as Walmart, and it opened first. |Sixty years later, Walmart's everywhere. And Kmart's down to three *stores*.",
+   "lines": [
+    "Down to",
+    "*three*"
+   ]
+  }
+ ]
+}
