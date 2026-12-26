@@ -1,0 +1,561 @@
+{
+ "style": "clean",
+ "hook": "myth",
+ "title": "The Dot-Com Crash: How $5 Trillion Disappeared",
+ "description": "It wasn't just a sock puppet. From Alan Greenspan's 'irrational exuberance' warning in 1996 to the Nasdaq's peak on March 10, 2000, and a 78% fall by October 2002. Pets.com, the $1.2 million Super Bowl ad and the 19-cent stock; Webvan's $1 billion warehouse order; AOL at $226 billion; and the companies that survived.",
+ "tags": [
+  "dot-com bubble",
+  "dot-com crash",
+  "Pets.com",
+  "Webvan",
+  "Nasdaq",
+  "2000",
+  "stock market history",
+  "Alan Greenspan",
+  "irrational exuberance",
+  "economic history"
+ ],
+ "thumb": [
+  "$5 TRILLION",
+  "*GONE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Alan_Greenspan_color_photo_portrait.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Dot-com bubble",
+   "url": "https://en.wikipedia.org/wiki/Dot-com_bubble"
+  },
+  {
+   "name": "Wikipedia: Pets.com",
+   "url": "https://en.wikipedia.org/wiki/Pets.com"
+  },
+  {
+   "name": "Wikipedia: Webvan",
+   "url": "https://en.wikipedia.org/wiki/Webvan"
+  },
+  {
+   "name": "Federal Reserve: Greenspan, December 5, 1996",
+   "url": "https://www.federalreserve.gov/boarddocs/speeches/19961205.htm"
+  },
+  {
+   "name": "CNBC: Legends of the dot-com era (2015)",
+   "url": "https://www.cnbc.com/2015/02/25/legends-of-the-dot-com-era-are-now.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "You've probably heard that the dot com crash was just a bunch of silly websites going bust. A sock puppet, a few bad ideas, |and that's it.",
+   "lines": [
+    "Just a few",
+    "*silly websites?*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Not even close. It's a lot bigger than that. Wikipedia says that by the end of the downturn in two thousand two, stocks had lost |five trillion dollars in market value. That's trillion, with a *T*.",
+   "kicker": "Lost by 2002",
+   "value": 5,
+   "prefix": "$",
+   "suffix": " trillion",
+   "label": "in stock market value",
+   "tone": "red",
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "title",
+   "say": "And if you had a retirement account back then, some of that money was probably yours. So how did America talk itself into the biggest stock bubble of its time? Let's log on.",
+   "text": "The Dot-Com Crash",
+   "line": "1996 to 2002"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a warning that almost nobody listened to. |Chapter one. |The *warning*.",
+   "number": 1,
+   "title": "The Warning",
+   "line": "*1996*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Picture the mid nineteen nineties. You'll remember this. Dial up modems screeching. A brand new thing called the World Wide Web. And a stock market that just kept going *up*.",
+   "item": "https://commons.wikimedia.org/wiki/File:External_33.6k_serial_dial-up_modem.jpg",
+   "caption": "A 1990s dial-up modem"
+  },
+  {
+   "type": "photo",
+   "say": "On December fifth, nineteen ninety six, Federal Reserve chairman Alan Greenspan gave a dinner speech in Washington, at the American Enterprise Institute. It was a long, dry talk about central banking. |And buried in the middle, he asked a question that became *famous*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alan_Greenspan_color_photo_portrait.jpg",
+   "caption": "Alan Greenspan, Federal Reserve chairman",
+   "source": "Federal Reserve, Greenspan speech, 1996"
+  },
+  {
+   "type": "quote",
+   "say": "how do we know when irrational exuberance has unduly escalated asset values",
+   "text": "how do we know when irrational exuberance has unduly escalated asset values",
+   "by": "Alan Greenspan, December 5, 1996",
+   "reader": "man",
+   "source": "Federal Reserve, Greenspan speech, 1996"
+  },
+  {
+   "type": "card",
+   "say": "Irrational exuberance. In plain English, are people getting a little too excited? He pointed to Japan, the speech shows, where inflated prices had been followed by a long *decline*.",
+   "lines": [
+    "Irrational",
+    "*exuberance*"
+   ],
+   "source": "Federal Reserve, Greenspan speech, 1996"
+  },
+  {
+   "type": "card",
+   "say": "But the warning didn't stick. The market kept climbing. |And over the next few years, the excitement only got *bigger*.",
+   "lines": [
+    "The warning",
+    "*didn't stick*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "By the late nineties, all you needed was a dot com at the end of your name. |Chapter two. |The *mania*.",
+   "number": 2,
+   "title": "The Mania",
+   "line": "*1998 to 2000*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Take Pets dot com. Wikipedia says the site launched in November nineteen ninety eight, selling pet food and supplies online. And Amazon took a big stake in *it*.",
+   "lines": [
+    "Pets.com,",
+    "*November 1998*"
+   ],
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "card",
+   "say": "Its mascot was a talking sock puppet. Wikipedia says the puppet first showed up in ads in August nineteen ninety nine. |And it got *famous*.",
+   "lines": [
+    "A talking",
+    "*sock puppet*"
+   ],
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "share",
+   "say": "Wikipedia says Amazon took a |fifty four percent stake in its first funding round. When the online bookstore backs you, people figure you must be onto *something*.",
+   "title": "Amazon's stake in Pets.com",
+   "value": 54,
+   "label": "owned by Amazon",
+   "tone": "gold",
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "stat",
+   "say": "How famous? In nineteen ninety nine, Wikipedia says, it got its own balloon in the Macy's Thanksgiving Day Parade. |Thirty six feet *tall*.",
+   "kicker": "Macy's parade, 1999",
+   "value": 36,
+   "suffix": " ft",
+   "label": "sock puppet balloon",
+   "tone": "gold",
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "stat",
+   "say": "Then came the Super Bowl in January two thousand. Wikipedia says twelve of the sixty one ads that day were from dot coms. Pets dot com's ad alone cost |one point two million *dollars*.",
+   "kicker": "Pets.com Super Bowl ad",
+   "value": 1.2,
+   "prefix": "$",
+   "suffix": " million",
+   "decimals": 1,
+   "label": "for one spot, January 2000",
+   "tone": "red",
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "card",
+   "say": "And people loved that ad. Wikipedia says USA Today's Ad Meter ranked it number five. |A hit commercial, for a company that was losing money on every *sale*.",
+   "lines": [
+    "Ad Meter:",
+    "*number 5*"
+   ],
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "stat",
+   "say": "And here's the part that should've been a red flag. Wikipedia says Pets dot com was buying products for about |three times what it sold them *for*.",
+   "kicker": "Pets.com's problem",
+   "value": 3,
+   "suffix": "x",
+   "label": "what it paid vs. what it charged",
+   "tone": "red",
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. Every bag of dog food that went out the door lost money. |And the more it sold, the more it *lost*.",
+   "lines": [
+    "The more it sold,",
+    "*the more it lost*"
+   ],
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "stat",
+   "say": "Didn't matter. It didn't slow anyone down. In February two thousand, Pets dot com went public on the Nasdaq at eleven dollars a share. Wikipedia says it raised |eighty two point five million *dollars*.",
+   "kicker": "Pets.com IPO, Feb. 2000",
+   "value": 82.5,
+   "prefix": "$",
+   "suffix": " million",
+   "decimals": 1,
+   "label": "at $11 a share",
+   "tone": "gold",
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "card",
+   "say": "For a little while, it worked. The stock was trading, the puppet was on T V, and the company had money in the bank. |For about nine *months*.",
+   "lines": [
+    "For about",
+    "*nine months*"
+   ],
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "card",
+   "say": "Pets dot com wasn't alone. Webvan wanted to deliver groceries to your door. Wikipedia says it was founded by Louis Borders, who'd also co founded the Borders *bookstores*.",
+   "lines": [
+    "Webvan:",
+    "*groceries online*"
+   ],
+   "source": "Wikipedia, Webvan"
+  },
+  {
+   "type": "stat",
+   "say": "Webvan went public in November nineteen ninety nine. Wikipedia says the deal valued it at more than |four point eight billion *dollars*.",
+   "kicker": "Webvan's IPO value",
+   "value": 4.8,
+   "prefix": "$",
+   "suffix": " billion",
+   "decimals": 1,
+   "label": "November 1999",
+   "tone": "gold",
+   "source": "Wikipedia, Webvan"
+  },
+  {
+   "type": "card",
+   "say": "And on its first day of trading, Wikipedia says, the stock closed sixty five percent above its I P O price. |Investors couldn't buy it fast *enough*.",
+   "lines": [
+    "Day one:",
+    "*up 65%*"
+   ],
+   "source": "Wikipedia, Webvan"
+  },
+  {
+   "type": "stat",
+   "say": "And then it spent like it. Wikipedia says Webvan placed a |one billion dollar order with Bechtel to build its *warehouses*.",
+   "kicker": "Webvan's warehouse order",
+   "value": 1,
+   "prefix": "$",
+   "suffix": " billion",
+   "label": "placed with Bechtel",
+   "tone": "red",
+   "source": "Wikipedia, Webvan"
+  },
+  {
+   "type": "card",
+   "say": "It even bought its rival. CNBC says Webvan acquired HomeGrocer in June two thousand. |Two online grocers, rolled into *one*.",
+   "lines": [
+    "Webvan buys",
+    "*HomeGrocer*"
+   ],
+   "source": "CNBC, legends of the dot-com era, 2015"
+  },
+  {
+   "type": "list",
+   "say": "And the money was everywhere. CNBC later tallied what some of these companies were worth at the top. |eToys, ten point three billion. |GeoCities, bought by Yahoo for five billion. |Netscape, bought by AOL for ten *billion*.",
+   "title": "What they were worth",
+   "points": [
+    "eToys: $10.3 billion",
+    "GeoCities: $5 billion to Yahoo",
+    "Netscape: $10 billion to AOL"
+   ],
+   "source": "CNBC, legends of the dot-com era, 2015"
+  },
+  {
+   "type": "photo",
+   "say": "And the biggest one of all? AOL. CNBC says that after it announced its merger with Time Warner in two thousand, AOL was valued at two hundred twenty six billion *dollars*.",
+   "item": "https://commons.wikimedia.org/wiki/File:AOL-CDs_Deutschland.jpg",
+   "caption": "AOL trial CDs",
+   "source": "CNBC, legends of the dot-com era, 2015"
+  },
+  {
+   "type": "chapter",
+   "say": "Everything was going up. Right until the day it didn't. |Chapter three. |The *top*.",
+   "number": 3,
+   "title": "The Top",
+   "line": "*March 10, 2000*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "On Friday, March tenth, two thousand, the Nasdaq Composite, the index packed with tech stocks, hit its peak. Wikipedia puts it at |five thousand forty eight point six *two*.",
+   "kicker": "Nasdaq peak, 2000",
+   "value": 5048.62,
+   "decimals": 2,
+   "label": "Friday, March 10, 2000",
+   "tone": "gold",
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "card",
+   "say": "That same day, CNBC says, an online grocer called HomeGrocer made its stock market debut. It had about twenty one million dollars in yearly revenue, |and a two billion dollar *valuation*.",
+   "lines": [
+    "HomeGrocer:",
+    "*$2 billion*"
+   ],
+   "source": "CNBC, legends of the dot-com era, 2015"
+  },
+  {
+   "type": "card",
+   "say": "Nobody rang a bell at the top. There was no single headline. But from that Friday on, the money started heading for the *exits*.",
+   "lines": [
+    "No bell",
+    "*at the top*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "And the ad money kept flowing for a while. Wikipedia says that even the following year, |seventeen dot coms bought spots during the Super *Bowl*.",
+   "kicker": "Super Bowl 2001",
+   "value": 17,
+   "label": "dot-coms still buying ads",
+   "tone": "gold",
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what happened next. |From that peak in March two thousand, the Nasdaq slid for two and a half years. |Wikipedia says that by October two thousand two, it was down seventy eight *percent*.",
+   "title": "Nasdaq, % of its March 2000 peak",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "March 2000",
+     "value": 100,
+     "tone": "gold"
+    },
+    {
+     "label": "October 2002",
+     "value": 22,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "card",
+   "say": "Seventy eight percent. Imagine a ten thousand dollar tech fund, |worth about twenty two hundred two and a half years *later*.",
+   "lines": [
+    "$10,000",
+    "*to about $2,200*"
+   ],
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "stat",
+   "say": "And the internet stocks got it worst. Wikipedia says that by late two thousand, they'd already lost |one point seven five five trillion dollars in *value*.",
+   "kicker": "Internet stocks, 2000",
+   "value": 1.755,
+   "prefix": "$",
+   "suffix": " trillion",
+   "decimals": 3,
+   "label": "value lost",
+   "tone": "red",
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, one by one, the famous names started turning off the lights. |Chapter four. |The *bust*.",
+   "number": 4,
+   "title": "The Bust",
+   "line": "*2000 to 2002*",
+   "mood": "tense"
+  },
+  {
+   "type": "timeline",
+   "say": "Pets dot com went first. It didn't last long. |On November seventh, two thousand, Wikipedia says, it announced it would liquidate. |Two days later, it stopped taking orders. |That was just nine months after its *IPO*.",
+   "title": "The end of Pets.com",
+   "events": [
+    {
+     "year": "Feb 2000",
+     "text": "IPO at $11 a share"
+    },
+    {
+     "year": "Nov 7",
+     "text": "announces liquidation"
+    },
+    {
+     "year": "Nov 9",
+     "text": "stops taking orders"
+    }
+   ],
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "stat",
+   "say": "On the day it announced the shutdown, Wikipedia says, its stock fell to |nineteen *cents*.",
+   "kicker": "Pets.com stock, 2000",
+   "value": 0.19,
+   "prefix": "$",
+   "decimals": 2,
+   "label": "down from $11",
+   "tone": "red",
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says |two hundred fifty five of its three hundred twenty employees were laid off. And the sock puppet? Its rights later sold for one hundred twenty five thousand *dollars*.",
+   "kicker": "Pets.com layoffs",
+   "value": 255,
+   "label": "of 320 employees",
+   "tone": "red",
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "card",
+   "say": "The cleanup took a while. Wikipedia says the liquidation wasn't finished until January eighteenth, two thousand one. By then, Amazon's stake had already shrunk to about thirty *percent*.",
+   "lines": [
+    "Done by",
+    "*January 2001*"
+   ],
+   "source": "Wikipedia, Pets.com"
+  },
+  {
+   "type": "card",
+   "say": "Webvan lasted a little longer. Wikipedia says it shut down in June two thousand one, after losing more than eight hundred million dollars. |About two thousand people lost their *jobs*.",
+   "lines": [
+    "Webvan:",
+    "*2,000 jobs gone*"
+   ],
+   "source": "Wikipedia, Webvan"
+  },
+  {
+   "type": "bars",
+   "say": "Put those numbers side by side. |Webvan, worth more than four point eight billion at its I P O. |And the money it lost before it closed, more than eight hundred *million*.",
+   "title": "Webvan, $ millions",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "Value at IPO, 1999",
+     "value": 4800,
+     "tone": "gold"
+    },
+    {
+     "label": "Lost by 2001",
+     "value": 800,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Webvan"
+  },
+  {
+   "type": "card",
+   "say": "eToys went bankrupt. Kozmo, the delivery service, crashed in two thousand one, CNBC says. |And AOL Time Warner, the giant, would eventually be split back *apart*.",
+   "lines": [
+    "eToys, Kozmo,",
+    "*and AOL*"
+   ],
+   "source": "CNBC, legends of the dot-com era, 2015"
+  },
+  {
+   "type": "stat",
+   "say": "Some of the founders had been worth a fortune on paper. CNBC says the co founders of theglobe dot com were valued at |eight hundred forty million dollars. The company closed in two thousand *eight*.",
+   "kicker": "theglobe.com founders",
+   "value": 840,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "on paper, at the top",
+   "tone": "gold",
+   "source": "CNBC, legends of the dot-com era, 2015"
+  },
+  {
+   "type": "card",
+   "say": "But here's what the myth leaves out. It wasn't just the silly startups. That five trillion dollar figure is the whole stock market, |not just the sock *puppets*.",
+   "lines": [
+    "Not just",
+    "*the startups*"
+   ],
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "card",
+   "say": "Even Amazon. Wikipedia says that even the survivors, like Amazon, lost large portions of their stock market *value*.",
+   "lines": [
+    "Even",
+    "*Amazon*"
+   ],
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "chapter",
+   "say": "So was the whole internet thing a mistake? Not quite. |Chapter five. |The *survivors*.",
+   "number": 5,
+   "title": "The Survivors",
+   "line": "*2002 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "share",
+   "say": "Wikipedia says that about |forty eight percent of dot com companies survived through two thousand four. Most of them were worth a lot *less*.",
+   "title": "Dot-com companies still alive in 2004",
+   "value": 48,
+   "label": "survived, at lower values",
+   "tone": "teal",
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "card",
+   "say": "And a few of those survivors became the giants we know. Wikipedia names Amazon and eBay among the companies that pulled *through*.",
+   "lines": [
+    "Amazon",
+    "*and eBay*"
+   ],
+   "source": "Wikipedia, Dot-com bubble"
+  },
+  {
+   "type": "card",
+   "say": "And the people kept going too. CNBC says Pets dot com's last CEO, Julie Wainwright, went on to run The Real Real, a luxury resale site. |And Wikipedia says PetSmart bought the Pets dot com *address*.",
+   "lines": [
+    "Pets.com",
+    "*now goes to PetSmart*"
+   ],
+   "source": "CNBC, legends of the dot-com era, 2015"
+  },
+  {
+   "type": "stat",
+   "say": "And the Nasdaq? CNBC reported that in early twenty fifteen, it was only just getting back near five thousand. That's about |fifteen years to get back to where it *was*. And it wasn't easy money for anyone who'd bought at the top.",
+   "kicker": "Nasdaq's comeback",
+   "value": 15,
+   "suffix": " years",
+   "label": "to get back near 5,000",
+   "tone": "gold",
+   "source": "CNBC, legends of the dot-com era, 2015"
+  },
+  {
+   "type": "card",
+   "say": "So the dot com crash wasn't really about one sock puppet, and it isn't just a funny story. The ideas were mostly right. |The prices were *wrong*.",
+   "lines": [
+    "Right ideas,",
+    "*wrong prices*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And Greenspan's question still hangs over every boom since. How do you know when irrational exuberance has gone too far? |Usually, not until *after*.",
+   "lines": [
+    "How do you know?",
+    "*Usually, after*"
+   ],
+   "source": "Federal Reserve, Greenspan speech, 1996"
+  }
+ ]
+}
