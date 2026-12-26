@@ -1,0 +1,697 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "Pearl Harbor: The Warning Nobody Believed",
+ "description": "At 7:02 on the morning of December 7, 1941, two Army privates at the Opana radar site saw a huge formation of planes heading for Oahu. The warnings, the two waves, the USS Arizona, the cost, and Roosevelt's day of infamy, minute by minute, from the Navy and National Park Service records.",
+ "tags": [
+  "Pearl Harbor",
+  "December 7 1941",
+  "World War II",
+  "USS Arizona",
+  "Day of Infamy",
+  "WWII history",
+  "Opana radar",
+  "military history",
+  "1941"
+ ],
+ "thumb": [
+  "THEY SAW IT",
+  "*COMING*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg",
+ "links": [
+  {
+   "name": "Naval History and Heritage Command: Pearl Harbor fact sheet",
+   "url": "https://history.navy.mil/content/history/museums/nmusn/education/educational-resources/the-date-that-lives-in-infamy--pearl-harbor--high-school-/the-aftermath/pearl-harbor-fact-sheet.html"
+  },
+  {
+   "name": "National Park Service: Remembering Pearl Harbor, minute by minute",
+   "url": "https://www.nps.gov/perl/learn/historyculture/timeline.htm"
+  },
+  {
+   "name": "National Park Service: Opana mobile radar site",
+   "url": "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm"
+  },
+  {
+   "name": "National Park Service: Military casualties",
+   "url": "https://www.nps.gov/perl/learn/historyculture/military-casualties.htm"
+  },
+  {
+   "name": "History.com: Pearl Harbor facts",
+   "url": "https://www.history.com/articles/pearl-harbor-facts-wwii-attack"
+  },
+  {
+   "name": "National Museum of the U.S. Air Force: Day of Infamy",
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196218/day-of-infamy-the-pearl-harbor-attack/"
+  },
+  {
+   "name": "National Archives: Day of Infamy",
+   "url": "https://www.archives.gov/education/lessons/day-of-infamy"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Seven oh two in the morning, Sunday, December seventh, nineteen forty one. On a hill on the north shore of Oahu, two Army privates are watching a radar *screen*.",
+   "lines": [
+    "7:02 a.m.,",
+    "*Opana radar*"
+   ],
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "stat",
+   "say": "The National Park Service says Joseph Lockard and George Elliott saw something huge on that screen. Planes, |a hundred thirty seven miles out, and coming *closer*.",
+   "kicker": "Opana radar, 7:02 a.m.",
+   "value": 137,
+   "suffix": " mi",
+   "label": "out, and closing",
+   "tone": "red",
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "card",
+   "say": "They called it in. And the officer on the other end thought he'd figured out what it was. |He told them not to *worry*.",
+   "lines": [
+    "Don't",
+    "*worry*"
+   ],
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Pearl Harbor. Minute by minute, from the first warning to the day that'll live in *infamy*.",
+   "text": "Pearl Harbor: The Warning Nobody Believed",
+   "line": "December 7, 1941"
+  },
+  {
+   "type": "chapter",
+   "say": "But the first warning that morning didn't come from radar. It came from the sea, hours earlier. |Chapter one. |The *warnings*.",
+   "number": 1,
+   "title": "The Warnings",
+   "line": "*3:50 to 7:40 a.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The Japanese fleet had crossed the Pacific in secret. The Park Service says it brought six aircraft carriers. |And at ten past six, the first fighter took off from the carrier Akagi, north of *Oahu*.",
+   "base": "world",
+   "view": [
+    -172,
+    14,
+    -150,
+    32
+   ],
+   "held": [
+    {
+     "pin": [
+      -157.86,
+      21.31
+     ],
+     "label": "Oahu"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -171,
+       31
+      ],
+      [
+       -165,
+       27.5
+      ],
+      [
+       -158.0,
+       23.5
+      ]
+     ],
+     "tone": "red"
+    },
+    {
+     "pin": [
+      -158.0,
+      23.5
+     ],
+     "label": "Japanese carriers"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National Park Service, Pearl H",
+   "date": "Dec. 7, 1941"
+  },
+  {
+   "type": "card",
+   "say": "At about three fifty that morning, the Park Service says, a navy destroyer, the U S S Ward, got a report of a periscope near the harbor. |They searched, and didn't find *anything*.",
+   "lines": [
+    "A",
+    "*periscope*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "photo",
+   "say": "The plan came from Admiral Isoroku Yamamoto. History dot com says he believed only a surprise attack could *work*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Japanese_Carrier_deck_on_morning_of_attack_on_Pearl_Harbor_Nara_80-G-30549.jpg",
+   "caption": "A Japanese carrier deck, that morning",
+   "source": "History.com, Pearl Harbor facts"
+  },
+  {
+   "type": "card",
+   "say": "But at six thirty seven, the Ward spotted a periscope again, following a supply ship toward the harbor. |And the Park Service says the Ward opened *fire*.",
+   "lines": [
+    "6:37 a.m.,",
+    "*the Ward fires*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "quote",
+   "say": "We have attacked, fired upon, and dropped depth charges on a submarine operating in defensive sea areas.",
+   "text": "We have attacked, fired upon, and dropped depth charges on a submarine operating in defensive sea areas.",
+   "by": "The commander of the USS Ward, December 7, 1941",
+   "reader": "man",
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "card",
+   "say": "That's more than an hour before the attack. And it still didn't set off the *alarm*. Nobody put it together.",
+   "lines": [
+    "An hour",
+    "*early*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "atlas",
+   "say": "Then came the radar. The Park Service says that at seven, the other radar sites on Oahu were shut down for the day. |Only Opana, on the north shore, was still *on*.",
+   "base": "world",
+   "view": [
+    -158.45,
+    21.15,
+    -157.55,
+    21.85
+   ],
+   "held": [
+    {
+     "pin": [
+      -157.95,
+      21.36
+     ],
+     "label": "Pearl Harbor"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -157.97,
+      21.7
+     ],
+     "label": "Opana radar"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National Park Service, Opana r",
+   "date": "7:00 a.m."
+  },
+  {
+   "type": "timeline",
+   "say": "Here's what the Opana page says those two privates saw. |Seven oh two, planes a hundred thirty seven miles out. |Seven oh six, Elliott calls it in. Now they're a hundred thirteen miles out. |Seven fifteen, ninety two miles, at a hundred eighty miles an *hour*.",
+   "title": "Opana radar, Dec. 7",
+   "events": [
+    {
+     "year": "7:02",
+     "text": "137 miles out"
+    },
+    {
+     "year": "7:06",
+     "text": "113 miles, called in"
+    },
+    {
+     "year": "7:15",
+     "text": "92 miles, 180 mph"
+    }
+   ],
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "card",
+   "say": "The officer who'd taken that call was Lieutenant Kermit Tyler. The Park Service says it was only his second day of training on the *job*.",
+   "lines": [
+    "His second",
+    "*day*"
+   ],
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "card",
+   "say": "And he thought he knew what it was. It wasn't a crazy guess. A flight of American B seventeen bombers, due in from the West Coast that *morning*.",
+   "lines": [
+    "He thought:",
+    "*B-17s*"
+   ],
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "quote",
+   "say": "there was no way of telling what they were. The problem was, we had no identification people on staff yet.",
+   "text": "there was no way of telling what they were. The problem was, we had no identification people on staff yet.",
+   "by": "Lt. Kermit Tyler, via the National Park Service",
+   "reader": "man",
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "card",
+   "say": "The Park Service says that around seven forty, the privates lost the planes on their screen, behind the mountains. |So they went to *breakfast*.",
+   "lines": [
+    "Then,",
+    "*breakfast*"
+   ],
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the planes came. They didn't have to sneak anymore. |Chapter two. |The *first wave*.",
+   "number": 2,
+   "title": "The First Wave",
+   "line": "*7:40 to 8:40 a.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The Navy's fact sheet says the first wave was |one hundred eighty three planes. Torpedo planes, bombers and *fighters*.",
+   "kicker": "The first wave",
+   "value": 183,
+   "label": "Japanese planes",
+   "tone": "red",
+   "source": "Naval History and Heritage Command, Pearl Harbor fact sheet"
+  },
+  {
+   "type": "card",
+   "say": "At seven forty nine, the Park Service says, the lead commander, Mitsuo Fuchida, ordered the attack. |And a few minutes later, he radioed the signal that they'd caught America by *surprise*.",
+   "lines": [
+    "The",
+    "*signal*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "quote",
+   "say": "Tora, tora, tora!",
+   "text": "Tora, tora, tora!",
+   "by": "Cmdr. Mitsuo Fuchida, by radio",
+   "reader": "man",
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "atlas",
+   "say": "The attack didn't start with the ships. At seven fifty one, the Park Service says, the planes hit Wheeler Field, |and wrecked almost every fighter there on the *ground*.",
+   "base": "world",
+   "view": [
+    -158.45,
+    21.15,
+    -157.55,
+    21.85
+   ],
+   "held": [
+    {
+     "pin": [
+      -157.95,
+      21.36
+     ],
+     "label": "Pearl Harbor"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -158.04,
+      21.48
+     ],
+     "label": "Wheeler Field"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National Park Service, Pearl H",
+   "date": "7:51 a.m."
+  },
+  {
+   "type": "photo",
+   "say": "The Air Force museum says Japanese planes destroyed a hundred fifty one American aircraft on the *ground*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Japanese_attack_on_Pearl_Harbor,_Hawaii_-_NARA_-_197288.jpg",
+   "caption": "The attack, December 7, 1941",
+   "source": "National Museum of the U.S. Air Force, Day of Infamy"
+  },
+  {
+   "type": "card",
+   "say": "At seven fifty three, the Park Service says, fighters shot up the navy's flying boats at Kaneohe Bay. |A sailor named John Finn grabbed a machine gun and fired *back*.",
+   "lines": [
+    "John Finn",
+    "*fires back*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "card",
+   "say": "At seven fifty five, the Park Service says, a radio warning went out in plain words. Not code. |Just *this*.",
+   "lines": [
+    "Not",
+    "*in code*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "quote",
+   "say": "AIR RAID PEARL HARBOR THIS IS NOT DRILL",
+   "text": "AIR RAID PEARL HARBOR THIS IS NOT DRILL",
+   "by": "Radio warning, 7:55 a.m., December 7, 1941",
+   "reader": "man",
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "card",
+   "say": "At seven fifty eight, the Park Service says, torpedoes hit Battleship Row. |The West Virginia and the Oklahoma were *sunk*.",
+   "lines": [
+    "Battleship",
+    "*Row*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "card",
+   "say": "The Air Force museum says the first wave lasted about thirty minutes. |Then a quiet stretch of about fifteen *minutes*.",
+   "lines": [
+    "Thirty",
+    "*minutes*"
+   ],
+   "source": "National Museum of the U.S. Air Force, Day of Infamy"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the bomb that killed more men than any other that day. |Chapter three. |The *Arizona*.",
+   "number": 3,
+   "title": "The Arizona",
+   "line": "*About 8:06 a.m.*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Park Service says high level bombers hit the U S S Arizona. |And one bomb went all the way down into the ship's forward *magazines*.",
+   "lines": [
+    "Into the",
+    "*magazines*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "card",
+   "say": "The explosion tore the ship apart. It didn't stand a chance. History dot com says more than eleven hundred men on the Arizona were killed. |Including Rear Admiral Isaac Kidd, and the ship's captain, Franklin Van *Valkenburgh*.",
+   "lines": [
+    "More than",
+    "*1,100 killed*"
+   ],
+   "source": "History.com, Pearl Harbor facts"
+  },
+  {
+   "type": "bars",
+   "say": "The Park Service says the Arizona had |one thousand five hundred twelve men on board. |Three hundred thirty five *survived*.",
+   "title": "USS Arizona's crew",
+   "items": [
+    {
+     "label": "On board",
+     "value": 1512,
+     "tone": "teal"
+    },
+    {
+     "label": "Survived",
+     "value": 335,
+     "tone": "red"
+    }
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "card",
+   "say": "The National Park Service says that almost half of everyone killed at Pearl Harbor that day died on the *Arizona*.",
+   "lines": [
+    "Almost half",
+    "*of the dead*"
+   ],
+   "source": "National Park Service, military casualties"
+  },
+  {
+   "type": "card",
+   "say": "And on the West Virginia, History dot com says, a mess attendant named Dorie Miller grabbed a fifty caliber machine gun and started *firing*.",
+   "lines": [
+    "Dorie",
+    "*Miller*"
+   ],
+   "source": "History.com, Pearl Harbor facts"
+  },
+  {
+   "type": "photo",
+   "say": "History dot com says he became the first African American to get the Navy Cross. |He was killed in action two years later, in nineteen forty *three*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Admiral_Chester_W._Nimitz_pins_the_Navy_Cross_on_Doris_Miller,_Pearl_Harbor,_May_27,_1942.jpg",
+   "caption": "Dorie Miller gets the Navy Cross, 1942",
+   "source": "History.com, Pearl Harbor facts"
+  },
+  {
+   "type": "chapter",
+   "say": "But it wasn't over. Not even close. |Chapter four. |The *second wave*.",
+   "number": 4,
+   "title": "The Second Wave",
+   "line": "*8:54 to 10 a.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The Navy says the second wave was another |one hundred seventy *planes*.",
+   "kicker": "The second wave",
+   "value": 170,
+   "label": "more Japanese planes",
+   "tone": "red",
+   "source": "Naval History and Heritage Command, Pearl Harbor fact sheet"
+  },
+  {
+   "type": "photo",
+   "say": "It hit at eight fifty four, the Park Service says. Two destroyers, the Cassin and the Downes, were wrecked right there in dry *dock*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USS_SHAW_exploding_Pearl_Harbor_Nara_80-G-16871_2.jpg",
+   "caption": "The destroyer Shaw explodes, Dec. 7, 1941",
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "card",
+   "say": "And the battleship Nevada tried to get out of the harbor. At nine ten, the Park Service says, she was run aground at Hospital *Point*.",
+   "lines": [
+    "The Nevada",
+    "*runs aground*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "card",
+   "say": "And on the way back from breakfast, the Park Service says, the two privates from Opana saw black, oily smoke rising from Pearl *Harbor*.",
+   "lines": [
+    "Black",
+    "*smoke*"
+   ],
+   "source": "National Park Service, Opana radar site"
+  },
+  {
+   "type": "stat",
+   "say": "By ten in the morning, the Park Service says, about a hundred fifty ships had been in the harbor. And |twenty one of them were sunk or *damaged*.",
+   "kicker": "By 10 a.m.",
+   "value": 21,
+   "label": "ships sunk or damaged",
+   "tone": "red",
+   "source": "National Park Service, military casualties"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, in Washington, the Park Service says, two Japanese diplomats were on their way to Secretary of State Cordell Hull, with a message that'd come too *late*.",
+   "lines": [
+    "Too",
+    "*late*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the count. It's hard to take in. |Chapter five. |The *cost*.",
+   "number": 5,
+   "title": "The Cost",
+   "line": "*December 7, 1941*",
+   "mood": "slow"
+  },
+  {
+   "type": "bars",
+   "say": "The Navy's fact sheet breaks down the dead. |Two thousand eight sailors. |Two hundred eighteen soldiers. |One hundred nine Marines. |And sixty eight *civilians*.",
+   "title": "Americans killed at Pearl Harbor",
+   "items": [
+    {
+     "label": "Navy",
+     "value": 2008,
+     "tone": "red"
+    },
+    {
+     "label": "Army",
+     "value": 218,
+     "tone": "gold"
+    },
+    {
+     "label": "Marines",
+     "value": 109,
+     "tone": "teal"
+    },
+    {
+     "label": "Civilians",
+     "value": 68,
+     "tone": "ink"
+    }
+   ],
+   "source": "Naval History and Heritage Command, Pearl Harbor fact sheet"
+  },
+  {
+   "type": "stat",
+   "say": "That's |two thousand four hundred three Americans killed. And History dot com says another eleven hundred seventy eight were *wounded*.",
+   "kicker": "Pearl Harbor, Dec. 7",
+   "value": 2403,
+   "label": "Americans killed",
+   "tone": "red",
+   "source": "History.com, Pearl Harbor facts"
+  },
+  {
+   "type": "card",
+   "say": "The Park Service says some of the civilians were killed by American anti aircraft shells that came falling back *down*.",
+   "lines": [
+    "Friendly",
+    "*fire*"
+   ],
+   "source": "National Park Service, military casualties"
+  },
+  {
+   "type": "card",
+   "say": "Rescuers couldn't give up on the men trapped inside the capsized Oklahoma. The Park Service says they cut into the hull for twenty five hours, |and saved thirty two *men*.",
+   "lines": [
+    "25 hours,",
+    "*32 saved*"
+   ],
+   "source": "National Park Service, Pearl Harbor minute by minute"
+  },
+  {
+   "type": "list",
+   "say": "And Japan's losses? History dot com says it lost |twenty nine planes. |Five small submarines. |And a hundred twenty nine men, with one taken *prisoner*.",
+   "title": "What Japan lost",
+   "points": [
+    "29 planes",
+    "5 midget submarines",
+    "129 men killed, 1 captured"
+   ],
+   "source": "History.com, Pearl Harbor facts"
+  },
+  {
+   "type": "card",
+   "say": "But Japan didn't get everything. History dot com says the repair shops and the fuel tanks were left standing. |And there wasn't a single American aircraft carrier in the harbor that *day*.",
+   "lines": [
+    "No carriers",
+    "*in port*"
+   ],
+   "source": "History.com, Pearl Harbor facts"
+  },
+  {
+   "type": "card",
+   "say": "That turned out to matter a lot. The Navy's records show four of those Japanese carriers, Akagi, Kaga, Hiryu and Soryu, were sunk six months later, at *Midway*.",
+   "lines": [
+    "Six months",
+    "*later, Midway*"
+   ],
+   "source": "Naval History and Heritage Command, Pearl Harbor fact sheet"
+  },
+  {
+   "type": "list",
+   "say": "And the fleet came back faster than anyone expected. The Navy's fact sheet says only the Arizona and the Oklahoma were total losses. |Six other battleships were repaired. |Even the California and West Virginia, which had sunk, were raised and *fixed*.",
+   "title": "The battleships",
+   "points": [
+    "Arizona and Oklahoma: lost",
+    "Six others: repaired"
+   ],
+   "source": "Naval History and Heritage Command, Pearl Harbor fact sheet"
+  },
+  {
+   "type": "chapter",
+   "say": "And the next day, America answered. It didn't take long. |Chapter six. |*Infamy*.",
+   "number": 6,
+   "title": "Infamy",
+   "line": "*December 8, 1941*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The National Archives says President Roosevelt dictated his message to Congress at about five that afternoon. |And his first draft said December seventh was a date which will live in world *history*.",
+   "lines": [
+    "The first",
+    "*draft*"
+   ],
+   "source": "National Archives, Day of Infamy speech"
+  },
+  {
+   "type": "photo",
+   "say": "But he didn't keep that line. He changed it. And at twelve thirty the next afternoon, the Archives says, he went before Congress, |and the whole country listened on the *radio*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fdr_delivers_speech.jpg",
+   "caption": "Roosevelt asks Congress for war, Dec. 8",
+   "source": "National Archives, Day of Infamy speech"
+  },
+  {
+   "type": "quote",
+   "say": "a date which will live in infamy",
+   "text": "a date which will live in infamy",
+   "by": "Franklin D. Roosevelt, December 8, 1941",
+   "reader": "man",
+   "source": "National Archives, Day of Infamy speech"
+  },
+  {
+   "type": "card",
+   "say": "The Archives says the Senate voted for war with no one against it. |In the House, only one member said no. Jeannette Rankin of *Montana*.",
+   "lines": [
+    "Only one",
+    "*no vote*"
+   ],
+   "source": "National Archives, Day of Infamy speech"
+  },
+  {
+   "type": "timeline",
+   "say": "And then it moved fast. |At twelve thirty on December eighth, Roosevelt spoke to Congress. |At four, he signed the declaration of war. |And on December eleventh, the Air Force museum says, Germany and Italy declared war on America *too*.",
+   "title": "America goes to war",
+   "events": [
+    {
+     "year": "12:30",
+     "text": "Roosevelt speaks"
+    },
+    {
+     "year": "4:00",
+     "text": "war on Japan"
+    },
+    {
+     "year": "Dec. 11",
+     "text": "Germany and Italy"
+    }
+   ],
+   "source": "National Museum of the U.S. Air Force, Day of Infamy"
+  },
+  {
+   "type": "card",
+   "say": "And Admiral Yamamoto, who planned it all? History dot com says American fighters shot down his plane over the Solomon Islands, in nineteen forty *three*.",
+   "lines": [
+    "Yamamoto,",
+    "*1943*"
+   ],
+   "source": "History.com, Pearl Harbor facts"
+  },
+  {
+   "type": "card",
+   "say": "So that morning, two privates on a hill saw it coming, almost an hour early. They'd done their job. |And nobody knew what they were looking *at*.",
+   "lines": [
+    "They saw it",
+    "*coming*"
+   ]
+  }
+ ]
+}

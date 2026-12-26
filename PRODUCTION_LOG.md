@@ -168,4 +168,4 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 - Lesson: the 5,000-character description limit is only checked at build time. Long Commons credits (NASA SVS, Smithsonian) push it over; count credits before pushing.
 - Lesson (Dec 26): run desclen only after the photos are merged into photos.json. Without their credits it reads ~1,000 characters short (egg episode failed its first build at 5,551).
 
-- Lesson (Dec 27): at the 160 wpm voice (speed 0.78), real length is about 1.2x the preview estimate and about 134 words a minute overall (Blockbuster 1,529 words = 11:26).
+- Lesson (Dec 27): at the 160 wpm voice (speed 0.78), real length is about 1.2x the preview estimate and about 134 words a minute overall (Blockbuster 1,529 words = 11:26).| 2026-12-28-16 | Pearl Harbor: The Warning Nobody Believed | scene | rendering | NHHC, NPS x3, History.com, AF Museum, National Archives |
