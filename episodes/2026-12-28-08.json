@@ -1,0 +1,643 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "The 1973 Oil Shock: When America Ran Out of Gas",
+ "description": "In October 1973, Arab oil producers cut off oil to the United States. A barrel went from $2.90 to $11.65, regular gas rose 43 percent, and by February 1974 one in five gas stations had no fuel. Odd-even rationing, colored flags, no Christmas lights, the 55 mph speed limit, year-round daylight saving time, and how the shock changed American cars.",
+ "tags": [
+  "1973 oil crisis",
+  "oil embargo",
+  "gas lines",
+  "OPEC",
+  "1970s",
+  "Nixon",
+  "55 mph",
+  "economic history",
+  "70s nostalgia"
+ ],
+ "thumb": [
+  "NO GAS",
+  "*1974*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:AFTER_HOURS_IN_A_GASOLINE_LINE_A_DRIVER_COULD_ARRIVE_AT_THE_PUMPS_AND_FIND_OUT_THAT_THE_CAR_AHEAD_OF_HIM_WAS_THE_LAST..._-_NARA_-_555459.jpg",
+ "links": [
+  {
+   "name": "Federal Reserve History: Oil Shock of 1973-74",
+   "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+  },
+  {
+   "name": "U.S. Department of State, Office of the Historian: Oil Embargo, 1973-1974",
+   "url": "https://history.state.gov/milestones/1969-1976/oil-embargo"
+  },
+  {
+   "name": "Wikipedia: 1973 oil crisis",
+   "url": "https://en.wikipedia.org/wiki/1973_oil_crisis"
+  },
+  {
+   "name": "History.com: How the 1970s energy crisis changed America",
+   "url": "https://www.history.com/articles/1970s-energy-crisis-effects"
+  },
+  {
+   "name": "Smithsonian Magazine: Gas shortages in 1970s America",
+   "url": "https://www.smithsonianmag.com/smart-news/1970s-gas-shortages-changed-america-180977726/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Early nineteen seventy four. A gas station in America, and a line of cars around the block. It's been there for hours. |Wikipedia says that by late February, the AAA reported one in five gas stations had no fuel at *all*.",
+   "lines": [
+    "No gas",
+    "*at all*"
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says the price of a gallon of regular jumped |forty three percent in about a year. Most people never saw it *coming*.",
+   "kicker": "Regular gas, 1973-74",
+   "value": 43,
+   "suffix": "%",
+   "label": "price jump",
+   "tone": "red",
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the nineteen seventy three oil shock. Why the gas ran out, |and how it changed what America *drives*.",
+   "text": "The 1973 Oil Shock: When America Ran Out of Gas",
+   "line": "October 1973 to March 1974"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you've got to remember how cheap oil used to be. |Chapter one. |Cheap *gas*.",
+   "number": 1,
+   "title": "Cheap Gas",
+   "line": "*Before October 1973*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "The Fed says that before the embargo, a whole barrel of oil cost about |two dollars and ninety *cents*.",
+   "kicker": "A barrel of oil, 1973",
+   "value": 2.9,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "before the embargo",
+   "tone": "teal",
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says that in May nineteen seventy three, a gallon of regular gas cost about thirty eight and a half cents. |You'd fill up for a few *dollars*.",
+   "lines": [
+    "38.5 cents",
+    "*a gallon*"
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "card",
+   "say": "And service? That's included. History dot com says gas stations back then would often wash your windshield, check your oil, |and hand you a free road *map*.",
+   "lines": [
+    "Full",
+    "*service*"
+   ],
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "stat",
+   "say": "And prices weren't standing still. The Fed says that by the middle of nineteen seventy three, wholesale prices of industrial goods were rising more than |ten percent a *year*.",
+   "kicker": "Mid-1973",
+   "value": 10,
+   "suffix": "%+",
+   "label": "a year, wholesale prices",
+   "tone": "gold",
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "quote",
+   "say": "came at a most inopportune time for the United States",
+   "text": "came at a most inopportune time for the United States",
+   "by": "Fed Chairman Arthur Burns, 1974, on the oil shock",
+   "reader": "man",
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "card",
+   "say": "But here's the catch. The State Department says the American economy was getting more and more dependent on oil from *overseas*.",
+   "lines": [
+    "Dependent",
+    "*on foreign oil*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "And the oil producers were organized. The Fed says OPEC had been around since nineteen sixty. |They'd just never used it like *this*.",
+   "lines": [
+    "OPEC,",
+    "*since 1960*"
+   ],
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "quote",
+   "say": "The era of low cost energy is almost dead. Popeye is running out of cheap spinach.",
+   "text": "The era of low cost energy is almost dead. Popeye is running out of cheap spinach.",
+   "by": "Commerce Secretary Peter Peterson, via History.com",
+   "reader": "man",
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, in October nineteen seventy three, war broke out in the Middle East. |Chapter two. |The *embargo*.",
+   "number": 2,
+   "title": "The Embargo",
+   "line": "*October 1973*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The Fed's history calls it the Yom Kippur War. |And the Fed says President Nixon asked Congress for two point two billion dollars in emergency aid for *Israel*.",
+   "lines": [
+    "$2.2 billion",
+    "*for Israel*"
+   ],
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "card",
+   "say": "And right after that, on October nineteenth, the Fed says, the Arab oil producers struck back. |With an oil embargo. And Smithsonian magazine says OPEC also raised crude oil prices by seventy *percent*.",
+   "lines": [
+    "October 19,",
+    "*1973*"
+   ],
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "quote",
+   "say": "in retaliation for the U.S. decision to resupply the Israeli military",
+   "text": "in retaliation for the U.S. decision to resupply the Israeli military",
+   "by": "U.S. State Department, Office of the Historian",
+   "reader": "woman",
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "list",
+   "say": "And it wasn't just aimed at the U S. The State Department says the embargo also hit |the Netherlands. |Portugal. |And South *Africa*.",
+   "title": "Also under the embargo",
+   "points": [
+    "The Netherlands",
+    "Portugal",
+    "South Africa"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "The State Department's history says the embargo banned oil exports to those countries, |and cut oil production on top of *that*.",
+   "lines": [
+    "No exports,",
+    "*less oil*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "bars",
+   "say": "And oil's price went through the roof. |The Fed says a barrel was two dollars and ninety cents before the embargo. |By January nineteen seventy four, it was eleven sixty *five*.",
+   "title": "A barrel of oil, per the Fed",
+   "prefix": "$",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "Before the embargo",
+     "value": 2.9,
+     "tone": "teal"
+    },
+    {
+     "label": "January 1974",
+     "value": 11.65,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "card",
+   "say": "That's nearly four times as much, the Fed says. |In just a few *months*.",
+   "lines": [
+    "Nearly",
+    "*four times*"
+   ],
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "chapter",
+   "say": "And that's when Americans started feeling it, right at the pump. |Chapter three. |The *lines*.",
+   "number": 3,
+   "title": "The Lines",
+   "line": "*Winter 1973 to 1974*",
+   "mood": "tense"
+  },
+  {
+   "type": "share",
+   "say": "Remember that one in five? Wikipedia says that by late February, the AAA reported that |twenty percent of the gas stations in America had no fuel at *all*.",
+   "title": "U.S. gas stations, late February 1974",
+   "value": 20,
+   "label": "had no fuel",
+   "tone": "red",
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "photo",
+   "say": "So some states tried odd even rationing. Here's how it worked. Wikipedia says that if your license plate ended in an odd number, you could only buy gas on odd numbered days. |Even plates, even *days*.",
+   "item": "https://commons.wikimedia.org/wiki/File:THE_STATE_OF_OREGON_WAS_THE_FIRST_TO_GO_TO_A_SYSTEM_OF_ODD_AND_EVEN_NUMBERS_DURING_THE_GASOLINE_CRISIS_IN_THE_FALL..._-_NARA_-_555489.jpg",
+   "caption": "Odd and even days, Oregon",
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "list",
+   "say": "Other states used flags. Wikipedia says |green meant gas for everybody. |Yellow meant rationed. |And red meant the station was *out*.",
+   "title": "The gas station flags",
+   "points": [
+    "Green: gas for everyone",
+    "Yellow: rationed",
+    "Red: sold out"
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says President Nixon even asked gas stations not to sell gas on Saturday nights or Sundays. |The owners didn't argue. About ninety percent went *along*.",
+   "lines": [
+    "Closed",
+    "*on Sundays*"
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "card",
+   "say": "In February nineteen seventy four, Smithsonian magazine says, drivers in Maryland faced lines five miles long. |Fights broke out. And some station owners started carrying *guns*.",
+   "lines": [
+    "Five-mile",
+    "*lines*"
+   ],
+   "source": "Smithsonian Magazine, 1970s gas shortages"
+  },
+  {
+   "type": "stat",
+   "say": "The Fed's history shows a sign at one Connecticut station from that winter. |Ten gallons per customer. That's *it*.",
+   "kicker": "A Connecticut station",
+   "value": 10,
+   "label": "gallons per customer, max",
+   "tone": "gold",
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "card",
+   "say": "One Maryland driver, John Wanken, spent a whole morning hunting for gas, Smithsonian magazine says, and got two dollars' worth. |That was about what he'd burned in four hours of *driving*.",
+   "lines": [
+    "$2 of gas,",
+    "*four hours*"
+   ],
+   "source": "Smithsonian Magazine, 1970s gas shortages"
+  },
+  {
+   "type": "quote",
+   "say": "It's turning us into animals.",
+   "text": "It's turning us into animals.",
+   "by": "John Wanken, Maryland driver, 1974",
+   "reader": "man",
+   "source": "Smithsonian Magazine, 1970s gas shortages"
+  },
+  {
+   "type": "photo",
+   "say": "History dot com says some stations put up signs that said, Sorry, last car in this line. |And energy historian Jay Hakes says the pumps were slower back then, which made the waits even *longer*.",
+   "item": "https://commons.wikimedia.org/wiki/File:AFTER_HOURS_IN_A_GASOLINE_LINE_A_DRIVER_COULD_ARRIVE_AT_THE_PUMPS_AND_FIND_OUT_THAT_THE_CAR_AHEAD_OF_HIM_WAS_THE_LAST..._-_NARA_-_555459.jpg",
+   "caption": "A gas line after hours",
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "card",
+   "say": "Even Christmas wasn't safe. Wikipedia says some states asked people not to put up Christmas lights. |And Oregon banned Christmas and commercial lighting *altogether*.",
+   "lines": [
+    "No Christmas",
+    "*lights*"
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "quote",
+   "say": "Don't Be Fuelish.",
+   "text": "Don't Be Fuelish.",
+   "by": "The Ad Council's energy campaign",
+   "reader": "woman",
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just cars. History dot com says that on October twenty third, nineteen seventy three, a newspaper ad in Maine asked a question a lot of families were *asking*.",
+   "lines": [
+    "Enough oil",
+    "*for winter?*"
+   ],
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "quote",
+   "say": "Will there be enough oil to keep us warm this winter?",
+   "text": "Will there be enough oil to keep us warm this winter?",
+   "by": "A Maine newspaper ad, Oct. 23, 1973",
+   "reader": "woman",
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "card",
+   "say": "So people turned down their thermostats and added insulation. History dot com says wood stoves got *popular*.",
+   "lines": [
+    "Wood stoves",
+    "*are back*"
+   ],
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "card",
+   "say": "Then the truckers got angry. On December third, History dot com says, a Kansas trucker announced over his CB radio that he'd block part of Interstate Eighty. |And the protests spread across the *country*.",
+   "lines": [
+    "The truckers",
+    "*strike*"
+   ],
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says about |one hundred thousand workers were laid off, and several people *died*.",
+   "kicker": "The trucker protests",
+   "value": 100000,
+   "label": "workers laid off",
+   "tone": "red",
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "quote",
+   "say": "It got really nasty.",
+   "text": "It got really nasty.",
+   "by": "Jay Hakes, energy historian, to History.com",
+   "reader": "man",
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "bars",
+   "say": "And at the pump, Wikipedia says, |regular went from thirty eight and a half cents a gallon in May nineteen seventy three, |to fifty five cents by June nineteen seventy *four*.",
+   "title": "A gallon of regular, per Wikipedia",
+   "suffix": "¢",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "May 1973",
+     "value": 38.5,
+     "tone": "teal"
+    },
+    {
+     "label": "June 1974",
+     "value": 55.1,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "chapter",
+   "say": "So Washington scrambled. |Chapter four. |The *response*.",
+   "number": 4,
+   "title": "The Response",
+   "line": "*Nov. 1973 to March 1974*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On November seventh, nineteen seventy three, the State Department says, Nixon announced Project Independence. |Wikipedia says the goal was for America to supply all its own energy by nineteen *eighty*.",
+   "lines": [
+    "Project",
+    "*Independence*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "That same night, History dot com says, Nixon asked governors to cut highway speed limits to fifty, |and said it'd save more than two hundred thousand barrels of oil a *day*.",
+   "lines": [
+    "Slow down",
+    "*to 50*"
+   ],
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "quote",
+   "say": "need not mean genuine suffering for any American",
+   "text": "need not mean genuine suffering for any American",
+   "by": "President Richard Nixon, Nov. 7, 1973, on sacrifice",
+   "reader": "man",
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "card",
+   "say": "Then there's the speed limit. Wikipedia says a national fifty five mile an hour limit came in, in nineteen seventy four. |It lasted until President Clinton ended it, in November nineteen ninety *five*.",
+   "lines": [
+    "55 miles",
+    "*an hour*"
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "timeline",
+   "say": "And then the clocks changed. |On January sixth, nineteen seventy four, Wikipedia says, the country went on daylight saving time all year. |That October, standard time came back for the winter. |And by nineteen seventy six, the old rules were *back*.",
+   "title": "Daylight saving time, all year",
+   "events": [
+    {
+     "year": "Jan 1974",
+     "text": "year-round DST begins"
+    },
+    {
+     "year": "Oct 1974",
+     "text": "standard time returns for winter"
+    },
+    {
+     "year": "1976",
+     "text": "the old rules are back"
+    }
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, America's secretary of state, Henry Kissinger, went to work on the diplomacy. The State Department says he started talks with Arab leaders in November. |And on January eighteenth, nineteen seventy four, Egypt and Israel reached a disengagement *agreement*.",
+   "lines": [
+    "Kissinger",
+    "*goes to work*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "And in March nineteen seventy four, the State Department says, the embargo was finally lifted. |The lines didn't vanish overnight, but they started to go *away*.",
+   "lines": [
+    "March 1974:",
+    "*it's over*"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "But the world it left behind wasn't the same. |Chapter five. |The *aftermath*.",
+   "number": 5,
+   "title": "The Aftermath",
+   "line": "*1974 and after*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Fed says that even after the embargo ended, the higher prices stayed. |Oil didn't go back to two ninety a *barrel*.",
+   "lines": [
+    "The prices",
+    "*stayed*"
+   ],
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "quote",
+   "say": "monetary policy cannot offset the recessionary and inflationary effects of increased oil prices at the same time",
+   "text": "monetary policy cannot offset the recessionary and inflationary effects of increased oil prices at the same time",
+   "by": "Ben Bernanke, 2004",
+   "reader": "man",
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says a federal report in nineteen seventy five estimated the embargo cost about |five hundred thousand American *jobs*.",
+   "kicker": "The embargo's cost",
+   "value": 500000,
+   "label": "American jobs",
+   "tone": "red",
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen seventy four, Wikipedia says, Exxon passed General Motors as the world's biggest corporation, by *sales*.",
+   "lines": [
+    "Exxon,",
+    "*number one*"
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "card",
+   "say": "Detroit felt it. Wikipedia says buyers turned away from big gas guzzlers, toward lighter Japanese and West German cars. |And American automakers' sales slumped, all the way into the *eighties*.",
+   "lines": [
+    "Goodbye,",
+    "*gas guzzlers*"
+   ],
+   "source": "Wikipedia, 1973 oil crisis"
+  },
+  {
+   "type": "quote",
+   "say": "The Big Car. End of the Affair.",
+   "text": "The Big Car. End of the Affair.",
+   "by": "TIME magazine cover, December 1973",
+   "reader": "woman",
+   "source": "Smithsonian Magazine, 1970s gas shortages"
+  },
+  {
+   "type": "bars",
+   "say": "And the imports kept coming. History dot com says imported cars went from |about fifteen percent of U S sales in nineteen seventy, |to almost twenty seven percent by nineteen *eighty*.",
+   "title": "Imported cars, share of U.S. sales",
+   "suffix": "%",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "1970",
+     "value": 15.3,
+     "tone": "teal"
+    },
+    {
+     "label": "1980",
+     "value": 26.7,
+     "tone": "red"
+    }
+   ],
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen eighty nine, History dot com says, the best selling passenger car in America was a Honda Accord. |A Japanese car. That's the top of the American *market*.",
+   "lines": [
+    "Number one:",
+    "*Honda Accord*"
+   ],
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "list",
+   "say": "And some of what came out of it is still with us. |The Strategic Petroleum Reserve, started in nineteen seventy five. |Fuel economy standards for cars and light trucks. |And the International Energy *Agency*.",
+   "title": "Still with us",
+   "points": [
+    "The Strategic Petroleum Reserve",
+    "Fuel economy standards",
+    "The International Energy Agency"
+   ],
+   "source": "U.S. State Dept, Office of the Historian"
+  },
+  {
+   "type": "stat",
+   "say": "And the cars didn't stay the same. They got better. Smithsonian magazine says that from nineteen seventy five to nineteen eighty eight, average fuel economy went up |eighty one *percent*.",
+   "kicker": "Fuel economy, 1975-88",
+   "value": 81,
+   "suffix": "%",
+   "label": "improvement",
+   "tone": "teal",
+   "source": "Smithsonian Magazine, 1970s gas shortages"
+  },
+  {
+   "type": "card",
+   "say": "And inflation didn't go away. The Fed says gold, once pegged at thirty five dollars an ounce, |hit four hundred fifty five dollars an ounce by the end of the *seventies*.",
+   "lines": [
+    "Gold:",
+    "*$35 to $455*"
+   ],
+   "source": "Federal Reserve History, oil shock of 1973-74"
+  },
+  {
+   "type": "quote",
+   "say": "Americans' fear turned a small interruption in supply into a major crisis.",
+   "text": "Americans' fear turned a small interruption in supply into a major crisis.",
+   "by": "Historian Meg Jacobs, to Smithsonian",
+   "reader": "woman",
+   "source": "Smithsonian Magazine, 1970s gas shortages"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't the last one. History dot com says another crisis hit after the Iranian Revolution, in nineteen seventy nine. |And in nineteen seventy seven, President Carter called energy *this*.",
+   "lines": [
+    "Not the",
+    "*last one*"
+   ],
+   "source": "History.com, the 1970s energy crisis"
+  },
+  {
+   "type": "quote",
+   "say": "the greatest challenge our country will face during our lifetimes",
+   "text": "the greatest challenge our country will face during our lifetimes",
+   "by": "President Jimmy Carter, 1977",
+   "reader": "man",
+   "source": "Smithsonian Magazine, 1970s gas shortages"
+  },
+  {
+   "type": "card",
+   "say": "So if you ever sat in one of those gas lines, now you know what's behind it. |They only lasted a few months. |But they changed what America *drives*.",
+   "lines": [
+    "A few months,",
+    "*a lasting change*"
+   ]
+  }
+ ]
+}
