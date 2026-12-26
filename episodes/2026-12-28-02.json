@@ -1,0 +1,590 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "Black Monday: The Day the Dow Fell 22%",
+ "description": "On October 19, 1987, the Dow lost 22.6 percent in a single day, still its biggest one-day percentage drop. The warning week, portfolio insurance and program trading, the panic on the floor, $1.71 trillion lost around the world, and the Federal Reserve's one-sentence rescue under Alan Greenspan.",
+ "tags": [
+  "Black Monday",
+  "1987 stock market crash",
+  "Dow Jones",
+  "Alan Greenspan",
+  "Federal Reserve",
+  "Wall Street",
+  "80s history",
+  "economic history",
+  "stock market history"
+ ],
+ "thumb": [
+  "22.6%",
+  "*IN ONE DAY*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Alan_Greenspan_color_photo_portrait.jpg",
+ "links": [
+  {
+   "name": "Federal Reserve History: Stock Market Crash of 1987",
+   "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987"
+  },
+  {
+   "name": "Wikipedia: Black Monday (1987)",
+   "url": "https://en.wikipedia.org/wiki/Black_Monday_(1987)"
+  },
+  {
+   "name": "History.com: Black Monday, stock markets crash",
+   "url": "https://www.history.com/this-day-in-history/october-19/black-monday-stock-markets-crash-dow-drops"
+  },
+  {
+   "name": "NPR: The 30th anniversary of Black Monday",
+   "url": "https://www.npr.org/2017/10/19/558625600/the-30th-anniversary-of-black-monday-a-day-that-made-wall-street-quake"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "On October nineteenth, nineteen eighty seven, the Federal Reserve says, the Dow lost |twenty two point six percent. In one day. It's still the biggest one day percentage drop in its *history*.",
+   "kicker": "October 19, 1987",
+   "value": 22.6,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "the Dow, in a single day",
+   "tone": "red",
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "card",
+   "say": "On October twenty eighth, nineteen twenty nine, the Fed says, the Dow fell nearly thirteen percent. This was almost twice that. |And History dot com says people were afraid it was the start of another Great *Depression*.",
+   "lines": [
+    "Almost twice",
+    "*1929's worst*"
+   ],
+   "source": "History.com, Black Monday"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Black Monday. How it happened, |and why the world didn't *end*.",
+   "text": "Black Monday: The Day the Dow Fell 22%",
+   "line": "October 19, 1987"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you've got to understand how good things felt that year. It's a different world. |Chapter one. |The *party*.",
+   "number": 1,
+   "title": "The Party",
+   "line": "*January to August 1987*",
+   "mood": "light"
+  },
+  {
+   "type": "stat",
+   "say": "The Fed says that by late August, the Dow was up |forty four percent, in just seven *months*.",
+   "kicker": "The Dow, early 1987",
+   "value": 44,
+   "suffix": "%",
+   "label": "gain in seven months",
+   "tone": "teal",
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says the economy had bounced back from a slump earlier in the decade. President Reagan's policies were friendly to business. |And confidence was *high*.",
+   "lines": [
+    "Confidence",
+    "*was high*"
+   ],
+   "source": "History.com, Black Monday"
+  },
+  {
+   "type": "list",
+   "say": "And the big money managers thought they'd found a safety net. The Fed calls it portfolio insurance. |A way of hedging with futures and options. |So if stocks started falling, |they'd *sell*.",
+   "title": "Portfolio insurance",
+   "points": [
+    "Hedging with futures and options",
+    "If stocks fall,",
+    "sell more"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says a lot of that trading was automatic. Program trading. |Computers that buy and sell on their own, whenever certain conditions are *met*.",
+   "lines": [
+    "Program",
+    "*trading*"
+   ],
+   "source": "History.com, Black Monday"
+  },
+  {
+   "type": "card",
+   "say": "It sounded safe. Everybody's protected. |But what happens when everybody's computer decides to sell at the same *time*?",
+   "lines": [
+    "Everybody sells",
+    "*at once?*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "And History dot com says the signs weren't great. The bull market had been running for about |five years, and a surprisingly big trade deficit was dragging the dollar *down*.",
+   "kicker": "The bull market",
+   "value": 5,
+   "label": "years running",
+   "tone": "gold",
+   "source": "History.com, Black Monday"
+  },
+  {
+   "type": "chapter",
+   "say": "And in the middle of October, the cracks started showing. |Chapter two. |The *warning*.",
+   "number": 2,
+   "title": "The Warning",
+   "line": "*October 14 to 18*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On Wednesday, October fourteenth, Wikipedia says, a House committee introduced a bill to cut tax breaks for financing mergers. |And the trade deficit came in way worse than *expected*.",
+   "lines": [
+    "A tax bill,",
+    "*a bad trade number*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "stat",
+   "say": "That day, Wikipedia says, the Dow fell |ninety five points, closing around two thousand four hundred thirteen. The next day, it lost another fifty *seven*.",
+   "kicker": "Wednesday, Oct. 14",
+   "value": 95,
+   "label": "points lost",
+   "tone": "red",
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "Then History dot com says Iran attacked two oil tankers off Kuwait. |And the bad news just kept *coming*.",
+   "lines": [
+    "Tankers",
+    "*under attack*"
+   ],
+   "source": "History.com, Black Monday"
+  },
+  {
+   "type": "stat",
+   "say": "Friday, October sixteenth. The Fed says the Dow fell |one hundred eight points. The biggest point drop in its history, up to that day. And the S and P lost nine percent for the *week*.",
+   "kicker": "Friday, Oct. 16",
+   "value": 108,
+   "label": "points, a record at the time",
+   "tone": "red",
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "card",
+   "say": "That Friday was also triple witching, the Fed says, when options and futures contracts expire. And Wikipedia says London's markets had closed, because of a freak *storm*.",
+   "lines": [
+    "Triple witching,",
+    "*and a storm*"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "card",
+   "say": "Then on Saturday, the Fed says, America's Treasury Secretary James Baker publicly threatened to devalue the dollar. |And everybody had the whole weekend to *worry*.",
+   "lines": [
+    "A whole weekend",
+    "*to worry*"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came Monday. |Chapter three. |Black *Monday*.",
+   "number": 3,
+   "title": "Black Monday",
+   "line": "*October 19, 1987*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says the trouble started overseas. On Monday, news of turmoil in Asian and European markets reached American investors. |And it hit them *hard*.",
+   "lines": [
+    "It started",
+    "*overseas*"
+   ],
+   "source": "History.com, Black Monday"
+  },
+  {
+   "type": "stat",
+   "say": "Some stocks couldn't even open. Wikipedia says that out of two thousand two hundred fifty seven stocks on the New York Stock Exchange, |one hundred ninety five were delayed or *halted*.",
+   "kicker": "New York Stock Exchange",
+   "value": 195,
+   "label": "stocks delayed or halted",
+   "tone": "red",
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "And the machines couldn't keep up. It wasn't built for this. Wikipedia says computer and phone systems were overwhelmed. |Some orders sat unfilled for an hour or more. Even the Fed's payment network, Fedwire, went down for long *stretches*.",
+   "lines": [
+    "Orders stuck",
+    "*for an hour*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "quote",
+   "say": "People were coming out for their smoking breaks and they looked shellshocked.",
+   "text": "People were coming out for their smoking breaks and they looked shellshocked.",
+   "by": "Barbara Mantel, NPR, outside the NYSE",
+   "reader": "woman",
+   "source": "NPR, Black Monday at 30"
+  },
+  {
+   "type": "card",
+   "say": "Mantel told NPR that the traders inside were using words like hysteria. |And *panic*.",
+   "lines": [
+    "Hysteria.",
+    "*Panic.*"
+   ],
+   "source": "NPR, Black Monday at 30"
+  },
+  {
+   "type": "card",
+   "say": "And that safety net? It turned into a trap. The Fed says portfolio insurance selling sped the crash up. |Losses triggered selling. And the selling triggered more *losses*.",
+   "lines": [
+    "The safety net",
+    "*became a trap*"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "bars",
+   "say": "By the closing bell, Wikipedia says, the Dow had gone from |about two thousand two hundred forty seven at the open, |to about one thousand seven hundred thirty nine at the *close*.",
+   "title": "The Dow on October 19, 1987",
+   "items": [
+    {
+     "label": "The open",
+     "value": 2246.74,
+     "tone": "gold"
+    },
+    {
+     "label": "The close",
+     "value": 1738.74,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "And there wasn't an off switch. The Fed says that back then, exchanges didn't have the power to stop trading, |even when prices were in free *fall*.",
+   "lines": [
+    "No",
+    "*off switch*"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "stat",
+   "say": "And the broader market? Wikipedia says the S and P five hundred fell |more than twenty percent. Its biggest one day drop *ever*.",
+   "kicker": "The S&P 500",
+   "value": 20.47,
+   "decimals": 2,
+   "suffix": "%",
+   "label": "lost on Black Monday",
+   "tone": "red",
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "stat",
+   "say": "And people who'd borrowed to buy stock got a phone call. Wikipedia says margin calls, the demands for more cash, ran about |ten times their normal *size*.",
+   "kicker": "Margin calls",
+   "value": 10,
+   "suffix": "x",
+   "label": "their normal size",
+   "tone": "red",
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "The next morning's headlines said it all, History dot com says. The L A Times went with Bedlam on Wall Street. |The New York Daily News used one word. *Panic*.",
+   "lines": [
+    "PANIC!",
+    "*the Daily News*"
+   ],
+   "source": "History.com, Black Monday"
+  },
+  {
+   "type": "card",
+   "say": "And there was a hidden problem, too. The Fed says the stock, options and futures markets didn't settle their trades on the same schedule. |That mismatch could force even more *selling*.",
+   "lines": [
+    "A hidden",
+    "*mismatch*"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "chapter",
+   "say": "And it wasn't just New York. It wasn't even just America. |Chapter four. |The *world*.",
+   "number": 4,
+   "title": "The World",
+   "line": "*October 1987*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia puts the losses around the world that day at about |one point seven one trillion dollars. New York alone lost about five hundred *billion*.",
+   "kicker": "Worldwide losses",
+   "value": 1.71,
+   "decimals": 2,
+   "prefix": "$",
+   "suffix": "T",
+   "label": "in a single day",
+   "tone": "red",
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says nineteen of twenty three major industrial countries saw their markets fall more than twenty percent. |Nobody was *safe*.",
+   "lines": [
+    "19 of 23",
+    "*countries*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "bars",
+   "say": "And by the end of October, Wikipedia says, |Hong Kong was down forty five point eight percent. |Australia, more than forty. |And even Austria, the market hit least, was down eleven point *four*.",
+   "title": "Market losses by the end of October 1987",
+   "suffix": "%",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Hong Kong",
+     "value": 45.8,
+     "tone": "red"
+    },
+    {
+     "label": "Australia, over",
+     "value": 40,
+     "tone": "gold"
+    },
+    {
+     "label": "Austria",
+     "value": 11.4,
+     "tone": "teal"
+    }
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "In Hong Kong, Wikipedia says, the Hang Seng lost about four hundred twenty points, and the stock and futures exchanges just shut their doors. |For four working *days*.",
+   "lines": [
+    "Hong Kong:",
+    "*closed four days*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "Tokyo's market fell almost fifteen percent in a day, Wikipedia says, but it was back to its pre crash level in about five months. |London didn't really start recovering until nineteen eighty *nine*.",
+   "lines": [
+    "Tokyo bounced.",
+    "*London didn't*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "stat",
+   "say": "And New Zealand had it worst of all. The Fed says its market eventually dropped |sixty *percent*.",
+   "kicker": "New Zealand",
+   "value": 60,
+   "suffix": "%",
+   "label": "market drop",
+   "tone": "red",
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says New Zealand then went through a long recession, from nineteen eighty seven all the way to nineteen ninety *three*.",
+   "lines": [
+    "A recession",
+    "*until 1993*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "And here at home, it didn't bottom out right away. Wikipedia says the S and P kept sliding into November, |ending up more than thirty one percent below its *peak*.",
+   "lines": [
+    "Down 31%",
+    "*by November*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "chapter",
+   "say": "So what stopped the bleeding? It wasn't luck. |Chapter five. |The *rescue*.",
+   "number": 5,
+   "title": "The Rescue",
+   "line": "*October 20, 1987 and after*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On Tuesday, October twentieth, the Federal Reserve under Alan Greenspan put out a short statement. |And there's one line in it that *mattered*.",
+   "lines": [
+    "One",
+    "*short statement*"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "quote",
+   "say": "affirmed today its readiness to serve as a source of liquidity to support the economic and financial system",
+   "text": "affirmed today its readiness to serve as a source of liquidity to support the economic and financial system",
+   "by": "The Federal Reserve, Oct. 20, 1987",
+   "reader": "man",
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "stat",
+   "say": "In plain English? If you need cash, we've got it. And Wikipedia says the Fed pumped |seventeen billion dollars into the banking system that *day*.",
+   "kicker": "The Fed, Oct. 20",
+   "value": 17,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "into the banking system",
+   "tone": "gold",
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "Behind the scenes, the Fed's history says, it nudged banks to keep lending like normal. |And the ten biggest New York banks nearly doubled their lending to securities firms that *week*.",
+   "lines": [
+    "Keep",
+    "*lending*"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "quote",
+   "say": "Unlike previous financial crises, the nineteen eighty seven stock market decline was not associated with a deposit run.",
+   "text": "Unlike previous financial crises, the nineteen eighty seven stock market decline was not associated with a deposit run.",
+   "by": "Donald Kohn, Federal Reserve",
+   "reader": "man",
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "quote",
+   "say": "Black Monday may have been frightening, but it was the capital liquidity problem on Tuesday that was horrifying.",
+   "text": "Black Monday may have been frightening, but it was the capital liquidity problem on Tuesday that was horrifying.",
+   "by": "Robert Glauber",
+   "reader": "man",
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "stat",
+   "say": "And then, the bounce. The Fed says that in just two trading days, the Dow won back |two hundred eighty eight points. More than half of what it lost on *Monday*.",
+   "kicker": "Two days later",
+   "value": 288,
+   "label": "points won back",
+   "tone": "teal",
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "quote",
+   "say": "massive, immediate and appropriate",
+   "text": "massive, immediate and appropriate",
+   "by": "Economist Michael Mussa, on the Fed's response",
+   "reader": "man",
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the hard question. How do you keep it from happening again? |Chapter six. |The *lessons*.",
+   "number": 6,
+   "title": "The Lessons",
+   "line": "*1988 and after*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "And Wall Street didn't just move on. It changed the rules. Wikipedia says that in nineteen eighty eight, the New York Stock Exchange added circuit breakers. |Trading pauses, for when prices fall too far, too *fast*.",
+   "lines": [
+    "Circuit",
+    "*breakers*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "list",
+   "say": "Today, the Fed's history says, trading stops for a while when the S and P five hundred falls |seven percent. |Thirteen percent. |Or twenty *percent*.",
+   "title": "Today's circuit breakers",
+   "points": [
+    "Down 7 percent",
+    "Down 13 percent",
+    "Down 20 percent"
+   ],
+   "source": "Federal Reserve History, 1987 crash"
+  },
+  {
+   "type": "card",
+   "say": "So what actually caused it? Economist Robert Shiller surveyed eight hundred eighty nine investors. Wikipedia says only three big institutions, and not one single individual, blamed that tax *bill*.",
+   "lines": [
+    "Not the",
+    "*tax bill*"
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "timeline",
+   "say": "And the market? It came back. |In two days, more than half the loss. |By nineteen eighty nine, History dot com says, a full recovery. |And on July twenty sixth, nineteen eighty nine, Wikipedia says, the S and P finally passed its old *high*.",
+   "title": "The comeback",
+   "events": [
+    {
+     "year": "Oct 1987",
+     "text": "over half the loss back in two days"
+    },
+    {
+     "year": "1989",
+     "text": "a full recovery"
+    },
+    {
+     "year": "Jul 1989",
+     "text": "the S&P passes its old high"
+    }
+   ],
+   "source": "Wikipedia, Black Monday (1987)"
+  },
+  {
+   "type": "card",
+   "say": "NPR did the math on what a drop that size would look like now. |Back in twenty seventeen, with the Dow above twenty three thousand, it would've meant losing more than five thousand points. In one *day*.",
+   "lines": [
+    "5,000 points",
+    "*in a day*"
+   ],
+   "source": "NPR, Black Monday at 30"
+  },
+  {
+   "type": "quote",
+   "say": "worse than we knew at the time",
+   "text": "worse than we knew at the time",
+   "by": "Diana B. Henriques, author, to NPR",
+   "reader": "woman",
+   "source": "NPR, Black Monday at 30"
+  },
+  {
+   "type": "card",
+   "say": "And Henriques told NPR that Black Monday was like a crystal ball. Giant investors, new kinds of derivatives, computer trading. |It showed where the market was *headed*.",
+   "lines": [
+    "A crystal",
+    "*ball*"
+   ],
+   "source": "NPR, Black Monday at 30"
+  },
+  {
+   "type": "card",
+   "say": "So if you were around in October nineteen eighty seven, you probably remember the panic. |But the bigger story is what came after. The market fell farther in one day than it ever had. |And then it got back *up*.",
+   "lines": [
+    "It fell.",
+    "*It got back up*"
+   ]
+  }
+ ]
+}
