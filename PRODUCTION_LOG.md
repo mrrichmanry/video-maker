@@ -169,6 +169,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-20.json | Desert Storm: The 100-Hour War | clean v1 + atlas maps (9), war maps, Army CMH + DVIDS + DoD + Army.mil + Navy + Military.com + Bush speeches x3, 5 photos (DoD PD), hook: question | rendering | | |
 | episodes/2026-12-28-21.json | The Miracle on Ice: How College Kids Beat the Soviets | clean v1 + atlas maps (3), sports, History.com + MNopedia + Wikipedia, 7 photos (NOAA PD, PD, CC BY), hook: scene | rendering | | |
 | episodes/2026-12-28-22.json | AOL: How America Got Online, and Then Logged Off | clean v1 + atlas maps (2), tech/company rise and fall, CNN Money x2 + History.com + NPR + AP + Wikipedia, 5 photos (PD, CC BY), hook: number | rendering | | |
+| episodes/2026-12-28-23.json | Exxon Valdez: The Night the Oil Hit Alaska | clean v1 + atlas maps (3), disaster/environment, NOAA x2 + History.com + Alaska DEC + ABA Journal + Wikipedia, 5 photos (NOAA/EPA/Navy PD), hook: flashforward | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.

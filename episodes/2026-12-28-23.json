@@ -1,0 +1,629 @@
+{
+ "style": "clean",
+ "hook": "flashforward",
+ "title": "Exxon Valdez: The Night the Oil Hit Alaska",
+ "description": "At 12:04 a.m. on March 24, 1989, the tanker Exxon Valdez hit Bligh Reef in Prince William Sound, Alaska, and nearly 11 million gallons of crude oil spilled. The ship, the night on the bridge, the oil on 1,100 or more miles of coast, the wildlife, the three-year cleanup, the double-hull law and the Supreme Court case.",
+ "tags": [
+  "Exxon Valdez",
+  "oil spill",
+  "1989",
+  "Prince William Sound",
+  "Alaska",
+  "environmental disaster",
+  "Oil Pollution Act",
+  "80s history",
+  "disaster history"
+ ],
+ "thumb": [
+  "11 MILLION",
+  "*GALLONS*"
+ ],
+ "links": [
+  {
+   "name": "NOAA Office of Response and Restoration: Exxon Valdez Oil Spill",
+   "url": "https://response.restoration.noaa.gov/exxonvaldez"
+  },
+  {
+   "name": "NOAA 200th: Exxon Valdez Oil Spill",
+   "url": "https://celebrating200years.noaa.gov/events/exxonvaldez/"
+  },
+  {
+   "name": "History.com: Exxon Valdez oil spill",
+   "url": "https://www.history.com/topics/nature/exxon-valdez-oil-spill"
+  },
+  {
+   "name": "Alaska DEC: 30 years after the Exxon Valdez",
+   "url": "https://dec.alaska.gov/spar/ppr/response-resources/publications-conferences/exxon-valdez"
+  },
+  {
+   "name": "ABA Journal: Supreme Court overturns $2.5B in Exxon punitives",
+   "url": "https://www.abajournal.com/news/article/supreme_court_overturns_25b_exxon_punitive_damage_ruling"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Four minutes after midnight. March twenty fourth, nineteen eighty nine. |A supertanker full of crude oil runs into a reef in Alaska, History dot com *says*.",
+   "lines": [
+    "12:04",
+    "*a.m.*"
+   ],
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "stat",
+   "say": "And over the next days, NOAA says, nearly |eleven million gallons of crude oil pour out into some of the cleanest water in *America*.",
+   "kicker": "March 24, 1989",
+   "value": 11,
+   "suffix": "M gal",
+   "label": "of crude oil, per NOAA",
+   "tone": "red",
+   "source": "NOAA Office of Response and Restoration"
+  },
+  {
+   "type": "card",
+   "say": "Before the Gulf spill of twenty ten, NOAA says, it was the largest single oil spill ever in U S coastal waters. |And it changed how every oil tanker in America is *built*.",
+   "lines": [
+    "It changed",
+    "*every tanker*"
+   ],
+   "source": "NOAA Office of Response and Restoration"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Exxon Valdez. How it happened, and what it *left behind*.",
+   "text": "Exxon Valdez: The Night the Oil Hit Alaska",
+   "line": "March 24, 1989"
+  },
+  {
+   "type": "chapter",
+   "say": "First, the ship. |Chapter one. |The *tanker*.",
+   "number": 1,
+   "title": "The Tanker",
+   "line": "*1986 to March 1989*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "History dot com says the Exxon Valdez was first put into service in nineteen eighty six. A supertanker. Big enough to carry more than fifty million gallons of *oil*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Exxon_Valdez_in_Prince_William_Sound,_Alaska._(15011152497).jpg",
+   "caption": "The Exxon Valdez in Prince William Sound",
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "atlas",
+   "say": "On March twenty third, nineteen eighty nine, History dot com says, it left the port of Valdez, Alaska. |It was headed for Long Beach, *California*.",
+   "base": "world",
+   "view": [
+    -170,
+    30,
+    -112,
+    66
+   ],
+   "held": [
+    {
+     "pin": [
+      -146.35,
+      61.13
+     ],
+     "label": "Valdez, Alaska"
+    },
+    {
+     "pin": [
+      -118.2,
+      33.77
+     ],
+     "label": "Long Beach"
+    }
+   ],
+   "steps": [
+    {
+     "arrow": [
+      [
+       -146.35,
+       61.13
+      ],
+      [
+       -140,
+       55
+      ],
+      [
+       -128,
+       45
+      ],
+      [
+       -118.2,
+       33.77
+      ]
+     ],
+     "tone": "gold",
+     "dash": true
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. History.com, Exxon Valdez oil ",
+   "date": "March 23, 1989"
+  },
+  {
+   "type": "stat",
+   "say": "And it was carrying |fifty three million gallons of crude from Prudhoe Bay, History dot com *says*.",
+   "kicker": "The cargo",
+   "value": 53,
+   "suffix": "M gal",
+   "label": "of Prudhoe Bay crude",
+   "tone": "gold",
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "To get out to sea, Wikipedia says, it had to go through Prince William Sound. An inlet full of islands, with a glacier right next to the shipping *lane*.",
+   "lines": [
+    "Prince William",
+    "*Sound*"
+   ],
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "And back then, Alaska's environment department says, tugboats only escorted the tankers through the Valdez Narrows, right near the port. |After that, a tanker was on its *own*.",
+   "lines": [
+    "On its",
+    "*own*"
+   ],
+   "source": "Alaska DEC, 30 years after the Exxon Valdez"
+  },
+  {
+   "type": "photo",
+   "say": "The department says ship tracking in nineteen eighty nine only covered the area near one spot. A reef called *Bligh Reef*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bligh_Reef_NOAA_16708.png",
+   "caption": "Bligh Reef on a NOAA chart",
+   "source": "Alaska DEC, 30 years after the Exxon Valdez"
+  },
+  {
+   "type": "chapter",
+   "say": "And just after midnight, the ship found it. |Chapter two. |Bligh *Reef*.",
+   "number": 2,
+   "title": "Bligh Reef",
+   "line": "*March 24, 1989*",
+   "mood": "tense"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the night, from Wikipedia. |At nine twelve, the tanker left. |At eleven twenty four, the harbor pilot got off. |At eleven forty seven, it left the shipping lane, to get around small icebergs. |And at twelve oh four, it hit the *reef*.",
+   "title": "The night of March 23",
+   "events": [
+    {
+     "year": "9:12 pm",
+     "text": "leaves the terminal"
+    },
+    {
+     "year": "11:24",
+     "text": "the pilot leaves"
+    },
+    {
+     "year": "11:47",
+     "text": "out of the lane, for ice"
+    },
+    {
+     "year": "12:04",
+     "text": "Bligh Reef"
+    }
+   ],
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "atlas",
+   "say": "At four minutes after midnight on March twenty fourth, History dot com says, the Exxon Valdez hit Bligh Reef. |About six miles west of the village of *Tatitlek*.",
+   "base": "world",
+   "view": [
+    -149.2,
+    59.7,
+    -144.8,
+    61.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -146.35,
+      61.13
+     ],
+     "label": "Valdez"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -146.88,
+      60.84
+     ],
+     "label": "Bligh Reef",
+     "sub": "12:04 a.m."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. History.com, Exxon Valdez oil ",
+   "date": "March 24, 1989"
+  },
+  {
+   "type": "card",
+   "say": "The third mate later described it as six very sharp jolts, Wikipedia says. The helmsman called it a bumpy *ride*.",
+   "lines": [
+    "Six sharp",
+    "*jolts*"
+   ],
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "photo",
+   "say": "NOAA says the reef tore open the hull. And the oil started coming *out*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg",
+   "caption": "The Exxon Valdez, from the air",
+   "source": "NOAA Office of Response and Restoration"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says eight of the ship's eleven cargo tanks were punctured. And |five point eight million gallons drained out in the first three hours and fifteen *minutes*.",
+   "kicker": "The first three hours",
+   "value": 5.8,
+   "decimals": 1,
+   "suffix": "M gal",
+   "label": "spilled in 3 hours 15 minutes",
+   "tone": "red",
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "So what happened on that bridge? History dot com says investigators found the captain, Joseph Hazelwood, had been drinking. |And that he'd let a third mate who wasn't licensed for those waters run the *ship*.",
+   "lines": [
+    "On the",
+    "*bridge*"
+   ],
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that third mate, Gregory Cousins, was the only officer on the bridge for most of the night. That was against company *policy*.",
+   "lines": [
+    "Alone on",
+    "*the bridge*"
+   ],
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "list",
+   "say": "And in March nineteen ninety, History dot com says, the captain went on trial. |He was acquitted of the felony charges. |He was convicted of one misdemeanor, for negligence. |And he was fined fifty thousand dollars, with a thousand hours of community *service*.",
+   "title": "Hazelwood's trial, 1990",
+   "points": [
+    "Acquitted of the felony charges",
+    "Convicted of one misdemeanor",
+    "$50,000 fine, 1,000 hours of service"
+   ],
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "And whatever happened on that bridge, it didn't matter to the oil. It's already in the *water*.",
+   "lines": [
+    "Already in",
+    "*the water*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And then it spread. |Chapter three. |The *oil*.",
+   "number": 3,
+   "title": "The Oil",
+   "line": "*Spring 1989*",
+   "mood": "slow"
+  },
+  {
+   "type": "bars",
+   "say": "NOAA says the oil hit more than |eleven hundred miles of Alaska's coastline. History dot com puts it at |thirteen hundred. Wikipedia says about two hundred of those miles were heavily or moderately *oiled*.",
+   "title": "Miles of coastline oiled",
+   "items": [
+    {
+     "label": "NOAA",
+     "value": 1100,
+     "tone": "red"
+    },
+    {
+     "label": "History.com",
+     "value": 1300,
+     "tone": "red"
+    }
+   ],
+   "source": "NOAA, Exxon Valdez oil spill (200 years)"
+  },
+  {
+   "type": "quote",
+   "say": "Hundreds of thousands of birds, mammals, and other marine organisms were killed or injured.",
+   "text": "Hundreds of thousands of birds, mammals, and other marine organisms were killed or injured.",
+   "by": "NOAA Office of Response and Restoration",
+   "reader": "woman",
+   "source": "NOAA Office of Response and Restoration"
+  },
+  {
+   "type": "list",
+   "say": "History dot com gives the estimates. |About two hundred fifty thousand seabirds. |Three thousand sea otters, and three hundred seals. |Two hundred fifty bald eagles, and twenty two killer *whales*.",
+   "title": "Estimated deaths",
+   "points": [
+    "About 250,000 seabirds",
+    "3,000 sea otters and 300 seals",
+    "250 bald eagles and 22 killer whales"
+   ],
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "stat",
+   "say": "The sea otters were hit hardest. History dot com says about |forty percent of the Sound's otters died. And they didn't get back to where they'd been until twenty fourteen. That's twenty five *years*.",
+   "kicker": "Sea otters",
+   "value": 40,
+   "suffix": "%",
+   "label": "of the Sound's otters died",
+   "tone": "red",
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "And NOAA says that before this, its biggest spill response had been just under one million gallons. |This one was more than ten times *bigger*.",
+   "lines": [
+    "Ten times",
+    "*bigger*"
+   ],
+   "source": "NOAA, Exxon Valdez oil spill (200 years)"
+  },
+  {
+   "type": "card",
+   "say": "NOAA says its scientists became the advisers to the federal official running the response. Their job was to figure out where the oil was going, and what was in its *way*.",
+   "lines": [
+    "Where's it",
+    "*going?*"
+   ],
+   "source": "NOAA Office of Response and Restoration"
+  },
+  {
+   "type": "photo",
+   "say": "And then the weather made it worse. Wikipedia says that about three days after the grounding, a storm pushed fresh oil onto the beaches of Knight *Island*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Oil_Spill_(13266806523).jpg",
+   "caption": "The Exxon Valdez oil spill",
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "chapter",
+   "say": "So how do you clean up a spill like that? |Chapter four. |The *cleanup*.",
+   "number": 4,
+   "title": "The Cleanup",
+   "line": "*1989 to 1991*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says more than |eleven thousand Alaskans worked on the cleanup, alongside Exxon workers and federal *crews*.",
+   "kicker": "The cleanup",
+   "value": 11000,
+   "suffix": "+",
+   "label": "Alaska residents",
+   "tone": "gold",
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "NOAA says the cleanup went on for three years. And it didn't start well. Alaska says the pipeline company's basic spill plan wasn't good enough, and it was slow getting that plan *going*.",
+   "lines": [
+    "Too",
+    "*slow*"
+   ],
+   "source": "Alaska DEC, 30 years after the Exxon Valdez"
+  },
+  {
+   "type": "card",
+   "say": "And the first days went badly, Wikipedia says. A helicopter dropped chemical dispersant on March twenty fourth, but it didn't hit the oil. It missed. And the skimmers, the machines that skim oil off the water, weren't there for the first twenty four *hours*.",
+   "lines": [
+    "It",
+    "*missed*"
+   ],
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "photo",
+   "say": "On the rocky beaches, Wikipedia says, crews sprayed high pressure hot water. It moved the oil. But it's also what killed the tiny microbes on the shore that help break oil *down*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg",
+   "caption": "The Exxon Valdez cleanup",
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "bars",
+   "say": "Alaska's environment department compares the gear. In nineteen eighty nine, it says, there were |thirteen skimming systems around the Sound. |By twenty nineteen, there were more than a hundred *twenty*.",
+   "title": "Skimming systems in the Sound",
+   "items": [
+    {
+     "label": "1989",
+     "value": 13,
+     "tone": "red"
+    },
+    {
+     "label": "2019",
+     "value": 120,
+     "tone": "teal"
+    }
+   ],
+   "source": "Alaska DEC, 30 years after the Exxon Valdez"
+  },
+  {
+   "type": "card",
+   "say": "The department says there was less than five miles of containment boom back then. Now there's more than fifty. And in nineteen eighty nine, there'd never been a major spill drill at *all*.",
+   "lines": [
+    "No",
+    "*drills*"
+   ],
+   "source": "Alaska DEC, 30 years after the Exxon Valdez"
+  },
+  {
+   "type": "share",
+   "say": "And here's the hard part. NOAA says that after all that work, cleanup crews recovered only about |fourteen percent of the *oil*.",
+   "title": "Oil recovered by cleanup crews",
+   "value": 14,
+   "label": "of the oil, per NOAA",
+   "tone": "red",
+   "source": "NOAA, Exxon Valdez oil spill (200 years)"
+  },
+  {
+   "type": "card",
+   "say": "NOAA says about thirteen percent sank to the sea floor. That's oil nobody could reach. And about two percent stayed on the *beaches*.",
+   "lines": [
+    "To the",
+    "*sea floor*"
+   ],
+   "source": "NOAA, Exxon Valdez oil spill (200 years)"
+  },
+  {
+   "type": "card",
+   "say": "And it stayed a long time. History dot com says a study in two thousand one found oil still at more than half of ninety one beach sites they tested. That's twelve years *later*.",
+   "lines": [
+    "Still",
+    "*there*"
+   ],
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the bills, and the law. |Chapter five. |The *law*.",
+   "number": 5,
+   "title": "The Law",
+   "line": "*1990 to 2008*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen ninety, History dot com says, Congress passed the Oil Pollution Act, and President George H. W. Bush signed it. |It raised the penalties for spills. And it required oil tankers in U S waters to have double *hulls*.",
+   "lines": [
+    "Double",
+    "*hulls*"
+   ],
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "A double hull is just what it sounds like. Two layers of steel, so a hole in the outside doesn't spill the cargo. |Alaska says that phase in had to be done by twenty *fifteen*.",
+   "lines": [
+    "Two layers",
+    "*of steel*"
+   ],
+   "source": "Alaska DEC, 30 years after the Exxon Valdez"
+  },
+  {
+   "type": "stat",
+   "say": "Would it have mattered? Wikipedia says a Coast Guard study estimated a double hull would've cut the oil the Exxon Valdez spilled by about |sixty *percent*.",
+   "kicker": "With a double hull",
+   "value": 60,
+   "suffix": "%",
+   "label": "less oil, per a Coast Guard study",
+   "tone": "teal",
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "And the law didn't stop there. Wikipedia says any ship that'd spilled more than a million gallons was banned from Prince William Sound for good. By two thousand two, that rule had kept eighteen ships *out*.",
+   "lines": [
+    "Banned",
+    "*for good*"
+   ],
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "bars",
+   "say": "History dot com says Exxon paid about |two billion dollars for the cleanup, |and another one point eight billion for restoration and damages to people. And in nineteen ninety one, NOAA says, a nine hundred million dollar settlement for natural *resources*.",
+   "title": "What Exxon paid, per History.com",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Cleanup",
+     "value": 2.0,
+     "tone": "red"
+    },
+    {
+     "label": "Restoration and damages",
+     "value": 1.8,
+     "tone": "red"
+    }
+   ],
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "Then came the lawsuits. Wikipedia says a jury awarded five billion dollars in punitive damages. And in June two thousand eight, the ABA Journal says, the Supreme Court weighed in, five to *three*.",
+   "lines": [
+    "The Supreme",
+    "*Court*"
+   ],
+   "source": "ABA Journal, Exxon punitive damages ruling"
+  },
+  {
+   "type": "stat",
+   "say": "The court threw out two and a half billion dollars in punitive damages. It said punitive damages in a case like this shouldn't be more than the actual damages. |Five hundred seven and a half million *dollars*.",
+   "kicker": "June 25, 2008",
+   "prefix": "$",
+   "value": 507.5,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "the new limit",
+   "tone": "gold",
+   "source": "ABA Journal, Exxon punitive damages ruling"
+  },
+  {
+   "type": "quote",
+   "say": "a fair upper limit in such maritime cases.",
+   "text": "a fair upper limit in such maritime cases.",
+   "by": "Justice David Souter, 2008, via ABA Journal",
+   "reader": "man",
+   "source": "ABA Journal, Exxon punitive damages ruling"
+  },
+  {
+   "type": "quote",
+   "say": "worse than negligent but less than malicious",
+   "text": "worse than negligent but less than malicious",
+   "by": "the Supreme Court, on Exxon's conduct, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Exxon finished paying those punitive damages on December fifteenth, two thousand nine. |More than twenty years after the *spill*.",
+   "lines": [
+    "Paid,",
+    "*20 years later*"
+   ],
+   "source": "Wikipedia, Exxon Valdez oil spill"
+  },
+  {
+   "type": "card",
+   "say": "And the ship? History dot com says that in two thousand eight, Exxon sold it to a company in Hong Kong. |They turned it into a ship for carrying ore. And Wikipedia says it was finally taken apart for scrap in India, in August twenty *twelve*.",
+   "lines": [
+    "The ship,",
+    "*sold*"
+   ],
+   "source": "History.com, Exxon Valdez oil spill"
+  },
+  {
+   "type": "list",
+   "say": "And Prince William Sound changed, Alaska says. |Today, five tugboats escort the tankers. |The Coast Guard tracks ships across the whole Sound, and sixty miles out to sea. |And there's a spill drill every *year*.",
+   "title": "Prince William Sound today",
+   "points": [
+    "Five escort tugs",
+    "Tracking across the whole Sound",
+    "A big spill drill every year"
+   ],
+   "source": "Alaska DEC, 30 years after the Exxon Valdez"
+  },
+  {
+   "type": "card",
+   "say": "So it's one night, one reef, and four minutes after midnight. |And that's why almost every tanker in that Sound now has two hulls instead of *one*.",
+   "lines": [
+    "Two hulls,",
+    "*not one*"
+   ],
+   "source": "Alaska DEC, 30 years after the Exxon Valdez"
+  }
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg"
+}
