@@ -1185,5 +1185,36 @@
     "item": "https://commons.wikimedia.org/wiki/File:Landing_craft_approaching_Inchon,_Korea,_on_15_September_1950_(NH_42351).jpg"
    }
   ]
+ },
+ {
+  "n": 93,
+  "title": "There Was a Hole in the Sky. Then the Whole World Agreed to Fix It.",
+  "variants": [
+   {
+    "tag": "A",
+    "lines": [
+     "A HOLE",
+     "IN THE SKY"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Maximum_Ozone_Hole_Area_for_1985.jpg",
+    "cut": false
+   },
+   {
+    "tag": "B",
+    "lines": [
+     "HOW DID WE",
+     "FIX IT?"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:NASA_and_NOAA_Announce_Ozone_Hole_is_a_Double_Record_Breaker.png"
+   },
+   {
+    "tag": "C",
+    "lines": [
+     "197 COUNTRIES",
+     "AGREED"
+    ],
+    "item": "https://commons.wikimedia.org/wiki/File:Ozone_Hole_2015.jpg"
+   }
+  ]
  }
 ]
