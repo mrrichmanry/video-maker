@@ -1,0 +1,630 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "What Really Killed Blockbuster? (It Wasn't Just Netflix)",
+ "description": "Every Friday night in the '90s, America went to Blockbuster. At its peak it had 9,094 stores. Today there's one. From David Cook's first Dallas store in 1985 and the $8.4 billion Viacom deal, to $800 million a year in late fees, the 2000 meeting where Blockbuster passed on buying Netflix for $50 million, the comeback that almost worked, and the boardroom fight that ended it. Plus Redbox, the 2010 bankruptcy, and the last Blockbuster on Earth in Bend, Oregon.",
+ "tags": [
+  "Blockbuster",
+  "Blockbuster Video",
+  "Netflix",
+  "Redbox",
+  "1990s nostalgia",
+  "business history",
+  "company rise and fall",
+  "VHS",
+  "late fees",
+  "Bend Oregon"
+ ],
+ "thumb": [
+  "9,094 STORES.",
+  "*NOW 1.*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:The_Last_Blockbuster_storefront.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Blockbuster (retailer)",
+   "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)"
+  },
+  {
+   "name": "History.com: First Blockbuster store opens",
+   "url": "https://www.history.com/this-day-in-history/october-19/first-blockbuster-store-opens"
+  },
+  {
+   "name": "CNBC: How Netflix almost lost the movie rental wars (2020)",
+   "url": "https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html"
+  },
+  {
+   "name": "Fortune: Marc Randolph on the Blockbuster meeting (2023)",
+   "url": "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/"
+  },
+  {
+   "name": "Marketplace: Reed Hastings on beating Blockbuster (2020)",
+   "url": "https://www.marketplace.org/story/2020/09/08/ceo-reed-hastings-on-how-netflix-beat-blockbuster"
+  },
+  {
+   "name": "CNN Money: Blockbuster ends late fees (2004)",
+   "url": "https://money.cnn.com/2004/12/14/news/midcaps/blockbuster_latefees/index.htm"
+  },
+  {
+   "name": "NPR: Blockbuster's loss of late fees (2006)",
+   "url": "https://www.npr.org/2006/01/18/5161527/blockbusters-loss-of-late-fees-cuts-both-ways"
+  },
+  {
+   "name": "Motley Fool: Blockbuster's brazen bet (2006)",
+   "url": "https://www.fool.com/investing/general/2006/11/01/blockbusters-brazen-bet.aspx"
+  },
+  {
+   "name": "Wikipedia: Redbox",
+   "url": "https://en.wikipedia.org/wiki/Redbox"
+  },
+  {
+   "name": "Oregon Encyclopedia: The last Blockbuster",
+   "url": "https://oregonencyclopedia.org/articles/last-blockbuster-video-store-in-the-us/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "It's a Friday night in the nineteen nineties. You've got the car keys, and you're headed where half of America went on a Friday *night*.",
+   "lines": [
+    "Friday night,",
+    "*1990s*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "At its peak, Blockbuster had more than nine thousand stores. And then, in just a few years, almost all of them disappeared. Today, out of |nine thousand ninety four stores, there's exactly *one* left.",
+   "kicker": "Blockbuster stores, 2004",
+   "value": 9094,
+   "label": "today, just one is left",
+   "tone": "gold",
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "card",
+   "say": "Most people think Netflix killed it. That's not really the story. Blockbuster had a chance to buy Netflix. |And later, it nearly *beat* it.",
+   "lines": [
+    "It could have",
+    "*bought Netflix*"
+   ],
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "title",
+   "say": "So what actually went wrong? Let's rewind.",
+   "text": "What Really Killed Blockbuster",
+   "line": "1985 to the last store"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts in Texas, with a man who'd never run a video store in his life. |Chapter one. |Friday *night*.",
+   "number": 1,
+   "title": "Friday Night",
+   "line": "*1985 to 1994*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "His name was David Cook. History dot com says he ran a business selling computer software services to the Texas oil and gas industry. |Not movies. *Oil*.",
+   "lines": [
+    "David Cook:",
+    "*oil and gas software*"
+   ],
+   "source": "History.com, first Blockbuster opens"
+  },
+  {
+   "type": "list",
+   "say": "And in the nineteen eighties, video stores were mostly small, local shops. Messy shelves. |Limited hours. |And you never knew if the tape was even *there*.",
+   "title": "Video stores before Blockbuster",
+   "points": [
+    "Small local shops",
+    "Short hours",
+    "No idea what's in stock"
+   ],
+   "source": "History.com, first Blockbuster opens"
+  },
+  {
+   "type": "card",
+   "say": "Cook had an idea. Use his computer know how to track every tape in the store. |A big, bright shop where you could actually find the movie you came *for*.",
+   "lines": [
+    "Computers",
+    "*plus movies*"
+   ],
+   "source": "History.com, first Blockbuster opens"
+  },
+  {
+   "type": "stat",
+   "say": "On October nineteenth, nineteen eighty five, the first Blockbuster opened in Dallas. Wikipedia says it stocked eight thousand V H S tapes and two thousand Beta tapes. That's |ten thousand tapes, on day *one*.",
+   "kicker": "Opening day, Dallas",
+   "value": 10000,
+   "suffix": " tapes",
+   "label": "8,000 VHS and 2,000 Beta",
+   "tone": "gold",
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "photo",
+   "say": "Remember Beta? Two thousand of those tapes were Beta. If you had a Beta machine at home, |Blockbuster had you covered on day *one*.",
+   "item": "https://commons.wikimedia.org/wiki/File:VHS_cassette_with_ruler.jpg",
+   "caption": "A VHS tape",
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "timeline",
+   "say": "Then a businessman named Wayne Huizenga showed up. |In nineteen eighty seven, History dot com says, he and other investors bought into the company. |Cook left that same year. |And Huizenga moved the headquarters all the way to Fort Lauderdale, *Florida*.",
+   "title": "1987: a new boss",
+   "events": [
+    {
+     "year": "1987",
+     "text": "Huizenga and investors buy in"
+    },
+    {
+     "year": "1987",
+     "text": "David Cook leaves"
+    },
+    {
+     "year": "1987",
+     "text": "headquarters moves to Florida"
+    }
+   ],
+   "source": "History.com, first Blockbuster opens"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how fast it moved. |One store in nineteen eighty five. |About four hundred by nineteen eighty eight, the biggest video chain in America. And in nineteen ninety four, the media giant Viacom bought the whole *thing*.",
+   "title": "Blockbuster stores",
+   "items": [
+    {
+     "label": "1985",
+     "value": 1,
+     "tone": "ink"
+    },
+    {
+     "label": "1988",
+     "value": 400,
+     "tone": "gold"
+    }
+   ],
+   "source": "History.com, first Blockbuster opens"
+  },
+  {
+   "type": "card",
+   "say": "And it didn't stop at America. History dot com says that in the early nineteen nineties, Blockbuster opened its one thousandth store, |and started going *overseas*.",
+   "lines": [
+    "Store 1,000",
+    "*and going global*"
+   ],
+   "source": "History.com, first Blockbuster opens"
+  },
+  {
+   "type": "stat",
+   "say": "And Viacom didn't get it cheap. Wikipedia says the price was |eight point four billion *dollars*.",
+   "kicker": "Viacom buys Blockbuster",
+   "value": 8.4,
+   "prefix": "$",
+   "suffix": " billion",
+   "decimals": 1,
+   "label": "in 1994",
+   "tone": "gold",
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "card",
+   "say": "By then, Blockbuster wasn't just a store. It'd become a Friday night ritual. Pick a movie, grab some candy, |and argue in the aisle for twenty minutes about what to *watch*.",
+   "lines": [
+    "A Friday",
+    "*ritual*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "But there was one part of that ritual that nobody liked. And it turned out to be one of the most profitable things the company *had*.",
+   "lines": [
+    "The part",
+    "*nobody liked*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "You know exactly what I'm talking about. That little sticker on the receipt. |Chapter two. |The late *fee*.",
+   "number": 2,
+   "title": "The Late Fee",
+   "line": "*$800 million*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "You forget the tape on the kitchen counter. Two days late. Then a week. And when you finally bring it back, |there's a charge waiting for *you*.",
+   "lines": [
+    "Two days late",
+    "*pay up*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Add up all those forgotten tapes across America, and it was huge money. CNBC reports that in two thousand, Blockbuster collected about |eight hundred million dollars in late *fees*.",
+   "kicker": "Late fees, 2000",
+   "value": 800,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "in a single year",
+   "tone": "red",
+   "source": "CNBC, 2020"
+  },
+  {
+   "type": "card",
+   "say": "And people hated it. CNBC says the fees frustrated customers, and they weren't shy about it. So much that one man in California started thinking about a rental business with no late fees at *all*.",
+   "lines": [
+    "Customers",
+    "*hated it*"
+   ],
+   "source": "CNBC, 2020"
+  },
+  {
+   "type": "card",
+   "say": "His name was Reed Hastings. Together with Marc Randolph, he started a little website in nineteen ninety seven. You picked a DVD online, and it came in the *mail*.",
+   "lines": [
+    "1997:",
+    "*DVDs by mail*"
+   ],
+   "source": "History.com, first Blockbuster opens"
+  },
+  {
+   "type": "photo",
+   "say": "It was called Netflix. And for its first few years, it wasn't much. A website and some DVDs in the mail, |while Blockbuster had thousands of *stores*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Blockbuster_(12037814533).jpg",
+   "caption": "A Blockbuster store",
+   "source": "History.com, first Blockbuster opens"
+  },
+  {
+   "type": "card",
+   "say": "And by two thousand, in the middle of the dot com craze, Netflix's founders decided to try something bold. |They went to Blockbuster, and offered to *sell*.",
+   "lines": [
+    "Netflix",
+    "*needs a buyer*"
+   ],
+   "source": "Fortune, 2023"
+  },
+  {
+   "type": "chapter",
+   "say": "What happened in that room has become one of the most famous meetings in business history. |Chapter three. |The *offer*.",
+   "number": 3,
+   "title": "The Offer",
+   "line": "*2000*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "On one side of the table, Blockbuster's CEO, John Antioco. On the other, Reed Hastings and Marc Randolph. |And the price on the table was fifty million *dollars*.",
+   "lines": [
+    "Netflix for sale:",
+    "*$50 million*"
+   ],
+   "source": "Fortune, 2023"
+  },
+  {
+   "type": "quote",
+   "say": "Blockbuster is a thousand times our size",
+   "text": "Blockbuster is a thousand times our size",
+   "by": "Reed Hastings, whispering to Marc Randolph",
+   "reader": "man",
+   "source": "Marketplace, 2020"
+  },
+  {
+   "type": "card",
+   "say": "According to Randolph's book, Antioco called Netflix a niche business. And then he said one more thing that would come back to haunt *him*.",
+   "lines": [
+    "Netflix?",
+    "*a niche business*"
+   ],
+   "source": "Fortune, 2023"
+  },
+  {
+   "type": "quote",
+   "say": "the dot com hysteria is completely overblown",
+   "text": "the dot com hysteria is completely overblown",
+   "by": "John Antioco, as Marc Randolph recalls it",
+   "reader": "man",
+   "source": "Fortune, 2023"
+  },
+  {
+   "type": "card",
+   "say": "The answer was no. And Netflix's former finance chief, Barry McCarthy, later told CNBC that Blockbuster |laughed us out of their *office*.",
+   "lines": [
+    "Laughed out",
+    "*of the office*"
+   ],
+   "source": "CNBC, 2020"
+  },
+  {
+   "type": "card",
+   "say": "Now, in fairness, Antioco wasn't totally wrong. In two thousand, the dot com crash was real. Lots of websites died. |Netflix could easily have been one of *them*.",
+   "lines": [
+    "The dot-com crash",
+    "*was real*"
+   ]
+  },
+  {
+   "type": "timeline",
+   "say": "And Blockbuster had its own internet plan. |In two thousand, a twenty year deal to send movies over the internet, with an energy company you might remember. |*Enron*. |In March two thousand one, Wikipedia says, Enron ended the *deal*.",
+   "title": "Blockbuster's internet plan",
+   "events": [
+    {
+     "year": "2000",
+     "text": "a 20-year movie deal online"
+    },
+    {
+     "year": "2000",
+     "text": "the partner: Enron"
+    },
+    {
+     "year": "2001",
+     "text": "Enron ends the deal in March"
+    }
+   ],
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "card",
+   "say": "So Blockbuster kept doing what it did best. More stores. More tapes. More DVDs. And for a few more years, |it looked like the right *call*.",
+   "lines": [
+    "More stores,",
+    "*more DVDs*"
+   ],
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "chapter",
+   "say": "Then Blockbuster finally fought back. And it almost won. |Chapter four. |The *comeback*.",
+   "number": 4,
+   "title": "The Comeback",
+   "line": "*2004 to 2007*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "In two thousand four, Blockbuster hit its peak. Wikipedia counts nine thousand ninety four stores, and |eighty four thousand three hundred *employees*.",
+   "kicker": "Blockbuster at its peak",
+   "value": 84300,
+   "label": "employees in 2004",
+   "tone": "gold",
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "card",
+   "say": "And Antioco made a big bet. CNN Money reported that as of January first, two thousand five, Blockbuster would |get rid of late fees *entirely*.",
+   "lines": [
+    "January 2005:",
+    "*no more late fees*"
+   ],
+   "source": "CNN Money, 2004"
+  },
+  {
+   "type": "stat",
+   "say": "That wasn't cheap. CNN Money estimated late fees would've brought in as much as |three hundred million dollars in two thousand five. Gone, just like *that*.",
+   "kicker": "Late fees given up",
+   "value": 300,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "up to, in 2005 alone",
+   "tone": "red",
+   "source": "CNN Money, 2004"
+  },
+  {
+   "type": "stat",
+   "say": "And not everyone went along. NPR reported in two thousand six that about |one hundred sixty franchise owners dropped out of the no late fees program. For them, it just cost too *much*.",
+   "kicker": "Franchisees who quit",
+   "value": 160,
+   "label": "dropped no late fees",
+   "tone": "red",
+   "source": "NPR, 2006"
+  },
+  {
+   "type": "card",
+   "say": "And it got messy. Wikipedia says the No Late Fees ads led to charges of misrepresentation in forty eight states and D C. |No late fees didn't always mean no *fees*.",
+   "lines": [
+    "No late fees?",
+    "*not exactly*"
+   ],
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "card",
+   "say": "But the real weapon was something called Total Access. The Motley Fool explained it in two thousand six. Rent DVDs by mail, like Netflix, |and swap them for free at any Blockbuster *store*.",
+   "lines": [
+    "Total Access:",
+    "*mail plus stores*"
+   ],
+   "source": "Motley Fool, 2006"
+  },
+  {
+   "type": "stat",
+   "say": "Netflix couldn't do that. It didn't have stores. And people loved it. CNBC says Blockbuster's online service reached about two million subscribers by the end of two thousand six. Wikipedia puts it at |two point two *million*.",
+   "kicker": "Total Access, 2006",
+   "value": 2.2,
+   "suffix": " million",
+   "decimals": 1,
+   "label": "customers",
+   "tone": "gold",
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "card",
+   "say": "And Reed Hastings felt it. CNBC quotes him saying Blockbuster had |thrown everything but the kitchen sink at *us*.",
+   "lines": [
+    "Everything but",
+    "*the kitchen sink*"
+   ],
+   "source": "CNBC, 2020"
+  },
+  {
+   "type": "card",
+   "say": "For a moment, the giant was winning. So what happened? It wasn't Netflix that stopped Antioco. |It was his own *boardroom*.",
+   "lines": [
+    "The threat",
+    "*came from inside*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "An investor named Carl Icahn had bought nearly ten percent of Blockbuster. CNBC says he won |three seats on the board in two thousand five, and he battled Antioco for *control*.",
+   "kicker": "Icahn's seats, 2005",
+   "value": 3,
+   "label": "and nearly 10% of the company",
+   "tone": "red",
+   "source": "CNBC, 2020"
+  },
+  {
+   "type": "list",
+   "say": "They fought over two things, CNBC says. |Antioco's pay. |And the plan itself, including dropping late fees. And in two thousand seven, Antioco was *out*.",
+   "title": "What the boardroom fought over",
+   "points": [
+    "Antioco's bonus",
+    "The plan, and the late fees"
+   ],
+   "source": "CNBC, 2020"
+  },
+  {
+   "type": "card",
+   "say": "His replacement was Jim Keyes, the former head of seven eleven. CNBC says he had little digital experience, and he favored the stores over the online *business*.",
+   "lines": [
+    "New CEO:",
+    "*back to the stores*"
+   ],
+   "source": "CNBC, 2020"
+  },
+  {
+   "type": "card",
+   "say": "So right when Blockbuster had Netflix on the ropes, it turned back toward the stores. |And the stores were about to get hit from a direction nobody *expected*.",
+   "lines": [
+    "Back to the stores",
+    "*right on time?*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "It wasn't a website this time. It was a red box, sitting right where people already shopped. |Chapter five. |The last *store*.",
+   "number": 5,
+   "title": "The Last Store",
+   "line": "*2007 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Redbox put DVD rental machines out where people already went, starting with a test at McDonald's. Wikipedia says by November two thousand seven, it had more than |six thousand kiosks, and it passed Blockbuster in number of *locations*.",
+   "kicker": "Redbox kiosks, 2007",
+   "value": 6000,
+   "suffix": "+",
+   "label": "more locations than Blockbuster",
+   "tone": "red",
+   "source": "Wikipedia, Redbox"
+  },
+  {
+   "type": "card",
+   "say": "And here's a painful detail. Wikipedia says Blockbuster had tried to buy half of Redbox, back in two thousand *five*.",
+   "lines": [
+    "Blockbuster tried",
+    "*to buy Redbox*"
+   ],
+   "source": "Wikipedia, Redbox"
+  },
+  {
+   "type": "photo",
+   "item": "https://commons.wikimedia.org/wiki/File:Redbox_kiosk_in_front_of_a_Loaf_'N_Jug_in_Gillette,_Wyoming.jpg",
+   "caption": "A Redbox kiosk",
+   "say": "So now Blockbuster was squeezed from both sides. Netflix in the mailbox, and soon on the internet. |And Redbox down the street, for a couple of *bucks*.",
+   "source": "Wikipedia, Redbox"
+  },
+  {
+   "type": "stat",
+   "say": "On September twenty third, twenty ten, Blockbuster filed for bankruptcy. Wikipedia says it owed about |nine hundred million *dollars*.",
+   "kicker": "Bankruptcy, Sept. 2010",
+   "value": 900,
+   "prefix": "$",
+   "suffix": " million",
+   "label": "in debt",
+   "tone": "red",
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "photo",
+   "say": "And this part stings. CNBC says that in twenty ten, under Keyes, Blockbuster brought late fees *back*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Blockbuster_Video_store_Closing,_Miami_Beach_Florida,_November_2013.jpg",
+   "caption": "Closing, Miami Beach, 2013",
+   "source": "CNBC, 2020"
+  },
+  {
+   "type": "bars",
+   "say": "Now compare the price tags. |In nineteen ninety four, Viacom paid eight point four billion. |In twenty eleven, Wikipedia says, Dish Network bought what was left for three hundred twenty *million*.",
+   "title": "What Blockbuster was worth, $ millions",
+   "prefix": "$",
+   "items": [
+    {
+     "label": "1994, Viacom",
+     "value": 8400,
+     "tone": "gold"
+    },
+    {
+     "label": "2011, Dish Network",
+     "value": 320,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "timeline",
+   "say": "And then the lights went out, one store at a time. |In late twenty thirteen, Dish began closing its last three hundred company stores. |By January twenty fourteen, they were all gone. |By August twenty eighteen, one store was left in the U *S*.",
+   "title": "The last stores",
+   "events": [
+    {
+     "year": "2013",
+     "text": "Dish closes the last 300 company stores"
+    },
+    {
+     "year": "2014",
+     "text": "all company stores gone"
+    },
+    {
+     "year": "2018",
+     "text": "one left in the U.S."
+    }
+   ],
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "photo",
+   "say": "That one store is in Bend, Oregon. The Oregon Encyclopedia says its owner, Ken Tisher, licensed the Blockbuster name in two thousand. And its manager is Sandi *Harding*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Last_Blockbuster_storefront.jpg",
+   "caption": "Blockbuster, Bend, Oregon",
+   "source": "Oregon Encyclopedia, last Blockbuster"
+  },
+  {
+   "type": "card",
+   "say": "She still buys new movies every week at the local Walmart or Target, the encyclopedia says. And in January twenty twenty, a store in New Zealand closed. |Which made Bend the last Blockbuster on *Earth*.",
+   "lines": [
+    "The last Blockbuster",
+    "*on Earth*"
+   ],
+   "source": "Wikipedia, Blockbuster (retailer)"
+  },
+  {
+   "type": "list",
+   "say": "So what really killed Blockbuster? Not one bad meeting. |It passed on Netflix. |It fought back and nearly won. |Then it changed course, right when the world didn't *wait*.",
+   "title": "What really happened",
+   "points": [
+    "It passed on Netflix",
+    "It fought back and nearly won",
+    "Then it changed course"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And if you ever make it to Bend, the store's still there. Blue and yellow sign. New releases on the wall. |Just please, be kind, and *rewind*.",
+   "lines": [
+    "Be kind,",
+    "*rewind*"
+   ]
+  }
+ ]
+}
