@@ -1,0 +1,690 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "Jimmy Hoffa: The Afternoon He Vanished",
+ "description": "On July 30, 1975, Jimmy Hoffa called his wife from outside a Detroit-area restaurant and said he'd be home by four. He never came home. His rise at the Teamsters, prison, the comeback he wanted, that afternoon minute by minute, and fifty years of FBI searches.",
+ "tags": [
+  "Jimmy Hoffa",
+  "Teamsters",
+  "1975",
+  "unsolved mystery",
+  "FBI",
+  "Detroit",
+  "true story",
+  "disappearance",
+  "history"
+ ],
+ "thumb": [
+  "HOME",
+  "*BY FOUR*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:James_R._Hoffa_NYWTS.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Disappearance of Jimmy Hoffa",
+   "url": "https://en.wikipedia.org/wiki/Disappearance_of_Jimmy_Hoffa"
+  },
+  {
+   "name": "NPR: 50 years later, Jimmy Hoffa's disappearance is still a mystery",
+   "url": "https://www.npr.org/2025/07/30/g-s1-80212/jimmy-hoffa-teamsters-disappearance-mystery-mafia-fbi"
+  },
+  {
+   "name": "CBS Detroit: 50 years after Jimmy Hoffa was last seen",
+   "url": "https://www.cbsnews.com/detroit/news/jimmy-hoffa-disappearance-50-years"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Wednesday, July thirtieth, nineteen seventy five. A restaurant parking lot outside Detroit. Wikipedia says that sometime after two fifteen, Jimmy Hoffa walks to a pay phone and calls his *wife*.",
+   "lines": [
+    "A pay phone,",
+    "*2:15 p.m.*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "He tells her the men he's meeting haven't shown up. |And he says he'll be home by four, to grill *steaks*.",
+   "lines": [
+    "Home by four",
+    "*for steaks*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "stat",
+   "say": "He never made it home. And CBS Detroit says that |fifty years later, nobody's ever been arrested, and his body's never been *found*.",
+   "kicker": "Jimmy Hoffa",
+   "value": 50,
+   "suffix": " yrs",
+   "label": "and no arrests",
+   "tone": "red",
+   "source": "CBS Detroit, Hoffa at 50 years"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Jimmy Hoffa. The most powerful union boss in America, |and the afternoon he *vanished*.",
+   "text": "Jimmy Hoffa: The Afternoon He Vanished",
+   "line": "1913 to today"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you've got to understand just how big this guy was. |Chapter one. |The *boss*.",
+   "number": 1,
+   "title": "The Boss",
+   "line": "*1913 to 1964*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says James Riddle Hoffa was born on Valentine's Day, nineteen thirteen, in Brazil, *Indiana*. |And he made his name in *Detroit*.",
+   "base": "world",
+   "view": [
+    -90,
+    37.5,
+    -71,
+    44.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -87.13,
+      39.52
+     ],
+     "label": "Brazil, Indiana"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Disappearance of Ji",
+   "date": "1913"
+  },
+  {
+   "type": "card",
+   "say": "He became president of the Teamsters union on October fifth, nineteen fifty seven, Wikipedia says. He'd run it for almost fourteen years. |The truck drivers' *union*.",
+   "lines": [
+    "Teamsters",
+    "*president*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "stat",
+   "say": "And under Hoffa, Wikipedia says, the Teamsters grew to more than |two point three million *members*.",
+   "kicker": "Teamsters at the peak",
+   "value": 2.3,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "members",
+   "tone": "gold",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen sixty four, Wikipedia says, he got the National Master Freight Agreement. One contract, for truckers all over the *country*.",
+   "lines": [
+    "One contract,",
+    "*one country*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "He married Josephine Poszywak in nineteen thirty six, Wikipedia says. And for the next few decades, his life was the *union*.",
+   "lines": [
+    "Jimmy and",
+    "*Josephine*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "quote",
+   "say": "You always run away from a man with a knife, and toward a man with a gun.",
+   "text": "You always run away from a man with a knife, and toward a man with a gun.",
+   "by": "Jimmy Hoffa",
+   "reader": "man",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "chapter",
+   "say": "But that same year, he got convicted. |Chapter two. |*Prison*.",
+   "number": 2,
+   "title": "Prison",
+   "line": "*1964 to 1971*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "NPR says Hoffa was convicted of bribing a grand juror, and of fraud too. |Wikipedia says it added up to thirteen years in *prison*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jimmy_Hoffa_waves_after_arraignment_1962.jpg",
+   "caption": "Hoffa after an arraignment, 1962",
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "atlas",
+   "say": "He went into the federal prison at Lewisburg, Pennsylvania, on March seventh, nineteen sixty seven, Wikipedia says. |He'd be there more than four *years*.",
+   "base": "world",
+   "view": [
+    -90,
+    37.5,
+    -71,
+    44.5
+   ],
+   "held": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -76.88,
+      40.96
+     ],
+     "label": "Lewisburg, Pa."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Disappearance of Ji",
+   "date": "March 7, 1967"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says he stayed president of the Teamsters while he was locked up. |Until June nineteenth, nineteen seventy *one*.",
+   "lines": [
+    "President,",
+    "*from prison*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "stat",
+   "say": "When he stepped down, Wikipedia says, he took his pension as a lump sum. |One point seven five million *dollars*.",
+   "kicker": "Hoffa's pension, 1971",
+   "value": 1.75,
+   "decimals": 2,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "lump sum",
+   "tone": "gold",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "Then, NPR says, President Nixon cut his sentence short. Hoffa walked out of Lewisburg on December twenty third, nineteen seventy *one*.",
+   "lines": [
+    "Out by",
+    "*Christmas*"
+   ],
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "card",
+   "say": "But there was a catch. NPR says he wasn't allowed back into union activity. |Wikipedia says the ban ran until March nineteen *eighty*.",
+   "lines": [
+    "The",
+    "*catch*"
+   ],
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "chapter",
+   "say": "And Hoffa didn't want to wait that long. |Chapter three. |The *comeback*.",
+   "number": 3,
+   "title": "The Comeback",
+   "line": "*1971 to 1975*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "He wanted his union back, and he wasn't going to wait until nineteen eighty. And his own son, James P. Hoffa, later said he was scared of what that might *cost*.",
+   "lines": [
+    "He wanted",
+    "*it back*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "quote",
+   "say": "Dad was pushing so hard to get back in office, I was increasingly afraid that the mob would do something about it.",
+   "text": "Dad was pushing so hard to get back in office, I was increasingly afraid that the mob would do something about it.",
+   "by": "James P. Hoffa, his son",
+   "reader": "man",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says a fifty six page FBI report from January nineteen seventy six laid out the bureau's main theory. |That organized crime saw his comeback as a threat to its hold on the union's pension *fund*.",
+   "lines": [
+    "The",
+    "*pension fund*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "But that report didn't claim to prove the details, Wikipedia says. It was a theory, not a *case*. Nobody's ever been charged.",
+   "lines": [
+    "A theory,",
+    "*not a case*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came that Wednesday afternoon. |Chapter four. |The *afternoon*.",
+   "number": 4,
+   "title": "The Afternoon",
+   "line": "*July 30, 1975*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "He's sixty two years old, NPR says. He used to run the biggest union in America. |And that afternoon, he's about to *disappear*.",
+   "lines": [
+    "Sixty",
+    "*two*"
+   ],
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says that at one fifteen, Hoffa left his house in Lake Orion, Michigan. |He stopped at a friend's office in Pontiac. |And then he drove to the Machus Red Fox restaurant, in Bloomfield *Township*.",
+   "base": "world",
+   "view": [
+    -83.75,
+    42.15,
+    -82.75,
+    43.0
+   ],
+   "held": [
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -83.24,
+      42.78
+     ],
+     "label": "Lake Orion"
+    },
+    {
+     "pin": [
+      -83.29,
+      42.64
+     ],
+     "label": "Pontiac"
+    },
+    {
+     "pin": [
+      -83.25,
+      42.56
+     ],
+     "label": "Machus Red Fox"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Disappearance of Ji",
+   "date": "July 30, 1975"
+  },
+  {
+   "type": "photo",
+   "say": "At that friend's office, Wikipedia says, the friend, Louis Linteau, wasn't in. |So Hoffa left a message, and kept *driving*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jimmy_Hoffa.jpg",
+   "caption": "Jimmy Hoffa",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "CBS Detroit says he was supposed to meet two men there. Anthony Giacalone, a reputed Detroit mob enforcer. |And Anthony Provenzano, an alleged New Jersey mob *figure*.",
+   "lines": [
+    "Two men,",
+    "*no show*"
+   ],
+   "source": "CBS Detroit, Hoffa at 50 years"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia says both of them denied it. |They said they'd never set up any meeting. |And investigators didn't place either one near the restaurant that *afternoon*.",
+   "title": "What the record says",
+   "points": [
+    "Both denied setting up a meeting",
+    "Neither was placed at the restaurant"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "So Hoffa waited in the parking lot. And he wasn't happy about it. Wikipedia says that after calling his wife, he called Linteau too, |and complained that the men were *late*.",
+   "lines": [
+    "They're",
+    "*late*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "Linteau wrote that call down at three thirty. But Wikipedia says the FBI suspected it really came *earlier*.",
+   "lines": [
+    "3:30?",
+    "*Maybe earlier*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's what the record shows. |Two o'clock, the meeting time. |Around two fifteen, the call to his wife. |And at about two forty five, the FBI estimates, Hoffa left that parking lot, without a *struggle*.",
+   "title": "July 30, 1975",
+   "events": [
+    {
+     "year": "2:00",
+     "text": "meeting time"
+    },
+    {
+     "year": "2:15",
+     "text": "calls his wife"
+    },
+    {
+     "year": "2:45",
+     "text": "leaves the lot"
+    }
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "Without a struggle. That's the strange part. Whoever he left with, he seems to have gone along quietly. Wikipedia says one witness reported seeing him in the back of a maroon car with three other people. |But that sighting's never been *verified*.",
+   "lines": [
+    "A maroon",
+    "*car*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "list",
+   "say": "And then the next morning, Wikipedia says. |At seven, his wife Josephine called their kids. He hadn't come home. |At seven twenty, his friend Louis Linteau found Hoffa's car in the restaurant lot. *Unlocked*.",
+   "title": "The next morning, July 31",
+   "points": [
+    "7:00 a.m.: no Jimmy at home",
+    "7:20 a.m.: his car, unlocked"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "CBS Detroit says his family reported him missing that same day. And his last known photo had been taken right there, in that parking *lot*.",
+   "lines": [
+    "The last",
+    "*photo*"
+   ],
+   "source": "CBS Detroit, Hoffa at 50 years"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says it was his son James who filed the missing person report, at six that evening. |By then, Hoffa had been gone more than a *day*.",
+   "item": "https://commons.wikimedia.org/wiki/File:James_R._Hoffa_and_James_P._Hoffa_NYWTS.jpg",
+   "caption": "Jimmy Hoffa with his son James",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "chapter",
+   "say": "So the FBI went looking. And it hasn't stopped looking since. |Chapter five. |The *search*.",
+   "number": 5,
+   "title": "The Search",
+   "line": "*1975 to 2022*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says investigators zeroed in on a maroon nineteen seventy five Mercury. |On August twenty first, nineteen seventy five, police dogs picked up Hoffa's scent inside *it*.",
+   "lines": [
+    "His scent,",
+    "*in the car*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia says an FBI memo described what they found in that car. |A shotgun in the trunk. |Bullets in the glove box. |And hair in the back *seat*.",
+   "title": "Inside the car",
+   "points": [
+    "A shotgun in the trunk",
+    "Bullets in the glove box",
+    "Hair in the back seat"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "And in two thousand one, Wikipedia says, the FBI matched DNA from a hair in that car to Hoffa's own hairbrush. |But he might have ridden in it on a different *day*.",
+   "lines": [
+    "A DNA",
+    "*match*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "That FBI memo, the one they called Hoffex, stayed secret for decades. Wikipedia says the Detroit Free Press published it on June sixteenth, two thousand *six*.",
+   "lines": [
+    "The Hoffex",
+    "*memo*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "list",
+   "say": "And then the digs started, Wikipedia says. |October nineteen seventy five, a field in Waterford Township. |Two thousand six, a horse farm, for two weeks, at about two hundred fifty thousand *dollars*. That tip came from a man in federal custody.",
+   "title": "Where they've dug",
+   "points": [
+    "1975: Waterford Township",
+    "2006: a horse farm, $250,000"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "People said all kinds of things. NPR says one theory put him under a Detroit freeway. |Another said he'd been buried under Giants Stadium, in New *Jersey*.",
+   "lines": [
+    "Giants",
+    "*Stadium?*"
+   ],
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "card",
+   "say": "So in two thousand four, Wikipedia says, the TV show MythBusters scanned it with ground penetrating radar. Nothing. |And when the stadium came down in twenty ten, still *nothing*.",
+   "lines": [
+    "Still",
+    "*nothing*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "list",
+   "say": "And the digging didn't stop. |In two thousand twelve, police in Roseville, Michigan dug under a driveway. |In twenty thirteen, the FBI spent three days in a field in Oakland Township. No remains either *time*.",
+   "title": "More digs",
+   "points": [
+    "2012: a driveway in Roseville",
+    "2013: a field in Oakland Township"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "atlas",
+   "say": "Then in October twenty twenty one, Wikipedia says, the FBI got a warrant to survey an old landfill in Jersey City, |under the Pulaski *Skyway*.",
+   "base": "world",
+   "view": [
+    -74.6,
+    40.4,
+    -73.6,
+    41.1
+   ],
+   "held": [
+    {
+     "pin": [
+      -74.07,
+      40.81
+     ],
+     "label": "Giants Stadium"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -74.07,
+      40.73
+     ],
+     "label": "Jersey City landfill"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Disappearance of Ji",
+   "date": "October 2021"
+  },
+  {
+   "type": "quote",
+   "say": "nothing of evidentiary value was discovered",
+   "text": "nothing of evidentiary value was discovered",
+   "by": "The FBI, July 2022",
+   "reader": "woman",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "And then there were the confessions. Wikipedia says a two thousand four book claimed a man named Frank Sheeran confessed to the killing. |But it says other evidence contradicts *it*.",
+   "lines": [
+    "A",
+    "*confession?*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "Another one, from a jailhouse, was called a hoax by a former FBI agent, Wikipedia says. |None of them has ever been *proven*.",
+   "lines": [
+    "Never",
+    "*proven*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "chapter",
+   "say": "So after fifty years, where does all of that leave us? |Chapter six. |The *mystery*.",
+   "number": 6,
+   "title": "The Mystery",
+   "line": "*Today*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On December ninth, nineteen eighty two, Wikipedia says, a judge in Oakland County declared Jimmy Hoffa legally dead. |Effective July thirtieth, seven years to the day after he *vanished*.",
+   "lines": [
+    "Legally",
+    "*dead*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "His wife Josephine never got to find out what happened, Wikipedia says. She died in September nineteen *eighty*.",
+   "lines": [
+    "Josephine,",
+    "*1980*"
+   ],
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says his family even offered a reward of |two hundred thousand *dollars*.",
+   "kicker": "The family's reward",
+   "value": 200000,
+   "prefix": "$",
+   "label": "for information",
+   "tone": "gold",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "quote",
+   "say": "I'm comfortable I know who did it, but it's never going to be prosecuted",
+   "text": "I'm comfortable I know who did it, but it's never going to be prosecuted",
+   "by": "FBI agent Kenneth Walton, 1989",
+   "reader": "man",
+   "source": "Wikipedia, Disappearance of Jimmy Hoffa"
+  },
+  {
+   "type": "card",
+   "say": "NPR says there've been plenty of theories. A freeway. A stadium. |And it says none of them has been backed up by *evidence*.",
+   "lines": [
+    "No",
+    "*evidence*"
+   ],
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "quote",
+   "say": "remains steadfast in its commitment to pursuing all credible leads,",
+   "text": "remains steadfast in its commitment to pursuing all credible leads,",
+   "by": "FBI Detroit special agent in charge Cheyvoryea Gibson",
+   "reader": "woman",
+   "source": "CBS Detroit, Hoffa at 50 years"
+  },
+  {
+   "type": "card",
+   "say": "And the Teamsters haven't forgotten him. NPR says the union's current president put out a statement for the fiftieth *anniversary*.",
+   "lines": [
+    "The union",
+    "*remembers*"
+   ],
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "quote",
+   "say": "For too many years, his death has been the subject of relentless cultural jokes",
+   "text": "For too many years, his death has been the subject of relentless cultural jokes",
+   "by": "Teamsters president Sean O'Brien, 2025",
+   "reader": "man",
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "card",
+   "say": "NPR says the FBI's Detroit office still considers the case open. Even now, fifty years *later*.",
+   "lines": [
+    "Still",
+    "*open*"
+   ],
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "quote",
+   "say": "Today and always, we remember James R. Hoffa",
+   "text": "Today and always, we remember James R. Hoffa",
+   "by": "Teamsters president Sean O'Brien, 2025",
+   "reader": "man",
+   "source": "NPR, Hoffa at 50 years"
+  },
+  {
+   "type": "card",
+   "say": "The man who ran the biggest union in America walked out of a parking lot one summer afternoon, and was never seen again. |And it all started with a phone call, and a promise to be home by *four*.",
+   "lines": [
+    "Home",
+    "*by four*"
+   ]
+  }
+ ]
+}
