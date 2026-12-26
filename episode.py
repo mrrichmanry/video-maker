@@ -74,6 +74,10 @@ HOOKS = {"number": "a shocking figure, said plainly, in the first sentence", "sc
          "flashforward": "shows the most dramatic moment first, then rewinds to how it began"}
 CLEAN_TYPES = {"photo", "card", "title", "chapter", "quote", "stat", "bars", "share", "line", "list", "timeline", "atlas"}
 SPEC["atlas"] = "atlas"  # checked by check_atlas
+CLEAN_TYPES.add("three"); SPEC["three"] = "three"  # real 3D shots, checked by THREE_SHOTS
+THREE_BASE = {"shot": "s12", "kicker": "s30?", "line": "s60?", "tone": "tone?"}
+THREE_SHOTS = {"countdown": {"from": "i", "to": "i", "word": "s12?"}, "dial": {"labels": ["s5", 4, 16], "first": "i", "then": "i?"},
+               "pile": {"from": "i?", "value": "i", "label": "s28?"}, "calendar": {"month": "s20?", "days": "i", "start": "i?", "gone": ["i", 0, 31]}, "ball": {"word": "s12?"}}
 ATLAS_MAIN = ("fill", "area", "arrow", "line", "unit", "battle", "pin", "text", "view", "date")
 ATLAS_KEYS = set(ATLAS_MAIN) | {"tone", "from", "label", "sub", "kind", "count", "dash", "size", "trail", "fade"}
 ATLAS_TONES = ["red", "gold", "teal", "ink", "blue", "gray", "green", "white"]
@@ -213,7 +217,10 @@ def check_scene(s, i):
     if not isinstance(s, dict) or s.get("type") not in SPEC:
         return [f"{at}: unknown type"]
     t, body = s["type"], {k: v for k, v in s.items() if k not in COMMON}
-    out = check_atlas(s, f"{at} (atlas)") if t == "atlas" else bad(body, SPEC[t], f"{at} ({t})")
+    if t == "three":
+        out = [f"{at}: shot must be one of {list(THREE_SHOTS)}"] if body.get("shot") not in THREE_SHOTS else bad(body, THREE_BASE | THREE_SHOTS[body["shot"]], f"{at} (three {body['shot']})")
+    else:
+        out = check_atlas(s, f"{at} (atlas)") if t == "atlas" else bad(body, SPEC[t], f"{at} ({t})")
     say, most = s.get("say"), 80 if t == "atlas" else 46
     if not isinstance(say, str) or not 2 <= len(say.split()) <= most:
         return out + [f"{at}: say needs 2 to {most} words"]
@@ -621,6 +628,20 @@ def build(ep, name):
     papers(ep, name, d); secs = measure(d / f"{name}.mp4"); say(f"done: out/{name}/ ({secs/60:.2f} minutes)")
 
 
+def sample(path):
+    """a short test film: every scene is checked, the length rules of a whole episode are not"""
+    ep, name = json.loads(Path(path).read_text(encoding="utf-8")), Path(path).stem
+    errs = [e for i, s in enumerate(ep["scenes"]) for e in check_scene(s, i)]
+    if errs:
+        raise SystemExit("NOT VALID\n- " + "\n- ".join(errs))
+    ep |= {"speed": CFG["speed"], "pronounce": CFG.get("pronounce", {}) | ep.get("pronounce", {})}
+    d = ROOT / "out" / name; d.mkdir(parents=True, exist_ok=True); t0 = time.time(); say = lambda what: print(f"{what} ({time.time() - t0:.0f}s)", flush=True)
+    photos(ep, name) if any(s["type"] == "photo" for s in ep["scenes"]) else clean_design(ep)
+    x, end, lines = make.voice(ep); make.subtitles(lines, end, d / f"{name}.srt"); say(f"voice ready, {end:.1f} seconds")
+    frames, film = make.shoot(for_film(ep["scenes"]), name); say("pictures ready")
+    make.mix(x, end, ep["scenes"], film["notes"], name, d / "sound.wav"); make.develop(frames, film, ep["scenes"], d / "sound.wav", d / f"{name}.mp4"); (d / "sound.wav").unlink(); shutil.rmtree(frames); say("done")
+
+
 if __name__ == "__main__":
     cmd, args = (sys.argv + ["", ""])[1], sys.argv[2:]
     if cmd == "rules":
@@ -635,6 +656,8 @@ if __name__ == "__main__":
         if errs:
             raise SystemExit("NOT VALID\n- " + "\n- ".join(errs))
         print("valid")
+    elif cmd == "sample" and args:
+        sample(args[0])
     elif cmd in ("preview", "build") and args:
         {"preview": preview, "build": build}[cmd](*load(args[0]))
     else:

@@ -1,12 +1,11 @@
 name: sample3d
-# Renders a 3D test composition (src/three) with software WebGL, to try the 3D look before it goes into episodes.
+# Builds a short test film from samples/<name>.json (3D shots allowed), keeps it as an artifact for 7 days,
+# and pushes a sheet of frames from it to the branch sample3d-check so it can be looked at quickly.
 on:
   workflow_dispatch:
     inputs:
-      comp: {description: "composition id", required: false, default: "Test3D"}
-      stills: {description: "frames to check, e.g. 0,60,119 (pushed to branch sample3d-check)", required: false, default: "60"}
-      video: {description: "also render the whole video (yes/no)", required: false, default: "no"}
-      gl: {description: "swangle, angle, swiftshader or egl", required: false, default: "swangle"}
+      sample: {description: "file in samples/ without .json", required: true, default: "newyear-3d"}
+      every: {description: "seconds between checked frames", required: false, default: "3"}
 permissions:
   contents: write
 jobs:
@@ -15,32 +14,31 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v7
         with: {node-version: "22", cache: npm}
+      - uses: actions/cache@v6
+        with: {path: model, key: kokoro-1.0-birefnet-tiny}
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
           npm ci --no-audit --no-fund
           npx remotion browser ensure
-      - name: Stills
+          bash get_model.sh
+      - name: Build
         run: |
-          mkdir -p /tmp/chk; nproc
-          for f in $(echo "${{ inputs.stills }}" | tr ',' ' '); do
-            s=$(date +%s); npx remotion still src/three/index.jsx "${{ inputs.comp }}" "/tmp/chk/${{ inputs.comp }}-$f.jpg" --frame=$f --gl=${{ inputs.gl }} --image-format=jpeg --log=error; echo "still $f took $(( $(date +%s) - s ))s"
-          done
-      - name: Video
-        if: inputs.video == 'yes'
+          s=$(date +%s); python -u episode.py sample "samples/${{ inputs.sample }}.json"; echo "build took $(( $(date +%s) - s ))s"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "out/${{ inputs.sample }}/${{ inputs.sample }}.mp4"
+      - name: Sheet (branch sample3d-check)
         run: |
-          s=$(date +%s); npx remotion render src/three/index.jsx "${{ inputs.comp }}" "out/${{ inputs.comp }}.mp4" --gl=${{ inputs.gl }} --concurrency=100% --log=error
-          echo "video took $(( $(date +%s) - s ))s"; ls -la out/
-      - name: Push stills (branch sample3d-check)
-        run: |
+          mkdir -p /tmp/chk && ffmpeg -v error -i "out/${{ inputs.sample }}/${{ inputs.sample }}.mp4" -vf "fps=1/${{ inputs.every }},scale=640:-1,tile=3x4:padding=6" /tmp/chk/sheet%02d.jpg
           git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
           git checkout -q --orphan sample3d-check && git rm -rq --cached . 2>/dev/null || true
-          cp /tmp/chk/*.jpg . && git add *.jpg && git commit -qm "stills" && git push -qf origin HEAD:refs/heads/sample3d-check || true
+          cp /tmp/chk/*.jpg . && git add sheet*.jpg && git commit -qm "sheet" && git push -qf origin HEAD:refs/heads/sample3d-check || true
       - uses: actions/upload-artifact@v4
-        if: inputs.video == 'yes'
         with:
-          name: sample-${{ inputs.comp }}-${{ github.run_number }}
-          path: out/${{ inputs.comp }}.mp4
+          name: sample-${{ inputs.sample }}-${{ github.run_number }}
+          path: out/${{ inputs.sample }}/${{ inputs.sample }}.mp4
           retention-days: 7

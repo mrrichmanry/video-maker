@@ -8,7 +8,7 @@ import {openBrowser, renderStill, selectComposition} from "@remotion/renderer";
 const [propsFile, dir, scale = "0.3334", list] = process.argv.slice(2), id = list === "thumb" ? "Thumb" : "Episode";
 const inputProps = JSON.parse(readFileSync(propsFile, "utf8"));
 const serveUrl = await bundle({entryPoint: path.resolve("src/index.jsx")});
-const browser = await openBrowser("chrome", {browserExecutable: process.env.BROWSER || null, logLevel: "error"});
+const browser = await openBrowser("chrome", {browserExecutable: process.env.BROWSER || null, logLevel: "error", chromiumOptions: (inputProps.scenes || []).some((s) => s.type === "three") ? {gl: "swangle"} : {}});
 const composition = await selectComposition({serveUrl, id, inputProps, puppeteerInstance: browser, logLevel: "error"});
 const jobs = id === "Thumb" ? [0] : list ? list.split(",").map(Number) : inputProps.scenes.map((s) => Math.round((s.start + s.dur) * 24) - 5);
 const names = jobs.map((frame, i) => ({frame, i}));

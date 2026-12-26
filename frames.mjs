@@ -7,7 +7,7 @@ import {openBrowser, renderFrames, renderStill, selectComposition} from "@remoti
 
 const [propsFile, dir] = process.argv.slice(2), {scenes} = JSON.parse(readFileSync(propsFile, "utf8")), t0 = Date.now(), since = () => `${Math.round((Date.now() - t0) / 1000)}s`;
 const cores = cpus().length, serveUrl = await bundle({entryPoint: path.resolve("src/index.jsx")});
-const base = {serveUrl, logLevel: "error", puppeteerInstance: await openBrowser("chrome", {browserExecutable: process.env.BROWSER || null, logLevel: "error"})};
+const base = {serveUrl, logLevel: "error", puppeteerInstance: await openBrowser("chrome", {browserExecutable: process.env.BROWSER || null, logLevel: "error", chromiumOptions: scenes.some((s) => s.type === "three") ? {gl: "swangle"} : {}})};
 const total = (await selectComposition({...base, id: "Episode", inputProps: {scenes}})).durationInFrames, step = 2 * Math.ceil(total / cores / 2);
 const parts = await Promise.all(Array.from({length: cores}, async (_, i) => {
   const inputProps = {scenes, from: i * step, to: Math.min(total, (i + 1) * step)}, composition = await selectComposition({...base, id: "Compare", inputProps});

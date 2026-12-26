@@ -18,7 +18,8 @@ import {FONTS, FPS, INK, Probe, Sfx, Strip, TYPE} from "./kit";
 import {SCENES, Thumb} from "./scenes";
 import {CLEAN, CLEAN_FONTS, CleanThumb, SANS} from "./clean";
 import {Atlas} from "./atlas";
-const CLEAN_VIEWS = {...CLEAN, atlas: Atlas};
+import {Three} from "./three/shots";
+const CLEAN_VIEWS = {...CLEAN, atlas: Atlas, three: Three};
 
 // texts are measured, so nothing is laid out before the fonts are there
 const loaded = Promise.all([...FONTS, ...CLEAN_FONTS].map((f) => document.fonts.load(f)));
