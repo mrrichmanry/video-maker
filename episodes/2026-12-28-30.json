@@ -1,0 +1,642 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "Grenada 1983: The Invasion Most Americans Forgot",
+ "description": "Before dawn on October 25, 1983, Army Rangers jumped onto the runway at Point Salines, Grenada. Animated maps of Operation Urgent Fury: the coup that killed Maurice Bishop, about 600 American medical students, the Marines at Pearls, the Rangers at True Blue, the U.N. vote, and what the island remembers today.",
+ "tags": [
+  "Grenada",
+  "Operation Urgent Fury",
+  "1983",
+  "Army Rangers",
+  "82nd Airborne",
+  "Marines",
+  "Reagan",
+  "war map",
+  "military history"
+ ],
+ "thumb": [
+  "GRENADA",
+  "*1983*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:UH-60As_over_Port_Salines_airport_Grenada_1983.JPEG",
+ "links": [
+  {
+   "name": "Air Force Historical Support Division: Operation Urgent Fury",
+   "url": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/458952/operation-urgent-fury"
+  },
+  {
+   "name": "Camp Lejeune: Urgent Fury revisited",
+   "url": "https://www.lejeune.marines.mil/News/Article/Article/511518/urgent-fury-revisited"
+  },
+  {
+   "name": "Military Times: 82nd Airborne veterans remember Grenada, 40 years later",
+   "url": "https://www.militarytimes.com/news/your-army/2023/10/25/82nd-airborne-division-veterans-remember-grenada-40-years-later/"
+  },
+  {
+   "name": "Wikipedia: United States invasion of Grenada",
+   "url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Before dawn, October twenty fifth, nineteen eighty three. American planes are coming in low over a small island in the Caribbean. |And Army Rangers are jumping out of *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:US_Army_Rangers_parachute_into_Grenada_during_Operation_Urgent_Fury.jpg",
+   "caption": "Rangers parachute into Grenada, Oct. 1983",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Below them is an airfield called Point Salines, and it's not finished yet. And nearby, Wikipedia says, there are about six hundred American medical students. |Nobody knows exactly what's going to happen to *them*.",
+   "lines": [
+    "600",
+    "*students*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "card",
+   "say": "Military Times says about eight thousand Americans would take part, over about fifty one days. |And yet a lot of people today barely remember it. Or they remember it as one *headline*.",
+   "lines": [
+    "About 8,000",
+    "*Americans*"
+   ],
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Grenada, and Operation Urgent *Fury*.",
+   "text": "Grenada 1983: The Invasion Most Americans Forgot",
+   "line": "October to December 1983"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand why any of this happened, you need to know about a very small country. It's easy to miss on a map. But it's there. |Chapter one. |The *island*.",
+   "number": 1,
+   "title": "The Island",
+   "line": "*October 1983*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Grenada's way down at the bottom of the Caribbean. It's |just north of South America, and southwest of *Barbados*.",
+   "base": "world",
+   "view": [
+    -88,
+    8,
+    -55,
+    26
+   ],
+   "held": [
+    {
+     "pin": [
+      -82.4,
+      23.1
+     ],
+     "label": "Havana"
+    },
+    {
+     "pin": [
+      -66.1,
+      18.4
+     ],
+     "label": "Puerto Rico"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -61.68,
+      12.12
+     ],
+     "label": "Grenada"
+    },
+    {
+     "pin": [
+      -59.6,
+      13.1
+     ],
+     "label": "Barbados"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, United States invas",
+   "date": "1983"
+  },
+  {
+   "type": "card",
+   "say": "Grenada's prime minister was Maurice Bishop. And he's at the center of what happened next. And by the fall of nineteen eighty three, Camp Lejeune's history says, political tension on the island was running very high. |Inside his own government, people were turning on *him*.",
+   "lines": [
+    "Maurice",
+    "*Bishop*"
+   ],
+   "source": "Marine Corps Base Camp Lejeune, Urgent Fury revisited"
+  },
+  {
+   "type": "timeline",
+   "say": "Wikipedia lays out what happened next. |On October thirteenth, a faction led by Bernard Coard put Bishop under house arrest. |On October nineteenth, a crowd of fifteen to thirty thousand set him free. |That same day, he and seven loyal leaders were executed at Fort *Rupert*.",
+   "title": "Grenada, October 1983",
+   "events": [
+    {
+     "year": "Oct. 13",
+     "text": "Bishop under house arrest"
+    },
+    {
+     "year": "Oct. 19",
+     "text": "a crowd frees him"
+    },
+    {
+     "year": "Oct. 19",
+     "text": "executed at Fort Rupert"
+    }
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "card",
+   "say": "The army, under General Hudson Austin, formed what it called a Revolutionary Military Council. And Camp Lejeune's history says that from October twentieth to the twenty fourth, there was a twenty four hour curfew. |Shoot on *sight*.",
+   "lines": [
+    "Shoot",
+    "*on sight*"
+   ],
+   "source": "Marine Corps Base Camp Lejeune, Urgent Fury revisited"
+  },
+  {
+   "type": "stat",
+   "say": "And there were Americans on the island, right in the middle of all of it. Military Times says President Reagan's order aimed to protect about |six hundred American students, and about four hundred other *foreigners*.",
+   "kicker": "Reagan's directive",
+   "value": 600,
+   "label": "American students on the island",
+   "tone": "gold",
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "card",
+   "say": "Most were at St. George's University School of Medicine, Wikipedia says, on two campuses called True Blue and Grand Anse. |And later, it turned out there was a third one *too*.",
+   "lines": [
+    "True Blue,",
+    "*Grand Anse*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's the island up close. The capital, St. George's, on the west coast. |The new airfield at Point Salines, at the southern tip, with the student campuses close by. |And the old airport, Pearls, up in the *northeast*.",
+   "base": "world",
+   "view": [
+    -62.05,
+    11.9,
+    -61.45,
+    12.35
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -61.75,
+      12.055
+     ],
+     "label": "St. George's"
+    },
+    {
+     "pin": [
+      -61.786,
+      12.004
+     ],
+     "label": "Point Salines"
+    },
+    {
+     "pin": [
+      -61.615,
+      12.144
+     ],
+     "label": "Pearls Airport"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, United States invas",
+   "date": "October 1983"
+  },
+  {
+   "type": "card",
+   "say": "There were Cubans there too, and that worried Washington. Wikipedia says about seven hundred eighty four. About six hundred thirty of them listed their job as construction. |Building that *airfield*.",
+   "lines": [
+    "784",
+    "*Cubans*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "quote",
+   "say": "workers and soldiers at the same time.",
+   "text": "workers and soldiers at the same time.",
+   "by": "Fidel Castro, on the Cubans in Grenada, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "chapter",
+   "say": "And two days before the invasion, something terrible happened half a world away. |Chapter two. |The *decision*.",
+   "number": 2,
+   "title": "The Decision",
+   "line": "*October 23 to 24, 1983*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "On October twenty third, Wikipedia says, a bomb hit the Marine barracks in Beirut, Lebanon. It killed |two hundred forty one American *servicemen*.",
+   "kicker": "Beirut, Oct. 23, 1983",
+   "value": 241,
+   "label": "U.S. servicemen killed, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "card",
+   "say": "Camp Lejeune's history says one of them was Sergeant Major F B Douglass. |Remember that name. It's going to come *back*.",
+   "lines": [
+    "Sgt. Maj.",
+    "*Douglass*"
+   ],
+   "source": "Marine Corps Base Camp Lejeune, Urgent Fury revisited"
+  },
+  {
+   "type": "card",
+   "say": "President Reagan called what was coming a rescue mission, Wikipedia says. He said it was about concern for those six hundred medical students. |Not everybody saw it that way. A State Department official, Lawrence Eagleburger, said something very *different*.",
+   "lines": [
+    "A rescue",
+    "*mission*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "quote",
+   "say": "The students were the pretext.",
+   "text": "The students were the pretext.",
+   "by": "Lawrence Eagleburger, State Department, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "card",
+   "say": "The Air Force's history says the whole thing was led by Vice Admiral Joseph Metcalf the third, of the Navy's Second Fleet. And the Air Force sent AWACS radar planes and F fifteen fighters down to Puerto *Rico*.",
+   "lines": [
+    "Watching",
+    "*for Cuba*"
+   ],
+   "source": "Air Force Historical Support Division, Urgent Fury"
+  },
+  {
+   "type": "card",
+   "say": "Camp Lejeune says the twenty second Marine Amphibious Unit arrived off Grenada on October twenty fourth. |They'd actually been on their way to *Beirut*.",
+   "lines": [
+    "On the way",
+    "*to Beirut*"
+   ],
+   "source": "Marine Corps Base Camp Lejeune, Urgent Fury revisited"
+  },
+  {
+   "type": "chapter",
+   "say": "And then it was five in the morning, and there was no turning back. |Chapter three. |Urgent *Fury*.",
+   "number": 3,
+   "title": "Urgent Fury",
+   "line": "*October 25, 1983*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says H hour was five a m on October twenty fifth. |The Marines came in by helicopter in the north, and took Pearls Airport. |And the Rangers went for Point Salines, in the *south*.",
+   "base": "world",
+   "view": [
+    -62.05,
+    11.9,
+    -61.45,
+    12.35
+   ],
+   "held": [
+    {
+     "pin": [
+      -61.75,
+      12.055
+     ],
+     "label": "St. George's"
+    }
+   ],
+   "steps": [
+    {
+     "date": "5 a.m., Oct. 25",
+     "arrow": [
+      [
+       -61.45,
+       12.3
+      ],
+      [
+       -61.615,
+       12.144
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "battle": [
+      -61.615,
+      12.144
+     ],
+     "label": "Pearls Airport",
+     "sub": "Marines"
+    },
+    {
+     "arrow": [
+      [
+       -61.95,
+       11.95
+      ],
+      [
+       -61.786,
+       12.004
+      ]
+     ],
+     "tone": "blue"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, United States invas"
+  },
+  {
+   "type": "photo",
+   "say": "This is how a Marine artist, Lieutenant Colonel Michael Leahy, painted the landing just south of Pearls. |Wikipedia says the Marines took it with light *resistance*.",
+   "item": "https://commons.wikimedia.org/wiki/File:%2222nd_MAU_Marines_Land_Just_South_of_Pearls_Airport%E2%80%93Grenada%22_(1984),_by_LtCol_Michael_Leahy,_USMC.jpg",
+   "caption": "Marines land near Pearls, by LtCol Leahy",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Point Salines was harder. A lot harder. The Air Force says two battalions of Rangers jumped right onto the runway. And one of the C one thirty planes was hit by fire from the *ground*.",
+   "lines": [
+    "Onto",
+    "*the runway*"
+   ],
+   "source": "Air Force Historical Support Division, Urgent Fury"
+  },
+  {
+   "type": "quote",
+   "say": "Man, this looks just like Vietnam,",
+   "text": "Man, this looks just like Vietnam,",
+   "by": "a first sergeant, as Ed Harm recalled to Military Times",
+   "reader": "man",
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "Army Black Hawk helicopters were soon flying in and out over Point Salines, carrying troops and supplies across the *island*.",
+   "item": "https://commons.wikimedia.org/wiki/File:UH-60As_over_Port_Salines_airport_Grenada_1983.JPEG",
+   "caption": "Black Hawks over Point Salines, 1983",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This is Point Salines from the air, a few weeks later. |Once the Rangers had it, Wikipedia says, the eighty second Airborne landed reinforcements right *there*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Port_Salines_airport_Grenada_aerial_November_1983.JPEG",
+   "caption": "Point Salines from the air, Nov. 1983",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And then the students. The Air Force's history says that from a campus near the runway, the Rangers freed |one hundred thirty eight medical *students*.",
+   "kicker": "True Blue campus",
+   "value": 138,
+   "label": "freed by the Rangers, per the Air Force",
+   "tone": "gold",
+   "source": "Air Force Historical Support Division, Urgent Fury"
+  },
+  {
+   "type": "quote",
+   "say": "On pure emotional response, the students all broke ranks and ran toward my troops",
+   "text": "On pure emotional response, the students all broke ranks and ran toward my troops",
+   "by": "Col. Keith Nightingale, retired, to Military Times",
+   "reader": "man",
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "card",
+   "say": "Not everything went to plan. It rarely does. Wikipedia says Navy SEALs got trapped with the Governor General, Paul Scoon, at his house. |The Marines didn't reach them until the next *morning*.",
+   "lines": [
+    "Trapped",
+    "*overnight*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "card",
+   "say": "The paratroopers didn't stay at the airfield. They pushed inland. Military Times says one unit secured a place called the Frequente compound, about twelve kilometers north of the airhead. |And what they found there surprised *them*.",
+   "lines": [
+    "The Frequente",
+    "*compound*"
+   ],
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "quote",
+   "say": "We secured an enormous amount of Soviet munitions, ammunition, vehicles, weapons, binoculars and six pigs,",
+   "text": "We secured an enormous amount of Soviet munitions, ammunition, vehicles, weapons, binoculars and six pigs,",
+   "by": "Col. Mark Rocke, retired, 82nd Airborne, to Military Times",
+   "reader": "man",
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "card",
+   "say": "And there were real mistakes. Ones that couldn't be undone. Wikipedia says a Navy A seven jet hit a mental hospital near Fort Frederick by accident. |Eighteen civilians were *killed*.",
+   "lines": [
+    "A terrible",
+    "*mistake*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "photo",
+   "say": "Camp Lejeune says three Marine pilots were killed in the fighting. One of the helicopter pilots who flew that week told it like *this*.",
+   "item": "https://commons.wikimedia.org/wiki/File:CH-46_HMM-261_on_Grenada_1983.JPEG",
+   "caption": "A Marine CH-46 on Grenada, 1983",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "It was hard anytime you lost anybody, but it is especially hard when you lose three guys at the same time.",
+   "text": "It was hard anytime you lost anybody, but it is especially hard when you lose three guys at the same time.",
+   "by": "1st Lt. Dave Wassink, CH-53 pilot, via Camp Lejeune",
+   "reader": "man",
+   "source": "Marine Corps Base Camp Lejeune, Urgent Fury revisited"
+  },
+  {
+   "type": "card",
+   "say": "How many Americans were there in all? It depends who you ask. Wikipedia's count says about seven thousand three hundred. Military Times says about eight thousand. |Either way, it's a big force for a small *island*.",
+   "lines": [
+    "7,300",
+    "*to 8,000*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "chapter",
+   "say": "Within a few days, it was mostly over. But not everybody went home right away. |Chapter four. |The *aftermath*.",
+   "number": 4,
+   "title": "The Aftermath",
+   "line": "*October to December 1983*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Camp Lejeune says that by the third day, most of the missions were done. And the twenty second Marine Amphibious Unit sailed off to Beirut, the place it had been heading all *along*.",
+   "lines": [
+    "Off",
+    "*to Beirut*"
+   ],
+   "source": "Marine Corps Base Camp Lejeune, Urgent Fury revisited"
+  },
+  {
+   "type": "photo",
+   "say": "Military Times says about six hundred fifty airborne troops were in the area when the first Red Cross plane landed, to start taking the students *out*.",
+   "item": "https://commons.wikimedia.org/wiki/File:US_paratroopers_of_the_82nd_Airborne_Division_on_a_M151_jeep_in_Operation_Urgent_Fury.jpg",
+   "caption": "82nd Airborne paratroopers on a jeep, 1983",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "The Air Force says it flew nearly seven hundred medical students off the island. Here they are, boarding a big C one forty one cargo *plane*.",
+   "item": "https://commons.wikimedia.org/wiki/File:American_medical_students_board_a_C-141B_Starlifter_aircraft_for_their_evacuation_from_the_island_during_Operation_Urgent_Fury_DF-ST-85-00362.jpg",
+   "caption": "Medical students board a C-141, 1983",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "They spent a couple of harrowing days locked away not knowing what was going on,",
+   "text": "They spent a couple of harrowing days locked away not knowing what was going on,",
+   "by": "Ernie Washington, retired, to Military Times",
+   "reader": "man",
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "photo",
+   "say": "And the Air Force says seven hundred fifty five Cubans were flown home to *Cuba*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Cuban_prisoners_Eastern_Caribbean_Defence_Force_Operation_Urgent_Fury.jpg",
+   "caption": "Cuban prisoners under guard, 1983",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "Wikipedia gives the final count. |Nineteen Americans were killed. |Twenty five Cubans. |And forty five *Grenadians*.",
+   "title": "Killed, per Wikipedia",
+   "items": [
+    {
+     "label": "Americans",
+     "value": 19,
+     "tone": "gold"
+    },
+    {
+     "label": "Cubans",
+     "value": 25,
+     "tone": "red"
+    },
+    {
+     "label": "Grenadians",
+     "value": 45,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "card",
+   "say": "The world wasn't happy. And it didn't keep quiet about it. Wikipedia says that on November second, the U N General Assembly voted one hundred eight to nine to condemn it, calling it a flagrant violation of international *law*.",
+   "lines": [
+    "108",
+    "*to 9*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "card",
+   "say": "Even Britain's prime minister, Margaret Thatcher, a close ally, warned Reagan, Wikipedia says, about a Western country stepping into the affairs of a small independent *nation*.",
+   "lines": [
+    "Even",
+    "*Thatcher*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "quote",
+   "say": "it didn't upset my breakfast at all.",
+   "text": "it didn't upset my breakfast at all.",
+   "by": "President Reagan, on the U.N. vote, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "card",
+   "say": "At the Security Council, Wikipedia says, a similar resolution came up on October twenty eighth. And the United States *vetoed* it.",
+   "lines": [
+    "A U.S.",
+    "*veto*"
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "photo",
+   "say": "The paratroopers stayed for weeks. They weren't in a hurry to leave. Military Times says the last unit, the second battalion of the five oh fifth, left on December fifteenth, nineteen eighty *three*.",
+   "item": "https://commons.wikimedia.org/wiki/File:82nd_Airborne_soldiers_on_Grenada_1983.jpg",
+   "caption": "82nd Airborne soldiers on Grenada, 1983",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't only Americans. Military Times says three hundred fifty three people from Caribbean nations worked alongside the U S forces. |Wikipedia calls it a U S and Caribbean *coalition*.",
+   "lines": [
+    "353",
+    "*Caribbean allies*"
+   ],
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "card",
+   "say": "The Air Force says all the military objectives were met by early November, and a temporary government was set up. At least six thousand American troops were flown back home. |For most of them, it was *over*.",
+   "lines": [
+    "Flying",
+    "*home*"
+   ],
+   "source": "Air Force Historical Support Division, Urgent Fury"
+  },
+  {
+   "type": "timeline",
+   "say": "And Grenada's moved on. It's a different place now. |Wikipedia says Grenadians held elections in December nineteen eighty four. |Pearls Airport was renamed for Sergeant Major Douglass, the Marine killed in Beirut. |And October twenty fifth is now a national holiday there, called Thanksgiving *Day*.",
+   "title": "After the invasion",
+   "events": [
+    {
+     "year": "1984",
+     "text": "elections in Grenada"
+    },
+    {
+     "year": "Pearls",
+     "text": "renamed for Douglass"
+    },
+    {
+     "year": "Oct. 25",
+     "text": "Thanksgiving Day"
+    }
+   ],
+   "source": "Wikipedia, United States invasion of Grenada"
+  },
+  {
+   "type": "quote",
+   "say": "In my mind, that really put Vietnam behind us,",
+   "text": "In my mind, that really put Vietnam behind us,",
+   "by": "Col. Keith Nightingale, retired, to Military Times",
+   "reader": "man",
+   "source": "Military Times, 82nd Airborne veterans, 2023"
+  },
+  {
+   "type": "card",
+   "say": "So that's Grenada. It's not a story you hear much anymore. A small island, a few hundred students, and a few days in October that people still argue about. |And on the island itself, the day it started is a *holiday*.",
+   "lines": [
+    "Still",
+    "*argued about*"
+   ]
+  }
+ ]
+}

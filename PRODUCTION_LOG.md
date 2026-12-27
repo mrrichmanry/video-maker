@@ -173,9 +173,10 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-24.json | RadioShack: The Store on Every Corner That Went Broke Twice | clean v1 + atlas maps (3), retail rise-and-fall, Wikipedia + Fast Company + NPR x2, 4 photos (CC0, PD, CC BY), hook: question | done 10:15 (run 52023522342) | | |
 | episodes/2026-12-28-25.json | The Fall of Saigon: The Last Helicopters Out | clean v1 + atlas maps (4), war, Wikipedia x2 + Naval History and Heritage Command + Texas Tech Vietnam Center, 8 photos (USN/USMC/NARA PD), hook: scene | done 10:22 (run 52024923923) | | |
 | episodes/2026-12-28-26.json | Atari Buried E.T. in the Desert. Here's Why. | clean v1 + atlas map (1), tech/pop culture, Wikipedia x3 + The Henry Ford, 7 photos (PD, CC0, CC BY), hook: myth | done 10:32 (run 52026882593) | | |
-| episodes/2026-12-28-27.json | Hubble Was Blurry. Then NASA Fixed It in Space. | clean v1 + atlas map (1), science/space, NASA x2 + Wikipedia x3, 7 photos (NASA PD), hook: number | rendering | | |
+| episodes/2026-12-28-27.json | Hubble Was Blurry. Then NASA Fixed It in Space. | clean v1 + atlas map (1), science/space, NASA x2 + Wikipedia x3, 7 photos (NASA PD), hook: number | done 10:16 (run 52028014800) | | |
 | episodes/2026-12-28-28.json | Who Shot J.R.? The Cliffhanger That Stopped America | clean v1 + atlas maps (2), TV/pop culture, Wikipedia + History.com x2 + CBS News, 6 photos (PD, CC0, LOC), hook: flashforward | rendering | | |
 | episodes/2026-12-28-29.json | When Mortgages Hit 18%: The Man Who Broke Inflation | clean v1, economic history, Federal Reserve History x3 + Marketplace, 4 photos (PD, LOC), hook: stakes | rendering | | |
+| episodes/2026-12-28-30.json | Grenada 1983: The Invasion Most Americans Forgot | clean v1 + atlas maps (4), war, Wikipedia + Air Force history + Camp Lejeune + Military Times, 9 photos (DoD PD), hook: scene | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
