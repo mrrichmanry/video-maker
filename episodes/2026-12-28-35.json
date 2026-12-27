@@ -1,0 +1,633 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "The Blizzard of '78: The Storm That Froze New England",
+ "description": "On Monday, February 6, 1978, the snow came a little later than forecast, so New England went to work. Then it snowed for about 33 hours. Animated maps of the storm's path and the record totals, the 3,500 cars stranded on Route 128, the four high tides that wrecked the coast, the travel bans, and what it all cost. Photos from the Army Corps of Engineers and NOAA.",
+ "tags": [
+  "Blizzard of 1978",
+  "Blizzard of 78",
+  "New England",
+  "Boston",
+  "Route 128",
+  "Providence",
+  "nor'easter",
+  "1970s",
+  "Dukakis"
+ ],
+ "thumb": [
+  "BLIZZARD",
+  "*OF '78*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Route-128S_Needham-MA_Blizzard-1978_a.jpg",
+ "links": [
+  {
+   "name": "National Weather Service Boston: The Blizzard of 1978 (PDF)",
+   "url": "https://www.weather.gov/media/box/science/Blizzard_of_1978.pdf"
+  },
+  {
+   "name": "National Archives at Boston: Blizzard of 1978",
+   "url": "https://www.archives.gov/boston/featured-documents/blizzard.html"
+  },
+  {
+   "name": "Wikipedia: Northeastern United States blizzard of 1978",
+   "url": "https://en.wikipedia.org/wiki/Northeastern_United_States_blizzard_of_1978"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Route one twenty eight, outside Boston. It's February nineteen seventy eight, and nothing's moving. Every one of these cars was left right where it stopped, with the snow piling *up*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Route-128S_Needham-MA_Blizzard-1978_a.jpg",
+   "caption": "Route 128, Needham, Massachusetts, 1978",
+   "source": "Jim McDevitt, U.S. Army Corps of Engineers, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "The National Weather Service says |about three thousand five hundred cars were stranded on that one highway *alone*.",
+   "kicker": "Route 128, February 1978",
+   "value": 3500,
+   "label": "cars stranded, per NWS",
+   "tone": "red",
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "And here's the strange part. That Monday morning, most of those drivers went to work like it was any other *day*.",
+   "lines": [
+    "Any other",
+    "*day*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Blizzard of seventy eight. The storm New England still talks *about*.",
+   "text": "The Blizzard of '78: The Storm That Froze New England",
+   "line": "February 5 to 7, 1978"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand why people got caught, you have to start with the forecast. |Chapter one. |The *warning*.",
+   "number": 1,
+   "title": "The Warning",
+   "line": "*February 5 to 6, 1978*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says the storm formed on February fifth, off the coast of South Carolina. |Then it headed north, up the coast, toward New *England*.",
+   "base": "world",
+   "view": [
+    -84.0,
+    29.0,
+    -64.0,
+    46.5
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -78.5,
+      32.0
+     ],
+     "label": "Storm forms",
+     "sub": "Feb. 5"
+    },
+    {
+     "arrow": [
+      [
+       -78.5,
+       32.0
+      ],
+      [
+       -74.5,
+       37.5
+      ],
+      [
+       -70.5,
+       41.0
+      ]
+     ],
+     "tone": "blue"
+    },
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Northeastern U.S. b",
+   "date": "February 5, 1978"
+  },
+  {
+   "type": "timeline",
+   "say": "The forecasters weren't asleep. Here's the weather service's own timeline. |About thirty hours ahead, a winter storm watch. |Fifteen hours ahead, a forecast of near blizzard conditions. |And early Monday, the *warnings*.",
+   "title": "How much warning?",
+   "events": [
+    {
+     "year": "30 hrs",
+     "text": "Winter storm watch"
+    },
+    {
+     "year": "15 hrs",
+     "text": "Near blizzard forecast"
+    },
+    {
+     "year": "Monday",
+     "text": "Warnings go out"
+    }
+   ],
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "But New England had already been hit by big storms that January, Wikipedia says. And a lot of people didn't trust the forecasts. |So when Monday morning came, they looked out the *window*.",
+   "lines": [
+    "Look out",
+    "*the window*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "Some officials did move fast. Wikipedia says Rhode Island's governor ordered public buildings evacuated shortly before noon on Monday. And Massachusetts had a system to send big employers' workers home early. |Thousands left starting that *afternoon*.",
+   "lines": [
+    "Sent home",
+    "*early*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "quote",
+   "say": "Snow failed to arrive in Monday's pre-dawn hours as predicted.",
+   "text": "Snow failed to arrive in Monday's pre-dawn hours as predicted.",
+   "by": "Wikipedia, Blizzard of 1978",
+   "reader": "man",
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "So people went to work. Kids went to school. It just didn't look like a big deal yet. The weather service says the heavy snow came just a little later than predicted. |And that little delay is what stranded so many *drivers*.",
+   "lines": [
+    "A little",
+    "*late*"
+   ],
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "And the trains and buses weren't much better. The National Archives says transit across the region was disrupted and shut down, and commuters were stuck in the city *centers*.",
+   "lines": [
+    "Stuck",
+    "*downtown*"
+   ],
+   "source": "National Archives at Boston, Blizzard of 1978"
+  },
+  {
+   "type": "photo",
+   "say": "This is the government's weather map from that week. It doesn't look like much at first. And when the storm got to New England, it didn't move on. |It *stalled*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Northeastern_United_States_blizzard_weather_map,_February_7,_1978.jpg",
+   "caption": "Weather map, February 7, 1978",
+   "source": "NOAA Library, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the snow started. And it didn't stop. |Chapter two. |The *snow*.",
+   "number": 2,
+   "title": "The Snow",
+   "line": "*February 6 to 7*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says heavy snow fell for thirty three hours straight, something nobody there had seen before. At times it came down at four inches an hour. |The weather service says the storm sat off the coast for about thirty six *hours*.",
+   "lines": [
+    "33 hours",
+    "*of snow*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "stat",
+   "say": "The wind didn't let up either. The weather service says Boston had sustained winds of thirty five miles an hour for |more than three hours that Monday afternoon. It says that hadn't happened there since nineteen sixty *one*.",
+   "kicker": "Boston, February 6",
+   "value": 3,
+   "suffix": "+",
+   "label": "hours of 35 mph wind, per NWS",
+   "tone": "red",
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "atlas",
+   "say": "And the totals broke records. |Boston, twenty seven point one inches. |Providence, twenty seven point six. |And Woonsocket, Rhode Island, thirty eight inches, the highest official total, according to the weather *service*.",
+   "base": "world",
+   "view": [
+    -73.9,
+    40.9,
+    -69.4,
+    43.1
+   ],
+   "held": [
+    {
+     "pin": [
+      -72.68,
+      41.76
+     ],
+     "label": "Hartford"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston",
+     "sub": "27.1 in"
+    },
+    {
+     "pin": [
+      -71.41,
+      41.82
+     ],
+     "label": "Providence",
+     "sub": "27.6 in"
+    },
+    {
+     "battle": [
+      -71.51,
+      42.0
+     ],
+     "label": "Woonsocket",
+     "sub": "38.0 in"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. National Weather Service Bosto",
+   "date": "February 7, 1978"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how the official totals stack up, in inches, from the weather service. |Hartford, about seventeen. |Boston and Providence, about twenty seven. |Woonsocket, thirty *eight*.",
+   "title": "Official snowfall, inches",
+   "items": [
+    {
+     "label": "Hartford",
+     "value": 16.9,
+     "tone": "teal"
+    },
+    {
+     "label": "Boston",
+     "value": 27.1,
+     "tone": "teal"
+    },
+    {
+     "label": "Providence",
+     "value": 27.6,
+     "tone": "teal"
+    },
+    {
+     "label": "Woonsocket",
+     "value": 38.0,
+     "tone": "red"
+    }
+   ],
+   "decimals": 1,
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "And that's just the official numbers. The weather service lists an unofficial fifty five inches in Lincoln, Rhode Island. With drifts, it says, up to twenty seven feet *high*.",
+   "lines": [
+    "27 foot",
+    "*drifts*"
+   ],
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just New England. Wikipedia says Atlantic City got twenty point one inches, an all time storm record there. Even Philadelphia got sixteen *inches*.",
+   "lines": [
+    "Even",
+    "*Philadelphia*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "photo",
+   "say": "This is what it looked like from space, in a NOAA satellite image from February seventh. That big swirl is the storm, parked right off the *coast*.",
+   "item": "https://commons.wikimedia.org/wiki/File:NE_United_States_blizzard_of_'78_1978-02-07_1601Z.png",
+   "caption": "Satellite image, February 7, 1978",
+   "source": "NOAA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And on Route one twenty eight, it turned deadly, in a way that nobody saw coming. Wikipedia says fourteen people died near Boston, when snow blocked the exhaust pipes of cars that were left *running*.",
+   "lines": [
+    "Left",
+    "*running*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "Around Providence, it was the same story. The weather service says one thousand nine hundred fifty cars were abandoned on Routes ninety five, one ninety five and one forty six. |Drivers just left them *there*.",
+   "lines": [
+    "1,950 cars",
+    "*in Providence*"
+   ],
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "chapter",
+   "say": "Inland, it was snow. On the coast, it was something much worse. |Chapter three. |The *sea*.",
+   "number": 3,
+   "title": "The Sea",
+   "line": "*February 6 to 8*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The wind was hurricane strength, and the coast took the worst of it. Wikipedia says gusts hit one hundred eleven miles an hour near Scituate, south of Boston. The weather service recorded ninety three at *Chatham*.",
+   "base": "world",
+   "view": [
+    -73.9,
+    40.9,
+    -69.4,
+    43.1
+   ],
+   "held": [
+    {
+     "pin": [
+      -71.06,
+      42.36
+     ],
+     "label": "Boston"
+    }
+   ],
+   "steps": [
+    {
+     "view": [
+      -71.6,
+      41.5,
+      -69.7,
+      42.7
+     ]
+    },
+    {
+     "battle": [
+      -70.73,
+      42.2
+     ],
+     "label": "Scituate",
+     "sub": "111 mph gust, per WP"
+    },
+    {
+     "pin": [
+      -69.96,
+      41.68
+     ],
+     "label": "Chatham",
+     "sub": "93 mph, per NWS"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia and NWS",
+   "date": "February 6 to 7"
+  },
+  {
+   "type": "card",
+   "say": "And the timing couldn't have been worse. Wikipedia says the storm hit during a new moon, with unusually high tides. |The weather service says the water ran about four feet above *normal*.",
+   "lines": [
+    "4 feet",
+    "*above normal*"
+   ],
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "stat",
+   "say": "And it didn't happen once. It happened again and again. The weather service counts |four high tides in a row, over about two days, with the wind driving the ocean straight onto the *shore*.",
+   "kicker": "High tides in a row",
+   "value": 4,
+   "label": "over about two days, per NWS",
+   "tone": "red",
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "To see how unusual that was, the weather service compares it to the big Presidents' Day storm of two thousand three. That one had a peak gust of forty seven miles an hour, and just one tide *cycle*.",
+   "lines": [
+    "One tide",
+    "*vs four*"
+   ],
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "photo",
+   "say": "This is Scituate, in a photo the Army Corps of Engineers took afterward. Houses right along the water took the full force of the *waves*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Houses_Damaged_in_Scituate,_Massachusetts_-_DPLA_-_cdf5a7d4055e4299c194b9ba41e732b5.jpg",
+   "caption": "Houses damaged in Scituate, 1978",
+   "source": "U.S. Army Corps of Engineers, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this is what was left of one house in Hull, on Gunrock Beach. The sandbag wall was supposed to protect *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Debris_of_Collapsed_House_Destroyed_by_the_Blizzard_of_1978,_outside_of_Sandbag_Wall_on_Stoney_Beach_Road,_Gunrock_Beach,_Hull,_Massachusetts_-_DPLA_-_d721c4137d0e724a881f480e10f94b75.jpg",
+   "caption": "Collapsed house, Gunrock Beach, Hull, 1978",
+   "source": "U.S. Army Corps of Engineers, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the Peter Stuyvesant, a floating restaurant, sank in Boston Harbor. In Rockport, the fishing shack known as Motif Number One was destroyed. And off Cape Cod, Monomoy Island was split in two. The Pamet River link washed away *too*.",
+   "lines": [
+    "Split",
+    "*in two*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "Think about that for a second. One storm, in a couple of days, changed the actual shape of the coastline. That's not something you clean up with a *shovel*.",
+   "lines": [
+    "A new",
+    "*coastline*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So what do you do with a whole region buried in snow? |Chapter four. |The *lockdown*.",
+   "number": 4,
+   "title": "The Lockdown",
+   "line": "*February 7 to 13*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Governors didn't wait this time. They declared states of emergency, one after another, across the region. Wikipedia says Connecticut's governor, Ella Grasso, closed every road except for emergency travel, for three *days*.",
+   "lines": [
+    "Roads",
+    "*closed*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "In Massachusetts, Governor Michael Dukakis put in a travel ban too. Wikipedia says cars were banned from the roads in eastern Massachusetts for the rest of the *week*.",
+   "lines": [
+    "No cars",
+    "*all week*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "photo",
+   "say": "And the military flew in to help, because the region couldn't dig itself out alone. Wikipedia says about two hundred National Guard troops arrived on twenty seven military flights, on planes like these, from Fort Bragg and Fort *Devens*.",
+   "item": "https://commons.wikimedia.org/wiki/File:C-141_Starlifters_of_the_Military_Airlift_Command_DF-ST-17-03451.jpg",
+   "caption": "C-141 Starlifter transport planes",
+   "source": "U.S. Department of Defense, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says more than |ten thousand people ended up in emergency shelters. The weather service gives the same *number*.",
+   "kicker": "In shelters",
+   "value": 10000,
+   "suffix": "+",
+   "label": "people, per WP and NWS",
+   "tone": "gold",
+   "source": "Wikipedia and NWS"
+  },
+  {
+   "type": "card",
+   "say": "Some people who'd gone to work that Monday didn't get home for days. Imagine leaving for the office, and not seeing your own house again for days. Wikipedia says thousands were stranded, sleeping wherever they could *find*.",
+   "lines": [
+    "Days",
+    "*from home*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "stat",
+   "say": "And the cleanup? It wasn't quick. Wikipedia says it took |six days just to clear the roads.",
+   "kicker": "To clear the roads",
+   "value": 6,
+   "label": "days, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "And remember, that's with the ban on. There weren't any commuters in the way. It was the plows and the Guard, trying to dig a whole region *out*.",
+   "lines": [
+    "Digging",
+    "*out*"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "Even everyday life stopped, and not just in New England. |Wikipedia says the New York Knicks postponed a game for the first time ever. |Boston's Beanpot hockey tournament got pushed back to March first. |And New York City closed its *schools*.",
+   "title": "Called off",
+   "points": [
+    "Knicks: first postponement ever",
+    "Beanpot: pushed to March 1",
+    "New York City: schools closed"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "card",
+   "say": "That school closing was a big deal. Wikipedia says New York only did it one more time over the next eighteen years. |And in Connecticut, people had their own name for the whole thing. They called it Storm *Larry*.",
+   "lines": [
+    "Storm",
+    "*Larry*"
+   ],
+   "source": "Wikipedia, Northeastern U.S. blizzard of 1978"
+  },
+  {
+   "type": "chapter",
+   "say": "When the snow finally melted, people started counting what they'd lost. |Chapter five. |The *cost*.",
+   "number": 5,
+   "title": "The Cost",
+   "line": "*1978*",
+   "mood": "slow"
+  },
+  {
+   "type": "bars",
+   "say": "And the counts don't match. |The weather service, citing the Red Cross, says ninety nine people died in New England. |Wikipedia says about one hundred across the *Northeast*.",
+   "title": "Deaths, by source",
+   "items": [
+    {
+     "label": "NWS, citing Red Cross",
+     "value": 99,
+     "tone": "red"
+    },
+    {
+     "label": "Wikipedia, Northeast",
+     "value": 100,
+     "tone": "red"
+    }
+   ],
+   "source": "NWS and Wikipedia"
+  },
+  {
+   "type": "card",
+   "say": "The weather service breaks it down. Seventy three of those deaths were in Massachusetts, and twenty six in Rhode Island. Wikipedia adds about four thousand five hundred *injuries*.",
+   "lines": [
+    "4,500",
+    "*injured*"
+   ],
+   "source": "National Weather Service Boston, Blizzard of 1978"
+  },
+  {
+   "type": "bars",
+   "say": "The damage figures differ even more. |Wikipedia puts it at more than five hundred twenty million dollars, in nineteen seventy eight money. |The weather service says about one *billion*.",
+   "title": "Damage, $ millions, by source",
+   "items": [
+    {
+     "label": "Wikipedia, 1978 $",
+     "value": 520,
+     "tone": "gold"
+    },
+    {
+     "label": "NWS",
+     "value": 1000,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia and NWS"
+  },
+  {
+   "type": "bars",
+   "say": "Same with homes. |The weather service says about two thousand were destroyed. |Wikipedia says about twenty five hundred were seriously damaged or *destroyed*.",
+   "title": "Homes lost, by source",
+   "items": [
+    {
+     "label": "NWS, destroyed",
+     "value": 2000,
+     "tone": "ink"
+    },
+    {
+     "label": "Wikipedia, damaged or destroyed",
+     "value": 2500,
+     "tone": "ink"
+    }
+   ],
+   "source": "NWS and Wikipedia"
+  },
+  {
+   "type": "card",
+   "say": "So why do people still talk about it? Partly it's the numbers. But mostly, it's the stories. The cars on one twenty eight. The week with no driving. And a Monday morning when everybody went to work *anyway*.",
+   "lines": [
+    "Everybody",
+    "*went anyway*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "That's the Blizzard of seventy eight. A forecast that was mostly right, a few hours that went wrong, a coastline that changed shape, and a week New England never *forgot*.",
+   "lines": [
+    "A week",
+    "*nobody forgot*"
+   ]
+  }
+ ]
+}
