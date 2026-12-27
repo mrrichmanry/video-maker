@@ -1,0 +1,12 @@
+{"style": "clean", "paper": "ink", "hook": "question", "title": "Ink look sample: the 1989 World Series earthquake",
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Bay_Bridge_collapse_2.jpg",
+ "scenes": [
+ {"type": "card", "lines": ["Fifteen seconds.", "Why did it *fall?*"], "say": "October seventeenth, nineteen eighty nine. The shaking lasted about fifteen seconds. |So why did a whole freeway come *down*?", "source": "Wikipedia, 1989 Loma Prieta earthquake", "mood": "tense"},
+ {"type": "photo", "item": "https://commons.wikimedia.org/wiki/File:Candlestick_Postcard_-_01.JPG", "caption": "Game three of the *World Series*", "say": "It was just after five. More than sixty two thousand fans were coming into Candlestick Park for game three of the World *Series*.", "source": "Mike Roberts postcard, public domain"},
+ {"type": "stat", "kicker": "5:04 p.m.", "value": 6.9, "decimals": 1, "label": "magnitude, per the *state survey*", "tone": "red", "say": "Then the ground moved. The California Geological Survey puts it at magnitude |six point *nine*.", "source": "California Geological Survey"},
+ {"type": "chapter", "number": 1, "title": "The Freeway", "line": "Oakland, I-880", "say": "And the worst of it wasn't in San Francisco at *all*."},
+ {"type": "photo", "item": "https://commons.wikimedia.org/wiki/File:Cypress_collapsed.jpg", "caption": "*42* of the 63 who died were here", "say": "It was here, on the Cypress Viaduct in Oakland. The top deck came down on the bottom one. The U S G S says forty two people died right *here*.", "source": "U.S. Geological Survey, public domain"},
+ {"type": "quote", "text": "Failure of highway systems was the single largest cause of loss of life during the earthquake.", "by": "U.S. Geological Survey", "reader": "woman", "say": "Failure of highway systems was the single largest cause of loss of life during the earthquake.", "source": "USGS"},
+ {"type": "photo", "item": "https://commons.wikimedia.org/wiki/File:Bay_Bridge_collapse_2.jpg", "caption": "A piece of the Bay Bridge *fell*", "say": "On the Bay Bridge, a section of the upper deck dropped onto the deck *below*.", "source": "C.E. Meyer, U.S. Geological Survey, public domain"},
+ {"type": "card", "lines": ["Sixty three dead.", "*Billions* in damage."], "say": "In all, sixty three people died. And the bill ran into the billions of *dollars*.", "source": "California Geological Survey and USGS"}
+ ]}

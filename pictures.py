@@ -87,3 +87,22 @@ def poster(im, ink, paper, cell=7):
     k = np.clip((x * 0.86 + 0.10 - dots) * 5 + 0.5, 0, 1); k = 0.72 * k + 0.28 * x
     rgb = lambda c: np.array([int(c[i:i + 2], 16) for i in (1, 3, 5)], np.float32)
     return Image.fromarray((rgb(ink) + (rgb(paper) - rgb(ink)) * k[..., None]).astype(np.uint8))
+
+
+def inkify(im, night=False, long=1920):
+    """a photo redrawn as a pen-and-ink engraving: outlines from a difference of blurs, tones as cross-hatching"""
+    import cv2
+    g = np.asarray(im.convert("L"), np.float32) / 255
+    h, w = g.shape; k = long / max(h, w); g = cv2.resize(g, (round(w * k), round(h * k)), interpolation=cv2.INTER_AREA if k < 1 else cv2.INTER_CUBIC)
+    g = cv2.createCLAHE(2.0, (8, 8)).apply((g * 255).astype(np.uint8)).astype(np.float32) / 255
+    g = cv2.bilateralFilter(g, 9, 0.12, 6)
+    s = long / 1600; d = cv2.GaussianBlur(g, (0, 0), 1.1 * s) - 0.99 * cv2.GaussianBlur(g, (0, 0), 1.76 * s)
+    lines = np.clip(np.where(d >= -0.006, 1.0, 1 + np.tanh(70 * (d + 0.006))), 0, 1)
+    yy, xx = np.mgrid[0:g.shape[0], 0:g.shape[1]]; p = max(6, round(8 * s)); t = cv2.GaussianBlur(g, (0, 0), 2.5 * s); tone = np.ones_like(g)
+    tone[(t < 0.50) & (((xx + yy) % p) < 2)] = 0
+    tone[(t < 0.32) & (((xx - yy) % p) < 2)] = 0
+    tone[(t < 0.18) & ((xx % max(4, p - 3)) < 2)] = 0
+    tone[t < 0.07] = 0
+    out = cv2.GaussianBlur(np.minimum(lines, tone), (0, 0), 0.7)
+    paper, ink = (np.array([18, 17, 16.]), np.array([228, 222, 208.])) if night else (np.array([236, 229, 213.]), np.array([28, 26, 23.]))
+    return Image.fromarray((paper * out[..., None] + ink * (1 - out[..., None])).astype(np.uint8))

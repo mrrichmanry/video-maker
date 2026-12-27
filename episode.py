@@ -506,6 +506,15 @@ def clean_design(ep):
             s["pile"] = piles[-2:][::-1]; piles.append({q: s[q] for q in ("img", "iw", "ih")})
         if s.get("over"):
             p = ep["scenes"][i - 1]; s["under"] = {q: v for q, v in p.items() if q not in ("say", "source", "enter", "pile")} | {"n": i - 1}
+    if ep.get("paper") == "ink":  # the ink look: photos alternate cream and night, words sit over the last engraving
+        back, k = None, 0
+        for s in ep["scenes"]:
+            s["inked"], s["enter"] = True, "fade" if s["type"] in ("chapter", "title") else "cut"
+            if s["type"] == "photo" and s.get("ink"):
+                s["paper"] = "cream" if k % 2 == 0 else "night"; k += 1; back = s["inkn"]
+            elif back:
+                s["back"] = back
+            s["inkdark"] = s.get("paper") == "cream" or s["type"] in ("title", "chapter")
 
 
 def photos(ep, name):
@@ -521,6 +530,9 @@ def photos(ep, name):
         if ep.get("style") == "clean":  # the soft background of the clean look, blurred once here and not on every frame
             from PIL import ImageFilter
             b = im.convert("RGB"); b.thumbnail((640, 640)); b.filter(ImageFilter.GaussianBlur(14)).save(pub / f"{key}.b.jpg", quality=85); s["blur"] = f"{name}/{key}.b.jpg"
+        if ep.get("paper") == "ink" and s is not ep["thumb_photo"]:  # the engraved versions, on cream and on night
+            pictures.inkify(im).save(pub / f"{key}.k.jpg", quality=88); pictures.inkify(im, True).save(pub / f"{key}.n.jpg", quality=88)
+            s |= {"ink": f"{name}/{key}.k.jpg", "inkn": f"{name}/{key}.n.jpg"}
         if s["look"] == "cut":
             got = scissors(key, im)
             if got:

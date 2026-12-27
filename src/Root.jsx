@@ -14,15 +14,18 @@ import "@fontsource/special-elite/400.css";
 import "@fontsource-variable/shantell-sans/full.css";
 import "@fontsource-variable/inter/index.css";
 import "@fontsource/dm-serif-display/400.css";
+import "@fontsource/libre-caslon-text/400.css";
+import "@fontsource/libre-caslon-text/700.css";
 import {FONTS, FPS, INK, Probe, Sfx, Strip, TYPE} from "./kit";
 import {SCENES, Thumb} from "./scenes";
 import {CLEAN, CLEAN_FONTS, CleanThumb, SANS} from "./clean";
 import {Atlas} from "./atlas";
 import {Three} from "./three/shots";
+import {INK_VIEWS, INK_FONTS} from "./ink";
 const CLEAN_VIEWS = {...CLEAN, atlas: Atlas, three: Three};
 
 // texts are measured, so nothing is laid out before the fonts are there
-const loaded = Promise.all([...FONTS, ...CLEAN_FONTS].map((f) => document.fonts.load(f)));
+const loaded = Promise.all([...FONTS, ...CLEAN_FONTS, ...INK_FONTS].map((f) => document.fonts.load(f)));
 const WithFonts = ({children}) => {
   const [ok, setOk] = useState(false), [wait] = useState(() => delayRender("fonts"));
   useEffect(() => { loaded.then(() => setOk(true)); }, []);
@@ -42,12 +45,12 @@ const Enter = ({how, children}) => {
 const Film = ({scenes}) => (
   <AbsoluteFill style={{background: INK}}>
     {scenes.map((s, i) => {
-      const View = (s.clean ? CLEAN_VIEWS : SCENES)[s.type], next = scenes[i + 1], from = even(s.start), frames = even(next ? next.start : s.start + s.dur) - from;
+      const View = (s.inked && INK_VIEWS[s.type]) || (s.clean ? CLEAN_VIEWS : SCENES)[s.type], next = scenes[i + 1], from = even(s.start), frames = even(next ? next.start : s.start + s.dur) - from;
       if (!View) throw new Error(`Unknown scene type: ${s.type}`);
       return (
         <Sequence key={i} from={from} durationInFrames={frames + (next && (next.enter || "cut") !== "cut" ? OVER : 0)}>
           <Enter how={s.enter || "cut"}><View {...s} n={i} frames={frames} />
-            {s.source && s.clean && <div style={{position: "absolute", right: 120, bottom: 46, font: `500 22px/1 ${SANS}`, letterSpacing: "0.02em", color: "rgba(243,239,230,.55)"}}>Source: {s.source}</div>}
+            {s.source && s.clean && <div style={{position: "absolute", right: 120, bottom: 46, font: `500 22px/1 ${SANS}`, letterSpacing: "0.02em", color: s.inkdark ? "rgba(28,26,23,.55)" : "rgba(243,239,230,.55)"}}>Source: {s.source}</div>}
             {s.source && !s.clean && <Strip text={s.source} font={TYPE} size={25} rot={-0.5} seed={i + 9} at={0} style={{left: 118, bottom: 62}} shadow={4} pad="7px 16px 5px" wave={false} />}</Enter>
           {s.enter && s.enter !== "cut" && s.enter !== "fade" && <Sfx id="whoosh-fast-soft" at={0.1} vol={0.3} />}
         </Sequence>
