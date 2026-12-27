@@ -1,0 +1,499 @@
+{
+ "style": "clean",
+ "hook": "stakes",
+ "title": "When a Comet Hit Jupiter: Shoemaker-Levy 9",
+ "description": "In July 1994, a comet torn into 21 pieces slammed into Jupiter over six days, and for the first time, the whole world got to watch. The chance discovery, the breakup, fragment G's Earth-sized scar, the Hubble images, and how it led to planetary defense. Images from NASA and the Hubble Space Telescope.",
+ "tags": [
+  "Shoemaker-Levy 9",
+  "Jupiter",
+  "comet",
+  "1994",
+  "Hubble",
+  "NASA",
+  "space",
+  "planetary defense",
+  "astronomy"
+ ],
+ "thumb": [
+  "IT HIT",
+  "*JUPITER*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:%22Bruised%22_Jupiter_as_Seen_on_Last_Day_of_Comet_P-Shoemaker-Levy_9_Impacts_(1994-37-182).jpg",
+ "links": [
+  {
+   "name": "NASA: How historic Jupiter comet impact led to planetary defense",
+   "url": "https://www.nasa.gov/solar-system/how-historic-jupiter-comet-impact-led-to-planetary-defense/"
+  },
+  {
+   "name": "NASA Science: Comet Shoemaker-Levy 9",
+   "url": "https://science.nasa.gov/solar-system/comets/p-shoemaker-levy-9"
+  },
+  {
+   "name": "Wikipedia: Comet Shoemaker-Levy 9",
+   "url": "https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Six million megatons. That's Wikipedia's estimate for the energy of just one piece of this comet. |It's about six hundred times every nuclear weapon on *Earth*.",
+   "kicker": "One piece, July 18, 1994",
+   "value": 600,
+   "suffix": "x",
+   "label": "world's nuclear arsenal, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "card",
+   "say": "In July nineteen ninety four, a comet broken into more than twenty pieces slammed into Jupiter, one piece after another, for six days. |And for the first time, we got to *watch*.",
+   "lines": [
+    "We got",
+    "*to watch*"
+   ],
+   "source": "NASA, How historic Jupiter comet impact led to planetary defense"
+  },
+  {
+   "type": "photo",
+   "say": "This is what it looked like a couple of months before. The Hubble Space Telescope caught all twenty one pieces, lined up in a row, stretched across about seven hundred ten thousand *miles*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Shoemaker-Levy_9_on_1994-05-17.png",
+   "caption": "Shoemaker-Levy 9, May 17, 1994",
+   "source": "NASA, ESA, H. Weaver and E. Smith (STScI), public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the comet that hit Jupiter, while the whole world watched. And why it changed how we watch the *sky*.",
+   "text": "When a Comet Hit Jupiter: Shoemaker-Levy 9",
+   "line": "July 16 to 22, 1994"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with three people, a telescope, and a photo that didn't look right. |Chapter one. |The *find*.",
+   "number": 1,
+   "title": "The Find",
+   "line": "*March 1993*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Carolyn and Eugene Shoemaker, along with David Levy, were hunting for comets and asteroids near Earth, at Palomar Observatory in California. Wikipedia says this one was a chance *find*.",
+   "lines": [
+    "A chance",
+    "*find*"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "card",
+   "say": "NASA says it showed up in a photo taken on March eighteenth, nineteen ninety three. Wikipedia dates the discovery photos to the night of March twenty fourth. |Either way, something about it was *strange*.",
+   "lines": [
+    "March",
+    "*1993*"
+   ],
+   "source": "NASA Science and Wikipedia"
+  },
+  {
+   "type": "timeline",
+   "say": "And it turned out others had caught it too, without knowing it. Wikipedia lists earlier images by other astronomers. |March fifteenth. |March seventeenth. |And March nineteenth, nineteen ninety *three*.",
+   "title": "Earlier sightings",
+   "events": [
+    {
+     "year": "Mar 15",
+     "text": "Earlier image"
+    },
+    {
+     "year": "Mar 17",
+     "text": "Earlier image"
+    },
+    {
+     "year": "Mar 19",
+     "text": "Earlier image"
+    }
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't one comet. It looked like a string of pieces, side by side, all moving together. And it wasn't going around the Sun the normal way. |It was going around *Jupiter*.",
+   "lines": [
+    "Orbiting",
+    "*Jupiter*"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "stat",
+   "say": "Its orbit was wild, too. Wikipedia says it took about |two years to go around Jupiter once, on a long, stretched out loop that swung far away and then came screaming back *in*.",
+   "kicker": "One trip around Jupiter",
+   "value": 2,
+   "label": "years, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "card",
+   "say": "It was the ninth comet of its kind those three had found together, NASA says. That's why it got the name. Shoemaker Levy *nine*.",
+   "lines": [
+    "Shoemaker",
+    "*Levy 9*"
+   ],
+   "source": "NASA Science, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "photo",
+   "say": "Hubble took a longer look, and the picture got clearer. A whole chain of comet pieces, lined up like beads on a *string*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hubble's_Panoramic_Picture_of_Comet_P-Shoemaker-Levy_9_(opo9426c).jpg",
+   "caption": "Hubble panorama of Shoemaker-Levy 9",
+   "source": "H. A. Weaver, T. E. Smith (STScI), NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So by the spring of nineteen ninety three, astronomers had a comet in pieces, going around the wrong thing. |And they didn't know yet where it was *headed*.",
+   "lines": [
+    "Where was",
+    "*it headed?*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "So how does a comet end up in pieces, circling the biggest planet we've got? It's not as strange as it sounds. |Chapter two. |The *breakup*.",
+   "number": 2,
+   "title": "The Breakup",
+   "line": "*July 1992*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Jupiter probably captured the comet back in the early nineteen seventies. NASA says it had likely been circling Jupiter for about a decade before anybody *noticed*.",
+   "lines": [
+    "Captured",
+    "*by Jupiter*"
+   ],
+   "source": "Wikipedia and NASA Science"
+  },
+  {
+   "type": "card",
+   "say": "And comets aren't solid rock. Wikipedia says the pieces of this one had an average density of about half a gram per cubic centimeter. That's lighter than *water*.",
+   "lines": [
+    "Lighter",
+    "*than water*"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "stat",
+   "say": "Then, in July nineteen ninety two, it swung in close. Wikipedia says it passed just over |forty thousand kilometers above Jupiter's cloud tops., well inside the zone where its gravity can rip things *apart*.",
+   "kicker": "July 7, 1992",
+   "value": 40000,
+   "label": "km above Jupiter's clouds",
+   "tone": "red",
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "photo",
+   "say": "At that distance, Jupiter's gravity pulled harder on one side of the comet than the other. And it tore the comet *apart*. This is a painting of the pieces heading toward the planet.",
+   "item": "https://commons.wikimedia.org/wiki/File:Comet_Shoemaker-Levy_9_approaching_Jupiter.jpg",
+   "caption": "Artist's painting, by Don Davis",
+   "source": "Painting by Don Davis, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "How big was it? The sources don't quite agree. |Wikipedia estimates the original comet at about one point eight kilometers across. |NASA says one and a half to two *kilometers*.",
+   "title": "Original comet size, km",
+   "items": [
+    {
+     "label": "Wikipedia",
+     "value": 1.8,
+     "tone": "teal"
+    },
+    {
+     "label": "NASA, low",
+     "value": 1.5,
+     "tone": "teal"
+    },
+    {
+     "label": "NASA, high",
+     "value": 2.0,
+     "tone": "teal"
+    }
+   ],
+   "decimals": 1,
+   "source": "Wikipedia and NASA Science"
+  },
+  {
+   "type": "card",
+   "say": "The pieces got letters, A through W. And when astronomers worked out where they were headed, the news got a lot bigger. |They were going to hit *Jupiter*.",
+   "lines": [
+    "A through",
+    "*W*"
+   ],
+   "source": "NASA Science, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. Scientists had months of warning that a comet was going to crash into a planet. And nobody had ever watched anything like it happen before. |And they had time to get ready to *watch*.",
+   "lines": [
+    "Time to",
+    "*get ready*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And then the week came, and observatories around the world were pointing at Jupiter. |Chapter three. |*Impact*.",
+   "number": 3,
+   "title": "Impact",
+   "line": "*July 16 to 22, 1994*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the first piece, fragment A, hit at eight thirteen p m, universal time, on July sixteenth. It slammed in at about sixty kilometers a *second*.",
+   "lines": [
+    "60 km",
+    "*per second*"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "photo",
+   "say": "And what surprised everyone was that you could see it from Earth. This Hubble image shows the plume from that very first *impact*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Comet_Shoemaker-Levy's_First_Fragment_Impacts_With_Jupiter_(1994-28-170).jpg",
+   "caption": "First fragment impact, July 16, 1994",
+   "source": "H. Hammel, MIT and NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And Hubble's timing couldn't have been better. NASA says the telescope had only recently been repaired, on its first servicing mission. |This was one of its first big *shows*.",
+   "lines": [
+    "Just",
+    "*repaired*"
+   ],
+   "source": "NASA, How historic Jupiter comet impact led to planetary defense"
+  },
+  {
+   "type": "quote",
+   "say": "a sort of punch in the gut,",
+   "text": "a sort of punch in the gut,",
+   "by": "Heidi Hammel, Hubble team leader, via NASA",
+   "reader": "woman",
+   "source": "NASA, How historic Jupiter comet impact led to planetary defense"
+  },
+  {
+   "type": "card",
+   "say": "That's how Heidi Hammel, who led Hubble's visible light observations, remembered it, NASA says. She said she was astonished, and then *elated*.",
+   "lines": [
+    "Astonished,",
+    "*then elated*"
+   ],
+   "source": "NASA, How historic Jupiter comet impact led to planetary defense"
+  },
+  {
+   "type": "card",
+   "say": "How hot was it? Even that depends on who you ask. Wikipedia says the Galileo spacecraft measured the first fireball near twenty four thousand kelvin. NASA's comet page says temperatures reached thirty to forty thousand degrees *Celsius*.",
+   "lines": [
+    "How",
+    "*hot?*"
+   ],
+   "source": "Wikipedia and NASA Science"
+  },
+  {
+   "type": "photo",
+   "say": "Hubble kept shooting, frame after frame, day after day. NASA says the telescope's team held press conferences at least once a day, every day that week, so the public could follow *along*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jupiter_Comet_P-Shoemaker-Levy_9_Impact_Frame_A-_July_16,_1994_(1994-38-187).jpg",
+   "caption": "Hubble impact sequence, July 16, 1994",
+   "source": "NASA, ESA, Hubble Space Telescope Comet Team, public domain"
+  },
+  {
+   "type": "list",
+   "say": "And it wasn't just Hubble watching. Wikipedia lists a crowd of observers. |The Galileo spacecraft, on its way to Jupiter, saw the impacts as they happened. |The Keck Observatory in Hawaii watched too. |And Voyager two listened for radio signals but didn't hear anything *unusual*.",
+   "title": "Who was watching",
+   "points": [
+    "Galileo, on its way to Jupiter",
+    "Keck Observatory, Hawaii",
+    "Voyager 2, listening"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the big one, the piece everyone had been waiting for. |Chapter four. |Fragment *G*.",
+   "number": 4,
+   "title": "Fragment G",
+   "line": "*July 18, 1994*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "NASA says fragment G hit at three twenty eight in the morning, eastern time, on July eighteenth. Wikipedia says it was the largest piece of *all*.",
+   "lines": [
+    "The biggest",
+    "*piece*"
+   ],
+   "source": "NASA and Wikipedia"
+  },
+  {
+   "type": "bars",
+   "say": "It left a dark spot more than twelve thousand kilometers across, Wikipedia says. |That's nearly as wide as the whole *Earth*.",
+   "title": "Fragment G's scar vs Earth, km",
+   "items": [
+    {
+     "label": "Fragment G scar",
+     "value": 12000,
+     "tone": "red"
+    },
+    {
+     "label": "Earth's diameter",
+     "value": 12742,
+     "tone": "teal"
+    }
+   ],
+   "source": "Wikipedia"
+  },
+  {
+   "type": "photo",
+   "say": "This Hubble picture shows the scars from fragments D and G, dark marks on the face of Jupiter, bigger than anything like them ever *recorded*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_D-G_Jupiter_Impact_Sites_from_Comet_P-Shoemaker-Levy_9_(1994-46-215).jpg",
+   "caption": "Impact sites D and G, July 1994",
+   "source": "H. Hammel, MIT and NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "NASA's comet page puts the total force of the fragments at, in its words, three hundred million atomic bombs. And it says the plumes shot up as high as nineteen hundred miles above the *clouds*.",
+   "lines": [
+    "1,900 mile",
+    "*plumes*"
+   ],
+   "source": "NASA Science, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "card",
+   "say": "And the pieces kept coming. Wikipedia says that on July nineteenth, two more impacts twelve hours apart left marks almost as big as fragment G's. Jupiter just kept taking *hits*.",
+   "lines": [
+    "Two more",
+    "*big hits*"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "stat",
+   "say": "By the time the last piece, fragment W, hit on July twenty second, Wikipedia counts |twenty one separate impacts, in six *days*.",
+   "kicker": "July 16 to 22, 1994",
+   "value": 21,
+   "label": "impacts in six days, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "photo",
+   "say": "This is what Jupiter looked like on that last day. Bruised, one Hubble caption calls it. Wikipedia says the scars were easier to see than the Great Red Spot, and lasted for *months*.",
+   "item": "https://commons.wikimedia.org/wiki/File:%22Bruised%22_Jupiter_as_Seen_on_Last_Day_of_Comet_P-Shoemaker-Levy_9_Impacts_(1994-37-182).jpg",
+   "caption": "Bruised Jupiter, July 22, 1994",
+   "source": "NASA, ESA, Hubble Space Telescope Comet Team, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Scientists learned a lot from the mess. Wikipedia says they found sulfur, ammonia and hydrogen sulfide in the debris, but far less water than they'd expected. NASA says traces of what the comet stirred up can still be detected *today*.",
+   "lines": [
+    "Still",
+    "*detectable*"
+   ],
+   "source": "Wikipedia and NASA"
+  },
+  {
+   "type": "chapter",
+   "say": "So what did one comet hitting a faraway planet have to do with us, here on Earth? More than you'd think. |Chapter five. |The *lesson*.",
+   "number": 5,
+   "title": "The Lesson",
+   "line": "*1994 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says it was the first direct look at two objects in our solar system colliding. NASA says it was the first time it had spacecraft in place to *watch*.",
+   "lines": [
+    "A first",
+    "*look*"
+   ],
+   "source": "Wikipedia and NASA Science"
+  },
+  {
+   "type": "card",
+   "say": "And it showed what Jupiter quietly does for us. Wikipedia calls it a cosmic vacuum cleaner, and says Jupiter gets hit somewhere between two thousand and eight thousand times as often as *Earth*.",
+   "lines": [
+    "A cosmic",
+    "*vacuum cleaner*"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "quote",
+   "say": "showed us that we are vulnerable to impacts in the present day.",
+   "text": "showed us that we are vulnerable to impacts in the present day.",
+   "by": "Lindley Johnson, NASA Planetary Defense Officer",
+   "reader": "man",
+   "source": "NASA, How historic Jupiter comet impact led to planetary defense"
+  },
+  {
+   "type": "timeline",
+   "say": "And things changed. |In nineteen ninety eight, NASA says, Congress told it to find ninety percent of near Earth asteroids a kilometer or bigger. |By the end of twenty ten, it had. |And now it's hunting the smaller *ones*.",
+   "title": "After the crash",
+   "events": [
+    {
+     "year": "1998",
+     "text": "Find 90% of big asteroids"
+    },
+    {
+     "year": "2010",
+     "text": "Goal reached"
+    },
+    {
+     "year": "Today",
+     "text": "Hunting smaller ones"
+    }
+   ],
+   "source": "NASA, How historic Jupiter comet impact led to planetary defense"
+  },
+  {
+   "type": "card",
+   "say": "NASA says near Earth objects are the ones that come within thirty million miles of our orbit. And it's now working on finding ninety percent of the ones a hundred forty meters wide or more. |It says it's about a third of the way *there*.",
+   "lines": [
+    "A third",
+    "*of the way*"
+   ],
+   "source": "NASA, How historic Jupiter comet impact led to planetary defense"
+  },
+  {
+   "type": "card",
+   "say": "And Jupiter keeps getting hit. Wikipedia says another dark impact spot showed up on July nineteenth, two thousand nine. That was the fifteenth anniversary of Shoemaker Levy *nine*.",
+   "lines": [
+    "Fifteen years",
+    "*later*"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "photo",
+   "say": "So the next time you hear about an asteroid passing close to Earth, remember why somebody's watching. |It started with a week in July, nineteen ninety four, on *Jupiter*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Shoemaker-Levy_9_impact_zone_(opo9428b).jpg",
+   "caption": "Shoemaker-Levy 9 impact zone, 1994",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And the people who found it? Their names are on it forever. Carolyn and Eugene Shoemaker, and David Levy. They were looking for rocks near Earth, and they found a show that played out on another *planet*.",
+   "lines": [
+    "Their names,",
+    "*forever*"
+   ],
+   "source": "Wikipedia, Comet Shoemaker-Levy 9"
+  },
+  {
+   "type": "card",
+   "say": "That's Shoemaker Levy nine. A comet nobody was looking for, a crash everybody saw, and a reason we still keep an eye on the *sky*.",
+   "lines": [
+    "Keep watching",
+    "*the sky*"
+   ]
+  }
+ ]
+}
