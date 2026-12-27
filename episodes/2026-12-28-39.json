@@ -1,0 +1,504 @@
+{
+ "style": "clean",
+ "hook": "flashforward",
+ "title": "BlackBerry: The Phone Everyone Had, Until They Didn't",
+ "description": "From two friends in Waterloo, Ontario, to the most valuable company in Canada, and then to under 1% of U.S. smartphones. The pagers, the CrackBerry years, the iPhone, the outage, the layoffs, BlackBerry 10, and the day it stopped making its own phones. The numbers, by source.",
+ "tags": [
+  "BlackBerry",
+  "Research In Motion",
+  "RIM",
+  "iPhone",
+  "smartphone",
+  "Waterloo",
+  "Mike Lazaridis",
+  "Jim Balsillie",
+  "2000s tech"
+ ],
+ "thumb": [
+  "BLACKBERRY",
+  "*WHAT HAPPENED?*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Blackberry-Bold-9650-Verizon.jpg",
+ "links": [
+  {
+   "name": "The Canadian Encyclopedia: BlackBerry Limited",
+   "url": "https://thecanadianencyclopedia.ca/article/blackberry-limited"
+  },
+  {
+   "name": "Global News / The Canadian Press: RIM's rise and fall",
+   "url": "https://globalnews.ca/news/384832/rims-rise-and-fall-a-short-history-of-research-in-motion/"
+  },
+  {
+   "name": "Wikipedia: BlackBerry Limited",
+   "url": "https://en.wikipedia.org/wiki/BlackBerry_Limited"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "September twenty eighth, two thousand sixteen. Wikipedia says the company behind the BlackBerry announced it would stop designing its own phones. |The phone a lot of people couldn't put down was done.",
+   "lines": [
+    "Done",
+    "*making phones*"
+   ],
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "share",
+   "say": "Just seven years earlier, Goldman Sachs estimated, BlackBerry had about |twenty *percent* of all smartphone sales in the world. By two thousand fourteen, it had about one. That's a long way down.",
+   "title": "BlackBerry's share of smartphone sales",
+   "value": 20,
+   "label": "at its 2009 peak, per Goldman",
+   "tone": "gold",
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "photo",
+   "say": "At its height, it was everywhere, even in the West Wing. This White House photo shows a row of phones parked outside a meeting, a lot of them *BlackBerrys*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mobile,_blackberrys_and_cell_phones_in_West_Wing.jpg",
+   "caption": "Phones outside a West Wing meeting",
+   "source": "White House photo by Pete Souza, CC BY 2.0"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the BlackBerry. How a little company from Waterloo, Ontario, got the whole world hooked. And then lost *it*.",
+   "text": "BlackBerry: The Phone Everyone Had, Until They Didn't",
+   "line": "1984 to 2016"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with two friends in a college town, and it didn't look like much at first. |Chapter one. |*Waterloo*.",
+   "number": 1,
+   "title": "Waterloo",
+   "line": "*1984 to 1999*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Wikipedia says the company was founded on March seventh, nineteen eighty four, in Waterloo, Ontario, west of Toronto. |And it wasn't called BlackBerry yet. It was called Research In *Motion*.",
+   "base": "world",
+   "view": [
+    -84.5,
+    40.5,
+    -73.0,
+    46.5
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -80.52,
+      43.46
+     ],
+     "label": "Waterloo, Ontario",
+     "sub": "March 7, 1984"
+    },
+    {
+     "pin": [
+      -79.38,
+      43.65
+     ],
+     "label": "Toronto"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, BlackBerry Limited",
+   "date": "1984"
+  },
+  {
+   "type": "card",
+   "say": "The founders were Mike Lazaridis, an engineering student at the University of Waterloo, and Doug Fregin, who the Canadian Encyclopedia calls a close childhood *friend*.",
+   "lines": [
+    "Two",
+    "*friends*"
+   ],
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "stat",
+   "say": "Then came a business partner. The Canadian Encyclopedia says Jim Balsillie, a thirty one year old Harvard business grad, put in |a hundred twenty five thousand dollars. And it says he remortgaged his house to do *it*.",
+   "kicker": "Jim Balsillie's bet",
+   "prefix": "$",
+   "value": 125000,
+   "label": "invested, per Canadian Encyclopedia",
+   "tone": "gold",
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Balsillie became co chief executive, right alongside Lazaridis. |They'd run the company together for more than a decade, through all of its best *years*.",
+   "lines": [
+    "Co",
+    "*CEOs*"
+   ],
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "timeline",
+   "say": "Their first big products weren't phones. They were pagers. |In nineteen ninety six, Wikipedia says, they made what it calls the first two way messaging pager. |In nineteen ninety nine came the BlackBerry eight fifty pager. |And in two thousand, the first BlackBerry *smartphone*.",
+   "title": "Before the phone",
+   "events": [
+    {
+     "year": "1996",
+     "text": "Two-way pager"
+    },
+    {
+     "year": "1999",
+     "text": "BlackBerry 850 pager"
+    },
+    {
+     "year": "2000",
+     "text": "First BlackBerry smartphone"
+    }
+   ],
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "photo",
+   "say": "This is that first one, the BlackBerry nine fifty seven. Look at it. A tiny keyboard, a small screen, and email that came to *you*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Blackberry_RIM_957_-_01.jpg",
+   "caption": "BlackBerry 957, 2000",
+   "source": "Jarek Tuszyński, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Its first big customer wasn't a person at all. Wikipedia says that in nineteen ninety seven, it signed a seventy million dollar deal with BellSouth for a hundred thousand *devices*.",
+   "lines": [
+    "BellSouth,",
+    "*$70 million*"
+   ],
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "card",
+   "say": "And the name? The Canadian Encyclopedia says it was picked to match the device's black casing. |Black, like a blackberry. Simple, and it stuck for *good*.",
+   "lines": [
+    "Black",
+    "*berry*"
+   ],
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, people got hooked, and they couldn't stop. |Chapter two. |The *CrackBerry*.",
+   "number": 2,
+   "title": "The CrackBerry",
+   "line": "*2000 to 2007*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The Canadian Encyclopedia says the BlackBerry fifty eight ten came out in two thousand two. It says that's the first device from the company that could make *calls*.",
+   "lines": [
+    "It could",
+    "*make calls*"
+   ],
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "photo",
+   "say": "From there, the phones got smaller and slicker, like the Curve. And people started checking their email everywhere, all the *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:BlackBerry_Curve_20100818.jpg",
+   "caption": "BlackBerry Curve",
+   "source": "Derek Hatfield, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "People even made a joke of it. The Canadian Press, in a twenty thirteen look back, says the company was affectionately called the CrackBerry maker. |Because once you had one, you couldn't put it *down*.",
+   "lines": [
+    "The",
+    "*CrackBerry*"
+   ],
+   "source": "Global News / The Canadian Press, Jan. 2013"
+  },
+  {
+   "type": "card",
+   "say": "Even politicians couldn't let go. The Canadian Press says Barack Obama, while he was still running for president, called himself a BlackBerry *faithful*.",
+   "lines": [
+    "A BlackBerry",
+    "*faithful*"
+   ],
+   "source": "Global News / The Canadian Press, Jan. 2013"
+  },
+  {
+   "type": "stat",
+   "say": "And it nearly lost everything in court. Wikipedia says that in two thousand six, the company settled a patent fight with a firm called N T P for |six hundred twelve and a half million *dollars*.",
+   "kicker": "NTP deal, March 2006",
+   "prefix": "$",
+   "value": 612.5,
+   "suffix": "M",
+   "decimals": 1,
+   "label": "to settle, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "card",
+   "say": "The Canadian Encyclopedia says the company lost a hundred twenty thousand subscribers in one quarter, during that lawsuit. That's a lot of people walking away. |But it bounced back fast. By two thousand seven, it had nine million *users*.",
+   "lines": [
+    "9 million",
+    "*by 2007*"
+   ],
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "stat",
+   "say": "The Canadian Encyclopedia says that after launching its phone service, it passed |a million subscribers in under two years. And it was only getting *started*.",
+   "kicker": "Early subscribers",
+   "value": 1,
+   "suffix": "M",
+   "label": "in under two years",
+   "tone": "gold",
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "card",
+   "say": "By two thousand seven, the Canadian Encyclopedia says, BlackBerry had more than thirty percent of the American smartphone market. |And then a man in a black turtleneck walked out on a stage, and nothing's been the same *since*.",
+   "lines": [
+    "And",
+    "*then*"
+   ],
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, everything changed, and it didn't take long. |Chapter three. |The *iPhone*.",
+   "number": 3,
+   "title": "The iPhone",
+   "line": "*2007 to 2010*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "In two thousand seven, Steve Jobs introduced the iPhone. It didn't have a keyboard at all. Just a big glass *screen*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_presents_iPhone_(cropped).jpg",
+   "caption": "Steve Jobs presents the iPhone, 2007",
+   "source": "Blake Patterson, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "quote",
+   "say": "there's no chance that the iPhone is going to get any significant market share.",
+   "text": "there's no chance that the iPhone is going to get any significant market share.",
+   "by": "Microsoft's Steve Ballmer, via The Canadian Press",
+   "reader": "man",
+   "source": "Global News / The Canadian Press, Jan. 2013"
+  },
+  {
+   "type": "card",
+   "say": "He wasn't the only one who doubted it, and it's easy to see why. And for a while, BlackBerry kept growing. The Canadian Press says its stock hit one hundred thirty seven dollars and forty one cents in Toronto, in the middle of two thousand *eight*.",
+   "lines": [
+    "$137.41",
+    "*mid 2008*"
+   ],
+   "source": "Global News / The Canadian Press, Jan. 2013"
+  },
+  {
+   "type": "photo",
+   "say": "That's the Toronto Stock Exchange. The Canadian Press says that at one point, the company was the most valuable in Canada, worth more than Royal *Bank*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Toronto_Stock_Exchange.jpg",
+   "caption": "Toronto Stock Exchange",
+   "source": "nodomain.cc, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "share",
+   "say": "And Wikipedia says that in January two thousand ten, BlackBerry still had about |forty three *percent* of all the smartphones in America.",
+   "title": "U.S. smartphones, January 2010",
+   "value": 43,
+   "label": "were BlackBerrys, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "photo",
+   "say": "But it was scrambling. In two thousand eight, the Canadian Encyclopedia says, it put out the Storm, a touchscreen phone with no keyboard. The Canadian Press says it got overshadowed, and the marketing leaned on the keyboard Bold *instead*.",
+   "item": "https://commons.wikimedia.org/wiki/File:BlackBerry_Storm_(4140712207).jpg",
+   "caption": "BlackBerry Storm, 2008",
+   "source": "aaltonen, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "One analyst, Carl Howe of the Yankee Group, told the Canadian Press that the company gave Apple a two year head *start*.",
+   "lines": [
+    "A two year",
+    "*head start*"
+   ],
+   "source": "Global News / The Canadian Press, Jan. 2013"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't standing still, though. The Canadian Encyclopedia says it opened an app store in two thousand nine, bought a software company called Q N X in twenty ten, and sold a hundred fifty thousand of its Torch phones in three *days*.",
+   "lines": [
+    "Fighting",
+    "*back*"
+   ],
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, almost all at once, it started to slide. |Chapter four. |The *fall*.",
+   "number": 4,
+   "title": "The Fall",
+   "line": "*2010 to 2013*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "On paper, it was still huge. Wikipedia says global subscribers peaked at |eighty million in two thousand twelve. But in America, people were already *switching*.",
+   "kicker": "Peak subscribers, 2012",
+   "value": 80,
+   "suffix": "M",
+   "label": "worldwide, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "card",
+   "say": "Then the network broke, and that's what it couldn't afford. In October two thousand eleven, a core switch failure knocked out email and messaging for tens of millions of users, Wikipedia says. The Canadian Press says it cost more than fifty million dollars in *revenue*.",
+   "lines": [
+    "Four days",
+    "*offline*"
+   ],
+   "source": "Wikipedia and The Canadian Press"
+  },
+  {
+   "type": "card",
+   "say": "That same year, there's the PlayBook, a tablet meant to take on the iPad. It didn't go well. Wikipedia says it sold about nine hundred thousand units in its first three quarters, and the company wrote down four hundred eighty five million dollars of *inventory*.",
+   "lines": [
+    "The",
+    "*PlayBook*"
+   ],
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "list",
+   "say": "And then came the layoffs. |In twenty eleven, about two thousand jobs, Wikipedia says. |In twenty twelve, plans to cut five thousand more. |And in twenty thirteen, four thousand five hundred, about forty percent of the *workforce*.",
+   "title": "The layoffs",
+   "points": [
+    "2011: about 2,000",
+    "2012: 5,000 planned",
+    "2013: 4,500, about 40%"
+   ],
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "card",
+   "say": "In January two thousand twelve, Wikipedia says, Lazaridis and Balsillie both stepped down as co chief executives. The Canadian Encyclopedia says that by then the company had lost seventy five percent of its market *value*.",
+   "lines": [
+    "Both",
+    "*step down*"
+   ],
+   "source": "Wikipedia and The Canadian Encyclopedia"
+  },
+  {
+   "type": "bars",
+   "say": "The Canadian Press tracked the stock in Toronto. |In the middle of two thousand eight, one hundred thirty seven dollars and forty one cents. |By the end of two thousand eleven, fourteen eighty.",
+   "title": "RIM stock in Toronto, dollars",
+   "items": [
+    {
+     "label": "Mid 2008",
+     "value": 137.41,
+     "tone": "gold"
+    },
+    {
+     "label": "End of 2011",
+     "value": 14.8,
+     "tone": "red"
+    }
+   ],
+   "decimals": 2,
+   "source": "Global News / The Canadian Press, Jan. 2013"
+  },
+  {
+   "type": "card",
+   "say": "In January two thousand thirteen, the company bet everything on a new system, BlackBerry ten, with two new phones. And it changed its own name from Research In Motion to *BlackBerry*.",
+   "lines": [
+    "BlackBerry",
+    "*10*"
+   ],
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "card",
+   "say": "The Canadian Encyclopedia says reviewers thought BlackBerry ten was a big improvement. |But it was too late. By then, it says, Android had fifty two and a half percent of the market, and Apple had thirty four point *three*.",
+   "lines": [
+    "Too",
+    "*late*"
+   ],
+   "source": "The Canadian Encyclopedia, BlackBerry Limited"
+  },
+  {
+   "type": "quote",
+   "say": "We want to regain our position as the number one in the world.",
+   "text": "We want to regain our position as the number one in the world.",
+   "by": "Kristian Tear, BlackBerry COO, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "chapter",
+   "say": "So how far did it fall? Farther than anybody would've guessed. |Chapter five. |The *end*.",
+   "number": 5,
+   "title": "The End",
+   "line": "*2013 to 2016*",
+   "mood": "slow"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what happened in America, by Wikipedia's numbers. |In January two thousand ten, BlackBerry had about forty three percent of smartphones. |By February two thousand sixteen, it was down to zero point *eight*.",
+   "title": "BlackBerry share of U.S. smartphones, %",
+   "items": [
+    {
+     "label": "Jan. 2010",
+     "value": 43,
+     "tone": "gold"
+    },
+    {
+     "label": "Feb. 2016",
+     "value": 0.8,
+     "tone": "red"
+    }
+   ],
+   "decimals": 1,
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "photo",
+   "say": "It didn't quit. It kept trying. Later phones, like the square Passport, still had that famous keyboard. |And in two thousand fifteen, Wikipedia says, it even put out a phone running Google's *Android*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Blackberry_Passport_SE_(Front).jpg",
+   "caption": "BlackBerry Passport",
+   "source": "ProtoKiwi, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Then, on September twenty eighth, two thousand sixteen, it said it would stop designing its own phones. Partners would make them instead. It wasn't a phone maker anymore. Wikipedia says the last BlackBerry phone came out in two thousand *eighteen*.",
+   "lines": [
+    "The last",
+    "*phone*"
+   ],
+   "source": "Wikipedia, BlackBerry Limited"
+  },
+  {
+   "type": "photo",
+   "say": "And the iPhone? It just kept coming, one model after another. This is the first one, next to two of the models that came right after *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Original_iPhone_-_iPhone_3G_-_iPhone_4_-_Flickr_-_Yutaka_Tsutano.jpg",
+   "caption": "The first iPhone and two that followed",
+   "source": "Yutaka Tsutano, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "The company didn't disappear. It's still in Waterloo, Wikipedia says, selling software instead of phones. And the Canadian Encyclopedia credits it with putting Waterloo on the map as a home for new *technology*.",
+   "lines": [
+    "Still",
+    "*in Waterloo*"
+   ],
+   "source": "Wikipedia and The Canadian Encyclopedia"
+  },
+  {
+   "type": "card",
+   "say": "That's the BlackBerry. A Canadian company that taught the world to carry its email around. Two friends, a remortgaged house, a keyboard everybody loved, and a glass screen that changed *everything*.",
+   "lines": [
+    "The keyboard",
+    "*everybody loved*"
+   ]
+  }
+ ]
+}
