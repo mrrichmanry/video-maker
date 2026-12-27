@@ -1,0 +1,49 @@
+name: slim
+# Turns the big bundles into one small artifact per episode (video re-encoded to H.264 about 8 Mbps or less),
+# named "NN Title" so they sort in order. The bundles stay as they are.
+on:
+  workflow_dispatch:
+    inputs:
+      bundles_run: {description: "run id of the bundle workflow", required: true}
+      count: {description: "how many bundles it made", required: true, default: "24"}
+permissions:
+  actions: read
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.l.outputs.list }}
+    steps:
+      - id: l
+        run: python3 -c "import json; print('list=' + json.dumps(list(range(1, ${{ inputs.count }} + 1))))" >> "$GITHUB_OUTPUT"
+  slim:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        n: ${{ fromJson(needs.list.outputs.list) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Re-encode bundle ${{ matrix.n }}
+        id: enc
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          python3 download/slim.py ${{ inputs.bundles_run }} ${{ matrix.n }}
+      - uses: actions/upload-artifact@v4
+        if: steps.enc.outputs.name1 != ''
+        with: {name: "${{ steps.enc.outputs.name1 }}", path: slim/1/, retention-days: 7, compression-level: 0}
+      - uses: actions/upload-artifact@v4
+        if: steps.enc.outputs.name2 != ''
+        with: {name: "${{ steps.enc.outputs.name2 }}", path: slim/2/, retention-days: 7, compression-level: 0}
+      - uses: actions/upload-artifact@v4
+        if: steps.enc.outputs.name3 != ''
+        with: {name: "${{ steps.enc.outputs.name3 }}", path: slim/3/, retention-days: 7, compression-level: 0}
+      - uses: actions/upload-artifact@v4
+        if: steps.enc.outputs.name4 != ''
+        with: {name: "${{ steps.enc.outputs.name4 }}", path: slim/4/, retention-days: 7, compression-level: 0}
