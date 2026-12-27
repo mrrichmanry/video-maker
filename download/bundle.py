@@ -46,7 +46,7 @@ def plan():
     for i, b in enumerate(bundles, 1):
         print(f"bundle-{i}: {len(b)} episodes, {sum(x['bytes'] for x in b)/1e9:.1f} GB")
     with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as f:
-        f.write(f"count={len(bundles)}\n")
+        f.write(f"count={len(bundles)}\n"); f.write(f"list={json.dumps(list(range(1, len(bundles) + 1)))}\n")
 
 
 def fill(n):
@@ -66,11 +66,18 @@ def fill(n):
             if not os.path.isdir(src):
                 print(f"missing {x['episode']} in run {run}"); continue
             shutil.move(src, os.path.join("bundle", x["episode"]))
-            title = ""
+            title, length = "", ""
             up = os.path.join("bundle", x["episode"], "upload.txt")
             if os.path.exists(up):
                 title = open(up, encoding="utf-8").readline().strip()
-            lines.append(f"{x['episode']}  {title}")
+            mp4 = [f for f in os.listdir(os.path.join("bundle", x["episode"])) if f.endswith(".mp4")]
+            if mp4:
+                r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join("bundle", x["episode"], mp4[0])], capture_output=True, text=True)
+                try:
+                    secs = round(float(r.stdout.strip())); length = f"{secs // 60}:{secs % 60:02d}"
+                except ValueError:
+                    pass
+            lines.append(f"{x['episode']}  {length:>6}  {title}")
         shutil.rmtree("tmp", ignore_errors=True)
     open("bundle/CONTENTS.txt", "w", encoding="utf-8").write("\n".join(lines) + "\n")
     with open(os.environ.get("GITHUB_STEP_SUMMARY", os.devnull), "a", encoding="utf-8") as f:
