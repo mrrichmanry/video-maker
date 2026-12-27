@@ -1,0 +1,563 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "The Night New York Went Dark: The 1977 Blackout",
+ "description": "On July 13, 1977, lightning hit Con Edison's lines north of the city and New York went dark for about 25 hours. Animated maps from Buchanan South to Shea Stadium and Bushwick, the fires and looting, Mayor Beame's night of terror, Con Ed's act of God, and what it cost. Photos from the EPA's DOCUMERICA project.",
+ "tags": [
+  "1977 blackout",
+  "New York City",
+  "blackout",
+  "Con Edison",
+  "1970s",
+  "New York history",
+  "Bushwick",
+  "Shea Stadium",
+  "Son of Sam"
+ ],
+ "thumb": [
+  "NEW YORK",
+  "*WENT DARK*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:CHIMNEYS_OF_THE_CONSOLIDATED_EDISON_PLANT_ON_THE_EAST_RIVER_IN_THE_BACKGROUND_IS_THE_EMPIRE_STATE_BUILDING_-_NARA_-_548378.jpg",
+ "links": [
+  {
+   "name": "PBS American Experience: The night New York's lights went out",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/night-new-yorks-lights-went-out/"
+  },
+  {
+   "name": "TIME: The 1977 blackout",
+   "url": "https://time.com/3949986/1977-blackout-new-york-history"
+  },
+  {
+   "name": "Wikipedia: New York City blackout of 1977",
+   "url": "https://en.wikipedia.org/wiki/New_York_City_blackout_of_1977"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Twenty five hours. TIME magazine says that's how long the lights stayed off in New York City, |in July nineteen seventy *seven*.",
+   "kicker": "July 13 to 14, 1977",
+   "value": 25,
+   "label": "hours without power, per TIME",
+   "tone": "red",
+   "source": "TIME, the 1977 blackout, 2015"
+  },
+  {
+   "type": "card",
+   "say": "In that time, PBS says, about sixteen hundred stores were damaged. More than a thousand fires were reported. And more than thirty seven hundred people were *arrested*.",
+   "lines": [
+    "1,600",
+    "*stores*"
+   ],
+   "source": "PBS American Experience, Blackout"
+  },
+  {
+   "type": "card",
+   "say": "Twelve years earlier, the city had been through a blackout, and people remembered it as a friendly night. |This one was *different*.",
+   "lines": [
+    "This one was",
+    "*different*"
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the night New York went dark. And why it went so *wrong*.",
+   "text": "The Night New York Went Dark: The 1977 Blackout",
+   "line": "July 13 to 14, 1977"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you have to understand the city that summer. |Chapter one. |The *heat*.",
+   "number": 1,
+   "title": "The Heat",
+   "line": "*Summer 1977*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "Here's where we start. New York in the seventies was rough, and that's not a nostalgic exaggeration. This is Forty Second Street, just west of Seventh Avenue, photographed a few years before, for the government's Documerica *project*.",
+   "item": "https://commons.wikimedia.org/wiki/File:42nd_Street,_just_west_of_Seventh_Avenue,_New_York._-_NARA_-_554297.jpg",
+   "caption": "42nd Street, New York, early 1970s",
+   "source": "EPA DOCUMERICA, National Archives, public domain"
+  },
+  {
+   "type": "list",
+   "say": "PBS lays out how bad things had gotten. |Unemployment in the city was twelve percent. |The subway fare had just gone from thirty five cents to fifty. |And over the decade before, robberies had gone up *tenfold*.",
+   "title": "New York, 1977",
+   "points": [
+    "12% unemployment",
+    "Subway fare: 35 cents to 50",
+    "Robberies up tenfold in a decade"
+   ],
+   "source": "PBS American Experience, Blackout"
+  },
+  {
+   "type": "card",
+   "say": "And people weren't just broke. They were scared. Wikipedia says the city was in a financial crisis, and New Yorkers were terrified by the Son of Sam *murders*.",
+   "lines": [
+    "Son",
+    "*of Sam*"
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "And the crime numbers were real. PBS says that in the decade before, murders and assaults had more than doubled, and burglaries had tripled. |So when people say the city was on edge, they're not *kidding*.",
+   "lines": [
+    "On",
+    "*edge*"
+   ],
+   "source": "PBS American Experience, Blackout"
+  },
+  {
+   "type": "photo",
+   "say": "And a lot of people got around underground, on a subway system that looked like this. The Times Square station, covered in *graffiti*.",
+   "item": "https://commons.wikimedia.org/wiki/File:TIMES_SQUARE_SUBWAY_STATION_AND_SUBWAY_GRAFFITI_-_NARA_-_548253.jpg",
+   "caption": "Times Square subway station, early 1970s",
+   "source": "EPA DOCUMERICA, National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then came the heat, and it wasn't the kind you could escape. PBS says a heat wave started on July thirteenth, one of the longest in the city's history. Over the next nine days, it went above one hundred degrees three *times*.",
+   "lines": [
+    "Over 100",
+    "*degrees*"
+   ],
+   "source": "PBS American Experience, Blackout"
+  },
+  {
+   "type": "card",
+   "say": "Hold on to that heat, because it matters later. When the power went, so did every fan and every air conditioner in the city. |And the grid was about to get *hit*.",
+   "lines": [
+    "No fans,",
+    "*no air*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And then, on that first night of the heat wave, the sky lit up. |Chapter two. |*Lightning*.",
+   "number": 2,
+   "title": "Lightning",
+   "line": "*July 13, 1977*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "North of the city, up in Westchester County, Con Edison had a substation called Buchanan South. |Wikipedia says lightning hit it at eight thirty four that *night*.",
+   "base": "world",
+   "view": [
+    -74.6,
+    40.35,
+    -73.3,
+    41.45
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -73.98,
+      40.75
+     ],
+     "label": "New York City"
+    },
+    {
+     "battle": [
+      -73.95,
+      41.26
+     ],
+     "label": "Buchanan South",
+     "sub": "8:34 p.m."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, New York City black",
+   "date": "July 13, 1977"
+  },
+  {
+   "type": "card",
+   "say": "So how does one bolt of lightning, miles north of the city, end up costing hundreds of millions of dollars? Hold on to that question. We'll get to the bill at the *end*.",
+   "lines": [
+    "One bolt",
+    "*of lightning*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "PBS puts the first strike at eight thirty seven. And it says that at eight fifty six, lightning hit two more major lines. |One by one, the connections to the city were *failing*.",
+   "lines": [
+    "One",
+    "*by one*"
+   ],
+   "source": "PBS American Experience, Blackout"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how fast it went. |Eight thirty four, Wikipedia says, the first lightning strike. |Eight fifty six, PBS says, two more lines are hit. |Nine thirty seven, Wikipedia says, the whole system is down. |And nine forty, PBS says, the five boroughs are *dark*.",
+   "title": "An hour that broke a city",
+   "events": [
+    {
+     "year": "8:34",
+     "text": "First lightning strike"
+    },
+    {
+     "year": "8:56",
+     "text": "Two more lines hit"
+    },
+    {
+     "year": "9:37",
+     "text": "Whole system down"
+    },
+    {
+     "year": "9:40",
+     "text": "Five boroughs dark"
+    }
+   ],
+   "source": "Wikipedia and PBS American Experience"
+  },
+  {
+   "type": "photo",
+   "say": "Con Edison ran the power for the whole city. PBS says its system served eight million people. These are its chimneys on the East River, with the Empire State Building *behind*.",
+   "item": "https://commons.wikimedia.org/wiki/File:CHIMNEYS_OF_THE_CONSOLIDATED_EDISON_PLANT_ON_THE_EAST_RIVER_IN_THE_BACKGROUND_IS_THE_EMPIRE_STATE_BUILDING_-_NARA_-_548378.jpg",
+   "caption": "Con Edison plant on the East River, 1970s",
+   "source": "EPA DOCUMERICA, National Archives, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the whole Con Edison system was down by nine thirty seven p m. PBS says that by nine forty, all five boroughs were |without *power*.",
+   "kicker": "9:40 p.m., July 13",
+   "value": 5,
+   "label": "boroughs dark, per PBS",
+   "tone": "red",
+   "source": "PBS American Experience, Blackout"
+  },
+  {
+   "type": "card",
+   "say": "TIME magazine says about nine million people in New York and its northern suburbs lost power. That's more people than live in most states. |In the middle of a heat *wave*.",
+   "lines": [
+    "9 million",
+    "*in the dark*"
+   ],
+   "source": "TIME, the 1977 blackout, 2015"
+  },
+  {
+   "type": "atlas",
+   "say": "At Shea Stadium, Wikipedia says, the Mets were playing the Cubs. The lights went out around nine thirty, in the bottom of the sixth. |The Mets were down two to *one*.",
+   "base": "world",
+   "view": [
+    -74.6,
+    40.35,
+    -73.3,
+    41.45
+   ],
+   "held": [
+    {
+     "pin": [
+      -73.98,
+      40.75
+     ],
+     "label": "Manhattan"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -73.846,
+      40.757
+     ],
+     "label": "Shea Stadium"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, New York City black",
+   "date": "9:30 p.m."
+  },
+  {
+   "type": "card",
+   "say": "That game didn't get finished until September sixteenth, Wikipedia says. The Cubs won, five to *two*.",
+   "lines": [
+    "Finished",
+    "*in September*"
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "At Shea, the game simply stopped, and the players and the fans waited in the dark. Out in the streets, though, it's a very different *story*.",
+   "lines": [
+    "A different",
+    "*story*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Underground, it was worse. Picture a packed train that's stopped dead between stations, with no lights and no air. Wikipedia says about |four thousand people had to be led out of the subway. And both LaGuardia and Kennedy airports shut down for about eight *hours*.",
+   "kicker": "Subway evacuations",
+   "value": 4000,
+   "label": "people led out, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "Now, New York had been here before. TIME says the nineteen sixty five blackout hit about twenty five million people, across New York, seven other states and two Canadian provinces. |And people remembered it for the way strangers helped each *other*.",
+   "lines": [
+    "1965:",
+    "*25 million*"
+   ],
+   "source": "TIME, the 1977 blackout, 2015"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, in some neighborhoods, things fell apart. |Chapter three. |The *night*.",
+   "number": 3,
+   "title": "The Night",
+   "line": "*July 13 to 14*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia points out one big difference from nineteen sixty five. That earlier blackout hit in the late afternoon, when shops were still open. |This one hit at night, with the stores already closed and the gates pulled down. And that's when things went *wrong*.",
+   "lines": [
+    "After",
+    "*dark*"
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that by the end of it, |one thousand six hundred sixteen stores had been damaged or *looted*.",
+   "kicker": "Stores damaged or looted",
+   "value": 1616,
+   "label": "per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "quote",
+   "say": "They set hundreds of fires and looted thousands of stores,",
+   "text": "They set hundreds of fires and looted thousands of stores,",
+   "by": "TIME magazine, July 1977",
+   "reader": "man",
+   "source": "TIME, the 1977 blackout, 2015"
+  },
+  {
+   "type": "stat",
+   "say": "The fire department, Wikipedia says, answered |one thousand thirty seven fires. Fourteen of them were big, multiple alarm *fires*.",
+   "kicker": "Fires, July 13 to 14",
+   "value": 1037,
+   "label": "fires answered, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "atlas",
+   "say": "Some of the worst was in Brooklyn. |Wikipedia says that in Bushwick, arson was rampant, and about twenty five fires were still burning the next *morning*.",
+   "base": "world",
+   "view": [
+    -74.6,
+    40.35,
+    -73.3,
+    41.45
+   ],
+   "held": [],
+   "steps": [
+    {
+     "view": [
+      -74.15,
+      40.55,
+      -73.75,
+      40.82
+     ]
+    },
+    {
+     "battle": [
+      -73.92,
+      40.69
+     ],
+     "label": "Bushwick",
+     "sub": "25 fires next morning"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, New York City black",
+   "date": "July 14, 1977"
+  },
+  {
+   "type": "photo",
+   "say": "This is a detail of the old R K O Bushwick theater, photographed a few years earlier. It's the same neighborhood where those fires burned, and it's one of the places that got hit the hardest that *night*.",
+   "item": "https://commons.wikimedia.org/wiki/File:BUILDING_DETAIL_OF_THE_RKO_BUSHWICK_THEATER_IN_BROOKLYN,_NEW_YORK_CITY._BROOKLYN_REMAINS_ONE_OF_AMERICA'S_BEST..._-_NARA_-_555918.jpg",
+   "caption": "RKO Bushwick Theater, Brooklyn, early 1970s",
+   "source": "EPA DOCUMERICA, National Archives, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "even the looters were being mugged.",
+   "text": "even the looters were being mugged.",
+   "by": "the New York Post, via TIME",
+   "reader": "man",
+   "source": "TIME, the 1977 blackout, 2015"
+  },
+  {
+   "type": "card",
+   "say": "That line tells you how chaotic the night got. It wasn't one riot in one place. It was hundreds of separate fires and break ins, across neighborhoods the police couldn't possibly cover all at *once*.",
+   "lines": [
+    "Everywhere",
+    "*at once*"
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "How many arrests? Even the sources don't agree. |One passage on Wikipedia, citing the New York Times, says three thousand seven hundred seventy six. |Another part of the same page says four thousand *five hundred*.",
+   "title": "Arrests, by source",
+   "items": [
+    {
+     "label": "NYT, via Wikipedia",
+     "value": 3776,
+     "tone": "red"
+    },
+    {
+     "label": "Wikipedia infobox",
+     "value": 4500,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says about five hundred fifty police officers were hurt. Three people died in fires. And it counts four *homicides*.",
+   "lines": [
+    "550",
+    "*officers hurt*"
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "And here's the hard part to picture. All of that happened in one night and the next day. PBS sums it up as twenty four hours. |That's it. Twenty four *hours*.",
+   "lines": [
+    "24",
+    "*hours*"
+   ],
+   "source": "PBS American Experience, Blackout"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the sun came up. And the lights still weren't on. |Chapter four. |The *morning after*.",
+   "number": 4,
+   "title": "Morning After",
+   "line": "*July 14, 1977*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Con Edison started bringing power back at ten twenty six p m on July thirteenth, less than an hour after the last lights went out. |But the whole city wasn't back until ten thirty nine the next *night*.",
+   "lines": [
+    "Back on,",
+    "*slowly*"
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "That's because a power grid isn't like a light switch. You can't just flip it back on. It came back piece by piece, and some neighborhoods waited all day in the *heat*.",
+   "lines": [
+    "Piece",
+    "*by piece*"
+   ]
+  },
+  {
+   "type": "quote",
+   "say": "a night of terror in many communities that have been wantonly looted and burned",
+   "text": "a night of terror in many communities that have been wantonly looted and burned",
+   "by": "Mayor Abe Beame, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "The mayor wasn't in a forgiving mood. Beame blamed the power company. Wikipedia says he called it gross negligence. |And Con Edison? It said the lightning wasn't its fault. It called the whole thing an act of *God*.",
+   "lines": [
+    "An act",
+    "*of God?*"
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "TIME put it on its cover on July twenty fifth, nineteen seventy seven, under the headline Night of Terror. |It said what a lot of people were thinking, after they'd watched whole blocks burn on the evening *news*.",
+   "lines": [
+    "Night of",
+    "*Terror*"
+   ],
+   "source": "TIME, the 1977 blackout, 2015"
+  },
+  {
+   "type": "photo",
+   "say": "And then, because it's New York, people simply went back to their lives, and back to work. Back down into stations like this one, at One Hundred Sixteenth Street, photographed the next *year*.",
+   "item": "https://commons.wikimedia.org/wiki/File:116th_Street_Subway_Station_1978.jpg",
+   "caption": "116th Street subway station, 1978",
+   "source": "David Sagarin, public domain, via Wikimedia Commons"
+  },
+  {
+   "type": "chapter",
+   "say": "So what did it all cost? |Chapter five. |The *bill*.",
+   "number": 5,
+   "title": "The Bill",
+   "line": "*1977 to 1978*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says a study for Congress put the damage at |a little over three hundred million *dollars*.",
+   "kicker": "Damage, per Congress",
+   "prefix": "$",
+   "value": 300,
+   "suffix": "M+",
+   "label": "per a congressional study",
+   "tone": "red",
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says the Carter administration sent the city more than eleven million dollars to help it *recover*.",
+   "lines": [
+    "$11 million",
+    "*in aid*"
+   ],
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "share",
+   "say": "Compare that aid to the damage, and |it's only about four *percent* of the three hundred million dollar bill.",
+   "title": "Federal aid vs damage",
+   "value": 4,
+   "label": "of the damage, roughly",
+   "tone": "gold",
+   "source": "Wikipedia, New York City blackout of 1977"
+  },
+  {
+   "type": "card",
+   "say": "A year later, PBS says, a special commission put out its report on the blackout. And it didn't pretend to have a neat answer. |The social costs, it said, are difficult to *measure*.",
+   "lines": [
+    "Hard",
+    "*to measure*"
+   ],
+   "source": "PBS American Experience, Blackout"
+  },
+  {
+   "type": "photo",
+   "say": "And the city itself? It came back, the way it always does. This is Lower Manhattan a few years before, a skyline that went completely dark that July *night*.",
+   "item": "https://commons.wikimedia.org/wiki/File:TOWERS_OF_THE_WORLD_TRADE_CENTER_IN_LOWER_MANHATTAN_SEEN_FROM_WEST_STREET_-_NARA_-_549301.jpg",
+   "caption": "Lower Manhattan, early 1970s",
+   "source": "EPA DOCUMERICA, National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So if you lived in New York that summer, you've probably never forgotten where you were when it went dark. |Twenty five hours. That's all it was. And it's a night the city still talks *about*.",
+   "lines": [
+    "Twenty five",
+    "*hours*"
+   ]
+  }
+ ]
+}

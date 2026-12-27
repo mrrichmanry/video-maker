@@ -178,6 +178,7 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 | episodes/2026-12-28-29.json | When Mortgages Hit 18%: The Man Who Broke Inflation | clean v1, economic history, Federal Reserve History x3 + Marketplace, 4 photos (PD, LOC), hook: stakes | rendering | | |
 | episodes/2026-12-28-30.json | Grenada 1983: The Invasion Most Americans Forgot | clean v1 + atlas maps (4), war, Wikipedia + Air Force history + Camp Lejeune + Military Times, 9 photos (DoD PD), hook: scene | rendering | | |
 | episodes/2026-12-28-31.json | The Cabbage Patch Riots: The Christmas America Lost Its Mind | clean v1 + atlas maps (5), pop culture/retail, Wikipedia x2 + History.com + KOMO News, 4 photos (CC BY, CC0, PD), no doll images (design copyright), hook: question; thumb cutout weak, redo with thumbnail variants | rendering | | |
+| episodes/2026-12-28-32.json | The Night New York Went Dark: The 1977 Blackout | clean v1 + atlas maps (3) + timeline, disaster/city, Wikipedia + PBS American Experience + TIME, 6 photos (EPA DOCUMERICA, NARA PD), arrests 3,776 vs 4,500 attributed, hook: number | rendering | | |
 
 ## Next ideas (Dec 25, Ryan)
 - After the planned list: mystery cases from any era. Lean toward disappearances, unexplained events and historical mysteries (D.B. Cooper, Roanoke, Dyatlov Pass, Mary Celeste type) over gory crimes. Same rules: real images only, sources, no accusations against living people.
