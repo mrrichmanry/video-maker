@@ -1,0 +1,555 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "The Edmund Fitzgerald: The Last Night on Lake Superior",
+ "description": "On November 10, 1975, the biggest ship ever lost on the Great Lakes went down in a Lake Superior gale with all 29 men, and no call for help. The last voyage on the map, the final radio words, the wreck in two pieces, the bell, and the theories that still divide investigators. Photos from the Army Corps of Engineers, Coast Guard and NTSB.",
+ "tags": [
+  "Edmund Fitzgerald",
+  "Lake Superior",
+  "shipwreck",
+  "Great Lakes",
+  "1975",
+  "Whitefish Point",
+  "maritime mystery",
+  "Michigan",
+  "November gale"
+ ],
+ "thumb": [
+  "NO CALL",
+  "*FOR HELP*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Edmund_Fitzgerald-USACE.jpg",
+ "links": [
+  {
+   "name": "MPR News: Edmund Fitzgerald's final moments remain a mystery",
+   "url": "https://www.mprnews.org/story/2026/11/10/more-than-half-a-century-later-edmund-fitzgeralds-final-moments-remain-a-mystery"
+  },
+  {
+   "name": "NOAA NWS Heritage: Tragedy on Lake Superior",
+   "url": "https://vlab.noaa.gov/web/nws-heritage/-/tragedy-on-lake-superior-the-wreckage-of-the-edmund-fitzgerald"
+  },
+  {
+   "name": "Wikipedia: SS Edmund Fitzgerald",
+   "url": "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "How does a ship longer than two football fields disappear in a few minutes, without sending a single call for *help*?",
+   "lines": [
+    "No call",
+    "*for help*"
+   ],
+   "source": "NOAA National Weather Service heritage, Edmund Fitzgerald"
+  },
+  {
+   "type": "photo",
+   "say": "This is the Edmund Fitzgerald. Wikipedia says that when she was launched, she was the biggest ship on the Great Lakes. |And she's still the biggest ever to sink *there*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Edmund_Fitzgerald_in_MacArthur_Lock.jpg",
+   "caption": "Edmund Fitzgerald in the MacArthur Lock",
+   "source": "U.S. Army Corps of Engineers, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "We are holding our own.",
+   "text": "We are holding our own.",
+   "by": "Capt. Ernest McSorley, last known words, Nov. 10, 1975",
+   "reader": "man",
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "title",
+   "say": "Those were the last words anyone's known to have heard from her. They weren't a goodbye. This is the story of the Edmund *Fitzgerald*.",
+   "text": "The Edmund Fitzgerald: The Last Night on Lake Superior",
+   "line": "November 9 to 10, 1975"
+  },
+  {
+   "type": "chapter",
+   "say": "First, the ship. |Chapter one. |The *ship*.",
+   "number": 1,
+   "title": "The Ship",
+   "line": "*1958 to 1975*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says she was launched on June seventh, nineteen fifty eight. And she was |seven hundred twenty nine feet long, from end to *end*.",
+   "kicker": "Launched June 7, 1958",
+   "value": 729,
+   "suffix": " ft",
+   "label": "long, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that when she was launched, she was the largest ship on the Great Lakes. She could carry about twenty six thousand long tons. She was a giant, even by Great Lakes *standards*.",
+   "lines": [
+    "A Great Lakes",
+    "*giant*"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "photo",
+   "say": "Her job was hauling iron ore across the lakes to the steel mills. This Coast Guard photo shows her heading upbound, riding high and *empty*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SS_Edmund_Fitzgerald_Upbound_%26_In_Ballast_-_Coast_Guard.jpg",
+   "caption": "Edmund Fitzgerald, upbound and in ballast",
+   "source": "U.S. Coast Guard, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Her captain on that last trip was Ernest McSorley, and he's the one you'll hear about on the radio that night. Wikipedia says he was sixty three years *old*.",
+   "lines": [
+    "Captain",
+    "*McSorley*"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "atlas",
+   "say": "On November ninth, nineteen seventy five, Wikipedia says, she left Superior, Wisconsin, at two fifteen in the afternoon. |She was headed for a steel mill near *Detroit*.",
+   "base": "world",
+   "view": [
+    -93.5,
+    41.0,
+    -75.5,
+    49.5
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -92.1,
+      46.72
+     ],
+     "label": "Superior, Wisconsin",
+     "sub": "2:15 p.m., Nov. 9"
+    },
+    {
+     "pin": [
+      -83.05,
+      42.33
+     ],
+     "label": "Detroit",
+     "sub": "Destination"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, SS Edmund Fitzgeral",
+   "date": "November 9, 1975"
+  },
+  {
+   "type": "stat",
+   "say": "Her cargo, Wikipedia says, was |twenty six thousand one hundred sixteen long tons of taconite, little pellets of iron *ore*.",
+   "kicker": "Cargo, November 1975",
+   "value": 26116,
+   "label": "long tons of taconite ore",
+   "tone": "ink",
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "photo",
+   "say": "And she wasn't alone. Another freighter, the Arthur M. Anderson, sailed along with her for part of the trip. This is the Anderson, years later. |Its captain was Bernie *Cooper*.",
+   "item": "https://commons.wikimedia.org/wiki/File:ARTHUR_M._ANDERSON_-_1.jpg",
+   "caption": "Arthur M. Anderson, years later",
+   "source": "Gary Todd, CC0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "So that's the setup. Two big freighters, a full load of iron ore, and a long way to go across the biggest of the Great Lakes. |Nobody aboard had any idea what was *coming*.",
+   "lines": [
+    "Nobody",
+    "*knew*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And then the weather turned, the way it does on Lake Superior in November. |Chapter two. |The *gale*.",
+   "number": 2,
+   "title": "The Gale",
+   "line": "*November 10, 1975*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "NOAA says a strong autumn storm was tracking from the middle of the country right across the Great Lakes. The two ships were heading straight into it, and there wasn't much they could do about *it*.",
+   "lines": [
+    "Into",
+    "*the storm*"
+   ],
+   "source": "NOAA National Weather Service heritage, Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "By one in the morning on November tenth, Wikipedia says, the Fitzgerald was reporting winds of fifty two knots and ten foot waves. |And it was only going to get *worse*.",
+   "lines": [
+    "52 knots",
+    "*at 1 a.m.*"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "bars",
+   "say": "How big were the waves? It depends on the source. |NOAA says ship reports had almost twenty feet. |A later study, MPR says, found over twenty five. |And the Anderson reported rogue waves up to thirty five *feet*.",
+   "title": "Wave heights, feet, by source",
+   "items": [
+    {
+     "label": "NOAA ship reports",
+     "value": 20,
+     "tone": "teal"
+    },
+    {
+     "label": "2006 reanalysis",
+     "value": 25,
+     "tone": "gold"
+    },
+    {
+     "label": "Anderson, rogue waves",
+     "value": 35,
+     "tone": "red"
+    }
+   ],
+   "source": "NOAA, MPR News and Wikipedia"
+  },
+  {
+   "type": "photo",
+   "say": "This is Lake Superior in a November storm, in a National Park Service photo from another year. MPR says storms that strong hit eastern Lake Superior every two to six years, on *average*.",
+   "item": "https://commons.wikimedia.org/wiki/File:November_storm_at_Miners_Castle_(a355b103-cca0-4ea3-a088-b514f0dcaadb).JPG",
+   "caption": "Lake Superior in a November storm",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Then, at three thirty that afternoon, McSorley radioed bad news, Wikipedia says. |The ship was taking on water. |It had lost two vent covers and a fence railing. |And later, its radar *failed*.",
+   "title": "3:30 p.m., November 10",
+   "points": [
+    "Taking on water",
+    "Vent covers and a railing lost",
+    "Radar fails"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "Without radar, in the dark, in a storm, the Fitzgerald was in a much tougher spot. MPR says McSorley also told Cooper the ship had a list, leaning to one *side*.",
+   "lines": [
+    "Leaning",
+    "*to one side*"
+   ],
+   "source": "MPR News, Edmund Fitzgerald, November 2026"
+  },
+  {
+   "type": "card",
+   "say": "Think about what that means for the twenty nine men on board. A ship that's leaning, taking on water, with no radar, in waves taller than a house. |And it's still a long way from the safety of the *bay*.",
+   "lines": [
+    "Still",
+    "*a long way*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the Anderson logged sustained winds of |fifty eight knots at four fifty two that afternoon. A later weather study, MPR says, found local winds over sixty *knots*.",
+   "kicker": "The Anderson, 4:52 p.m.",
+   "value": 58,
+   "suffix": " kt",
+   "label": "sustained winds, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia and MPR News"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, just after seven o'clock, the Fitzgerald went quiet. It didn't fade out. It just stopped. |Chapter three. |The *last call*.",
+   "number": 3,
+   "title": "The Last Call",
+   "line": "*About 7:10 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "MPR says that around seven p m, the Anderson radioed over and asked the Fitzgerald how it was doing. And McSorley answered with the words that became *famous*.",
+   "lines": [
+    "How are",
+    "*you doing?*"
+   ],
+   "source": "MPR News, Edmund Fitzgerald, November 2026"
+  },
+  {
+   "type": "quote",
+   "say": "We are holding our own.",
+   "text": "We are holding our own.",
+   "by": "Capt. Ernest McSorley, via MPR News",
+   "reader": "man",
+   "source": "MPR News, Edmund Fitzgerald, November 2026"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that was about seven ten p m.  And then nothing. No distress signal. No mayday. NOAA says the crew never sent a call for *help*.",
+   "lines": [
+    "Then,",
+    "*nothing*"
+   ],
+   "source": "Wikipedia and NOAA"
+  },
+  {
+   "type": "atlas",
+   "say": "The Fitzgerald sank in Canadian waters, Wikipedia says, about seventeen miles from Whitefish Bay. |MPR puts it about thirty five miles northwest of Sault Sainte *Marie*.",
+   "base": "world",
+   "view": [
+    -93.0,
+    45.6,
+    -83.6,
+    49.4
+   ],
+   "held": [
+    {
+     "pin": [
+      -84.35,
+      46.5
+     ],
+     "label": "Sault Ste. Marie"
+    }
+   ],
+   "steps": [
+    {
+     "view": [
+      -86.6,
+      46.2,
+      -84.0,
+      47.6
+     ]
+    },
+    {
+     "battle": [
+      -85.11,
+      46.99
+     ],
+     "label": "Edmund Fitzgerald",
+     "sub": "About 7:10 p.m."
+    },
+    {
+     "pin": [
+      -84.96,
+      46.77
+     ],
+     "label": "Whitefish Point"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia and MPR News",
+   "date": "November 10, 1975"
+  },
+  {
+   "type": "photo",
+   "say": "Whitefish Point Light, on the shore nearby. The wreck lies only about seventeen miles from *here*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Whitefish_Point_Light.jpg",
+   "caption": "Whitefish Point Light, Michigan",
+   "source": "U.S. Coast Guard, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says she went down in about |five hundred thirty feet of *water*.",
+   "kicker": "Depth of the wreck",
+   "value": 530,
+   "suffix": " ft",
+   "label": "of water, per Wikipedia",
+   "tone": "ink",
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "All twenty nine men on board died. Wikipedia says none of their bodies were ever recovered. They're still down there, with the *ship*.",
+   "lines": [
+    "29",
+    "*men*"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "NOAA says that at the time, it was the worst disaster on the Great Lakes in almost ten years. And the next day, MPR talked to a former ship engineer, Erling Hansen, about what investigators would *find*.",
+   "lines": [
+    "The next",
+    "*day*"
+   ],
+   "source": "NOAA and MPR News"
+  },
+  {
+   "type": "quote",
+   "say": "nothing there that can help you. Not a thing, not a thing.",
+   "text": "nothing there that can help you. Not a thing, not a thing.",
+   "by": "Erling Hansen, former ship engineer, to MPR, 1975",
+   "reader": "man",
+   "source": "MPR News, Edmund Fitzgerald, November 2026"
+  },
+  {
+   "type": "chapter",
+   "say": "Days later, someone found her, deep under the lake, right where she'd gone down. |Chapter four. |The *wreck*.",
+   "number": 4,
+   "title": "The Wreck",
+   "line": "*1975 to 1995*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says a U S Navy P three Orion plane, flown by Lieutenant George Conner, found the wreck on November fourteenth, nineteen seventy five, using a magnetic anomaly detector. That's gear built to hunt *submarines*.",
+   "lines": [
+    "Found by",
+    "*a Navy plane*"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't easy to find, and nobody expected it to be. The lake there is deep and cold, and the wreck was lying more than five hundred feet down. |But once they had it, they could finally go take a *look*.",
+   "lines": [
+    "Finally,",
+    "*a look*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen seventy six, the Navy sent a robot submersible down. Wikipedia says it was called CURV three. This N T S B drawing shows what it found. |The ship was in two big pieces, about a hundred seventy feet *apart*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Edmond_Fitzgerald_relative_position_of_wreck.jpg",
+   "caption": "NTSB drawing of the wreck",
+   "source": "NTSB, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This is one of the Fitzgerald's lifeboats. Today it's on display in a museum, a reminder of a ship that went down too fast for anyone to use *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Edmund_Fitzgerald_Lifeboat.jpg",
+   "caption": "An Edmund Fitzgerald lifeboat",
+   "source": "James Lefevre, public domain, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "And on July fourth, nineteen ninety five, Wikipedia says, divers brought up the ship's bell. A replica was left behind, to mark the *wreck*.",
+   "lines": [
+    "The",
+    "*bell*"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "photo",
+   "say": "This is that bell, on display today. With no bodies ever recovered, it's one of the few pieces of the Fitzgerald that people can actually *see*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bell_from_the_SS_Edmund_Fitzgerald_(36255067084).jpg",
+   "caption": "The bell of the Edmund Fitzgerald",
+   "source": "Deb Nystrom, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "chapter",
+   "say": "So what actually sank her? It's been more than fifty years, and people still can't agree. |Chapter five. |The *mystery*.",
+   "number": 5,
+   "title": "The Mystery",
+   "line": "*1977 to today*",
+   "mood": "slow"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia lists the main theories. |The Coast Guard said water seeped in slowly through hatch covers that didn't seal. |The N T S B said hatch covers collapsed under giant waves. |And others say she scraped a shoal, a shallow reef, and was damaged *underneath*.",
+   "title": "What sank the Fitzgerald?",
+   "points": [
+    "Leaky hatch covers (Coast Guard)",
+    "Collapsed hatch covers (NTSB)",
+    "Scraped a shallow shoal"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "quote",
+   "say": "the most probable cause of the sinking was the loss of buoyancy resulting from massive flooding of the cargo hold.",
+   "text": "the most probable cause of the sinking was the loss of buoyancy resulting from massive flooding of the cargo hold.",
+   "by": "U.S. Coast Guard Marine Board, via MPR News",
+   "reader": "man",
+   "source": "MPR News, Edmund Fitzgerald, November 2026"
+  },
+  {
+   "type": "stat",
+   "say": "There's another idea too, and it's a scary one. Wikipedia says a group of rogue waves, nicknamed the three sisters, was reported near the ship right around the time it sank. |Three huge waves, one right after *another*.",
+   "kicker": "The three sisters",
+   "value": 3,
+   "label": "rogue waves, reported nearby",
+   "tone": "red",
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "And some experts, Wikipedia says, think the hull itself was weakened by welding problems, and that the Fitzgerald broke apart on the surface, before it ever hit *bottom*.",
+   "lines": [
+    "Broke apart",
+    "*on the surface?*"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "And the weather itself got a second look. MPR says a two thousand six study by weather service and NOAA scientists found the Fitzgerald sank right at the storm's peak. Six hours earlier or later, and it might have missed the *worst*.",
+   "lines": [
+    "Six hours",
+    "*either way*"
+   ],
+   "source": "MPR News, Edmund Fitzgerald, November 2026"
+  },
+  {
+   "type": "quote",
+   "say": "little sense that two storm systems were about to collide overhead.",
+   "text": "little sense that two storm systems were about to collide overhead.",
+   "by": "author John U. Bacon, on the crew, via MPR",
+   "reader": "man",
+   "source": "MPR News, Edmund Fitzgerald, November 2026"
+  },
+  {
+   "type": "timeline",
+   "say": "And the lakes changed after that night. |Before nineteen seventy five, NOAA says, ships traded weather reports by voice radio. |By nineteen seventy nine, eight buoys measured wind and waves on the lakes. |And that grew into a network along the *coast*.",
+   "title": "After the Fitzgerald",
+   "events": [
+    {
+     "year": "Before",
+     "text": "Voice radio reports"
+    },
+    {
+     "year": "1979",
+     "text": "Eight data buoys"
+    },
+    {
+     "year": "Later",
+     "text": "Coastal weather network"
+    }
+   ],
+   "source": "NOAA National Weather Service heritage, Edmund Fitzgerald"
+  },
+  {
+   "type": "card",
+   "say": "The story spread far beyond the lakes, and it's never really gone away. Wikipedia says Gordon Lightfoot's ballad about the wreck came out in nineteen seventy six. He'd been inspired by a Newsweek article published two weeks after the *sinking*.",
+   "lines": [
+    "The",
+    "*ballad*"
+   ],
+   "source": "Wikipedia, SS Edmund Fitzgerald"
+  },
+  {
+   "type": "photo",
+   "say": "This is the N T S B's map of her last course across the lake. The line ends where the wreck lies, just short of safer *water*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Edmund_Fitzgerald_Trackline.jpg",
+   "caption": "NTSB trackline of the last voyage",
+   "source": "NTSB, public domain"
+  },
+  {
+   "type": "card",
+   "say": "MPR quotes Ruth Hudson, whose only child, Bruce, was a twenty two year old deckhand on the ship. Her words still sum it up. |Only thirty know, she said. Twenty nine men and God. And nobody's *talking*.",
+   "lines": [
+    "Only",
+    "*thirty know*"
+   ],
+   "source": "MPR News, Edmund Fitzgerald, November 2026"
+  },
+  {
+   "type": "card",
+   "say": "That's the Edmund Fitzgerald. The biggest ship ever lost on the Great Lakes, twenty nine men who didn't come home, and a question nobody's been able to fully *answer*.",
+   "lines": [
+    "Still",
+    "*unanswered*"
+   ]
+  }
+ ]
+}
