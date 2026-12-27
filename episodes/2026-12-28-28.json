@@ -1,0 +1,580 @@
+{
+ "style": "clean",
+ "hook": "flashforward",
+ "title": "Who Shot J.R.? The Cliffhanger That Stopped America",
+ "description": "On March 21, 1980, Dallas ended its season with J.R. Ewing shot in his office. For eight months America asked who did it: T-shirts, betting odds, a joke from President Carter, a question from the Queen Mother, and Larry Hagman's contract fight. Then, on November 21, 1980, about 83 million Americans tuned in.",
+ "tags": [
+  "Dallas",
+  "Who shot JR",
+  "J.R. Ewing",
+  "Larry Hagman",
+  "1980",
+  "TV history",
+  "80s nostalgia",
+  "cliffhanger",
+  "CBS"
+ ],
+ "thumb": [
+  "WHO SHOT",
+  "*J.R.?*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Larry_Hagman_1973.JPG",
+ "links": [
+  {
+   "name": "History.com: Millions tune in to find out who shot J.R.",
+   "url": "https://www.history.com/this-day-in-history/november-21/millions-tune-in-to-find-out-who-shot-j-r"
+  },
+  {
+   "name": "History.com: Famous Dallas cliffhanger airs",
+   "url": "https://www.history.com/this-day-in-history/march-21/famous-dallas-cliffhanger-airs"
+  },
+  {
+   "name": "CBS News: When we finally found out who shot J.R.",
+   "url": "https://www.cbsnews.com/news/when-we-finally-found-out-who-shot-jr"
+  },
+  {
+   "name": "Wikipedia: Who shot J.R.?",
+   "url": "https://en.wikipedia.org/wiki/Who_shot_J.R.%3F"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Friday night, November twenty first, nineteen eighty. CBS News says America sat down in front of the TV, and Wikipedia puts the audience at about |eighty three million *people*.",
+   "kicker": "Friday, Nov. 21, 1980",
+   "value": 83,
+   "suffix": "M",
+   "label": "Americans watching, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just America. History dot com and CBS News both say about three hundred fifty million people tuned in, all over the *world*.",
+   "lines": [
+    "350 million",
+    "*worldwide*"
+   ],
+   "source": "History.com, millions tune in, Nov. 21, 1980"
+  },
+  {
+   "type": "card",
+   "say": "All of them were waiting for the answer to one question. Just one. A question they'd been asking for eight months. |Who shot *J R*?",
+   "lines": [
+    "Who shot",
+    "*J.R.?*"
+   ],
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the cliffhanger that stopped the country. |And the man everybody loved to *hate*.",
+   "text": "Who Shot J.R.? The Cliffhanger That Stopped America",
+   "line": "March to November 1980"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you've got to meet the man. And you're not going to like him. |Chapter one. |*J R*.",
+   "number": 1,
+   "title": "J.R.",
+   "line": "*1978 to 1980*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says CBS started Dallas in nineteen seventy eight, with just five episodes. Nobody knew it'd become a prime time soap opera that ran for twelve more *seasons*.",
+   "lines": [
+    "Just five",
+    "*episodes*"
+   ],
+   "source": "History.com, famous Dallas cliffhanger airs"
+  },
+  {
+   "type": "card",
+   "say": "It did so well it got its own spin off. History dot com says Knots Landing started in December nineteen seventy nine, and kept going all the way to nineteen ninety *three*.",
+   "lines": [
+    "Knots",
+    "*Landing*"
+   ],
+   "source": "History.com, millions tune in, Nov. 21, 1980"
+  },
+  {
+   "type": "photo",
+   "say": "The Ewings lived on a big Texas ranch called Southfork. The real house is in Parker, Texas, just north of Dallas. And the Library of Congress says two runs of the show were filmed right *there*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Main_house_at_Southfork_Ranch_in_Parker,_Texas,_north_of_Dallas,_where_two_runs_of_the_popular_TV_show_%22Dallas%22_were_filmed_LCCN2015631260.tif",
+   "caption": "Southfork Ranch, Parker, Texas",
+   "source": "Carol M. Highsmith, Library of Congress"
+  },
+  {
+   "type": "atlas",
+   "say": "Here's where that is. |Parker, Texas, out past the north side of *Dallas*.",
+   "base": "world",
+   "view": [
+    -100.5,
+    30.5,
+    -93,
+    35.5
+   ],
+   "steps": [
+    {
+     "pin": [
+      -96.62,
+      33.06
+     ],
+     "label": "Southfork, Parker"
+    }
+   ],
+   "held": [
+    {
+     "pin": [
+      -96.8,
+      32.78
+     ],
+     "label": "Dallas"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Library of Congress",
+   "date": "Dallas, the show"
+  },
+  {
+   "type": "photo",
+   "say": "And at the center of it all was J R Ewing, the oil man. He was played by Larry Hagman. Here he is, a few years before Dallas, in an A B C *photo*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Larry_Hagman_1973.JPG",
+   "caption": "Larry Hagman in 1973",
+   "source": "ABC Television, public domain"
+  },
+  {
+   "type": "card",
+   "say": "History dot com names the rest of the family you'd know. Patrick Duffy played J R's brother, Bobby, the good one. And Victoria Principal played Bobby's wife, *Pam*.",
+   "lines": [
+    "Bobby",
+    "*and Pam*"
+   ],
+   "source": "History.com, millions tune in, Nov. 21, 1980"
+  },
+  {
+   "type": "card",
+   "say": "J R lied. He cheated. He went after his own family, and he smiled while he did it. And people couldn't stop watching. Week after week. |Hagman himself told CBS News why he thought it *worked*.",
+   "lines": [
+    "Lied,",
+    "*cheated*"
+   ],
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "quote",
+   "say": "Everybody had a jerk like this in their family, a father or a cousin, uncle or somebody like that.",
+   "text": "Everybody had a jerk like this in their family, a father or a cousin, uncle or somebody like that.",
+   "by": "Larry Hagman, to CBS News",
+   "reader": "man",
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "card",
+   "say": "CBS News says that in the spring of nineteen eighty, the network decided to keep Dallas going. And the writers needed a way to end the season, big. |Hagman said the idea was simple. Shoot him, and figure it out *later*.",
+   "lines": [
+    "Shoot him",
+    "*first*"
+   ],
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "chapter",
+   "say": "And on a Friday night in March, that's exactly what they did. |Chapter two. |*Bang*.",
+   "number": 2,
+   "title": "Bang",
+   "line": "*March 21, 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The episode was called A House Divided. It aired on March twenty first, nineteen eighty. |Wikipedia says that in the very last scene, J R gets shot. CBS News says it happened in his *office*.",
+   "lines": [
+    "A House",
+    "*Divided*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "stat",
+   "say": "You never see who pulls the trigger. Wikipedia says the person who did it stays out of sight. And J R is hit |twice. Then the screen goes *dark*.",
+   "kicker": "A House Divided",
+   "value": 2,
+   "label": "shots, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "card",
+   "say": "That was it. Roll the credits. Good night, everybody. See you in a few months. History dot com calls it one of television's most famous cliffhangers. |And the next new episode wasn't coming until the *fall*.",
+   "lines": [
+    "See you",
+    "*in the fall*"
+   ],
+   "source": "History.com, famous Dallas cliffhanger airs"
+  },
+  {
+   "type": "photo",
+   "say": "And down in Texas, at Southfork, it was a long, quiet summer. |For everybody but the people trying to figure it *out*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Silhouetted_bull_at_Southfork_Ranch_in_Parker,_Texas,_north_of_Dallas,_where_two_runs_of_the_popular_TV_show_%22Dallas%22_were_filmed_LCCN2015631267.tif",
+   "caption": "Southfork Ranch, Parker, Texas",
+   "source": "Carol M. Highsmith, Library of Congress"
+  },
+  {
+   "type": "chapter",
+   "say": "Because that's all anybody talked about. Anywhere. |Chapter three. |The summer of *J R*.",
+   "number": 3,
+   "title": "Summer of J.R.",
+   "line": "*Summer 1980*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says the question became a national catchphrase that summer, and it's easy to see why. |Who shot J R? You heard it at work. At the barber shop. On the *news*.",
+   "lines": [
+    "A national",
+    "*catchphrase*"
+   ],
+   "source": "History.com, famous Dallas cliffhanger airs"
+  },
+  {
+   "type": "card",
+   "say": "And people didn't just say it. They wore it. Wikipedia says T shirts that said Who shot J R were everywhere. And so were shirts that said, |I shot J *R*.",
+   "lines": [
+    "I shot",
+    "*J.R.*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "list",
+   "say": "Bookmakers took bets, Wikipedia says, in America, Canada and Europe. |A rancher named Dusty Farlow started as the favorite. |His wife, Sue Ellen, started at twenty five to one. |And J R himself? Twenty to *one*.",
+   "title": "The early odds",
+   "points": [
+    "Dusty Farlow: 6 to 4",
+    "Sue Ellen: 25 to 1",
+    "J.R. himself: 20 to 1"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "card",
+   "say": "Then, in the story, Sue Ellen's fingerprints turned up on the gun, Wikipedia says. And her odds dropped to three to one. |So did the odds on her sister, *Kristin*.",
+   "lines": [
+    "Fingerprints",
+    "*on the gun*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Kristin had actually started at four to one, the second favorite. And J R himself? His odds slipped to fifteen to one. |People really thought he might have done it to *himself*.",
+   "lines": [
+    "J.R.",
+    "*himself?*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "quote",
+   "say": "I came to Dallas to find out confidentially who shot J.R.,",
+   "text": "I came to Dallas to find out confidentially who shot J.R.,",
+   "by": "President Jimmy Carter, 1980, via CBS News",
+   "reader": "man",
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "card",
+   "say": "Carter even joked about it in public. CBS News says that if somebody told him who did it, he'd have no trouble paying for his whole *campaign*.",
+   "lines": [
+    "Paying for",
+    "*the campaign*"
+   ],
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "card",
+   "say": "It went all the way across the ocean, to the royal family. Wikipedia says Britain's Queen Mother asked Hagman herself who'd shot J *R*.",
+   "lines": [
+    "The Queen",
+    "*Mother asks*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "quote",
+   "say": "I wouldn't say, not even to you, Your Majesty.",
+   "text": "I wouldn't say, not even to you, Your Majesty.",
+   "by": "Larry Hagman, to the Queen Mother, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "card",
+   "say": "So that's where things stood. A President joking about it, a Queen asking about it, and bookies taking bets on it. |All over a man who wasn't even *real*.",
+   "lines": [
+    "Not even",
+    "*real*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "But behind the scenes, J R's got a problem of his own. And it's about money. |Chapter four. |The *holdout*.",
+   "number": 4,
+   "title": "The Holdout",
+   "line": "*Summer 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Hagman knew exactly what he was worth now. Everybody did. Wikipedia says he wanted a raise. |And CBS reportedly got ready to replace *him*.",
+   "lines": [
+    "He wants",
+    "*a raise*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "atlas",
+   "say": "CBS News says that during the fight, Hagman left Los Angeles, |and flew to London. And he threatened not to come *back*.",
+   "base": "world",
+   "view": [
+    -130,
+    20,
+    15,
+    62
+   ],
+   "steps": [
+    {
+     "pin": [
+      -118.24,
+      34.05
+     ],
+     "label": "Los Angeles"
+    },
+    {
+     "arrow": [
+      [
+       -118.24,
+       34.05
+      ],
+      [
+       -60,
+       55
+      ],
+      [
+       -0.13,
+       51.5
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "held": [],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. CBS News",
+   "date": "1980"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says filming for the new season started in June nineteen eighty, without him. |Just think about that. The show's biggest mystery, and its biggest star wasn't *there*.",
+   "lines": [
+    "Filming,",
+    "*without J.R.*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "stat",
+   "say": "It didn't last long. Ten days later, Wikipedia says, he was back on the set. With a new contract worth |one hundred thousand dollars an episode. Plus a cut of all those T *shirts*.",
+   "kicker": "Hagman's new deal",
+   "prefix": "$",
+   "value": 100000,
+   "label": "per episode, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "photo",
+   "say": "And the man everybody loved to hate got the last laugh. |At least, on his *paycheck*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Larry_Hagman_1983.jpg",
+   "caption": "Larry Hagman in 1983",
+   "source": "Rob Bogaerts, Anefo, CC0"
+  },
+  {
+   "type": "card",
+   "say": "Then came another delay. Wikipedia says a writers' strike that July pushed most new shows back about eight weeks. History dot com says it was an actors' strike. |Either way, the wait got *longer*.",
+   "lines": [
+    "The wait",
+    "*gets longer*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "list",
+   "say": "So think about where CBS was that summer. |It had the biggest mystery on TV. |It had a star who'd walked out, and then come back. |And now it couldn't even get the new episodes on the air. Not yet. It'd have to *wait*.",
+   "title": "CBS, summer 1980",
+   "points": [
+    "The biggest mystery on TV",
+    "A star who walked out, then came back",
+    "A strike holding up the episodes"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "card",
+   "say": "And the show guarded its secret like it was a gold bar. Wikipedia says every actor, and every member of the crew, Hagman included, was filmed shooting J R. |So nobody on the set could tell who was the real *one*.",
+   "lines": [
+    "Everybody",
+    "*shoots J.R.*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "chapter",
+   "say": "Finally, the night came. And the country was ready. |Chapter five. |Who done *it*?",
+   "number": 5,
+   "title": "Who Done It?",
+   "line": "*November 21, 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The episode was called Who Done It. It aired on Friday, November twenty first, nineteen eighty, CBS News says. |About eight months after the *shot*.",
+   "lines": [
+    "Eight months",
+    "*later*"
+   ],
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "share",
+   "say": "Wikipedia says the episode got a seventy six share. That means that of all the TVs turned on in America that night, |about three out of every four were watching *Dallas*.",
+   "title": "TVs in use, Nov. 21, 1980",
+   "value": 76,
+   "label": "were watching Dallas, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "stat",
+   "say": "And the Nielsen rating, Wikipedia says, was fifty three point three. That means more than half of all the homes in America with a TV were |tuned in to that one *episode*.",
+   "kicker": "Nielsen, Nov. 21, 1980",
+   "value": 53.3,
+   "decimals": 1,
+   "label": "rating, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "card",
+   "say": "And the answer was, it wasn't Sue Ellen. It wasn't Dusty. And it wasn't J R himself. |History dot com says it was Kristin Shepard. J R's sister in law, and his former *mistress*.",
+   "lines": [
+    "Kristin",
+    "*Shepard*"
+   ],
+   "source": "History.com, millions tune in, Nov. 21, 1980"
+  },
+  {
+   "type": "card",
+   "say": "Kristin was played by the actress Mary Crosby. And Wikipedia says J R didn't even press charges. Because Kristin said she was pregnant, |with his *child*.",
+   "lines": [
+    "No",
+    "*charges*"
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "quote",
+   "say": "Being the one who shot J.R. made me a trivia question.",
+   "text": "Being the one who shot J.R. made me a trivia question.",
+   "by": "Mary Crosby, to CBS News",
+   "reader": "woman",
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "card",
+   "say": "Crosby told CBS News her favorite comment came from a fan, right after the reveal. |You should have shot *lower*.",
+   "lines": [
+    "Shoulda",
+    "*shot lower*"
+   ],
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "quote",
+   "say": "I say he ruined my reputation, but then he made me an honorable woman, because he walked me down the aisle.",
+   "text": "I say he ruined my reputation, but then he made me an honorable woman, because he walked me down the aisle.",
+   "by": "Mary Crosby, on Larry Hagman, to CBS News",
+   "reader": "woman",
+   "source": "CBS News, when we finally found out who shot J.R."
+  },
+  {
+   "type": "timeline",
+   "say": "Wikipedia says it was the most watched episode in American TV history at the time. |It beat the Fugitive finale, from nineteen sixty seven. |And it held on until the last M A S H, in nineteen eighty *three*.",
+   "title": "The record",
+   "events": [
+    {
+     "year": "1967",
+     "text": "The Fugitive finale"
+    },
+    {
+     "year": "1980",
+     "text": "Who Done It?"
+    },
+    {
+     "year": "1983",
+     "text": "the M*A*S*H finale"
+    }
+   ],
+   "source": "Wikipedia, Who shot J.R.?"
+  },
+  {
+   "type": "card",
+   "say": "And Dallas wasn't done with surprises. History dot com says that in September nineteen eighty six, fans found out a whole season, the one where Bobby died, |had been Pam's *dream*.",
+   "lines": [
+    "It was",
+    "*a dream*"
+   ],
+   "source": "History.com, millions tune in, Nov. 21, 1980"
+  },
+  {
+   "type": "photo",
+   "say": "And Southfork is still standing, out in Parker. The house where the Ewings fought it out for all those *years*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SouthForkFront.jpg",
+   "caption": "Southfork Ranch today",
+   "source": "Wikimedia Commons, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The last new episode of Dallas aired on May third, nineteen ninety one, History dot com says. |Thirteen seasons, counting that first short one. And one question everybody *remembers*.",
+   "lines": [
+    "May 3,",
+    "*1991*"
+   ],
+   "source": "History.com, famous Dallas cliffhanger airs"
+  },
+  {
+   "type": "photo",
+   "say": "And Larry Hagman? He'd keep playing J R for years, until the show finally ended. And the ranch became a place fans could go and *see*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Southfork_Ranch-05.jpg",
+   "caption": "The road into Southfork Ranch",
+   "source": "Priwo, public domain, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "It's funny, when you think about it. The show was about oil, money and a family that couldn't stand each other. |But what people remember is two gunshots, and eight months of *guessing*.",
+   "lines": [
+    "Eight months",
+    "*of guessing*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "So if you were one of those eighty three million people, sitting on the couch that night, now you know. You weren't the only one who stayed home that Friday night. |The whole country *did*.",
+   "lines": [
+    "The whole",
+    "*country*"
+   ]
+  }
+ ]
+}
