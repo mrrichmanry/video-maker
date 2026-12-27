@@ -1,0 +1,623 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "The Cabbage Patch Riots: The Christmas America Lost Its Mind",
+ "description": "In late 1983, about 1,000 shoppers rushed one Zayre store in Pennsylvania and its 240 dolls were gone in 30 minutes. How Xavier Roberts' Babyland General Hospital, Coleco and a shortage turned Cabbage Patch Kids into the riots of Christmas 1983, from a baseball bat in Wilkes-Barre to a fake bomber drop in Milwaukee.",
+ "tags": [
+  "Cabbage Patch Kids",
+  "Cabbage Patch riots",
+  "1983",
+  "Christmas",
+  "toys",
+  "80s nostalgia",
+  "Coleco",
+  "retail history",
+  "holiday shopping"
+ ],
+ "thumb": [
+  "CHRISTMAS",
+  "*RIOTS*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Babyland_General_Hospital_(447680534).jpg",
+ "links": [
+  {
+   "name": "History.com: The Cabbage Patch doll craze of 1983",
+   "url": "https://www.history.com/articles/cabbage-patch-doll-craze-1983"
+  },
+  {
+   "name": "KOMO News: Reliving the Cabbage Patch doll craze of 1983",
+   "url": "https://komonews.com/news/nation-world/reliving-the-cabbage-patch-doll-craze-of-1983-zayre-walmart-dolls-mob-coleco-christmas-new-york"
+  },
+  {
+   "name": "Wikipedia: Cabbage Patch Kids",
+   "url": "https://en.wikipedia.org/wiki/Cabbage_Patch_Kids"
+  },
+  {
+   "name": "Wikipedia: Cabbage Patch riots",
+   "url": "https://en.wikipedia.org/wiki/Cabbage_Patch_riots"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "What would you do to get your kid the one toy they wanted for Christmas? |Stand in line all night? Push a stranger? |In nineteen eighty three, a lot of Americans found *out*.",
+   "lines": [
+    "What would",
+    "*you do?*"
+   ],
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "stat",
+   "say": "History dot com says that at one Zayre store in Pennsylvania, about one thousand people rushed in at once. And the store's two hundred forty dolls were gone in |thirty *minutes*.",
+   "kicker": "Wilkes-Barre, Pa., 1983",
+   "value": 30,
+   "label": "minutes to sell out, per History.com",
+   "tone": "red",
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "card",
+   "say": "People got hurt. Over a soft little doll that came with its own birth certificate. |Wikipedia calls them the Cabbage Patch *riots*.",
+   "lines": [
+    "The Cabbage",
+    "*Patch riots*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Cabbage Patch Kids, and the Christmas America lost its *mind*.",
+   "text": "The Cabbage Patch Riots: The Christmas America Lost Its Mind",
+   "line": "1977 to 1985"
+  },
+  {
+   "type": "chapter",
+   "say": "It started in a small town in north Georgia, a long way from any big city. |Chapter one. |The *hospital*.",
+   "number": 1,
+   "title": "The Hospital",
+   "line": "*1976 to 1982*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says a Georgia man named Xavier Roberts started out in nineteen seventy six reselling handmade dolls made by a Kentucky artist, Martha Nelson Thomas. |She called them Doll *Babies*.",
+   "lines": [
+    "Doll",
+    "*Babies*"
+   ],
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "card",
+   "say": "Then he'd make his own. And they'd be different. Wikipedia says the first ones, called Little People Originals, came in nineteen seventy eight. |And Roberts started a company called Original Appalachian *Artworks*.",
+   "lines": [
+    "Little",
+    "*People*"
+   ],
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "atlas",
+   "say": "And he didn't sell them in a regular toy store. He'd come up with something stranger. |He sold them in a little place called Cleveland, Georgia, up north of *Atlanta*.",
+   "base": "world",
+   "view": [
+    -104,
+    24,
+    -66,
+    49
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -83.76,
+      34.6
+     ],
+     "label": "Cleveland, Georgia"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Cabbage Patch Kids",
+   "date": "1978"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says he and some friends took an old medical clinic and turned it into a toy store. |They called it Babyland General *Hospital*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Babyland_General_Hospital_(447680534).jpg",
+   "caption": "Babyland General Hospital, Cleveland, Ga.",
+   "source": "Cecilia, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Each doll came with its own birth certificate and adoption papers, Wikipedia says. |So it didn't feel like a toy you'd bought. It felt like a baby that was *yours*.",
+   "lines": [
+    "It's",
+    "*yours*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "card",
+   "say": "And here's the trick. You didn't buy a doll there. You adopted one. Wikipedia says each one came with papers, and the adoption fee ran anywhere from sixty dollars to one thousand *dollars*.",
+   "lines": [
+    "Adopt,",
+    "*don't buy*"
+   ],
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "quote",
+   "say": "I think kids saw these individual dolls not as characters, but people,",
+   "text": "I think kids saw these individual dolls not as characters, but people,",
+   "by": "toy historian Rob Goldberg, to History.com",
+   "reader": "man",
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that later, Martha Nelson Thomas sued Roberts over the dolls. And in nineteen eighty five, they settled out of court, for an amount nobody made *public*.",
+   "lines": [
+    "Settled",
+    "*out of court*"
+   ],
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "chapter",
+   "say": "Then a big toy company called. And it wasn't a small one. |Chapter two. |*Coleco*.",
+   "number": 2,
+   "title": "Coleco",
+   "line": "*1982 to 1983*",
+   "mood": "light"
+  },
+  {
+   "type": "card",
+   "say": "On August ninth, nineteen eighty two, Wikipedia says, a toy company called Coleco signed a deal to make the dolls. |And now they'd be sold everywhere, for about eighteen to twenty eight *dollars*.",
+   "lines": [
+    "Coleco",
+    "*signs on*"
+   ],
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "card",
+   "say": "That deal had a middleman. Wikipedia says that on March first, nineteen eighty two, Roberts' company signed a worldwide licensing deal with a firm called Schlaifer Nance. And that firm brought in *Coleco*.",
+   "lines": [
+    "The",
+    "*middleman*"
+   ],
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "photo",
+   "say": "You might know Coleco from this. If you had kids in the early eighties, you probably do. The ColecoVision game console. Wikipedia says that in nineteen eighty two, Coleco was the best performing stock on the New York Stock *Exchange*.",
+   "item": "https://commons.wikimedia.org/wiki/File:ColecoVision-wController-L.jpg",
+   "caption": "The ColecoVision",
+   "source": "Evan-Amos, public domain, via Wikimedia Commons"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says Coleco's stock went from about six dollars and eighty seven cents a share, |to thirty six seventy five, in one *year*.",
+   "kicker": "Coleco stock, 1982",
+   "prefix": "$",
+   "value": 36.75,
+   "decimals": 2,
+   "label": "a share, up from $6.87, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "card",
+   "say": "KOMO News says Coleco showed off the dolls at the New York Toy Show in nineteen eighty three. And it told Time magazine it expected to sell two and a half million that *year*.",
+   "lines": [
+    "2.5 million",
+    "*dolls*"
+   ],
+   "source": "KOMO News, Cabbage Patch riots at 40, 2023"
+  },
+  {
+   "type": "atlas",
+   "say": "History dot com, citing Fortune magazine, says Coleco made its dolls at a factory |in Hong *Kong*.",
+   "base": "world",
+   "view": [
+    60,
+    0,
+    150,
+    50
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      114.17,
+      22.32
+     ],
+     "label": "Hong Kong"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. History.com, the Cabbage Patch",
+   "date": "1983"
+  },
+  {
+   "type": "card",
+   "say": "But here's the problem. And it's a big one. KOMO News says a lot of people believe Coleco could have sold about three times as many. |There just weren't *enough*.",
+   "lines": [
+    "Not",
+    "*enough*"
+   ],
+   "source": "KOMO News, Cabbage Patch riots at 40, 2023"
+  },
+  {
+   "type": "quote",
+   "say": "they just couldn't keep up with manufacturing.",
+   "text": "they just couldn't keep up with manufacturing.",
+   "by": "Michelle Parnett-Dwyer, The Strong museum, to History.com",
+   "reader": "woman",
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "chapter",
+   "say": "And then it was Thanksgiving weekend, and nobody was ready for what came next. |Chapter three. |The *riots*.",
+   "number": 3,
+   "title": "The Riots",
+   "line": "*Late November 1983*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says most stores only had about two hundred to five hundred dolls on hand. That's not much for a whole town. |And thousands of people wanted one. That's not a math problem you can *win*.",
+   "lines": [
+    "200 to 500",
+    "*per store*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "atlas",
+   "say": "Some of the worst of it happened right here, in a department store in northeastern Pennsylvania. |A Zayre store in Wilkes Barre, *Pennsylvania*.",
+   "base": "world",
+   "view": [
+    -104,
+    24,
+    -66,
+    49
+   ],
+   "held": [
+    {
+     "pin": [
+      -83.76,
+      34.6
+     ],
+     "label": "Cleveland, Ga."
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -75.88,
+      41.25
+     ],
+     "label": "Wilkes-Barre, Pa."
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. KOMO News, Cabbage Patch riots",
+   "date": "Nov. 1983"
+  },
+  {
+   "type": "card",
+   "say": "KOMO News says that on November twenty eighth, fights broke out there. And the store manager grabbed a baseball bat, to try to hold the crowd *back*.",
+   "lines": [
+    "A baseball",
+    "*bat*"
+   ],
+   "source": "KOMO News, Cabbage Patch riots at 40, 2023"
+  },
+  {
+   "type": "quote",
+   "say": "This is my life that's in danger",
+   "text": "This is my life that's in danger",
+   "by": "William Shigo, Zayre store manager, via the New York Times",
+   "reader": "man",
+   "source": "KOMO News, Cabbage Patch riots at 40, 2023"
+  },
+  {
+   "type": "quote",
+   "say": "just by showing up, I should be able to get this for my kid.",
+   "text": "just by showing up, I should be able to get this for my kid.",
+   "by": "toy historian Rob Goldberg, to History.com",
+   "reader": "man",
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "stat",
+   "say": "How bad was it? History dot com, citing the local paper, says |five people ended up in the hospital. KOMO News, citing the New York Times, says a woman broke her arm, and four others were *hurt*.",
+   "kicker": "Wilkes-Barre Zayre",
+   "value": 5,
+   "label": "people hospitalized, per History.com",
+   "tone": "red",
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says one person ended up with three cracked ribs, and a broken *leg*.",
+   "lines": [
+    "Cracked",
+    "*ribs*"
+   ],
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "card",
+   "say": "Now picture being a parent in a crowd like that. You'd promised your kid. You'd seen it on the news. And you weren't going home without one. |That's how it *happens*.",
+   "lines": [
+    "You'd",
+    "*promised*"
+   ]
+  },
+  {
+   "type": "atlas",
+   "say": "And it wasn't just Pennsylvania. KOMO News says that in Charleston, West Virginia, |about five thousand shoppers stormed a store that had just one hundred twenty *dolls*.",
+   "base": "world",
+   "view": [
+    -104,
+    24,
+    -66,
+    49
+   ],
+   "held": [
+    {
+     "pin": [
+      -75.88,
+      41.25
+     ],
+     "label": "Wilkes-Barre, Pa."
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      -81.63,
+      38.35
+     ],
+     "label": "Charleston, W. Va.",
+     "sub": "5,000 shoppers"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. KOMO News, Cabbage Patch riots",
+   "date": "1983"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says there was trouble at Sears, at J C Penney, at Montgomery Ward, and at Macy's. People were hitting, shoving and trampling each *other*.",
+   "lines": [
+    "Sears,",
+    "*Macy's...*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "card",
+   "say": "Some stores tried to keep order. It didn't always work. Wikipedia says Kmart and Zayre handed out tickets to the first few hundred people in line. |And hundreds, maybe thousands, waited for hours and went home with *nothing*.",
+   "lines": [
+    "Home with",
+    "*nothing*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "quote",
+   "say": "But we haven't seen anything like that before caused by a toy.",
+   "text": "But we haven't seen anything like that before caused by a toy.",
+   "by": "Michelle Parnett-Dwyer, The Strong museum, to History.com",
+   "reader": "woman",
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "chapter",
+   "say": "And then it got a little ridiculous. Actually, it got a lot ridiculous. |Chapter four. |*Fever*.",
+   "number": 4,
+   "title": "Fever",
+   "line": "*December 1983*",
+   "mood": "light"
+  },
+  {
+   "type": "atlas",
+   "say": "In Milwaukee, Wikipedia says, a couple of radio D Js made a joke on the air. |They said a B twenty nine bomber was going to drop dolls over County *Stadium*.",
+   "base": "world",
+   "view": [
+    -104,
+    24,
+    -66,
+    49
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -87.91,
+      43.04
+     ],
+     "label": "Milwaukee"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Cabbage Patch riots",
+   "date": "December 1983"
+  },
+  {
+   "type": "card",
+   "say": "It was a joke. It wasn't real. But Wikipedia says about two dozen people showed up anyway. In a wind chill of two below zero. |Holding catcher's mitts, so they could catch a doll. And American Express cards, so they could pay for *it*.",
+   "lines": [
+    "Catcher's",
+    "*mitts*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "card",
+   "say": "KOMO News says the dolls sold for about twenty one dollars in the store. |But people were reselling them for fifty to seventy five *dollars*.",
+   "lines": [
+    "$21 in store,",
+    "*$75 resold*"
+   ],
+   "source": "KOMO News, Cabbage Patch riots at 40, 2023"
+  },
+  {
+   "type": "quote",
+   "say": "There's never been a toy like this",
+   "text": "There's never been a toy like this",
+   "by": "Ronald Ladowski, Milwaukee Zayre, via the New York Times",
+   "reader": "man",
+   "source": "KOMO News, Cabbage Patch riots at 40, 2023"
+  },
+  {
+   "type": "card",
+   "say": "Time magazine wrote about it on December twelfth, nineteen eighty three, Wikipedia says, in a story called The Strange Cabbage Patch *Craze*.",
+   "lines": [
+    "The Strange",
+    "*Craze*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "card",
+   "say": "And Time had a theory about why. Wikipedia says the magazine quoted a doctor who said lots of kids have a certain *daydream*.",
+   "lines": [
+    "A",
+    "*daydream*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "quote",
+   "say": "most children between the ages of six and twelve fantasize that they were really adopted",
+   "text": "most children between the ages of six and twelve fantasize that they were really adopted",
+   "by": "a doctor quoted in Time, 1983, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "quote",
+   "say": "Kids will ask for it, and parents will want to do whatever it takes,",
+   "text": "Kids will ask for it, and parents will want to do whatever it takes,",
+   "by": "toy historian Rob Goldberg, to History.com",
+   "reader": "man",
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "chapter",
+   "say": "So what happened next? Did it ever calm down? |Chapter five. |The *hangover*.",
+   "number": 5,
+   "title": "The Hangover",
+   "line": "*1984 to 1988*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen eighty four, Wikipedia says, there were finally enough dolls to go around. Coleco had caught up. Demand dropped, and the fights mostly *stopped*.",
+   "lines": [
+    "Enough",
+    "*to go around*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "bars",
+   "say": "But the sales didn't stop. Wikipedia says that in nineteen eighty three, Coleco shipped |three point three million dolls, more than the two and a half million History dot com cites. |And in nineteen eighty four, about twenty million were *sold*.",
+   "title": "Cabbage Patch dolls, millions",
+   "items": [
+    {
+     "label": "1983, shipped",
+     "value": 3.3,
+     "tone": "gold"
+    },
+    {
+     "label": "1984, sold",
+     "value": 20,
+     "tone": "gold"
+    }
+   ],
+   "decimals": 1,
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that in nineteen eighty four, the dolls brought in about |two billion dollars in retail *sales*.",
+   "kicker": "Cabbage Patch, 1984",
+   "prefix": "$",
+   "value": 2,
+   "suffix": "B",
+   "label": "in retail sales, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "card",
+   "say": "And Coleco rode it for a while. Wikipedia says the company's sales topped eight hundred million dollars in nineteen eighty six. |Two years later, Wikipedia says, they'd fallen to almost *nothing*. That's a long way down.",
+   "lines": [
+    "Up,",
+    "*then down*"
+   ],
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "photo",
+   "say": "And yet, the story doesn't end well for Coleco. Not at all. This is one of its old buildings, in Amsterdam, New York. Wikipedia says that in nineteen eighty eight, Coleco filed for *bankruptcy*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Coleco_building_Amsterdam_New_York.jpg",
+   "caption": "A former Coleco building, Amsterdam, N.Y.",
+   "source": "Wikimedia Commons, CC0"
+  },
+  {
+   "type": "timeline",
+   "say": "The dolls kept going. |Wikipedia says Hasbro took over the rights in nineteen eighty eight. |Mattel got them in the mid nineties. |And KOMO News says that in twenty twenty three, the Cabbage Patch Kids went into the National Toy Hall of *Fame*.",
+   "title": "After Coleco",
+   "events": [
+    {
+     "year": "1988",
+     "text": "Hasbro"
+    },
+    {
+     "year": "1995",
+     "text": "Mattel's first dolls"
+    },
+    {
+     "year": "2023",
+     "text": "Toy Hall of Fame"
+    }
+   ],
+   "source": "Wikipedia, Cabbage Patch Kids"
+  },
+  {
+   "type": "card",
+   "say": "And History dot com says The Strong National Museum of Play, in Rochester, New York, keeps more than one hundred forty pieces of Cabbage Patch history. |It's officially part of America's toy *story*.",
+   "lines": [
+    "In the",
+    "*museum*"
+   ],
+   "source": "History.com, the Cabbage Patch craze of 1983"
+  },
+  {
+   "type": "photo",
+   "say": "And this is downtown Cleveland, Georgia, the little town where the whole thing *started*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Courthouse,_Cleveland_Georgia_-_panoramio.jpg",
+   "caption": "Downtown Cleveland, Georgia",
+   "source": "Scott Long, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the riots even inspired a movie, Jingle All the Way, in nineteen ninety six. The same year as the Tickle Me Elmo craze. Then came Furby, in ninety eight. |But eighty three came *first*.",
+   "lines": [
+    "Jingle",
+    "*All the Way*"
+   ],
+   "source": "Wikipedia, Cabbage Patch riots"
+  },
+  {
+   "type": "card",
+   "say": "So if you were one of those parents, standing in a cold parking lot in nineteen eighty three, now you know. |You weren't the only one. Not even *close*.",
+   "lines": [
+    "You weren't",
+    "*the only one*"
+   ]
+  }
+ ]
+}
