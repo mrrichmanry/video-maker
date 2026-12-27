@@ -1,0 +1,545 @@
+{
+ "style": "clean",
+ "hook": "stakes",
+ "title": "When Mortgages Hit 18%: The Man Who Broke Inflation",
+ "description": "In October 1981, the average 30-year mortgage hit 18.63%. How the Great Inflation started, why Paul Volcker's Fed changed course on a Saturday night in 1979, the 20% funds rate, the coffins car dealers mailed to the Fed, and how inflation fell to 3.7% by 1983. Sources: Federal Reserve History and Marketplace.",
+ "tags": [
+  "Paul Volcker",
+  "inflation",
+  "1981",
+  "mortgage rates",
+  "Federal Reserve",
+  "Great Inflation",
+  "economic history",
+  "1980s",
+  "interest rates"
+ ],
+ "thumb": [
+  "18%",
+  "*MORTGAGES*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Paulvolcker.jpg",
+ "links": [
+  {
+   "name": "Federal Reserve History: The Great Inflation",
+   "url": "https://www.federalreservehistory.org/essays/great_inflation"
+  },
+  {
+   "name": "Federal Reserve History: Volcker's announcement of anti-inflation measures",
+   "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
+  },
+  {
+   "name": "Federal Reserve History: Recession of 1981-82",
+   "url": "https://www.federalreservehistory.org/essays/recession-of-1981-82"
+  },
+  {
+   "name": "Marketplace: When mortgages hit the roof",
+   "url": "https://marketplace.org/2018/10/12/economy/highest-mortgage-rate"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Picture this. You've found the house. It's the one. You've saved up the down payment for years. And then the bank tells you your interest rate. |Eighteen point six *percent*.",
+   "lines": [
+    "18.6%",
+    "*interest*"
+   ],
+   "source": "Marketplace, when mortgages hit the roof, 2018"
+  },
+  {
+   "type": "stat",
+   "say": "That's not a credit card. That's not a payday loan. That's a regular thirty year home loan. Marketplace says that in October nineteen eighty one, the average one hit |eighteen point six three *percent*.",
+   "kicker": "Mortgage, Oct. 1981",
+   "value": 18.63,
+   "decimals": 2,
+   "suffix": "%",
+   "label": "30-year average, per Marketplace",
+   "tone": "red",
+   "source": "Marketplace, when mortgages hit the roof, 2018"
+  },
+  {
+   "type": "card",
+   "say": "And somebody did it on purpose. |One man, in Washington, who decided inflation had to be stopped. Whatever it *took*.",
+   "lines": [
+    "On",
+    "*purpose*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Paul Volcker, and the year he broke inflation. |And what it *cost*.",
+   "text": "When Mortgages Hit 18%: The Man Who Broke Inflation",
+   "line": "1965 to 1983"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand why anybody would do that, you've got to go back to the sixties. |Chapter one. |The Great *Inflation*.",
+   "number": 1,
+   "title": "Great Inflation",
+   "line": "*1965 to 1979*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "The Federal Reserve's own history site says that in nineteen sixty four, inflation was about |one percent. Prices barely moved. You could plan your whole *life*.",
+   "kicker": "Inflation, 1964",
+   "value": 1,
+   "suffix": "%",
+   "label": "roughly, per the Fed",
+   "tone": "teal",
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "card",
+   "say": "Then it started climbing. Slowly at first. Then not so slowly. The Fed's historians date what they call the Great Inflation from January nineteen sixty five, all the way to December nineteen eighty *two*.",
+   "lines": [
+    "The Great",
+    "*Inflation*"
+   ],
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "list",
+   "say": "Washington tried, the Fed's site says. |In nineteen seventy one, Nixon stopped trading dollars for gold with foreign central banks. |Wage and price controls came in three rounds. |And in seventy four, Ford called inflation enemy number one, and launched Whip Inflation *Now*.",
+   "title": "Trying to stop it",
+   "points": [
+    "1971: no more dollars for gold",
+    "1971 to 74: wage and price controls",
+    "1974: Whip Inflation Now"
+   ],
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "card",
+   "say": "And the Fed's site doesn't sugarcoat that last one. It calls Whip Inflation Now a *failure*.",
+   "lines": [
+    "It",
+    "*failed*"
+   ],
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "card",
+   "say": "And the Fed itself? The site says its chairman for most of the seventies, Arthur Burns, saw full employment as the country's first priority. And maybe the Fed's, too. |Fighting inflation wasn't at the top of the *list*.",
+   "lines": [
+    "Jobs",
+    "*first*"
+   ],
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "bars",
+   "say": "Then came the oil. The site says that after the Arab oil embargo of nineteen seventy three, |crude oil prices quadrupled. |And in nineteen seventy nine, the revolution in Iran tripled oil costs all over *again*.",
+   "title": "Oil price shocks, per the Fed",
+   "items": [
+    {
+     "label": "1973 to 74",
+     "value": 4,
+     "tone": "red"
+    },
+    {
+     "label": "1979",
+     "value": 3,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "photo",
+   "say": "And Americans felt it at the pump. This is a line for gas on June fifteenth, nineteen seventy nine, from the Library of *Congress*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Line_at_a_gas_station,_June_15,_1979.jpg",
+   "caption": "Waiting for gas, June 15, 1979",
+   "source": "Warren K. Leffler, Library of Congress"
+  },
+  {
+   "type": "list",
+   "say": "The Fed's history site tracks nineteen seventy nine. |In January, prices were up seven point seven percent from a year before. |By July, about nine. |And since late seventy six, the dollar had lost twelve percent against other big *currencies*.",
+   "title": "1979, per the Fed",
+   "points": [
+    "January: 7.7% inflation",
+    "July: about 9%",
+    "The dollar: down 12% since 1976"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "quote",
+   "say": "the greatest failure of American macroeconomic policy in the postwar period",
+   "text": "the greatest failure of American macroeconomic policy in the postwar period",
+   "by": "economist Jeremy Siegel, on the Great Inflation, via the Fed",
+   "reader": "man",
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "chapter",
+   "say": "And then a new man showed up at the Fed. And he wasn't there to make friends. |Chapter two. |Saturday *night*.",
+   "number": 2,
+   "title": "Saturday Night",
+   "line": "*October 6, 1979*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "His name was Paul Volcker. The Fed's history site says he took over as chairman in August nineteen seventy nine. |And inflation was running above eleven *percent*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Paulvolcker.jpg",
+   "caption": "Paul Volcker, Fed chairman",
+   "source": "Wikimedia Commons, public domain"
+  },
+  {
+   "type": "card",
+   "say": "He didn't wait long. On Saturday, October sixth, the site says, the Fed's committee held a meeting nobody had scheduled. It was the Saturday before Columbus Day. |And that evening, Volcker called a rare press *conference*.",
+   "lines": [
+    "A Saturday",
+    "*press conference*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "card",
+   "say": "Here's what changed. Before, the Fed had kept one key interest rate inside a narrow range. Now, the site says, it'd go after the amount of money in the banking system instead. |And let the interest rates go wherever they *went*.",
+   "lines": [
+    "Let rates",
+    "*go*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "quote",
+   "say": "we think we can get firmer control over the growth in money supply in a shorter period of time",
+   "text": "we think we can get firmer control over the growth in money supply in a shorter period of time",
+   "by": "Paul Volcker, October 6, 1979, via the Fed",
+   "reader": "man",
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "card",
+   "say": "That might sound technical. It's not, really. But for regular people, it came down to one thing. |Borrowing money was about to get a lot more expensive. For a car, for a business, and for a *house*.",
+   "lines": [
+    "Borrowing",
+    "*gets expensive*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "quote",
+   "say": "over time inflation and the unemployment rate go together",
+   "text": "over time inflation and the unemployment rate go together",
+   "by": "Paul Volcker, early 1980, via the Fed",
+   "reader": "man",
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "photo",
+   "say": "This is the Fed's headquarters in Washington, the Eccles Building. It's where all of those decisions got made, one meeting at a time. |And the man in charge was already warning people what was *coming*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+   "caption": "The Eccles Building, Washington",
+   "source": "Federal Reserve, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "some difficult adjustments may lie ahead",
+   "text": "some difficult adjustments may lie ahead",
+   "by": "Paul Volcker, on ABC News, October 1979, via the Fed",
+   "reader": "man",
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "chapter",
+   "say": "Difficult was one way to put it. People had other words for it. |Chapter three. |Twenty *percent*.",
+   "number": 3,
+   "title": "Twenty Percent",
+   "line": "*1980 to 1981*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "At first, prices kept climbing anyway. The Fed's site says inflation peaked at eleven point six percent in March nineteen eighty. |Its chart of consumer prices shows that same month close to fifteen percent. Either way, it was the *top*.",
+   "lines": [
+    "The",
+    "*peak*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "card",
+   "say": "That same March, the site says, the Carter administration tried a credit control program. And the country slipped into a short recession, from January to July nineteen *eighty*.",
+   "lines": [
+    "A short",
+    "*recession*"
+   ],
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "stat",
+   "say": "And the Fed kept squeezing. The site says the federal funds rate, the rate banks charge each other, hit a record |twenty percent in late nineteen *eighty*.",
+   "kicker": "Federal funds rate",
+   "value": 20,
+   "suffix": "%",
+   "label": "record, late 1980, per the Fed",
+   "tone": "red",
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "bars",
+   "say": "Long term rates went up too. Nobody was spared. The site says the ten year Treasury rate |was about eleven percent in October nineteen eighty. |A year later, it was more than fifteen *percent*.",
+   "title": "10-year Treasury rate",
+   "items": [
+    {
+     "label": "Oct. 1980",
+     "value": 11,
+     "tone": "gold"
+    },
+    {
+     "label": "Oct. 1981",
+     "value": 15,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve History, recession of 1981 to 82"
+  },
+  {
+   "type": "card",
+   "say": "And that's how you get to a home loan at eighteen point six three percent, in October nineteen eighty one. |Marketplace says that same month, housing starts fell to record *lows*.",
+   "lines": [
+    "Record",
+    "*lows*"
+   ],
+   "source": "Marketplace, when mortgages hit the roof, 2018"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what that meant for a family. On a seventy thousand dollar, thirty year loan, by our own math, |eighteen point six three percent comes to about one thousand ninety dollars a month. |At three point three one percent, it'd be about three hundred *seven*.",
+   "title": "Monthly payment, $70,000 loan",
+   "items": [
+    {
+     "label": "At 18.63%",
+     "value": 1091,
+     "tone": "red"
+    },
+    {
+     "label": "At 3.31%",
+     "value": 307,
+     "tone": "teal"
+    }
+   ],
+   "source": "Our math, using Marketplace's rates"
+  },
+  {
+   "type": "quote",
+   "say": "you're going to have a severe recession.",
+   "text": "you're going to have a severe recession.",
+   "by": "Treasury Secretary Donald Regan, 1981, via the Fed",
+   "reader": "man",
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "quote",
+   "say": "Housing has been sinking like a rock through water, and we haven't hit bottom.",
+   "text": "Housing has been sinking like a rock through water, and we haven't hit bottom.",
+   "by": "Mark Riedy, Mortgage Bankers Assn., 1981",
+   "reader": "man",
+   "source": "Marketplace, when mortgages hit the roof, 2018"
+  },
+  {
+   "type": "chapter",
+   "say": "And then everybody paid for it. Not just people buying houses. |Chapter four. |The *backlash*.",
+   "number": 4,
+   "title": "The Backlash",
+   "line": "*1981 to 1982*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The Fed's site says a much harder recession started in July nineteen eighty one, and lasted until November nineteen eighty *two*.",
+   "lines": [
+    "July 1981 to",
+    "*Nov. 1982*"
+   ],
+   "source": "Federal Reserve History, recession of 1981 to 82"
+  },
+  {
+   "type": "stat",
+   "say": "And people lost their jobs. A lot of them. The site says unemployment peaked at |ten point eight percent in late nineteen eighty two. The highest since World War *Two*.",
+   "kicker": "Unemployment, late 1982",
+   "value": 10.8,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "per the Fed",
+   "tone": "red",
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "bars",
+   "say": "Some places got hit much harder. By the end of nineteen eighty two, the site says, |unemployment in home building was twenty two percent. |And in the car business, twenty four *percent*.",
+   "title": "Unemployment, end of 1982",
+   "items": [
+    {
+     "label": "Home building",
+     "value": 22,
+     "tone": "red"
+    },
+    {
+     "label": "Autos",
+     "value": 24,
+     "tone": "red"
+    }
+   ],
+   "source": "Federal Reserve History, recession of 1981 to 82"
+  },
+  {
+   "type": "share",
+   "say": "And here's who paid most. The site says companies that made things, factories and builders, had thirty percent of all the jobs. |But they took about ninety percent of the job losses. Most of those were in *manufacturing*.",
+   "title": "Job losses in the 1981 to 82 recession",
+   "value": 90,
+   "label": "came from goods producers, per the Fed",
+   "tone": "red",
+   "source": "Federal Reserve History, recession of 1981 to 82"
+  },
+  {
+   "type": "card",
+   "say": "People got angry. And they didn't keep it to themselves. They let the Fed know. The site says farmers came to protest right at the Fed's *headquarters*.",
+   "lines": [
+    "Farmers",
+    "*at the Fed*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "card",
+   "say": "And car dealers mailed in coffins. The site says the coffins held the keys to cars they couldn't *sell*.",
+   "lines": [
+    "Coffins,",
+    "*full of keys*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "quote",
+   "say": "We are destroying the small businessman. We are destroying Middle America. We are destroying the American dream",
+   "text": "We are destroying the small businessman. We are destroying Middle America. We are destroying the American dream",
+   "by": "Rep. George Hansen, 1981 hearing, via the Fed",
+   "reader": "man",
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "card",
+   "say": "Others piled on. The site says that in nineteen eighty one, Congressman Frank Annunzio accused the Fed of favoring big business over everybody *else*.",
+   "lines": [
+    "Favoring",
+    "*big business?*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen eighty one, the site says, one congressman, Henry Gonzalez, threatened to try to impeach Volcker. And in nineteen eighty two, the House Majority Leader, Jim Wright, called on him to *resign*.",
+   "lines": [
+    "Impeach",
+    "*him?*"
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "photo",
+   "say": "By then, Ronald Reagan was in the White House. This is the two of them in the Oval Office, talking about money. |And Volcker didn't *budge*.",
+   "item": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Paul_Volcker_Meeting_to_Discuss_Monetary_Policy_with_Paul_Volker_in_Oval_Office_-_DPLA_-_e04117f4897610a724c267cdf855ce73.jpg",
+   "caption": "President Reagan meets Paul Volcker",
+   "source": "Reagan Library via DPLA, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "We have set our course to restrain growth in money and credit. We mean to stick with it",
+   "text": "We have set our course to restrain growth in money and credit. We mean to stick with it",
+   "by": "Paul Volcker, April 15, 1981, via the Fed",
+   "reader": "man",
+   "source": "Federal Reserve History, recession of 1981 to 82"
+  },
+  {
+   "type": "chapter",
+   "say": "So did it work? Was all that pain worth it? |Chapter five. |The *other side*.",
+   "number": 5,
+   "title": "The Other Side",
+   "line": "*1982 to 1983*",
+   "mood": "light"
+  },
+  {
+   "type": "timeline",
+   "say": "It did, painfully. The Fed's site lays it out. |Inflation was eleven point six percent in March nineteen eighty. |It fell to six point one percent by early nineteen eighty two. |And by nineteen eighty three, it was down to three point seven *percent*.",
+   "title": "Inflation comes down",
+   "events": [
+    {
+     "year": "1980",
+     "text": "11.6%"
+    },
+    {
+     "year": "1982",
+     "text": "6.1%"
+    },
+    {
+     "year": "1983",
+     "text": "3.7%"
+    }
+   ],
+   "source": "Federal Reserve History, Volcker's anti-inflation measures"
+  },
+  {
+   "type": "card",
+   "say": "The site says the funds rate came back down to around nine percent. And a year after the record high, Marketplace says, mortgage rates were falling, and people were applying for home loans *again*.",
+   "lines": [
+    "Rates",
+    "*fall*"
+   ],
+   "source": "Marketplace, when mortgages hit the roof, 2018"
+  },
+  {
+   "type": "card",
+   "say": "And the jobs started coming back. The Fed's site says that a year after unemployment peaked, it was down to about eight percent. |Still high. But going the right *way*.",
+   "lines": [
+    "The right",
+    "*way*"
+   ],
+   "source": "Federal Reserve History, recession of 1981 to 82"
+  },
+  {
+   "type": "stat",
+   "say": "By the end of the recession, the site says, inflation was under five percent. And through the late eighties, it averaged about |three and a half percent. The Fed's own historians put it simply. The Great Inflation was *over*.",
+   "kicker": "Late 1980s",
+   "value": 3.5,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "average inflation, per the Fed",
+   "tone": "teal",
+   "source": "Federal Reserve History, the Great Inflation"
+  },
+  {
+   "type": "bars",
+   "say": "And here's how far it all came down. That peak in nineteen eighty one, |eighteen point six three percent. |And Marketplace says in November twenty twelve, the same kind of loan hit a low of three point three one *percent*.",
+   "title": "30-year mortgage rate",
+   "items": [
+    {
+     "label": "Oct. 1981",
+     "value": 18.63,
+     "tone": "red"
+    },
+    {
+     "label": "Nov. 2012",
+     "value": 3.31,
+     "tone": "teal"
+    }
+   ],
+   "decimals": 2,
+   "source": "Marketplace, when mortgages hit the roof, 2018"
+  },
+  {
+   "type": "card",
+   "say": "So if you bought a house in nineteen eighty one, and you still remember that rate, and that monthly payment, now you know where it came from. |A Saturday night in October. And one man who wouldn't *blink*.",
+   "lines": [
+    "Wouldn't",
+    "*blink*"
+   ]
+  }
+ ]
+}
