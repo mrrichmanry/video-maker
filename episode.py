@@ -592,12 +592,13 @@ def preview(ep, name):
 def measure(f):
     secs = float(make.sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f))
     lo, hi = CFG["minutes"]
-    log = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(f), "-vf", "fps=2,scale=320:-1,blackdetect=d=1:pix_th=0.05", "-af", "silencedetect=n=-45dB:d=4", "-f", "null", "-"],
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(f), "-vf", "fps=2,scale=320:-1,blackdetect=d=1:pix_th=0.02", "-af", "silencedetect=n=-45dB:d=4", "-f", "null", "-"],
                          capture_output=True, text=True).stderr
     if not lo * 60 <= secs <= hi * 60:
         raise SystemExit(f"video is {secs/60:.1f} minutes, outside {lo} to {hi}")
     if "black_start" in log or "silence_start" in log:
-        raise SystemExit("video has a black or silent stretch")
+        where = [l.split("]", 1)[-1].strip() for l in log.splitlines() if "black_start" in l or "silence_end" in l]
+        raise SystemExit("video has a black or silent stretch: " + "; ".join(where[:8]))
     return secs
 
 
