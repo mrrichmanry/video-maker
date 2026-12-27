@@ -1,0 +1,603 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "The Iran Hostage Crisis: 444 Days",
+ "description": "On November 4, 1979, students stormed the U.S. Embassy in Tehran. For 444 days, 52 Americans were held while the country watched. The 1953 coup that Iranians remembered, the Shah, the Canadian Caper, the failed rescue at Desert One, the Algiers Accords, and a release minutes after Reagan took office. Both sides' words, by source.",
+ "tags": [
+  "Iran hostage crisis",
+  "444 days",
+  "Jimmy Carter",
+  "Operation Eagle Claw",
+  "Desert One",
+  "1979",
+  "Tehran",
+  "Ronald Reagan",
+  "Cold War history"
+ ],
+ "thumb": [
+  "444",
+  "*DAYS*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_-_In_Oval_Office_making_the_morning_announcement_on_the_Iranian_rescue_attempt_-_DPLA_-_e082c1cf02e5aedda52471858a7aa372.jpg",
+ "links": [
+  {
+   "name": "National Archives Prologue: The Iran hostage crisis",
+   "url": "https://prologue.blogs.archives.gov/2021/11/29/the-iran-hostage-crisis"
+  },
+  {
+   "name": "U.S. State Department Office of the Historian: Iranian crises",
+   "url": "https://history.state.gov/departmenthistory/short-history/iraniancrises"
+  },
+  {
+   "name": "Wikipedia: Iran hostage crisis",
+   "url": "https://en.wikipedia.org/wiki/Iran_hostage_crisis"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "November, nineteen seventy nine. Iranian students coming over the wall of the United States embassy in Tehran. This is how it *began*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg",
+   "caption": "Students at the U.S. Embassy, Tehran, 1979",
+   "source": "Public domain, via Wikimedia Commons"
+  },
+  {
+   "type": "stat",
+   "say": "Four hundred forty four. That's how many days, the State Department's historians say, |fifty two Americans were held hostage in *Iran*.",
+   "kicker": "Nov. 1979 to Jan. 1981",
+   "value": 444,
+   "label": "days in captivity",
+   "tone": "red",
+   "source": "U.S. State Department Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "It started on a Sunday in Tehran, and it'd go on far longer than anyone hoped. It ended minutes after a new president took the oath in Washington. |And in between, it changed American politics for *years*.",
+   "lines": [
+    "Sunday,",
+    "*November 4*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Iran hostage crisis. The four hundred forty four days that America couldn't look *away*.",
+   "text": "The Iran Hostage Crisis: 444 Days",
+   "line": "November 1979 to January 1981"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand why it happened, you've got to go back a bit. |Chapter one. |The *Shah*.",
+   "number": 1,
+   "title": "The Shah",
+   "line": "*1953 to 1979*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "For years, Iran was ruled by a king, the Shah, and he was a close American ally. The National Archives says President Carter welcomed him and his wife, Empress Farah, to Washington in November nineteen seventy *seven*.",
+   "lines": [
+    "The",
+    "*Shah*"
+   ],
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "card",
+   "say": "But a lot of Iranians remembered something else. Wikipedia says that in nineteen fifty three, a coup backed by the United States had overthrown Iran's elected prime minister, Mohammad *Mosaddegh*.",
+   "lines": [
+    "The 1953",
+    "*coup*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "timeline",
+   "say": "And then it all came apart, fast. |In January nineteen seventy nine, the National Archives says, the Shah fled into exile. |In February, Ayatollah Khomeini came home to Tehran. |And that October, the Shah was let into the United States for cancer *treatment*.",
+   "title": "1979",
+   "events": [
+    {
+     "year": "Jan",
+     "text": "The Shah flees"
+    },
+    {
+     "year": "Feb",
+     "text": "Khomeini returns"
+    },
+    {
+     "year": "Oct",
+     "text": "Shah admitted to the U.S."
+    }
+   ],
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "quote",
+   "say": "It was clear that the Shah had lost the support of his people.",
+   "text": "It was clear that the Shah had lost the support of his people.",
+   "by": "National Archives, Prologue blog",
+   "reader": "man",
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the Shah had lymphoma, and he was admitted on October twenty second. To a lot of Iranians, it looked like America was protecting him. |And some feared another coup was *coming*.",
+   "lines": [
+    "Another",
+    "*coup?*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "card",
+   "say": "And Iran wasn't calm. Khomeini's revolution had swept the Shah's government away. The State Department says the American embassy, a symbol of the old ally, had become a target of what it calls virulent *criticism*.",
+   "lines": [
+    "A",
+    "*target*"
+   ],
+   "source": "U.S. State Department Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "Two weeks later, the students made their move, and the world's attention snapped to Tehran. |Chapter two. |The *embassy*.",
+   "number": 2,
+   "title": "The Embassy",
+   "line": "*November 4, 1979*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "On November fourth, nineteen seventy nine, Wikipedia says, a group calling itself the Muslim Student Followers of the Imam's Line stormed the American embassy in *Tehran*.",
+   "base": "world",
+   "view": [
+    42.0,
+    23.0,
+    65.0,
+    41.0
+   ],
+   "held": [],
+   "steps": [
+    {
+     "battle": [
+      51.39,
+      35.69
+     ],
+     "label": "U.S. Embassy, Tehran",
+     "sub": "November 4, 1979"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Iran hostage crisis",
+   "date": "November 4, 1979"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't even the first time that year. The National Archives says armed guerrillas had briefly occupied the embassy that February, too. After that, the staff was cut from about fourteen hundred people to about *seventy*.",
+   "lines": [
+    "The second",
+    "*time*"
+   ],
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "bars",
+   "say": "How many people did they take? Even the records differ. |Wikipedia and the State Department say sixty six Americans. |A National Archives blog says fifty two, the number held to the very *end*.",
+   "title": "Americans taken, by source",
+   "items": [
+    {
+     "label": "Wikipedia and State Dept.",
+     "value": 66,
+     "tone": "red"
+    },
+    {
+     "label": "National Archives blog",
+     "value": 52,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, State Dept. and National Archives"
+  },
+  {
+   "type": "card",
+   "say": "The State Department says the people taken ran from the top American diplomat left in the building, the charge d'affaires, all the way down to junior *staff*.",
+   "lines": [
+    "From the top",
+    "*down*"
+   ],
+   "source": "U.S. State Department Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "The students had demands, Wikipedia says. Send the Shah back to Iran for trial. Release Iran's money frozen in America. |And apologize for meddling in Iran, including the coup in nineteen fifty *three*.",
+   "lines": [
+    "Their",
+    "*demands*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "quote",
+   "say": "American spy den in Tehran",
+   "text": "American spy den in Tehran",
+   "by": "Ayatollah Khomeini, on the embassy, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "card",
+   "say": "Khomeini went further, Wikipedia says. He called the takeover the second revolution. |To his supporters, Wikipedia says, it was a response to fears of another coup backed by *America*.",
+   "lines": [
+    "The second",
+    "*revolution*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "card",
+   "say": "Carter didn't see it that way at all. Wikipedia says he called it blackmail, and called the hostages victims of terrorism and *anarchy*.",
+   "lines": [
+    "Blackmail",
+    "*says Carter*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "stat",
+   "say": "Ten days in, on November fourteenth, Wikipedia says, the United States froze about |eight billion dollars in Iranian *assets*.",
+   "kicker": "November 14, 1979",
+   "prefix": "$",
+   "value": 8,
+   "suffix": "B",
+   "label": "in Iranian assets frozen",
+   "tone": "gold",
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "card",
+   "say": "Later that month, Wikipedia says, thirteen of the hostages were let go. The rest didn't get that lucky. And one more, Richard Queen, was released the next summer after he got seriously *ill*.",
+   "lines": [
+    "13",
+    "*released*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "card",
+   "say": "Carter tried pressure. The National Archives describes his sanctions as severe yet incremental. He made direct appeals. |And nothing *worked*.",
+   "lines": [
+    "Severe yet",
+    "*incremental*"
+   ],
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "chapter",
+   "say": "Then, while the country waited, something remarkable happened quietly. |Chapter three. |The *escape*.",
+   "number": 3,
+   "title": "The Escape",
+   "line": "*January 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "Some Americans weren't caught at all. Wikipedia says |six diplomats slipped away during the takeover, and in late January nineteen eighty, they were smuggled out of Iran with Canada's *help*.",
+   "kicker": "January 1980",
+   "value": 6,
+   "label": "diplomats smuggled out",
+   "tone": "teal",
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "card",
+   "say": "It became known as the Canadian Caper. Decades later, it was the basis for a Hollywood movie. |But for the fifty two still inside, nothing *changed*.",
+   "lines": [
+    "The Canadian",
+    "*Caper*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "card",
+   "say": "Back home, the State Department says, it dominated the headlines. Wikipedia says that on March twenty fourth, nineteen eighty, ABC started a late night show about it, anchored by Ted Koppel. It'd later become Nightline. Its title was America Held *Hostage*.",
+   "lines": [
+    "America",
+    "*Held Hostage*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "atlas",
+   "say": "And the world wasn't standing still. The State Department points out that in December nineteen seventy nine, |the Soviet Union invaded Afghanistan, right next door to Iran. To a lot of people, America suddenly looked *weak*.",
+   "base": "world",
+   "view": [
+    40.0,
+    22.0,
+    80.0,
+    45.0
+   ],
+   "held": [
+    {
+     "pin": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran"
+    }
+   ],
+   "steps": [
+    {
+     "fill": [
+      "Afghanistan"
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. U.S. State Department Office o",
+   "date": "December 1979"
+  },
+  {
+   "type": "quote",
+   "say": "entanglement of vengeance and mutual incomprehension.",
+   "text": "entanglement of vengeance and mutual incomprehension.",
+   "by": "TIME magazine, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "card",
+   "say": "And the months kept going by. By the end of April, they'd been held for more than five months. |Carter couldn't wait any *longer*.",
+   "lines": [
+    "Five",
+    "*months*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "By spring, Carter decided he'd had enough of waiting. He'd go get them. |Chapter four. |*Desert One*.",
+   "number": 4,
+   "title": "Desert One",
+   "line": "*April 24 to 25, 1980*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Carter approved a rescue mission on April twenty fourth, nineteen eighty. It was a huge gamble. It was called Operation Eagle Claw. And the plan depended on helicopters flying deep into *Iran*.",
+   "lines": [
+    "Operation",
+    "*Eagle Claw*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "photo",
+   "say": "These are Navy RH fifty three Sea Stallions, the same type of helicopter the mission used. They'd have to meet up with planes at a secret spot in the desert, code named Desert *One*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Six_RH-53D_Sea_Stallion_in_flight.jpg",
+   "caption": "RH-53D Sea Stallion helicopters",
+   "source": "U.S. Navy, public domain"
+  },
+  {
+   "type": "atlas",
+   "say": "Desert One was far from Tehran, out in the empty middle of the country. |And that's where it all went *wrong*.",
+   "base": "world",
+   "view": [
+    42.0,
+    23.0,
+    65.0,
+    41.0
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran"
+    },
+    {
+     "battle": [
+      55.9,
+      33.1
+     ],
+     "label": "Desert One",
+     "sub": "April 24 to 25, 1980"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Iran hostage crisis",
+   "date": "April 1980"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that at Desert One, a helicopter crashed into a C one thirty tanker plane. |Eight American servicemen were killed. An Iranian civilian died, *too*.",
+   "lines": [
+    "Eight",
+    "*servicemen*"
+   ],
+   "source": "Wikipedia, Iran hostage crisis"
+  },
+  {
+   "type": "photo",
+   "say": "This is the wreckage they left behind, in a U S military photo. It's hard to look at. The mission was over before it ever got close to *Tehran*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Eagle_Claw_wrecks_at_Desert_One.png",
+   "caption": "Wreckage at Desert One, 1980",
+   "source": "U.S. military, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "That morning, Carter told the country what had happened. This photo, from his presidential library, shows that *announcement*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_-_In_Oval_Office_making_the_morning_announcement_on_the_Iranian_rescue_attempt_-_DPLA_-_e082c1cf02e5aedda52471858a7aa372.jpg",
+   "caption": "Carter announces the failed rescue, April 1980",
+   "source": "Jimmy Carter Presidential Library, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "seemed to many Americans as a symbol of U.S. military weakness in the post-Vietnam era.",
+   "text": "seemed to many Americans as a symbol of U.S. military weakness in the post-Vietnam era.",
+   "by": "National Archives, on the failed rescue",
+   "reader": "man",
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "card",
+   "say": "And it cost Carter his secretary of state. The State Department says Cyrus Vance had opposed the mission, and he resigned that April. It says he was the first to tie a resignation to a policy disagreement since nineteen *fifteen*.",
+   "lines": [
+    "Vance",
+    "*resigns*"
+   ],
+   "source": "U.S. State Department Office of the Historian"
+  },
+  {
+   "type": "card",
+   "say": "Carter replaced him with Senator Edmund Muskie, the State Department says. And the hostages stayed right where they *were*.",
+   "lines": [
+    "Muskie",
+    "*steps in*"
+   ],
+   "source": "U.S. State Department Office of the Historian"
+  },
+  {
+   "type": "chapter",
+   "say": "After that, it came down to talking. And to time, which nobody had much of left. |Chapter five. |*Freedom*.",
+   "number": 5,
+   "title": "Freedom",
+   "line": "*July 1980 to January 1981*",
+   "mood": "slow"
+  },
+  {
+   "type": "timeline",
+   "say": "The ground shifted under everyone, and it wasn't just politics. |In July nineteen eighty, the National Archives says, the Shah died. |In September, war broke out between Iran and Iraq. |And the Archives says that left Iran less able and less willing to keep *negotiating*.",
+   "title": "1980",
+   "events": [
+    {
+     "year": "Jul",
+     "text": "The Shah dies"
+    },
+    {
+     "year": "Sep",
+     "text": "Iran-Iraq War begins"
+    },
+    {
+     "year": "After",
+     "text": "Iran less able to hold out"
+    }
+   ],
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "atlas",
+   "say": "The go between was Algeria. Wikipedia says that on January nineteenth, nineteen eighty one, the two sides signed what became known as the Algiers *Accords*.",
+   "base": "world",
+   "view": [
+    -90.0,
+    15.0,
+    70.0,
+    62.0
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington"
+    },
+    {
+     "pin": [
+      3.06,
+      36.75
+     ],
+     "label": "Algiers",
+     "sub": "Jan. 19, 1981"
+    },
+    {
+     "pin": [
+      51.39,
+      35.69
+     ],
+     "label": "Tehran"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Iran hostage crisis",
+   "date": "January 19, 1981"
+  },
+  {
+   "type": "stat",
+   "say": "Under the deal, Wikipedia says, the United States transferred about |seven point nine six billion dollars to Iran. The State Department credits Deputy Secretary Warren Christopher's patient diplomacy for getting it *done*.",
+   "kicker": "Algiers Accords, 1981",
+   "prefix": "$",
+   "value": 7.96,
+   "suffix": "B",
+   "decimals": 2,
+   "label": "transferred, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia and State Dept."
+  },
+  {
+   "type": "photo",
+   "say": "And then, on January twentieth, nineteen eighty one, Ronald Reagan was sworn in as president. Wikipedia and the National Archives both say the hostages were freed just minutes later, right after Carter left *office*.",
+   "item": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Being_Sworn_In_on_Inaugural_Day_at_the_United_States_Capitol_-_DPLA_-_6b8920fb0047750bc3520ee25605937b.jpg",
+   "caption": "Ronald Reagan sworn in, January 20, 1981",
+   "source": "Ronald Reagan Presidential Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Carter had spent his last days in the White House working to close the deal. And he'd come so close. |Years later, the National Archives says, he described those final days like *this*.",
+   "lines": [
+    "The last",
+    "*days*"
+   ],
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "quote",
+   "say": "I wanted to exert every ounce of my strength and ability during these last few days",
+   "text": "I wanted to exert every ounce of my strength and ability during these last few days",
+   "by": "Jimmy Carter, later remarks, via the National Archives",
+   "reader": "man",
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "photo",
+   "say": "The freed Americans flew first to Wiesbaden, in what was then West Germany, to an American air base. This Air Force photo shows them there, after four hundred forty four *days*.",
+   "item": "https://commons.wikimedia.org/wiki/File:IranianHostagesWiesbadenAirBase1981.jpg",
+   "caption": "Freed hostages at Wiesbaden Air Base, 1981",
+   "source": "U.S. Air Force photo by Johnson Babela, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And then they finally came home, to a country that had waited more than a year to see these faces. Four hundred forty four days *later*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Iran_hostages_return.jpg",
+   "caption": "The hostages return, 1981",
+   "source": "Don Koralewski, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "It didn't end there for them. The National Archives says that in twenty fifteen, Congress set up a fund to pay each hostage |four point four four million dollars. That's ten thousand dollars for every day they were *held*.",
+   "kicker": "Compensation, 2015",
+   "prefix": "$",
+   "value": 4.44,
+   "suffix": "M",
+   "decimals": 2,
+   "label": "per hostage, $10,000 a day",
+   "tone": "gold",
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "card",
+   "say": "And the split never really healed. The National Archives says about two billion dollars of Iran's money is still frozen in the United States. And America hasn't imported Iranian oil since nineteen ninety *two*.",
+   "lines": [
+    "Still",
+    "*frozen*"
+   ],
+   "source": "National Archives Prologue blog, Iran hostage crisis, 2021"
+  },
+  {
+   "type": "card",
+   "say": "That's the Iran hostage crisis. Four hundred forty four days, a rescue that ended in the desert, and a release that came minutes into a new *presidency*.",
+   "lines": [
+    "Minutes into",
+    "*a new presidency*"
+   ]
+  }
+ ]
+}
