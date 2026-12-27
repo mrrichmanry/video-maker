@@ -1,0 +1,625 @@
+{
+ "style": "clean",
+ "hook": "scene",
+ "title": "The 1989 World Series Earthquake: San Francisco on Live TV",
+ "description": "On October 17, 1989, minutes before Game 3 of the World Series, a magnitude 6.9 earthquake hit the San Francisco Bay Area on live TV. The Bay Bridge deck that fell, the Oakland freeway where 42 people died, the Marina District built on sand, and what changed after. Photos from the U.S. Geological Survey.",
+ "tags": [
+  "Loma Prieta earthquake",
+  "1989 earthquake",
+  "World Series earthquake",
+  "San Francisco",
+  "Bay Bridge",
+  "Cypress Viaduct",
+  "Marina District",
+  "Candlestick Park",
+  "Oakland"
+ ],
+ "thumb": [
+  "6.9",
+  "*ON LIVE TV*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Bay_Bridge_collapse_2.jpg",
+ "links": [
+  {
+   "name": "California Geological Survey: The 1989 Loma Prieta Earthquake",
+   "url": "https://www.conservation.ca.gov/cgs/pages/earthquakes/loma_prieta.aspx"
+  },
+  {
+   "name": "USGS: Loma Prieta Earthquake Professional Papers",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science/loma-prieta-earthquake-professional-papers"
+  },
+  {
+   "name": "Wikipedia: 1989 Loma Prieta earthquake",
+   "url": "https://en.wikipedia.org/wiki/1989_Loma_Prieta_earthquake"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "It's Tuesday, October seventeenth, nineteen eighty nine. Game three of the World Series is about to start in San Francisco, and millions of people are watching on *television*.",
+   "lines": [
+    "Game three",
+    "*World Series*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "This is Candlestick Park. The Giants were playing the Oakland A's. Wikipedia says more than sixty two thousand fans were coming in, and fewer than half had made it to their *seats*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Candlestick_Postcard_-_01.JPG",
+   "caption": "Candlestick Park, San Francisco",
+   "source": "Mike Roberts postcard, public domain, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "The first pitch was set for five thirty five. But at four minutes past five, the ground started to *move*.",
+   "lines": [
+    "5:04",
+    "*p.m.*"
+   ],
+   "source": "California Geological Survey, Loma Prieta"
+  },
+  {
+   "type": "quote",
+   "say": "I'll tell you what, we're having an earth",
+   "text": "I'll tell you what, we're having an earth",
+   "by": "Al Michaels, ABC broadcast, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "title",
+   "say": "The bridge, the freeway, and the neighborhood built on sand. This is the story of the World Series *earthquake*.",
+   "text": "The 1989 World Series Earthquake",
+   "line": "October 17, 1989"
+  },
+  {
+   "type": "card",
+   "say": "That's as far as he'd get. The signal cut out. Wikipedia says the audio didn't come back for thirteen seconds. |And for the first time, Americans watched an earthquake hit a big city *live*.",
+   "lines": [
+    "Thirteen",
+    "*seconds*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "chapter",
+   "say": "First, the quake itself. |Chapter one. |The *shaking*.",
+   "number": 1,
+   "title": "The Shaking",
+   "line": "*5:04 p.m.*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "The California Geological Survey says scientists settled on a magnitude of |six point *nine*. That's after checking with monitoring stations around the *world*.",
+   "kicker": "Loma Prieta",
+   "value": 6.9,
+   "decimals": 1,
+   "label": "magnitude, per state geologists",
+   "tone": "red",
+   "source": "California Geological Survey, Loma Prieta"
+  },
+  {
+   "type": "atlas",
+   "say": "It didn't start in San Francisco, though that's where the cameras were. |The state survey says it started about ten miles northeast of Santa Cruz. |That's fifty six miles south of the city, in the Santa Cruz *Mountains*.",
+   "base": "us",
+   "view": [
+    -123.0,
+    36.6,
+    -121.4,
+    38.2
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -122.42,
+      37.77
+     ],
+     "label": "San Francisco"
+    },
+    {
+     "pin": [
+      -122.03,
+      36.97
+     ],
+     "label": "Santa Cruz"
+    },
+    {
+     "pin": [
+      -121.88,
+      37.04
+     ],
+     "label": "Epicenter",
+     "sub": "Loma Prieta"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. California Geological Survey, Loma Priet",
+   "date": "October 17, 1989"
+  },
+  {
+   "type": "bars",
+   "say": "How long did it last? The sources don't quite agree. |Wikipedia says the hardest shaking in the mountains lasted about fifteen seconds. |The California Geological Survey says twenty *seconds*.",
+   "title": "Length of the shaking, seconds",
+   "items": [
+    {
+     "label": "Wikipedia, worst shaking",
+     "value": 15,
+     "tone": "gold"
+    },
+    {
+     "label": "Calif. Geological Survey",
+     "value": 20,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia and California Geological Survey"
+  },
+  {
+   "type": "stat",
+   "say": "And it started deep. The state survey says the focus was about |eleven miles down. Most California quakes, it says, start just four to six miles *down*.",
+   "kicker": "Depth of the focus",
+   "value": 11,
+   "suffix": " mi",
+   "label": "deep, vs. 4 to 6 for most",
+   "tone": "ink",
+   "source": "California Geological Survey, Loma Prieta"
+  },
+  {
+   "type": "card",
+   "say": "Here's a strange part, and it's still argued about. The state survey puts it on the San Andreas fault. But Wikipedia says it broke a fault nobody had found yet, one right next to the San *Andreas*.",
+   "lines": [
+    "A hidden",
+    "*fault*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't a total surprise. The U S G S says that back in nineteen eighty eight, scientists gave that stretch of fault a thirty percent chance of a big quake in the next thirty *years*.",
+   "lines": [
+    "Thirty",
+    "*percent*"
+   ],
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "photo",
+   "say": "This is what it looked like on a seismograph, in a U S G S record. A flat line, and then that *wall*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1989_Loma_Prieta_earthquake_seismogram.jpg",
+   "caption": "Loma Prieta seismogram, USGS",
+   "source": "U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't over. The state survey says a magnitude five point two aftershock hit about two and a half minutes later. In the next week, there were more than three hundred smaller *ones*.",
+   "lines": [
+    "The",
+    "*aftershocks*"
+   ],
+   "source": "California Geological Survey, Loma Prieta"
+  },
+  {
+   "type": "chapter",
+   "say": "Up on the busiest bridge in the West, something gave way. |Chapter two. |The *bridge*.",
+   "number": 2,
+   "title": "The Bridge",
+   "line": "*Oakland to San Francisco*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "This is the San Francisco Oakland Bay Bridge, and it's not supposed to look like this. This U S G S photo was taken after the quake. Look at that gap in the upper *deck*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bay_Bridge_collapse_2.jpg",
+   "caption": "Bay Bridge after the quake, 1989",
+   "source": "C.E. Meyer, U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says a section of the upper deck broke loose and fell onto the deck below. |People were driving on both levels when it *happened*.",
+   "lines": [
+    "The deck",
+    "*fell*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a closer look at the fallen section from above. Wikipedia puts it at about two hundred fifty tons of steel and *concrete*.",
+   "item": "https://commons.wikimedia.org/wiki/File:LomaPrieta-BayBridge-collapsed-section2.jpg",
+   "caption": "The fallen section of the Bay Bridge",
+   "source": "E.V. Leyendecker, U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "card",
+   "say": "One driver died there, Wikipedia says. A twenty three year old woman drove into the gap after traffic was sent the wrong way in the *confusion*.",
+   "lines": [
+    "One",
+    "*driver*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "stat",
+   "say": "The bridge wasn't usable for a month, the state survey says. Wikipedia says it reopened on |November *eighteenth*.",
+   "kicker": "After the repairs",
+   "value": 18,
+   "label": "November, the day it reopened",
+   "tone": "teal",
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "card",
+   "say": "So how'd people get across the bay? The U S G S says emergency ferry service started six days after the quake. For a while, the old way was the only *way*.",
+   "lines": [
+    "Back to",
+    "*the ferry*"
+   ],
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "chapter",
+   "say": "But the worst of it wasn't on the bridge. It was on a freeway in Oakland. |Chapter three. |The *Cypress*.",
+   "number": 3,
+   "title": "The Cypress",
+   "line": "*Oakland, Interstate 880*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "This was the Cypress Street Viaduct, a double deck stretch of Interstate eight eighty in Oakland. The top deck came down on the bottom *one*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Cypress_collapsed.jpg",
+   "caption": "Cypress Street Viaduct, Oakland, 1989",
+   "source": "U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "share",
+   "say": "The U S G S says that of the sixty three people who died in the earthquake, forty two were killed right here. That's about |two out of every *three*.",
+   "title": "Deaths at the Cypress Viaduct",
+   "value": 67,
+   "label": "of all deaths, 42 of 63, per USGS",
+   "tone": "red",
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "quote",
+   "say": "Failure of highway systems was the single largest cause of loss of life during the earthquake.",
+   "text": "Failure of highway systems was the single largest cause of loss of life during the earthquake.",
+   "by": "U.S. Geological Survey",
+   "reader": "woman",
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "photo",
+   "say": "Here's how it looked from the street. Wikipedia says the people who died there were crushed in their *cars*.",
+   "item": "https://commons.wikimedia.org/wiki/File:022srUSGSCyprusVia.jpg",
+   "caption": "The collapsed upper deck of the Cypress",
+   "source": "H.G. Wilshire, U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And it could have been worse. Because of the World Series, rush hour traffic was lighter than usual. Wikipedia says that likely saved lives, but nobody can say exactly how *many*.",
+   "lines": [
+    "Lighter",
+    "*traffic*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "This U S G S photo shows one of the columns that failed. The U S G S says big bridge failures came down to old designs that didn't plan for this kind of *shaking*.",
+   "item": "https://commons.wikimedia.org/wiki/File:LomaPrieta-CypressStructure-failed-column.jpeg",
+   "caption": "A failed column on the Cypress",
+   "source": "H.G. Wilshire, U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Then came one of the stories people remember most. Wikipedia says a man named Buck Helm was pulled out of his car alive after about |ninety hours in the *wreck*.",
+   "kicker": "Freed October 21",
+   "value": 90,
+   "label": "hours trapped, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "card",
+   "say": "For a moment, it looked like the country'd been handed a miracle. But Wikipedia says he died about a month later. He was fifty eight years *old*.",
+   "lines": [
+    "A month",
+    "*later*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "chapter",
+   "say": "Back in San Francisco, one neighborhood got hit far harder than the rest. |Chapter four. |The *Marina*.",
+   "number": 4,
+   "title": "The Marina",
+   "line": "*Built on fill*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "The Marina District sits right on the bay, across from where the bridge came down. |And here's why that matters. Wikipedia says a lot of it was built on landfill, laid down for a world's fair in nineteen fifteen.",
+   "base": "us",
+   "view": [
+    -122.55,
+    37.68,
+    -122.2,
+    37.86
+   ],
+   "held": [
+    {
+     "pin": [
+      -122.386,
+      37.713
+     ],
+     "label": "Candlestick Park"
+    }
+   ],
+   "steps": [
+    {
+     "pin": [
+      -122.44,
+      37.8
+     ],
+     "label": "Marina District"
+    },
+    {
+     "pin": [
+      -122.36,
+      37.8
+     ],
+     "label": "Bay Bridge"
+    }
+   ],
+   "source": "Map: Natural Earth. Positions approximate. Wikipedia, 1989 Loma Prieta earthquake",
+   "date": "October 17, 1989"
+  },
+  {
+   "type": "card",
+   "say": "That fill was mostly sand and debris. When the shaking hit, it turned soft, almost like liquid. Scientists call it *liquefaction*.",
+   "lines": [
+    "Liquid",
+    "*ground*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "And this is what it does to a building. The bottom floor couldn't hold, and it just *gave*.",
+   "item": "https://commons.wikimedia.org/wiki/File:LomaPrieta-Marina.jpeg",
+   "caption": "Marina District, after the quake",
+   "source": "J.K. Nakata, U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "list",
+   "say": "The U S G S put numbers on it. |Soft soil made the shaking about twice as strong. |Liquefaction at one hundred thirty four places cost about a hundred million dollars. |And the Marina needed more than three times as many pipe repairs as anywhere *else*.",
+   "title": "What soft ground did, per USGS",
+   "points": [
+    "Shaking about twice as strong",
+    "$99.2M lost at 134 sites",
+    "Marina: over 3x the pipe repairs"
+   ],
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "photo",
+   "say": "This is the corner of Beach and Divisadero. Wikipedia says a broken gas main started a major fire here that *night*.",
+   "item": "https://commons.wikimedia.org/wiki/File:BeachDivisideroMarinaLomaPrietaEarthquake.jpeg",
+   "caption": "Beach and Divisadero, Marina District",
+   "source": "J.K. Nakata, U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And the hydrants didn't work. So Wikipedia says the city's fireboat, the Phoenix, pumped water straight out of the bay to the engines on *shore*.",
+   "lines": [
+    "The",
+    "*fireboat*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what Wikipedia counts for the Marina. |Four people died. |Four buildings burned. |And seven buildings *collapsed*.",
+   "title": "The Marina District, per Wikipedia",
+   "items": [
+    {
+     "label": "Deaths",
+     "value": 4,
+     "tone": "red"
+    },
+    {
+     "label": "Buildings burned",
+     "value": 4,
+     "tone": "gold"
+    },
+    {
+     "label": "Buildings collapsed",
+     "value": 7,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "Even the sidewalks couldn't take it. In this U S G S photo, the street itself has *cracked* open.",
+   "item": "https://commons.wikimedia.org/wiki/File:LomaPrieta-Marina2.jpg",
+   "caption": "Buckled sidewalk in the Marina",
+   "source": "D. Perkins, U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't just the city. Down near the epicenter in Santa Cruz, Wikipedia says falling debris killed three people around a downtown shopping street. About thirty one buildings there had to come *down*.",
+   "lines": [
+    "Santa Cruz",
+    "*too*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "And up in the mountains, the hillsides came loose. The U S G S says landslides damaged at least two hundred homes and cost about thirty million *dollars*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USGS_-_1989_Loma_Prieta_earthquake_-_Landslide_Debris_on_Highway.jpg",
+   "caption": "Landslide debris on a highway, 1989",
+   "source": "U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the count, and the long rebuild. |Chapter five. |The *aftermath*.",
+   "number": 5,
+   "title": "The Aftermath",
+   "line": "*1989 to 2001*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "At first, nobody knew how bad it was, and the guesses weren't good. Wikipedia says early news reports put the death toll around three hundred. Within days, it was corrected to sixty *three*.",
+   "lines": [
+    "Three hundred?",
+    "*No. Sixty three.*"
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "stat",
+   "say": "The state survey says |three thousand seven hundred fifty seven people were reported *injured*.",
+   "kicker": "Injured",
+   "value": 3757,
+   "label": "people hurt, per state geologists",
+   "tone": "red",
+   "source": "California Geological Survey, Loma Prieta"
+  },
+  {
+   "type": "bars",
+   "say": "And what did it cost? It depends who you ask. |The U S G S says about five point nine billion dollars in losses. |The state survey says six point eight billion in direct damage. |And it says some estimates went as high as *ten*.",
+   "title": "Cost of the quake, $ billions",
+   "items": [
+    {
+     "label": "USGS, total losses",
+     "value": 5.9,
+     "tone": "teal"
+    },
+    {
+     "label": "Calif. survey, direct",
+     "value": 6.8,
+     "tone": "gold"
+    },
+    {
+     "label": "Highest estimates",
+     "value": 10,
+     "tone": "red"
+    }
+   ],
+   "decimals": 1,
+   "source": "USGS and California Geological Survey"
+  },
+  {
+   "type": "card",
+   "say": "And people lost their homes. The U S G S says sixteen thousand housing units couldn't be lived in. The state survey counts about twelve thousand people *displaced*.",
+   "lines": [
+    "Sixteen thousand",
+    "*homes*"
+   ],
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "card",
+   "say": "Inspectors had to check thousands of buildings, fast. The U S G S says this quake was the first real test of a new system for doing that, posting a sign on each building to say whether it was safe to go *in*.",
+   "lines": [
+    "Safe",
+    "*to go in?*"
+   ],
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "list",
+   "say": "Under the streets, the damage kept going. |The U S G S says thirteen miles of gas lines had to be replaced. |More than twelve hundred water leaks and breaks got fixed. |And at least five power substations were badly *damaged*.",
+   "title": "Under the streets, per USGS",
+   "points": [
+    "13 miles of gas lines replaced",
+    "Over 1,200 water leaks fixed",
+    "At least 5 substations damaged"
+   ],
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "timeline",
+   "say": "As for the series, it went on. |Wikipedia says it was put off for ten days, the longest delay in World Series history. |It started again on October twenty seventh. |And the A's won it in four straight *games*.",
+   "title": "The 1989 World Series",
+   "events": [
+    {
+     "year": "Oct 17",
+     "text": "Game three stopped"
+    },
+    {
+     "year": "Oct 27",
+     "text": "Play resumes"
+    },
+    {
+     "year": "Oct 28",
+     "text": "A's sweep the Giants"
+    }
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "quote",
+   "say": "the greatest open in the history of television! Bar none!",
+   "text": "the greatest open in the history of television! Bar none!",
+   "by": "Al Michaels, years later, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "timeline",
+   "say": "The city didn't look the same after that. |Wikipedia says San Francisco tore down the Embarcadero Freeway in nineteen ninety one. |In Oakland, a new freeway was built around the neighborhood. |And the Cypress route became a boulevard, Mandela *Parkway*.",
+   "title": "What came down",
+   "events": [
+    {
+     "year": "1991",
+     "text": "Embarcadero Freeway gone"
+    },
+    {
+     "year": "1997",
+     "text": "New Oakland freeway opens"
+    },
+    {
+     "year": "Later",
+     "text": "Mandela Parkway"
+    }
+   ],
+   "source": "Wikipedia, 1989 Loma Prieta earthquake"
+  },
+  {
+   "type": "card",
+   "say": "And the state changed the rules. The U S G S says research on this quake helped lead to California's Seismic Hazards Mapping Act in nineteen ninety. Now the state maps the ground that's most likely to fail.",
+   "lines": [
+    "Mapping",
+    "*the danger*"
+   ],
+   "source": "USGS, Loma Prieta professional papers"
+  },
+  {
+   "type": "stat",
+   "say": "But the next one could be worse. The state survey says a magnitude seven point five on the Hayward Fault could cause |sixty five billion dollars in *damage*.",
+   "kicker": "The Hayward Fault",
+   "prefix": "$",
+   "value": 65,
+   "suffix": "B",
+   "label": "possible damage, per state survey",
+   "tone": "red",
+   "source": "California Geological Survey, Loma Prieta"
+  },
+  {
+   "type": "card",
+   "say": "That's the World Series earthquake. Fifteen or twenty seconds of shaking, sixty three people who didn't come home, and a moment nobody watching that night ever *forgot*.",
+   "lines": [
+    "Nobody",
+    "*forgot*"
+   ]
+  }
+ ]
+}
