@@ -1,0 +1,617 @@
+{
+ "style": "clean",
+ "hook": "flashforward",
+ "title": "Napster: The Free Jukebox That Broke the Music Business",
+ "description": "In June 1999, an 18-year-old's program let anyone download almost any song for free. Within a year Napster had 25 million users, and then came the RIAA, Metallica, Dr. Dre and a federal judge. The rise, the lawsuits, the shutdown, the bankruptcy, and how it changed the way we listen.",
+ "tags": [
+  "Napster",
+  "Shawn Fanning",
+  "Sean Parker",
+  "Metallica",
+  "1999",
+  "music industry",
+  "MP3",
+  "file sharing",
+  "dot com"
+ ],
+ "thumb": [
+  "NAPSTER",
+  "*FREE MUSIC*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Sony_Discman_D-145_face_20160921a.jpg",
+ "links": [
+  {
+   "name": "TIME: Meet the Napster (2000)",
+   "url": "https://time.com/archive/6954963/meet-the-napster/"
+  },
+  {
+   "name": "CBS News: After Napster, the music industry winds up humming",
+   "url": "https://www.cbsnews.com/news/after-napster-the-music-industry-winds-up-humming"
+  },
+  {
+   "name": "USA Today via Yahoo: 25 years since Napster launched",
+   "url": "https://ca.news.yahoo.com/25-years-since-napster-launched-100154339.html"
+  },
+  {
+   "name": "Wikipedia: Napster",
+   "url": "https://en.wikipedia.org/wiki/Napster"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "September two thousand one. A tiny company in California agrees to pay |twenty six million dollars, Wikipedia says, for music that people had already *downloaded*.",
+   "kicker": "September 2001",
+   "prefix": "$",
+   "value": 26,
+   "suffix": "M",
+   "label": "for past downloads, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "card",
+   "say": "Not long before that, the company didn't even exist. It was a program on a teenager's computer. |And in between, it turned the whole music business upside *down*.",
+   "lines": [
+    "Upside",
+    "*down*"
+   ]
+  },
+  {
+   "type": "share",
+   "say": "By one count, that program pulled so much traffic at some colleges that |up to sixty one *percent* of their outside internet traffic was music files.",
+   "title": "College internet traffic",
+   "value": 61,
+   "label": "was MP3 files, at its worst",
+   "tone": "gold",
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Napster. The free jukebox that the music business couldn't *stop*.",
+   "text": "Napster: The Free Jukebox That Broke the Music Business",
+   "line": "1999 to 2002"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with one kid, one computer, and a whole lot of late nights. |Chapter one. |The *dorm room*.",
+   "number": 1,
+   "title": "The Dorm Room",
+   "line": "*1998 to 1999*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "This is Shawn Fanning, photographed some years later. TIME says that in high school, on Cape Cod, he taught himself to program the summer before his senior *year*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Shawn_Fanning.jpg",
+   "caption": "Shawn Fanning, years later",
+   "source": "Joi Ito, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "photo",
+   "say": "Then he went off to Northeastern University in Boston. This is an old photo of the campus, from the Library of *Congress*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Northeastern_University,_Boston,_Massachusetts._LOC_gsc.5a25217.jpg",
+   "caption": "Northeastern University, decades earlier",
+   "source": "Gottscho-Schleisner, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The name came from high school, too. Wikipedia says his nickname was Nappy, and TIME says it was a crack about his hair. |So the program became *Napster*.",
+   "lines": [
+    "Nappy",
+    "*to Napster*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't a big company with a lab. TIME says Fanning was an eighteen year old college dropout by the time he was writing it, in the middle of nineteen ninety *nine*.",
+   "lines": [
+    "18 years",
+    "*old*"
+   ],
+   "source": "TIME, Meet the Napster, October 2000"
+  },
+  {
+   "type": "atlas",
+   "say": "TIME says he wrote much of it in his uncle's office in Hull, on the coast south of Boston. |And he left his dorm room behind, clothes, books, bedding and all, and never went *back*.",
+   "base": "world",
+   "view": [
+    -71.8,
+    41.4,
+    -69.6,
+    42.8
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -71.09,
+      42.34
+     ],
+     "label": "Boston"
+    },
+    {
+     "pin": [
+      -70.88,
+      42.3
+     ],
+     "label": "Hull",
+     "sub": "Uncle's office"
+    },
+    {
+     "pin": [
+      -70.08,
+      41.69
+     ],
+     "label": "Harwich",
+     "sub": "High school"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. TIME, Meet the Napster, Octobe",
+   "date": "1999"
+  },
+  {
+   "type": "quote",
+   "say": "I had to focus on functionality, to keep it real simple.",
+   "text": "I had to focus on functionality, to keep it real simple.",
+   "by": "Shawn Fanning, to TIME, 2000",
+   "reader": "man",
+   "source": "TIME, Meet the Napster, October 2000"
+  },
+  {
+   "type": "card",
+   "say": "TIME says it took him about three months to write, and that he once worked sixty hours *straight*. His older friends online didn't think it'd work. |They told him people don't share.",
+   "lines": [
+    "60 hours",
+    "*straight*"
+   ],
+   "source": "TIME, Meet the Napster, October 2000"
+  },
+  {
+   "type": "quote",
+   "say": "It's a selfish world, and nobody wants to share,",
+   "text": "It's a selfish world, and nobody wants to share,",
+   "by": "Fanning's online friends, as told to TIME",
+   "reader": "man",
+   "source": "TIME, Meet the Napster, October 2000"
+  },
+  {
+   "type": "chapter",
+   "say": "And then they'd be proven very, very wrong, faster than anybody imagined. |Chapter two. |The *jukebox*.",
+   "number": 2,
+   "title": "The Jukebox",
+   "line": "*June 1999*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Napster launched in June nineteen ninety nine, with Fanning and a partner, Sean Parker. NPR and USA Today both give the date as June *first*.",
+   "lines": [
+    "June 1,",
+    "*1999*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "card",
+   "say": "At first it only ran on Windows computers. Wikipedia says the Mac version didn't come out until December. |But that didn't slow it *down*.",
+   "lines": [
+    "Windows",
+    "*first*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "photo",
+   "say": "That's Sean Parker, in a later photo. You might know him from what came next. USA Today says he went on to invest in *Spotify*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sean_Parker_(6257084516).jpg",
+   "caption": "Sean Parker, years later",
+   "source": "JD Lasica, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "list",
+   "say": "So how did it work? |You typed in a song. |Napster found someone else's computer that had it. |And you downloaded it straight from them. Free.",
+   "title": "How Napster worked",
+   "points": [
+    "Type in a song",
+    "Find someone who has it",
+    "Download it from them, free"
+   ],
+   "source": "TIME, Meet the Napster, October 2000"
+  },
+  {
+   "type": "photo",
+   "say": "Think about what that meant in nineteen ninety nine. If you wanted one song, you usually bought the whole album on C D, and carried it around in something like *this*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sony_Discman_D-145_face_20160921a.jpg",
+   "caption": "A portable CD player",
+   "source": "MiNe, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "The author Stephen Witt put it best, in USA Today. Napster wasn't just a file sharing service, he said. It was the infinite digital jukebox. |And it was *free*.",
+   "lines": [
+    "The infinite",
+    "*jukebox*"
+   ],
+   "source": "USA Today, 25 years since Napster, 2024"
+  },
+  {
+   "type": "stat",
+   "say": "TIME says Napster passed |twenty five million users in less than a *year*.",
+   "kicker": "Users, first year",
+   "value": 25,
+   "suffix": "M",
+   "label": "in under a year, per TIME",
+   "tone": "red",
+   "source": "TIME, Meet the Napster, October 2000"
+  },
+  {
+   "type": "card",
+   "say": "Colleges felt it first. Wikipedia says the traffic overloaded campus networks, and a lot of schools just blocked Napster *outright*.",
+   "lines": [
+    "Blocked",
+    "*on campus*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "bars",
+   "say": "How big did it get? It depends who you ask. |Wikipedia says the verified peak was twenty six point four million users, in February two thousand one. |And unofficial estimates go all the way to eighty *million*.",
+   "title": "Napster users at peak, millions",
+   "items": [
+    {
+     "label": "Verified, Feb. 2001",
+     "value": 26.4,
+     "tone": "teal"
+    },
+    {
+     "label": "Unofficial estimate",
+     "value": 80,
+     "tone": "red"
+    }
+   ],
+   "decimals": 1,
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "photo",
+   "say": "The company moved to Redwood City, California, TIME says. And the music business was already coming for *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Redwood_City_Western_Arch.jpg",
+   "caption": "Redwood City, California",
+   "source": "Coolcaesar, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "And here's a twist. TIME reported that C D sales had gone up by about five hundred million dollars that year. |So was Napster really killing music? Nobody could agree *yet*.",
+   "lines": [
+    "CD sales",
+    "*went up?*"
+   ],
+   "source": "TIME, Meet the Napster, October 2000"
+  },
+  {
+   "type": "chapter",
+   "say": "The record companies moved first. But it was a rock band that made it personal. |Chapter three. |*Metallica*.",
+   "number": 3,
+   "title": "Metallica",
+   "line": "*1999 to 2000*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "And keep this in mind. The labels weren't struggling. CBS News, citing the industry's own numbers, says nineteen ninety nine was its biggest sales year ever. |So they had a lot to *lose*.",
+   "lines": [
+    "A lot",
+    "*to lose*"
+   ],
+   "source": "CBS News, citing RIAA figures, 2016"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the record industry's trade group, the R I A A, sued Napster in December nineteen ninety nine. That's just six months after it *launched*.",
+   "lines": [
+    "Sued in",
+    "*six months*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "stat",
+   "say": "USA Today, citing the Wall Street Journal, says the suit asked for |one hundred thousand dollars for every copyrighted song. That came to about a hundred million *dollars*.",
+   "kicker": "The RIAA's ask",
+   "prefix": "$",
+   "value": 100000,
+   "label": "per copyrighted song",
+   "tone": "red",
+   "source": "USA Today, 25 years since Napster, 2024"
+  },
+  {
+   "type": "card",
+   "say": "Then, in April two thousand, Metallica sued too. And they didn't just file papers. They went looking for the people downloading their *music*.",
+   "lines": [
+    "Metallica",
+    "*sues*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the band identified |three hundred thirty five thousand people sharing its songs, with close to sixty thousand pages of *evidence*.",
+   "kicker": "Metallica's list",
+   "value": 335000,
+   "label": "users named, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "photo",
+   "say": "USA Today says that in May, the band showed up with boxes of files on those users. Drummer Lars Ulrich, seen here years later, explained why they'd *done* it.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lars_Ulrich_2009.jpg",
+   "caption": "Lars Ulrich, 2009",
+   "source": "Alberto Cabello, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "It was never about money and greed, Ulrich said, according to USA Today. |It was about *control*.",
+   "lines": [
+    "About",
+    "*control*"
+   ],
+   "source": "USA Today, 25 years since Napster, 2024"
+  },
+  {
+   "type": "card",
+   "say": "About a month later, Wikipedia says, Doctor Dre sued too, after Napster wouldn't take his songs down. |And a lot of fans weren't happy with the *artists*.",
+   "lines": [
+    "Doctor Dre",
+    "*sues too*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "quote",
+   "say": "It was like music should be free.",
+   "text": "It was like music should be free.",
+   "by": "Eminem, via USA Today",
+   "reader": "man",
+   "source": "USA Today, 25 years since Napster, 2024"
+  },
+  {
+   "type": "card",
+   "say": "That's the strange part of this story. The courts would find, CBS News says, that Napster was encouraging copyright infringement on a wholesale scale. And yet a lot of its users were angry at the *bands*.",
+   "lines": [
+    "Who were",
+    "*the bad guys?*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And then, as these things usually do, it all went to court. |Chapter four. |The *ruling*.",
+   "number": 4,
+   "title": "The Ruling",
+   "line": "*2000 to 2001*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The case landed in federal court in San Francisco, just up the road from Napster's offices in Redwood *City*.",
+   "base": "world",
+   "view": [
+    -126.0,
+    23.0,
+    -64.0,
+    50.5
+   ],
+   "held": [],
+   "steps": [
+    {
+     "view": [
+      -123.4,
+      36.9,
+      -121.3,
+      38.4
+     ]
+    },
+    {
+     "pin": [
+      -122.23,
+      37.49
+     ],
+     "label": "Napster HQ"
+    },
+    {
+     "battle": [
+      -122.42,
+      37.78
+     ],
+     "label": "Federal court",
+     "sub": "San Francisco"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Napster",
+   "date": "July 2000"
+  },
+  {
+   "type": "card",
+   "say": "In July two thousand, Wikipedia says, Judge Marilyn Hall Patel ordered Napster to stop the sharing of copyrighted music. |Two days later, an appeals court put that order on *hold*.",
+   "lines": [
+    "Put",
+    "*on hold*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "share",
+   "say": "Napster hired a star lawyer, David Boies. TIME says he put the company's chances of winning at |fifty fifty. And for a while, it looked like the labels might just make a *deal*.",
+   "title": "Napster's odds, per its lawyer",
+   "value": 50,
+   "label": "chance of winning",
+   "tone": "gold",
+   "source": "TIME, Meet the Napster, October 2000"
+  },
+  {
+   "type": "card",
+   "say": "In October two thousand, Wikipedia says, Bertelsmann became the first major label to drop its lawsuit. It started working with Napster *instead*.",
+   "lines": [
+    "Bertelsmann",
+    "*switches sides*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "stat",
+   "say": "And in February two thousand one, Wikipedia says, Napster offered the labels |one billion dollars over five years to settle. The offer went *nowhere*.",
+   "kicker": "February 2001",
+   "prefix": "$",
+   "value": 1,
+   "suffix": "B",
+   "label": "offered over five years",
+   "tone": "gold",
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "timeline",
+   "say": "Then it fell apart fast. |February two thousand one, CBS News says, the court decision that dealt it a death blow. |July two thousand one, Napster shut its network down. |And it never came back *on*.",
+   "title": "The end of the free Napster",
+   "events": [
+    {
+     "year": "Feb 2001",
+     "text": "Court rules against it"
+    },
+    {
+     "year": "Jul 2001",
+     "text": "Network shuts down"
+    },
+    {
+     "year": "After",
+     "text": "Never restarts"
+    }
+   ],
+   "source": "Wikipedia and CBS News"
+  },
+  {
+   "type": "card",
+   "say": "There was one last twist, Wikipedia says. In mid July, the appeals court lifted the shutdown order, after Napster promised to block nearly all unauthorized swapping. |But it didn't matter. Napster never switched back *on*.",
+   "lines": [
+    "Never",
+    "*switched back on*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that in July two thousand one, Napster settled with Metallica and Doctor Dre. And that September came the deal from the start of this story. |Twenty six million dollars for past *downloads*.",
+   "lines": [
+    "$26 million",
+    "*for the past*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "chapter",
+   "say": "So that was the end of Napster. Except it wasn't really. |Chapter five. |The *afterlife*.",
+   "number": 5,
+   "title": "The Afterlife",
+   "line": "*2002 and after*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Bertelsmann agreed to buy what was left for eighty five million dollars, in May two thousand two. A month later, Napster filed for *bankruptcy*.",
+   "lines": [
+    "Chapter",
+    "*eleven*"
+   ],
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "card",
+   "say": "The R I A A didn't stop with Napster, either. CBS News says it went on to sue individual people who'd downloaded music illegally, from Napster and services like it.",
+   "lines": [
+    "Suing",
+    "*the fans*"
+   ],
+   "source": "CBS News, citing RIAA figures, 2016"
+  },
+  {
+   "type": "stat",
+   "say": "Then a judge blocked that sale. And in November two thousand two, Wikipedia says, Roxio bought the Napster name and logo for just |five point three million *dollars*.",
+   "kicker": "November 2002",
+   "prefix": "$",
+   "value": 5.3,
+   "suffix": "M",
+   "decimals": 1,
+   "label": "for the name and logo",
+   "tone": "red",
+   "source": "Wikipedia, Napster"
+  },
+  {
+   "type": "photo",
+   "say": "By the time Roxio relaunched it as a paid service in two thousand three, USA Today says, Apple's iTunes store was already selling songs. For the gadget that played them, think of *this*.",
+   "item": "https://commons.wikimedia.org/wiki/File:IPod_first_generation_click-wheel-2004-11-30.jpg",
+   "caption": "First generation iPod",
+   "source": "pvera on Flickr, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "bars",
+   "say": "And the record business? The R I A A's numbers, as CBS News reported them. |Sales peaked at fourteen point six billion dollars in nineteen ninety nine. |By twenty fourteen, they'd fallen to six point nine seven *billion*.",
+   "title": "U.S. music sales, $ billions",
+   "items": [
+    {
+     "label": "1999",
+     "value": 14.6,
+     "tone": "gold"
+    },
+    {
+     "label": "2014",
+     "value": 6.97,
+     "tone": "red"
+    }
+   ],
+   "decimals": 2,
+   "source": "CBS News, citing RIAA figures, 2016"
+  },
+  {
+   "type": "card",
+   "say": "CBS says that by twenty fourteen, digital music had finally caught up with C Ds and records. Each made up forty six percent of the business. |The jukebox Fanning built had *won*.",
+   "lines": [
+    "46%",
+    "*digital*"
+   ],
+   "source": "CBS News, citing RIAA figures, 2016"
+  },
+  {
+   "type": "quote",
+   "say": "Napster had been this cultural revolution, much more than it was ever a legitimate company.",
+   "text": "Napster had been this cultural revolution, much more than it was ever a legitimate company.",
+   "by": "Sean Parker, via USA Today",
+   "reader": "man",
+   "source": "USA Today, 25 years since Napster, 2024"
+  },
+  {
+   "type": "photo",
+   "say": "So the next time you stream a song, or pick up an old C D, remember where it started. |A teenager, three months of code, and an idea his friends said wouldn't *work*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Stack_of_CDs_resting_on_a_wooden_table_near_a_computer_keyboard_in_a_home_office_setting.jpg",
+   "caption": "A stack of CDs",
+   "source": "Shixart1985, CC BY, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "And Napster itself? It's still around. USA Today says it's now a paid subscription service with more than a hundred ten million *tracks*.",
+   "lines": [
+    "Still",
+    "*around*"
+   ],
+   "source": "USA Today, 25 years since Napster, 2024"
+  },
+  {
+   "type": "card",
+   "say": "That's Napster. It lost in court. It went broke. And it still changed the way the whole world listens to *music*.",
+   "lines": [
+    "It lost.",
+    "*It still won.*"
+   ]
+  }
+ ]
+}
