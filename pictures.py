@@ -106,3 +106,18 @@ def inkify(im, night=False, long=1920):
     out = cv2.GaussianBlur(np.minimum(lines, tone), (0, 0), 0.7)
     paper, ink = (np.array([18, 17, 16.]), np.array([228, 222, 208.])) if night else (np.array([236, 229, 213.]), np.array([28, 26, 23.]))
     return Image.fromarray((paper * out[..., None] + ink * (1 - out[..., None])).astype(np.uint8))
+
+
+def lift(im):
+    """the object alone, in colour, on a clear background, cropped to it (its own alpha if it has one, else BiRefNet)"""
+    if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
+        im = im.convert("RGBA"); a = np.asarray(im)[..., 3].astype(np.float32) / 255
+    else:
+        im = im.convert("RGB"); a = np.clip((subject(im) - 0.3) / 0.45, 0, 1)
+    rgb = np.asarray(im.convert("RGB")); ys, xs = np.where(a > 0.5)
+    if len(xs) < 50:
+        return None
+    pad = 12; x0, x1, y0, y1 = max(0, xs.min() - pad), min(a.shape[1], xs.max() + pad), max(0, ys.min() - pad), min(a.shape[0], ys.max() + pad)
+    out = np.dstack([rgb, (a * 255).astype(np.uint8)])[y0:y1, x0:x1]
+    res = Image.fromarray(out, "RGBA"); res.thumbnail((1400, 1400), Image.LANCZOS)
+    return res

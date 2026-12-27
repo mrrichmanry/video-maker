@@ -1,0 +1,157 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "Catalogue look sample: every American coin",
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+ "scenes": [
+  {
+   "type": "shelf",
+   "layout": "row",
+   "title": "Every American Coin, Explained",
+   "sub": "by the U.S. Mint's own numbers",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "Cent",
+     "scale": 19.05
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Jefferson-Nickel-Unc-Obv.jpg",
+     "label": "Nickel",
+     "scale": 21.21
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Dime_Obverse_13.png",
+     "label": "Dime",
+     "scale": 17.91
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:United_States_quarter,_obverse,_2004.png",
+     "label": "Quarter",
+     "scale": 24.26
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_50_Cent_Obv.png",
+     "label": "Half dollar",
+     "scale": 30.61
+    }
+   ],
+   "say": "There are five coins jingling around in most American pockets. Here's what each one is really made of, by the Mint's own *numbers*.",
+   "source": "U.S. Mint, coin specifications",
+   "mood": "light"
+  },
+  {
+   "type": "shelf",
+   "layout": "hero",
+   "title": "The Penny",
+   "sub": "Copper plated zinc",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "97.5% zinc",
+     "tag": "2.500 g",
+     "scale": 19.05
+    }
+   ],
+   "say": "Start with the penny. It looks like copper, but the U S Mint says it's copper plated zinc. Only two and a half percent of it is *copper*.",
+   "source": "U.S. Mint, coin specifications"
+  },
+  {
+   "type": "shelf",
+   "layout": "pair",
+   "title": "Smaller, but worth more",
+   "sub": "Actual size, side by side",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "Cent",
+     "tag": "19.05 mm",
+     "scale": 19.05
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Dime_Obverse_13.png",
+     "label": "Dime",
+     "tag": "17.91 mm",
+     "scale": 17.91,
+     "gold": true
+    }
+   ],
+   "say": "Now put it next to a dime. The dime is the smaller coin, under eighteen millimeters across. And it's still worth ten times as *much*.",
+   "source": "U.S. Mint, coin specifications"
+  },
+  {
+   "type": "shelf",
+   "layout": "hero",
+   "title": "The Nickel",
+   "sub": "Mostly copper, actually",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Jefferson-Nickel-Unc-Obv.jpg",
+     "label": "75% copper",
+     "tag": "5.000 g",
+     "scale": 21.21
+    }
+   ],
+   "say": "The nickel isn't mostly nickel, either. The Mint says it's three quarters copper. And it weighs exactly five *grams*.",
+   "source": "U.S. Mint, coin specifications"
+  },
+  {
+   "type": "shelf",
+   "layout": "pair",
+   "title": "Count the ridges",
+   "sub": "The Mint calls them reeds",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:United_States_quarter,_obverse,_2004.png",
+     "label": "Quarter",
+     "tag": "119 reeds",
+     "scale": 24.26
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_50_Cent_Obv.png",
+     "label": "Half dollar",
+     "tag": "150 reeds",
+     "scale": 30.61,
+     "gold": true
+    }
+   ],
+   "say": "Run your thumb along the edge of a quarter. Those ridges are called reeds, and the Mint counts one hundred nineteen. The half dollar has one hundred *fifty*.",
+   "source": "U.S. Mint, coin specifications"
+  },
+  {
+   "type": "shelf",
+   "layout": "row",
+   "title": "Five coins, explained",
+   "sub": "Sources: U.S. Mint and Wikipedia",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "1 cent",
+     "scale": 19.05
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Jefferson-Nickel-Unc-Obv.jpg",
+     "label": "5 cents",
+     "scale": 21.21
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Dime_Obverse_13.png",
+     "label": "10 cents",
+     "scale": 17.91
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:United_States_quarter,_obverse,_2004.png",
+     "label": "25 cents",
+     "scale": 24.26
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_50_Cent_Obv.png",
+     "label": "50 cents",
+     "scale": 30.61
+    }
+   ],
+   "say": "And the penny's run is ending. Starting in twenty twenty six, Wikipedia says, it's made only for collector sets. That's every American coin, *explained*.",
+   "source": "U.S. Mint and Wikipedia, Coins of the United States dollar"
+  }
+ ]
+}

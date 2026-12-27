@@ -22,10 +22,12 @@ import {CLEAN, CLEAN_FONTS, CleanThumb, SANS} from "./clean";
 import {Atlas} from "./atlas";
 import {Three} from "./three/shots";
 import {INK_VIEWS, INK_FONTS} from "./ink";
-const CLEAN_VIEWS = {...CLEAN, atlas: Atlas, three: Three};
+import {Shelf, SHELF_FONTS} from "./shelf";
+import "@fontsource/libre-caslon-text/400-italic.css";
+const CLEAN_VIEWS = {...CLEAN, atlas: Atlas, three: Three, shelf: Shelf};
 
 // texts are measured, so nothing is laid out before the fonts are there
-const loaded = Promise.all([...FONTS, ...CLEAN_FONTS, ...INK_FONTS].map((f) => document.fonts.load(f)));
+const loaded = Promise.all([...FONTS, ...CLEAN_FONTS, ...INK_FONTS, ...SHELF_FONTS].map((f) => document.fonts.load(f)));
 const WithFonts = ({children}) => {
   const [ok, setOk] = useState(false), [wait] = useState(() => delayRender("fonts"));
   useEffect(() => { loaded.then(() => setOk(true)); }, []);

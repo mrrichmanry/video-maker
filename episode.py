@@ -64,6 +64,7 @@ SPEC = {
     "share": {"title": "s44", "value": "n", "label": "s40", "tone": "tone"},
     "picto": {"title": "s44", "count": "i", "total": "i", "label": "s34", "icon": "icon", "tone": "tone"},
     "timeline": {"title": "s44", "events": [{"year": "s8", "text": "s40"}, 3, 6]},
+    "shelf": {"title": "s50", "sub": "s44?", "layout": "s4", "items": [{"item": "s250", "label": "s28", "tag": "s14?", "scale": "n?", "gold": "b?"}, 1, 6]},
     "list": {"title": "s44", "points": ["s44", 2, 5]},
     "map": {"title": "s44", "highlight": "states"},
     "front": {"title": "s40", "bbox": ["n", 4, 4], "countries": "countries", "points": [{"lon": "n", "lat": "n", "label": "s18"}, 0, 7],
@@ -72,7 +73,7 @@ SPEC = {
 HOOKS = {"number": "a shocking figure, said plainly, in the first sentence", "scene": "drops the viewer into one moment, in medias res, before saying why it matters",
          "question": "an open question the episode promises to answer", "myth": "what most people believe, then that it's wrong", "stakes": "why this matters to the viewer's money or life today",
          "flashforward": "shows the most dramatic moment first, then rewinds to how it began"}
-CLEAN_TYPES = {"photo", "card", "title", "chapter", "quote", "stat", "bars", "share", "line", "list", "timeline", "atlas"}
+CLEAN_TYPES = {"photo", "card", "title", "chapter", "quote", "stat", "bars", "share", "line", "list", "timeline", "atlas", "shelf"}
 SPEC["atlas"] = "atlas"  # checked by check_atlas
 CLEAN_TYPES.add("three"); SPEC["three"] = "three"  # real 3D shots, checked by THREE_SHOTS
 THREE_BASE = {"shot": "s12", "kicker": "s30?", "line": "s60?", "tone": "tone?"}
@@ -506,6 +507,15 @@ def clean_design(ep):
             s["pile"] = piles[-2:][::-1]; piles.append({q: s[q] for q in ("img", "iw", "ih")})
         if s.get("over"):
             p = ep["scenes"][i - 1]; s["under"] = {q: v for q, v in p.items() if q not in ("say", "source", "enter", "pile")} | {"n": i - 1}
+    last = None
+    for s in ep["scenes"]:  # shelves flow into each other: the next one starts from where the last one ended
+        if s["type"] == "shelf":
+            s["enter"], s["inkdark"] = "cut", True
+            if last:
+                s["prev"] = {q: last[q] for q in ("title", "sub", "layout", "items") if q in last} | {"items": [{q: v for q, v in it.items() if q != "item"} for it in last["items"]]}
+            last = s
+        else:
+            last = None
     if ep.get("paper") == "ink":  # the ink look: photos alternate cream and night, words sit over the last engraving
         back, k = None, 0
         for s in ep["scenes"]:
@@ -539,6 +549,12 @@ def photos(ep, name):
                 shutil.copy(got[0], pub / f"{key}.png"); w, h = Image.open(got[0]).size; s |= {"cut": f"{name}/{key}.png", "cw": w, "ch": h} | got[1]
             else:
                 print(f"scene {i}: no clear figure in {key}, shown as a print"); s["look"] = "print"
+    for i, s in enumerate(ep["scenes"]):  # catalogue shelves: each object lifted off its background, in colour
+        for it in s.get("items", []) if s["type"] == "shelf" else []:
+            key = keyof(it["item"]); got = pictures.lift(Image.open(fetch(it["item"], known, i)))
+            if not got:
+                raise SystemExit(f"scene {i}: no clear object in {key}")
+            got.save(pub / f"{key}.lift.png"); it |= {"cut": f"{name}/{key}.lift.png", "cw": got.width, "ch": got.height}
     pictures.cutter.cache_clear()  # gives the memory back before the browser starts
     if ep.get("style") == "clean":
         return clean_design(ep)
@@ -651,7 +667,7 @@ def sample(path):
         raise SystemExit("NOT VALID\n- " + "\n- ".join(errs))
     ep |= {"speed": CFG["speed"], "pronounce": CFG.get("pronounce", {}) | ep.get("pronounce", {})}
     d = ROOT / "out" / name; d.mkdir(parents=True, exist_ok=True); t0 = time.time(); say = lambda what: print(f"{what} ({time.time() - t0:.0f}s)", flush=True)
-    photos(ep, name) if any(s["type"] == "photo" for s in ep["scenes"]) else clean_design(ep)
+    photos(ep, name) if any(s["type"] in ("photo", "shelf") for s in ep["scenes"]) else clean_design(ep)
     x, end, lines = make.voice(ep); make.subtitles(lines, end, d / f"{name}.srt"); say(f"voice ready, {end:.1f} seconds")
     frames, film = make.shoot(for_film(ep["scenes"]), name); say("pictures ready")
     make.mix(x, end, ep["scenes"], film["notes"], name, d / "sound.wav"); make.develop(frames, film, ep["scenes"], d / "sound.wav", d / f"{name}.mp4"); (d / "sound.wav").unlink(); shutil.rmtree(frames); say("done")
