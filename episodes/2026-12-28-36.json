@@ -1,0 +1,660 @@
+{
+ "style": "clean",
+ "hook": "number",
+ "title": "Lehman Brothers: The Weekend Wall Street Broke",
+ "description": "On Monday, September 15, 2008, Lehman Brothers filed the largest bankruptcy in U.S. history. How a dry goods store from 1844 Montgomery, Alabama became the fourth-largest investment bank, bet on real estate, lost its buyers over one weekend, and set off a Monday the whole world felt. Animated maps, the numbers by source, and what came after.",
+ "tags": [
+  "Lehman Brothers",
+  "2008 financial crisis",
+  "Wall Street",
+  "bankruptcy",
+  "subprime",
+  "Dow Jones",
+  "AIG",
+  "Barclays",
+  "recession"
+ ],
+ "thumb": [
+  "LEHMAN",
+  "*$639 BILLION*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:NYSE,_Wall_Street,_Manhattan,_New_York,_10_Feb._2008.jpg",
+ "links": [
+  {
+   "name": "History.com: Lehman Brothers collapses",
+   "url": "https://www.history.com/this-day-in-history/september-15/lehman-brothers-collapses"
+  },
+  {
+   "name": "Harvard Business School Baker Library: Global impact of the collapse",
+   "url": "https://www.library.hbs.edu/hc/lehman/Exhibition/Global-Impact-of-the-Collapse"
+  },
+  {
+   "name": "Wikipedia: Bankruptcy of Lehman Brothers",
+   "url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Six hundred thirty nine billion dollars. History dot com says that's how much Lehman Brothers declared in assets, |when it filed for bankruptcy in September two thousand *eight*.",
+   "kicker": "September 15, 2008",
+   "prefix": "$",
+   "value": 639,
+   "suffix": "B",
+   "label": "in assets, per History.com",
+   "tone": "red",
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "card",
+   "say": "It was the largest bankruptcy filing in American history. Wikipedia says it still holds that record. |And it happened over one *weekend*.",
+   "lines": [
+    "One",
+    "*weekend*"
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "photo",
+   "say": "This photo was taken on the day it filed, Monday, September fifteenth. You can see the name, right there on the building. The sign was still up. The firm behind it was *finished*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers-NYC-20080915.jpg",
+   "caption": "Lehman Brothers, New York, September 15, 2008",
+   "source": "Robert Scoble, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of how a firm more than a hundred fifty years old vanished in a weekend. And why the whole world *felt* it.",
+   "text": "Lehman Brothers: The Weekend Wall Street Broke",
+   "line": "September 2008"
+  },
+  {
+   "type": "chapter",
+   "say": "To see how far it fell, you have to see where it started. |Chapter one. |The *store*.",
+   "number": 1,
+   "title": "The Store",
+   "line": "*1844 to 2007*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "History dot com says it began in eighteen forty four, in Montgomery, Alabama, as a dry goods store run by a German immigrant, Henry *Lehman*.",
+   "base": "world",
+   "view": [
+    -95.0,
+    28.0,
+    -68.0,
+    45.0
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -86.3,
+      32.37
+     ],
+     "label": "Montgomery, Alabama",
+     "sub": "1844"
+    },
+    {
+     "arrow": [
+      [
+       -86.3,
+       32.37
+      ],
+      [
+       -80.0,
+       37.5
+      ],
+      [
+       -74.0,
+       40.71
+      ]
+     ],
+     "tone": "gold"
+    },
+    {
+     "pin": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. History.com, Lehman Brothers c",
+   "date": "1844"
+  },
+  {
+   "type": "card",
+   "say": "His brothers, Emanuel and Mayer, joined him, and by eighteen fifty, History dot com says, the business was called Lehman *Brothers*.",
+   "lines": [
+    "Lehman",
+    "*Brothers*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "card",
+   "say": "Over the next century and a half it grew into a Wall Street giant. History dot com says American Express owned it for about a decade, then spun it off as a public company in nineteen ninety *four*.",
+   "lines": [
+    "Public",
+    "*in 1994*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "quote",
+   "say": "no firm can match Lehman for sheer virtuosity.",
+   "text": "no firm can match Lehman for sheer virtuosity.",
+   "by": "Fortune magazine, 1957, via Harvard Business School",
+   "reader": "man",
+   "source": "Harvard Business School Baker Library, Lehman collection"
+  },
+  {
+   "type": "card",
+   "say": "By two thousand eight, it was the fourth largest investment bank in America. History dot com says it had about twenty five thousand employees around the *world*.",
+   "lines": [
+    "25,000",
+    "*employees*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "card",
+   "say": "History dot com also points to a law change in nineteen ninety nine, the repeal of the Glass Steagall Act. It says that helped open the door for Lehman to move into trading, derivatives and real *estate*.",
+   "lines": [
+    "Glass Steagall",
+    "*repealed*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "photo",
+   "say": "And it was run by Richard Fuld, its longtime boss, seen here at a forum some years later. He'd go on to testify before Congress about what *happened*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Richard_S._Fuld,_Jr._at_World_Resources_Institute_forum_(cropped).jpg",
+   "caption": "Richard Fuld, years later",
+   "source": "World Resources Institute, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Here's the part that'll matter later. History dot com says Lehman bought five mortgage lenders in two thousand three and two thousand four. Some of them specialized in subprime *loans*.",
+   "lines": [
+    "Subprime",
+    "*loans*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "stat",
+   "say": "By the end of two thousand seven, History dot com says, Lehman was holding about |one hundred eleven billion dollars in real estate assets. That was more than double the year *before*.",
+   "kicker": "End of fiscal 2007",
+   "prefix": "$",
+   "value": 111,
+   "suffix": "B",
+   "label": "in real estate assets",
+   "tone": "red",
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "chapter",
+   "say": "And then something that wasn't supposed to happen, happened. House prices started to fall. |Chapter two. |The *slide*.",
+   "number": 2,
+   "title": "The Slide",
+   "line": "*2006 to 2008*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says subprime defaults started rising as home prices fell sharply, starting in the middle of two thousand six. And the banks holding those loans started to *bleed*.",
+   "lines": [
+    "Prices",
+    "*fall*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "card",
+   "say": "The first big name to go was Bear Stearns, another old Wall Street firm. History dot com says it was sold to JPMorgan Chase on March sixteenth, two thousand eight, with the federal government's *backing*.",
+   "lines": [
+    "Bear Stearns",
+    "*goes first*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "share",
+   "say": "Lehman looked like it could be next. Wikipedia says that in the first half of two thousand eight, its stock |lost seventy three *percent* of its value.",
+   "title": "Lehman stock, first half of 2008",
+   "value": 73,
+   "label": "of its value, lost",
+   "tone": "red",
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "card",
+   "say": "In June, History dot com says, Lehman reported its first loss since going public in nineteen ninety four. It raised six billion dollars to stay afloat. |It wasn't *enough*.",
+   "lines": [
+    "First",
+    "*loss*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "atlas",
+   "say": "Lehman looked for a rescuer abroad. Wikipedia says it talked with the Korea Development Bank. |And when those talks went on hold, on September ninth, the stock fell forty five percent in a *day*.",
+   "base": "world",
+   "view": [
+    -130.0,
+    -5.0,
+    160.0,
+    65.0
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -74.0,
+      40.71
+     ],
+     "label": "Lehman, New York"
+    },
+    {
+     "pin": [
+      126.98,
+      37.57
+     ],
+     "label": "Korea Development Bank"
+    },
+    {
+     "line": [
+      [
+       -74.0,
+       40.71
+      ],
+      [
+       126.98,
+       37.57
+      ]
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Bankruptcy of Lehma",
+   "date": "September 9, 2008"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the stock closed that day at just |seven dollars and seventy nine *cents*.",
+   "kicker": "September 9, 2008",
+   "prefix": "$",
+   "value": 7.79,
+   "decimals": 2,
+   "label": "per share, after a 45% drop",
+   "tone": "red",
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "card",
+   "say": "By then, Lehman didn't have months to fix things anymore. It couldn't wait for the market to turn. |It had *days*.",
+   "lines": [
+    "Days,",
+    "*not months*"
+   ]
+  },
+  {
+   "type": "list",
+   "say": "That same day, History dot com says, Lehman laid out its bad news. |Five point six billion dollars in write downs. |A three point nine three billion dollar quarterly loss. |And a plan to spin off fifty billion dollars of toxic *assets*.",
+   "title": "September 10, 2008",
+   "points": [
+    "$5.6 billion in write-downs",
+    "$3.93 billion quarterly loss",
+    "Plan to spin off $50 billion in bad assets"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the weekend that decided everything, and it didn't go the way Lehman hoped. |Chapter three. |The *weekend*.",
+   "number": 3,
+   "title": "The Weekend",
+   "line": "*September 12 to 14*",
+   "mood": "tense"
+  },
+  {
+   "type": "photo",
+   "say": "This is the Federal Reserve Bank of New York, in lower Manhattan. Wikipedia says that on Friday, September twelfth, its president called a meeting here about Lehman's *future*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_New_York_Building_003.jpg",
+   "caption": "Federal Reserve Bank of New York",
+   "source": "Kidfly182, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "type": "photo",
+   "say": "Its president was Timothy Geithner, who'd later become Treasury secretary. And the Treasury secretary at the time, Henry Paulson, was already looking for a *buyer*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Timothy_Franz_Geithner.jpg",
+   "caption": "Timothy Geithner",
+   "source": "CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "It had started even before the weekend. Wikipedia says that on Thursday, September eleventh, Paulson officially asked Barclays' Robert Diamond about buying *Lehman*.",
+   "lines": [
+    "Thursday,",
+    "*September 11*"
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "list",
+   "say": "By the weekend, Wikipedia says, there were two serious suitors, and both made offers. |Bank of America. |And Barclays, the big British *bank*.",
+   "title": "Who might buy Lehman?",
+   "points": [
+    "Bank of America",
+    "Barclays"
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "card",
+   "say": "But Wikipedia says the Treasury rejected Bank of America's terms. And that same weekend, Bank of America bought a different firm instead, Merrill *Lynch*.",
+   "lines": [
+    "Merrill",
+    "*instead*"
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "card",
+   "say": "That left Barclays. And History dot com says British regulators blocked the last minute deal. |So by Sunday, there was no buyer, and the government wasn't going to bail Lehman *out*.",
+   "lines": [
+    "No buyer.",
+    "*No bailout.*"
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "timeline",
+   "say": "And the clock was running. |Friday, the meeting at the New York Fed. |Sunday, no deal. |And Wikipedia says the government called in a bankruptcy lawyer, Harvey Miller, and asked him to file before the markets opened Monday *morning*.",
+   "title": "The deadline",
+   "events": [
+    {
+     "year": "Fri",
+     "text": "Meeting at the New York Fed"
+    },
+    {
+     "year": "Sun",
+     "text": "No buyer, no bailout"
+    },
+    {
+     "year": "Mon",
+     "text": "File before the open"
+    }
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "chapter",
+   "say": "And on Monday morning, the world woke up to the news. |Chapter four. |*Monday*.",
+   "number": 4,
+   "title": "Monday",
+   "line": "*September 15, 2008*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Lehman filed for Chapter eleven that Monday, September fifteenth, two thousand eight. It was the biggest bankruptcy the country had ever *seen*.",
+   "lines": [
+    "Chapter",
+    "*eleven*"
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "bars",
+   "say": "The filing was enormous. History dot com puts it at |six hundred thirty nine billion dollars in assets. |And six hundred thirteen billion in *debts*.",
+   "title": "Lehman at bankruptcy, $ billions",
+   "items": [
+    {
+     "label": "Assets",
+     "value": 639,
+     "tone": "gold"
+    },
+    {
+     "label": "Debts",
+     "value": 613,
+     "tone": "red"
+    }
+   ],
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "photo",
+   "say": "Then the markets opened, and it didn't take long to see how bad it'd be. This is the New York Stock Exchange, photographed earlier that year. That Monday was not a good day to be *there*.",
+   "item": "https://commons.wikimedia.org/wiki/File:NYSE,_Wall_Street,_Manhattan,_New_York,_10_Feb._2008.jpg",
+   "caption": "New York Stock Exchange, 2008",
+   "source": "Phillip Capper, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the Dow closed down just over five hundred points that day. That's |four point four percent, its biggest point drop since the days after September eleventh, two thousand *one*.",
+   "kicker": "Dow Jones, September 15",
+   "value": 4.4,
+   "suffix": "%",
+   "decimals": 1,
+   "prefix": "-",
+   "label": "drop, per Wikipedia",
+   "tone": "red",
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "share",
+   "say": "And it wasn't only Lehman. Wikipedia says shares of the insurance giant A I G |lost sixty one *percent* that same day. The next day, Harvard's library says, the New York Fed lent A I G eighty five billion dollars.",
+   "title": "AIG stock, September 15",
+   "value": 61,
+   "label": "of its value, lost in a day",
+   "tone": "red",
+   "source": "Wikipedia and HBS Baker Library"
+  },
+  {
+   "type": "card",
+   "say": "Then something happened that wasn't supposed to happen. A money market fund, the kind of account people treat like cash, lost money. Wikipedia says the Reserve Primary Fund held Lehman debt, and its shares fell below a dollar. That hadn't happened since nineteen ninety *four*.",
+   "lines": [
+    "Breaking",
+    "*the buck*"
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "card",
+   "say": "And Lehman was a major issuer of what's called commercial paper, short term IOUs that companies use to borrow. Harvard's Baker Library says that when it failed, that kind of lending froze around the *world*.",
+   "lines": [
+    "Frozen",
+    "*worldwide*"
+   ],
+   "source": "Harvard Business School Baker Library, Lehman collection"
+  },
+  {
+   "type": "chapter",
+   "say": "So who picked up the pieces? And who ended up paying for it? |Chapter five. |The *aftermath*.",
+   "number": 5,
+   "title": "The Aftermath",
+   "line": "*2008 to 2010*",
+   "mood": "slow"
+  },
+  {
+   "type": "atlas",
+   "say": "Lehman didn't survive as one company. It was carved up. |Barclays took the core of its American business, including the headquarters. |And Japan's Nomura, Wikipedia says, took its Asia Pacific business, then Europe and the Middle *East*.",
+   "base": "world",
+   "view": [
+    -130.0,
+    -5.0,
+    160.0,
+    65.0
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York",
+     "sub": "To Barclays"
+    },
+    {
+     "pin": [
+      139.7,
+      35.68
+     ],
+     "label": "Tokyo",
+     "sub": "Nomura"
+    },
+    {
+     "pin": [
+      -0.13,
+      51.51
+     ],
+     "label": "London",
+     "sub": "Europe to Nomura"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Bankruptcy of Lehma",
+   "date": "September 2008"
+  },
+  {
+   "type": "quote",
+   "say": "the most momentous bankruptcy hearing",
+   "text": "the most momentous bankruptcy hearing",
+   "by": "Judge James Peck, via History.com",
+   "reader": "man",
+   "source": "History.com, Lehman Brothers collapses"
+  },
+  {
+   "type": "card",
+   "say": "History dot com says the Barclays deal saved about ten thousand jobs. That's not nothing. But Harvard's Baker Library says about twenty six thousand Lehman employees around the world lost their *jobs*.",
+   "lines": [
+    "26,000",
+    "*jobs lost*"
+   ],
+   "source": "History.com and HBS Baker Library"
+  },
+  {
+   "type": "card",
+   "say": "And it reached far beyond Wall Street. Harvard's library says that in two thousand nine, General Motors and Chrysler both declared *bankruptcy*.",
+   "lines": [
+    "GM and",
+    "*Chrysler*"
+   ],
+   "source": "Harvard Business School Baker Library, Lehman collection"
+  },
+  {
+   "type": "timeline",
+   "say": "And the damage spread. |In October, the government launched the bank rescue called TARP. |By March two thousand nine, the Dow was at sixty five ninety four. |Unemployment hit ten percent. |And in twenty ten, Congress passed the Dodd Frank law to rein in Wall *Street*.",
+   "title": "After Lehman",
+   "events": [
+    {
+     "year": "Oct 2008",
+     "text": "TARP bank rescue"
+    },
+    {
+     "year": "Mar 2009",
+     "text": "Dow at 6,594"
+    },
+    {
+     "year": "2009",
+     "text": "Unemployment 10%"
+    },
+    {
+     "year": "2010",
+     "text": "Dodd-Frank passes"
+    }
+   ],
+   "source": "Harvard Business School Baker Library, Lehman collection"
+  },
+  {
+   "type": "atlas",
+   "say": "Overseas, it was the same story. Harvard's library says major debt crises followed. |Ireland. |Spain. |Greece. |Portugal. |And *Cyprus*.",
+   "base": "world",
+   "view": [
+    -12.0,
+    33.0,
+    36.0,
+    56.0
+   ],
+   "held": [],
+   "steps": [
+    {
+     "fill": [
+      "Ireland"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Spain"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Greece"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Portugal"
+     ],
+     "tone": "red"
+    },
+    {
+     "fill": [
+      "Cyprus"
+     ],
+     "tone": "red"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Harvard Business School Baker ",
+   "date": "After 2008"
+  },
+  {
+   "type": "card",
+   "say": "In Washington, people wanted answers, and they weren't patient about it. Wikipedia says Richard Fuld testified before a House committee, and the chairman, Henry Waxman, pointed out that Fuld would keep about four hundred eighty million *dollars*.",
+   "lines": [
+    "$480 million?",
+    "*Is that fair?*"
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "card",
+   "say": "Fuld, for his part, said he'd taken about three hundred million dollars in pay over eight years, Wikipedia says. And a later court examiner's report, in two thousand ten, raised questions about accounting moves called Repo one oh *five*.",
+   "lines": [
+    "Repo",
+    "*105*"
+   ],
+   "source": "Wikipedia, Bankruptcy of Lehman Brothers"
+  },
+  {
+   "type": "quote",
+   "say": "turbocharged today's populist surge, raising questions about income inequality, job insecurity, and globalization,",
+   "text": "turbocharged today's populist surge, raising questions about income inequality, job insecurity, and globalization,",
+   "by": "The Economist, 2018, on the crisis, via HBS",
+   "reader": "man",
+   "source": "Harvard Business School Baker Library, Lehman collection"
+  },
+  {
+   "type": "photo",
+   "say": "So here's what's left. A sign, a photo from that Monday, and a record nobody has broken. |A firm that started as a dry goods store in Alabama, gone in a *weekend*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers-20080915.jpg",
+   "caption": "Lehman Brothers sign, September 15, 2008",
+   "source": "Robert Scoble, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "That's Lehman Brothers. A hundred and sixty four years old. The weekend nobody stepped in. And the Monday the whole world *felt*.",
+   "lines": [
+    "The weekend",
+    "*nobody stepped in*"
+   ]
+  }
+ ]
+}
