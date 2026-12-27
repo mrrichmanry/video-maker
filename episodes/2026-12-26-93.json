@@ -1,0 +1,650 @@
+{
+ "style": "clean",
+ "hook": "question",
+ "title": "Why Does the Year Start on January 1? (4,000 Years of Arguing)",
+ "description": "For most of history, the year started in spring. So how did a cold day in January win? From Babylon's eleven-day Akitu festival and the first New Year's resolutions, to Rome's ten-month calendar (that's why September means seven), Julius Caesar's 445-day year of confusion, the ten days the pope deleted in 1582, the eleven days Britain and its American colonies lost in 1752, and the fireworks ban that gave New York the Times Square ball. Plus: why Kiribati moved the date line and why Samoa skipped a Friday.",
+ "tags": [
+  "New Year's",
+  "New Year's Eve",
+  "history of New Year's",
+  "calendar history",
+  "Julius Caesar",
+  "Gregorian calendar",
+  "Times Square ball drop",
+  "Auld Lang Syne",
+  "1752",
+  "history"
+ ],
+ "thumb": [
+  "THE YEAR USED TO",
+  "*START IN MARCH*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Pope_Gregory_XIII_portrait.jpg",
+ "links": [
+  {
+   "name": "History.com: New Year's",
+   "url": "https://www.history.com/articles/new-years"
+  },
+  {
+   "name": "Royal Observatory of Belgium: Roman and Julian calendars",
+   "url": "https://robinfo.oma.be/astro-info/calendar/the-roman-and-julian-calendars/"
+  },
+  {
+   "name": "Wikipedia: Roman calendar",
+   "url": "https://en.wikipedia.org/wiki/Roman_calendar"
+  },
+  {
+   "name": "Wikipedia: Gregorian calendar",
+   "url": "https://en.wikipedia.org/wiki/Gregorian_calendar"
+  },
+  {
+   "name": "Wikipedia: Calendar (New Style) Act 1750",
+   "url": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"
+  },
+  {
+   "name": "National Park Service: Washington's birthday",
+   "url": "https://www.nps.gov/articles/000/george-washington-s-birthday.htm"
+  },
+  {
+   "name": "Times Square Alliance: ball history",
+   "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
+  },
+  {
+   "name": "National Geographic: Auld Lang Syne",
+   "url": "https://www.nationalgeographic.com/history/article/auld-lang-syne-new-years-eve-tradition"
+  },
+  {
+   "name": "National Geographic: first and last to celebrate",
+   "url": "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line"
+  },
+  {
+   "name": "Al Jazeera: Pacific islands lose a day (2011)",
+   "url": "https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "three",
+   "shot": "ball",
+   "kicker": "New Year's Eve",
+   "word": "2027",
+   "tone": "gold",
+   "say": "This New Year's Eve, more than a billion people are going to watch one glowing ball slide down a pole in New York. |And almost nobody watching could tell you why it happens on January first.",
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "three",
+   "shot": "dial",
+   "kicker": "For most of history",
+   "line": "The year started in spring",
+   "labels": [
+    "MAR",
+    "APR",
+    "MAY",
+    "JUN",
+    "JUL",
+    "AUG",
+    "SEP",
+    "OCT",
+    "NOV",
+    "DEC",
+    "JAN",
+    "FEB"
+   ],
+   "first": 0,
+   "then": 10,
+   "tone": "gold",
+   "say": "For a very long time, the year started in March. Then a Roman general moved it. Popes moved it back and forth. |And one country deleted eleven days to make it *stick*."
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "September = 7?",
+   "big": "the ball?",
+   "tone": "gold",
+   "say": "Stick around, and you'll learn why September means seven, who invented resolutions, and how a fireworks ban gave us the *ball*."
+  },
+  {
+   "type": "title",
+   "say": "So let's count it back. Four thousand years of arguing about when the year begins.",
+   "text": "How New Year's Became New Year's",
+   "line": "Babylon to Times Square"
+  },
+  {
+   "type": "chapter",
+   "say": "We start about four thousand years ago, in a city you've heard of but probably never pictured having a party. |Chapter one. |Spring *first*.",
+   "number": 1,
+   "title": "Spring First",
+   "line": "*Babylon and Rome*",
+   "mood": "light"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Babylon",
+   "big": "new moon of spring",
+   "tone": "gold",
+   "say": "History dot com says New Year's celebrations go back some four thousand years, to ancient Babylon. And the Babylonians didn't pick January. |They picked the first new moon after the spring *equinox*.",
+   "source": "History.com, New Year's"
+  },
+  {
+   "type": "three",
+   "shot": "number",
+   "say": "Which makes a lot of sense, if you think about it. Spring's when things start growing again. The festival was called Akitu. And it didn't last one night. |It lasted eleven *days*.",
+   "kicker": "Akitu festival",
+   "value": 11,
+   "suffix": " days",
+   "label": "a different ritual every day",
+   "tone": "gold",
+   "source": "History.com, New Year's"
+  },
+  {
+   "type": "list",
+   "say": "Here's the part you'll recognize. The Babylonians reportedly made promises to their gods at the new year. |Pay off your debts. |Return the farm tools you borrowed. |Sound *familiar*?",
+   "title": "The first resolutions",
+   "points": [
+    "Make a promise to the gods",
+    "Pay off your debts",
+    "Return borrowed farm tools"
+   ],
+   "source": "History.com, New Year's"
+  },
+  {
+   "type": "three",
+   "shot": "dial",
+   "kicker": "Rome's oldest calendar",
+   "line": "Septem is Latin for seven",
+   "labels": [
+    "MAR",
+    "APR",
+    "MAY",
+    "JUN",
+    "JUL",
+    "AUG",
+    "SEP",
+    "OCT",
+    "NOV",
+    "DEC"
+   ],
+   "first": 0,
+   "then": 6,
+   "tone": "gold",
+   "say": "Now jump to Rome. Roman tradition says their oldest calendar had just ten months, and the year opened in March. |That's why September still carries the Latin word for *seven*.",
+   "source": "Wikipedia, Roman calendar"
+  },
+  {
+   "type": "list",
+   "say": "And it doesn't stop there. October, |from octo, eight. |November, from novem, nine. |December, from decem, ten. They're all off by two, because January and February ended up *ahead* of them.",
+   "title": "Month names that lie",
+   "points": [
+    "September: seven",
+    "October: eight",
+    "November: nine",
+    "December: ten"
+   ],
+   "source": "Wikipedia, Roman calendar"
+  },
+  {
+   "type": "three",
+   "shot": "number",
+   "say": "So what about winter? Under that old calendar, the year only had |three hundred four days. The rest of winter was just an unassigned span of days. Nobody bothered counting *them*.",
+   "kicker": "The first Roman year",
+   "value": 304,
+   "suffix": " days",
+   "label": "and winter didn't count",
+   "tone": "red",
+   "source": "Royal Observatory of Belgium, Roman and Julian calendars"
+  },
+  {
+   "type": "list",
+   "say": "Tradition credits a later king, Numa Pompilius, with filling that gap by adding two new months. |January |and *February*.",
+   "title": "Numa's two new months",
+   "points": [
+    "January",
+    "February"
+   ],
+   "source": "Wikipedia, Roman calendar"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Janus:",
+   "big": "two faces",
+   "tone": "gold",
+   "say": "January was named for Janus, the Roman god of beginnings. History dot com says his two faces let him look back into the past and forward into the future. |Pretty much the perfect mascot for a new *year*.",
+   "source": "History.com, New Year's"
+  },
+  {
+   "type": "card",
+   "say": "By one hundred fifty three B C, Rome's top officials, the consuls, took office on January first. |But the calendar itself was a total *mess*.",
+   "lines": [
+    "153 BC",
+    "*consuls start Jan 1*"
+   ],
+   "source": "Wikipedia, Roman calendar"
+  },
+  {
+   "type": "chapter",
+   "say": "Because the people in charge of the calendar had a habit of bending it. And it took one of the most famous men in history to stop them. |Chapter two. |Caesar's *fix*.",
+   "number": 2,
+   "title": "Caesar's Fix",
+   "line": "*46 BC*",
+   "mood": "tense"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Who added days?",
+   "big": "politicians",
+   "tone": "gold",
+   "say": "Rome's calendar needed extra days now and then, to stay in line with the seasons. Who decided when to add them? Priests called pontiffs. |And a lot of them were *politicians*.",
+   "source": "Wikipedia, Roman calendar"
+  },
+  {
+   "type": "list",
+   "say": "So pontiffs sometimes stretched or shortened years for political reasons. Want an ally to stay in office longer? |Stretch the year. |A rival? Shorten *it*.",
+   "title": "How to bend a calendar",
+   "points": [
+    "Ally in office: stretch the year",
+    "Rival in office: shorten it"
+   ],
+   "source": "Wikipedia, Roman calendar"
+  },
+  {
+   "type": "photo",
+   "say": "Then came Julius Caesar. History dot com says he consulted the top astronomers and mathematicians of his day. And Belgium's Royal Observatory names one of them, an astronomer from Alexandria called *Sosigenes*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101).jpg",
+   "caption": "Julius Caesar",
+   "source": "Royal Observatory of Belgium, Roman and Julian calendars"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "365 days",
+   "big": "+ a leap day",
+   "tone": "gold",
+   "say": "His plan was simple. Base the year on the sun. Three hundred sixty five days, plus a leap day every fourth year. |But first, he had to catch up on all that *drift*.",
+   "source": "Royal Observatory of Belgium, Roman and Julian calendars"
+  },
+  {
+   "type": "three",
+   "shot": "pile",
+   "kicker": "Caesar's catch-up year",
+   "value": 445,
+   "label": "DAYS IN 46 BC",
+   "tone": "gold",
+   "say": "So he made one year longer. A lot longer. In forty six B C, he made one single year |four hundred forty five days *long*.",
+   "source": "Royal Observatory of Belgium, Roman and Julian calendars",
+   "from": 365
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it shook out. |In forty six B C, the long year. |In forty five B C, the new Julian calendar takes effect, |and January first becomes the first day of the *year*.",
+   "title": "Caesar's new calendar",
+   "events": [
+    {
+     "year": "46 BC",
+     "text": "a 445-day catch-up year"
+    },
+    {
+     "year": "45 BC",
+     "text": "Julian calendar takes effect"
+    },
+    {
+     "year": "45 BC",
+     "text": "the year starts January 1"
+    }
+   ],
+   "source": "Royal Observatory of Belgium, Roman and Julian calendars"
+  },
+  {
+   "type": "three",
+   "shot": "number",
+   "say": "But Caesar's year ran about eleven minutes long. That adds up to one full day every |one hundred twenty eight years. Slowly, quietly, the calendar started drifting away from the sun *again*.",
+   "kicker": "Julian calendar drift",
+   "value": 128,
+   "suffix": " years",
+   "label": "to lose one whole day",
+   "tone": "red",
+   "source": "Wikipedia, Gregorian calendar"
+  },
+  {
+   "type": "chapter",
+   "say": "And while it drifted, Europe started moving New Year's Day around. Then two big fixes came along, and they both deleted *days*. |Chapter three. |Lost *days*.",
+   "number": 3,
+   "title": "Lost Days",
+   "line": "*1582 and 1752*",
+   "mood": "tense"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Dec 25?",
+   "big": "Mar 25?",
+   "tone": "red",
+   "say": "In medieval Europe, History dot com says, Christian leaders swapped January first for dates with religious meaning. Like December twenty fifth. |Or March twenty *fifth*.",
+   "source": "History.com, New Year's"
+  },
+  {
+   "type": "photo",
+   "say": "Then in fifteen eighty two, Pope Gregory the thirteenth issued a papal order called Inter gravissimas. It brought in a sharper calendar, |and History dot com says it restored January first as New Year's *Day*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Pope_Gregory_XIII_portrait.jpg",
+   "caption": "Pope Gregory XIII",
+   "source": "Wikipedia, Gregorian calendar"
+  },
+  {
+   "type": "three",
+   "shot": "calendar",
+   "kicker": "October 1582",
+   "line": "Ten days, gone",
+   "month": "OCTOBER 1582",
+   "days": 31,
+   "weekday": 1,
+   "gone": [
+    5,
+    14
+   ],
+   "tone": "red",
+   "say": "To fix all that drift at once, it skipped ten days. |Thursday, October fourth, fifteen eighty two, was followed by Friday, October *fifteenth*.",
+   "source": "Wikipedia, Gregorian calendar"
+  },
+  {
+   "type": "list",
+   "say": "Catholic countries jumped first. |Spain, |Portugal, |France and *Italy*, along with their colonies.",
+   "title": "First to switch, 1582",
+   "points": [
+    "Spain",
+    "Portugal",
+    "France",
+    "Italy"
+   ],
+   "source": "Wikipedia, Gregorian calendar"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Britain:",
+   "big": "no thanks",
+   "tone": "gold",
+   "say": "Protestant Britain, though, didn't follow the pope's lead. It kept the old calendar. |For another hundred seventy *years*.",
+   "source": "Wikipedia, Gregorian calendar"
+  },
+  {
+   "type": "card",
+   "say": "Which means for generations, Britain and its American colonies started the legal year on March twenty fifth. And by the seventeen hundreds, they were eleven days behind most of *Europe*.",
+   "lines": [
+    "Britain's new year:",
+    "*March 25*"
+   ],
+   "source": "Calendar (New Style) Act 1750"
+  },
+  {
+   "type": "quote",
+   "say": "shall be called reckoned and accounted to be the fourteenth day of September",
+   "text": "shall be called, reckoned and accounted to be the 14th Day of September",
+   "by": "Calendar (New Style) Act 1750",
+   "reader": "man",
+   "source": "Calendar (New Style) Act 1750"
+  },
+  {
+   "type": "three",
+   "shot": "calendar",
+   "kicker": "Britain, 1752",
+   "line": "Eleven days, gone",
+   "month": "SEPTEMBER 1752",
+   "days": 30,
+   "weekday": 2,
+   "gone": [
+    3,
+    13
+   ],
+   "tone": "red",
+   "say": "That's the law Britain finally passed. And in seventeen fifty two, |people went to bed on Wednesday, September second, and woke up on Thursday, September *fourteenth*.",
+   "source": "Calendar (New Style) Act 1750"
+  },
+  {
+   "type": "three",
+   "shot": "number",
+   "say": "It also moved the start of the legal year to January first. Which made seventeen fifty one, the year before, very short. It ran only |two hundred eighty two *days*.",
+   "kicker": "The short year, 1751",
+   "value": 282,
+   "suffix": " days",
+   "label": "March 25 to December 31",
+   "tone": "gold",
+   "source": "Calendar (New Style) Act 1750"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a fun side effect. George Washington was born on February eleventh, seventeen thirty one. At least, that's the date he'd have given you. |The switch turned it into February twenty second, seventeen *thirty two*.",
+   "item": "https://www.loc.gov/item/2009633819/",
+   "caption": "George Washington",
+   "source": "National Park Service, Washington's birthday"
+  },
+  {
+   "type": "photo",
+   "say": "Now, you might've heard that angry crowds rioted, shouting, give us our eleven days. It's a great story. |But it's very likely a *myth*.",
+   "item": "https://commons.wikimedia.org/wiki/File:An_Election_Entertainment.jpg",
+   "caption": "Hogarth, An Election Entertainment, 1755",
+   "source": "Calendar (New Style) Act 1750"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "The riots?",
+   "big": "no records",
+   "tone": "red",
+   "say": "The story rests on two things. A satirical piece by Lord Chesterfield, and this Hogarth painting with a protest sign in it. And historians haven't found any records of the riots at *all*.",
+   "source": "Calendar (New Style) Act 1750"
+  },
+  {
+   "type": "chapter",
+   "say": "That came from New York. And it started with a newspaper, a fireworks ban, and a ball made of iron and wood. |Chapter four. |The *ball*.",
+   "number": 4,
+   "title": "The Ball",
+   "line": "*1907*",
+   "mood": "light"
+  },
+  {
+   "type": "photo",
+   "say": "First, the ball itself. The Times Square Alliance says the idea goes back to eighteen thirty three, at England's Royal Observatory in *Greenwich*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Time_ball_Greenwich_2011.jpg",
+   "caption": "Greenwich time ball",
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "card",
+   "say": "Every day at one p m, a ball dropped from the top of a pole. |Ship captains in the harbor watched it to set their *clocks*.",
+   "lines": [
+    "Time ball:",
+    "*clock for sailors*"
+   ],
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "photo",
+   "say": "Fast forward to nineteen oh four. The New York Times opens its new headquarters in what's now Times Square. And it throws a New Year's Eve party. |More than two hundred thousand people *showed up*.",
+   "item": "https://www.loc.gov/item/2006681168/",
+   "caption": "The Times Building, about 1905",
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Fireworks:",
+   "big": "banned",
+   "tone": "red",
+   "say": "There were fireworks. Lots of them. And two years later, the Times Square Alliance says, the city banned the fireworks *display*.",
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Plan B:",
+   "big": "drop a ball",
+   "tone": "gold",
+   "say": "So the paper needed something else. Something big, bright, and not on fire. |They borrowed the sailors' idea. A ball, dropping at a set *time*.",
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "three",
+   "shot": "number",
+   "say": "On New Year's Eve, nineteen oh seven, the first ball came down. Iron and wood, five feet across, with one hundred light bulbs. And it weighed about |seven hundred *pounds*.",
+   "kicker": "The first ball, 1907",
+   "value": 700,
+   "suffix": " lb",
+   "label": "iron and wood, 100 bulbs",
+   "tone": "gold",
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "card",
+   "say": "And who built it? A young immigrant metalworker named Jacob Starr. A guy nobody remembers, who built the thing about a billion people now *watch*.",
+   "lines": [
+    "Built by",
+    "*Jacob Starr*"
+   ],
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "card",
+   "say": "It's dropped almost every year since. The exceptions? Nineteen forty two and nineteen forty three, during the wartime dimout. |The crowds came anyway, and marked midnight with a minute of *silence*.",
+   "lines": [
+    "1942 and 1943:",
+    "*a minute of silence*"
+   ],
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "timeline",
+   "say": "The ball kept changing, too. |In nineteen fifty five, a lighter aluminum ball. |From nineteen eighty one to eighty eight, it was turned into a big red apple, |and in two thousand, a full redesign for the *millennium*.",
+   "title": "The ball, through the years",
+   "events": [
+    {
+     "year": "1907",
+     "text": "iron and wood, 700 lb"
+    },
+    {
+     "year": "1955",
+     "text": "aluminum, 150 lb"
+    },
+    {
+     "year": "1981",
+     "text": "a red apple, until 1988"
+    },
+    {
+     "year": "2000",
+     "text": "millennium redesign"
+    }
+   ],
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "three",
+   "shot": "number",
+   "say": "And the newest one, the Constellation Ball, debuted in November twenty twenty five. The Times Square Alliance says it weighs |twelve thousand three hundred fifty pounds. Covered in five thousand two hundred eighty *crystals*.",
+   "kicker": "Constellation Ball, 2025",
+   "value": 12350,
+   "suffix": " lb",
+   "label": "12.5 feet wide",
+   "tone": "gold",
+   "source": "Times Square Alliance, ball history"
+  },
+  {
+   "type": "chapter",
+   "say": "So we've got a date and a show. But midnight doesn't happen once. It rolls around the planet, and some countries have fought to get there first. |Chapter five. |Midnight *moves*.",
+   "number": 5,
+   "title": "Midnight Moves",
+   "line": "*Around the world*",
+   "mood": "slow"
+  },
+  {
+   "type": "photo",
+   "say": "First, the soundtrack. Auld Lang Syne. National Geographic says it's a poem Robert Burns wrote down in seventeen eighty eight. And the title roughly means times long *past*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alexander_Nasmyth_-_Robert_Burns,_1759_-_1796._Poet_-_Google_Art_Project.jpg",
+   "caption": "Robert Burns",
+   "source": "National Geographic, Auld Lang Syne"
+  },
+  {
+   "type": "three",
+   "shot": "number",
+   "say": "What made it a midnight thing? A bandleader named Guy Lombardo. In nineteen twenty nine, his band played it on a New Year's Eve radio broadcast. And they kept that show going every year for about |forty seven *years*.",
+   "kicker": "Guy Lombardo's midnight",
+   "value": 47,
+   "suffix": " years",
+   "label": "radio, then TV, 1929 to 1976",
+   "tone": "gold",
+   "source": "National Geographic, Auld Lang Syne"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "First midnight:",
+   "big": "Kiritimati",
+   "tone": "teal",
+   "say": "Now, where does midnight hit first? Not Sydney. Not Tokyo. National Geographic says it's Kiritimati, an island in Kiribati, |almost directly south of *Hawaii*.",
+   "source": "National Geographic, first and last to celebrate"
+  },
+  {
+   "type": "card",
+   "say": "South of Hawaii, but a full day ahead? In nineteen ninety five, Kiribati moved the date line, partly to win the race to greet the new *millennium*.",
+   "lines": [
+    "1995:",
+    "*Kiribati moves the line*"
+   ],
+   "source": "National Geographic, first and last to celebrate"
+  },
+  {
+   "type": "three",
+   "shot": "calendar",
+   "kicker": "Samoa, 2011",
+   "line": "Friday, December 30, skipped",
+   "month": "DECEMBER 2011",
+   "days": 31,
+   "weekday": 4,
+   "gone": [
+    30
+   ],
+   "tone": "red",
+   "say": "And Samoa went even further. In twenty eleven, it jumped across the date line to line up with its trading partners, Australia and New Zealand. |That year, Friday, December thirtieth, simply never *happened*.",
+   "source": "National Geographic, first and last to celebrate"
+  },
+  {
+   "type": "three",
+   "shot": "number",
+   "say": "Today, if you count every inhabited place on Earth, National Geographic says it takes about |twenty five hours for all of them to get through one day. That's how long New Year's really *lasts*.",
+   "kicker": "First to last midnight",
+   "value": 25,
+   "suffix": " hours",
+   "label": "Kiritimati to American Samoa",
+   "tone": "gold",
+   "source": "National Geographic, first and last to celebrate"
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Last midnight:",
+   "big": "American Samoa",
+   "tone": "teal",
+   "say": "The very last people to see it? National Geographic names Niue and American Samoa. So an American can be among the last humans on Earth to ring in the new *year*.",
+   "source": "National Geographic, first and last to celebrate"
+  },
+  {
+   "type": "three",
+   "shot": "countdown",
+   "kicker": "How we got here",
+   "to": 1,
+   "word": "JAN 1",
+   "tone": "gold",
+   "say": "So when that ball drops this year, you're really watching four thousand years at once. A Babylonian promise, |a Roman god, eleven lost days, and a fireworks *ban*.",
+   "from": 3
+  },
+  {
+   "type": "three",
+   "shot": "words",
+   "top": "Happy",
+   "big": "New Year",
+   "tone": "gold",
+   "say": "If you liked this, there's a lot more how we got here coming. Tell me in the comments which invention you want traced next. And happy new *year*."
+  }
+ ]
+}

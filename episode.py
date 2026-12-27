@@ -77,7 +77,8 @@ SPEC["atlas"] = "atlas"  # checked by check_atlas
 CLEAN_TYPES.add("three"); SPEC["three"] = "three"  # real 3D shots, checked by THREE_SHOTS
 THREE_BASE = {"shot": "s12", "kicker": "s30?", "line": "s60?", "tone": "tone?"}
 THREE_SHOTS = {"countdown": {"from": "i", "to": "i", "word": "s12?"}, "dial": {"labels": ["s5", 4, 16], "first": "i", "then": "i?"},
-               "pile": {"from": "i?", "value": "i", "label": "s28?"}, "calendar": {"month": "s20?", "days": "i", "weekday": "i?", "gone": ["i", 0, 31]}, "ball": {"word": "s12?"}}
+               "pile": {"from": "i?", "value": "i", "label": "s28?"}, "calendar": {"month": "s20?", "days": "i", "weekday": "i?", "gone": ["i", 0, 31]}, "ball": {"word": "s12?"},
+               "number": {"from": "i?", "value": "i", "prefix": "s4?", "suffix": "s10?", "label": "s30?"}, "words": {"top": "s22?", "big": "s22"}}
 ATLAS_MAIN = ("fill", "area", "arrow", "line", "unit", "battle", "pin", "text", "view", "date")
 ATLAS_KEYS = set(ATLAS_MAIN) | {"tone", "from", "label", "sub", "kind", "count", "dash", "size", "trail", "fade"}
 ATLAS_TONES = ["red", "gold", "teal", "ink", "blue", "gray", "green", "white"]
@@ -304,7 +305,8 @@ def check_episode(ep):
         out.append(f"narration is {words} words, needs {CFG['words'][0]} to {CFG['words'][1]}")
     if len(set(kinds)) < 8:
         out.append("use at least 8 different scene types")
-    if any(kinds[i] == kinds[i + 1] == kinds[i + 2] for i in range(len(kinds) - 2)):
+    looks = [s["type"] + ":" + s.get("shot", "") if s["type"] == "three" else s["type"] for s in sc]  # different 3D shots look different
+    if any(looks[i] == looks[i + 1] == looks[i + 2] for i in range(len(looks) - 2)):
         out.append("never use the same type three times in a row")
     if kinds[-1] == "chapter" or not 3 <= kinds.count("chapter") <= 6:
         out.append("needs 3 to 6 chapter scenes, not at the end")

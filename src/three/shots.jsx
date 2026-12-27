@@ -194,8 +194,46 @@ const Ball = ({f, t, d, word = "", tone = "gold", cues}) => {
   );
 };
 
-const SHOTS = {countdown: Countdown, dial: Dial, pile: Pile, calendar: Calendar, ball: Ball};
-const SOUND = {countdown: ["appear-burst", 0.1], dial: ["whoosh-fast-soft", 0.3], pile: ["data-number-land", 1], calendar: ["impact-medium-soft", 1.2], ball: ["impact-medium-soft", 0.5]};
+
+// a big solid number rises out of the floor and counts up; its label settles under it
+const NumberShot = ({f, t, d, from = 0, value = 0, prefix = "", suffix = "", label = "", tone = "gold", cues}) => {
+  const go = Math.max(0.3, at(cues, 0, 0.4) - 0.5), p = ease(clamp01((t - go) / Math.max(1.2, Math.min(2.6, d * 0.35)))), rise = span(t, go, go + 1.0), lab = span(t, go + 0.6, go + 1.6);
+  const shown = prefix + Math.round(lerp(from, value, p)).toLocaleString("en-US") + suffix, w = shown.length;
+  const size = w > 9 ? 1.55 : w > 6 ? 1.95 : 2.4, done = span(t, go + Math.max(1.2, Math.min(2.6, d * 0.35)), go + Math.max(1.2, Math.min(2.6, d * 0.35)) + 0.5);
+  return (
+    <>
+      <Cam pos={[lerp(-3.5, 3.2, ease(clamp01(t / d))), lerp(0.8, 2.2, ease(clamp01(t / d))), lerp(13.5, 11.2, ease(clamp01(t / d)))]} look={[0, 1.0, 0]} fov={38} roll={Math.sin(t * 0.5) * 0.015} />
+      <group position={[0, lerp(-3.2, 1.6, rise), 0]} rotation={[lerp(-0.5, 0, rise), Math.sin(t * 0.35) * 0.08, 0]} visible={rise > 0}>
+        <Title3D text={shown} size={size} depth={0.65} color={TONE3[tone]} metal={0.9} rough={0.18} emissive={TONE3[tone]} ei={0.12 + done * 0.22} />
+      </group>
+      {label && <group position={[0, lerp(-1.2, -0.25, lab), 0.6]} scale={lerp(0.85, 1, lab)} visible={lab > 0}><Title3D text={label.toUpperCase()} size={0.5} depth={0.1} bevel={0.01} color="#CFCAC0" metal={0.3} rough={0.5} /></group>}
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -1.35, 0]}><ringGeometry args={[4.6, 4.75, 128]} /><meshBasicMaterial color={TONE3[tone]} transparent opacity={0.35 * done} /></mesh>
+      <Burst t={t} t0={go + Math.max(1.2, Math.min(2.6, d * 0.35))} at={[0, 1.6, -2]} color={TONE3[tone]} count={420} power={4.5} seed={13} />
+      <Floor color="#08090F" />
+      <Motes f={f} spread={40} size={0.04} />
+      <fog attach="fog" args={[BG, 9, 36]} />
+    </>
+  );
+};
+
+// two lines of solid letters: the first slides in, the second rises out of the floor in the tone colour
+const Words = ({f, t, d, top = "", big = "", tone = "gold", cues}) => {
+  const a1 = span(t, 0.05, 0.9), a2 = span(t, Math.max(0.5, at(cues, 0, 0.6) - 0.35), Math.max(0.5, at(cues, 0, 0.6) - 0.35) + 0.9), longest = Math.max(top.length, big.length);
+  const s1 = longest > 16 ? 0.95 : longest > 11 ? 1.2 : 1.45, s2 = big.length > 16 ? 1.05 : big.length > 11 ? 1.35 : 1.75;
+  return (
+    <>
+      <Cam pos={[lerp(2.6, -2.2, ease(clamp01(t / d))), lerp(1.2, 1.9, ease(clamp01(t / d))), lerp(13, 11, ease(clamp01(t / d)))]} look={[0, 1.0, 0]} fov={38} roll={Math.sin(t * 0.45) * 0.012} />
+      {top && <group position={[lerp(-6, 0, a1), 2.35, 0]} rotation={[0, lerp(0.6, 0, a1), 0]} visible={a1 > 0}><Title3D text={top} size={s1} depth={0.35} color="#BDB8AE" metal={0.35} rough={0.42} /></group>}
+      {big && <group position={[0, lerp(-2.6, top ? 0.25 : 1.2, a2), 0.4]} rotation={[lerp(-0.7, 0, a2), 0, 0]} visible={a2 > 0}><Title3D text={big} size={s2} depth={0.55} color={TONE3[tone]} metal={0.9} rough={0.18} emissive={TONE3[tone]} ei={0.16 + 0.12 * a2} /></group>}
+      <Floor color="#08090F" />
+      <Motes f={f} spread={45} size={0.04} seed={7} />
+      <fog attach="fog" args={[BG, 9, 36]} />
+    </>
+  );
+};
+
+const SHOTS = {countdown: Countdown, dial: Dial, pile: Pile, calendar: Calendar, ball: Ball, number: NumberShot, words: Words};
+const SOUND = {countdown: ["appear-burst", 0.1], dial: ["whoosh-fast-soft", 0.3], pile: ["data-number-land", 1], calendar: ["impact-medium-soft", 1.2], ball: ["impact-medium-soft", 0.5], number: ["data-number-land", 1.4], words: ["whoosh-fast-soft", 0.1]};
 
 export const Three = ({shot, kicker, line, frames, n, cues = [], ...rest}) => {
   const f = useCurrentFrame(), {width, height} = useVideoConfig(), t = f / FPS, d = frames / FPS, probe = useContext(Probe), Shot = SHOTS[shot];
