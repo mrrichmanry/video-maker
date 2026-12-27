@@ -1,0 +1,655 @@
+{
+ "style": "clean",
+ "hook": "myth",
+ "title": "Tet 1968: The Surprise That Turned America",
+ "description": "In January 1968, during the lunar new year truce, North Vietnamese and Viet Cong forces struck more than 100 towns and cities at once, including the U.S. Embassy in Saigon. Animated maps from Khe Sanh to Hue, the battle for the Citadel, the disputed casualty counts, Cronkite's verdict, and Lyndon Johnson's March 31 surprise. Photos from the U.S. Army, Marine Corps, National Archives and LBJ Library.",
+ "tags": [
+  "Tet Offensive",
+  "Vietnam War",
+  "1968",
+  "Battle of Hue",
+  "Walter Cronkite",
+  "Lyndon Johnson",
+  "Westmoreland",
+  "Khe Sanh",
+  "Vietnam history"
+ ],
+ "thumb": [
+  "TET",
+  "*1968*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:1.5_Marines_enter_Hue_Citadel.jpg",
+ "links": [
+  {
+   "name": "U.S. Army: A New Year and a New War, the Tet Offensive 1968",
+   "url": "https://www.army.mil/article/6995/a_new_year_and_a_new_war_the_tet_offensive_1968"
+  },
+  {
+   "name": "National Archives: Vietnam's Tet Offensive, 50 years later",
+   "url": "https://www.archives.gov/news/topics/vietnams-tet-offensive-50-years-later"
+  },
+  {
+   "name": "LBJ Library: Johnson rehearsing the March 31, 1968 speech",
+   "url": "https://www.lbjlibrary.org/news-and-press/press-releases/rare-video-released-president-johnson-rehearsing-historic-march-31"
+  },
+  {
+   "name": "History.com: Tet Offensive",
+   "url": "https://www.history.com/articles/tet-offensive"
+  },
+  {
+   "name": "Wikipedia: Tet Offensive",
+   "url": "https://en.wikipedia.org/wiki/Tet_Offensive"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "A lot of Americans remember the Tet Offensive as the moment the Vietnam War was lost. |On the battlefield, the attackers took a *beating*.",
+   "lines": [
+    "Lost?",
+    "*Or won?*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "The U S Army calls it a military disaster for the communist side. Most of the first attacks were contained and pushed back, quickly. |So how did a battlefield loss end up changing *everything*?",
+   "lines": [
+    "A military",
+    "*disaster*"
+   ],
+   "source": "U.S. Army, A New Year and a New War, 2008"
+  },
+  {
+   "type": "photo",
+   "say": "It started with nineteen men and a hole in a wall, at the American embassy in *Saigon*.",
+   "item": "https://commons.wikimedia.org/wiki/File:US_Embassy,_Saigon,_January_1968.jpg",
+   "caption": "U.S. Embassy, Saigon, January 1968",
+   "source": "U.S. Army Military History Institute, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Tet. The holiday surprise that turned America around on *Vietnam*.",
+   "text": "Tet 1968: The Surprise That Turned America",
+   "line": "January to March 1968"
+  },
+  {
+   "type": "chapter",
+   "say": "First, picture where things stood in January nineteen sixty eight. |Chapter one. |The *truce*.",
+   "number": 1,
+   "title": "The Truce",
+   "line": "*January 1968*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Tet is the lunar new year, the biggest holiday in Vietnam. And both sides usually stopped fighting for it. |Wikipedia says Hanoi announced a seven day truce, from January twenty seventh to February *third*.",
+   "lines": [
+    "A seven day",
+    "*truce*"
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "South Vietnam's president, Thieu, cut that truce down to thirty six hours. And the American commander, General Westmoreland, canceled it in the north. |He didn't trust *it*.",
+   "lines": [
+    "Cut to",
+    "*36 hours*"
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "photo",
+   "say": "Westmoreland had been telling Americans the war was going well. One historian, quoted by History dot com, called his reports |*rose colored*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Gen_William_C_Westmoreland.jpg",
+   "caption": "Gen. William Westmoreland",
+   "source": "U.S. Army, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And America had a lot riding on this. Johnson himself, at a news conference that March, talked about having a half million men out there. |That's how big the commitment had *gotten*.",
+   "lines": [
+    "Half a million",
+    "*men*"
+   ],
+   "source": "The American Presidency Project, UC Santa Barbara"
+  },
+  {
+   "type": "share",
+   "say": "And at home, people weren't sure anymore. Wikipedia says that by December nineteen sixty seven, |forty five *percent* of Americans said sending troops had been a mistake.",
+   "title": "Was it a mistake?",
+   "value": 45,
+   "label": "said yes, December 1967",
+   "tone": "gold",
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "bars",
+   "say": "That's up from twenty five percent in nineteen sixty five. But people forget this part. A Gallup poll that January asked Americans which they were. |Fifty six percent said hawks. |Twenty seven percent said doves. |And seventeen percent didn't *know*.",
+   "title": "Hawk or dove? Gallup, Jan. 1968",
+   "items": [
+    {
+     "label": "Hawks",
+     "value": 56,
+     "tone": "red"
+    },
+    {
+     "label": "Doves",
+     "value": 27,
+     "tone": "teal"
+    },
+    {
+     "label": "No opinion",
+     "value": 17,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "atlas",
+   "say": "And there was a distraction. History dot com says that on January twenty first, North Vietnamese forces started a huge bombardment of the Marine base at Khe *Sanh*.",
+   "base": "world",
+   "view": [
+    100.0,
+    7.5,
+    113.0,
+    23.8
+   ],
+   "held": [],
+   "steps": [
+    {
+     "pin": [
+      105.85,
+      21.03
+     ],
+     "label": "Hanoi"
+    },
+    {
+     "pin": [
+      106.7,
+      10.78
+     ],
+     "label": "Saigon"
+    },
+    {
+     "battle": [
+      106.73,
+      16.63
+     ],
+     "label": "Khe Sanh",
+     "sub": "From Jan. 21"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. History.com, Tet Offensive",
+   "date": "January 21, 1968"
+  },
+  {
+   "type": "card",
+   "say": "Keep that date in mind. January twenty first. Because nine days later, the holiday started, and the real blow didn't land at Khe Sanh at *all*.",
+   "lines": [
+    "Nine days",
+    "*later*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "Americans were watching Khe Sanh closely, and that's exactly where they'd been looking. This is its airstrip, photographed by the Air Force that year. |And while eyes were on it, something much bigger was *coming*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Khe_Sanh_Airport_-_1968.jpg",
+   "caption": "Khe Sanh airstrip, 1968",
+   "source": "U.S. Air Force, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, in the middle of the holiday, it all went off at once. |Chapter two. |*Everywhere*.",
+   "number": 2,
+   "title": "Everywhere",
+   "line": "*January 30 to 31*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "Some units jumped the gun. Wikipedia says the first attacks hit early on January thirtieth, in the central part of the country. History dot com counts thirteen cities that first *morning*.",
+   "lines": [
+    "13 cities,",
+    "*a day early*"
+   ],
+   "source": "History.com, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "Why didn't that tip everyone off? Partly because nobody knew what was coming next. And partly because it was a holiday. Wikipedia says the South Vietnamese army had planned to let about half its soldiers go home on *leave*.",
+   "lines": [
+    "Home for",
+    "*the holiday*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Then, about twenty four hours later, the main blow. Wikipedia says roughly seventy seven thousand troops struck |more than one hundred towns and *cities*.",
+   "kicker": "January 31, 1968",
+   "value": 100,
+   "suffix": "+",
+   "label": "towns and cities attacked",
+   "tone": "red",
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "atlas",
+   "say": "It was everywhere at once. |Saigon in the south. |Hue in the center. |And dozens of places in between, including thirty six of the country's forty four provincial *capitals*.",
+   "base": "world",
+   "view": [
+    100.0,
+    7.5,
+    113.0,
+    23.8
+   ],
+   "held": [
+    {
+     "pin": [
+      106.73,
+      16.63
+     ],
+     "label": "Khe Sanh"
+    }
+   ],
+   "steps": [
+    {
+     "battle": [
+      106.7,
+      10.78
+     ],
+     "label": "Saigon",
+     "sub": "3 a.m."
+    },
+    {
+     "battle": [
+      107.58,
+      16.47
+     ],
+     "label": "Hue"
+    },
+    {
+     "text": [
+      110.9,
+      12.6
+     ],
+     "label": "36 of 44 capitals"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Tet Offensive",
+   "date": "January 31, 1968"
+  },
+  {
+   "type": "quote",
+   "say": "the largest military operation yet undertaken by either side up to that point in the war",
+   "text": "the largest military operation yet undertaken by either side up to that point in the war",
+   "by": "U.S. Army history",
+   "reader": "man",
+   "source": "U.S. Army, A New Year and a New War, 2008"
+  },
+  {
+   "type": "stat",
+   "say": "And then the embassy. Wikipedia says that at two forty five that morning, |a nineteen man team blew a hole in the embassy's eight foot *wall*.",
+   "kicker": "2:45 a.m., January 31",
+   "value": 19,
+   "label": "men in the embassy attack",
+   "tone": "red",
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "photo",
+   "say": "Military police fought them in the courtyard. The National Archives says the fight lasted more than six hours, and all nineteen attackers were killed or *wounded*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Plaque_commemorating_the_Marine_and_4_MPs_who_died_defending_the_U.S._Embassy_Saigon_on_31_January_1968.jpg",
+   "caption": "Plaque for the embassy's defenders",
+   "source": "U.S. State Department, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says five Americans died there, and the attackers never got into the main building. |But it didn't matter how it ended. Americans were waking up to pictures of fighting at their own *embassy*.",
+   "lines": [
+    "At their",
+    "*own embassy*"
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "Think about the time difference. Three in the morning in Saigon was the middle of the afternoon on January thirtieth in New York. |So Americans didn't wake up to it later. It was on that night's *news*.",
+   "lines": [
+    "On that",
+    "*night's news*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "Most of those attacks were beaten back fast. One city was a different story. |Chapter three. |*Hue*.",
+   "number": 3,
+   "title": "Hue",
+   "line": "*January 31 to February 25*",
+   "mood": "tense"
+  },
+  {
+   "type": "atlas",
+   "say": "The National Archives calls Hue the country's cultural capital. It's about four hundred miles north of Saigon. |And at its heart there's a walled fortress called the *Citadel*.",
+   "base": "world",
+   "view": [
+    100.0,
+    7.5,
+    113.0,
+    23.8
+   ],
+   "held": [
+    {
+     "pin": [
+      106.73,
+      16.63
+     ],
+     "label": "Khe Sanh"
+    },
+    {
+     "pin": [
+      108.22,
+      16.07
+     ],
+     "label": "Da Nang"
+    }
+   ],
+   "steps": [
+    {
+     "view": [
+      104.5,
+      14.5,
+      110.0,
+      18.5
+     ]
+    },
+    {
+     "battle": [
+      107.58,
+      16.47
+     ],
+     "label": "Hue",
+     "sub": "The Citadel"
+    }
+   ],
+   "source": "Map: Natural Earth, today's borders. Positions approximate. Wikipedia, Tet Offensive",
+   "date": "February 1968"
+  },
+  {
+   "type": "photo",
+   "say": "Marines had to take it back, and they'd have to do it street by street. This is a Marine battalion going into the Citadel, in an official Marine Corps *photo*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1.5_Marines_enter_Hue_Citadel.jpg",
+   "caption": "Marines enter the Hue Citadel, 1968",
+   "source": "USMC photo, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the Citadel was recaptured after twenty five days of fighting, and the city was declared secure on February twenty fifth. History dot com puts it at February twenty *sixth*.",
+   "lines": [
+    "25 days",
+    "*of fighting*"
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "This wasn't jungle fighting. Wikipedia calls it one of the longest and bloodiest single battles of the whole war. History dot com says it raged for more than three weeks, house to house, in a city of a hundred forty thousand *people*.",
+   "lines": [
+    "House",
+    "*to house*"
+   ],
+   "source": "History.com, Tet Offensive"
+  },
+  {
+   "type": "photo",
+   "say": "And the city paid for it. Wikipedia says forty to fifty percent of Hue was *destroyed*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Burning_buildings_in_Hue.jpg",
+   "caption": "Burning buildings in Hue, 1968",
+   "source": "USMC photo by Bert Blanchette, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "The human cost, by Wikipedia's figures. |Two hundred sixteen Americans killed. |Four hundred twenty one South Vietnamese soldiers. |And more than fifty eight hundred civilians.",
+   "title": "Killed in Hue, per Wikipedia",
+   "items": [
+    {
+     "label": "U.S. troops",
+     "value": 216,
+     "tone": "ink"
+    },
+    {
+     "label": "South Vietnamese troops",
+     "value": 421,
+     "tone": "ink"
+    },
+    {
+     "label": "Civilians",
+     "value": 5800,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "And there was something worse. History dot com says more than twenty eight hundred bodies were found in mass graves. The U S side said they were civilians executed by the attackers. |Wikipedia notes that account is still *disputed*.",
+   "lines": [
+    "Mass",
+    "*graves*"
+   ],
+   "source": "History.com, Tet Offensive"
+  },
+  {
+   "type": "photo",
+   "say": "This is Hue's provincial headquarters, retaken by Marines. Wikipedia says a hundred sixteen thousand of the city's hundred forty thousand people were left *homeless*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Marines_raise_the_US_flag_outside_the_Hue_Provincial_Headquarters.jpg",
+   "caption": "Hue Provincial Headquarters, 1968",
+   "source": "USMC photo by Sgt. W. F. Dickman, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "The bridges didn't survive either. This one crossed the Perfume River, through the middle of the *city*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Destroyed_bridge_across_the_Perfume_River,_Hue_1968.jpg",
+   "caption": "Bridge over the Perfume River, Hue, 1968",
+   "source": "Department of Defense (USMC), public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "So who won? That depends on where you were standing. |Chapter four. |The *scorecard*.",
+   "number": 4,
+   "title": "The Scorecard",
+   "line": "*February 1968*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "On paper, the attackers lost, and they lost badly. They didn't hold a single city. The Army says most of their first attacks were contained and turned back. |But the numbers on their losses are all over the *place*.",
+   "lines": [
+    "All over",
+    "*the place*"
+   ],
+   "source": "U.S. Army, A New Year and a New War, 2008"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how the counts differ. |Westmoreland claimed thirty two thousand killed. |A U S estimate for the first phase said forty five thousand, which Wikipedia calls too optimistic. |And Hanoi's own figure, for the whole year, is forty five thousand two hundred sixty *seven*.",
+   "title": "Communist dead, by source",
+   "items": [
+    {
+     "label": "Westmoreland",
+     "value": 32000,
+     "tone": "red"
+    },
+    {
+     "label": "U.S. estimate, phase 1",
+     "value": 45000,
+     "tone": "red"
+    },
+    {
+     "label": "Hanoi, all of 1968",
+     "value": 45267,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "But don't think the allies got off easy. Their losses were real too. Wikipedia counts two thousand seven hundred eighty eight South Vietnamese troops and fifteen hundred thirty six Americans and allies killed in the Tet *period*.",
+   "lines": [
+    "1,536",
+    "*U.S. and allies*"
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "stat",
+   "say": "And Westmoreland wanted more. On February twelfth, Wikipedia says, he asked for |ten thousand five hundred more troops right away. He wrote that time was of the *essence*.",
+   "kicker": "February 12, 1968",
+   "value": 10500,
+   "label": "more troops, right away",
+   "tone": "red",
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "And then came one photo. On February first, Associated Press photographer Eddie Adams caught a South Vietnamese general executing a captured Viet Cong officer on a Saigon street. |We're not going to show *it*.",
+   "lines": [
+    "One",
+    "*photo*"
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says it won the Pulitzer Prize in nineteen sixty nine. And critics have called it, in their words, the picture that lost the *war*.",
+   "lines": [
+    "A Pulitzer,",
+    "*1969*"
+   ],
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "photo",
+   "say": "Then the anchor of the C B S evening news went to see it for himself. This is Walter Cronkite, doing an interview in Hue that *February*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Walter_Cronkite_conducts_an_interview_in_Hue,_Vietnam_(February_1968).jpg",
+   "caption": "Walter Cronkite in Hue, February 1968",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "we are mired in a stalemate that could only be ended by negotiation, not victory.",
+   "text": "we are mired in a stalemate that could only be ended by negotiation, not victory.",
+   "by": "Walter Cronkite, CBS, February 27, 1968, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "quote",
+   "say": "If I've lost Cronkite, I've lost middle America.",
+   "text": "If I've lost Cronkite, I've lost middle America.",
+   "by": "Lyndon Johnson, reportedly, via History.com",
+   "reader": "man",
+   "source": "History.com, Tet Offensive"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, the man in the White House made a decision nobody saw coming. |Chapter five. |*March thirty first*.",
+   "number": 5,
+   "title": "March 31",
+   "line": "*1968*",
+   "mood": "slow"
+  },
+  {
+   "type": "stat",
+   "say": "First, the generals asked for more. A report by the chairman of the Joint Chiefs, Wikipedia says, proposed sending |two hundred six thousand, seven hundred fifty six more *troops*.",
+   "kicker": "The troop request",
+   "value": 206756,
+   "label": "more troops proposed",
+   "tone": "red",
+   "source": "Wikipedia, Tet Offensive"
+  },
+  {
+   "type": "card",
+   "say": "Even some in Washington were losing patience, and they weren't all doves. The National Archives quotes Congressman Gerald Ford, on March first. |He asked whether the administration was now telling it like it *is*.",
+   "lines": [
+    "Telling it",
+    "*like it is?*"
+   ],
+   "source": "National Archives, Tet Offensive 50 years later"
+  },
+  {
+   "type": "photo",
+   "say": "Then, on the night of March thirty first, a Sunday, Lyndon Johnson went on national television from the Oval Office. The LBJ Library says he started at one minute past *nine*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson_addresses_the_Nation_March_31,_1968_-_LBJ_Museum_C9284-35.jpg",
+   "caption": "Lyndon Johnson, March 31, 1968",
+   "source": "Yoichi Okamoto, LBJ Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "He announced he'd cut back the bombing of North Vietnam. History dot com says he limited it to below the twentieth parallel. |And then, near the end, he said something nobody *expected*.",
+   "lines": [
+    "Then, near",
+    "*the end*"
+   ],
+   "source": "History.com, Tet Offensive"
+  },
+  {
+   "type": "quote",
+   "say": "I shall not seek, and I will not accept, the nomination of my party for another term as your President.",
+   "text": "I shall not seek, and I will not accept, the nomination of my party for another term as your President.",
+   "by": "Lyndon Johnson, March 31, 1968",
+   "reader": "man",
+   "source": "LBJ Presidential Library"
+  },
+  {
+   "type": "timeline",
+   "say": "What came after moved fast. |In April, North Vietnam agreed to start peace talks. |In nineteen seventy three, the last American combat troops came home. |And in nineteen seventy five, Saigon *fell*.",
+   "title": "After Tet",
+   "events": [
+    {
+     "year": "1968",
+     "text": "North Vietnam agrees to talks"
+    },
+    {
+     "year": "1973",
+     "text": "U.S. combat troops leave"
+    },
+    {
+     "year": "1975",
+     "text": "Saigon falls"
+    }
+   ],
+   "source": "LBJ Library and Wikipedia"
+  },
+  {
+   "type": "card",
+   "say": "The Army's own history puts it plainly. After Tet, the question for America wasn't how to win anymore. |It was how to get *out*.",
+   "lines": [
+    "How to",
+    "*get out*"
+   ],
+   "source": "U.S. Army, A New Year and a New War, 2008"
+  },
+  {
+   "type": "list",
+   "say": "So here's what Tet left behind. |A president who wouldn't run again. |Peace talks that started that spring. |And a country that had stopped asking how to *win*.",
+   "title": "What Tet changed",
+   "points": [
+    "A president who didn't run again",
+    "Peace talks, spring 1968",
+    "From how to win, to how to leave"
+   ],
+   "source": "LBJ Library and U.S. Army"
+  },
+  {
+   "type": "card",
+   "say": "So the attackers lost the battle. They couldn't hold what they'd taken. And they still changed the war. |That's Tet. A surprise on a holiday that turned a country *around*.",
+   "lines": [
+    "Lost the battle.",
+    "*Changed the war.*"
+   ]
+  }
+ ]
+}
