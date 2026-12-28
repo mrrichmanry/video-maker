@@ -1,0 +1,502 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "flashforward",
+ "title": "Route 66: The Road That Built America's Road Trip",
+ "description": "The story of U.S. Route 66 at its centennial: the 1926 highway from Chicago to Santa Monica, the 1928 Bunion Derby, the Dust Bowl families who made it the Mother Road, the wigwam motels and roadside giants, and how the Interstates bypassed it, ending with Williams, Arizona in 1984. Figures from Wikipedia, attributed. Public domain photos from the Library of Congress (Carol M. Highsmith Archive and the Farm Security Administration).",
+ "tags": [
+  "Route 66",
+  "Mother Road",
+  "road trip",
+  "American history",
+  "Dust Bowl",
+  "Wigwam Motel",
+  "Bunion Derby",
+  "Interstate highway",
+  "Route 66 centennial",
+  "roadside America"
+ ],
+ "thumb": [
+  "ROUTE 66",
+  "*100 YEARS*"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2010630069/",
+ "links": [
+  {
+   "name": "Wikipedia: U.S. Route 66",
+   "url": "https://en.wikipedia.org/wiki/U.S._Route_66"
+  },
+  {
+   "name": "Wikipedia: Trans-American Footrace",
+   "url": "https://en.wikipedia.org/wiki/Trans-American_Footrace"
+  },
+  {
+   "name": "Wikipedia: Williams, Arizona",
+   "url": "https://en.wikipedia.org/wiki/Williams,_Arizona"
+  },
+  {
+   "name": "Wikipedia: Wigwam Motel",
+   "url": "https://en.wikipedia.org/wiki/Wigwam_Motel"
+  },
+  {
+   "name": "Wikipedia: Blue Whale of Catoosa",
+   "url": "https://en.wikipedia.org/wiki/Blue_Whale_of_Catoosa"
+  },
+  {
+   "name": "Wikipedia: Cadillac Ranch",
+   "url": "https://en.wikipedia.org/wiki/Cadillac_Ranch"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "October thirteenth, nineteen eighty four. In Williams, Arizona, a new stretch of interstate highway opens around the edge of *town*.",
+   "lines": [
+    "Williams, Arizona,",
+    "*October 1984*"
+   ],
+   "source": "Wikipedia, Williams, Arizona"
+  },
+  {
+   "type": "photo",
+   "say": "And with it, one of the most famous roads in America isn't a through road anymore. Wikipedia says Williams was the last city whose section of Route sixty six was *bypassed*.",
+   "item": "https://www.loc.gov/item/2010630069/",
+   "caption": "A Route 66 shield",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The next day, newspapers reported that U S sixty six had effectively ended. But the road had run for almost sixty years, and it had carried a lot of America with *it*.",
+   "lines": [
+    "Sixty years",
+    "*of road*"
+   ],
+   "source": "Wikipedia, Williams, Arizona"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Route sixty six, from its first sign to its last. And it's also the story of how Americans learned to love a road *trip*.",
+   "text": "Route 66: The Road That Built America's Road Trip",
+   "line": "1926 to 1985"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a number. |Chapter one. |The *road*.",
+   "number": 1,
+   "title": "The Road",
+   "line": "*1926 to 1938*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Route sixty six was established on November eleventh, nineteen twenty six. The signs went up the next year. And that black and white shield with the big sixty six would become one of the best known road signs in the *world*.",
+   "lines": [
+    "November 11,",
+    "*1926*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "stat",
+   "say": "It ran from Chicago, Illinois, all the way to Santa Monica, California. Wikipedia puts the full length at |two thousand four hundred forty eight *miles*.",
+   "kicker": "Chicago to Santa Monica",
+   "value": 2448,
+   "suffix": " mi",
+   "label": "the full length, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "card",
+   "say": "One man pushed hard for it. Wikipedia says a businessman named Cyrus Avery promoted a route from Chicago to Los Angeles, and he led the U S Highway sixty six Association. He wanted people to know this road, and to drive *it*.",
+   "lines": [
+    "Cyrus",
+    "*Avery*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "card",
+   "say": "Two years later, the road got a stunt to put it on the map. And it's a strange one. A footrace. In nineteen twenty eight, a promoter named C C Pyle organized a footrace across the country. People called it the Bunion *Derby*.",
+   "lines": [
+    "The Bunion",
+    "*Derby*"
+   ],
+   "source": "Wikipedia, U.S. Route 66 and Wikipedia, Trans-American Footrace"
+  },
+  {
+   "type": "stat",
+   "say": "It left Los Angeles on March fourth, nineteen twenty eight. Wikipedia says |one hundred ninety nine runners started. The first part of the race, all the way to Chicago, followed Route sixty *six*.",
+   "kicker": "Runners at the start",
+   "value": 199,
+   "label": "Los Angeles, March 4, 1928",
+   "tone": "gold",
+   "source": "Wikipedia, Trans-American Footrace"
+  },
+  {
+   "type": "card",
+   "say": "And it didn't stop in Chicago, either. It went on to Madison Square Garden in New York. That's three thousand four hundred twenty three and a half miles, in eighty four *days*.",
+   "lines": [
+    "Eighty four",
+    "*days*"
+   ],
+   "source": "Wikipedia, Trans-American Footrace"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how it ended, by Wikipedia's count. |One hundred ninety nine runners started. |Only fifty five made it. *Fifty five*.",
+   "title": "The Bunion Derby, 1928",
+   "items": [
+    {
+     "label": "Started",
+     "value": 199,
+     "tone": "ink"
+    },
+    {
+     "label": "Finished",
+     "value": 55,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Trans-American Footrace"
+  },
+  {
+   "type": "card",
+   "say": "The winner was a young man named Andy Payne. Wikipedia says his total time was five hundred seventy three hours, four minutes and thirty four seconds. That's more than three weeks of nothing but running, and he still had to sleep and *eat*.",
+   "lines": [
+    "Andy Payne",
+    "*won*"
+   ],
+   "source": "Wikipedia, Trans-American Footrace"
+  },
+  {
+   "type": "card",
+   "say": "Finishing the road itself took years longer. Wikipedia says that by nineteen thirty eight, Route sixty six was the first U S highway to be fully *paved*.",
+   "lines": [
+    "The first fully",
+    "*paved highway*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "chapter",
+   "say": "Then hard times put the road to a different use. |Chapter two. |The Mother *Road*.",
+   "number": 2,
+   "title": "The Mother Road",
+   "line": "*The 1930s*"
+  },
+  {
+   "type": "card",
+   "say": "In the nineteen thirties, drought and dust storms hit the southern Great Plains. And Wikipedia says Route sixty six became a major route for families heading west to *California*.",
+   "lines": [
+    "Heading west,",
+    "*to California*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "card",
+   "say": "They weren't tourists on a vacation. They were farm families who'd lost their crops, packing up and driving toward work they hoped was waiting at the other *end*.",
+   "lines": [
+    "Driving toward",
+    "*work*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "photo",
+   "say": "This is one of them. A government photographer took this picture in nineteen thirty six. The caption says the family was from McAlester, Oklahoma, and had just arrived in *California*.",
+   "item": "https://www.loc.gov/item/2017763220/",
+   "caption": "A drought refugee family from Oklahoma, 1936",
+   "source": "Farm Security Administration, Library of Congress"
+  },
+  {
+   "type": "card",
+   "say": "The road those families took wasn't built for them. Nobody planned it as an escape route. But in those years, it carried people who had nowhere else to *go*.",
+   "lines": [
+    "Nowhere else",
+    "*to go*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen thirty nine, John Steinbeck wrote about families like these in The Grapes of Wrath. If you've read it, you'll remember the road. And Wikipedia says that book is what made the name the Mother Road *stick*.",
+   "lines": [
+    "The Mother",
+    "*Road*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "timeline",
+   "say": "Then it kept getting more famous. |In nineteen thirty nine, the book. |In forty six, Bobby Troup's song, first recorded by Nat King Cole. |And from nineteen sixty to sixty four, a TV show called Route sixty *six*.",
+   "title": "A famous road",
+   "events": [
+    {
+     "year": "1939",
+     "text": "The Grapes of Wrath"
+    },
+    {
+     "year": "1946",
+     "text": "The song"
+    },
+    {
+     "year": "1960",
+     "text": "The TV show"
+    }
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "chapter",
+   "say": "And all along the road, people found ways to make drivers stop. |Chapter three. |The *roadside*.",
+   "number": 3,
+   "title": "The Roadside",
+   "line": "*Motels, gas and giants*"
+  },
+  {
+   "type": "photo",
+   "say": "Like this. In Holbrook, Arizona, you could spend the night in a concrete wigwam. Really, you could. Wikipedia says this motel was built in nineteen fifty, with fifteen of them around the *lot*.",
+   "item": "https://www.loc.gov/item/2010630047/",
+   "caption": "Wigwam Motel, Holbrook, Arizona",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says a man named Frank Redford developed the idea, and seven of these wigwam villages were built. Only three survive. Holbrook's still parks old cars from the nineteen sixties and earlier out *front*.",
+   "item": "https://www.loc.gov/item/2010630130/",
+   "caption": "Old cars at the Holbrook Wigwam Motel",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says this Wigwam Village has been on the National Register of Historic Places since two thousand *two*.",
+   "lines": [
+    "On the National",
+    "*Register*"
+   ],
+   "source": "Wikipedia, Wigwam Motel"
+  },
+  {
+   "type": "card",
+   "say": "Here's a small detail. Wikipedia says the rooms are numbered one to sixteen, and there's no number thirteen. Somebody wasn't taking any chances, and you can't really blame *them*.",
+   "lines": [
+    "No room",
+    "*thirteen*"
+   ],
+   "source": "Wikipedia, Wigwam Motel"
+  },
+  {
+   "type": "photo",
+   "say": "And there were motels, each one with a sign that's trying to outshine the one before it. This one's in Kingman, *Arizona*.",
+   "item": "https://www.loc.gov/item/2010630172/",
+   "caption": "Historic Route 66 Motel, Kingman, Arizona",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "In Shamrock, Texas, there's this. The U Drop Inn. You'd pull over just to look at it. Wikipedia describes it as an art deco service station and cafe. A place to fill the tank and grab a bite before the next long *stretch*.",
+   "item": "https://www.loc.gov/item/2014633461/",
+   "caption": "The U-Drop Inn, Shamrock, Texas",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "In Catoosa, Oklahoma, Hugh Davis built a giant blue whale out of iron and concrete. Wikipedia says it was a surprise for his wife, Zelta, on their thirty fourth anniversary. She collected whale *figurines*.",
+   "lines": [
+    "A whale,",
+    "*for Zelta*"
+   ],
+   "source": "Wikipedia, Blue Whale of Catoosa"
+  },
+  {
+   "type": "timeline",
+   "say": "Families swam in the pond around it. |Wikipedia says it was unveiled in September nineteen seventy two. |It closed to the public in eighty eight. |It was restored in ninety seven. |And this past May, a visitor center opened beside *it*.",
+   "title": "The Blue Whale of Catoosa",
+   "events": [
+    {
+     "year": "1972",
+     "text": "Unveiled"
+    },
+    {
+     "year": "1988",
+     "text": "Closed"
+    },
+    {
+     "year": "1997",
+     "text": "Restored"
+    },
+    {
+     "year": "2026",
+     "text": "Visitor center"
+    }
+   ],
+   "source": "Wikipedia, Blue Whale of Catoosa"
+  },
+  {
+   "type": "card",
+   "say": "And outside Amarillo, Texas, ten old Cadillacs stick nose first out of a field. Wikipedia says the art group Ant Farm put them there in nineteen seventy four. Visitors are encouraged to spray paint them, so the cars never look the same *twice*.",
+   "lines": [
+    "Ten Cadillacs,",
+    "*nose first*"
+   ],
+   "source": "Wikipedia, Cadillac Ranch"
+  },
+  {
+   "type": "stat",
+   "say": "The cars are Cadillacs. Old ones, from nineteen forty nine to sixty three. And in nineteen ninety seven, Wikipedia says, the whole thing was quietly moved |about two miles west, to a pasture right beside Interstate *forty*.",
+   "kicker": "Cadillac Ranch, 1997",
+   "value": 2,
+   "suffix": " mi",
+   "label": "moved west, next to I-40",
+   "tone": "gold",
+   "source": "Wikipedia, Cadillac Ranch"
+  },
+  {
+   "type": "photo",
+   "say": "Between the stops, there were miles of nothing, and there were signs. Like this old one for Burma Shave, still standing by the road in *Arizona*.",
+   "item": "https://www.loc.gov/item/2010630092/",
+   "caption": "A Burma-Shave sign, Arizona",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And at night, in a lot of towns, there was the drive in. This is the sixty six Drive In Theatre in Carthage, Missouri. You parked your car, and the movie played under the *stars*.",
+   "item": "https://www.loc.gov/item/2010630400/",
+   "caption": "66 Drive-In Theatre, Carthage, Missouri",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "list",
+   "say": "So a drive on Route sixty six meant a few things you'd remember. |A motel sign lit up in neon. |A gas station that looked like a little palace. |And something big and strange at the side of the road, built just to make you *stop*.",
+   "title": "The roadside",
+   "points": [
+    "Neon motel signs",
+    "Gas stations like little palaces",
+    "Big, strange things to stop for"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "But a faster kind of road was coming. |Chapter four. |The *bypass*.",
+   "number": 4,
+   "title": "The Bypass",
+   "line": "*1956 to 1985*"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen fifty six, Congress passed the Federal Aid Highway Act. Wikipedia says it authorized the Interstate system, and little by little, the Interstates replaced Route sixty *six*.",
+   "lines": [
+    "The Interstates",
+    "*arrive*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "card",
+   "say": "An Interstate didn't go down a town's main street. It went around the town. And when a town was bypassed, the traffic that used to roll past its motels and diners went somewhere *else*.",
+   "lines": [
+    "Around town,",
+    "*not through it*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "photo",
+   "say": "Some of it wasn't saved. Not everything was. It was simply left behind. These old cars sit beside the road in the Arizona *desert*.",
+   "item": "https://www.loc.gov/item/2010630077/",
+   "caption": "Abandoned cars on Route 66, Arizona",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Williams, Arizona held out the longest. Wikipedia says lawsuits delayed the last piece of Interstate forty around the city. The suits were dropped after *settlements*.",
+   "lines": [
+    "Williams",
+    "*held out*"
+   ],
+   "source": "Wikipedia, Williams, Arizona"
+  },
+  {
+   "type": "card",
+   "say": "Williams didn't disappear, though. Not at all. Wikipedia says it's the southern end of the Grand Canyon Railway, which carries visitors up to the *canyon*.",
+   "lines": [
+    "The Grand Canyon",
+    "*Railway*"
+   ],
+   "source": "Wikipedia, Williams, Arizona"
+  },
+  {
+   "type": "timeline",
+   "say": "After almost thirty years of new Interstates, the end came quickly. |On October thirteenth, nineteen eighty four, Interstate forty opened around Williams. |And in nineteen eighty five, Wikipedia says, state highway officials took Route sixty six off the U S Highway system *entirely*.",
+   "title": "The end of the line",
+   "events": [
+    {
+     "year": "1956",
+     "text": "Interstates approved"
+    },
+    {
+     "year": "1984",
+     "text": "Williams bypassed"
+    },
+    {
+     "year": "1985",
+     "text": "Route 66 removed"
+    }
+   ],
+   "source": "Wikipedia, U.S. Route 66 and Wikipedia, Williams, Arizona"
+  },
+  {
+   "type": "card",
+   "say": "On the official maps, the road was gone. But people didn't stop driving it. They just stopped driving it because they had to, and started driving it on *purpose*.",
+   "lines": [
+    "Driving it",
+    "*on purpose*"
+   ]
+  },
+  {
+   "type": "timeline",
+   "say": "And the states started protecting it. |Wikipedia says Missouri declared its part a state historic route in nineteen ninety. |In nineteen ninety nine, the National Route sixty six Preservation Act was signed. |And today, stretches of it are a National Scenic *Byway*.",
+   "title": "Saving the road",
+   "events": [
+    {
+     "year": "1990",
+     "text": "Missouri historic route"
+    },
+    {
+     "year": "1999",
+     "text": "Preservation Act"
+    },
+    {
+     "year": "Today",
+     "text": "National Scenic Byway"
+    }
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "photo",
+   "say": "So now the shield is painted right on the pavement, like this one in Kingman, Arizona. It isn't there to tell you which way to go. It's there to tell you where you *are*.",
+   "item": "https://www.loc.gov/item/2018703138/",
+   "caption": "A shield painted on the road, Kingman",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And this year, the old road turned one hundred. Wikipedia says the Postal Service put out Forever stamps for the Route sixty six centennial in two thousand twenty *six*.",
+   "lines": [
+    "One hundred",
+    "*years*"
+   ],
+   "source": "Wikipedia, U.S. Route 66"
+  },
+  {
+   "type": "card",
+   "say": "It's not the fastest way to cross the country. It hasn't been for about forty years. But if you've ever stopped for a giant whale or a concrete wigwam, you already know why people still go. It was never about getting there *fast*.",
+   "lines": [
+    "Why people",
+    "*still go*"
+   ]
+  }
+ ]
+}
