@@ -1,0 +1,681 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "number",
+ "title": "Every American Bill, Explained: From $1 to $100,000",
+ "description": "Who's on every U.S. bill, why they're cotton and linen and not paper, how long each one lasts, why the $2 bill seems to vanish, how the $20 and $100 were redesigned, and what happened to the $500, $1,000, $5,000 and $10,000 notes. Figures from Wikipedia, attributed. Public domain images.",
+ "tags": [
+  "US currency",
+  "dollar bill",
+  "$2 bill",
+  "$100 bill",
+  "$10,000 bill",
+  "money history",
+  "Bureau of Engraving and Printing",
+  "American history",
+  "Federal Reserve note",
+  "paper money"
+ ],
+ "thumb": [
+  "$10,000",
+  "*STILL LEGAL*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:10000_USD_note%3B_series_of_1934%3B_obverse.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Federal Reserve Note",
+   "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Note"
+  },
+  {
+   "name": "Wikipedia: Large denominations of United States currency",
+   "url": "https://en.wikipedia.org/wiki/Large_denominations_of_United_States_currency"
+  },
+  {
+   "name": "Wikipedia: United States two-dollar bill",
+   "url": "https://en.wikipedia.org/wiki/United_States_two-dollar_bill"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "shelf",
+   "say": "This is a real American bill, worth ten thousand dollars. And Wikipedia says it's still legal tender. You could spend it *today*.",
+   "title": "Ten thousand dollars",
+   "sub": "Series of 1934",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:10000_USD_note%3B_series_of_1934%3B_obverse.jpg",
+     "label": "$10,000 note",
+     "tag": "Legal tender",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "stat",
+   "say": "So why have you never seen one? Wikipedia counts only |three hundred thirty six of them known to exist, as of two thousand *nine*.",
+   "kicker": "$10,000 notes known",
+   "value": 336,
+   "label": "as of May 2009, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "card",
+   "say": "And the story of how they disappeared is really the story of every bill in your wallet. Who's on them, what they're made of, and how long they *last*.",
+   "lines": [
+    "Every bill",
+    "*in your wallet*"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "Here's every American bill, *explained*.",
+   "text": "Every American Bill, Explained",
+   "line": "From $1 to $100,000"
+  },
+  {
+   "type": "chapter",
+   "say": "Let's start with the ones you actually carry around. |Chapter one. |The seven *bills*.",
+   "number": 1,
+   "title": "The Seven Bills",
+   "line": "*$1 to $100*"
+  },
+  {
+   "type": "photo",
+   "say": "There are seven of them still being made today. One, two, five, ten, twenty, fifty and a hundred. And every one has a face on *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USD_notes.jpg",
+   "caption": "The seven U.S. bills in use today",
+   "source": "Public domain"
+  },
+  {
+   "type": "shelf",
+   "say": "On the one, of course, it's George Washington. Wikipedia says the two has Thomas Jefferson, and the five has Abraham *Lincoln*.",
+   "title": "Washington, Jefferson, Lincoln",
+   "sub": "The $1, $2 and $5",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg",
+     "label": "$1",
+     "tag": "Washington"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_%242_bill_obverse_series_2003_A.jpg",
+     "label": "$2",
+     "tag": "Jefferson"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_%245_Series_2006_obverse.jpg",
+     "label": "$5",
+     "tag": "Lincoln"
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "shelf",
+   "say": "Washington first went in the middle of the one back in eighteen sixty nine. Wikipedia says the picture comes from a seventeen ninety six portrait by the painter Gilbert *Stuart*.",
+   "title": "The one",
+   "sub": "Washington, first in 1869",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg",
+     "label": "$1",
+     "tag": "First in 1869"
+    }
+   ],
+   "source": "Wikipedia, United States one-dollar bill"
+  },
+  {
+   "type": "card",
+   "say": "Turn it over and you'll see the pyramid and the eye. That back design arrived in nineteen thirty five. In nineteen fifty seven, the one became the first paper bill to carry In God We *Trust*.",
+   "lines": [
+    "In God We Trust,",
+    "*since 1957*"
+   ],
+   "source": "Wikipedia, United States one-dollar bill"
+  },
+  {
+   "type": "card",
+   "say": "Then Alexander Hamilton on the ten. He's one of only two people on a bill today who was never *president*.",
+   "lines": [
+    "Never",
+    "*president*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "shelf",
+   "say": "Andrew Jackson is on the twenty, Ulysses S Grant on the fifty, and the other non president, Benjamin Franklin, on the *hundred*.",
+   "title": "Jackson, Grant, Franklin",
+   "sub": "The $20, $50 and $100",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_%2420_Series_2006_Obverse.jpg",
+     "label": "$20",
+     "tag": "Jackson"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:50_USD_Series_2004_Note_Front.jpg",
+     "label": "$50",
+     "tag": "Grant"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
+     "label": "$100",
+     "tag": "Franklin",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "shelf",
+   "say": "Jackson has been on the twenty since nineteen twenty eight. And Wikipedia says the White House on the back was changed in nineteen ninety eight, from the south side to the north *side*.",
+   "title": "The twenty",
+   "sub": "Jackson, since 1928",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_%2420_Series_2006_Obverse.jpg",
+     "label": "$20",
+     "tag": "Since 1928"
+    }
+   ],
+   "source": "Wikipedia, United States twenty-dollar bill"
+  },
+  {
+   "type": "card",
+   "say": "He may not stay. In April twenty sixteen, the Treasury announced Harriet Tubman would replace him on the front. Wikipedia says the plan now points to a twenty thirty debut, at the *earliest*.",
+   "lines": [
+    "Harriet Tubman,",
+    "*maybe 2030*"
+   ],
+   "source": "Wikipedia, United States twenty-dollar bill"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the Treasury's inspector general found the new twenty hadn't even entered the design process. So for now, it's still *Jackson*.",
+   "lines": [
+    "For now,",
+    "*still Jackson*"
+   ],
+   "source": "Wikipedia, United States twenty-dollar bill"
+  },
+  {
+   "type": "stat",
+   "say": "And here's a fact most people get wrong. These aren't paper. Wikipedia says they're |seventy five percent cotton and twenty five percent *linen*.",
+   "kicker": "What a bill is made of",
+   "value": 75,
+   "suffix": "%",
+   "label": "cotton, the rest linen",
+   "tone": "gold",
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "The material comes from one supplier, Wikipedia says, Crane Currency of Dalton, *Massachusetts*.",
+   "lines": [
+    "Made in",
+    "*Dalton, Mass.*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "So that crisp feeling when you snap a new twenty? That's cloth, not paper. It's closer to a dish towel than a *newspaper*.",
+   "lines": [
+    "Closer to",
+    "*a dish towel*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "photo",
+   "say": "And they're printed by the Bureau of Engraving and Printing, part of the Treasury. This Library of Congress photo shows its building in Washington, back in the nineteen *twenties*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bureau_Printing_%26_Engraving,_(Washington,_D.C.)_LCCN2016825273.jpg",
+   "caption": "The Bureau of Engraving and Printing",
+   "source": "National Photo Company, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The Bureau was formed in August eighteen sixty two, during the Civil War. Today it prints in two places, Wikipedia says. Washington, and Fort Worth, Texas, where money printing started in December nineteen *ninety*.",
+   "lines": [
+    "Washington",
+    "*and Fort Worth*"
+   ],
+   "source": "Wikipedia, Bureau of Engraving and Printing"
+  },
+  {
+   "type": "stat",
+   "say": "In the twenty thirteen fiscal year, Wikipedia says, the Bureau delivered |six point six billion notes, at an average cost of about ten cents *each*.",
+   "kicker": "Notes delivered, FY2013",
+   "value": 6.6,
+   "decimals": 1,
+   "suffix": "B",
+   "label": "about 10 cents each",
+   "tone": "gold",
+   "source": "Wikipedia, Bureau of Engraving and Printing"
+  },
+  {
+   "type": "stat",
+   "say": "And a lot of what it prints is the smallest bill. Wikipedia says about |forty two percent of all U S notes made in two thousand nine were *ones*.",
+   "kicker": "U.S. notes made in 2009",
+   "value": 42,
+   "suffix": "%",
+   "label": "were $1 bills",
+   "tone": "gold",
+   "source": "Wikipedia, United States one-dollar bill"
+  },
+  {
+   "type": "card",
+   "say": "They used to be bigger, too. Wikipedia says bills before nineteen twenty eight were about seven and a half inches long. Then, in nineteen twenty eight, every bill got *smaller*.",
+   "lines": [
+    "Smaller",
+    "*since 1928*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "Today's bills average about six and an eighth inches long and two and five eighths wide, Wikipedia says. Every one of the seven is the same size, whatever it's *worth*.",
+   "lines": [
+    "All seven,",
+    "*the same size*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "chapter",
+   "say": "Now, not every bill gets used the same way. |Chapter two. |How long they *last*.",
+   "number": 2,
+   "title": "How Long They Last",
+   "line": "*In years*"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how long each one stays in circulation, by Wikipedia's figures from twenty eighteen. |The five lasts about four point seven years. |The one, six point six. |The twenty, seven point eight. |And the hundred, almost twenty three *years*.",
+   "title": "Years in circulation, 2018",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "$5",
+     "value": 4.7,
+     "tone": "ink"
+    },
+    {
+     "label": "$1",
+     "value": 6.6,
+     "tone": "ink"
+    },
+    {
+     "label": "$20",
+     "value": 7.8,
+     "tone": "ink"
+    },
+    {
+     "label": "$100",
+     "value": 22.9,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "The fifty is in between. Wikipedia puts it at twelve point two years. The ten, about five point *three*.",
+   "lines": [
+    "$50:",
+    "*12.2 years*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "shelf",
+   "say": "Put those numbers side by side and there's a pattern. The bills people break for change wear out in a few years. The big ones last for many *years*.",
+   "title": "Small bill, big bill",
+   "sub": "Years in circulation, 2018",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg",
+     "label": "$1",
+     "tag": "6.6 years"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
+     "label": "$100",
+     "tag": "22.9 years",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "So the bill that changes hands the most wears out fast. The hundred, the biggest one still made, outlasts the one by more than *sixteen years*.",
+   "lines": [
+    "Outlasts the $1",
+    "*by 16 years*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "stat",
+   "say": "Which is part of why people keep asking for a dollar coin instead. Wikipedia cites a government report saying a switch would save |four point four billion dollars over thirty *years*.",
+   "kicker": "If the $1 became a coin",
+   "value": 4.4,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "saved over 30 years, per a GAO report",
+   "tone": "gold",
+   "source": "Wikipedia, United States one-dollar bill"
+  },
+  {
+   "type": "card",
+   "say": "It hasn't happened. Polls show few Americans want to give up the bill. And Congress has blocked money for a new one dollar design, over what it would cost the vending machine *business*.",
+   "lines": [
+    "The vending",
+    "*machines win*"
+   ],
+   "source": "Wikipedia, United States one-dollar bill"
+  },
+  {
+   "type": "shelf",
+   "say": "And the two dollar bill? Wikipedia says the Federal Reserve doesn't even publish a lifespan for it. It's the one bill a lot of people think isn't real *anymore*.",
+   "title": "The odd one out",
+   "sub": "The $2 bill",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_%242_bill_obverse_series_2003_A.jpg",
+     "label": "$2",
+     "tag": "Still printed",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "It is real. Wikipedia says the two was discontinued in August nineteen sixty six, because hardly anyone used it. Then it came back in nineteen seventy *six*.",
+   "lines": [
+    "Gone in 1966,",
+    "*back in 1976*"
+   ],
+   "source": "Wikipedia, United States two-dollar bill"
+  },
+  {
+   "type": "card",
+   "say": "The Treasury said bringing it back would save money. And for the Bicentennial, the back got a new picture, the signing of the Declaration of *Independence*.",
+   "lines": [
+    "The Declaration",
+    "*on the back*"
+   ],
+   "source": "Wikipedia, United States two-dollar bill"
+  },
+  {
+   "type": "list",
+   "say": "So why doesn't it catch on? Wikipedia gives a few reasons. |Banks mostly hand them out only if you ask. |Some cashiers aren't sure they're real. |And people who get one tend to keep *it*.",
+   "title": "Why the $2 is rare",
+   "points": [
+    "Banks hand them out on request",
+    "Some cashiers doubt them",
+    "People who get one keep it"
+   ],
+   "source": "Wikipedia, United States two-dollar bill"
+  },
+  {
+   "type": "stat",
+   "say": "Even so, Wikipedia says there were about |one point five five billion dollars in two dollar bills out there, in April two thousand *seven*.",
+   "kicker": "$2 bills in circulation",
+   "value": 1.55,
+   "decimals": 2,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "as of April 2007",
+   "tone": "gold",
+   "source": "Wikipedia, United States two-dollar bill"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the bills started changing. |Chapter three. |The new *look*.",
+   "number": 3,
+   "title": "The New Look",
+   "line": "*1990 to 2013*"
+  },
+  {
+   "type": "card",
+   "say": "For a long time, American money barely changed. Then, starting in nineteen ninety, the Treasury began adding features that are much harder to *copy*.",
+   "lines": [
+    "Harder",
+    "*to copy*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it went. |In nineteen ninety, a security thread went into the ten through the hundred. |In nineteen ninety six, the hundred got a much bigger portrait. |In two thousand three, a twenty with color. |And in two thousand thirteen, the hundred got its *ribbon*.",
+   "title": "New money, step by step",
+   "events": [
+    {
+     "year": "1990",
+     "text": "A security thread"
+    },
+    {
+     "year": "1996",
+     "text": "Big portrait $100"
+    },
+    {
+     "year": "2003",
+     "text": "A $20 with color"
+    },
+    {
+     "year": "2013",
+     "text": "The 3D ribbon $100"
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "shelf",
+   "say": "That's the one you see today. Wikipedia says this hundred was first issued on October eighth, two thousand thirteen, with a three D security *ribbon*.",
+   "title": "Today's $100",
+   "sub": "First issued October 8, 2013",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
+     "label": "$100",
+     "tag": "3D ribbon",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "shelf",
+   "say": "And here's the twenty next to it. Wikipedia says the redesigned twenty was first issued on October ninth, two thousand three. It was the first in the series with a colored *background*.",
+   "title": "Color comes in",
+   "sub": "The $20 and $100",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_%2420_Series_2006_Obverse.jpg",
+     "label": "$20",
+     "tag": "2003"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
+     "label": "$100",
+     "tag": "2013",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "Look closely at a newer twenty and you'll see it. Wikipedia describes light background shading in green and *yellow*.",
+   "lines": [
+    "Green",
+    "*and yellow*"
+   ],
+   "source": "Wikipedia, United States twenty-dollar bill"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just the hundred. Wikipedia lists the twenty, the fifty and the hundred all in the nineteen ninety six series with the big portraits. The faces stayed the same. They just got *bigger*.",
+   "lines": [
+    "Same faces,",
+    "*just bigger*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "chapter",
+   "say": "And now, back to that ten thousand dollar bill. |Chapter four. |The big *ones*.",
+   "number": 4,
+   "title": "The Big Ones",
+   "line": "*$500 to $100,000*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the big bills showed up in the nineteen eighteen large size series, and again in the smaller nineteen twenty eight and nineteen thirty four *series*.",
+   "lines": [
+    "1918, 1928",
+    "*and 1934*"
+   ],
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the United States once printed five hundred, one thousand, five thousand and ten thousand dollar bills, for *ordinary* use.",
+   "lines": [
+    "$500 to",
+    "*$10,000*"
+   ],
+   "source": "Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "list",
+   "say": "And they had faces too. |William McKinley on the five hundred. |Grover Cleveland on the thousand. |James Madison on the five thousand. |And Salmon P Chase, Lincoln's Treasury Secretary, on the ten *thousand*.",
+   "title": "The big bills",
+   "points": [
+    "$500, McKinley",
+    "$1,000, Cleveland",
+    "$5,000, Madison",
+    "$10,000, Salmon P. Chase"
+   ],
+   "source": "Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "shelf",
+   "say": "And then there's this. A one hundred thousand dollar gold certificate, with Woodrow Wilson on it. Wikipedia says it was never issued to the public. It only moved between Federal Reserve *banks*.",
+   "title": "One hundred thousand",
+   "sub": "Gold certificate, series 1934",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US-%24100000-GC-1934-Fr-2413_(cropped).jpg",
+     "label": "$100,000",
+     "tag": "Banks only",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "timeline",
+   "say": "So how did they go away? |The last new series was dated nineteen thirty four. |Wikipedia says they were last printed on December twenty seventh, nineteen forty five. |In July nineteen sixty nine, the Fed officially discontinued them, for lack of *use*.",
+   "title": "The end of the big bills",
+   "events": [
+    {
+     "year": "1934",
+     "text": "Last new series"
+    },
+    {
+     "year": "1945",
+     "text": "Last printed"
+    },
+    {
+     "year": "1969",
+     "text": "Officially discontinued"
+    }
+   ],
+   "source": "Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "card",
+   "say": "Lack of use. That was the official reason, and it was true. After twenty four years with no new ones printed, hardly anybody was handing these *around*.",
+   "lines": [
+    "For",
+    "*lack of use*"
+   ],
+   "source": "Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "card",
+   "say": "And yet they're still legal tender, Wikipedia says. The government stopped issuing them, but it never cancelled the ones already out *there*.",
+   "lines": [
+    "Still",
+    "*legal tender*"
+   ],
+   "source": "Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "shelf",
+   "say": "So here's the whole family, from the biggest ever made to the smallest in your pocket. Each one tells you something about what America wanted its money to *do*.",
+   "title": "Every American bill",
+   "sub": "From $100,000 to $1",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US-%24100000-GC-1934-Fr-2413_(cropped).jpg",
+     "label": "$100,000"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:10000_USD_note%3B_series_of_1934%3B_obverse.jpg",
+     "label": "$10,000"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
+     "label": "$100"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_%2420_Series_2006_Obverse.jpg",
+     "label": "$20"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg",
+     "label": "$1"
+    }
+   ],
+   "source": "Wikipedia, Federal Reserve Note and Wikipedia, Large denominations of U.S. currency"
+  },
+  {
+   "type": "stat",
+   "say": "And the bill you'll hold more than any other, the plain old one, lasts about |six point six years before it wears out and gets *replaced*.",
+   "kicker": "Life of a $1 bill",
+   "value": 6.6,
+   "decimals": 1,
+   "suffix": " yrs",
+   "label": "per Wikipedia, 2018",
+   "tone": "gold",
+   "source": "Wikipedia, Federal Reserve Note"
+  },
+  {
+   "type": "card",
+   "say": "That's American paper money. Seven bills, seven faces, and a few giants that nobody spends. Except it isn't paper at all. It's cotton and linen, and it's been in your pocket the whole *time*.",
+   "lines": [
+    "Cotton and linen,",
+    "*in your pocket*"
+   ]
+  }
+ ]
+}
