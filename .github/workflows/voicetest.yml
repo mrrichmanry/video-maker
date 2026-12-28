@@ -28,7 +28,7 @@ jobs:
       - name: Score
         continue-on-error: true
         run: |
-          python3.12 -m venv /tmp/m && /tmp/m/bin/pip install -q torch torchaudio librosa --extra-index-url https://download.pytorch.org/whl/cpu
+          python3.12 -m venv /tmp/m && /tmp/m/bin/pip install -q torch torchaudio librosa faster-whisper jiwer --extra-index-url https://download.pytorch.org/whl/cpu && git clone -q --depth 1 -b v1.2.0 https://github.com/tarepan/SpeechMOS /tmp/smos
           /tmp/m/bin/python tools/voicetest/mos.py tools/voicetest/text.txt
       - name: Mp3s
         run: for f in takes/*.wav; do ffmpeg -v error -i "$f" -b:a 160k "${f%.wav}.mp3"; done; rm takes/*.wav

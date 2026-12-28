@@ -19,3 +19,5 @@ else:
     from chatterbox.tts_turbo import ChatterboxTurboTTS
     m = ChatterboxTurboTTS.from_pretrained(device="cpu")
     run(m, "turbo-as-michael", audio_prompt_path="takes/ref-michael.wav")
+    try: run(m, "turbo-default")
+    except Exception as e: print("turbo default needs a prompt:", e)
