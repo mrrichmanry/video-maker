@@ -108,9 +108,19 @@ def inkify(im, night=False, long=1920):
     return Image.fromarray((paper * out[..., None] + ink * (1 - out[..., None])).astype(np.uint8))
 
 
-def lift(im):
-    """the object alone, in colour, on a clear background, cropped to it (its own alpha if it has one, else BiRefNet)"""
+def lift(im, flat=False):
+    """the object alone, in colour, on a clear background, cropped to it (its own alpha if it has one, else BiRefNet).
+    flat=True is for flat things that fill their picture, like a banknote or a stamp: the whole picture is kept,
+    only a plain white or see-through margin is trimmed (a cutter would keep the portrait and drop the paper)."""
     im = ImageOps.exif_transpose(im)
+    if flat:
+        im = im.convert("RGBA"); arr = np.asarray(im)
+        keep = (arr[..., 3] > 20) & (arr[..., :3].min(axis=2) < 242)
+        ys, xs = np.where(keep)
+        if len(xs) < 50:
+            return None
+        res = im.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); res.thumbnail((1400, 1400), Image.LANCZOS)
+        return res
     if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
         im = im.convert("RGBA"); a = np.asarray(im)[..., 3].astype(np.float32) / 255
     else:

@@ -69,6 +69,8 @@ export const CatCard = ({lines, tone, was, frames, cues}) => {
     </Page>
   );
 };
+// tabular digits keep a count-up from wobbling, but give the point a full digit's width ("6. 6") and let an italic % lean into the digit before it
+const Num = ({s}) => <>{[...s].map((ch, i) => ch === "." ? <span key={i} style={{display: "inline-block", width: "0.3em", textAlign: "center"}}>.</span> : ch === "%" ? <span key={i} style={{marginLeft: "0.08em"}}>%</span> : ch)}</>;
 export const CatStat = ({kicker, value, prefix = "", suffix = "", decimals = 0, label, tone, was, frames, cues}) => {
   const t = useT(), c = toneOf(tone), hit = cues?.[0] ?? Math.min(1, (frames / FPS) * 0.3), go = ease((t - hit + 0.7) / 1.3), full = `${prefix}${fmt(value, decimals)}${suffix}`;
   const shown = `${prefix}${fmt(go >= 1 ? value : value * go, decimals)}${suffix}`, s = fitTo(full, full.length < 5 ? 330 : 270, 1500, SERIF, 400);
@@ -76,7 +78,7 @@ export const CatStat = ({kicker, value, prefix = "", suffix = "", decimals = 0, 
     <Page tone={tone} was={was} frames={frames}>
       <div style={{position: "absolute", left: 120, right: 120, top: 0, bottom: 40, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center"}}>
         <Rise t={t} at={0.1}><Small text={kicker} c={c} size={26} /></Rise>
-        <div style={{marginTop: 30, font: `italic 400 ${s}px/1 ${SERIF}`, color: c.ink, opacity: out((t - hit + 0.7) / 0.5), fontVariantNumeric: "tabular-nums", letterSpacing: "-0.02em"}}>{shown}</div>
+        <div style={{marginTop: 30, font: `italic 400 ${s}px/1 ${SERIF}`, color: c.ink, opacity: out((t - hit + 0.7) / 0.5), fontVariantNumeric: "tabular-nums", letterSpacing: "-0.02em"}}><Num s={shown} /></div>
         <Rise t={t} at={hit + 0.4} style={{marginTop: 36}}><div style={{display: "inline-block", padding: "14px 34px 15px", borderRadius: 999, background: c.pill, color: c.dark ? c.bg : "#FBF8F2", font: `600 ${fitTo(label, 40, 1300, SANS, 600)}px/1.1 ${SANS}`}}>{label.replace(/[*~|]/g, "")}</div></Rise>
       </div>
       <Sfx id="tone-step-1" at={hit + 0.4} vol={0.1} />

@@ -64,7 +64,7 @@ SPEC = {
     "share": {"title": "s44", "value": "n", "label": "s40", "tone": "tone"},
     "picto": {"title": "s44", "count": "i", "total": "i", "label": "s34", "icon": "icon", "tone": "tone"},
     "timeline": {"title": "s44", "events": [{"year": "s8", "text": "s40"}, 3, 6]},
-    "shelf": {"title": "s50", "sub": "s44?", "layout": "s4", "items": [{"item": "s250", "label": "s28", "tag": "s14?", "scale": "n?", "gold": "b?"}, 1, 6]},
+    "shelf": {"title": "s50", "sub": "s44?", "layout": "s4", "items": [{"item": "s250", "label": "s28", "tag": "s14?", "scale": "n?", "gold": "b?", "flat": "b?"}, 1, 6]},
     "list": {"title": "s44", "points": ["s44", 2, 5]},
     "map": {"title": "s44", "highlight": "states"},
     "front": {"title": "s40", "bbox": ["n", 4, 4], "countries": "countries", "points": [{"lon": "n", "lat": "n", "label": "s18"}, 0, 7],
@@ -567,10 +567,11 @@ def photos(ep, name):
                 print(f"scene {i}: no clear figure in {key}, shown as a print"); s["look"] = "print"
     for i, s in enumerate(ep["scenes"]):  # catalogue shelves: each object lifted off its background, in colour
         for it in s.get("items", []) if s["type"] == "shelf" else []:
-            key = keyof(it["item"]); got = pictures.lift(Image.open(fetch(it["item"], known, i)))
+            key = keyof(it["item"]); got = pictures.lift(Image.open(fetch(it["item"], known, i)), it.get("flat", False))
             if not got:
                 raise SystemExit(f"scene {i}: no clear object in {key}")
-            got.save(pub / f"{key}.lift.png"); it |= {"cut": f"{name}/{key}.lift.png", "cw": got.width, "ch": got.height}
+            tag = ".flat" if it.get("flat") else ".lift"
+            got.save(pub / f"{key}{tag}.png"); it |= {"cut": f"{name}/{key}{tag}.png", "cw": got.width, "ch": got.height}
     pictures.cutter.cache_clear()  # gives the memory back before the browser starts
     if ep.get("style") == "clean":
         return clean_design(ep)

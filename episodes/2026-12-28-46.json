@@ -47,7 +47,8 @@
      "item": "https://commons.wikimedia.org/wiki/File:10000_USD_note%3B_series_of_1934%3B_obverse.jpg",
      "label": "$10,000 note",
      "tag": "Legal tender",
-     "gold": true
+     "gold": true,
+     "flat": true
     }
    ],
    "source": "Wikipedia, Large denominations of U.S. currency"
@@ -99,17 +100,20 @@
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg",
      "label": "$1",
-     "tag": "Washington"
+     "tag": "Washington",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_%242_bill_obverse_series_2003_A.jpg",
      "label": "$2",
-     "tag": "Jefferson"
+     "tag": "Jefferson",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_%245_Series_2006_obverse.jpg",
      "label": "$5",
-     "tag": "Lincoln"
+     "tag": "Lincoln",
+     "flat": true
     }
    ],
    "source": "Wikipedia, Federal Reserve Note"
@@ -124,7 +128,8 @@
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg",
      "label": "$1",
-     "tag": "First in 1869"
+     "tag": "First in 1869",
+     "flat": true
     }
    ],
    "source": "Wikipedia, United States one-dollar bill"
@@ -157,18 +162,21 @@
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_%2420_Series_2006_Obverse.jpg",
      "label": "$20",
-     "tag": "Jackson"
+     "tag": "Jackson",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:50_USD_Series_2004_Note_Front.jpg",
      "label": "$50",
-     "tag": "Grant"
+     "tag": "Grant",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
      "label": "$100",
      "tag": "Franklin",
-     "gold": true
+     "gold": true,
+     "flat": true
     }
    ],
    "source": "Wikipedia, Federal Reserve Note"
@@ -183,7 +191,8 @@
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_%2420_Series_2006_Obverse.jpg",
      "label": "$20",
-     "tag": "Since 1928"
+     "tag": "Since 1928",
+     "flat": true
     }
    ],
    "source": "Wikipedia, United States twenty-dollar bill"
@@ -236,8 +245,8 @@
   },
   {
    "type": "photo",
-   "say": "And they're printed by the Bureau of Engraving and Printing, part of the Treasury. This Library of Congress photo shows its building in Washington, back in the nineteen *twenties*.",
-   "item": "https://commons.wikimedia.org/wiki/File:Bureau_Printing_%26_Engraving,_(Washington,_D.C.)_LCCN2016825273.jpg",
+   "say": "And they're printed by the Bureau of Engraving and Printing, part of the Treasury. This old photo, from the Library of Congress collection, shows its big building in *Washington*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bureau_Printing_%26_Engraving,_(Washington,_D.C.)_LCCN2016825091.jpg",
    "caption": "The Bureau of Engraving and Printing",
    "source": "National Photo Company, Library of Congress, public domain"
   },
@@ -344,13 +353,15 @@
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg",
      "label": "$1",
-     "tag": "6.6 years"
+     "tag": "6.6 years",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
      "label": "$100",
      "tag": "22.9 years",
-     "gold": true
+     "gold": true,
+     "flat": true
     }
    ],
    "source": "Wikipedia, Federal Reserve Note"
@@ -396,7 +407,8 @@
      "item": "https://commons.wikimedia.org/wiki/File:US_%242_bill_obverse_series_2003_A.jpg",
      "label": "$2",
      "tag": "Still printed",
-     "gold": true
+     "gold": true,
+     "flat": true
     }
    ],
    "source": "Wikipedia, Federal Reserve Note"
@@ -493,7 +505,8 @@
      "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
      "label": "$100",
      "tag": "3D ribbon",
-     "gold": true
+     "gold": true,
+     "flat": true
     }
    ],
    "source": "Wikipedia, Federal Reserve Note"
@@ -508,13 +521,15 @@
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_%2420_Series_2006_Obverse.jpg",
      "label": "$20",
-     "tag": "2003"
+     "tag": "2003",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
      "label": "$100",
      "tag": "2013",
-     "gold": true
+     "gold": true,
+     "flat": true
     }
    ],
    "source": "Wikipedia, Federal Reserve Note"
@@ -582,10 +597,11 @@
    "layout": "hero",
    "items": [
     {
-     "item": "https://commons.wikimedia.org/wiki/File:US-%24100000-GC-1934-Fr-2413_(cropped).jpg",
+     "item": "https://commons.wikimedia.org/wiki/File:US-%24100000-GC-1934-Fr-2413.jpg",
      "label": "$100,000",
      "tag": "Banks only",
-     "gold": true
+     "gold": true,
+     "flat": true
     }
    ],
    "source": "Wikipedia, Large denominations of U.S. currency"
@@ -636,24 +652,29 @@
    "layout": "row",
    "items": [
     {
-     "item": "https://commons.wikimedia.org/wiki/File:US-%24100000-GC-1934-Fr-2413_(cropped).jpg",
-     "label": "$100,000"
+     "item": "https://commons.wikimedia.org/wiki/File:US-%24100000-GC-1934-Fr-2413.jpg",
+     "label": "$100,000",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:10000_USD_note%3B_series_of_1934%3B_obverse.jpg",
-     "label": "$10,000"
+     "label": "$10,000",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg",
-     "label": "$100"
+     "label": "$100",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_%2420_Series_2006_Obverse.jpg",
-     "label": "$20"
+     "label": "$20",
+     "flat": true
     },
     {
      "item": "https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg",
-     "label": "$1"
+     "label": "$1",
+     "flat": true
     }
    ],
    "source": "Wikipedia, Federal Reserve Note and Wikipedia, Large denominations of U.S. currency"
