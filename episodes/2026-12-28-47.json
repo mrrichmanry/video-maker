@@ -1,0 +1,611 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "question",
+ "title": "Betamax vs. VHS: The Tape War in Your Living Room",
+ "description": "Why the better-looking tape lost. Sony's Betamax in 1975, JVC's VHS in 1976, the race for recording time, the 1984 Supreme Court 'Betamax case' that made home taping legal, and how LaserDisc and DVD took over. Figures from Wikipedia, attributed. Public domain and Creative Commons images, credited.",
+ "tags": [
+  "VHS",
+  "Betamax",
+  "VCR",
+  "format war",
+  "Sony",
+  "JVC",
+  "LaserDisc",
+  "DVD",
+  "1980s nostalgia",
+  "video store",
+  "home video history"
+ ],
+ "thumb": [
+  "BETAMAX",
+  "*LOST?*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Betamax_Tape_v2.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Videotape format war",
+   "url": "https://en.wikipedia.org/wiki/Videotape_format_war"
+  },
+  {
+   "name": "Wikipedia: Betamax",
+   "url": "https://en.wikipedia.org/wiki/Betamax"
+  },
+  {
+   "name": "Wikipedia: VHS",
+   "url": "https://en.wikipedia.org/wiki/VHS"
+  },
+  {
+   "name": "Wikipedia: Sony Corp. of America v. Universal City Studios",
+   "url": "https://en.wikipedia.org/wiki/Sony_Corp._of_America_v._Universal_City_Studios,_Inc."
+  },
+  {
+   "name": "Wikipedia: LaserDisc",
+   "url": "https://en.wikipedia.org/wiki/LaserDisc"
+  },
+  {
+   "name": "Wikipedia: DVD",
+   "url": "https://en.wikipedia.org/wiki/DVD"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "shelf",
+   "say": "Two tapes. One was smaller and, a lot of people said, it gave a better picture. But it's the other one that won. So why did the *better* tape lose?",
+   "title": "Two tapes",
+   "sub": "Betamax and VHS",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Betamax_Tape_v2.jpg",
+     "label": "Betamax",
+     "tag": "Sony, 1975",
+     "gold": true
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:VHS-Video-Tape-Top-Flat.jpg",
+     "label": "VHS",
+     "tag": "JVC, 1976"
+    }
+   ],
+   "source": "Wikipedia, Betamax and Wikipedia, VHS"
+  },
+  {
+   "type": "card",
+   "say": "The easy answer is that VHS was cheaper. And that's part of it, sure. But Wikipedia's account of the format war points to something simpler. It's about how long a tape could *record*.",
+   "lines": [
+    "How long",
+    "*it could record*"
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "stat",
+   "say": "And the stakes were huge. Wikipedia says that by nineteen ninety five, home video brought in |more than half of Hollywood's American revenue. More than the movie theaters *did*.",
+   "kicker": "Hollywood's U.S. revenue",
+   "value": 50,
+   "suffix": "%+",
+   "label": "from home video by 1995",
+   "tone": "gold",
+   "source": "Wikipedia, Sony Corp. of America v. Universal City Studios"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the VCR war, and the court case that almost stopped it *cold*.",
+   "text": "Betamax vs. VHS: The Tape War in Your Living Room",
+   "line": "1975 to 2016"
+  },
+  {
+   "type": "chapter",
+   "say": "It started in Japan. |Chapter one. |Sony goes *first*.",
+   "number": 1,
+   "title": "Sony Goes First",
+   "line": "*1975*"
+  },
+  {
+   "type": "shelf",
+   "say": "This is a Betamax tape. Wikipedia says Sony introduced the format in Japan on May tenth, nineteen seventy five, and in the United States later that same *year*.",
+   "title": "Betamax",
+   "sub": "May 10, 1975, in Japan",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Betamax_Tape_v2.jpg",
+     "label": "Betamax cassette",
+     "tag": "Sony",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Betamax"
+  },
+  {
+   "type": "card",
+   "say": "The name, Sony said, had two meanings. Beta for the way the signal was laid down on the tape, and because the tape's path looked like the Greek letter. And max, for *greatness*.",
+   "lines": [
+    "Beta, and",
+    "*max*"
+   ],
+   "source": "Wikipedia, Betamax"
+  },
+  {
+   "type": "photo",
+   "say": "The first one in American stores wasn't some little box under the TV. Wikipedia says it was the LV nineteen oh one, a whole console with a nineteen inch Trinitron TV built in. It went on sale in early November nineteen seventy *five*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sony_LV-1901D_(1975)_19%22_Trinitron_Television_integrated_with_first_Betamax_recorder_SL-6200_X-1,_MoMI.jpg",
+   "caption": "Sony's first U.S. Betamax, built into a TV",
+   "source": "Marcin Wichary, CC BY 2.0"
+  },
+  {
+   "type": "stat",
+   "say": "For a while, there wasn't anyone else. Wikipedia says Betamax |owned the whole home video recorder market in nineteen seventy *five*.",
+   "kicker": "Betamax's share, 1975",
+   "value": 100,
+   "suffix": "%",
+   "label": "per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "card",
+   "say": "But there was a catch, and it'd end up mattering more than anything else. Wikipedia says early Beta tapes were limited to sixty minutes of *recording*.",
+   "lines": [
+    "Sixty",
+    "*minutes*"
+   ],
+   "source": "Wikipedia, Betamax"
+  },
+  {
+   "type": "list",
+   "say": "Think about what that means. |One hour wasn't enough for a movie. |It wasn't enough for a football game. |It was barely enough for one TV show, with the *ads*.",
+   "title": "One hour of tape",
+   "points": [
+    "Not enough for a movie",
+    "Not enough for a football game",
+    "Barely one TV show, with ads"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "Sony wasn't trying to start a war, either. It wanted the opposite. Wikipedia says it met with Matsushita in late nineteen seventy four and early seventy five, hoping everyone would back one *format*.",
+   "lines": [
+    "Hoping for",
+    "*one format*"
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "card",
+   "say": "Sony believed the best picture would win, Wikipedia says, and that people would pay more for it. It's a bet that would turn out to be *wrong*.",
+   "lines": [
+    "The best picture",
+    "*wins?*"
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "chapter",
+   "say": "Then a rival showed up. |Chapter two. |The *challenger*.",
+   "number": 2,
+   "title": "The Challenger",
+   "line": "*1976 to 1981*"
+  },
+  {
+   "type": "card",
+   "say": "VHS stands for Video Home System. Wikipedia says two engineers at JVC, Yuma Shiraishi and Shizuo Takano, put a team together back in nineteen seventy *one*.",
+   "lines": [
+    "Video",
+    "*Home System*"
+   ],
+   "source": "Wikipedia, VHS"
+  },
+  {
+   "type": "shelf",
+   "say": "Here's what they made. Wikipedia says JVC introduced VHS on September ninth, nineteen seventy six. It went on sale on October thirty first, in Tokyo's Akihabara *district*.",
+   "title": "VHS",
+   "sub": "September 9, 1976",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:VHS-Video-Tape-Top-Flat.jpg",
+     "label": "VHS cassette",
+     "tag": "JVC"
+    }
+   ],
+   "source": "Wikipedia, VHS"
+  },
+  {
+   "type": "shelf",
+   "say": "Put the two side by side and you'll see one difference right away. The VHS tape was *bigger*. And bigger meant room for more *tape*.",
+   "title": "Side by side",
+   "sub": "Betamax and VHS",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Betamax_Tape_v2.jpg",
+     "label": "Betamax"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:VHS-Video-Tape-Top-Flat.jpg",
+     "label": "VHS",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the VHS standard play mode was a two hour mode. Right from the start, you could fit a whole movie on one tape. That's something Beta couldn't do at *first*.",
+   "lines": [
+    "A whole movie",
+    "*on one tape*"
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "timeline",
+   "say": "And then the race was about time. |In nineteen seventy five, Beta held one hour. |In seventy six, VHS came with two. |In seventy seven, Sony made a two hour Beta. |And that year, an RCA VHS machine did *four*.",
+   "title": "The race for recording time",
+   "events": [
+    {
+     "year": "1975",
+     "text": "Beta: one hour"
+    },
+    {
+     "year": "1976",
+     "text": "VHS: two hours"
+    },
+    {
+     "year": "1977",
+     "text": "Beta: two hours"
+    },
+    {
+     "year": "1977",
+     "text": "RCA VHS: four hours"
+    }
+   ],
+   "source": "Wikipedia, Betamax and Wikipedia, VHS"
+  },
+  {
+   "type": "stat",
+   "say": "That RCA was America's first VHS machine. Wikipedia says the RCA VBT two hundred arrived on August twenty third, nineteen seventy seven. And it could record |four hours, in long play *mode*.",
+   "kicker": "RCA VBT200, 1977",
+   "value": 4,
+   "suffix": " hrs",
+   "label": "in long play mode",
+   "tone": "gold",
+   "source": "Wikipedia, VHS"
+  },
+  {
+   "type": "card",
+   "say": "Four hours. That's a whole ball game. That's a whole evening of TV. Wikipedia says the perceived value of longer recording times eventually tipped the balance toward *VHS*.",
+   "lines": [
+    "Longer tapes",
+    "*tipped it*"
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "card",
+   "say": "There was a second thing. Wikipedia says JVC believed in an open standard, shared among competitors. Sony's own founder, Akio Morita, said JVC let other makers build VHS machines license *free*.",
+   "lines": [
+    "An open",
+    "*standard*"
+   ],
+   "source": "Wikipedia, VHS"
+  },
+  {
+   "type": "bars",
+   "say": "And the market moved fast. |Wikipedia says VHS held about sixty percent of the North American market by nineteen eighty. |By nineteen eighty one, Beta was down to about twenty five percent of U S VCR *sales*.",
+   "title": "Market share",
+   "items": [
+    {
+     "label": "VHS, N. America, 1980",
+     "value": 60,
+     "tone": "gold"
+    },
+    {
+     "label": "Beta, U.S., 1981",
+     "value": 25,
+     "tone": "ink"
+    }
+   ],
+   "suffix": "%",
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "chapter",
+   "say": "But while the two tapes fought, Hollywood went to court. |Chapter three. |The Betamax *case*.",
+   "number": 3,
+   "title": "The Betamax Case",
+   "line": "*1976 to 1984*"
+  },
+  {
+   "type": "card",
+   "say": "The studios were worried. If you could tape a movie off TV, why would you ever pay to see it? They didn't like where this was going. Wikipedia says Universal sued Sony in nineteen seventy six, in federal court in *California*.",
+   "lines": [
+    "Universal",
+    "*sued Sony*"
+   ],
+   "source": "Wikipedia, Sony Corp. of America v. Universal City Studios"
+  },
+  {
+   "type": "card",
+   "say": "The case dragged on for years. It went all the way to the Supreme Court. And while it did, people kept right on taping their shows *anyway*.",
+   "lines": [
+    "All the way to",
+    "*the Supreme Court*"
+   ],
+   "source": "Wikipedia, Sony Corp. of America v. Universal City Studios"
+  },
+  {
+   "type": "stat",
+   "say": "The decision came on January seventeenth, nineteen eighty four. Wikipedia says Sony won, by just |one vote. Five justices to *four*.",
+   "kicker": "Supreme Court, 1984",
+   "value": 5,
+   "suffix": " to 4",
+   "label": "for Sony",
+   "tone": "gold",
+   "source": "Wikipedia, Sony Corp. of America v. Universal City Studios"
+  },
+  {
+   "type": "card",
+   "say": "Justice John Paul Stevens wrote for the majority. Taping a show at home to watch it later, what the court called time shifting, was fair *use*.",
+   "lines": [
+    "Time shifting",
+    "*is fair use*"
+   ],
+   "source": "Wikipedia, Sony Corp. of America v. Universal City Studios"
+  },
+  {
+   "type": "card",
+   "say": "And then something strange happened. The thing Hollywood fought to stop became its biggest business. Wikipedia says that by nineteen eighty five, home video sales were about the same as the box *office*.",
+   "lines": [
+    "As big as",
+    "*the box office*"
+   ],
+   "source": "Wikipedia, Sony Corp. of America v. Universal City Studios"
+  },
+  {
+   "type": "list",
+   "say": "Remember that number from the start? Wikipedia says that by nineteen ninety five, |more than half of Hollywood's American money came from home video. |Less than a quarter came from theaters. |And Forbes later called the VCR, arguably, the movie business's *savior*.",
+   "title": "Hollywood by 1995",
+   "points": [
+    "Over half its U.S. money from home video",
+    "Under a quarter from theaters",
+    "Forbes: arguably its savior"
+   ],
+   "source": "Wikipedia, Sony Corp. of America v. Universal City Studios"
+  },
+  {
+   "type": "chapter",
+   "say": "Now back to the war, because it was almost over. |Chapter four. |VHS *wins*.",
+   "number": 4,
+   "title": "VHS Wins",
+   "line": "*1981 to 1988*"
+  },
+  {
+   "type": "photo",
+   "say": "This is what most of us had under the TV. A VHS recorder, with that blinking clock nobody ever set. And Wikipedia says that by nineteen eighty six, Korean makers like Samsung and GoldStar had VHS machines under two hundred *dollars*.",
+   "item": "https://commons.wikimedia.org/wiki/File:VHS-recorder-02_hg.jpg",
+   "caption": "A Panasonic Super VHS recorder",
+   "source": "Hannes Grobe, CC BY 4.0"
+  },
+  {
+   "type": "photo",
+   "say": "Betamax decks like this Sony from nineteen seventy nine often cost hundreds of dollars more, Wikipedia says. For a family buying its first VCR, that was the *decision*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sony_Betamax_Sl-8000E_Videorekorder_1979.png",
+   "caption": "A Sony Betamax recorder from 1979",
+   "source": "dr.marioli, CC0"
+  },
+  {
+   "type": "card",
+   "say": "And then there was the video store. Wikipedia says movie studios, video studios and rental stores turned away from Betamax. If the store didn't carry your tape, your machine wasn't worth *much*. And it didn't.",
+   "lines": [
+    "The video store",
+    "*chose VHS*"
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "list",
+   "say": "So, by Wikipedia's account, VHS won on a few plain things. |Longer recording time. |Cheaper machines, from lots of makers. |And the shelves at the rental *store*.",
+   "title": "Why VHS won",
+   "points": [
+    "Longer recording time",
+    "Cheaper machines, many makers",
+    "The rental store shelves"
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that by nineteen eighty seven, VHS made up |ninety percent of the VCR market in the United *States*.",
+   "kicker": "VHS share, U.S., 1987",
+   "value": 90,
+   "suffix": "%",
+   "label": "of the VCR market",
+   "tone": "gold",
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "card",
+   "say": "The end came quietly. Wikipedia says in nineteen eighty eight Sony agreed to add VHS to its own lineup. Videofax magazine declared that Beta had lost the *war*.",
+   "lines": [
+    "Sony starts",
+    "*making VHS*"
+   ],
+   "source": "Wikipedia, Videotape format war"
+  },
+  {
+   "type": "photo",
+   "say": "And the better picture? It's true that Wikipedia says Betamax was believed to be the superior format, by the public and the press. People just cared more about other *things*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sony_betamax_cassette_L-750_SD_195min_recordingtime.png",
+   "caption": "A Sony Betamax tape",
+   "source": "dr.marioli, CC0"
+  },
+  {
+   "type": "card",
+   "say": "Beta didn't die everywhere, though. It just moved to work. Wikipedia says Sony's professional version, Betacam, came out in nineteen eighty two. It became the most used tape for TV news *crews*.",
+   "lines": [
+    "Betacam,",
+    "*in every newsroom*"
+   ],
+   "source": "Wikipedia, Betamax"
+  },
+  {
+   "type": "photo",
+   "say": "And for your home movies, there was VHS C. A smaller cassette for camcorders. In this photo it sits by an adapter, the kind that let it play in a regular VCR. A lot of birthday parties ended up on *these*.",
+   "item": "https://commons.wikimedia.org/wiki/File:VHS-C_camera,_adapter_VHS-C_to_VHS,_VHS-C_tape_(filter_levels).jpg",
+   "caption": "A VHS-C camcorder, tape and adapter",
+   "source": "Zalasem1, CC BY 4.0"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came something with no tape at all. |Chapter five. |The *discs*.",
+   "number": 5,
+   "title": "The Discs",
+   "line": "*1978 to 2016*"
+  },
+  {
+   "type": "photo",
+   "say": "This is a LaserDisc. Wikipedia says it first went on sale on December eleventh, nineteen seventy eight, in a test market in Atlanta. The first title in North America was *Jaws*.",
+   "item": "https://commons.wikimedia.org/wiki/File:LaserDisc.jpg",
+   "caption": "A LaserDisc",
+   "source": "Windell Oskay, CC BY 2.0"
+  },
+  {
+   "type": "card",
+   "say": "It was the size of a record album, about twelve inches across. Wikipedia says players and discs cost a lot. And it had one big problem. It couldn't *record*.",
+   "lines": [
+    "It couldn't",
+    "*record*"
+   ],
+   "source": "Wikipedia, LaserDisc"
+  },
+  {
+   "type": "stat",
+   "say": "So it stayed a niche. Wikipedia says only about |two percent of American households owned a player. Pioneer stopped making them in July two thousand *nine*.",
+   "kicker": "U.S. homes with one",
+   "value": 2,
+   "suffix": "%",
+   "label": "about two million",
+   "tone": "gold",
+   "source": "Wikipedia, LaserDisc"
+  },
+  {
+   "type": "shelf",
+   "say": "The disc that finally won was a lot smaller. Wikipedia says DVD launched in Japan on November first, nineteen ninety six, and in the U S on March twenty fourth, nineteen ninety seven, in seven test *markets*.",
+   "title": "DVD",
+   "sub": "March 24, 1997, in the U.S.",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Toshibo-Nuon-SD-2300-DVD-Player-Front-2.jpg",
+     "label": "DVD player",
+     "tag": "1997",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, DVD"
+  },
+  {
+   "type": "card",
+   "say": "About thirty two titles were ready on that first day, Wikipedia says. Mostly from Warner, MGM and New Line. One of them was the tornado movie *Twister*.",
+   "lines": [
+    "Thirty two",
+    "*titles*"
+   ],
+   "source": "Wikipedia, DVD"
+  },
+  {
+   "type": "timeline",
+   "say": "And this time, it went fast. |In two thousand one, DVD players outsold VCRs here. |In June two thousand three, DVD rentals passed VHS. |And in two thousand six, the last big studio movie came out on *VHS*.",
+   "title": "Tape to disc",
+   "events": [
+    {
+     "year": "2001",
+     "text": "DVD players outsell VCRs"
+    },
+    {
+     "year": "2003",
+     "text": "DVD rentals pass VHS"
+    },
+    {
+     "year": "2006",
+     "text": "Last big film on VHS"
+    }
+   ],
+   "source": "Wikipedia, DVD and Wikipedia, VHS"
+  },
+  {
+   "type": "card",
+   "say": "That last movie, Wikipedia says, was A History of Violence. After that, the big studios didn't put their new films on *tape*.",
+   "lines": [
+    "The last",
+    "*big VHS release*"
+   ],
+   "source": "Wikipedia, VHS"
+  },
+  {
+   "type": "photo",
+   "say": "For a few years, a lot of homes had one of these. A VHS and DVD player in the same box, so you could still play the old tapes in the *closet*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Toshiba_combo_VHS_DVD.jpg",
+   "caption": "A VHS and DVD combo player",
+   "source": "Michelle Hawkins-Thiel, CC BY 2.0"
+  },
+  {
+   "type": "stat",
+   "say": "And the DVD took over. Wikipedia says that by two thousand seven, about |eighty percent of Americans owned a DVD *player*.",
+   "kicker": "Americans with DVD, 2007",
+   "value": 80,
+   "suffix": "%",
+   "label": "per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, DVD"
+  },
+  {
+   "type": "list",
+   "say": "The last machines went quietly. |Wikipedia says Sony made its last Betamax recorder in August two thousand two. |It stopped making Betamax tapes in March two thousand sixteen. |And Funai, the last big VCR maker, quit VHS in July two thousand *sixteen*.",
+   "title": "The last ones made",
+   "points": [
+    "Last Betamax recorder, 2002",
+    "Last Betamax tapes, 2016",
+    "Last VHS machines, 2016"
+   ],
+   "source": "Wikipedia, Betamax and Wikipedia, VHS"
+  },
+  {
+   "type": "shelf",
+   "say": "So here they are, the two tapes and the player that replaced them both. The one with the better picture lost. The one that held a whole movie *won*.",
+   "title": "Forty years of movie night",
+   "sub": "1975 to 2016",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Betamax_Tape_v2.jpg",
+     "label": "Betamax",
+     "tag": "1975"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:VHS-Video-Tape-Top-Flat.jpg",
+     "label": "VHS",
+     "tag": "1976",
+     "gold": true
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Toshibo-Nuon-SD-2300-DVD-Player-Front-2.jpg",
+     "label": "DVD",
+     "tag": "1997"
+    }
+   ],
+   "source": "Wikipedia, Videotape format war and Wikipedia, DVD"
+  },
+  {
+   "type": "card",
+   "say": "And if you've still got a box of old tapes in a closet somewhere, you're not alone. That's the thing about VHS. It was never the best. It was just the one that fit our *lives*.",
+   "lines": [
+    "It fit",
+    "*our lives*"
+   ]
+  }
+ ]
+}
