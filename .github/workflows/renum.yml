@@ -1,0 +1,33 @@
+name: renum
+# Re-uploads finished episodes under their running number ("75 Title"), one artifact each, kept 7 days.
+# The original episodes-RUN artifacts stay as they are.
+on:
+  workflow_dispatch:
+    inputs:
+      list: {description: "NUMBER=RUN pairs, comma separated, e.g. 75=52212823827,76=52216621609", required: true}
+permissions:
+  actions: read
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.l.outputs.list }}
+    steps:
+      - id: l
+        run: python3 -c "import json,sys; print('list=' + json.dumps([dict(n=a.split('=')[0].strip(), run=a.split('=')[1].strip()) for a in sys.argv[1].split(',') if '=' in a]))" "${{ inputs.list }}" >> "$GITHUB_OUTPUT"
+  renum:
+    needs: list
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        x: ${{ fromJson(needs.list.outputs.list) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: r
+        run: python3 download/renum.py ${{ matrix.x.n }} ${{ matrix.x.run }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ steps.r.outputs.name }}", path: renum/, retention-days: 7, compression-level: 0}
