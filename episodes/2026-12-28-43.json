@@ -1,0 +1,674 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "number",
+ "title": "The Penny: How America's Smallest Coin Got Too Expensive to Make",
+ "description": "In 2024 it cost 3.69 cents to make one cent. From the big copper cent of 1793 to the Flying Eagle and Indian Head, Lincoln and the VDB fight, the rusting 1943 steel cent, the aluminum cent that never left the Mint, the 1982 switch to zinc, and the order that ended penny production in 2025. U.S. Mint figures, Smithsonian coins and Library of Congress photos.",
+ "tags": [
+  "penny",
+  "Lincoln cent",
+  "US Mint",
+  "coin history",
+  "1943 steel cent",
+  "1974 aluminum cent",
+  "wheat penny",
+  "end of the penny",
+  "American history",
+  "money history"
+ ],
+ "thumb": [
+  "3.69¢",
+  "*TO MAKE 1¢*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+ "links": [
+  {
+   "name": "U.S. Mint: Penny media kit",
+   "url": "https://www.usmint.gov/news/media-kit/penny"
+  },
+  {
+   "name": "Wikipedia: Penny (United States coin)",
+   "url": "https://en.wikipedia.org/wiki/Penny_(United_States_coin)"
+  },
+  {
+   "name": "Wikipedia: Lincoln cent",
+   "url": "https://en.wikipedia.org/wiki/Lincoln_cent"
+  },
+  {
+   "name": "CoinNews: Penny costs 3.69 cents to make in 2024",
+   "url": "https://coinnews.net/2025/02/10/penny-costs-3-69-cents-to-make-in-2024"
+  },
+  {
+   "name": "NBC News: Treasury winding down penny production",
+   "url": "https://www.nbcnews.com/business/consumer/treasury-dept-winding-penny-production-rcna208522"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "In twenty twenty four, the U S Mint says, it cost |three point six nine cents to make one *penny*.",
+   "kicker": "Cost of one cent, 2024",
+   "value": 3.69,
+   "decimals": 2,
+   "suffix": "¢",
+   "label": "to make a coin worth 1¢",
+   "tone": "red",
+   "source": "U.S. Mint, penny media kit"
+  },
+  {
+   "type": "shelf",
+   "say": "That's almost four times what it's worth. And the Mint wasn't making a few of them. It made about three point two billion that year, more than any other *coin*.",
+   "title": "One cent",
+   "sub": "Copper plated zinc",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "The Lincoln cent",
+     "tag": "3.2 billion"
+    }
+   ],
+   "source": "U.S. Mint, penny media kit"
+  },
+  {
+   "type": "card",
+   "say": "And it was losing money on every single one. So in twenty twenty five, the government did something it hadn't done since seventeen ninety three. It *stopped*.",
+   "lines": [
+    "Then it",
+    "*stopped*"
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "title",
+   "say": "This is how America's smallest coin got too expensive to *make*.",
+   "text": "The Penny: How America's Smallest Coin Got Too Expensive to Make",
+   "line": "1793 to 2025"
+  },
+  {
+   "type": "chapter",
+   "say": "It didn't start small. |Chapter one. |The big *cent*.",
+   "number": 1,
+   "title": "The Big Cent",
+   "line": "*1793 to 1857*"
+  },
+  {
+   "type": "shelf",
+   "say": "The Mint says the cent was one of the first coins it ever made, under the Coinage Act of seventeen ninety two. This is one of the very first, from seventeen ninety three, in the Smithsonian's *collection*.",
+   "title": "The first cent",
+   "sub": "1793, Philadelphia",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:NNC-US-1793-1C-Flowing_Hair_Cent_(chain)_(obverse).jpg",
+     "label": "Flowing Hair cent",
+     "tag": "1793"
+    }
+   ],
+   "source": "U.S. Mint, penny media kit and Smithsonian"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the Mint's first delivery of circulating coins came in March seventeen ninety three. Eleven thousand one hundred seventy eight copper *cents*.",
+   "lines": [
+    "11,178",
+    "*copper cents*"
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "card",
+   "say": "And it was big. Wikipedia says that until eighteen fifty seven, the cent was about the size of today's dollar coin. Pure copper, heavy in the *pocket*.",
+   "lines": [
+    "The size of",
+    "*a dollar coin*"
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "photo",
+   "say": "They were struck in Philadelphia. This Library of Congress photo shows the Mint there, years later, still making the nation's *coins*.",
+   "item": "https://commons.wikimedia.org/wiki/File:U.S._Mint,_Philadelphia,_Pa.jpg",
+   "caption": "The U.S. Mint in Philadelphia",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "shelf",
+   "say": "Copper got expensive, and big coins got awkward. So after eighteen fifty seven the cent shrank. First came the Flying Eagle, from eighteen fifty six to eighteen fifty *eight*.",
+   "title": "Smaller",
+   "sub": "The Flying Eagle cent",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:NNC-US-1793-1C-Flowing_Hair_Cent_(chain)_(obverse).jpg",
+     "label": "1793",
+     "tag": "Large",
+     "scale": 1.45
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:1857_Flying_Eagle_cent.jpg",
+     "label": "1857",
+     "tag": "Small",
+     "scale": 1.0,
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "shelf",
+   "say": "Then the Indian Head cent, which ran for half a century, from eighteen fifty nine all the way to nineteen oh nine. Fifty years of the same face. Then a new one *arrived*.",
+   "title": "Half a century",
+   "sub": "The Indian Head cent",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:1857_Flying_Eagle_cent.jpg",
+     "label": "Flying Eagle",
+     "tag": "1856 to 1858"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:1859_1C_PR_Cameo_(obv).jpg",
+     "label": "Indian Head",
+     "tag": "1859 to 1909",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "chapter",
+   "say": "And then a president showed up. |Chapter two. |Lincoln's *face*.",
+   "number": 2,
+   "title": "Lincoln's Face",
+   "line": "*1909 to 1958*"
+  },
+  {
+   "type": "card",
+   "say": "The Mint says that in nineteen oh nine, Abraham Lincoln became the first U S president to appear on a coin. It was the hundredth year since he was born, and his face has been on the penny ever *since*.",
+   "lines": [
+    "The first president",
+    "*on a coin*"
+   ],
+   "source": "U.S. Mint, penny media kit"
+  },
+  {
+   "type": "shelf",
+   "say": "The designer was a sculptor named Victor David Brenner. On the back he put two stalks of wheat. People would call it the wheat penny for the next fifty *years*.",
+   "title": "The wheat cent",
+   "sub": "Designed by Victor David Brenner",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Wheat_Penny.jpg",
+     "label": "Wheat reverse",
+     "tag": "1909 to 1958"
+    }
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "card",
+   "say": "But there was a fight over three little letters. Brenner put his initials, V D B, on the back. Critics called it *advertising*.",
+   "lines": [
+    "Three",
+    "*little letters*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "card",
+   "say": "Only some of the first batch got out from the San Francisco Mint with those letters. Wikipedia counts four hundred eighty four thousand. That's why collectors still hunt the nineteen oh nine S V D B *today*.",
+   "lines": [
+    "484,000",
+    "*with VDB*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "timeline",
+   "say": "It moved fast. |The coin came out with V D B on it. |On August fifth, the Treasury stopped the presses. |By August twelfth, the cents had no initials at all. |In nineteen eighteen, a small V D B came back, on Lincoln's *shoulder*.",
+   "title": "The initials fight",
+   "events": [
+    {
+     "year": "1909",
+     "text": "Released with VDB"
+    },
+    {
+     "year": "Aug 5",
+     "text": "Coinage suspended"
+    },
+    {
+     "year": "Aug 12",
+     "text": "Struck with no initials"
+    },
+    {
+     "year": "1918",
+     "text": "Back, on the shoulder"
+    }
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "quote",
+   "say": "An artistic disaster.",
+   "text": "An artistic disaster.",
+   "by": "Coin historian Walter Breen, as quoted by Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "card",
+   "say": "That's what one coin historian later said about the back of the penny that came next. In nineteen fifty nine, Frank Gasparro's Lincoln Memorial design replaced the *wheat*.",
+   "lines": [
+    "Wheat out,",
+    "*Memorial in*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the new cents went into production on January second, nineteen fifty nine. They were released on February twelfth. That's Lincoln's *birthday*.",
+   "lines": [
+    "Released on",
+    "*his birthday*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "photo",
+   "say": "This is Gasparro's own artwork for it, now at the Smithsonian's American history museum. Plenty of people disagreed with the critic. It stayed on the penny for fifty *years*.",
+   "item": "https://commons.wikimedia.org/wiki/File:GASPARRO,_Frank_design_artwork_for_reverse_of_US_Lincoln_cent_(Lincoln_Memorial).jpg",
+   "caption": "Gasparro's Lincoln Memorial design",
+   "source": "National Museum of American History, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And all that time, the metal kept causing trouble. |Chapter three. |The metal *problem*.",
+   "number": 3,
+   "title": "The Metal Problem",
+   "line": "*1943 to 1982*"
+  },
+  {
+   "type": "shelf",
+   "say": "The first time was the war. The Mint says copper was needed for World War two, so in nineteen forty three it made pennies out of zinc coated steel. Wikipedia says each one weighed two point seven *grams*.",
+   "title": "The steel cent",
+   "sub": "Zinc coated steel, 1943",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:1943_steel_cent_obverse.JPG",
+     "label": "1943",
+     "tag": "Steel"
+    }
+   ],
+   "source": "U.S. Mint, penny media kit"
+  },
+  {
+   "type": "card",
+   "say": "And there's a twist collectors love. The Mint says it also made some nineteen forty three pennies in copper, by *accident*.",
+   "lines": [
+    "A few in copper,",
+    "*by accident*"
+   ],
+   "source": "U.S. Mint, penny media kit"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia says about one point oh nine billion were made. And people didn't like them. |They rusted, especially around the rim. |They got spotted and stained. |And they were so silver they kept getting mixed up with *dimes*.",
+   "title": "What went wrong",
+   "points": [
+    "They rusted at the rim",
+    "They spotted and stained",
+    "People took them for dimes"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "shelf",
+   "say": "Here's the problem side by side. A dime and a cent, both silver colored, almost the same size. Wikipedia says some people even suggested punching a hole in the cent to tell them apart. It only lasted one *year*.",
+   "title": "Spot the dime",
+   "sub": "A steel cent next to a dime",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:1943_steel_cent_obverse.JPG",
+     "label": "Steel cent",
+     "tag": "1¢",
+     "scale": 19.05
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Dime_Obverse_13.png",
+     "label": "Dime",
+     "tag": "10¢",
+     "scale": 17.91,
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Lincoln cent and U.S. Mint"
+  },
+  {
+   "type": "card",
+   "say": "The next scare came in the seventies. Wikipedia says copper prices jumped in nineteen seventy three, until the metal in a cent was worth almost a cent. People started *hoarding* them.",
+   "lines": [
+    "Worth more",
+    "*melted down?*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "photo",
+   "say": "So the Mint tried aluminum. This is one of them. Over one and a half million were struck in late nineteen seventy three, all dated nineteen seventy *four*.",
+   "item": "https://commons.wikimedia.org/wiki/File:US-00010-One_Cent_(1974)_Aluminum.jpg",
+   "caption": "The 1974 aluminum cent",
+   "source": "U.S. Mint coin, public domain"
+  },
+  {
+   "type": "card",
+   "say": "They never got out. At hearings in Congress, Wikipedia says, the vending machine business testified the coins would jam their *equipment*. The Mint backed off, and the aluminum cent never went into circulation.",
+   "lines": [
+    "It would jam",
+    "*the machines*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "stat",
+   "say": "Then in nineteen eighty two, it finally happened. The copper in a cent started to be worth more than |one cent. So the Mint changed what a penny was *made* of.",
+   "kicker": "1982",
+   "value": 97.5,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "zinc in every cent since",
+   "tone": "gold",
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what changed, in grams, by Wikipedia's numbers. |The old cent weighed three point one. |The new one, two and a half. It's mostly zinc, with a thin coat of copper on the *outside*.",
+   "title": "Weight of one cent, grams",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Before 1982",
+     "value": 3.1,
+     "tone": "gold"
+    },
+    {
+     "label": "Since 1982",
+     "value": 2.5,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "card",
+   "say": "And the switch wasn't neat. Wikipedia says Philadelphia struck the first new cents in January. Denver didn't change until October. So for most of that year, both kinds were being *made*.",
+   "lines": [
+    "January,",
+    "*then October*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "card",
+   "say": "And it happened again the other way. Wikipedia says a few old style bronze cents were struck in error with a nineteen eighty three *date*.",
+   "lines": [
+    "Bronze, 1983,",
+    "*by mistake*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "chapter",
+   "say": "Zinc bought the penny another forty years. But it couldn't save it. |Chapter four. |The *bill*.",
+   "number": 4,
+   "title": "The Bill",
+   "line": "*2009 to 2024*"
+  },
+  {
+   "type": "card",
+   "say": "The Mint kept dressing it up. Wikipedia says four new backs came out in two thousand nine for Lincoln's two hundredth birthday. They showed his life in Kentucky, Indiana, Illinois and Washington. A shield followed in two thousand *ten*.",
+   "lines": [
+    "Four backs,",
+    "*then a shield*"
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "card",
+   "say": "The shield was designed by Lyndall Bass and sculpted by Joseph Menna. Wikipedia says it was launched in Springfield, Illinois, on February eleventh, two thousand *ten*.",
+   "lines": [
+    "Springfield,",
+    "*February 2010*"
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "bars",
+   "say": "But the cost kept climbing. Here's one penny, in cents. |Two thousand ten, one point seven nine. |Twenty sixteen, one point five. |Twenty twenty two, two point seven two. |And the Mint's number for twenty twenty four, three point six *nine*.",
+   "title": "Cost to make one cent, cents",
+   "decimals": 2,
+   "items": [
+    {
+     "label": "2010",
+     "value": 1.79,
+     "tone": "ink"
+    },
+    {
+     "label": "2016",
+     "value": 1.5,
+     "tone": "ink"
+    },
+    {
+     "label": "2022",
+     "value": 2.72,
+     "tone": "ink"
+    },
+    {
+     "label": "2024, U.S. Mint",
+     "value": 3.69,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Penny (United States coin) and U.S. Mint, penny media kit"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia's own table lists three cents for twenty twenty four. The Mint and NBC both say three point six nine. Either way, it was more than three times what it was *worth*.",
+   "lines": [
+    "Three times",
+    "*its value*"
+   ],
+   "source": "Wikipedia, Penny (United States coin), U.S. Mint, penny media kit and NBC News, May 2025"
+  },
+  {
+   "type": "stat",
+   "say": "And Wikipedia says the losses added up. For the twenty twenty four fiscal year, about |eighty five point three million *dollars*.",
+   "kicker": "Lost on pennies, 2024",
+   "value": 85.3,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "for about 3.2 billion cents",
+   "tone": "red",
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "card",
+   "say": "And the penny wasn't alone. CoinNews reported the Mint's numbers for the nickel. It cost thirteen point seven eight cents to make a five cent coin. For the nineteenth year in a row, both cost more than they were *worth*.",
+   "lines": [
+    "The nickel, too:",
+    "*13.78 cents*"
+   ],
+   "source": "CoinNews, from the U.S. Mint's 2024 report"
+  },
+  {
+   "type": "shelf",
+   "say": "So here they all are. But only the penny was about to *go*.",
+   "title": "Every coin in your pocket",
+   "sub": "By the U.S. Mint's sizes",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "1¢",
+     "scale": 19.05
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Jefferson-Nickel-Unc-Obv.jpg",
+     "label": "5¢",
+     "scale": 21.21
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Dime_Obverse_13.png",
+     "label": "10¢",
+     "scale": 17.91
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:United_States_quarter,_obverse,_2004.png",
+     "label": "25¢",
+     "scale": 24.26
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_50_Cent_Obv.png",
+     "label": "50¢",
+     "scale": 30.61
+    }
+   ],
+   "source": "U.S. Mint, penny media kit"
+  },
+  {
+   "type": "chapter",
+   "say": "Then it came down to a few months. |Chapter five. |The last *penny*.",
+   "number": 5,
+   "title": "The Last Penny",
+   "line": "*2025*"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it ended. |In February twenty twenty five, President Trump ordered an end to new pennies. |In May, the Treasury placed its last order for penny blanks. |And on November twelfth, the Mint struck the last cents for *circulation*.",
+   "title": "The end of the penny",
+   "events": [
+    {
+     "year": "Feb",
+     "text": "Order to stop production"
+    },
+    {
+     "year": "May",
+     "text": "Last order for blanks"
+    },
+    {
+     "year": "Nov 12",
+     "text": "Final circulating strike"
+    }
+   ],
+   "source": "Wikipedia, Lincoln cent and NBC News, May 2025"
+  },
+  {
+   "type": "card",
+   "say": "NBC reported the Treasury expected to save about fifty six million dollars a year, just on materials. That's zinc and copper it wouldn't have to buy for a coin worth one *cent*.",
+   "lines": [
+    "About $56 million",
+    "*a year*"
+   ],
+   "source": "NBC News, May 2025"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the final two hundred thirty two circulating cents carried a tiny mark, the Greek letter omega. They were sold in sets with a cent made of *gold*.",
+   "lines": [
+    "The last 232",
+    "*got an omega*"
+   ],
+   "source": "Wikipedia, Lincoln cent"
+  },
+  {
+   "type": "shelf",
+   "say": "And the last one for circulation was struck in Philadelphia, Wikipedia says. That's the same city where the first ones came from, back in seventeen ninety *three*.",
+   "title": "First and last",
+   "sub": "Both struck in Philadelphia",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:NNC-US-1793-1C-Flowing_Hair_Cent_(chain)_(obverse).jpg",
+     "label": "1793",
+     "tag": "First",
+     "scale": 1.45
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "2025",
+     "tag": "Last",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "shelf",
+   "say": "So what about the jar in your kitchen? The Mint says the penny is still legal tender, and you can still spend it. NBC put the number in circulation at more than one hundred fourteen *billion*.",
+   "title": "Still money",
+   "sub": "Legal tender, says the Mint",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "Still spendable",
+     "tag": "114 billion",
+     "gold": true
+    }
+   ],
+   "source": "U.S. Mint, penny media kit and NBC News, May 2025"
+  },
+  {
+   "type": "card",
+   "say": "And the Mint says it'll keep making collector pennies, in small numbers. So it isn't quite gone. It just won't turn up in your change *new*.",
+   "lines": [
+    "Not gone,",
+    "*just retired*"
+   ],
+   "source": "U.S. Mint, penny media kit"
+  },
+  {
+   "type": "shelf",
+   "say": "Two hundred and thirty two years. From a copper coin the size of a dollar, to a steel one people took for a dime, to zinc. It's been the same story the whole time. The metal kept costing more than the *money*.",
+   "title": "1793 to 2025",
+   "sub": "The American cent",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:NNC-US-1793-1C-Flowing_Hair_Cent_(chain)_(obverse).jpg",
+     "label": "1793",
+     "scale": 1.45
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:1857_Flying_Eagle_cent.jpg",
+     "label": "1857"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:1859_1C_PR_Cameo_(obv).jpg",
+     "label": "1859"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:1943_steel_cent_obverse.JPG",
+     "label": "1943"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+     "label": "Today"
+    }
+   ],
+   "source": "U.S. Mint, penny media kit and Wikipedia, Penny (United States coin)"
+  },
+  {
+   "type": "card",
+   "say": "That's the penny. It started as a big copper coin and ended as a thin coat of copper over zinc. America's smallest coin, and in the end, one of its most expensive to *make*.",
+   "lines": [
+    "The smallest coin",
+    "*cost the most*"
+   ]
+  }
+ ]
+}
