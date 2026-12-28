@@ -1,0 +1,218 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "scene",
+ "title": "From Apple II to iMac: How the Computer Came Home",
+ "description": "How the personal computer moved into the American home, 1977 to 1998: the Apple II and VisiCalc, the IBM PC and Microsoft's DOS deal, the Commodore 64's falling price, the Macintosh and its Super Bowl ad, Windows 95's Start button, and the iMac that turned Apple around. Figures from Wikipedia, attributed. Public domain and Creative Commons photos, credited.",
+ "tags": [
+  "Apple II",
+  "Commodore 64",
+  "IBM PC",
+  "Macintosh",
+  "iMac",
+  "Windows 95",
+  "home computer history",
+  "1980s nostalgia",
+  "VisiCalc",
+  "floppy disk"
+ ],
+ "thumb": [
+  "1977",
+  "*IT CAME HOME*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Apple_II,_1977_(1978).jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Apple II",
+   "url": "https://en.wikipedia.org/wiki/Apple_II"
+  },
+  {
+   "name": "Wikipedia: IBM Personal Computer",
+   "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer"
+  },
+  {
+   "name": "Wikipedia: Commodore 64",
+   "url": "https://en.wikipedia.org/wiki/Commodore_64"
+  },
+  {
+   "name": "Wikipedia: Macintosh 128K",
+   "url": "https://en.wikipedia.org/wiki/Macintosh_128K"
+  },
+  {
+   "name": "Wikipedia: Windows 95",
+   "url": "https://en.wikipedia.org/wiki/Windows_95"
+  },
+  {
+   "name": "Wikipedia: iMac G3",
+   "url": "https://en.wikipedia.org/wiki/IMac_G3"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Two days later, it's on sale. Apple's Macintosh. Wikipedia says that ad was directed by Ridley Scott, and the computer cost two thousand four hundred ninety five *dollars*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Macintosh_128k_computer,_January_1984,_by_Bernard_Gotfryd_-_(cropped_to_remove_individual).jpg",
+   "caption": "The Macintosh, January 1984",
+   "source": "Bernard Gotfryd, Library of Congress, public domain"
+  },
+  {
+   "type": "shelf",
+   "say": "Here's where it starts. Wikipedia says the Apple two first went on sale on June tenth, nineteen seventy seven. It was designed by Steve *Wozniak*.",
+   "title": "The Apple II",
+   "sub": "June 10, 1977",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Apple_II,_1977_(1978).jpg",
+     "label": "Apple II",
+     "tag": "1977",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Apple II"
+  },
+  {
+   "type": "photo",
+   "say": "Apple sold it like it was a kitchen appliance. Here's one of its first ads, from December nineteen seventy seven. A man at the kitchen table, a woman at the sink, and a computer right there in the *middle*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apple_II_advertisement_Dec_1977_page_1.jpg",
+   "caption": "An Apple II ad, December 1977",
+   "source": "Apple Computer, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "It got into schools, too. Wikipedia says the Apple two was the first computer in widespread use in American secondary schools. If you took a computer class in the eighties, there's a good chance it was on one like *this*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apple_IIe_original.jpg",
+   "caption": "An Apple IIe",
+   "source": "Apple2gs, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This is what they made. The IBM Personal Computer, released on August twelfth, nineteen eighty one. Wikipedia says it started at one thousand five hundred sixty five *dollars*.",
+   "item": "https://commons.wikimedia.org/wiki/File:IBM_5150_PC.JPG",
+   "caption": "The IBM PC, model 5150",
+   "source": "Vintageibmmt, public domain"
+  },
+  {
+   "type": "shelf",
+   "say": "Here it is. Wikipedia says Commodore first showed it at the Consumer Electronics Show in Las Vegas in January nineteen eighty two. It went on sale that August for five hundred ninety five *dollars*.",
+   "title": "The Commodore 64",
+   "sub": "August 1982",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg",
+     "label": "Commodore 64",
+     "tag": "$595",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Commodore 64"
+  },
+  {
+   "type": "shelf",
+   "say": "Most people saved their programs on one of these. The fifteen forty one disk drive. Put it next to the computer and you've got the setup in a lot of nineteen eighties *bedrooms*.",
+   "title": "The whole setup",
+   "sub": "Computer and disk drive",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg",
+     "label": "Commodore 64",
+     "tag": "Computer",
+     "gold": true
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Commodore-64-1541-Floppy-Drive-01.jpg",
+     "label": "1541 drive",
+     "tag": "Disk drive"
+    }
+   ],
+   "source": "Wikipedia, Commodore 64"
+  },
+  {
+   "type": "shelf",
+   "say": "And this is what you clicked with. The Macintosh mouse. Just one button, on a cord, sliding around on the *desk*. It's hard to picture a computer without one now.",
+   "title": "The mouse",
+   "sub": "One button",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Macintosh_128K_-_Macintosh_mouse_(3655725631).jpg",
+     "label": "Macintosh mouse",
+     "tag": "1984"
+    }
+   ],
+   "source": "Wikipedia, Macintosh 128K"
+  },
+  {
+   "type": "shelf",
+   "say": "Here's a Macintosh one twenty eight K in a museum today. Wikipedia says it had one hundred twenty eight kilobytes of memory and a nine inch screen. It was all in one box, screen and *all*.",
+   "title": "All in one",
+   "sub": "Macintosh 128K",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Apple_Museum_(Prague)_Macintosh_128K_(1984)_-_1.jpg",
+     "label": "Macintosh 128K",
+     "tag": "1984",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Macintosh 128K"
+  },
+  {
+   "type": "photo",
+   "say": "And everything still lived on disks like these. From the big eight inch floppies down to the hard little three and a half inch ones the Mac *used*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Floppy_disks_-_8_inch,_5.25_inch,_3.5_inch_(17361863025).jpg",
+   "caption": "Floppy disks, 8, 5.25 and 3.5 inch",
+   "source": "Kevin Savetz, CC BY 2.0"
+  },
+  {
+   "type": "shelf",
+   "say": "Then this came out. The iMac. Wikipedia says Steve Jobs unveiled it on May sixth, nineteen ninety eight, and it started shipping on August *fifteenth*.",
+   "title": "The iMac",
+   "sub": "August 15, 1998",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Apple_iMac_G3_(cropped).jpg",
+     "label": "iMac G3",
+     "tag": "1998",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, iMac G3"
+  },
+  {
+   "type": "shelf",
+   "say": "Put them side by side and you can see the whole story. Beige boxes and keyboards at the start. A friendly blue bubble at the *end*.",
+   "title": "Twenty one years",
+   "sub": "1977 to 1998",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Apple_II,_1977_(1978).jpg",
+     "label": "Apple II",
+     "tag": "1977"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg",
+     "label": "Commodore 64",
+     "tag": "1982"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Apple_Museum_(Prague)_Macintosh_128K_(1984)_-_1.jpg",
+     "label": "Macintosh",
+     "tag": "1984"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Apple_iMac_G3_(cropped).jpg",
+     "label": "iMac",
+     "tag": "1998",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia: Apple II, Commodore 64, Macintosh 128K, iMac G3"
+  }
+ ]
+}
