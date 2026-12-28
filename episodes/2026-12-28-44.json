@@ -1,0 +1,665 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "question",
+ "title": "From 8-Track to iPod: How We Carried Our Music",
+ "description": "Bill Lear's 8-track and its famous click, the 1979 Sony Walkman that sold 30,000 in two months, the compact disc and the Discman, and the iPod that put 1,000 songs in your pocket, until the phone replaced them all. Sales figures by source, photos that are public domain or CC.",
+ "tags": [
+  "8-track",
+  "Walkman",
+  "cassette tape",
+  "compact disc",
+  "Discman",
+  "iPod",
+  "1980s nostalgia",
+  "music history",
+  "Sony",
+  "Apple history"
+ ],
+ "thumb": [
+  "8-TRACK",
+  "*TO iPOD*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Original_Sony_TPS-L2_Walkman.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: 8-track cartridge",
+   "url": "https://en.wikipedia.org/wiki/8-track_cartridge"
+  },
+  {
+   "name": "Wikipedia: Walkman",
+   "url": "https://en.wikipedia.org/wiki/Walkman"
+  },
+  {
+   "name": "Wikipedia: Cassette tape",
+   "url": "https://en.wikipedia.org/wiki/Cassette_tape"
+  },
+  {
+   "name": "Wikipedia: Compact disc",
+   "url": "https://en.wikipedia.org/wiki/Compact_disc"
+  },
+  {
+   "name": "Wikipedia: iPod",
+   "url": "https://en.wikipedia.org/wiki/IPod"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Think about your record collection in nineteen seventy eight. Shelves of it, heavy and stuck at home. So how did all of that end up in your pocket? You couldn't take it with *you*.",
+   "lines": [
+    "A whole collection",
+    "*in your pocket?*"
+   ]
+  },
+  {
+   "type": "shelf",
+   "say": "It took about thirty six years, and four machines. Each one of them was supposed to be the *last* word.",
+   "title": "Four machines",
+   "sub": "1965 to 2001",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:8-track_cartridge_(8743811847).jpg",
+     "label": "8-track"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Original_Sony_TPS-L2_Walkman.jpg",
+     "label": "Walkman"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Sony_Discman_D_50.jpg",
+     "label": "Discman"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:IPod_1G.jpg",
+     "label": "iPod"
+    }
+   ],
+   "source": "Wikipedia, 8-track cartridge, Wikipedia, Walkman and Wikipedia, iPod"
+  },
+  {
+   "type": "stat",
+   "say": "And the last of them, Wikipedia says, sold an estimated |four hundred fifty million units. That's more than the Walkman, by Wikipedia's own *count*.",
+   "kicker": "iPods sold",
+   "value": 450,
+   "suffix": "M",
+   "label": "estimated, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, iPod"
+  },
+  {
+   "type": "title",
+   "say": "This is how we carried our music, from the eight track to the *iPod*.",
+   "text": "From 8-Track to iPod: How We Carried Our Music",
+   "line": "1965 to 2022"
+  },
+  {
+   "type": "chapter",
+   "say": "It started in the car. |Chapter one. |The eight *track*.",
+   "number": 1,
+   "title": "The Eight Track",
+   "line": "*1965 to 1983*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the eight track was created in nineteen sixty five by a group led by Bill Lear, of Lear Jet. Ampex, Ford, G M, Motorola and R C A joined in. That's a jet maker, two car makers and a record label, all at *once*.",
+   "lines": [
+    "Made by",
+    "*a jet maker*"
+   ],
+   "source": "Wikipedia, 8-track cartridge"
+  },
+  {
+   "type": "photo",
+   "say": "This is one of Lear's own ads for Stereo Eight. The idea was your own music, in your own car, whenever you wanted *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lear_Jet_Stereo_8_advertisement.png",
+   "caption": "A Lear Jet Stereo 8 advertisement",
+   "source": "Lear Jet Corporation, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And Ford jumped first. Wikipedia says that in September nineteen sixty five, it offered eight track players as an option on three of its nineteen sixty six *models*.",
+   "lines": [
+    "An option",
+    "*on a Ford*"
+   ],
+   "source": "Wikipedia, 8-track cartridge"
+  },
+  {
+   "type": "shelf",
+   "say": "Here's one. A plastic cartridge with an endless loop of tape inside. You pushed it in, and it played. When it reached the end, it simply started again. It just kept going *around*.",
+   "title": "The cartridge",
+   "sub": "A loop that never ends",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:8-track_cartridge_(8743811847).jpg",
+     "label": "8-track cartridge",
+     "tag": "Stereo 8"
+    }
+   ],
+   "source": "Wikipedia, 8-track cartridge"
+  },
+  {
+   "type": "card",
+   "say": "But everybody remembers the click. Wikipedia says that after each program, the playback head shifted to the next pair of tracks. Sometimes right in the middle of a song. You'd hear the click, and the song picked up on the next *track*.",
+   "lines": [
+    "The",
+    "*click*"
+   ],
+   "source": "Wikipedia, 8-track cartridge"
+  },
+  {
+   "type": "card",
+   "say": "For years it was the sound of the American road trip. Wikipedia says the format was popular from the middle sixties into the early *eighties*.",
+   "lines": [
+    "The sound of",
+    "*the road trip*"
+   ],
+   "source": "Wikipedia, 8-track cartridge"
+  },
+  {
+   "type": "timeline",
+   "say": "It had a good run. |Wikipedia says sales peaked in the U S in nineteen seventy eight. |By nineteen eighty three, eight tracks were mostly gone from stores. |Some titles stayed in record clubs until late nineteen eighty *eight*.",
+   "title": "The eight track's run",
+   "events": [
+    {
+     "year": "1978",
+     "text": "U.S. sales peak"
+    },
+    {
+     "year": "1983",
+     "text": "Mostly gone from stores"
+    },
+    {
+     "year": "1988",
+     "text": "Last record club titles"
+    }
+   ],
+   "source": "Wikipedia, 8-track cartridge"
+  },
+  {
+   "type": "card",
+   "say": "And it hung on longer than you'd think. Wikipedia says Radio Shack was still selling blank eight track cartridges until nineteen ninety. That's a full ten years after the Walkman reached *America*.",
+   "lines": [
+    "Blank tapes",
+    "*until 1990*"
+   ],
+   "source": "Wikipedia, 8-track cartridge"
+  },
+  {
+   "type": "chapter",
+   "say": "What killed it was smaller. |Chapter two. |The *Walkman*.",
+   "number": 2,
+   "title": "The Walkman",
+   "line": "*1979*"
+  },
+  {
+   "type": "shelf",
+   "say": "The tape inside was already old. Wikipedia says Philips showed the Compact Cassette at the Berlin Radio Show in August nineteen sixty three. And Philips let other makers use it for free.",
+   "title": "The cassette",
+   "sub": "Philips, 1963",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Digital8_%26_Compact_Cassette_vert.jpg",
+     "label": "Compact Cassette",
+     "tag": "1963"
+    }
+   ],
+   "source": "Wikipedia, Cassette tape"
+  },
+  {
+   "type": "card",
+   "say": "And it came to America fast. Wikipedia says Mercury brought prerecorded music cassettes to the U S in July nineteen sixty six. The first offering was forty nine *titles*.",
+   "lines": [
+    "49 titles,",
+    "*July 1966*"
+   ],
+   "source": "Wikipedia, Cassette tape"
+  },
+  {
+   "type": "card",
+   "say": "What nobody had done was make it small and private. Wikipedia says Sony's founder Masaru Ibuka asked for a playback only stereo he could carry. Norio Ohga had it *designed*.",
+   "lines": [
+    "Playback",
+    "*only*"
+   ],
+   "source": "Wikipedia, Walkman"
+  },
+  {
+   "type": "shelf",
+   "say": "This is what came out. The TPS L two, on sale in Japan on July first, nineteen seventy nine. About thirty three thousand yen, or roughly a hundred fifty dollars. It wasn't *cheap*.",
+   "title": "The first Walkman",
+   "sub": "Sony TPS-L2, 1979",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Original_Sony_TPS-L2_Walkman.jpg",
+     "label": "TPS-L2",
+     "tag": "1979"
+    }
+   ],
+   "source": "Wikipedia, Walkman"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Akio Morita led the launch, and Sony aimed it squarely at young people. That's who it was *for*.",
+   "lines": [
+    "Made for",
+    "*the young*"
+   ],
+   "source": "Wikipedia, Walkman"
+  },
+  {
+   "type": "stat",
+   "say": "Sony expected to sell about five thousand a month. Wikipedia says it sold more than |thirty thousand in the first two *months*.",
+   "kicker": "First two months",
+   "value": 30000,
+   "label": "Walkmans sold in Japan",
+   "tone": "gold",
+   "source": "Wikipedia, Walkman"
+  },
+  {
+   "type": "card",
+   "say": "In America it showed up the next June. And it didn't even have its famous name yet. Wikipedia says it was sold here as the Sound About. That's how new it *was*.",
+   "lines": [
+    "The",
+    "*Sound-About*"
+   ],
+   "source": "Wikipedia, Walkman"
+  },
+  {
+   "type": "list",
+   "say": "And the tape it played took over. |Wikipedia says the Walkman is a big part of why the eight track was phased out by nineteen eighty. |Cassettes outsold vinyl records in nineteen eighty three. |And people started making their own mixtapes, copied off their own *records*.",
+   "title": "What the Walkman changed",
+   "points": [
+    "The 8-track was phased out",
+    "Cassettes outsold vinyl, 1983",
+    "The mixtape was born"
+   ],
+   "source": "Wikipedia, 8-track cartridge and Wikipedia, Cassette tape"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how many Sony sold, by Wikipedia's count. |More than one hundred million by nineteen eighty nine. |One hundred eighty six million cassette Walkmans by nineteen ninety *nine*.",
+   "title": "Walkmans sold, millions",
+   "items": [
+    {
+     "label": "By 1989",
+     "value": 100,
+     "tone": "ink"
+    },
+    {
+     "label": "By 1999, cassette",
+     "value": 186,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Walkman"
+  },
+  {
+   "type": "card",
+   "say": "The grand total depends on which line you read. Wikipedia gives three hundred eighty five million by March two thousand nine, and about four hundred million by twenty *ten*.",
+   "lines": [
+    "385 million,",
+    "*or 400?*"
+   ],
+   "source": "Wikipedia, Walkman"
+  },
+  {
+   "type": "shelf",
+   "say": "They got smaller and cheaper every year. This one's from much later. Same idea. A tape, two little headphones, and nobody else had to listen. It didn't need to be much bigger than the *tape*.",
+   "title": "Smaller every year",
+   "sub": "A later cassette Walkman",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Original_Sony_TPS-L2_Walkman.jpg",
+     "label": "1979",
+     "tag": "TPS-L2"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Sony-wm-fx421-walkman.jpg",
+     "label": "Later",
+     "tag": "WM-FX421",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Walkman"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the music went digital. |Chapter three. |The compact *disc*.",
+   "number": 3,
+   "title": "The Compact Disc",
+   "line": "*1982 to 2000*"
+  },
+  {
+   "type": "shelf",
+   "say": "Wikipedia says the compact disc was developed by Philips and Sony together. It could typically hold up to seventy four minutes of music. That's a whole album, start to finish, without turning anything *over*.",
+   "title": "The compact disc",
+   "sub": "Philips and Sony",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Compact_Disc.png",
+     "label": "Compact disc",
+     "tag": "74 min"
+    }
+   ],
+   "source": "Wikipedia, Compact disc"
+  },
+  {
+   "type": "card",
+   "say": "There's a famous story about that number. The Philips history says Sony's Norio Ohga wanted a disc that could hold all of Beethoven's Ninth. Kees Immink, an engineer who worked on it, calls that a *myth*.",
+   "lines": [
+    "Beethoven's Ninth?",
+    "*Maybe a myth*"
+   ],
+   "source": "Wikipedia, Compact disc"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it arrived. |In August nineteen eighty two, the first commercial disc was pressed. |In nineteen eighty three, players and discs reached North America. |In nineteen eighty five, Dire Straits became the first act to sell a million copies on *CD*.",
+   "title": "The CD arrives",
+   "events": [
+    {
+     "year": "1982",
+     "text": "First discs pressed"
+    },
+    {
+     "year": "1983",
+     "text": "Reaches North America"
+    },
+    {
+     "year": "1985",
+     "text": "First million seller"
+    }
+   ],
+   "source": "Wikipedia, Compact disc"
+  },
+  {
+   "type": "card",
+   "say": "The first fifty titles came out in Japan. Then on March fourteenth, nineteen eighty three, Wikipedia says CBS Records released sixteen titles in North *America*.",
+   "lines": [
+    "Sixteen titles,",
+    "*March 1983*"
+   ],
+   "source": "Wikipedia, Compact disc"
+  },
+  {
+   "type": "card",
+   "say": "And the first album, Wikipedia says, was a re release of Billy Joel's nineteen seventy eight record, Fifty Second Street. It wasn't new music. It was a record people already *knew*.",
+   "lines": [
+    "The first album:",
+    "*52nd Street*"
+   ],
+   "source": "Wikipedia, Compact disc"
+  },
+  {
+   "type": "shelf",
+   "say": "Sony shrank it, just like the tape player. This is the Discman D fifty. Wikipedia says portable players like it helped the CD catch on with everybody *else*.",
+   "title": "The Discman",
+   "sub": "Sony D-50",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Compact_Disc.png",
+     "label": "The disc",
+     "tag": "12 cm"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Sony_Discman_D_50.jpg",
+     "label": "The player",
+     "tag": "D-50",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Compact disc"
+  },
+  {
+   "type": "card",
+   "say": "And the records took a hit too. Wikipedia says that by nineteen ninety one, CDs had passed both records and cassettes in U S sales. That took just eight years from the first American *discs*.",
+   "lines": [
+    "Past records",
+    "*and tapes*"
+   ],
+   "source": "Wikipedia, Compact disc"
+  },
+  {
+   "type": "bars",
+   "say": "Still, the disc won. |Wikipedia says U S cassette sales hit four hundred forty two million in nineteen ninety. Then in nineteen ninety two, CDs passed them. |And by two thousand seven, cassettes were down to two hundred seventy four *thousand*.",
+   "title": "U.S. cassette sales",
+   "suffix": "M",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "1990",
+     "value": 442,
+     "tone": "ink"
+    },
+    {
+     "label": "2007",
+     "value": 0.3,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Cassette tape"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says CD sales in the United States peaked by two thousand. Something was coming that didn't need a disc at *all*.",
+   "lines": [
+    "Peak:",
+    "*2000*"
+   ],
+   "source": "Wikipedia, Compact disc"
+  },
+  {
+   "type": "chapter",
+   "say": "And it fit in a shirt pocket. |Chapter four. |The *iPod*.",
+   "number": 4,
+   "title": "The iPod",
+   "line": "*2001 to today*"
+  },
+  {
+   "type": "shelf",
+   "say": "Apple unveiled it on October twenty third, two thousand one. A five gigabyte hard drive. And Steve Jobs said it put a thousand songs in your *pocket*.",
+   "title": "The first iPod",
+   "sub": "October 23, 2001",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:IPod_1G.jpg",
+     "label": "iPod",
+     "tag": "5 GB"
+    }
+   ],
+   "source": "Wikipedia, iPod"
+  },
+  {
+   "type": "quote",
+   "say": "A thousand songs in your pocket.",
+   "text": "A thousand songs in your pocket.",
+   "by": "Apple's pitch for the first iPod, via Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, iPod"
+  },
+  {
+   "type": "card",
+   "say": "At first it only worked with Apple's own computers. Wikipedia says Windows support came with the second generation, and then anybody could use *one*.",
+   "lines": [
+    "Mac only,",
+    "*at first*"
+   ],
+   "source": "Wikipedia, iPod"
+  },
+  {
+   "type": "card",
+   "say": "Then in April two thousand three, Apple opened the iTunes Store. It sold songs as files you downloaded, with nothing to hold in your *hand*.",
+   "lines": [
+    "Nothing",
+    "*to hold*"
+   ],
+   "source": "Wikipedia, iPod"
+  },
+  {
+   "type": "shelf",
+   "say": "So here's the whole trip side by side. A cartridge, a tape, a disc, and finally, a little box that held a thousand songs. It's a long way from the *click*.",
+   "title": "Twenty years of pockets",
+   "sub": "1965 to 2001",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:8-track_cartridge_(8743811847).jpg",
+     "label": "1965"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Original_Sony_TPS-L2_Walkman.jpg",
+     "label": "1979"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Compact_Disc.png",
+     "label": "1982"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Sony_Discman_D_50.jpg",
+     "label": "Discman"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:IPod-Classic-5thGen-White.jpg",
+     "label": "2001"
+    }
+   ],
+   "source": "Wikipedia: 8-track, Walkman, Compact disc, iPod"
+  },
+  {
+   "type": "shelf",
+   "say": "Wikipedia says iPod sales peaked at the start of two thousand nine. By then, there were tiny ones like the Shuffle, and the iPod touch, which was really a phone without the *phone*.",
+   "title": "The iPod family",
+   "sub": "Classic, shuffle and touch",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:IPod-Classic-5thGen-White.jpg",
+     "label": "Classic"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Apple-iPod-Shuffle-Display.jpg",
+     "label": "Shuffle"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Ipod-touch-1st-gen.jpg",
+     "label": "Touch"
+    }
+   ],
+   "source": "Wikipedia, iPod"
+  },
+  {
+   "type": "card",
+   "say": "And songs got cheaper. Wikipedia says that in October two thousand seven, Apple cut the price of its higher quality iTunes Plus songs to ninety nine *cents*.",
+   "lines": [
+    "Ninety-nine",
+    "*cents a song*"
+   ],
+   "source": "Wikipedia, iPod"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how they bowed out. |Wikipedia says Sony stopped making cassette Walkmans in Japan in two thousand ten. |Apple discontinued the iPod classic in September two thousand fourteen. |And on May tenth, two thousand twenty two, it ended the last iPod of *all*.",
+   "title": "The last ones",
+   "events": [
+    {
+     "year": "2010",
+     "text": "Last cassette Walkman, Japan"
+    },
+    {
+     "year": "2014",
+     "text": "iPod classic ends"
+    },
+    {
+     "year": "2022",
+     "text": "Last iPod discontinued"
+    }
+   ],
+   "source": "Wikipedia, Walkman and Wikipedia, iPod"
+  },
+  {
+   "type": "card",
+   "say": "By then, the phone in your pocket did all of it. No cartridge, no tape, no disc. Most of the time, not even a file you owned. And you didn't have to carry anything *else*.",
+   "lines": [
+    "No tape,",
+    "*no disc*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "But here's the strange part. Wikipedia says U S cassette sales jumped seventy four percent in twenty sixteen. Old tapes are coming *back*.",
+   "lines": [
+    "Cassettes,",
+    "*back again*"
+   ],
+   "source": "Wikipedia, Cassette tape"
+  },
+  {
+   "type": "shelf",
+   "title": "Back again",
+   "sub": "The cassette, 2020s",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Digital8_%26_Compact_Cassette_vert.jpg",
+     "label": "Compact Cassette",
+     "tag": "Since 1963"
+    }
+   ],
+   "say": "And it isn't only here. Wikipedia says British cassette sales in twenty twenty one were the highest since two thousand three. Maxell was still selling eight million a year in *Japan*.",
+   "source": "Wikipedia, Cassette tape"
+  },
+  {
+   "type": "stat",
+   "say": "It's tiny, by the old numbers. About |one hundred twenty nine thousand tapes that year. But somebody is still buying them, and still pressing *play*.",
+   "kicker": "U.S. cassettes, 2016",
+   "value": 129000,
+   "label": "up 74 percent, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Cassette tape"
+  },
+  {
+   "type": "shelf",
+   "say": "So that's how it went. A car, a belt clip, a jacket pocket, and then nothing at all. Every one of them was the future, right up until the next one came *along*.",
+   "title": "How we carried our music",
+   "sub": "1965 to 2022",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:8-track_cartridge_(8743811847).jpg",
+     "label": "8-track"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Original_Sony_TPS-L2_Walkman.jpg",
+     "label": "Walkman"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Sony_Discman_D_50.jpg",
+     "label": "Discman"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:IPod-Classic-5thGen-White.jpg",
+     "label": "iPod"
+    }
+   ],
+   "source": "Wikipedia: 8-track, Walkman, Compact disc, iPod"
+  },
+  {
+   "type": "card",
+   "say": "Which one did you have? Somewhere in a drawer, a lot of people still do. Maybe it's still in there. Maybe it still *works*.",
+   "lines": [
+    "Which one",
+    "*did you have?*"
+   ]
+  }
+ ]
+}
