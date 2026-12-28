@@ -1,0 +1,28 @@
+name: sheet
+# Contact sheets of a finished episode, for checking it without downloading it: frames every few seconds, pushed to
+# the branch sample3d-check.
+on:
+  workflow_dispatch:
+    inputs:
+      run: {description: "render run id", required: true}
+      every: {description: "seconds between frames", required: false, default: "12"}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  sheet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Sheets
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          gh run download "${{ inputs.run }}" -D /tmp/ep
+          f=$(find /tmp/ep -name "*.mp4" | head -1); echo "$f"; ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"
+          mkdir -p /tmp/chk && ffmpeg -v error -i "$f" -vf "fps=1/${{ inputs.every }},scale=640:-1,tile=3x4:padding=6" /tmp/chk/sheet%02d.jpg
+          ffmpeg -v error -i "$f" -af "volumedetect" -f null - 2>&1 | grep -E "mean_volume|max_volume" || true
+          git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
+          git checkout -q --orphan sample3d-check && git rm -rq --cached . 2>/dev/null || true
+          cp /tmp/chk/*.jpg . && git add sheet*.jpg && git commit -qm "sheet" && git push -qf origin HEAD:refs/heads/sample3d-check
