@@ -1,0 +1,629 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "myth",
+ "title": "From Odyssey to PlayStation: The Game Console in Your Living Room",
+ "description": "The first home console wasn't Pong. The 1972 Magnavox Odyssey and its TV overlays, the Atari VCS and Space Invaders, the 1983 crash that wiped out almost 97% of the business, the NES that brought it back, the Game Boy, and the PlayStation that began as a Nintendo add-on. Figures from Wikipedia, attributed, and public domain photos.",
+ "tags": [
+  "video game history",
+  "Magnavox Odyssey",
+  "Atari 2600",
+  "video game crash 1983",
+  "NES",
+  "Game Boy",
+  "PlayStation",
+  "Sega Genesis",
+  "1980s nostalgia",
+  "retro gaming"
+ ],
+ "thumb": [
+  "NOT PONG",
+  "*THE FIRST*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Magnavox Odyssey",
+   "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey"
+  },
+  {
+   "name": "Wikipedia: Atari 2600",
+   "url": "https://en.wikipedia.org/wiki/Atari_2600"
+  },
+  {
+   "name": "Wikipedia: Video game crash of 1983",
+   "url": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983"
+  },
+  {
+   "name": "Wikipedia: Nintendo Entertainment System",
+   "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+  },
+  {
+   "name": "Wikipedia: Game Boy",
+   "url": "https://en.wikipedia.org/wiki/Game_Boy"
+  },
+  {
+   "name": "Wikipedia: PlayStation (console)",
+   "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Ask most people what the first home video game was, and they'll say Pong. It wasn't. Pong wasn't even the first ping pong *game*.",
+   "lines": [
+    "It wasn't",
+    "*Pong*"
+   ]
+  },
+  {
+   "type": "shelf",
+   "say": "This was. The Magnavox Odyssey. Wikipedia says it went on sale in the U S in September nineteen seventy two, for ninety nine dollars and ninety five *cents*.",
+   "title": "The first one",
+   "sub": "Magnavox Odyssey, 1972",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+     "label": "Magnavox Odyssey",
+     "tag": "$99.95"
+    }
+   ],
+   "source": "Wikipedia, Magnavox Odyssey"
+  },
+  {
+   "type": "card",
+   "say": "And here's the part that surprises people. Wikipedia says Nolan Bushnell saw a demonstration of it in May nineteen seventy two. Atari's Pong came after. Magnavox later sued, and Atari *settled*.",
+   "lines": [
+    "Pong came",
+    "*second*"
+   ],
+   "source": "Wikipedia, Magnavox Odyssey"
+  },
+  {
+   "type": "title",
+   "say": "So this is the real story of the game console. It's a story about a TV set, a lawsuit, a crash, and one very short *speech*.",
+   "text": "From Odyssey to PlayStation: The Game Console in Your Living Room",
+   "line": "1972 to 1995"
+  },
+  {
+   "type": "chapter",
+   "say": "It started in a defense lab. |Chapter one. |The *Odyssey*.",
+   "number": 1,
+   "title": "The Odyssey",
+   "line": "*1972 to 1975*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says it was designed by a small team led by an engineer named Ralph Baer, at a defense company called Sanders Associates. Their seventh prototype was nicknamed the Brown *Box*.",
+   "lines": [
+    "The",
+    "*Brown Box*"
+   ],
+   "source": "Wikipedia, Magnavox Odyssey"
+  },
+  {
+   "type": "shelf",
+   "say": "Wikipedia says the Brown Box was shown to several manufacturers before Magnavox finally agreed to build it. This is what it became, with its two boxy little *controllers*.",
+   "title": "From the Brown Box",
+   "sub": "To the Odyssey",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+     "label": "Odyssey, 1972",
+     "tag": "Ralph Baer"
+    }
+   ],
+   "source": "Wikipedia, Magnavox Odyssey"
+  },
+  {
+   "type": "card",
+   "say": "It was very simple. Wikipedia says it couldn't make any sound, and it couldn't keep score. The players had to do both of those *themselves*.",
+   "lines": [
+    "No sound,",
+    "*no score*"
+   ],
+   "source": "Wikipedia, Magnavox Odyssey"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't just an American thing, either. Wikipedia says the Odyssey reached North America first, then Britain and other European countries in nineteen seventy three and seventy *four*.",
+   "lines": [
+    "Then",
+    "*Europe*"
+   ],
+   "source": "Wikipedia, Magnavox Odyssey"
+  },
+  {
+   "type": "photo",
+   "say": "So how did you know which game you were playing? You stuck one of these on your TV screen. Plastic overlays that clung on with static *electricity*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Game-Boards.jpg",
+   "caption": "Odyssey game boards and overlays",
+   "source": "Evan-Amos, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says Magnavox sold sixty nine thousand in the first year, and |three hundred fifty thousand in all, before it stopped making the Odyssey in nineteen seventy *five*.",
+   "kicker": "Odysseys sold",
+   "value": 350000,
+   "label": "before it ended in 1975",
+   "tone": "gold",
+   "source": "Wikipedia, Magnavox Odyssey"
+  },
+  {
+   "type": "card",
+   "say": "And the Pong lawsuit? Wikipedia says Atari's settlement in June nineteen seventy six got it a license for one and a half million *dollars*.",
+   "lines": [
+    "$1.5 million",
+    "*to settle*"
+   ],
+   "source": "Wikipedia, Magnavox Odyssey"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the one everybody's parents remember. |Chapter two. |The *Atari*.",
+   "number": 2,
+   "title": "The Atari",
+   "line": "*1977 to 1983*"
+  },
+  {
+   "type": "card",
+   "say": "Before it even launched, Atari got a big new owner. Wikipedia says Warner agreed to buy the company in nineteen seventy six, for twenty eight million *dollars*.",
+   "lines": [
+    "Bought for",
+    "*$28 million*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "shelf",
+   "say": "And in about September nineteen seventy seven, this came out. The Atari Video Computer System. Fake wood on the front, cartridges you could *swap*.",
+   "title": "The Atari VCS",
+   "sub": "Later called the 2600",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.jpg",
+     "label": "Atari VCS",
+     "tag": "1977"
+    }
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "card",
+   "say": "What did it cost? Wikipedia gives two answers. The article says one ninety nine. The box on the same page says one eighty nine ninety *five*.",
+   "lines": [
+    "$199,",
+    "*or $189.95?*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "card",
+   "say": "Then Atari brought an arcade hit home. Wikipedia calls Space Invaders the killer app that drove console sales. People who had played it at the arcade could now play it on their own TV, as long as they *liked*.",
+   "lines": [
+    "The killer",
+    "*app*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "stat",
+   "say": "In nineteen eighty alone, Atari sold |one point two five million Space Invaders cartridges. That's one cartridge for a single game, sold over and over *again*.",
+   "kicker": "Space Invaders, 1980",
+   "value": 1.25,
+   "decimals": 2,
+   "suffix": "M",
+   "label": "cartridges sold, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "shelf",
+   "say": "And the rivals showed up. This is Mattel's Intellivision. Now there was a real fight for the living room. Atari wasn't the only name on the shelf at the toy store *anymore*.",
+   "title": "The rival",
+   "sub": "Mattel Intellivision",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.jpg",
+     "label": "Atari",
+     "tag": "1977"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Mattel-Intellivision-Console-FL.jpg",
+     "label": "Intellivision",
+     "tag": "Mattel",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "card",
+   "say": "Then came Pac Man. Wikipedia says it became the best selling game the twenty six hundred ever had, more than eight million copies by nineteen ninety. Critics hated *it*.",
+   "lines": [
+    "8 million",
+    "*and panned*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "stat",
+   "say": "Even so, it sold and sold. Wikipedia estimates about |thirty million Atari twenty six hundreds over its lifetime. That's a lot of fake wood in a lot of living *rooms*.",
+   "kicker": "Atari 2600, lifetime",
+   "value": 30,
+   "suffix": "M",
+   "label": "consoles, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the whole business fell off a cliff. |Chapter three. |The *crash*.",
+   "number": 3,
+   "title": "The Crash",
+   "line": "*1983 to 1985*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says there were too many consoles and too many games, a lot of them poor. And people were getting curious about home computers. Shoppers had too many choices, and too many of them were *bad*.",
+   "lines": [
+    "Too much,",
+    "*too fast*"
+   ],
+   "source": "Wikipedia, Video game crash of 1983"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how big the fall was. |Wikipedia says home video game revenue peaked at about three point two billion dollars in nineteen eighty three. |By nineteen eighty five, it was around a hundred *million*.",
+   "title": "U.S. home game revenue",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "1983",
+     "value": 3.2,
+     "tone": "ink"
+    },
+    {
+     "label": "1985",
+     "value": 0.1,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Video game crash of 1983"
+  },
+  {
+   "type": "card",
+   "say": "And Atari took a beating. Wikipedia says Pac Man and E T, along with a flood of cheap games from other companies, helped end Atari's run at the *top*.",
+   "lines": [
+    "The end",
+    "*at the top*"
+   ],
+   "source": "Wikipedia, Atari 2600"
+  },
+  {
+   "type": "stat",
+   "say": "That's a drop of almost |ninety seven percent. In two years, nearly the whole business was *gone*.",
+   "kicker": "1983 to 1985",
+   "value": 97,
+   "suffix": "%",
+   "label": "of the business, gone",
+   "tone": "red",
+   "source": "Wikipedia, Video game crash of 1983"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia's Nintendo article sums it up in three things. Misleading marketing, no real quality control, and too many different machines that didn't work *together*.",
+   "lines": [
+    "No quality",
+    "*control*"
+   ],
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "chapter",
+   "say": "They weren't. And the rescue came from Japan. |Chapter four. |The *Nintendo*.",
+   "number": 4,
+   "title": "The Nintendo",
+   "line": "*1983 to 1995*"
+  },
+  {
+   "type": "card",
+   "say": "In Japan, Nintendo had already launched a console called the Family Computer. Wikipedia says it came out on July fifteenth, nineteen eighty *three*.",
+   "lines": [
+    "The Family",
+    "*Computer*"
+   ],
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "card",
+   "say": "To sell it in America after the crash, Nintendo was careful. Wikipedia says it was designed so it wouldn't look like a child's toy. The marketing called it a Control *Deck*.",
+   "lines": [
+    "Not a toy,",
+    "*a Control Deck*"
+   ],
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "shelf",
+   "say": "This is it. The Nintendo Entertainment System. Wikipedia says it was test marketed in New York City on October eighteenth, nineteen eighty five. The deluxe set cost one seventy nine ninety *nine*.",
+   "title": "The NES",
+   "sub": "New York, October 1985",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg",
+     "label": "Entertainment System",
+     "tag": "$179.99"
+    }
+   ],
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "card",
+   "say": "It went nationwide on September twenty seventh, nineteen eighty six. Wikipedia counts seventeen games at launch. And a bundle with Super Mario Bros sold for ninety nine ninety *nine*.",
+   "lines": [
+    "17 games,",
+    "*$99.99*"
+   ],
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "list",
+   "say": "And Nintendo didn't want another crash. |Inside every American NES was a lockout chip, the ten NES, that blocked games Nintendo hadn't approved. |Approved games carried the Official Nintendo Seal of Quality. |And the box came with Super Mario *Bros*.",
+   "title": "How Nintendo kept control",
+   "points": [
+    "A lockout chip in every NES",
+    "The Seal of Quality",
+    "Super Mario Bros. in the box"
+   ],
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says Super Mario Bros sold about |forty million copies. Most people got it in the box with the console. It's the game a lot of people still think of first when they hear the word *Nintendo*.",
+   "kicker": "Super Mario Bros.",
+   "value": 40,
+   "suffix": "M",
+   "label": "copies, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "card",
+   "say": "The handheld came from one of Nintendo's own. Wikipedia says Gunpei Yokoi was told the company wanted a follow up to its Game and Watch, priced under ten thousand *yen*.",
+   "lines": [
+    "Under",
+    "*10,000 yen*"
+   ],
+   "source": "Wikipedia, Game Boy"
+  },
+  {
+   "type": "shelf",
+   "say": "Then Nintendo shrank it. This is the Game Boy, out in North America on July thirty first, nineteen eighty nine. Wikipedia says it came with Tetris everywhere except *Japan*.",
+   "title": "The Game Boy",
+   "sub": "July 31, 1989",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.jpg",
+     "label": "Game Boy",
+     "tag": "Tetris"
+    }
+   ],
+   "source": "Wikipedia, Game Boy"
+  },
+  {
+   "type": "card",
+   "say": "It ran on four double A batteries, Wikipedia says, for up to thirty hours. That's a whole family road trip, and then *some*.",
+   "lines": [
+    "Four AAs,",
+    "*30 hours*"
+   ],
+   "source": "Wikipedia, Game Boy"
+  },
+  {
+   "type": "card",
+   "say": "And the price? Again, Wikipedia gives two. The article says eighty nine ninety five. The box on the side says eighty nine ninety *nine*.",
+   "lines": [
+    "$89.95,",
+    "*or $89.99?*"
+   ],
+   "source": "Wikipedia, Game Boy"
+  },
+  {
+   "type": "bars",
+   "say": "And look how many they sold, in millions, by Wikipedia's numbers. |The NES, about sixty two million. |The Game Boy and Game Boy Color together, about one hundred nineteen *million*.",
+   "title": "Consoles sold, millions",
+   "items": [
+    {
+     "label": "NES",
+     "value": 61.91,
+     "tone": "ink"
+    },
+    {
+     "label": "Game Boy and Color",
+     "value": 118.69,
+     "tone": "gold"
+    }
+   ],
+   "decimals": 0,
+   "source": "Wikipedia, Nintendo Entertainment System and Wikipedia, Game Boy"
+  },
+  {
+   "type": "shelf",
+   "say": "And Nintendo had a rival again. Sega's Genesis. For a few years, the big question in a lot of houses was Nintendo or *Sega*.",
+   "title": "Nintendo or Sega?",
+   "sub": "The 16-bit years",
+   "layout": "pair",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg",
+     "label": "Nintendo"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Sega-Genesis-Mod1-Set.jpg",
+     "label": "Sega Genesis",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "card",
+   "say": "The NES outlasted most of it. Wikipedia says Nintendo stopped selling it in America in August nineteen ninety five. In Japan, the Famicom kept going until September two thousand *three*.",
+   "lines": [
+    "Japan:",
+    "*until 2003*"
+   ],
+   "source": "Wikipedia, Nintendo Entertainment System"
+  },
+  {
+   "type": "chapter",
+   "say": "And the winner was somebody nobody expected. |Chapter five. |The *PlayStation*.",
+   "number": 5,
+   "title": "The PlayStation",
+   "line": "*1991 to 2006*"
+  },
+  {
+   "type": "card",
+   "say": "It started as a Nintendo project. Wikipedia says Nintendo hired Sony to build a CD add on for the Super Nintendo. It was tentatively called the Play *Station*.",
+   "lines": [
+    "A Nintendo",
+    "*add-on*"
+   ],
+   "source": "Wikipedia, PlayStation"
+  },
+  {
+   "type": "card",
+   "say": "Then at the nineteen ninety one Consumer Electronics Show, Wikipedia says, Nintendo went with Philips instead. Sony was left holding the *project*.",
+   "lines": [
+    "Left",
+    "*at the altar*"
+   ],
+   "source": "Wikipedia, PlayStation"
+  },
+  {
+   "type": "shelf",
+   "say": "So Sony finished it alone. Wikipedia says the PlayStation went on sale in Japan in December nineteen ninety four, and in North America on September ninth, nineteen ninety five. In Japan it cost thirty nine thousand eight hundred *yen*.",
+   "title": "The PlayStation",
+   "sub": "Sony, 1994",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.jpg",
+     "label": "PlayStation",
+     "tag": "$299"
+    }
+   ],
+   "source": "Wikipedia, PlayStation"
+  },
+  {
+   "type": "card",
+   "say": "The price fight was over in seconds. At the E three show in May nineteen ninety five, Wikipedia says, Sega announced its Saturn at three ninety *nine*.",
+   "lines": [
+    "Sega:",
+    "*$399*"
+   ],
+   "source": "Wikipedia, PlayStation"
+  },
+  {
+   "type": "stat",
+   "say": "Then Sony's Steve Race walked up to the microphone, and all he said was the price. |Two ninety *nine*.",
+   "kicker": "Sony at E3, 1995",
+   "value": 299,
+   "prefix": "$",
+   "label": "the PlayStation's price",
+   "tone": "gold",
+   "source": "Wikipedia, PlayStation"
+  },
+  {
+   "type": "card",
+   "say": "That was his whole speech. Wikipedia says it drew applause. That was the PlayStation's price, a hundred dollars less than the Saturn. Sega's machine suddenly looked very *expensive*.",
+   "lines": [
+    "$100",
+    "*cheaper*"
+   ],
+   "source": "Wikipedia, PlayStation"
+  },
+  {
+   "type": "stat",
+   "say": "And it sold. Wikipedia counts |one hundred two point four nine million, the first platform of its kind to ship over a hundred million *units*.",
+   "kicker": "PlayStations sold",
+   "value": 102.49,
+   "decimals": 2,
+   "suffix": "M",
+   "label": "the first over 100 million",
+   "tone": "gold",
+   "source": "Wikipedia, PlayStation"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how long each of them lasted. |The Odyssey ended in nineteen seventy five. |The Atari twenty six hundred kept going until nineteen ninety two. |The NES ended in America in nineteen ninety five. |And the first PlayStation stopped in two thousand *six*.",
+   "title": "The end of each one",
+   "events": [
+    {
+     "year": "1975",
+     "text": "Odyssey ends"
+    },
+    {
+     "year": "1992",
+     "text": "Atari 2600 ends"
+    },
+    {
+     "year": "1995",
+     "text": "NES ends in America"
+    },
+    {
+     "year": "2006",
+     "text": "PlayStation ends"
+    }
+   ],
+   "source": "Wikipedia: Odyssey, Atari 2600, NES, PlayStation"
+  },
+  {
+   "type": "shelf",
+   "say": "So here's the line, from a box with no sound to a disc that held whole worlds. It took twenty three years to get from the Odyssey to the *PlayStation*.",
+   "title": "Twenty-three years",
+   "sub": "1972 to 1995",
+   "layout": "row",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+     "label": "1972"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.jpg",
+     "label": "1977"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg",
+     "label": "1985"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.jpg",
+     "label": "1989"
+    },
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.jpg",
+     "label": "1995"
+    }
+   ],
+   "source": "Wikipedia: Odyssey, Atari 2600, NES, Game Boy, PlayStation"
+  },
+  {
+   "type": "card",
+   "say": "And somewhere in an attic, a lot of these are still sitting in a box. Which one was yours? Maybe it still works. Plug it in and find *out*.",
+   "lines": [
+    "Which one",
+    "*was yours?*"
+   ]
+  }
+ ]
+}
