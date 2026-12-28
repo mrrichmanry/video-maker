@@ -31,13 +31,15 @@ jobs:
           echo "names=$names" >> "$GITHUB_OUTPUT"; echo "building: $names"
       - uses: actions/setup-python@v7
         if: steps.which.outputs.names != ''
-        with: {python-version: "3.12", cache: pip}
+        with: {python-version: "3.11\n3.12", cache: pip}
       - uses: actions/setup-node@v7
         if: steps.which.outputs.names != ''
         with: {node-version: "22", cache: npm}
       - uses: actions/cache@v6
         if: steps.which.outputs.names != ''
         with: {path: model, key: kokoro-1.0-birefnet-tiny}
+      - uses: actions/cache@v6
+        with: {path: ~/.cache/huggingface, key: chatterbox-whisper-v1}
       - name: Install
         if: steps.which.outputs.names != ''
         run: |
@@ -47,9 +49,11 @@ jobs:
           npm ci --no-audit --no-fund
           npx remotion browser ensure
           bash get_model.sh
+          if [ "$(jq -r '.voice_engine // "kokoro"' channel.json)" != kokoro ]; then python3.11 -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts faster-whisper; fi
       - name: Build
         if: steps.which.outputs.names != ''
         run: |
+          export VOICE_ENGINE=$(jq -r '.voice_engine // "kokoro"' channel.json) NARRATOR_REF=$(jq -r '.narrator_ref // "am_michael"' channel.json) VOICE_TEMPO=$(jq -r '.voice_tempo // 1' channel.json)
           failed=0; mkdir -p done
           for name in ${{ steps.which.outputs.names }}; do
             if python -u episode.py build "episodes/$name.json"; then mv "out/$name" "done/$name"; else failed=1; fi

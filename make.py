@@ -71,11 +71,15 @@ def voice(ep):
     flat = [bare(s["say"]) for s in scenes]
     size = [len(N.sounds(s["say"].replace("|", ""))[1]) for s in scenes]
     at, sound, lines = 0.35, [], []
-    for g in breaths(scenes, size):
+    groups = breaths(scenes, size)
+    who_of = lambda g: scenes[g[0]].get("reader", "man") if scenes[g[0]]["type"] == "quote" else "narrator"
+    if N.ENGINE != "kokoro":  # Chatterbox reads every sentence in one batch first
+        N.prepare([([(scenes[i]["say"].replace("|", ""), 1.0) for i in g], who_of(g)) for g in groups])
+    for g in groups:
         first, last = scenes[g[0]], scenes[g[-1]]
         who = first.get("reader", "man") if first["type"] == "quote" else "narrator"
         parts = [(scenes[i]["say"].replace("|", ""), ep["speed"] * PACE[scenes[i].get("pace")] * (0.94 if who != "narrator" else 1)) for i in g]
-        key = cache / (hashlib.sha1(json.dumps([parts, who, N.VOICES[who], N.NAMES_SAID]).encode()).hexdigest() + ".npz")
+        key = cache / (hashlib.sha1(json.dumps([parts, who, N.VOICES[who], N.NAMES_SAID] + ([N.ENGINE, N.CB_REF.get(who), N.CB_TEMPO] if N.ENGINE != "kokoro" else [])).encode()).hexdigest() + ".npz")
         if key.exists():
             z = np.load(key, allow_pickle=True); x, clocks = z["x"], z["c"].tolist()
         else:

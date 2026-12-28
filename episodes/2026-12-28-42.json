@@ -1,0 +1,552 @@
+{
+ "style": "clean",
+ "hook": "stakes",
+ "title": "Apollo 11: The Last Seconds Before the Moon",
+ "description": "On July 20, 1969, Eagle came down toward the Sea of Tranquility with computer alarms flashing, a boulder field ahead and a fuel warning on. The 1202 alarms, the controller who said go, how much fuel was really left, the first step and the words people still argue about, and the speech Nixon never had to give. NASA photos and NASA history.",
+ "tags": [
+  "Apollo 11",
+  "moon landing",
+  "1969",
+  "Neil Armstrong",
+  "Buzz Aldrin",
+  "Michael Collins",
+  "1202 alarm",
+  "Eagle has landed",
+  "NASA history"
+ ],
+ "thumb": [
+  "25 SECONDS",
+  "*OF FUEL*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg",
+ "links": [
+  {
+   "name": "NASA: 50 Years Ago, One Small Step, One Giant Leap",
+   "url": "https://www.nasa.gov/feature/50-years-ago-one-small-step-one-giant-leap"
+  },
+  {
+   "name": "NASA SP-350: Apollo Expeditions to the Moon, The Eagle Has Landed",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-11-4.html"
+  },
+  {
+   "name": "Wikipedia: Apollo 11",
+   "url": "https://en.wikipedia.org/wiki/Apollo_11"
+  },
+  {
+   "name": "Smithsonian: Camera, Hasselblad, 70mm, Apollo 11",
+   "url": "https://airandspace.si.edu/collection-objects/camera-hasselblad-70mm-apollo-11/nasm_A19980005000"
+  }
+ ],
+ "paper": "catalogue",
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Two men are dropping toward the moon, and the warning light for fuel has just come on. Wikipedia says the crew and the controllers thought they had about |twenty five seconds *left*.",
+   "kicker": "July 20, 1969",
+   "value": 25,
+   "suffix": " sec",
+   "label": "of fuel they thought was left",
+   "tone": "red",
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "card",
+   "say": "And minutes earlier, the computer had started flashing alarms nobody'd planned on *hearing*.",
+   "lines": [
+    "No room",
+    "*for error*"
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "photo",
+   "say": "Back in Houston, these men were watching the numbers in Mission Control. NASA's photo shows the key people at the moment of *touchdown*.",
+   "item": "https://commons.wikimedia.org/wiki/File:KEY_CONTROL_PEOPLE_IN_MMC_DURING_LUNAR_TOUCHDOWN_7-20-69_(s69-39600).jpg",
+   "caption": "Mission Control, July 20, 1969",
+   "source": "NASA Johnson Space Center, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "You've got a bunch of guys about to turn blue. We're breathing again. Thanks a lot.",
+   "text": "You've got a bunch of guys about to turn blue. We're breathing again. Thanks a lot.",
+   "by": "Charlie Duke, Mission Control, via NASA SP-350",
+   "reader": "man",
+   "source": "NASA SP-350, Apollo Expeditions to the Moon"
+  },
+  {
+   "type": "title",
+   "say": "That's what Houston said right after. Here's how close it really got. This is the story of the Apollo eleven *landing*.",
+   "text": "Apollo 11: The Last Seconds Before the Moon",
+   "line": "July 16 to 24, 1969"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a promise. |Chapter one. |The *goal*.",
+   "number": 1,
+   "title": "The Goal",
+   "line": "*1961 to 1969*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that on May twenty fifth, nineteen sixty one, President Kennedy asked Congress for something huge. Land a man on the moon, and bring him home safely, before the decade was *out*.",
+   "lines": [
+    "Before",
+    "*the decade is out*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "photo",
+   "say": "Eight years later, these were the three men picked to do it. Neil Armstrong, Michael Collins, and Buzz *Aldrin*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg",
+   "caption": "The Apollo 11 crew",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "On July sixteenth, nineteen sixty nine, Wikipedia says, a Saturn five rocket lifted off from Florida at nine thirty two in the morning. About a million people watched from beaches and *highways*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_11_Saturn_V_lifting_off_on_July_16,_1969.jpg",
+   "caption": "Apollo 11 launch, July 16, 1969",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Here's the shape of the trip. |It started in Florida. |Mission Control ran it from Houston. |And if all went well, it'd end with a splashdown in the Pacific, eight days *later*.",
+   "title": "The trip, start to finish",
+   "points": [
+    "Launch from Florida",
+    "Mission Control in Houston",
+    "Splashdown in the Pacific"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "shelf",
+   "say": "NASA says only two of them would try to land. Armstrong and Aldrin would fly the lunar module, Eagle. This is Eagle, in a NASA photo taken from the command module. Collins would stay up there in orbit, alone, in *Columbia*.",
+   "title": "Eagle",
+   "sub": "The lunar module",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg",
+     "label": "Lunar module",
+     "tag": "2 crew"
+    }
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "card",
+   "say": "Before the landing, NASA says, Collins looked Eagle over and said it was a fine flying machine, even though it was upside down. Armstrong shot back that somebody was upside *down*.",
+   "lines": [
+    "Somebody's",
+    "*upside down*"
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how the first days went, by Wikipedia's clock. |July sixteenth, the launch. |July nineteenth, they fired the engine behind the moon and slipped into *orbit*. |And on July twentieth, Eagle let go of Columbia and started *down*.",
+   "title": "Getting there",
+   "events": [
+    {
+     "year": "Jul 16",
+     "text": "Launch from Florida"
+    },
+    {
+     "year": "Jul 19",
+     "text": "Into orbit around the moon"
+    },
+    {
+     "year": "Jul 20",
+     "text": "Eagle lets go of Columbia"
+    }
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "chapter",
+   "say": "Then they started down. And the computer didn't like it. |Chapter two. |The *alarms*.",
+   "number": 2,
+   "title": "The Alarms",
+   "line": "*July 20, 1969*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says the first alarm came at about |thirty three thousand feet. A code they'd see again and again that day, twelve oh *two*.",
+   "kicker": "First alarm",
+   "value": 33000,
+   "suffix": " ft",
+   "label": "when the first 1202 sounded",
+   "tone": "red",
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "card",
+   "say": "So what was a twelve oh two? NASA's history says it meant the computer was trying to do too many jobs at once. So it put some of them off. They called it an executive *overflow*.",
+   "lines": [
+    "Too many",
+    "*jobs*"
+   ],
+   "source": "NASA SP-350, Apollo Expeditions to the Moon"
+  },
+  {
+   "type": "card",
+   "say": "Somebody in Houston had to decide, right now, whether it was safe to keep going. NASA says that call came from a young flight controller named Steve Bales. His answer was *go*.",
+   "lines": [
+    "Steve Bales",
+    "*said go*"
+   ],
+   "source": "NASA SP-350, Apollo Expeditions to the Moon"
+  },
+  {
+   "type": "list",
+   "say": "And it kept happening. Here's NASA's timeline. |Another twelve oh two less than a minute after the first. |A twelve oh one at about three thousand feet. |And one more twelve oh two at about a thousand *feet*.",
+   "title": "The alarms, per NASA",
+   "points": [
+    "1202 at about 33,000 ft",
+    "Another 1202 under a minute later",
+    "1201 at about 3,000 ft, 1202 at 1,000"
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "photo",
+   "say": "This NASA photo shows Mission Control during the landing. Every time, the answer came back the same. We're go on that *alarm*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_11_Mission_Control_Center_-_landing_trajectory.jpg",
+   "caption": "Mission Control during the descent",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Why did it happen? It's still argued about. At the time, Wikipedia says, they blamed a radar switch left in the wrong spot. In two thousand five, a software engineer named Don Eyles traced it to a hardware design *bug*.",
+   "lines": [
+    "What",
+    "*caused it?*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "card",
+   "say": "And the software itself? Wikipedia says Margaret Hamilton, who led the flight software team at M I T, argued that the program's recovery design is what kept the landing going, not what put it at *risk*.",
+   "lines": [
+    "The code",
+    "*held*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, near the bottom, the real trouble showed up. It was on the ground. |Chapter three. |The *fuel*.",
+   "number": 3,
+   "title": "The Fuel",
+   "line": "*The last 600 feet*",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "say": "The computer was taking them toward a bad spot. NASA's history says the target was a large crater, and the crew decided they didn't want to land *there*.",
+   "lines": [
+    "Not",
+    "*there*"
+   ],
+   "source": "NASA SP-350, Apollo Expeditions to the Moon"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says that at about |six hundred feet, Armstrong took over the descent by hand. He flew past a field of boulders near West Crater, looking for a clear *spot*.",
+   "kicker": "Manual control",
+   "value": 600,
+   "suffix": " ft",
+   "label": "when Armstrong took over",
+   "tone": "gold",
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "card",
+   "say": "And it got harder to see. NASA's history says the engine kicked up dust, and that made it tough to judge how high they were and how fast they were sliding *sideways*.",
+   "lines": [
+    "Blinded",
+    "*by dust*"
+   ],
+   "source": "NASA SP-350, Apollo Expeditions to the Moon"
+  },
+  {
+   "type": "bars",
+   "say": "So how much fuel did they really have? It depends who you ask. |NASA's anniversary story says about ninety seconds of hover at a hundred feet. |Houston's late callout said thirty. |Wikipedia says later analysis found about *fifty*.",
+   "title": "Fuel left near the end, seconds, by source",
+   "items": [
+    {
+     "label": "NASA story, at 100 ft",
+     "value": 90,
+     "tone": "teal"
+    },
+    {
+     "label": "Houston callout",
+     "value": 30,
+     "tone": "red"
+    },
+    {
+     "label": "Later analysis",
+     "value": 50,
+     "tone": "gold"
+    }
+   ],
+   "source": "NASA and Wikipedia"
+  },
+  {
+   "type": "card",
+   "say": "Why the gap? Wikipedia says the fuel was sloshing around in the tank and set off the low fuel sensor too early. Later missions got baffles to stop *that*.",
+   "lines": [
+    "Sloshing",
+    "*fuel*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "card",
+   "say": "NASA says Aldrin called out contact light at three seventeen and forty seconds in the afternoon, Houston time. Three seconds later, Armstrong said *shutdown*.",
+   "lines": [
+    "Contact",
+    "*light*"
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "quote",
+   "say": "Houston, Tranquility Base here. The Eagle has landed.",
+   "text": "Houston, Tranquility Base here. The Eagle has landed.",
+   "by": "Neil Armstrong, July 20, 1969, via NASA",
+   "reader": "man",
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "card",
+   "say": "NASA says Eagle came down about sixty meters east of a crater called Little West. Nobody on Earth saw it happen live. Only the sound made it home. A silent film camera caught it, and that film got developed *later*.",
+   "lines": [
+    "Only",
+    "*the sound*"
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "chapter",
+   "say": "A few hours later, the hatch opened. |Chapter four. |The *walk*.",
+   "number": 4,
+   "title": "The Walk",
+   "line": "*July 20 to 21, 1969*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "NASA says Armstrong's first step came at nine fifty six at night, Houston time. A black and white camera let hundreds of millions of people watch him come down the *ladder*.",
+   "lines": [
+    "Hundreds of",
+    "*millions*"
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "quote",
+   "say": "That's one small step for a man, one giant leap for mankind.",
+   "text": "That's one small step for a man, one giant leap for mankind.",
+   "by": "Neil Armstrong, as NASA quotes him",
+   "reader": "man",
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "card",
+   "say": "But did he say a man? Wikipedia says the word a can't be heard on the recording. Armstrong said he believed he'd said it. Some analysts say static covered it. Others say he just *misspoke*.",
+   "lines": [
+    "For",
+    "*a man?*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "photo",
+   "say": "Back home, the president watched on television too. This photo from the Nixon library shows him following the mission from the White *House*.",
+   "item": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_Watching_the_Apollo_XI_Mission_on_Television_-_DPLA_-_5aa5b86e4209cc51a93e0df80b0f6634.jpg",
+   "caption": "President Nixon watching Apollo 11",
+   "source": "Richard Nixon Presidential Library, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Then Aldrin came down. This NASA photo shows him walking near one leg of the lunar module. On Earth, NASA says, he weighed about three hundred sixty pounds in his suit. On the moon, about *sixty*.",
+   "item": "https://commons.wikimedia.org/wiki/File:JOHNSON_SPACE_CENTER,_HOUSTON,_TEXAS_-_Astronaut_Edwin_E_Aldrin_Jr_walks_on_the_surface_of_the_Moon_near_a_leg_of_the_Lunar_Module_during_the_Apollo_11_EVA_(KSC-AS-11-40-5902).jpg",
+   "caption": "Buzz Aldrin near Eagle, July 1969",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "shelf",
+   "say": "The still pictures came from cameras like this one. It's a Hasselblad, and the Smithsonian says this one flew inside Columbia. It was electric and Swedish made, with a motor that wound the film and set the *shutter*.",
+   "title": "The camera",
+   "sub": "Hasselblad, 70 millimeter",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Camera,_Hasselblad,_70mm,_Apollo_11_-_DPLA_-_aa5b3da63fb94e1efdc1b2f8f08a3f78_(page_1).jpg",
+     "label": "Flown in Columbia",
+     "tag": "70 mm"
+    }
+   ],
+   "source": "Smithsonian National Air and Space Museum and Wikipedia, Apollo 11"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the one they used outside could be held by hand, or mounted on the front of Armstrong's suit. So a lot of the time, the man taking the pictures wasn't *in* them.",
+   "lines": [
+    "Mounted on",
+    "*his suit*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "photo",
+   "say": "They put up a flag. NASA says it was nylon, three feet by five, and it ended up wrinkled because the rod holding it out didn't extend all the *way*.",
+   "item": "https://commons.wikimedia.org/wiki/File:AS11-40-5875_-_Apollo_11_-_Apollo_11_Mission_image_-_Astronaut_Edwin_Aldrin_salutes_the_U.S._flag_that_has_been_placed_on_the_moon_-_NARA_-_16685052.jpg",
+   "caption": "Aldrin with the U.S. flag",
+   "source": "NASA, via National Archives, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "We came in peace for all mankind.",
+   "text": "We came in peace for all mankind.",
+   "by": "plaque on Eagle's landing leg, via NASA",
+   "reader": "woman",
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "photo",
+   "say": "And they left these. NASA's history says the dust took footprints like damp *sand*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg",
+   "caption": "A bootprint on the moon, Apollo 11",
+   "source": "NASA / Buzz Aldrin, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "How much moon did they bring back? Here too, the numbers differ. |NASA's story counts about thirteen pounds of rocks, plus about thirteen pounds of soil. |Wikipedia says the total was forty seven and a half *pounds*.",
+   "title": "Moon samples, pounds, by source",
+   "items": [
+    {
+     "label": "NASA story, rocks + soil",
+     "value": 26,
+     "tone": "teal"
+    },
+    {
+     "label": "Wikipedia, total",
+     "value": 47.5,
+     "tone": "gold"
+    }
+   ],
+   "decimals": 1,
+   "source": "NASA and Wikipedia"
+  },
+  {
+   "type": "stat",
+   "say": "The whole moonwalk was short. Wikipedia says it lasted |two and a half hours, give or take. They spent more than twenty one hours on the surface in *all*.",
+   "kicker": "The moonwalk",
+   "value": 2.5,
+   "decimals": 1,
+   "suffix": " hrs",
+   "label": "outside, per Wikipedia",
+   "tone": "ink",
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "chapter",
+   "say": "And then they had to get home. Nobody knew for sure that they would. |Chapter five. |The *way home*.",
+   "number": 5,
+   "title": "The Way Home",
+   "line": "*July 21 to August 10*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "The White House was ready for the worst. Wikipedia says speechwriter William Safire wrote a statement for Nixon to read if the two men got stranded on the moon. Its title was In Event of Moon *Disaster*.",
+   "lines": [
+    "In Event of",
+    "*Moon Disaster*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "shelf",
+   "say": "But first they made Eagle lighter. Wikipedia says they tossed out their backpacks, their lunar overshoes, and an empty Hasselblad camera. Some of what they carried is still up there *today*.",
+   "title": "Left behind",
+   "sub": "To make Eagle lighter",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Camera,_Hasselblad,_70mm,_Apollo_11_-_DPLA_-_aa5b3da63fb94e1efdc1b2f8f08a3f78_(page_1).jpg",
+     "label": "An empty Hasselblad",
+     "tag": "Tossed out",
+     "gold": true
+    }
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "card",
+   "say": "It never had to be read. Wikipedia says Eagle lifted off the moon on July twenty first, and met back up with Collins in *Columbia*.",
+   "lines": [
+    "Liftoff",
+    "*from the moon*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it ended. |On July twenty fourth, Wikipedia says, they splashed down in the North Pacific, near the U S S Hornet. |Then they went into quarantine, in case they'd brought back moon germs. |And on August tenth, the quarantine was *lifted*.",
+   "title": "Coming home",
+   "events": [
+    {
+     "year": "Jul 24",
+     "text": "Splashdown, North Pacific"
+    },
+    {
+     "year": "Then",
+     "text": "Quarantine"
+    },
+    {
+     "year": "Aug 10",
+     "text": "Quarantine lifted"
+    }
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "photo",
+   "say": "This NASA photo shows the crew inside quarantine after they got back. Nobody knew yet what the moon might *carry*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_11_crew_in_quarantine.jpg",
+   "caption": "The Apollo 11 crew in quarantine",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And in Houston, they finally let themselves celebrate. This is Mission Control at the end of the mission, in a NASA *photo*.",
+   "item": "https://commons.wikimedia.org/wiki/File:View_of_Mission_Control_Center_celebrating_conclusion_of_Apollo_11_mission_(s69-40022).jpg",
+   "caption": "Mission Control celebrates, July 1969",
+   "source": "NASA Johnson Space Center, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Steve Bales, the young controller who'd said go on those alarms, wasn't forgotten. NASA's history says he got the Medal of Freedom, along with the *crew*.",
+   "lines": [
+    "Medal of",
+    "*Freedom*"
+   ],
+   "source": "NASA SP-350, Apollo Expeditions to the Moon"
+  },
+  {
+   "type": "card",
+   "say": "That's Apollo eleven. Alarms nobody'd trained for, a boulder field, a fuel gauge nobody fully trusted, and a few seconds that the whole world still *remembers*.",
+   "lines": [
+    "The last",
+    "*seconds*"
+   ]
+  }
+ ]
+}

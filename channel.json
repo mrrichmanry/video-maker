@@ -13,5 +13,8 @@
   "speed": 0.78,
   "pronounce": {
     "Spiegel": "spˈiɡᵊl"
-  }
+  },
+  "voice_engine": "turbo",
+  "narrator_ref": "",
+  "voice_tempo": 1
 }

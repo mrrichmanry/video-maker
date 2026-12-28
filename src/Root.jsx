@@ -23,6 +23,7 @@ import {Atlas} from "./atlas";
 import {Three} from "./three/shots";
 import {INK_VIEWS, INK_FONTS} from "./ink";
 import {Shelf, SHELF_FONTS} from "./shelf";
+import {CAT_VIEWS} from "./catalogue";
 import "@fontsource/libre-caslon-text/400-italic.css";
 const CLEAN_VIEWS = {...CLEAN, atlas: Atlas, three: Three, shelf: Shelf};
 
@@ -47,7 +48,7 @@ const Enter = ({how, children}) => {
 const Film = ({scenes}) => (
   <AbsoluteFill style={{background: INK}}>
     {scenes.map((s, i) => {
-      const View = (s.inked && INK_VIEWS[s.type]) || (s.clean ? CLEAN_VIEWS : SCENES)[s.type], next = scenes[i + 1], from = even(s.start), frames = even(next ? next.start : s.start + s.dur) - from;
+      const View = (s.inked && INK_VIEWS[s.type]) || (s.cat && CAT_VIEWS[s.type]) || (s.clean ? CLEAN_VIEWS : SCENES)[s.type], next = scenes[i + 1], from = even(s.start), frames = even(next ? next.start : s.start + s.dur) - from;
       if (!View) throw new Error(`Unknown scene type: ${s.type}`);
       return (
         <Sequence key={i} from={from} durationInFrames={frames + (next && (next.enter || "cut") !== "cut" ? OVER : 0)}>

@@ -15,11 +15,13 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
-        with: {python-version: "3.12", cache: pip}
+        with: {python-version: "3.11\n3.12", cache: pip}
       - uses: actions/setup-node@v7
         with: {node-version: "22", cache: npm}
       - uses: actions/cache@v6
         with: {path: model, key: kokoro-1.0-birefnet-tiny}
+      - uses: actions/cache@v6
+        with: {path: ~/.cache/huggingface, key: chatterbox-whisper-v1}
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
@@ -27,8 +29,10 @@ jobs:
           npm ci --no-audit --no-fund
           npx remotion browser ensure
           bash get_model.sh
+          if [ "$(jq -r '.voice_engine // "kokoro"' channel.json)" != kokoro ]; then python3.11 -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts faster-whisper; fi
       - name: Build
         run: |
+          export VOICE_ENGINE=$(jq -r '.voice_engine // "kokoro"' channel.json) NARRATOR_REF=$(jq -r '.narrator_ref // "am_michael"' channel.json) VOICE_TEMPO=$(jq -r '.voice_tempo // 1' channel.json)
           s=$(date +%s); python -u episode.py sample "samples/${{ inputs.sample }}.json"; echo "build took $(( $(date +%s) - s ))s"
           ffprobe -v error -show_entries format=duration -of csv=p=0 "out/${{ inputs.sample }}/${{ inputs.sample }}.mp4"
       - name: Sheet (branch sample3d-check)

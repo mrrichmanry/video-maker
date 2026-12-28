@@ -73,6 +73,7 @@ SPEC = {
 HOOKS = {"number": "a shocking figure, said plainly, in the first sentence", "scene": "drops the viewer into one moment, in medias res, before saying why it matters",
          "question": "an open question the episode promises to answer", "myth": "what most people believe, then that it's wrong", "stakes": "why this matters to the viewer's money or life today",
          "flashforward": "shows the most dramatic moment first, then rewinds to how it began"}
+CAT_TYPES = {"title", "chapter", "card", "stat", "quote", "photo", "list", "timeline", "bars", "shelf"}  # the catalogue look draws these
 CLEAN_TYPES = {"photo", "card", "title", "chapter", "quote", "stat", "bars", "share", "line", "list", "timeline", "atlas", "shelf"}
 SPEC["atlas"] = "atlas"  # checked by check_atlas
 CLEAN_TYPES.add("three"); SPEC["three"] = "three"  # real 3D shots, checked by THREE_SHOTS
@@ -289,6 +290,8 @@ def check_episode(ep):
         out.append("style is collage or clean")
     if ep.get("style") == "clean":
         out += [f"scene {i}: the clean style has no {s.get('type')} scenes" for i, s in enumerate(sc) if s.get("type") not in CLEAN_TYPES]
+        if ep.get("paper") == "catalogue":
+            out += [f"scene {i}: the catalogue look has no {s.get('type')} scenes" for i, s in enumerate(sc) if s.get("type") not in CAT_TYPES]
         if ep.get("hook") not in HOOKS:
             out.append(f"a clean episode names its hook, one of {list(HOOKS)}")
         firsts = [s.get("type") for s in sc[:8]]
@@ -306,7 +309,7 @@ def check_episode(ep):
         out.append(f"narration is {words} words, needs {CFG['words'][0]} to {CFG['words'][1]}")
     if len(set(kinds)) < 8:
         out.append("use at least 8 different scene types")
-    looks = [s["type"] + ":" + s.get("shot", "") if s["type"] == "three" else s["type"] for s in sc]  # different 3D shots look different
+    looks = [s["type"] + ":" + s.get("shot", s.get("layout", "")) if s["type"] in ("three", "shelf") else s["type"] for s in sc]  # different 3D shots look different
     if any(looks[i] == looks[i + 1] == looks[i + 2] for i in range(len(looks) - 2)):
         out.append("never use the same type three times in a row")
     if kinds[-1] == "chapter" or not 3 <= kinds.count("chapter") <= 6:
@@ -516,6 +519,19 @@ def clean_design(ep):
             last = s
         else:
             last = None
+    if ep.get("paper") == "catalogue":  # one soft ground per chapter, a dark one for quotations, everything melts into the next
+        cycle, k, was = ["cream", "sage", "sky", "blush", "sand"], 0, None
+        for i, s in enumerate(ep["scenes"]):
+            if s["type"] == "chapter":
+                k += 1
+            nxt = ep["scenes"][i + 1] if i + 1 < len(ep["scenes"]) else {}
+            s["cat"], s["enter"], s["tone"], s["was"] = True, "cut", "slate" if s["type"] == "quote" else cycle[k % len(cycle)], was
+            s["inkdark"], s["keep"] = s["tone"] != "slate", nxt.get("type") == s["type"] and s["type"] in ("shelf", "photo")
+            if s["type"] == "shelf" and s.get("prev"):
+                s["prev"]["tone"] = was
+            if s["type"] == "photo" and i and ep["scenes"][i - 1]["type"] == "photo":
+                p = ep["scenes"][i - 1]; s["after"] = {"img": p["img"], "iw": p["iw"], "ih": p["ih"], "n": i - 1, "caption": bool(p.get("caption"))}
+            was = s["tone"]
     if ep.get("paper") == "ink":  # the ink look: photos alternate cream and night, words sit over the last engraving
         back, k = None, 0
         for s in ep["scenes"]:

@@ -85,6 +85,12 @@ def sounds(text):
 
 
 def read(parts, voice="narrator"):
+    if ENGINE != "kokoro" and not voice.startswith("ref-"):
+        return read_cb(parts, voice)
+    return read_kokoro(parts, voice)
+
+
+def read_kokoro(parts, voice="narrator"):
     """parts: [(text, speed)]. Reads them as one paragraph.
     Returns the sound and, for every part, a function letter index -> seconds."""
     seq, spans, texts = [], [], []
@@ -113,3 +119,85 @@ def when(clock, letter):
     _, at, times, end = clock
     i = np.flatnonzero(at >= letter)
     return float(times[i[0]]) if len(i) else end
+
+
+# ---------- Chatterbox: a more natural reader, run in its own Python ----------
+ENGINE = os.environ.get("VOICE_ENGINE", "kokoro")  # kokoro, chatterbox or turbo
+CB_PY = os.environ.get("CB_PYTHON", "/tmp/cb/bin/python")
+CB_TEMPO = float(os.environ.get("VOICE_TEMPO", "1.0"))
+# the voice each reader copies: made by Kokoro itself, so it is a synthetic voice and nobody's real one
+CB_REF = {"narrator": os.environ.get("NARRATOR_REF", "am_michael"), "woman": "af_heart", "man": "bm_george"}
+REF_TEXT = "It was a quiet morning in the spring, and nobody in the little town expected anything at all to happen that day."
+
+
+def sentences(plain):
+    """[(letter where the sentence starts, the sentence)]"""
+    return [(m.start() + len(m.group()) - len(m.group().lstrip()), m.group().strip()) for m in re.finditer(r"[^.?!]+(?:[.?!]+[\"”’']?|$)", plain) if m.group().strip()]
+
+
+def _key(*a):
+    import hashlib
+    return hashlib.sha1(repr(a).encode()).hexdigest()[:20]
+
+
+def ref_clip(voice):
+    name = CB_REF.get(voice)
+    if not name:
+        return None
+    f = ROOT / ".voice" / f"ref-{name}.wav"
+    if not f.exists():
+        import wave
+        f.parent.mkdir(exist_ok=True); VOICES.setdefault("ref-" + name, {"sound": {name: 1}, "tune": {name: 1}})
+        x, _ = read_kokoro([(REF_TEXT, 0.95)], "ref-" + name)
+        with wave.open(str(f), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x / max(1e-6, np.abs(x).max()) * 0.8, -1, 1) * 32767).astype(np.int16).tobytes())
+    return str(f)
+
+
+def cb_file(text, voice):
+    return ROOT / ".voice" / f"cb-{_key(ENGINE, text, voice, CB_REF.get(voice), CB_TEMPO)}.wav"
+
+
+def prepare(paragraphs):
+    """reads every sentence that isn't in the cache yet, all in one go: [(parts, voice)]"""
+    import json, subprocess
+    items, seen = [], set()
+    for parts, voice in paragraphs:
+        for text, _ in parts:
+            for _, s in sentences(text.replace("*", "")):
+                f = cb_file(s, voice)
+                if not f.exists() and str(f) not in seen:
+                    seen.add(str(f)); items.append({"text": s, "file": str(f), "ref": ref_clip(voice)})
+    if not items:
+        return
+    job = ROOT / ".voice" / "job.json"; job.write_text(json.dumps({"kind": "turbo" if ENGINE == "turbo" else "base", "tempo": CB_TEMPO, "items": items}))
+    subprocess.run([CB_PY, str(ROOT / "tools" / "cb_serve.py"), str(job)], check=True)
+
+
+def _wav(f):
+    import wave
+    with wave.open(str(f)) as w:
+        x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32767
+        rate = w.getframerate()
+    if rate != SR:
+        x = np.interp(np.arange(0, len(x) * SR / rate) * rate / SR, np.arange(len(x)), x).astype(np.float32)
+    a = np.abs(x); on = np.flatnonzero(a > 0.02 * a.max())
+    return x[max(0, on[0] - int(0.05 * SR)):min(len(x), on[-1] + int(0.12 * SR))] if len(on) else x
+
+
+def read_cb(parts, voice):
+    """the same answer as read(), from sentences Chatterbox has read: words are timed by their share of the sentence"""
+    out, clocks, t = [], [], 0.0
+    for n, (text, speed) in enumerate(parts):
+        plain, at, times = text.replace("*", ""), [], []
+        for k, (o, s) in enumerate(sentences(plain)):
+            x = _wav(cb_file(s, voice)); d = len(x) / SR
+            words = [(m.start(), len(m.group())) for m in re.finditer(r"\S+", s)]
+            tot, cum = sum(w + 1.5 for _, w in words), 0.0
+            for a, w in words:
+                at.append(o + a); times.append(t + 0.04 + (d - 0.15) * cum / tot); cum += w + 1.5
+            out.append(x); t += d
+            gap = 0.42 if s.endswith("?") else 0.34
+            out.append(np.zeros(int(gap * SR), np.float32)); t += gap
+        clocks.append((plain, np.array(at), np.array(times), t - 0.2))
+    return np.concatenate(out) if out else np.zeros(SR, np.float32), clocks

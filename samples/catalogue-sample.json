@@ -1,0 +1,174 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "stakes",
+ "title": "Catalogue look, Apollo sample",
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg",
+ "scenes": [
+  {
+   "type": "title",
+   "say": "That's what Houston said right after. Here's how close it really got. This is the story of the Apollo eleven *landing*.",
+   "text": "Apollo 11: The Last Seconds Before the Moon",
+   "line": "July 16 to 24, 1969"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a promise. |Chapter one. |The *goal*.",
+   "number": 1,
+   "title": "The Goal",
+   "line": "*1961 to 1969*",
+   "mood": "slow"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that on May twenty fifth, nineteen sixty one, President Kennedy asked Congress for something huge. Land a man on the moon, and bring him home safely, before the decade was *out*.",
+   "lines": [
+    "Before",
+    "*the decade is out*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "photo",
+   "say": "Eight years later, these were the three men picked to do it. Neil Armstrong, Michael Collins, and Buzz *Aldrin*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg",
+   "caption": "The Apollo 11 crew",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "On July sixteenth, nineteen sixty nine, Wikipedia says, a Saturn five rocket lifted off from Florida at nine thirty two in the morning. About a million people watched from beaches and *highways*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Apollo_11_Saturn_V_lifting_off_on_July_16,_1969.jpg",
+   "caption": "Apollo 11 launch, July 16, 1969",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Here's the shape of the trip. |It started in Florida. |Mission Control ran it from Houston. |And if all went well, it'd end with a splashdown in the Pacific, eight days *later*.",
+   "title": "The trip, start to finish",
+   "points": [
+    "Launch from Florida",
+    "Mission Control in Houston",
+    "Splashdown in the Pacific"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "shelf",
+   "say": "NASA says only two of them would try to land. Armstrong and Aldrin would fly the lunar module, Eagle. This is Eagle, in a NASA photo taken from the command module. Collins would stay up there in orbit, alone, in *Columbia*.",
+   "title": "Eagle",
+   "sub": "The lunar module",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg",
+     "label": "Lunar module",
+     "tag": "2 crew"
+    }
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "card",
+   "say": "Before the landing, NASA says, Collins looked Eagle over and said it was a fine flying machine, even though it was upside down. Armstrong shot back that somebody was upside *down*.",
+   "lines": [
+    "Somebody's",
+    "*upside down*"
+   ],
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how the first days went, by Wikipedia's clock. |July sixteenth, the launch. |July nineteenth, they fired the engine behind the moon and slipped into *orbit*. |And on July twentieth, Eagle let go of Columbia and started *down*.",
+   "title": "Getting there",
+   "events": [
+    {
+     "year": "Jul 16",
+     "text": "Launch from Florida"
+    },
+    {
+     "year": "Jul 19",
+     "text": "Into orbit around the moon"
+    },
+    {
+     "year": "Jul 20",
+     "text": "Eagle lets go of Columbia"
+    }
+   ],
+   "source": "Wikipedia, Apollo 11"
+  },
+  {
+   "type": "chapter",
+   "say": "Then they started down. And the computer didn't like it. |Chapter two. |The *alarms*.",
+   "number": 2,
+   "title": "The Alarms",
+   "line": "*July 20, 1969*",
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": "NASA says the first alarm came at about |thirty three thousand feet. A code they'd see again and again that day, twelve oh *two*.",
+   "kicker": "First alarm",
+   "value": 33000,
+   "suffix": " ft",
+   "label": "when the first 1202 sounded",
+   "tone": "red",
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "bars",
+   "say": "So how much fuel did they really have? It depends who you ask. |NASA's anniversary story says about ninety seconds of hover at a hundred feet. |Houston's late callout said thirty. |Wikipedia says later analysis found about *fifty*.",
+   "title": "Fuel left near the end, seconds, by source",
+   "items": [
+    {
+     "label": "NASA story, at 100 ft",
+     "value": 90,
+     "tone": "teal"
+    },
+    {
+     "label": "Houston callout",
+     "value": 30,
+     "tone": "red"
+    },
+    {
+     "label": "Later analysis",
+     "value": 50,
+     "tone": "gold"
+    }
+   ],
+   "source": "NASA and Wikipedia"
+  },
+  {
+   "type": "quote",
+   "say": "Houston, Tranquility Base here. The Eagle has landed.",
+   "text": "Houston, Tranquility Base here. The Eagle has landed.",
+   "by": "Neil Armstrong, July 20, 1969, via NASA",
+   "reader": "man",
+   "source": "NASA, 50 Years Ago: One Small Step, One Giant Leap"
+  },
+  {
+   "type": "shelf",
+   "say": "The still pictures came from cameras like this one. It's a Hasselblad, and the Smithsonian says this one flew inside Columbia. It was electric and Swedish made, with a motor that wound the film and set the *shutter*.",
+   "title": "The camera",
+   "sub": "Hasselblad, 70 millimeter",
+   "layout": "hero",
+   "items": [
+    {
+     "item": "https://commons.wikimedia.org/wiki/File:Camera,_Hasselblad,_70mm,_Apollo_11_-_DPLA_-_aa5b3da63fb94e1efdc1b2f8f08a3f78_(page_4).jpg",
+     "label": "Flown in Columbia",
+     "tag": "70 mm"
+    }
+   ],
+   "source": "Smithsonian National Air and Space Museum and Wikipedia, Apollo 11"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the one they used outside could be held by hand, or mounted on the front of Armstrong's suit. So a lot of the time, the man taking the pictures wasn't *in* them.",
+   "lines": [
+    "Mounted on",
+    "*his suit*"
+   ],
+   "source": "Wikipedia, Apollo 11"
+  }
+ ]
+}
