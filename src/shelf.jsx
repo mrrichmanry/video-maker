@@ -17,10 +17,11 @@ const MOVE = 1.0;  // seconds for the glide from the last layout
 // where each object sits: centre x, centre y and height, for a layout and a count
 const place = (layout, items) => {
   const n = items.length, sc = items.map((x) => x.scale || 1), big = Math.max(...sc);
-  if (layout === "hero") return items.map((x, i) => ({x: 960, y: 560, h: 520 * (sc[i] / big)}));
-  if (layout === "pair") return items.map((x, i) => ({x: i ? 1330 : 590, y: 560, h: 440 * (sc[i] / big)}));
-  const gap = 1640 / n, h = Math.min(400, gap * 0.86);
-  return items.map((x, i) => ({x: 140 + gap * (i + 0.5), y: 560, h: h * (sc[i] / big)}));
+  if (layout === "hero") return items.map((x, i) => ({x: 960, y: 560, h: Math.min(520 * (sc[i] / big), 1100 / ((x.cw || 1) / (x.ch || 1)))}));
+  if (layout === "pair") { const r = (x) => (x.cw || 1) / (x.ch || 1), k = Math.min(1, ...items.map((x, i) => 640 / (440 * (sc[i] / big) * r(x)))); return items.map((x, i) => ({x: i ? 1330 : 590, y: 560, h: 440 * k * (sc[i] / big)})); }
+  const gap = 1640 / n, h = Math.min(400, gap * 0.86), ratio = (x) => (x.cw || 1) / (x.ch || 1);
+  const k = Math.min(1, ...items.map((x, i) => (gap * 0.9) / (h * (sc[i] / big) * ratio(x))));  // wide things shrink together, so sizes still compare
+  return items.map((x, i) => ({x: 140 + gap * (i + 0.5), y: 560, h: h * k * (sc[i] / big)}));
 };
 const sizeOf = (it, h) => { const r = (it.cw || 1) / (it.ch || 1); return [h * r, h]; };
 
