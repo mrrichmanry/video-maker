@@ -12,5 +12,5 @@ for f in sorted(glob.glob("takes/*.wav")):
     for i in range(0, len(y), 16000 * 8):
         c = y[i:i + 16000 * 8]
         if len(c) > 16000 * 2: scores.append(p(torch.from_numpy(c)[None], 16000).item())
-    hyp = norm(" ".join(x.text for x in asr.transcribe(f, beam_size=1)[0]))
+    hyp = norm(" ".join(x.text for x in asr.transcribe(y, beam_size=1, language="en")[0]))
     print(f"{f[6:-4]:24s} MOS {sum(scores)/len(scores):.2f}  {words/(len(y)/16000)*60:.0f} wpm  word errors {jiwer.wer(ref, hyp):.1%}")
