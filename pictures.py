@@ -12,7 +12,7 @@ MODEL = Path(os.environ.get("CUT_MODEL", ROOT / "model/cutout.onnx"))
 
 def clean(path, long=1500):
     """no film edges or pencilled negative numbers, full contrast, no colour cast"""
-    im = Image.open(path).convert("L")
+    im = ImageOps.exif_transpose(Image.open(path)).convert("L")
     c = round(min(im.size) * (0.085 if 0.85 < im.width / im.height < 1.18 else 0.05))
     im = im.crop((c, c, im.width - c, im.height - c)); a = np.asarray(im, np.float32); box = [0, 0, im.width, im.height]
     for ax, i, j in ((0, 0, 2), (1, 1, 3)):  # even strips along the edges are film or album page, not picture
@@ -110,6 +110,7 @@ def inkify(im, night=False, long=1920):
 
 def lift(im):
     """the object alone, in colour, on a clear background, cropped to it (its own alpha if it has one, else BiRefNet)"""
+    im = ImageOps.exif_transpose(im)
     if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
         im = im.convert("RGBA"); a = np.asarray(im)[..., 3].astype(np.float32) / 255
     else:
