@@ -8,19 +8,19 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
-        with: {python-version: "3.11"}
+        with: {python-version: "3.11\n3.12"}
       - uses: actions/cache@v6
         with: {path: model, key: kokoro-1.0-birefnet-tiny}
       - name: Kokoro
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          python -m venv /tmp/k && /tmp/k/bin/pip install -q -r requirements.txt soundfile && bash get_model.sh
+          python3.12 -m venv /tmp/k && /tmp/k/bin/pip install -q -r requirements.txt soundfile && bash get_model.sh
           mkdir takes && /tmp/k/bin/python tools/voicetest/kok.py tools/voicetest/text.txt
           ffmpeg -v error -i takes/kokoro-michael.wav -t 9 -ar 24000 takes/ref-michael.wav
       - name: Chatterbox
         continue-on-error: true
         run: |
-          python -m venv /tmp/c && /tmp/c/bin/pip install -q chatterbox-tts && /tmp/c/bin/pip list 2>/dev/null | grep -i -E "chatterbox|torch "
+          python3.11 -m venv /tmp/c && /tmp/c/bin/pip install -q chatterbox-tts && /tmp/c/bin/pip list 2>/dev/null | grep -i -E "chatterbox|torch "
           /tmp/c/bin/python tools/voicetest/cb.py tools/voicetest/text.txt base
       - name: Chatterbox Turbo
         continue-on-error: true
@@ -28,7 +28,7 @@ jobs:
       - name: Score
         continue-on-error: true
         run: |
-          python -m venv /tmp/m && /tmp/m/bin/pip install -q torch torchaudio librosa --extra-index-url https://download.pytorch.org/whl/cpu
+          python3.12 -m venv /tmp/m && /tmp/m/bin/pip install -q torch torchaudio librosa --extra-index-url https://download.pytorch.org/whl/cpu
           /tmp/m/bin/python tools/voicetest/mos.py tools/voicetest/text.txt
       - name: Mp3s
         run: for f in takes/*.wav; do ffmpeg -v error -i "$f" -b:a 160k "${f%.wav}.mp3"; done; rm takes/*.wav
