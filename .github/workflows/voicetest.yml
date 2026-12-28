@@ -1,0 +1,36 @@
+name: voicetest
+# Reads one passage with several free voices, scores how natural each sounds, and keeps the takes for 7 days.
+on: {workflow_dispatch: {}}
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.11"}
+      - uses: actions/cache@v6
+        with: {path: model, key: kokoro-1.0-birefnet-tiny}
+      - name: Kokoro
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m venv /tmp/k && /tmp/k/bin/pip install -q -r requirements.txt soundfile && bash get_model.sh
+          mkdir takes && /tmp/k/bin/python tools/voicetest/kok.py tools/voicetest/text.txt
+          ffmpeg -v error -i takes/kokoro-michael.wav -t 9 -ar 24000 takes/ref-michael.wav
+      - name: Chatterbox
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/c && /tmp/c/bin/pip install -q chatterbox-tts && /tmp/c/bin/pip list 2>/dev/null | grep -i -E "chatterbox|torch "
+          /tmp/c/bin/python tools/voicetest/cb.py tools/voicetest/text.txt base
+      - name: Chatterbox Turbo
+        continue-on-error: true
+        run: /tmp/c/bin/python tools/voicetest/cb.py tools/voicetest/text.txt turbo
+      - name: Score
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/m && /tmp/m/bin/pip install -q torch torchaudio librosa --extra-index-url https://download.pytorch.org/whl/cpu
+          /tmp/m/bin/python tools/voicetest/mos.py tools/voicetest/text.txt
+      - name: Mp3s
+        run: for f in takes/*.wav; do ffmpeg -v error -i "$f" -b:a 160k "${f%.wav}.mp3"; done; rm takes/*.wav
+      - uses: actions/upload-artifact@v4
+        with: {name: "voice-takes-${{ github.run_number }}", path: takes, retention-days: 7}
