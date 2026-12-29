@@ -1,0 +1,449 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "question",
+ "title": "Ellis Island: America's Front Door",
+ "description": "The story of Ellis Island, 1892 to 1954: Annie Moore, the first immigrant, the 1897 fire, the new station of 1900, why first class passengers skipped it, the busiest day in 1907, the line inspection, the buttonhook and the chalk marks, the Registry Room and the Kissing Post, the Island of Tears, the last detainee in 1954, the museum, and the Supreme Court ruling that put most of the island in New Jersey. Figures from Wikipedia, attributed. Library of Congress and other public domain photos, credited.",
+ "tags": [
+  "Ellis Island",
+  "immigration",
+  "Annie Moore",
+  "1892",
+  "1907",
+  "New York Harbor",
+  "Statue of Liberty",
+  "genealogy",
+  "immigrant history",
+  "American history"
+ ],
+ "thumb": [
+  "12 MILLION",
+  "*CAME THROUGH*"
+ ],
+ "thumb_item": "https://www.loc.gov/item/91482188/",
+ "links": [
+  {
+   "name": "Wikipedia: Ellis Island",
+   "url": "https://en.wikipedia.org/wiki/Ellis_Island"
+  },
+  {
+   "name": "Wikipedia: Annie Moore (immigrant)",
+   "url": "https://en.wikipedia.org/wiki/Annie_Moore_(immigrant)"
+  },
+  {
+   "name": "Wikipedia: New Jersey v. New York",
+   "url": "https://en.wikipedia.org/wiki/New_Jersey_v._New_York"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Here's a question that sounds easy. Ellis Island, the place where millions of immigrants first set foot in America. Which state's it *in*?",
+   "item": "https://www.loc.gov/item/91482188/",
+   "caption": "Ellis Island, about 1909",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Most people say New York. That makes sense. It's right there in New York Harbor. But in nineteen ninety eight, Wikipedia says, the U.S. Supreme Court ruled that most of the island is actually in New *Jersey*.",
+   "lines": [
+    "Mostly",
+    "*New Jersey*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "stat",
+   "say": "And that's not even the biggest number connected to it. Wikipedia says that from eighteen ninety two to nineteen fifty four, about |twelve million immigrants were processed right *there*.",
+   "kicker": "Immigrants processed",
+   "value": 12,
+   "suffix": "M",
+   "label": "1892 to 1954",
+   "tone": "teal",
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Ellis Island. The island of hope for most who came. The island of tears for a few. And the doorway that a huge share of American families came *through*.",
+   "text": "Ellis Island: America's Front Door",
+   "line": "1892 to 1954"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a small island and a big idea. |Chapter one. |The *door*.",
+   "number": 1,
+   "title": "The Door",
+   "line": "*New York Harbor*"
+  },
+  {
+   "type": "card",
+   "say": "The island got its name from a Welshman named Samuel Ellis, who bought it in seventeen seventy four. For years, it wasn't much. Just a little patch of land in the *harbor*. That's about to change.",
+   "lines": [
+    "Samuel",
+    "*Ellis*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "stat",
+   "say": "Then, on January first, eighteen ninety two, Wikipedia says, a federal immigration station opened there. And the very first immigrant through the door was Annie Moore, from Cork, Ireland. She was just |seventeen years *old*.",
+   "kicker": "The first immigrant",
+   "value": 17,
+   "suffix": " yrs",
+   "label": "Annie Moore, from Cork, Ireland",
+   "tone": "teal",
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "card",
+   "say": "Five years later? Gone. Wikipedia says on June fifteenth, eighteen ninety seven, a fire of unknown origin burned the wooden buildings to the *ground*.",
+   "lines": [
+    "Burned to",
+    "*the ground*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "card",
+   "say": "So they built again. And this time, they built it to last. The new station opened on December seventeenth, nineteen hundred. Wikipedia says it opened without *ceremony*.",
+   "lines": [
+    "Without",
+    "*ceremony*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "This is the station they built, seen from the water, in a photo from the Library of Congress. Big brick halls, with towers on the corners. It looked more like a palace than a government office. And it's still standing *today*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Immigrant_Landing_Station,_N.Y._LCCN97502077.jpg",
+   "caption": "The immigrant landing station",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here's what it looked like inside, in a stereo photo from nineteen oh four. A hall packed with people who'd just arrived. For millions, this was the first American building they ever walked *into*.",
+   "item": "https://www.loc.gov/item/97501095/",
+   "caption": "Just arrived, inside the station, 1904",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "But not everyone on the ship went to the island. |Chapter two. |The *crossing*.",
+   "number": 2,
+   "title": "The Crossing",
+   "line": "*Steerage*"
+  },
+  {
+   "type": "card",
+   "say": "Here's something a lot of people don't know. Wikipedia says first and second class passengers, and American passengers, usually bypassed Ellis Island processing altogether. They got off the ship and simply *left*.",
+   "lines": [
+    "First class",
+    "*skipped it*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "card",
+   "say": "Ellis Island was for steerage, the cheapest tickets on the ship. So the people with the least money got the longest look. That's just how it *worked*.",
+   "lines": [
+    "For",
+    "*steerage*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "From the big ships, they were brought over on smaller boats and barges, like this one, loaded with people and every bag they *owned*.",
+   "item": "https://www.loc.gov/item/2001704449/",
+   "caption": "Immigrants headed for Ellis Island, 1911",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here's a boat unloading at the island, in a photo from the late nineteen twenties. Imagine stepping off this, after days at sea, maybe not knowing a word of English. Holding a bag, a ticket, and a kid by the *hand*.",
+   "item": "https://www.loc.gov/item/2008675318/",
+   "caption": "A boat unloading at Ellis Island",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Some days, it was chaos. Wikipedia says the busiest single day was April seventeenth, nineteen oh seven, when |eleven thousand seven hundred forty seven people arrived in one *day*.",
+   "kicker": "The busiest day",
+   "value": 11747,
+   "label": "April 17, 1907",
+   "tone": "red",
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "stat",
+   "say": "And that whole year? It was a record. Wikipedia says that in nineteen oh seven, |one million four thousand seven hundred fifty six immigrants were processed at Ellis Island. The busiest year it ever *had*.",
+   "kicker": "Immigrants in 1907",
+   "value": 1004756,
+   "label": "the peak year",
+   "tone": "gold",
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "chapter",
+   "say": "Once they were inside, the real test began. |Chapter three. |The *inspection*.",
+   "number": 3,
+   "title": "The Inspection",
+   "line": "*The line*"
+  },
+  {
+   "type": "card",
+   "say": "First came what Wikipedia calls a line inspection. People walked single file past the doctors. But that walk was the test. The doctors were watching how you moved, looking for anything that seemed *wrong*.",
+   "lines": [
+    "Watch them",
+    "*walk*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "card",
+   "say": "One test people still remember was for an eye disease called trachoma. Wikipedia says inspectors used forceps or a buttonhook to look under the *eyelid*.",
+   "lines": [
+    "The",
+    "*buttonhook*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "This group's photographed at Ellis Island for an article in National Geographic in nineteen oh five. Bundles, shawls, a long trip behind them, and one more test *ahead*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_National_Geographic_Magazine_Vol_16_1905_-_p_25.jpg",
+   "caption": "New arrivals, published in 1905",
+   "source": "National Geographic, 1905, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And if a doctor suspected you were sick, they marked you, right on your clothes, in chalk. Wikipedia says they drew symbols, and you were pulled out of line for a closer *look*.",
+   "lines": [
+    "A mark",
+    "*in chalk*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "card",
+   "say": "Some people didn't wait to find out. Wikipedia says some immigrants supposedly wiped the chalk off when nobody was looking. Others turned their coats inside *out*.",
+   "lines": [
+    "Coats",
+    "*inside out*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "Those who passed didn't stop there. They moved on, through railings and pens like these, waiting for the next step. It must have been crowded, loud and confusing, with people talking in all kinds of *languages*.",
+   "item": "https://www.loc.gov/item/2001704437/",
+   "caption": "Waiting inside, about 1900",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Next came the Registry Room. Inspectors asked questions to decide if each person could legally come in. Who are you? Where are you going? Pass that, and you were *free*.",
+   "lines": [
+    "The Registry",
+    "*Room*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a crowd outside the main building, in another picture from that nineteen oh five article. Some of them are already carrying everything they own toward whatever came *next*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_National_Geographic_Magazine_Vol_16_1905_-_p_23.jpg",
+   "caption": "Outside the main building, published 1905",
+   "source": "National Geographic, 1905, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And right outside, Wikipedia says, families waited at a wooden column people called the Kissing Post. You can probably guess why it got that name. Wives, husbands, kids, people who hadn't seen each other in years. All meeting at one wooden *post*.",
+   "lines": [
+    "The Kissing",
+    "*Post*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "This photo from about nineteen ten shows an Italian family at Ellis Island. Everything they had, and everyone they had, standing together on the edge of a new *life*.",
+   "item": "https://www.loc.gov/item/97501656/",
+   "caption": "An Italian family at Ellis Island",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And from the same nineteen oh five article, here are children at Ellis Island, waving little American flags. It's hard to know who arranged the picture. But those kids were about to grow up American. Their whole lives were about to start right *here*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_National_Geographic_Magazine_Vol_16_1905_-_p_22.jpg",
+   "caption": "Children at Ellis Island, published in 1905",
+   "source": "National Geographic, 1905, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "For most, it was the island of hope. But not for everyone. |Chapter four. |The *tears*.",
+   "number": 4,
+   "title": "The Tears",
+   "line": "*Sent back*"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that only about |one percent of the people who came through the inspection lines were sent back. That doesn't sound like much, does it? But out of millions of people, that's a lot of families who didn't make it *in*.",
+   "kicker": "Sent back",
+   "value": 1,
+   "suffix": "%",
+   "label": "of those who went through the lines",
+   "tone": "red",
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "card",
+   "say": "Those with visible illnesses, Wikipedia says, were either sent home or held in the island's hospital. And for them, the place got a different name. The Island of *Tears*.",
+   "lines": [
+    "The Island",
+    "*of Tears*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "This photo from eighteen ninety three shows detained immigrants on the island. Waiting, and they didn't know what would happen *next*.",
+   "item": "https://www.loc.gov/item/93502986/",
+   "caption": "Detained immigrants, 1893",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "Here are the hardest numbers, in people, from eighteen ninety one to nineteen thirty. |About seven hundred thousand were given certificates of disability or disease. |About seventy nine thousand were barred from entering. |And more than three thousand died in the island's *hospital*.",
+   "title": "The hard side, 1891 to 1930",
+   "items": [
+    {
+     "label": "Flagged for disability or disease",
+     "value": 700000,
+     "tone": "gold"
+    },
+    {
+     "label": "Barred from entry",
+     "value": 79000,
+     "tone": "red"
+    },
+    {
+     "label": "Died in the hospital",
+     "value": 3000,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "list",
+   "say": "So what could keep you out? From Wikipedia, the biggest reasons were these. |A visible illness or disease. |A disability the doctors flagged. |Or failing the legal questions in the Registry *Room*.",
+   "title": "What could keep you out",
+   "points": [
+    "A visible illness",
+    "A disability that was flagged",
+    "Failing the legal questions"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "This portrait by the photographer Augustus Sherman shows a Romanian woman at Ellis Island. Look at the detail on what she's wearing. She came a long way, and she brought her whole world with *her*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Augustus_Francis_Sherman_-_Romanian_woman.jpg",
+   "caption": "A Romanian woman, by Augustus Sherman",
+   "source": "Augustus Sherman, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, slowly, the door started to close. |Chapter five. |The *end*.",
+   "number": 5,
+   "title": "The End",
+   "line": "*1954 to today*"
+  },
+  {
+   "type": "card",
+   "say": "During World War Two, the island had a very different job. Wikipedia says about seven thousand Germans, Italians and Japanese were held there over the course of the *war*.",
+   "lines": [
+    "A darker",
+    "*job*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "card",
+   "say": "And on November twelfth, nineteen fifty four, Ellis Island finally closed. It'd been open for more than sixty years. Wikipedia says the last detainee to leave was a Norwegian merchant seaman named Arne Pettersen, arrested for overstaying his shore *leave*.",
+   "lines": [
+    "The last",
+    "*one out*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the Registry Room's great arched window, photographed in nineteen eighty for a government survey of historic buildings. Through it, you can see the Twin Towers. The room that once held thousands of people stood *empty*.",
+   "item": "https://www.loc.gov/item/2011632513/",
+   "caption": "The Registry Room window, 1980",
+   "source": "Historic American Buildings Survey, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Here are women from Guadeloupe, in the French West Indies, at Ellis Island in April nineteen eleven. People came from all over the world, not just *Europe*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Women_from_Guadalupe_At_Ellis_Island_on_April_6th,_1911_(65a058a2-155d-451f-67d3-c59e40e41cf6).jpg",
+   "caption": "Women from Guadeloupe, April 1911",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's what happened next, from Wikipedia. |Nineteen fifty four, the station closes. |Nineteen sixty five, the island becomes part of the Statue of Liberty National Monument. |And nineteen ninety, it opens as a *museum*.",
+   "title": "After the last ship",
+   "events": [
+    {
+     "year": "1954",
+     "text": "The station closes"
+    },
+    {
+     "year": "1965",
+     "text": "Joins Statue of Liberty monument"
+    },
+    {
+     "year": "1990",
+     "text": "Opens as a museum"
+    }
+   ],
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "Today, you can walk the same halls they walked. Wikipedia says the main building opened as a museum on September tenth, nineteen ninety. Millions of visitors have come to see where their families *started*.",
+   "item": "https://www.loc.gov/item/89707154/",
+   "caption": "The docks at Ellis Island",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And here's the number that might include you. Wikipedia cites one estimate that about |two out of every five Americans may be descended from someone who passed through Ellis *Island*.",
+   "kicker": "Americans with roots",
+   "value": 40,
+   "suffix": "%",
+   "label": "one estimate, about 2 in 5",
+   "tone": "gold",
+   "source": "Wikipedia, Ellis Island"
+  },
+  {
+   "type": "photo",
+   "say": "People like these women, photographed around nineteen ten. We don't know their names now. But their great grandchildren might be watching this *video*.",
+   "item": "https://www.loc.gov/item/2012646353/",
+   "caption": "Immigrants at Ellis Island, about 1910",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So, New York or New Jersey? Legally, it's mostly New Jersey. Sorry, New York. But for twelve million people, it didn't matter what state it was in. It was the front door to *America*.",
+   "lines": [
+    "The front door",
+    "*to America*"
+   ],
+   "source": "Wikipedia, Ellis Island"
+  }
+ ]
+}
