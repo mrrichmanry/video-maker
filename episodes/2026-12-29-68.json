@@ -1,0 +1,510 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "number",
+ "title": "The Scopes Monkey Trial: Dayton, Tennessee, 1925",
+ "description": "The story of the Scopes trial of 1925: the Butler Act, the ACLU's offer, the plan hatched at Robinson's Drug Store, John Scopes, William Jennings Bryan and Clarence Darrow, the first national radio broadcast of a trial, the trial moved outdoors, Darrow questioning Bryan on the Bible, the nine minute verdict, the $100 fine and the technicality that overturned it. Both sides' arguments in their own words. Figures from Wikipedia, attributed. Public domain photos, credited.",
+ "tags": [
+  "Scopes trial",
+  "Monkey Trial",
+  "1925",
+  "William Jennings Bryan",
+  "Clarence Darrow",
+  "John Scopes",
+  "Dayton Tennessee",
+  "Butler Act",
+  "Inherit the Wind",
+  "American history"
+ ],
+ "thumb": [
+  "9 MINUTES",
+  "*TO GUILTY*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Scopes_trial.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Scopes trial",
+   "url": "https://en.wikipedia.org/wiki/Scopes_trial"
+  },
+  {
+   "name": "Wikipedia: Butler Act",
+   "url": "https://en.wikipedia.org/wiki/Butler_Act"
+  },
+  {
+   "name": "Wikipedia: Clarence Darrow",
+   "url": "https://en.wikipedia.org/wiki/Clarence_Darrow"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Wikipedia says the jury took about |nine minutes. That's all. Nine minutes to settle a case the whole country had been arguing about for *weeks*.",
+   "kicker": "Jury deliberation",
+   "value": 9,
+   "suffix": " min",
+   "label": "Dayton, Tennessee, 1925",
+   "tone": "red",
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "This is the man they found guilty. John Scopes, a twenty four year old science teacher. And here's the strange part. He wasn't even sure he'd taught the thing he was on trial *for*.",
+   "item": "https://commons.wikimedia.org/wiki/File:John_t_scopes.jpg",
+   "caption": "John T. Scopes, 1925",
+   "source": "Watson Davis, Smithsonian Institution, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The trial was staged on purpose. Two of the most famous men in America showed up to fight it out. And a small town in Tennessee got exactly what it *wanted*.",
+   "lines": [
+    "Staged",
+    "*on purpose*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Scopes trial, the one people called the Monkey Trial. A law, a teacher, two famous men, and a courtroom so hot they had to take it *outside*.",
+   "text": "The Scopes Monkey Trial",
+   "line": "Dayton, Tennessee, 1925"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a new law. |Chapter one. |The *law*.",
+   "number": 1,
+   "title": "The Law",
+   "line": "*Tennessee, 1925*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Tennessee's governor, Austin Peay, signed the Butler Act on March twenty first, nineteen twenty five. It made it illegal to teach human evolution in the state's public *schools*.",
+   "lines": [
+    "The Butler",
+    "*Act*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "Plenty of people supported it. To them, this was about what their kids heard in a classroom paid for by their own *taxes*.",
+   "lines": [
+    "Their kids,",
+    "*their schools*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "The fight spilled into the newspapers almost right away. Cartoonists on both sides went to work, like in this one, and they had a lot of fun with the whole *argument*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Scopes_trial_cartoon.jpg",
+   "caption": "A newspaper cartoon on the fight",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "Others thought it was dangerous. A group called the American Civil Liberties Union, the ACLU, saw a chance to challenge it. Wikipedia says it offered to defend anyone charged with teaching evolution against the *law*.",
+   "lines": [
+    "The ACLU",
+    "*makes an offer*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "And in Dayton, Tennessee, somebody read that offer and had an idea. This is the Rhea County Courthouse, right in the middle of town. It was about to become the most famous courtroom in the *country*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Rhea_county_courthouse_usda.jpg",
+   "caption": "The Rhea County Courthouse",
+   "source": "Calvin Beale, USDA, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "So how did a quiet teacher end up in the dock? |Chapter two. |The *drugstore*.",
+   "number": 2,
+   "title": "The Drugstore",
+   "line": "*April 5, 1925*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says it happened at Robinson's Drug Store on April fifth. A local coal and iron company manager named George Rappleyea sat down with the county schools superintendent and a local *lawyer*.",
+   "lines": [
+    "Robinson's",
+    "*Drug Store*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "Rappleyea had a plan. Wikipedia says the trial was deliberately staged to bring attention to Dayton. A big court case could put a small town on the *map*.",
+   "lines": [
+    "Put Dayton",
+    "*on the map*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "They needed a defendant, and they picked John Scopes. He taught science and math, and Wikipedia says he'd filled in for the regular biology teacher. He's seen here in a Bain News Service *photo*.",
+   "item": "https://commons.wikimedia.org/wiki/File:John_T._Scopes_LCCN2014718362.jpg",
+   "caption": "John T. Scopes",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But Scopes later said he wasn't sure he'd actually taught evolution. He agreed to stand trial anyway, as long as they could prove he *had*.",
+   "lines": [
+    "Not even",
+    "*sure*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "The class had used a textbook called Civic Biology, by George William Hunter. Wikipedia says it endorsed evolution, and it also pushed ideas we'd now call racist, like *eugenics*.",
+   "lines": [
+    "Civic",
+    "*Biology*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how fast it moved, from Wikipedia. |March twenty first, the governor signs the law. |April fifth, the meeting at the drugstore. |And May twenty fifth, Scopes is *indicted*.",
+   "title": "Spring 1925",
+   "events": [
+    {
+     "year": "Mar 21",
+     "text": "The law is signed"
+    },
+    {
+     "year": "Apr 5",
+     "text": "The drugstore meeting"
+    },
+    {
+     "year": "May 25",
+     "text": "Scopes is indicted"
+    }
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "This is Scopes with one of his lawyers, John R. Neal. They look calm. They had no idea how big this was about to *get*.",
+   "item": "https://commons.wikimedia.org/wiki/File:John-neal-and-john-scopes-bain-1925.jpg",
+   "caption": "John R. Neal and John T. Scopes",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the big names arrived. |Chapter three. |The *giants*.",
+   "number": 3,
+   "title": "The Giants",
+   "line": "*July 1925*"
+  },
+  {
+   "type": "photo",
+   "say": "For the prosecution, William Jennings Bryan. Wikipedia says he'd run for president three times and served as secretary of state. To millions of churchgoing Americans, he was a *hero*.",
+   "item": "https://commons.wikimedia.org/wiki/File:W._J._Bryan_at_Scopes_Trial,_1925_photo_by_United_News_Pictures.jpg",
+   "caption": "William Jennings Bryan at the trial",
+   "source": "United News Pictures, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "For the defense, Clarence Darrow, probably the most famous trial lawyer in the country. He's seen here during the trial, in a photo by Underwood and *Underwood*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Clarence_Darrow_during_Scopes_Trial_cph.3a44036.jpg",
+   "caption": "Clarence Darrow during the trial",
+   "source": "Underwood & Underwood, Library of Congress, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Here's who sat at each table, from Wikipedia. |For the state, William Jennings Bryan, with district attorney Tom Stewart. |For Scopes, Clarence Darrow, Arthur Garfield Hays from the ACLU, and Dudley Field *Malone*.",
+   "title": "The lawyers",
+   "points": [
+    "For the state: Bryan and Tom Stewart",
+    "For Scopes: Darrow, Hays and Malone"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "And here they are together, Darrow and Bryan, side by side. Two men in shirtsleeves, leaning in, in the middle of the trial of the *century*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Scopes_trial.jpg",
+   "caption": "Darrow and Bryan at the trial",
+   "source": "Brown Brothers, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And the press came running. Wikipedia says more than |two hundred reporters covered the trial, including two from *London*.",
+   "kicker": "Reporters at the trial",
+   "value": 200,
+   "suffix": "+",
+   "label": "two of them from London",
+   "tone": "teal",
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "It was even on the radio. Wikipedia says Chicago's WGN carried it live, the first national radio broadcast of an American trial. People could listen from their own living *rooms*.",
+   "lines": [
+    "Live on",
+    "*the radio*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "And one reporter gave it a name. Wikipedia says H. L. Mencken of The Baltimore Sun called it the Monkey Trial. That name stuck for the next hundred *years*.",
+   "lines": [
+    "The Monkey",
+    "*Trial*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "The cartoonists had a field day too. This one, by Edwin Marcus, ran in May. Bryan wags his finger at a monkey, and the caption has him saying, You can't make a monkey out of *me*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bryan_says_'You_Can't_Make_a_Monkey_Out_of_Me'-_May_31,_1925_cartoon_by_Edwin_Marcus.png",
+   "caption": "Edwin Marcus cartoon, May 31, 1925",
+   "source": "Edwin Marcus, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "The trial opened on July tenth. |Chapter four. |The *courtroom*.",
+   "number": 4,
+   "title": "The Courtroom",
+   "line": "*July 10 to 21*"
+  },
+  {
+   "type": "card",
+   "say": "The judge was John T. Raulston. Wikipedia says he clashed with Darrow again and again, and critics accused him of taking *sides*.",
+   "lines": [
+    "Judge John",
+    "*Raulston*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "The defense wanted scientists on the stand to explain evolution. But Wikipedia says the judge barred most of those experts from testifying in *person*.",
+   "lines": [
+    "No experts",
+    "*allowed*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "quote",
+   "say": "We have the purpose of preventing bigots and ignoramuses from controlling the education of the United States.",
+   "text": "We have the purpose of preventing bigots and ignoramuses from controlling the education of the United States.",
+   "by": "Clarence Darrow, in court",
+   "reader": "man",
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "The other side had its own deep worries. Wikipedia says one of the prosecutors called evolution detrimental to morality. To them, teaching kids they came from animals could change how those kids saw right and *wrong*.",
+   "lines": [
+    "A question",
+    "*of morals*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "quote",
+   "say": "Science is a magnificent force, but it is not a teacher of morals.",
+   "text": "Science is a magnificent force, but it is not a teacher of morals.",
+   "by": "William Jennings Bryan, from his closing speech",
+   "reader": "man",
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "Bryan never got to give that speech in court, though. Wikipedia calls it his unread summation. The trial ended before he had the *chance*.",
+   "lines": [
+    "The speech",
+    "*he never gave*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "Dudley Field Malone gave the defense its biggest moment. Wikipedia says he argued the Bible belonged in religion and morals, not in a science class. And he finished with a line people would *remember*.",
+   "lines": [
+    "Dudley Field",
+    "*Malone*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "quote",
+   "say": "There is never a duel with the truth.",
+   "text": "There is never a duel with the truth.",
+   "by": "Dudley Field Malone, for the defense",
+   "reader": "man",
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "And then, it was just too hot. Wikipedia says on the seventh day the judge moved the whole trial outside, onto the courthouse lawn, probably because of the *heat*.",
+   "lines": [
+    "Court moves",
+    "*outside*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "That's this lawn, in front of this courthouse. Picture hundreds of people on the grass, in hats and shirtsleeves, waiting to see what would happen *next*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Scopes_trial_historical_marker_cropped.jpg",
+   "caption": "The Scopes trial marker in Dayton",
+   "source": "Bneu2013, CC BY 4.0, Wikimedia Commons"
+  },
+  {
+   "type": "chapter",
+   "say": "What happened next was the most famous scene of all. |Chapter five. |The *showdown*.",
+   "number": 5,
+   "title": "The Showdown",
+   "line": "*On the lawn*"
+  },
+  {
+   "type": "card",
+   "say": "Darrow did something almost nobody expected. He called Bryan himself to the stand, as an expert on the *Bible*.",
+   "lines": [
+    "Bryan takes",
+    "*the stand*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia notes Bryan never claimed to be an expert, but he did take pride in knowing his Bible. And he agreed. He said any unbeliever could question him anytime about his belief in *God*.",
+   "lines": [
+    "Ask me",
+    "*anything*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "Darrow pressed him on story after story from Genesis. Where did Cain's wife come from? Bryan said he'd leave that one for the agnostics to hunt *for*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Clarence_S_Darrow.jpg",
+   "caption": "Clarence Darrow",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "It got personal. At one point, Wikipedia says, Darrow accused Bryan of insulting every man of science in the world. The next day, the judge ruled the whole exchange irrelevant and had it struck from the *record*.",
+   "lines": [
+    "Struck from",
+    "*the record*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "Then came the verdict. On July twenty first, the jury found Scopes guilty, after that famous nine minutes. Scopes had only one thing to say in court. He said the fine was *unjust*.",
+   "lines": [
+    "Guilty",
+    "*in nine minutes*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "stat",
+   "say": "And the fine? Wikipedia says it was |one hundred dollars. That's roughly eighteen hundred dollars in today's *money*.",
+   "kicker": "The fine",
+   "value": 100,
+   "prefix": "$",
+   "label": "about $1,800 today",
+   "tone": "gold",
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "Five days after the trial ended, William Jennings Bryan died. He never saw how the story would be *told*.",
+   "lines": [
+    "Five days",
+    "*later*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "And Scopes's conviction didn't last. Wikipedia says Tennessee's Supreme Court upheld the law itself, but threw out the conviction on a technicality. The jury, not the judge, should have set the *fine*.",
+   "lines": [
+    "Thrown out",
+    "*on a technicality*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "bars",
+   "say": "Here's why, in dollars. |Under Tennessee's constitution, a judge could only set a fine up to fifty dollars. |But the Butler Act said the fine had to be at least one *hundred*.",
+   "title": "The fine that broke the case, in $",
+   "items": [
+    {
+     "label": "Most a judge could set",
+     "value": 50,
+     "tone": "ink"
+    },
+    {
+     "label": "Least the law allowed",
+     "value": 100,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "card",
+   "say": "The court said it saw nothing to be gained by dragging out what it called a bizarre case. The state didn't try Scopes again. And the Butler Act stayed on the books for another forty *years*.",
+   "lines": [
+    "A bizarre",
+    "*case*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the long tail, from Wikipedia. |Nineteen twenty five, the trial. |Nineteen fifty five, the play Inherit the Wind, very loosely based on it. |And nineteen sixty seven, Tennessee repeals the *law*.",
+   "title": "What came after",
+   "events": [
+    {
+     "year": "1925",
+     "text": "The trial"
+    },
+    {
+     "year": "1955",
+     "text": "Inherit the Wind"
+    },
+    {
+     "year": "1967",
+     "text": "The law is repealed"
+    }
+   ],
+   "source": "Wikipedia, Scopes trial"
+  },
+  {
+   "type": "photo",
+   "say": "A year after the repeal, the U.S. Supreme Court ruled in a case called Epperson versus Arkansas that bans like this one went against the Constitution. Back in the twenties, cartoonists like Rollin Kirby had already been mocking the law in the *papers*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Rollin_Kirby_Scopes_Trial_Cartoon.jpg",
+   "caption": "A Rollin Kirby cartoon on the trial",
+   "source": "Rollin Kirby, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And in Dayton, the old courthouse is still standing, clock tower and all. Wikipedia says a Scopes Trial museum opened in its basement in nineteen seventy nine, and the town has held a Scopes Trial festival since nineteen eighty *nine*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Rheacountycourthouse.jpg",
+   "caption": "The courthouse clock tower today",
+   "source": "JW Fisher, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So who won? Bryan's side won the verdict. Darrow's side, many people would say, won the argument over time. And Dayton? Dayton got exactly what it wanted. Everybody still knows its *name*.",
+   "lines": [
+    "Everybody knows",
+    "*the name*"
+   ],
+   "source": "Wikipedia, Scopes trial"
+  }
+ ]
+}
