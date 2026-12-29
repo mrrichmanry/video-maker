@@ -384,7 +384,7 @@
   },
   {
    "type": "bars",
-   "say": "Here's how it actually turned out. |The first estimate, twenty five billion dollars. |The final cost, Wikipedia says, one hundred fourteen billion. |And it took thirty five years, not *twelve*.",
+   "say": "Here's how it actually turned out. |The first estimate, twenty five billion dollars. |The final cost, Wikipedia says, one hundred fourteen billion. And it took thirty five years, not *twelve*.",
    "title": "Planned vs. actual, $ billions",
    "prefix": "$",
    "suffix": "B",
@@ -398,11 +398,6 @@
      "label": "Final cost",
      "value": 114,
      "tone": "gold"
-    },
-    {
-     "label": "Years, not twelve",
-     "value": 35,
-     "tone": "ink"
     }
    ],
    "source": "Wikipedia, Interstate Highway System"
