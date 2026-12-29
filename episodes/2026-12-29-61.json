@@ -1,0 +1,491 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "flashforward",
+ "title": "The Dust Bowl: When the Great Plains Blew Away",
+ "description": "The story of the Dust Bowl of the 1930s: the plowing of the southern Plains, the drought, the black blizzards, the dust that reached Chicago and Washington in 1934, Black Sunday on April 14, 1935, the millions who left, Dorothea Lange's photos, and how Hugh Hammond Bennett and the Soil Conservation Service helped hold the soil down. Figures from Wikipedia and the NRCS, attributed. Public domain photos from the FSA, NOAA and NRCS, credited.",
+ "tags": [
+  "Dust Bowl",
+  "Black Sunday 1935",
+  "Great Depression",
+  "Dorothea Lange",
+  "Migrant Mother",
+  "Arthur Rothstein",
+  "Hugh Hammond Bennett",
+  "Soil Conservation Service",
+  "Great Plains",
+  "American history"
+ ],
+ "thumb": [
+  "THE SKY",
+  "*TURNED BLACK*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Dust_storm_in_Spearman,Texas,_Wea01422.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Dust Bowl",
+   "url": "https://en.wikipedia.org/wiki/Dust_Bowl"
+  },
+  {
+   "name": "Wikipedia: Black Sunday (storm)",
+   "url": "https://en.wikipedia.org/wiki/Black_Sunday_(storm)"
+  },
+  {
+   "name": "NRCS: Hugh Hammond Bennett biography",
+   "url": "https://www.nrcs.usda.gov/about/history/brief-history-nrcs/hugh-hammond-bennett-biography"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Sunday afternoon, April fourteenth, nineteen thirty five. In the Oklahoma Panhandle, the sky turns black in the middle of the day. Here's what it looked like, coming in over a small Texas *town*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dust_storm_in_Spearman,Texas,_Wea01422.jpg",
+   "caption": "Dust storm near Spearman, Texas, April 1935",
+   "source": "Monthly Weather Review, NOAA, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "It wasn't smoke. It wasn't rain. It was dirt. Wikipedia says that one storm moved an estimated |three hundred thousand tons of *topsoil*.",
+   "kicker": "Topsoil moved in one day",
+   "value": 300,
+   "suffix": "K tons",
+   "label": "estimated, Black Sunday",
+   "tone": "red",
+   "source": "Wikipedia, Black Sunday (storm)"
+  },
+  {
+   "type": "photo",
+   "say": "People called it Black Sunday. And a reporter's story about it gave a name to the whole region, and to ten very hard years in its *history*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford,_Texas.jpg",
+   "caption": "A dust storm approaching Stratford, Texas",
+   "source": "George E. Marsh, NOAA, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Dust Bowl. How the Great Plains blew away, and how America finally learned to hold its ground *down*.",
+   "text": "The Dust Bowl: When the Great Plains Blew Away",
+   "line": "1930 to 1940"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand it, you have to go back to the grass. |Chapter one. |The great *plowing*.",
+   "number": 1,
+   "title": "The Great Plowing",
+   "line": "*Before the dust*"
+  },
+  {
+   "type": "card",
+   "say": "For thousands of years, the southern Plains were covered in deep, tough prairie grass. Its roots held the soil in place, and held the water in, through dry years and *windy* ones.",
+   "lines": [
+    "The grass",
+    "*held it all*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "Then the plows came. Farmers moved onto the Plains, broke up the grass, and planted wheat and cotton. Wikipedia says deep plowing pushed out the native grasses that had held the soil and the *moisture*.",
+   "lines": [
+    "Then came",
+    "*the plows*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "stat",
+   "say": "And it spread fast. In one high flat stretch called the Llano Estacado, Wikipedia says farmland doubled from nineteen hundred to nineteen twenty. Then, between nineteen twenty five and nineteen thirty, it |*tripled*.",
+   "kicker": "Llano Estacado farmland",
+   "value": 3,
+   "suffix": "x",
+   "label": "growth from 1925 to 1930",
+   "tone": "gold",
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "Why so fast? Money. Simple as that. Wikipedia says World War One and the Russian Revolution cut the world's supply of wheat. Prices went up, and farmers plowed more land to cash *in*.",
+   "lines": [
+    "Wheat",
+    "*paid well*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "list",
+   "say": "So here's what a lot of the southern Plains looked like by nineteen thirty. |The old grass was plowed under. |Cotton fields were left bare all winter. |And Wikipedia says farmers burned the stubble before planting, which left the soil with even less *cover*.",
+   "title": "By 1930",
+   "points": [
+    "The grass plowed under",
+    "Fields left bare all winter",
+    "Stubble burned off"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "As long as the rain kept coming, it looked like the smartest move in the world. And for a while, it did keep *coming*.",
+   "lines": [
+    "As long as",
+    "*it rained*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Then, in the summer of nineteen thirty, the rain stopped. Wikipedia says the first recorded dust storm of the era came that September. Towns like this one in Colorado were about to change *forever*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Keota,_Colorado_Dust_Bowl2.png",
+   "caption": "Keota, Colorado, in the Dust Bowl years",
+   "source": "Arthur Rothstein, FSA, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Without the grass, the dry soil had nothing holding it down, nothing at all, from Texas up through Kansas and Colorado. And on the Plains? There's always *wind*.",
+   "lines": [
+    "And there's",
+    "*always wind*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the sky started to move. |Chapter two. |The *storms*.",
+   "number": 2,
+   "title": "The Storms",
+   "line": "*1930 to 1936*"
+  },
+  {
+   "type": "photo",
+   "say": "Here's what a dust storm looked like from the road, in a photo by Arthur Rothstein. Heavy black clouds of dust, rising over the Texas *Panhandle*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dust_bowl,_Texas_Panhandle,_TX_fsa.8b27276_edit.jpg",
+   "caption": "Black clouds of dust over the Texas Panhandle",
+   "source": "Arthur Rothstein, FSA, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the drought came in waves, in nineteen thirty four, in nineteen thirty six, and again in nineteen thirty nine and forty. Each wave brought more *storms*.",
+   "lines": [
+    "It came",
+    "*in waves*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "People called them black blizzards, or black rollers. Wikipedia says that out on the Plains, they often cut how far you could see to three feet or *less*.",
+   "lines": [
+    "Black",
+    "*blizzards*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "And the dust piled up like snow. This is a barn in Kansas, with the drifts blown right up against the *walls*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dust_Bowl_winds_pile_up_against_barn_in_Kansas.jpg",
+   "caption": "Dust piled against a barn in Kansas",
+   "source": "Arthur Rothstein, FSA, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This is farm machinery in Dallas, South Dakota, in nineteen thirty six. Half buried, and going nowhere. You can't plant a field you can't even *find*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dust_Bowl_-_Dallas,_South_Dakota_1936.jpg",
+   "caption": "Buried machinery, Dallas, South Dakota, 1936",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "In May of nineteen thirty four, the dust left the Plains entirely. Wikipedia says a two day storm carried it east, all the way to *Chicago*.",
+   "lines": [
+    "All the way",
+    "*to Chicago*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "stat",
+   "say": "And how much fell there? Wikipedia says the storm dropped about |twelve million pounds of dust on Chicago. Two days later it reached Washington, D.C., and other cities in the *East*.",
+   "kicker": "Dust dropped on Chicago",
+   "value": 12,
+   "suffix": "M lb",
+   "label": "May 1934",
+   "tone": "ink",
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Dorothea Lange photographed this storm near Mills, New Mexico, in nineteen thirty five. Look how small that house is, under all that *sky*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Dust_storm_near_Mills,_New_Mexico,_1935.jpg",
+   "caption": "A dust storm near Mills, New Mexico, 1935",
+   "source": "Dorothea Lange, FSA, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the worst day of all. |Chapter three. |Black *Sunday*.",
+   "number": 3,
+   "title": "Black Sunday",
+   "line": "*April 14, 1935*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that Sunday started clear and warm. After weeks of dust, it must've felt like a *break*.",
+   "lines": [
+    "It started",
+    "*clear and warm*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "Then a cold front came down from Canada, and it didn't come alone. Wikipedia says it pushed the dust across the Plains at about sixty miles an *hour*.",
+   "lines": [
+    "About 60",
+    "*miles an hour*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it rolled across the map that afternoon, from Wikipedia. |It hit Beaver, Oklahoma, around four o'clock. |Boise City, around five fifteen. |And Amarillo, Texas, at seven *twenty*.",
+   "title": "Black Sunday's path",
+   "events": [
+    {
+     "year": "4:00",
+     "text": "Beaver, Oklahoma"
+    },
+    {
+     "year": "5:15",
+     "text": "Boise City, Oklahoma"
+    },
+    {
+     "year": "7:20",
+     "text": "Amarillo, Texas"
+    }
+   ],
+   "source": "Wikipedia, Black Sunday (storm)"
+  },
+  {
+   "type": "photo",
+   "say": "This is a dust storm coming down on Stratford, Texas, that same year. A wall of dirt, thousands of feet high, and nowhere to *hide*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dust_storm_descends_over_the_Texas_Panhandle_town_of_Stratford_in_1935._(24490688603).jpg",
+   "caption": "A dust storm over Stratford, Texas, 1935",
+   "source": "USDA NRCS Texas, public domain"
+  },
+  {
+   "type": "card",
+   "say": "When a storm like that hit, Wikipedia says, people inside couldn't see their own hands in front of their faces. Imagine being caught outside, miles from *home*.",
+   "lines": [
+    "Couldn't see",
+    "*their own hands*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "An Associated Press reporter named Robert Geiger was out there that day. Wikipedia says his story called the region the Dust Bowl. We've called it that ever since, and the name's stuck for close to a hundred *years*.",
+   "lines": [
+    "The Dust Bowl",
+    "*the name stuck*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "And this is one of the best known pictures of those years. Arthur Rothstein shot it in Cimarron County, Oklahoma, in nineteen thirty six. A farmer and his two boys, walking into the *wind*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dust_Bowl_Oklahoma.jpg",
+   "caption": "Farmer and sons, Cimarron County, Oklahoma",
+   "source": "Arthur Rothstein, FSA, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Rothstein took this one in the same county. A farmer's son, standing in front of a shed that's half covered in *sand*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Son_of_farmer_in_dust_bowl_area,_Cimarron_County,_Oklahoma,_8b38282.jpg",
+   "caption": "A farmer's son, Cimarron County, Oklahoma",
+   "source": "Arthur Rothstein, FSA, Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "It wasn't just the land. It was money, too. Wikipedia says that by nineteen thirty six, the losses came to |twenty five million dollars a *day*.",
+   "kicker": "Losses in 1936",
+   "value": 25,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "per day",
+   "tone": "red",
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "chapter",
+   "say": "So people did the only thing left. Some left, and some stayed to fix it. |Chapter four. |Leaving, and *learning*.",
+   "number": 4,
+   "title": "Leave or Learn",
+   "line": "*1935 to 1940*"
+  },
+  {
+   "type": "card",
+   "say": "So how big was the leaving? Wikipedia has the numbers, and they're hard to take *in*.",
+   "lines": [
+    "How many",
+    "*left?*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "bars",
+   "say": "|Between nineteen thirty and nineteen forty, about three and a half million people left the Plains states. |More than half a million Americans were left homeless. |And in just over a year, more than eighty six thousand moved to *California*.",
+   "title": "The great leaving",
+   "items": [
+    {
+     "label": "Left the Plains",
+     "value": 3500,
+     "tone": "ink"
+    },
+    {
+     "label": "Left homeless",
+     "value": 500,
+     "tone": "red"
+    },
+    {
+     "label": "To California in a year",
+     "value": 86,
+     "tone": "gold"
+    }
+   ],
+   "suffix": "K",
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that's more people than went to California in the gold rush of eighteen forty nine. Only this time, they weren't going for gold. They were going for work, any work they could *find*.",
+   "lines": [
+    "Not for gold,",
+    "*for work*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "Many of the families got a nickname. Wikipedia says they were often called Okies, because so many came from Oklahoma. Words like Okies and Arkies became standard in the nineteen *thirties*.",
+   "lines": [
+    "They called",
+    "*them Okies*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Dorothea Lange photographed the people who ended up in California's farm camps. This is her most famous photo, from nineteen thirty six. The Library of Congress caption calls her a mother of seven children, age thirty two, in a camp of hungry pea *pickers*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Migrant_Mother_(LOC_fsa.8b29516).jpg",
+   "caption": "Migrant Mother, Nipomo, California, 1936",
+   "source": "Dorothea Lange, FSA, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia names her as Florence Owens Thompson. And here's another photo Lange took of her that day, under a tent at the edge of the *camp*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Additional_image_from_Migrant_Mother_series,_from_Oakland_Museum_Collection_01.jpg",
+   "caption": "From the Migrant Mother series, 1936",
+   "source": "Dorothea Lange, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The rest of the country couldn't stop talking about it. Writers and singers took up the story too. John Steinbeck published The Grapes of Wrath in nineteen thirty nine. And Woody Guthrie put out an album called Dust Bowl Ballads in nineteen *forty*.",
+   "lines": [
+    "The Grapes of Wrath",
+    "*and Dust Bowl Ballads*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "photo",
+   "say": "Back in Washington, one man was working on the problem. His name was Hugh Hammond Bennett, a soil scientist from North *Carolina*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hugh_Hammond_Bennett_in_Spink_County,_SD_(8043609921).jpg",
+   "caption": "Hugh Hammond Bennett, South Dakota",
+   "source": "USDA NRCS, public domain"
+  },
+  {
+   "type": "card",
+   "say": "In the spring of nineteen thirty five, Bennett was testifying to Congress about soil erosion. The NRCS says a dust storm from the Great Plains moved over Washington while he was *there*.",
+   "lines": [
+    "The dust came",
+    "*to Congress*"
+   ],
+   "source": "NRCS, Hugh Hammond Bennett biography"
+  },
+  {
+   "type": "card",
+   "say": "And here's the part people love. The NRCS says Bennett knew that storm was coming, and he used it to show the lawmakers exactly what he'd been talking *about*.",
+   "lines": [
+    "He knew",
+    "*it was coming*"
+   ],
+   "source": "NRCS, Hugh Hammond Bennett biography"
+  },
+  {
+   "type": "timeline",
+   "say": "It worked, and his agency's still with us. |Wikipedia says Bennett got a new Soil Erosion Service in August nineteen thirty three. |The NRCS says the Soil Conservation Act of April nineteen thirty five created the Soil Conservation Service. |Today it's the Natural Resources Conservation *Service*.",
+   "title": "Bennett's agency",
+   "events": [
+    {
+     "year": "1933",
+     "text": "Soil Erosion Service"
+    },
+    {
+     "year": "1935",
+     "text": "Soil Conservation Service"
+    },
+    {
+     "year": "Today",
+     "text": "NRCS"
+    }
+   ],
+   "source": "NRCS, Hugh Hammond Bennett biography"
+  },
+  {
+   "type": "card",
+   "say": "That's why the NRCS calls Hugh Hammond Bennett the father of soil conservation. He didn't fix the weather. He helped fix the way people treated the *land*.",
+   "lines": [
+    "The father of",
+    "*soil conservation*"
+   ],
+   "source": "NRCS, Hugh Hammond Bennett biography"
+  },
+  {
+   "type": "stat",
+   "say": "And the government went to work on the land itself. Wikipedia says Roosevelt had the Civilian Conservation Corps plant the Great Plains Shelterbelt, more than |two hundred million trees, from Canada down to Abilene, *Texas*.",
+   "kicker": "Trees in the Shelterbelt",
+   "value": 200,
+   "suffix": "M",
+   "label": "Canada to Abilene, Texas",
+   "tone": "teal",
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "list",
+   "say": "It taught farmers new ways to work, too. |Wikipedia says they learned crop rotation and strip farming. |Terracing, and contour plowing, which follows the land's curves. |And from nineteen thirty seven, farmers got a dollar an acre to farm in ways that saved *soil*.",
+   "title": "New ways to farm",
+   "points": [
+    "Crop rotation, strip farming",
+    "Terraces and contour plowing",
+    "A dollar an acre to save soil"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "Then, finally, in the fall of nineteen thirty nine, Wikipedia says regular rain came back to the Plains. The drought was *over*.",
+   "lines": [
+    "The rain",
+    "*came back*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you see a long row of trees across a farm field, or a field plowed in curves, you're looking at a lesson from the Dust Bowl. It cost a whole region ten years to *learn*.",
+   "lines": [
+    "Keep the ground",
+    "*down*"
+   ],
+   "source": "Wikipedia, Dust Bowl"
+  }
+ ]
+}
