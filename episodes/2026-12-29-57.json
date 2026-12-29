@@ -1,0 +1,514 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "flashforward",
+ "title": "The Panama Canal: The Shortcut That Cost a Fortune",
+ "description": "How the Panama Canal was built: the French attempt and its estimated 22,000 deaths, the 1903 treaty and the $40 million buyout, Dr. William Gorgas and the war on mosquitoes, George Goethals and the Culebra Cut, Gatun Lake and the giant locks, the West Indian workers who did most of the work, the 1914 opening and the 1999 handover. Figures from Wikipedia, attributed. Public domain photos and drawings, credited.",
+ "tags": [
+  "Panama Canal",
+  "Culebra Cut",
+  "1914",
+  "George Goethals",
+  "William Gorgas",
+  "Gatun Locks",
+  "engineering history",
+  "Theodore Roosevelt era",
+  "Torrijos-Carter Treaties",
+  "American history"
+ ],
+ "thumb": [
+  "51 MILES",
+  "*22,000 LIVES*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Culebra_Cut.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Panama Canal",
+   "url": "https://en.wikipedia.org/wiki/Panama_Canal"
+  },
+  {
+   "name": "Library of Congress: Joseph Pennell drawings",
+   "url": "https://www.loc.gov/pictures/search/?q=Pennell%20Panama"
+  },
+  {
+   "name": "National Archives: Panama Canal photographs",
+   "url": "https://catalog.archives.gov/search?q=Panama%20Canal%20Ancon"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "August fifteenth, nineteen fourteen. A steamship called the Ancon slides through a brand new channel cut across Panama. It's the first official trip through the Panama *Canal*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SS_Ancon_(1902_ship)_NARA_185-G-0882.jpg",
+   "caption": "The SS Ancon in the Panama Canal",
+   "source": "Panama Railroad Company, National Archives, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "The canal is |fifty one miles long. And Wikipedia says that before it was finished, an earlier attempt had already cost an estimated twenty two thousand *lives*.",
+   "kicker": "Ocean to ocean",
+   "value": 51,
+   "suffix": " mi",
+   "label": "about 82 km",
+   "tone": "gold",
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "That first try failed. The second one, by the United States, worked. But it took a war on mosquitoes, a mountain moved by hand and by steam, and tens of thousands of workers from the *Caribbean*.",
+   "lines": [
+    "A war on",
+    "*mosquitoes*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Panama Canal, and how the world's two biggest oceans finally *met*.",
+   "text": "The Panama Canal: The Shortcut That Cost a Fortune",
+   "line": "1881 to 1914"
+  },
+  {
+   "type": "chapter",
+   "say": "The first people to try weren't American. |Chapter one. |The *French*.",
+   "number": 1,
+   "title": "The French",
+   "line": "*1881 to 1889*"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the problem in one map. It's a long way around. To sail from New York to San Francisco, a ship had to go all the way around South America. Panama, that thin strip in the middle, was the obvious *shortcut*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1914_Panama_Canal_and_Canal_Zone_map.jpg",
+   "caption": "The Panama Canal and Canal Zone, 1914 map",
+   "source": "Syndicate Publishing Company, public domain"
+  },
+  {
+   "type": "card",
+   "say": "A French company was the first to really try. Wikipedia says construction began on January first, eighteen eighty one. It didn't go well. Not even close.",
+   "lines": [
+    "January 1,",
+    "*1881*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "stat",
+   "say": "The work was brutal. And the jungle? It was worse. Wikipedia says that from eighteen eighty one to eighteen eighty nine, an estimated |twenty two thousand people *died*.",
+   "kicker": "Deaths, 1881 to 1889",
+   "value": 22000,
+   "label": "during the French attempt",
+   "tone": "red",
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "Spread that over those nine years, and it works out to about seven people every single day, on average. It's hard to even picture *that*.",
+   "lines": [
+    "About seven",
+    "*a day*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "stat",
+   "say": "Most of the work was done by people from the islands. Wikipedia says that at its peak in eighteen eighty eight, the workforce hit about |forty thousand. And nine out of ten of them came from the West *Indies*.",
+   "kicker": "French workforce, 1888",
+   "value": 40000,
+   "label": "nine in ten from the West Indies",
+   "tone": "ink",
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "And in eighteen eighty nine, the French company went bankrupt. The work stopped, and the canal sat there, *unfinished*.",
+   "lines": [
+    "Bankrupt,",
+    "*1889*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "chapter",
+   "say": "Then America stepped in, in a hurry. |Chapter two. |The *deal*.",
+   "number": 2,
+   "title": "The Deal",
+   "line": "*1903 to 1904*"
+  },
+  {
+   "type": "timeline",
+   "say": "It all happened fast. |On November third, nineteen oh three, Panama declared independence. |Three days later, it signed a treaty with the United States. |And in May nineteen oh four, the U S took control of the canal *property*.",
+   "title": "Six months",
+   "events": [
+    {
+     "year": "Nov 1903",
+     "text": "Panama declares independence"
+    },
+    {
+     "year": "Nov 1903",
+     "text": "A canal treaty, three days later"
+    },
+    {
+     "year": "May 1904",
+     "text": "The U.S. takes over"
+    }
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. Panama went from brand new country to canal deal in three days. Whatever you think of how it happened, it wasn't *slow*.",
+   "lines": [
+    "Three",
+    "*days*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "stat",
+   "say": "The U S bought out what the French had left behind. Wikipedia says it paid them |forty million dollars, for their equipment and what they'd already *dug*.",
+   "kicker": "Paid to the French, 1904",
+   "value": 40,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "for equipment and digging",
+   "tone": "gold",
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "So the Americans weren't starting from nothing. The French had already dug part of it, and left their machines behind. The question was whether anyone could finish what they'd *started*.",
+   "lines": [
+    "Not starting",
+    "*from nothing*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "But the first American years didn't go much better. Wikipedia says the first chief engineer, John Wallace, was appointed in May nineteen oh four, and quit just over a year *later*.",
+   "lines": [
+    "The first chief",
+    "*quit*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "chapter",
+   "say": "And the biggest problem wasn't the digging. It was whatever kept making the workers sick. The deadliest enemy was tiny. |Chapter three. |The *mosquito*.",
+   "number": 3,
+   "title": "The Mosquito",
+   "line": "*1904 to 1906*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Dr. William Gorgas. In nineteen oh four, Wikipedia says, he was put in charge of sanitation in the canal zone. His targets were yellow fever and *malaria*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Picture_of_William_C._Gorgas.jpg",
+   "caption": "Dr. William C. Gorgas",
+   "source": "Underwood & Underwood, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Both diseases spread through mosquito bites. One bite was all it took. So Gorgas didn't just treat the sick. He went after the *mosquitoes*.",
+   "lines": [
+    "Go after",
+    "*the mosquitoes*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "stat",
+   "say": "And it worked. It really did. Wikipedia says that after about |two years, the diseases spread by mosquitoes were nearly *eliminated*.",
+   "kicker": "Mosquito diseases",
+   "value": 2,
+   "suffix": " yrs",
+   "label": "after Gorgas took over",
+   "tone": "gold",
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "That was the turning point. Now workers could stay healthy long enough to actually build the thing. And the man in charge of building it was about to *change*.",
+   "lines": [
+    "Now they",
+    "*could build*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "After Wallace left, John Stevens took over as chief engineer, and he held the job until nineteen oh seven. Then the job went to the man who'd finally finish *it*.",
+   "lines": [
+    "John",
+    "*Stevens*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "photo",
+   "say": "His name was George Washington Goethals. Wikipedia says he took charge in nineteen oh seven, and he'd run the job all the way to the *end*.",
+   "item": "https://commons.wikimedia.org/wiki/File:George_Washington_Goethals_in_1917.jpg",
+   "caption": "George Washington Goethals",
+   "source": "Bain News Service, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "He had powerful visitors, too. Everyone wanted to see the big dig for themselves. Here's William Howard Taft with Goethals and others, in *Panama*.",
+   "item": "https://commons.wikimedia.org/wiki/File:William_Howard_Taft,_half_length,_standing,_facing_right,_with_Col._George_Washington_Goethals_and_others,_in_Panama_LCCN2006675646.jpg",
+   "caption": "William Howard Taft with Goethals in Panama",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the hardest part of all. |Chapter four. |The *cut*.",
+   "number": 4,
+   "title": "The Cut",
+   "line": "*1907 to 1914*"
+  },
+  {
+   "type": "photo",
+   "say": "Between the two oceans stood a ridge of hills. To get through, they had to slice right through it. This is the Culebra *Cut*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Culebra_Cut.jpg",
+   "caption": "The Culebra Cut",
+   "source": "Ernest Hallen, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the Culebra Cut runs |twelve point five kilometers through the mountain ridge. That's almost eight miles of digging, straight through *rock*.",
+   "kicker": "The Culebra Cut",
+   "value": 12.5,
+   "decimals": 1,
+   "suffix": " km",
+   "label": "about 7.8 miles",
+   "tone": "ink",
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "photo",
+   "say": "They dug it with steam shovels, and hauled the rock away by rail. This photo shows two shovels meeting at the bottom of the *cut*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FMIB_38668_Steam_Shovels_Meeting_at_Bottom_of_Culebra_Cut;_L_K_Rourke.jpg",
+   "caption": "Steam shovels meeting at the bottom of the cut",
+   "source": "Ernest Hallen, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Look at the rock in this one, from March nineteen thirteen. Those tall columns of basalt were exposed when a steam shovel cut through the hill. It looks almost *carved*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Culebra_Cut._View_at_base_of_Gold_Hill,_showing_basaltic_columns_developed_by_steam_shovel._Cut_in_Mch._1913_LCCN2016870856.jpg",
+   "caption": "Basalt columns in the cut, 1913",
+   "source": "Harris & Ewing, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And the hills fought back. Landslides kept pouring rock and mud back into the cut. An official canal handbook from nineteen thirteen even drew diagrams of how far the slides *reached*.",
+   "lines": [
+    "The hills",
+    "*fought back*"
+   ],
+   "source": "Isthmian Canal Commission, 1913 handbook"
+  },
+  {
+   "type": "photo",
+   "say": "Artists came to paint it, too. This is the Culebra Cut as the painter Jonas Lie saw it in nineteen thirteen. Smoke, steam, and a canyon made by *people*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jonas_Lie_-_Culebra_Cut_(1913).jpg",
+   "caption": "Culebra Cut, by Jonas Lie, 1913",
+   "source": "Jonas Lie, public domain"
+  },
+  {
+   "type": "card",
+   "say": "On the other side of the cut, the engineers had another trick. Instead of digging the whole way, they flooded part of the route. They dammed the Chagres River and made a lake, and the ships would just sail *across*.",
+   "lines": [
+    "Make",
+    "*a lake*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "That was Gatun Lake. Wikipedia says that when it was made, it was the largest human made lake in the world. A whole valley, turned into a waterway, so ships wouldn't have to dig their way *through*.",
+   "lines": [
+    "The biggest",
+    "*human-made lake*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "photo",
+   "say": "And to lift ships up to the lake and back down, they built giant locks. The artist Joseph Pennell drew them while they were being built. This is dinner time at the Gatun *locks*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dinner_time_Gatun_locks_-_J._Pennell._LCCN96514594.jpg",
+   "caption": "Dinner time at the Gatun locks, by Pennell",
+   "source": "Joseph Pennell, Library of Congress, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "The size is hard to picture. These aren't little canal locks. |Wikipedia says each lock was one hundred ten feet wide. |And each Gatun lock was one thousand fifty feet *long*.",
+   "title": "A Gatun lock, in feet",
+   "items": [
+    {
+     "label": "Width",
+     "value": 110,
+     "tone": "ink"
+    },
+    {
+     "label": "Length",
+     "value": 1050,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "list",
+   "say": "So here's how a ship gets across, in plain words. |Locks lift it up from the Atlantic side. |It sails across Gatun Lake, and through the Culebra Cut. |And more locks bring it back down to the *Pacific*.",
+   "title": "Crossing the canal",
+   "points": [
+    "Locks lift the ship up",
+    "Across the lake and the cut",
+    "Locks lower it to the Pacific"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "photo",
+   "say": "Here's another Pennell drawing, of a guard gate at Gatun, still under *construction*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_guard_gate_(under_construction),_Gatun_Lock,_Panama_LCCN2003665392.jpg",
+   "caption": "A lock gate under construction, by Pennell",
+   "source": "Joseph Pennell, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And it cost more than money. |Chapter five. |The *price*.",
+   "number": 5,
+   "title": "The Price",
+   "line": "*Who built it*"
+  },
+  {
+   "type": "stat",
+   "say": "Even with Gorgas, the American years weren't safe. Far from it. Wikipedia says about |five thousand six hundred workers died during the U S part of the *project*.",
+   "kicker": "Deaths in the U.S. years",
+   "value": 5600,
+   "label": "about 350 were Americans",
+   "tone": "red",
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "And most of them weren't Americans. Wikipedia says most were laborers from the West Indies, particularly from Barbados. About three hundred fifty of the dead were *American*.",
+   "lines": [
+    "Most were",
+    "*from Barbados*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "photo",
+   "say": "This old photo is labeled as quarters for West Indian and Panamanian workers. It's a glimpse of where some of them *lived*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Panama_Canal_workers'_(West_Indian_and_Panaman)_quarters;_ex_Wellcome_V0030222.jpg",
+   "caption": "Quarters for West Indian and Panama workers",
+   "source": "Wellcome Collection, CC BY 4.0"
+  },
+  {
+   "type": "photo",
+   "say": "And this one is labeled the pay car at Culebra. Even payday came by *rail*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FMIB_38702_Pay_Car_at_Culebra;_Edward_J_Williams.jpeg",
+   "caption": "A pay car at Culebra",
+   "source": "Ernest Hallen, public domain"
+  },
+  {
+   "type": "card",
+   "say": "All told, Wikipedia says, the U S spent almost five hundred million dollars on it. And Goethals finished in nineteen fourteen, two years ahead of the deadline they'd *set*.",
+   "lines": [
+    "Two years",
+    "*early*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "The target date, Wikipedia says, was June tenth, nineteen sixteen. Goethals beat it with time to spare. For a project that had already swallowed one whole company, that's quite a *finish*.",
+   "lines": [
+    "Ahead of",
+    "*schedule*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "photo",
+   "say": "So on August fifteenth, nineteen fourteen, the Ancon made its trip. Here it is, approaching a town called Gamboa, on opening *day*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15,_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg",
+   "caption": "The Ancon approaching Gamboa, August 15, 1914",
+   "source": "Panama Canal Company, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The timing wasn't great for headlines. That same summer, the First World War had just broken out in Europe. The biggest shortcut on Earth opened while the world was looking the other *way*.",
+   "lines": [
+    "The world was",
+    "*looking away*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And here's another view of the Ancon, in the canal it helped *open*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SS_Ancon_(1902_ship)_NARA_185-G-0889.jpg",
+   "caption": "Another view of the SS Ancon",
+   "source": "Panama Railroad Company, National Archives, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this photo is labeled the Ancon leaving the west chamber of a lock. Water in, water out, and the ship moves on to the next *step*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SS_Ancon_leaving_west_chamber_cph.3b17470.jpg",
+   "caption": "The Ancon leaving a lock chamber",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Here's a fun one, and yes, it's really true. The lowest toll anyone ever paid was thirty six cents. Wikipedia says it was a writer named Richard Halliburton, in nineteen twenty eight. He didn't take a ship. He *swam*.",
+   "lines": [
+    "Thirty six",
+    "*cents*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "In nineteen seventy seven, the U S and Panama signed the Torrijos Carter Treaties, to hand the canal over. Supporters said it was time for Panama to run its own canal. Critics said America built it and should keep *it*.",
+   "lines": [
+    "Hand it",
+    "*over?*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it played out. |The canal opened in nineteen fourteen. |The treaties were signed in nineteen seventy seven. |Panama took full control at noon on December thirty first, nineteen ninety nine. |And in twenty sixteen, a third, wider lane of locks opened for bigger *ships*.",
+   "title": "A century of the canal",
+   "events": [
+    {
+     "year": "1914",
+     "text": "The canal opens"
+    },
+    {
+     "year": "1977",
+     "text": "The treaties are signed"
+    },
+    {
+     "year": "1999",
+     "text": "Panama takes control"
+    },
+    {
+     "year": "2016",
+     "text": "Wider locks open"
+    }
+   ],
+   "source": "Wikipedia, Panama Canal"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you see a cargo ship stacked with containers, think about that first trip in nineteen fourteen. And the doctor, the shovels, and the thousands of workers from the islands who made the shortcut *possible*.",
+   "lines": [
+    "The people who",
+    "*made it possible*"
+   ],
+   "source": "Wikipedia, Panama Canal"
+  }
+ ]
+}
