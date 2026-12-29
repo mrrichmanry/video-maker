@@ -1,0 +1,543 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "number",
+ "title": "The Wright Brothers: Twelve Seconds That Changed the World",
+ "description": "How two brothers from a Dayton bicycle shop built the first successful powered airplane: the toy helicopter, the Kitty Hawk gliders, the wind tunnel and 200 model wings, Charlie Taylor's engine, the coin toss, the four flights of December 17, 1903, the doubters in France, the Fort Myer crash, and how pieces of the Flyer went to the Moon and Mars. Figures from Wikipedia, attributed. Public domain photos, credited.",
+ "tags": [
+  "Wright brothers",
+  "first flight",
+  "Kitty Hawk",
+  "1903",
+  "Orville Wright",
+  "Wilbur Wright",
+  "aviation history",
+  "Dayton Ohio",
+  "Smithsonian",
+  "American history"
+ ],
+ "thumb": [
+  "12 SECONDS",
+  "*CHANGED IT ALL*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Wright_First_Flight_1903Dec17_(full_restore_115).jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Wright brothers",
+   "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  },
+  {
+   "name": "Wikipedia: Wright Flyer",
+   "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+  },
+  {
+   "name": "Library of Congress: Wright Brothers Negatives",
+   "url": "https://www.loc.gov/collections/wright-brothers-negatives/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "The Wright brothers' first powered flight, the one in all the history books, lasted |twelve *seconds*.",
+   "kicker": "The first flight",
+   "value": 12,
+   "suffix": " sec",
+   "label": "December 17, 1903",
+   "tone": "gold",
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "photo",
+   "say": "This is it. It's one of the most famous photos ever taken. It was shot that morning, on a windy beach in North Carolina. One brother is lying flat on the wing. The other is running *alongside*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Wright_Brothers_First_Heavier-than-air_Flight_-_GPN-2002-000128.jpg",
+   "caption": "The first flight, December 17, 1903",
+   "source": "John T. Daniels, NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "They weren't famous, and they weren't rich. They ran a bicycle shop in Dayton, Ohio. And they figured out something the rest of the world *hadn't*.",
+   "lines": [
+    "Two brothers,",
+    "*one bike shop*"
+   ]
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Wilbur and Orville Wright, and the twelve seconds that changed the *world*.",
+   "text": "The Wright Brothers: Twelve Seconds That Changed the World",
+   "line": "1878 to 1948"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a toy. |Chapter one. |The *shop*.",
+   "number": 1,
+   "title": "The Shop",
+   "line": "*Dayton, Ohio*"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen seventy eight, their father brought home a little flying toy. Wikipedia says it was made of paper, bamboo and cork, with a rubber band to spin its rotor. The boys played with it until it *broke*.",
+   "lines": [
+    "Paper, bamboo,",
+    "*and cork*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "photo",
+   "say": "Wilbur was the older one. Wikipedia says he was born in April, eighteen sixty *seven*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright-crop.jpg",
+   "caption": "Wilbur Wright",
+   "source": "Wright brothers, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Orville came four years later, in eighteen seventy one. He left high school after his junior year, and Wikipedia says he started a printing business in eighteen eighty *nine*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg",
+   "caption": "Orville Wright",
+   "source": "Wright brothers, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The brothers even put out their own weekly paper, called the West Side News. But the business that really took off was something *else*.",
+   "lines": [
+    "The West",
+    "*Side News*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "photo",
+   "say": "In December eighteen ninety two, they opened a bicycle repair and sales shop. It was later called the Wright Cycle Company. This building in Dayton was one of their *shops*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wright_Cycle_Company,_c._1990_(9e8e6a1f-1dd8-b71b-0b7f-648ecb47291e).jpg",
+   "caption": "The Wright Cycle Company building, Dayton",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Think about how young they were. When that shop opened, Orville was |twenty one years old. Wilbur was twenty *five*.",
+   "kicker": "Orville's age in 1892",
+   "value": 21,
+   "label": "Wilbur was 25",
+   "tone": "teal",
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "photo",
+   "say": "By eighteen ninety six, they were building their own brand of bikes. Here's one, on display at the Air Force museum in *Dayton*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wright_Cycle_Dayton_AirForce_Museum_2007.jpg",
+   "caption": "A Wright bicycle",
+   "source": "Public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And that's Orville, in his work apron, at the shop. It doesn't look like the start of aviation. But it was. And if you want to learn about balance, a bike shop's not a bad place to *start*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Orville_Wright_in_a_work_apron_standing_behind_equipment_at_the_Wright_Cycle_Company,_c._1890s._(a1895985-1dd8-b71b-0bd7-087631da420f).jpg",
+   "caption": "Orville at the Wright Cycle Company",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Then they went looking for wind. |Chapter two. |The *gliders*.",
+   "number": 2,
+   "title": "The Gliders",
+   "line": "*1900 to 1902*"
+  },
+  {
+   "type": "list",
+   "say": "They needed a place to test, and they picked Kitty Hawk, North Carolina. Wikipedia gives a few reasons. |Steady breezes off the ocean. |Soft sand to land on. |And it was far from *reporters*.",
+   "title": "Why Kitty Hawk",
+   "points": [
+    "Steady ocean breezes",
+    "Soft sand to land on",
+    "Privacy from reporters"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "card",
+   "say": "The idea came from an aviation expert named Octave Chanute. And Wilbur checked the Weather Bureau's numbers too. He liked what he *saw*.",
+   "lines": [
+    "They checked",
+    "*the weather*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "card",
+   "say": "Their first two gliders, in nineteen hundred and nineteen oh one, weren't what they'd hoped. Wikipedia says the nineteen oh one glider made only about a third of the lift they'd calculated.",
+   "lines": [
+    "A third of",
+    "*the lift*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "quote",
+   "say": "Man would not fly in a thousand years.",
+   "text": "Man would not fly in a thousand years.",
+   "by": "Wilbur Wright, to Orville, as reported",
+   "reader": "man",
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "card",
+   "say": "That's what Wilbur reportedly told his brother. But they didn't quit. They decided to test everything *themselves*.",
+   "lines": [
+    "Test it",
+    "*themselves*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "stat",
+   "say": "So back in Dayton, they built a six foot wind tunnel in the shop. Wikipedia says they ran basic tests on |two hundred little model wings, and detailed tests on thirty eight of *them*.",
+   "kicker": "Model wings tested",
+   "value": 200,
+   "label": "38 of them in detail",
+   "tone": "teal",
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "card",
+   "say": "And they solved the hardest part, which was control. Not just how to lift a plane, but how to steer it, in three *directions*.",
+   "lines": [
+    "Lift was easy.",
+    "*Control wasn't.*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "list",
+   "say": "Here's how, in plain words. |Twist the wings, to roll left or right. |A flap up front, to point the nose up or down. |And a rudder in back, to turn the *nose*.",
+   "title": "Three ways to steer",
+   "points": [
+    "Twist the wings to roll",
+    "A front flap for up and down",
+    "A rear rudder to turn"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "stat",
+   "say": "They tried it out on a new glider in nineteen oh two. Wikipedia says they made |more than one thousand flights with it, that fall *alone*.",
+   "kicker": "Glider flights in 1902",
+   "value": 1000,
+   "suffix": "+",
+   "label": "September to late October",
+   "tone": "gold",
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "chapter",
+   "say": "Now they just needed an engine. |Chapter three. |The *flyer*.",
+   "number": 3,
+   "title": "The Flyer",
+   "line": "*December 1903*"
+  },
+  {
+   "type": "card",
+   "say": "They needed a light engine. So a mechanic who worked for them built one. Wikipedia says Charlie Taylor made a twelve horsepower gas engine that weighed one hundred eighty *pounds*.",
+   "lines": [
+    "Twelve",
+    "*horsepower*"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the machine they built around it, the Wright Flyer. Two long propellers, driven by chains, a lot like a *bicycle*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1903_Wright_Flyer_-_DPLA_-_913052369bd2468611aff158239166f4_(page_1).jpg",
+   "caption": "The 1903 Wright Flyer",
+   "source": "CC0"
+  },
+  {
+   "type": "stat",
+   "say": "Its wings stretched |forty feet across, a little more actually. And each propeller was about eight and a half feet *long*.",
+   "kicker": "The Flyer's wingspan",
+   "value": 40,
+   "suffix": " ft",
+   "label": "and 4 inches",
+   "tone": "teal",
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "bars",
+   "say": "And for something that changed history, it was pretty light. |Wikipedia says it weighed six hundred five pounds empty. |And about seven hundred forty five, with a pilot on *board*.",
+   "title": "The Flyer's weight, in pounds",
+   "items": [
+    {
+     "label": "Empty",
+     "value": 605,
+     "tone": "ink"
+    },
+    {
+     "label": "With a pilot",
+     "value": 745,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "card",
+   "say": "So who'd go first? They couldn't decide. So they flipped a coin. Wikipedia says Wilbur *won*.",
+   "lines": [
+    "A coin",
+    "*toss*"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "stat",
+   "say": "On December fourteenth, he tried. He pulled up too hard, stalled, and came down after |three and a half seconds. It didn't count. And now it was Orville's *turn*.",
+   "kicker": "Wilbur's first try",
+   "value": 3.5,
+   "decimals": 1,
+   "suffix": " sec",
+   "label": "December 14, 1903",
+   "tone": "red",
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "card",
+   "say": "December seventeenth was windy. Really windy. Wikipedia says the wind averaged more than twenty miles an hour. So they laid a launch rail on flat ground, right into the *wind*.",
+   "lines": [
+    "Into",
+    "*the wind*"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "photo",
+   "say": "And at about ten thirty in the morning, Orville flew. A man from the local lifesaving station, John Daniels, squeezed the camera at just the right *moment*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wright_First_Flight_1903Dec17_(full_restore_115).jpg",
+   "caption": "Orville at the controls, Wilbur running",
+   "source": "John T. Daniels, public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "They didn't stop at one. |The first flight, Orville, one hundred twenty feet in twelve seconds. |Then one hundred seventy five feet. |Then two hundred feet in fifteen seconds. |And on the fourth try, Wilbur flew eight hundred fifty two feet, in fifty nine *seconds*.",
+   "title": "Four flights, one morning",
+   "events": [
+    {
+     "year": "1st",
+     "text": "120 feet, 12 seconds"
+    },
+    {
+     "year": "2nd",
+     "text": "175 feet"
+    },
+    {
+     "year": "3rd",
+     "text": "200 feet, 15 seconds"
+    },
+    {
+     "year": "4th",
+     "text": "852 feet, 59 seconds"
+    }
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "card",
+   "say": "Add up all four, and Wikipedia's numbers come to about ninety eight seconds in the air. Less than two minutes. That's all it took to start the age of *flight*.",
+   "lines": [
+    "Less than",
+    "*two minutes*"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "card",
+   "say": "Then, minutes later, a strong gust caught the Flyer on the ground and flipped it end over end. Wikipedia says it never flew *again*.",
+   "lines": [
+    "It never",
+    "*flew again*"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "photo",
+   "say": "Orville sent a telegram home to their father. It told him about the four flights, and asked him to let the press know. That's how you shared big news back *then*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Telegram_from_Orville_Wright_in_Kitty_Hawk,_North_Carolina,_to_His_Father_Announcing_Four_Successful_Flights,_1903_December_17.png",
+   "caption": "Orville's telegram home, December 17, 1903",
+   "source": "Orville Wright, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And here's the strange part. Wikipedia says the Dayton paper didn't run the story. Another paper got hold of the telegram and printed a version that got the facts *wrong*.",
+   "lines": [
+    "The story",
+    "*got garbled*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "chapter",
+   "say": "For years, a lot of people didn't believe them. |Chapter four. |The *doubters*.",
+   "number": 4,
+   "title": "The Doubters",
+   "line": "*1904 to 1908*"
+  },
+  {
+   "type": "card",
+   "say": "In Europe, especially. Wikipedia says French papers called them bluffers. And a Paris paper in nineteen oh six ran a headline that asked flyers, or *liars*?",
+   "lines": [
+    "Flyers,",
+    "*or liars?*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "photo",
+   "say": "So in August nineteen oh eight, Wilbur went to France to show them. He started flying at a racetrack near Le Mans, on August *eighth*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright,_11_août_1908_(à_l'hippodrome_des_Hunaudières_au_Mans)_-_btv1b69110258.jpg",
+   "caption": "Wilbur at Le Mans, August 1908",
+   "source": "Agence Rol, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This time, nobody had to take their word for it. People could see it with their own *eyes*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright_au_camp_d'Auvours_(Sarthe)_12septembre_1908_-_btv1b69110221.jpg",
+   "caption": "Wilbur in France, September 1908",
+   "source": "Agence Rol, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It's hard to call someone a bluffer when he's flying right over your head. The doubters didn't have much left to *say*.",
+   "lines": [
+    "Not",
+    "*bluffers*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "photo",
+   "say": "At the same time, Orville was back home, flying for the U S Army at Fort Myer, in Virginia. He started there on September third, nineteen oh *eight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wright_Flyer_Test_Flights_at_Fort_Myer,_VA_-_GPN-2002-000124.jpg",
+   "caption": "Test flights at Fort Myer, Virginia",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And on September ninth, Wikipedia says, he made the first flight that lasted an hour. |Sixty two minutes, and fifteen *seconds*.",
+   "kicker": "First hour-long flight",
+   "value": 62,
+   "suffix": " min",
+   "label": "Fort Myer, September 9, 1908",
+   "tone": "gold",
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "photo",
+   "say": "But eight days later, it went terribly wrong. A propeller broke. The plane crashed, with an Army lieutenant named Thomas Selfridge in the passenger *seat*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fort_Myer_Wright_Flyer_crash.jpg",
+   "caption": "The crash at Fort Myer, September 1908",
+   "source": "C. H. Claudy, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Selfridge became the first person to die in an airplane crash. Orville was badly hurt, but he *survived*.",
+   "lines": [
+    "The first",
+    "*fatal crash*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "stat",
+   "say": "The next summer, they finished the Army's tests. Wikipedia says the Army paid them |twenty five thousand dollars, plus a bonus for every mile an hour over *forty*.",
+   "kicker": "The Army contract",
+   "value": 25000,
+   "prefix": "$",
+   "label": "plus a bonus for speed",
+   "tone": "gold",
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the story took a sad turn. |Chapter five. |The *legacy*.",
+   "number": 5,
+   "title": "The Legacy",
+   "line": "*1912 to today*"
+  },
+  {
+   "type": "photo",
+   "say": "In May nineteen twelve, Wilbur got sick. It was typhoid fever. Wikipedia says he died at home in Dayton, at forty five. These are the crowds outside his *funeral*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright_funeral_-_crowds_outside_1st_Presbyterian_church,_Dayton_LCCN2001704183.jpg",
+   "caption": "Crowds at Wilbur's funeral, Dayton, 1912",
+   "source": "Bain Collection, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Orville lived on for decades. He'd outlive his brother by almost thirty six years. Here they are together, in their derby hats, years earlier. Two brothers who did almost everything *together*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Orville_and_Wilbur_Wright,_full_length_portrait,_standing,_wearing_derbies_LCCN2016649438.jpg",
+   "caption": "Orville and Wilbur Wright",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then came a long fight with the Smithsonian, which wouldn't call the Flyer the first real airplane. So Wikipedia says Orville shipped it off to a museum in London, in nineteen twenty *eight*.",
+   "lines": [
+    "Shipped",
+    "*to London*"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "stat",
+   "say": "The Smithsonian finally backed down in nineteen forty two. But the Flyer didn't come home until after the war. And by then, Orville was gone. He died in January nineteen forty eight, at |seventy *six*.",
+   "kicker": "Orville, 1871 to 1948",
+   "value": 76,
+   "label": "he didn't see it come home",
+   "tone": "ink",
+   "source": "Wikipedia, Wright brothers and Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "card",
+   "say": "Later that year, Wikipedia says, the Smithsonian bought the Flyer for one dollar. One dollar, for the first airplane. That's quite a *bargain*.",
+   "lines": [
+    "For",
+    "*one dollar*"
+   ],
+   "source": "Wikipedia, Wright brothers"
+  },
+  {
+   "type": "photo",
+   "say": "It went on display in Washington on December seventeenth, nineteen forty eight. Forty five years to the day after it *flew*.",
+   "item": "https://commons.wikimedia.org/wiki/File:•_The_original_1903_Wright_Flyer_on_display_inside_'The_Wright_Brothers_&_The_Invention_of_the_Aerial_Age'_exhibition_gallery_at_the_Smithsonian_National_Air_and_Space_Museum,_Washington,_D.C._(1st_August_2015).jpg",
+   "caption": "The 1903 Flyer at the Smithsonian today",
+   "source": "Vintage Fan 5678, CC BY 4.0"
+  },
+  {
+   "type": "list",
+   "say": "And the Flyer kept traveling. |In nineteen twenty eight, it went to London. |In nineteen sixty nine, Neil Armstrong took pieces of it to the Moon. |And in twenty twenty one, a scrap of its wing went to *Mars*.",
+   "title": "Where the Flyer went",
+   "points": [
+    "London, 1928",
+    "The Moon, 1969",
+    "Mars, 2021"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "card",
+   "say": "Ingenuity made the first controlled flight on another planet. And a little piece of a bike shop in Dayton went along for the *ride*.",
+   "lines": [
+    "A piece of Dayton",
+    "*on Mars*"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you sit by an airplane window, think about that beach. Two brothers from a bike shop, a coin toss, and twelve *seconds*.",
+   "lines": [
+    "Twelve seconds",
+    "*on a beach*"
+   ],
+   "source": "Wikipedia, Wright Flyer"
+  }
+ ]
+}
