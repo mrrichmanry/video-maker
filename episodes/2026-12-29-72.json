@@ -1,0 +1,475 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "number",
+ "title": "The Atlantic Cable: Two Weeks to Two Minutes",
+ "description": "The story of the transatlantic telegraph cable: Cyrus Field and the Atlantic Telegraph Company, the failed attempt of 1857, the short life of the 1858 cable and Queen Victoria's message to President Buchanan, the giant ship Great Eastern, the cable lost in 1865, and the success of 1866 at Heart's Content, Newfoundland, when news across the ocean went from two weeks to two minutes. Figures from Wikipedia, attributed. Paintings by Robert Dudley and other public domain images, credited.",
+ "tags": [
+  "Atlantic cable",
+  "transatlantic telegraph",
+  "Cyrus Field",
+  "Great Eastern",
+  "1866",
+  "telegraph history",
+  "Heart's Content",
+  "Victorian engineering",
+  "communication history",
+  "history"
+ ],
+ "thumb": [
+  "2 WEEKS",
+  "*TO 2 MINUTES*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff",
+ "links": [
+  {
+   "name": "Wikipedia: Transatlantic telegraph cable",
+   "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+  },
+  {
+   "name": "Wikipedia: Cyrus West Field",
+   "url": "https://en.wikipedia.org/wiki/Cyrus_West_Field"
+  },
+  {
+   "name": "Wikipedia: SS Great Eastern",
+   "url": "https://en.wikipedia.org/wiki/SS_Great_Eastern"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Before eighteen sixty six, news between Europe and America moved by ship. It took about |two weeks. After, Wikipedia says, people had a slogan for what changed. Two weeks to two *minutes*.",
+   "kicker": "News across the ocean",
+   "value": 2,
+   "suffix": " weeks",
+   "label": "before the cable",
+   "tone": "red",
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "What changed it? A wire. That's it. A cable, laid across the bottom of the Atlantic Ocean, by this ship, the Great Eastern, in a painting by Henry *Clifford*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff",
+   "caption": "The Great Eastern laying the Atlantic cable",
+   "source": "Henry Clifford, Royal Museums Greenwich, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It took years of tries, a cable lost at the bottom of the sea, and a man who just wouldn't quit. And the first time it worked, it barely *worked*.",
+   "lines": [
+    "Years of tries,",
+    "*one stubborn man*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the transatlantic telegraph cable. The wire that tied two continents together, and the people who kept dropping it into the sea until it finally *stuck*.",
+   "text": "The Atlantic Cable: Two Weeks to Two Minutes",
+   "line": "1857 to 1866"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with an American businessman and a very big idea. |Chapter one. |The *dreamer*.",
+   "number": 1,
+   "title": "The Dreamer",
+   "line": "*Cyrus Field*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Cyrus West Field, photographed by Napoleon Sarony. He was an American businessman, and Wikipedia says he's the one who pushed the whole project forward. He just couldn't let this idea *go*.",
+   "item": "https://commons.wikimedia.org/wiki/File:CyrusField4.jpg",
+   "caption": "Cyrus West Field",
+   "source": "Napoleon Sarony, public domain"
+  },
+  {
+   "type": "card",
+   "say": "In October eighteen fifty six, Wikipedia says, the Atlantic Telegraph Company was formed, with Field as its vice president. He put up about a quarter of the money himself. That's how sure he *was*.",
+   "lines": [
+    "A quarter",
+    "*of the money*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "stat",
+   "say": "And he didn't sit still. Wikipedia says that over the course of the project, Field crossed the Atlantic |fifty six *times*.",
+   "kicker": "Atlantic crossings",
+   "value": 56,
+   "label": "during the cable project",
+   "tone": "teal",
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "Here he is again, with a globe, in a portrait credited to the studio of Mathew Brady. It isn't a subtle picture, is it? He knew exactly what he wanted people to *see*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Cyrus_West_Field,_attributed_to_Mathew_B._Brady,_c._1860,_salted_paper_print,_from_the_National_Portrait_Gallery_-_NPG-8000728C_2.jpg",
+   "caption": "Cyrus Field with a globe, about 1860",
+   "source": "Mathew Brady studio, National Portrait Gallery, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "The first tries didn't go well. Not even close. |Chapter two. |The *failures*.",
+   "number": 2,
+   "title": "The Failures",
+   "line": "*1857 and 1858*"
+  },
+  {
+   "type": "card",
+   "say": "On August fifth, eighteen fifty seven, two warships started laying cable off the coast of Ireland. The British ship Agamemnon, and the American ship *Niagara*.",
+   "lines": [
+    "Agamemnon",
+    "*and Niagara*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "stat",
+   "say": "And they'd have a lot of cable to lay. Wikipedia says Field ordered about |twenty five hundred nautical miles of it. That's about twenty nine hundred regular *miles*.",
+   "kicker": "Cable ordered",
+   "value": 2500,
+   "suffix": " nmi",
+   "label": "about 2,900 miles",
+   "tone": "teal",
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "stat",
+   "say": "The cable broke on the very first day. So they fixed it. Then it broke again, over water more than ten thousand feet deep. Wikipedia says about |three hundred miles of cable were lost, and they gave up for the *year*.",
+   "kicker": "Cable lost in 1857",
+   "value": 300,
+   "suffix": " mi",
+   "label": "about, at the bottom of the sea",
+   "tone": "red",
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen fifty eight, they tried again. And this time? It worked. Test messages started on August tenth, and the first official message went through on August *sixteenth*.",
+   "lines": [
+    "It",
+    "*worked*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "card",
+   "say": "The first official message was ninety eight words long, from Queen Victoria to President James Buchanan. And Buchanan wrote back that the cable was, in his words, a triumph more *glorious*.",
+   "lines": [
+    "From the Queen",
+    "*to the President*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "quote",
+   "say": "A bond of perpetual peace and friendship.",
+   "text": "A bond of perpetual peace and friendship.",
+   "by": "President James Buchanan, on the 1858 cable",
+   "reader": "man",
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "stat",
+   "say": "There was a catch, though. It was painfully slow. Wikipedia says the eighteen fifty eight cable sent about one character every |two minutes. That's roughly a tenth of a word per *minute*.",
+   "kicker": "Minutes per letter, 1858",
+   "value": 2,
+   "label": "about 0.1 words a minute",
+   "tone": "ink",
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "card",
+   "say": "New York didn't care. It went wild anyway. Wikipedia says there was a one hundred gun salute and a parade. A fireworks show on September first even set a hall on *fire*.",
+   "lines": [
+    "Fireworks,",
+    "*and a fire*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "card",
+   "say": "And then, just like that, the cable died. Wikipedia says the insulation got worse for days, and an engineer named Wildman Whitehouse tried to push it with as much as two thousand volts. It carried seven hundred thirty two messages, and then it went *silent*.",
+   "lines": [
+    "Then it",
+    "*went silent*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "There was a better way, and a scientist on the company's board had it. William Thomson, later Lord Kelvin, built what's called a mirror galvanometer. Wikipedia says it could pick up the faint signals at the end of a long *cable*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Thompson_mirror_galvanometer_use.png",
+   "caption": "How a mirror galvanometer was read",
+   "source": "Norman Schneider and Silvanus Thompson, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Whitehouse was fired. But Wikipedia notes that bad manufacturing, storage and handling might have killed the cable anyway. Either way, it didn't matter much. America and Europe were back to waiting on *ships*.",
+   "lines": [
+    "Back to",
+    "*ships*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "chapter",
+   "say": "It'd be seven years before they tried again. And they'd need a much bigger ship. |Chapter three. |The *giant*.",
+   "number": 3,
+   "title": "The Giant",
+   "line": "*The Great Eastern*"
+  },
+  {
+   "type": "photo",
+   "say": "This was the Great Eastern, photographed in eighteen sixty six. Wikipedia says it sailed under Captain Sir James Anderson. And for the next try, it would carry the cable all by *itself*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Great_Eastern_1866.jpg",
+   "caption": "The Great Eastern, 1866",
+   "source": "Probably Robert Edward Holloway, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "The cable was coiled into huge tanks inside the ship. This painting by Robert Dudley shows the Prince of Wales visiting while the crew coiled it in, in May eighteen sixty *five*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Coiling_the_Cable_in_the_After-tank_on_Board_the_Great_Eastern_at_Sheerness-_Visit_of_H.R.H._the_Prince_of_Wales_on_May_23rd,_1865_MET_DP801247.jpg",
+   "caption": "Coiling the cable, May 1865",
+   "source": "Robert Charles Dudley, Metropolitan Museum of Art, CC0"
+  },
+  {
+   "type": "card",
+   "say": "And the cable itself was new. Wikipedia says the eighteen sixty five cable was made at Hay Mills in Birmingham, England. It's easy to forget that somebody had to make all that wire before anybody could lay *it*.",
+   "lines": [
+    "Made in",
+    "*Birmingham*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the machinery that paid it out, over the back of the ship, a little at a time. It had to keep the cable moving steadily, mile after *mile*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Cable_Laying_Machinery_on_SS_'Great_Eastern'.jpg",
+   "caption": "Cable laying machinery on the Great Eastern",
+   "source": "Public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Robert Dudley made a whole series of paintings of the voyage. Here, crewmen splice the cable after the first accident, on July twenty fifth, eighteen sixty *five*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Splicing_the_Cable_(after_the_First_Accident)_on_Board_the_Great_Eastern,_July_25th,_1865_MET_DP801256.jpg",
+   "caption": "Splicing the cable, July 25, 1865",
+   "source": "Robert Charles Dudley, Metropolitan Museum of Art, CC0"
+  },
+  {
+   "type": "card",
+   "say": "Then, on August second, Wikipedia says, after more than a thousand nautical miles of cable had gone out, it snapped near the back of the ship. And the end slid down into the sea. Gone. Just like *that*.",
+   "lines": [
+    "It",
+    "*snapped*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "This is the moment after, in Dudley's painting. The cable broken and lost, and the crew getting ready to grapple for it, dragging hooks along the bottom of the *ocean*.",
+   "item": "https://commons.wikimedia.org/wiki/File:In_the_Bows_of_the_Great_Eastern-_The_Cable_Broken_and_Lost,_Preparing_to_Grapple,_August_2nd,_1865_MET_DP801245.jpg",
+   "caption": "The cable broken and lost, August 2, 1865",
+   "source": "Robert Charles Dudley, Metropolitan Museum of Art, CC0"
+  },
+  {
+   "type": "photo",
+   "say": "And this print shows one more attempt at grappling, on September seventh, eighteen sixty five. Hooks on long lines, dragged blind along the bottom of the *ocean*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Recovery_of_Cable_on_Great_Eastern_Final_Attempt_at_Grappling_Sept_7th_1865_RMG_PU6757.jpg",
+   "caption": "Grappling for the cable, September 1865",
+   "source": "Royal Museums Greenwich, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But the cable was about two and a half miles down. That year, they just couldn't bring it back *up*.",
+   "lines": [
+    "Two miles",
+    "*down*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "chapter",
+   "say": "So they came back. One more time. |Chapter four. |The *connection*.",
+   "number": 4,
+   "title": "The Connection",
+   "line": "*1866*"
+  },
+  {
+   "type": "card",
+   "say": "On July thirteenth, eighteen sixty six, the Great Eastern started paying out cable again. There was bad weather. There was fog. It kept going *anyway*.",
+   "lines": [
+    "One more",
+    "*time*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the deck in eighteen sixty six, with the trough the cable ran through, painted by Dudley. Every mile of it went through here, on its way to the *bottom*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Deck_of_the_Great_Eastern,_the_Cable_Trough,_etc.,_1866_MET_DP820957.jpg",
+   "caption": "The deck and cable trough, 1866",
+   "source": "Robert Charles Dudley, Metropolitan Museum of Art, CC0"
+  },
+  {
+   "type": "card",
+   "say": "And on July twenty seventh, the ship reached Heart's Content, Newfoundland. Wikipedia says the line went into service that same *day*.",
+   "lines": [
+    "Heart's Content,",
+    "*Newfoundland*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "quote",
+   "say": "Perfect communication established between England and America.",
+   "text": "Perfect communication established between England and America.",
+   "by": "Daniel Gooch, in a message to Lord Stanley, 1866",
+   "reader": "man",
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "card",
+   "say": "Then they did something even better. They went back out, found the lost eighteen sixty five cable, and pulled it up from the bottom of the *sea*.",
+   "lines": [
+    "They found",
+    "*the lost one*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the ship's first officer, Robert Halpin, guided the search to the right spot. And it took twenty six hours to bring the cable *aboard*.",
+   "lines": [
+    "26 hours",
+    "*to haul it up*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the machinery in the stern of the Great Eastern, from another of Dudley's paintings. The same machines that let the cable out now had to handle it coming *back*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Paying-out_Machinery_in_the_Stern_of_the_Great_Eastern_MET_DP801261.jpg",
+   "caption": "The paying-out machinery in the stern",
+   "source": "Robert Charles Dudley, Metropolitan Museum of Art, CC0"
+  },
+  {
+   "type": "card",
+   "say": "They spliced it to new cable and landed it at Heart's Content on September seventh. Now there were two working lines across the Atlantic. Not one. *Two*.",
+   "lines": [
+    "Two lines,",
+    "*not one*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "card",
+   "say": "Thomson wasn't done, either. He'd come up with something new for eighteen sixty six. Wikipedia says he invented the syphon recorder, a machine that could actually print the messages as they *arrived*.",
+   "lines": [
+    "It could",
+    "*print*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "bars",
+   "say": "And the new cable was a lot faster, in words per minute. |The eighteen fifty eight cable managed about one tenth of a word. |The eighteen sixty six cable did about *eight*.",
+   "title": "Cable speed, in words per minute",
+   "items": [
+    {
+     "label": "The 1858 cable",
+     "value": 0.1,
+     "tone": "ink"
+    },
+    {
+     "label": "The 1866 cable",
+     "value": 8,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "People didn't hold back. They called it the eighth wonder of the world. And they weren't kidding. That's the title of this print from eighteen sixty six, in the Library of *Congress*.",
+   "item": "https://www.loc.gov/item/93510355/",
+   "caption": "The Eighth Wonder of the World, 1866",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this illustration from Harper's Weekly in eighteen sixty six called the cable men the girdlers of the earth. As in, the men who'd put a belt around the *world*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Girdlers_of_the_earth_-_The_Atlantic_Cable_laid_-_Harper's_weekly_(1866).jpg",
+   "caption": "The Girdlers of the Earth, 1866",
+   "source": "Edward Forbes, Harper's Weekly, public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the whole story, from Wikipedia. |Eighteen fifty seven, the first try fails. |Eighteen fifty eight, it works for a few weeks. |Eighteen sixty five, the cable snaps. |And eighteen sixty six, it finally *holds*.",
+   "title": "Five years of trying",
+   "events": [
+    {
+     "year": "1857",
+     "text": "First try fails"
+    },
+    {
+     "year": "1858",
+     "text": "Works, then dies"
+    },
+    {
+     "year": "1865",
+     "text": "The cable snaps"
+    },
+    {
+     "year": "1866",
+     "text": "It finally holds"
+    }
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "And more cables followed. This photo shows men hauling a French Atlantic cable up the beach at Duxbury, Massachusetts, in eighteen sixty *nine*.",
+   "item": "https://www.loc.gov/item/2018654426/",
+   "caption": "Landing a French cable at Duxbury, 1869",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia says more lines were laid between Ireland and Newfoundland in |eighteen seventy three. |Eighteen seventy four. |Eighteen eighty. |And eighteen ninety four. By nineteen hundred, British, French, German and American cables all linked Europe and North *America*.",
+   "title": "More cables followed",
+   "points": [
+    "1873",
+    "1874",
+    "1880",
+    "1894"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "card",
+   "say": "And in nineteen fifty six, a cable called TAT one became the first transatlantic cable with repeaters. It carried telephone calls. So now a phone call could travel along the bottom of the ocean. That's a long way from one letter every two *minutes*.",
+   "lines": [
+    "Then came",
+    "*voices*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  },
+  {
+   "type": "photo",
+   "say": "Congress gave Cyrus Field a gold medal for the work. Here it is. Wikipedia notes he paid for a quarter of the first company out of his own *pocket*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Congressional_Medal_to_Cyrus_W._Field,_obverse.jpg",
+   "caption": "The Congressional medal for Cyrus Field",
+   "source": "William Barber and Charles E. Barber, CC0"
+  },
+  {
+   "type": "card",
+   "say": "Today, the internet runs on cables at the bottom of the ocean too. Every video call across the Atlantic owes something to a stubborn businessman, and a ship that kept dropping wire into the *sea*.",
+   "lines": [
+    "It started",
+    "*with a wire*"
+   ],
+   "source": "Wikipedia, Transatlantic telegraph cable"
+  }
+ ]
+}
