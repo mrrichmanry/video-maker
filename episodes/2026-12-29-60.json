@@ -1,0 +1,524 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "scene",
+ "title": "The Johnstown Flood: The Dam, the Club and the Wall of Water",
+ "description": "The story of the Johnstown Flood of May 31, 1889: the South Fork Fishing and Hunting Club and the changes made to its dam, the record rain, the warnings that never arrived, the wall of water that killed 2,208 people, the fire at the stone bridge, Clara Barton and the American Red Cross, and why the survivors were never paid. Figures from Wikipedia, attributed. Public domain photos, credited.",
+ "tags": [
+  "Johnstown Flood",
+  "1889",
+  "South Fork Dam",
+  "Clara Barton",
+  "American Red Cross",
+  "Pennsylvania history",
+  "disaster history",
+  "Henry Clay Frick",
+  "American history",
+  "flood"
+ ],
+ "thumb": [
+  "2,208 LIVES",
+  "*ONE DAM*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Johnstown_Tree_in_House.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Johnstown Flood",
+   "url": "https://en.wikipedia.org/wiki/Johnstown_Flood"
+  },
+  {
+   "name": "National Park Service: Johnstown Flood National Memorial",
+   "url": "https://www.nps.gov/jofl/"
+  },
+  {
+   "name": "Library of Congress: Johnstown Flood photographs",
+   "url": "https://www.loc.gov/pictures/search/?q=Johnstown%20flood%201889"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Look at this house. There's a whole tree sticking out of it, driven straight through the wall. This was Johnstown, Pennsylvania, in the summer of eighteen eighty *nine*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Johnstown_Tree_in_House.jpg",
+   "caption": "A tree driven through a house, Johnstown, 1889",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "It's Friday afternoon, May thirty first. It's been raining hard since the night before, harder than most people there could remember. And fourteen miles up the valley, an old earth dam is about to *give*.",
+   "lines": [
+    "Friday,",
+    "*May 31, 1889*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "stat",
+   "say": "When it did, a wall of water came down the valley and hit the town. Wikipedia says the flood killed |two thousand two hundred eight *people*.",
+   "kicker": "Lives lost",
+   "value": 2208,
+   "label": "first counted as 2,209",
+   "tone": "red",
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Johnstown Flood, and the rich men's lake that caused *it*.",
+   "text": "The Johnstown Flood: The Dam, the Club and the Wall of Water",
+   "line": "May 31, 1889"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a lake, and a very exclusive club. |Chapter one. |The *club*.",
+   "number": 1,
+   "title": "The Club",
+   "line": "*South Fork, Pennsylvania*"
+  },
+  {
+   "type": "card",
+   "say": "The dam itself was old. Wikipedia says the state of Pennsylvania built it for its canal system, and finished it in the eighteen fifties. Then the railroads came, the canal wasn't needed, and the lake changed hands a few *times*.",
+   "lines": [
+    "Built for",
+    "*a canal*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "Up in the hills above Johnstown sat a reservoir called Lake Conemaugh, held back by the South Fork Dam. And on its shore was a private resort called the South Fork Fishing and Hunting *Club*.",
+   "lines": [
+    "The South Fork",
+    "*Fishing and Hunting Club*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the dam and the clubhouse, in an old photo. Wikipedia says the club grew to more than fifty wealthy steel, coal and railroad men from Pittsburgh. Its list of members includes Andrew Carnegie and Andrew *Mellon*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Johnstown_flood,_(Pennsylvania),_South_Fork_Dam_and_club_house_LCCN2002697295.jpg",
+   "caption": "The South Fork Dam and clubhouse",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The group that bought the lake was led by Benjamin Ruff and Henry Clay Frick. Frick was one of the biggest names in American steel. They were some of the richest men in the *country*.",
+   "lines": [
+    "Frick",
+    "*and friends*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "And the club changed the dam to suit the resort. They wanted a road across the top, wide enough for carriages. And they wanted to keep their fish in the *lake*.",
+   "lines": [
+    "Changed",
+    "*for the resort*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "list",
+   "say": "|Wikipedia says workers lowered the dam by three feet, from seventy two feet high. |The relief pipes and valves that could drain water weren't replaced. |And a twenty sixteen study says the changes cut the dam's safe discharge capacity in *half*.",
+   "title": "What the club changed",
+   "points": [
+    "Lowered the top by 3 feet",
+    "Didn't replace the drain pipes",
+    "Halved its safe capacity"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "In plain words, the dam had less room on top, and no good way to let water out in an emergency. As long as it didn't rain too hard, nobody'd *notice*.",
+   "lines": [
+    "Less room,",
+    "*no way out*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "chapter",
+   "say": "Then it rained like nobody had seen in years. |Chapter two. |The *dam*.",
+   "number": 2,
+   "title": "The Dam",
+   "line": "*May 30 and 31*"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the Army Signal Corps estimated that |six to ten inches of rain fell in just twenty four *hours*.",
+   "kicker": "Rain in 24 hours",
+   "value": 10,
+   "suffix": " in",
+   "label": "estimated 6 to 10 inches",
+   "tone": "red",
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "The lake rose and rose. Men up at the dam tried to dig a new spillway and pile more dirt on top. It wasn't *enough*.",
+   "lines": [
+    "It wasn't",
+    "*enough*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "There were warnings. Wikipedia says that under orders from the club's president, Elias Unger, a man named John Parke sent warnings down the line by telegraph, twice. They never reached the people in charge in *Johnstown*.",
+   "lines": [
+    "The warnings",
+    "*never arrived*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "And then, between two fifty and two fifty five that afternoon, the South Fork Dam broke. This is what it looked like *afterward*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dam,_south_fork,_after_Johnstown_flood,_Pennsylvania_LCCN92509937.jpg",
+   "caption": "The broken South Fork Dam",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the lake was holding |three point eight billion gallons of water. And it's all coming loose at *once*.",
+   "kicker": "Water in Lake Conemaugh",
+   "value": 3.8,
+   "decimals": 1,
+   "suffix": "B gal",
+   "label": "about 14.5 million cubic meters",
+   "tone": "red",
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the valley it came down, photographed after the flood. Fourteen miles of river, with small towns all along *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:View_taken_looking_up_the_Conemaugh_Valley,_Johnstown_Flood,_May_31st,_1889_LCCN2002707061.jpg",
+   "caption": "Looking up the Conemaugh Valley",
+   "source": "Ernest Walter Histed, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "On the way down it went through small places like South Fork, Mineral Point and Woodvale. They got hit first, and there was almost no time to *run*.",
+   "lines": [
+    "The towns",
+    "*in the way*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the water reached the town. |Chapter three. |The *wave*.",
+   "number": 3,
+   "title": "The Wave",
+   "line": "*Johnstown*"
+  },
+  {
+   "type": "card",
+   "say": "Johnstown was a busy steel town, home to the Cambria Iron Company. Thousands of working families lived down on low ground, right where two rivers *meet*.",
+   "lines": [
+    "A steel town",
+    "*on low ground*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how fast and how high it was, from Wikipedia. |The wall of water moved at about forty miles an hour. |And in places, it stood sixty feet *tall*.",
+   "title": "The wall of water",
+   "items": [
+    {
+     "label": "Speed, mph",
+     "value": 40,
+     "tone": "ink"
+    },
+    {
+     "label": "Height in places, ft",
+     "value": 60,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "It picked up everything in its path. Trees, houses, railroad cars. By the time it reached Johnstown, it wasn't just water. It was a moving pile of *wreckage*.",
+   "lines": [
+    "A moving pile",
+    "*of wreckage*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Look at this. These are Pullman railroad cars and locomotives at Conemaugh, tossed around like *toys*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wreck_of_Pullman_cars_and_engines_at_Conemaugh,_Johnstown_Flood,_May_31st,_1889_LCCN2008675502.jpg",
+   "caption": "Wrecked Pullman cars and engines at Conemaugh",
+   "source": "Ernest Walter Histed, Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the water reached Johnstown |fifty seven minutes after the dam broke. Just under an *hour*.",
+   "kicker": "From dam to town",
+   "value": 57,
+   "suffix": " min",
+   "label": "after the dam collapsed",
+   "tone": "red",
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Nobody had a camera on the wave itself. So artists back east tried to show it. This print is called The Great Conemaugh Valley Disaster. People clinging to roofs, and the water all *around* them.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Great_Conemaugh_Valley_Disaster.jpg",
+   "caption": "The Great Conemaugh Valley Disaster, a print",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "And then something even worse happened, downtown, at a big stone railroad bridge. The bridge held. And all that wreckage piled up against *it*.",
+   "lines": [
+    "The bridge",
+    "*held*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "This is the pile at the stone bridge after the flood. Houses, trees, timber, all jammed together. And there were still people trapped *inside*, some of them alive.",
+   "item": "https://commons.wikimedia.org/wiki/File:Debris_at_P.R.R._stone_bridge,_Johnstown_Flood,_May_31st,_1889_LCCN2002707085.jpg",
+   "caption": "Debris at the stone bridge",
+   "source": "Ernest Walter Histed, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then the pile caught fire. Wikipedia says at least eighty people died in the fire at the bridge, and it burned for three *days*.",
+   "lines": [
+    "It burned",
+    "*for three days*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "This old stereo view shows the burning debris at the stone bridge, seen from the stairs up Prospect *Hill*.",
+   "item": "https://commons.wikimedia.org/wiki/File:A_view_of_the_burning_debris_at_the_Stone_Bridge_from_stairway_to_Prospect_Hill,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+   "caption": "Burning debris at the stone bridge",
+   "source": "Robert N. Dennis collection, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "When the water went down, the world saw what was left. |Chapter four. |The *aftermath*.",
+   "number": 4,
+   "title": "The Aftermath",
+   "line": "*June 1889 and after*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Main Street, after the flood. Buildings smashed, streets buried in *wreckage*.",
+   "item": "https://commons.wikimedia.org/wiki/File:After_the_Flood_at_Johnstown_--_Main_Street.jpg",
+   "caption": "Main Street after the flood",
+   "source": "Francis Schell and Thomas Hogan, public domain"
+  },
+  {
+   "type": "card",
+   "say": "When the water finally drained away, people walked out into a town they didn't recognize. Streets were gone. Whole blocks were just piles of broken *lumber*.",
+   "lines": [
+    "A town",
+    "*they didn't recognize*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "And this is a wider view of the debris across the town. It goes on for *blocks*, and it doesn't stop.",
+   "item": "https://commons.wikimedia.org/wiki/File:Johnstown_Flood_-_general_view_of_debris_cph.3b08649.jpg",
+   "caption": "A general view of the debris",
+   "source": "Langill & Darling, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This one looks down Main Street again, with people standing on what's left of the road. Some of them are probably looking for family. The photo doesn't *say*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Johnstown_Flood_-_Looking_down_Main_St_cph.3b08647.jpg",
+   "caption": "Looking down Main Street",
+   "source": "Langill & Darling, Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Some of the numbers are hard to read. Wikipedia says |ninety nine whole families died in the flood. Among the dead were three hundred ninety six *children*.",
+   "kicker": "Families wiped out",
+   "value": 99,
+   "label": "and 396 children died",
+   "tone": "red",
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "And this is one more of Histed's photos, looking across the wrecked houses toward Kernville, another part of *town*.",
+   "item": "https://commons.wikimedia.org/wiki/File:View_of_wrecked_houses,_looking_towards_Kernville,_Johnstown_Flood,_May_31st,_1889_LCCN98509561.jpg",
+   "caption": "Wrecked houses toward Kernville",
+   "source": "Ernest Walter Histed, Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia puts the damage at |seventeen million dollars. That's about five hundred thirty six million in today's *dollars*.",
+   "kicker": "Damage, 1889",
+   "value": 17,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "about $536 million today",
+   "tone": "ink",
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Help started coming from everywhere. A temporary pontoon bridge went across the Conemaugh River, so people could get from one side to the *other*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Pontoon_bridge_across_Conemaugh_river,_Johnstown_Flood,_May_31st,_1889_LCCN2002707086.jpg",
+   "caption": "A pontoon bridge across the Conemaugh",
+   "source": "Ernest Walter Histed, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And then she arrived. Clara Barton, who'd founded the American Red Cross. Wikipedia says she got to Johnstown on June fifth, eighteen eighty *nine*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Clara_Barton,_1821-1912_LCCN2004672149.jpg",
+   "caption": "Clara Barton",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It was one of the young American Red Cross's first big relief efforts. And Wikipedia says Barton didn't leave Johnstown for more than five *months*.",
+   "lines": [
+    "More than",
+    "*five months*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "This photo shows the Red Cross arriving in Johnstown. Tents, supplies, and people getting ready to *work*.",
+   "item": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_(ARC)_arrives_in_Johnstown,_Clara_Barton_National_Historic_Park,_1889._(6b5b6612444240bebb04331d820865a6).jpg",
+   "caption": "The Red Cross arrives in Johnstown, 1889",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And people lined up for food and supplies. This one is labeled going for rations. Survivors with baskets, waiting their *turn*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Going_for_rations_-_Johnstown_flood_1889_(6724242385).jpg",
+   "caption": "Going for rations, Johnstown, 1889",
+   "source": "William Creswell, CC BY 2.0"
+  },
+  {
+   "type": "card",
+   "say": "Money, food and clothing came in from all over the country. It was one of the first times so many Americans pitched in to help a town they'd never *seen*.",
+   "lines": [
+    "Help from",
+    "*everywhere*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "This one is labeled disaster relief. A crowd fills the street, and everyone seems to be waiting on *something*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Johnstown_Flood_-_disaster_relief_cph.3b08645.jpg",
+   "caption": "Disaster relief, Johnstown, 1889",
+   "source": "Langill & Darling, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the question everyone was asking. |Chapter five. |Who was to *blame*?",
+   "number": 5,
+   "title": "Who Was to Blame?",
+   "line": "*The courts*"
+  },
+  {
+   "type": "card",
+   "say": "The people of Johnstown blamed the club. The club had changed the dam, and its members had used the lake. Surely somebody would have to *pay*.",
+   "lines": [
+    "Surely someone",
+    "*would pay*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "The club had good lawyers. Wikipedia says they argued the flood was an act of God. Something no one could have stopped, and no one could be blamed *for*.",
+   "lines": [
+    "An act",
+    "*of God*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "stat",
+   "say": "And it worked. Wikipedia says the survivors got |zero dollars in legal compensation. Not by the club, and not by its *members*.",
+   "kicker": "Legal compensation paid",
+   "value": 0,
+   "prefix": "$",
+   "label": "to the survivors",
+   "tone": "red",
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "But the flood did change the law. Wikipedia says that in the eighteen nineties, American state courts began to adopt a British rule from a case called Rylands versus *Fletcher*.",
+   "lines": [
+    "Rylands",
+    "*versus Fletcher*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "The rule says that if you keep something dangerous on your land, like a big pool of water, and it escapes and does damage, you pay. Even if you weren't careless. Lawyers call that strict *liability*.",
+   "lines": [
+    "Strict",
+    "*liability*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "timeline",
+   "say": "So here's the whole life of that dam, in three steps. |The state finished it in the eighteen fifties, for a canal. |It broke in eighteen eighty nine, under the club. |And in the eighteen nineties, the courts started to change the *rules*.",
+   "title": "The life of the South Fork Dam",
+   "events": [
+    {
+     "year": "1850s",
+     "text": "Built for a canal"
+    },
+    {
+     "year": "1889",
+     "text": "It breaks"
+    },
+    {
+     "year": "1890s",
+     "text": "Courts change the rules"
+    }
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Today, the dam site is part of the Johnstown Flood National Memorial, run by the National Park Service. You can walk along what's left of the old *dam*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Views_at_Johnstown_Flood_National_Memorial,_Pennsylvania_(bce06985-e69a-465b-9467-92e53bb8345c).jpg",
+   "caption": "The Johnstown Flood National Memorial",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And Johnstown rebuilt. It's flooded again since, in nineteen thirty six and in nineteen seventy seven. But eighteen eighty nine is the one people still *remember*.",
+   "lines": [
+    "Johnstown",
+    "*rebuilt*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you drive past a quiet lake behind an old dam, think about Johnstown. A rich men's lake, a few changes nobody checked, and one very wet afternoon. That's all it *took*. And it's worth remembering.",
+   "lines": [
+    "That's all",
+    "*it took*"
+   ],
+   "source": "Wikipedia, Johnstown Flood"
+  }
+ ]
+}
