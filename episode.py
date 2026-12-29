@@ -301,6 +301,13 @@ def check_episode(ep):
             out.append("the hook before the title is over 95 words, keep it under about 30 seconds")
     elif any(s.get("type") == "title" for s in sc):
         out.append("title scenes are for the clean style")
+    if not out:
+        try:
+            n = len(upload_text(ep)) - len(ep["title"])
+            if n > 4800:  # chapter times grow by a few characters once real, so keep room under YouTube's 5,000
+                out.append(f"description and credits come to about {n} characters, keep them under 4,800: use fewer photos or a shorter description")
+        except Exception as e:
+            out.append(f"description could not be built: {e}")
     if out:
         return out
     text = " ".join(make.bare(s["say"])[0] for s in sc if s["type"] != "quote")
@@ -650,10 +657,18 @@ def measure(f):
 def papers(ep, name, d):
     """thumbnail and upload text"""
     make.thumbnail(ep, d / "t.png"); Image.open(d / "t.png").convert("RGB").save(d / f"{name}.jpg", quality=92); (d / "t.png").unlink()  # YouTube takes thumbnails up to 2 MB
-    times = "\n".join(["0:00 Intro"] + [f"{int(s['start'] // 60)}:{int(s['start'] % 60):02} {s['title']}" for s in ep["scenes"] if s["type"] == "chapter"])
+    text = upload_text(ep)
+    if len(text) - len(ep["title"]) > 5000:
+        raise SystemExit("description and credits are over the 5,000 characters YouTube allows")
+    (d / "upload.txt").write_text(f"{text}\n\n----- tags -----\n{', '.join(ep['tags'])}\n", encoding="utf-8")
+
+
+def upload_text(ep):
+    """the YouTube description; check_episode calls it before rendering, when scene start times are still unknown"""
+    times = "\n".join(["0:00 Intro"] + [f"{int(s.get('start', 0) // 60)}:{int(s.get('start', 0) % 60):02} {s['title']}" for s in ep["scenes"] if s["type"] == "chapter"])
     known = index(); items = list(dict.fromkeys([s["item"] for s in ep["scenes"] if s["type"] == "photo"] + [ep["thumb_item"]]))
-    credits = "\n".join(sorted(i for i in items if not COMMONS.match(i))) + "".join(f"\n{known.get(keyof(i), {}).get('title', '')}: {known.get(keyof(i), {}).get('credit', '')}, via Wikimedia Commons, {i}" for i in items if COMMONS.match(i))
-    where = "Library of Congress" + (" and Wikimedia Commons (public domain or CC BY, credited below)" if any(COMMONS.match(i) for i in items) else "")
+    credits = "\n".join(sorted(i for i in items if not COMMONS.match(i))) + "".join(f"\n{known.get(keyof(i), {}).get('credit', '')}, {i}" for i in items if COMMONS.match(i))
+    where = "Library of Congress" + (" and Wikimedia Commons (public domain, CC0 or CC BY, each credited below with its Commons page)" if any(COMMONS.match(i) for i in items) else "")
     shown = list(dict.fromkeys(p.strip(" .") for s in ep["scenes"] for p in re.split(r";|\. (?=Our |Not |Area )", s.get("source") or "")))
     shown = list(dict.fromkeys(re.sub(r"^Estimate: ", "", p) for p in shown if p and not re.match(r"Our calc|Not adj|Area shows", p)))
     shown = "; ".join(p for p in shown if not any(q != p and q.startswith(p) for q in shown))  # "Time" adds nothing next to "Time, August 1984"
@@ -661,9 +676,7 @@ def papers(ep, name, d):
     maps = "Maps: Natural Earth, public domain (naturalearthdata.com). Borders are today's unless the video says otherwise.\n" if any(s["type"] in ("atlas", "front", "map") for s in ep["scenes"]) else ""
     text = (f"{ep['title']}\n\n{ep['description']}\n\n{times}\n\nSources shown in the video: {shown}\n" + (f"\nSources:\n{links}\n" if links else "")
             + f"\nPhotos: {where}, real images free to use. No AI-generated pictures are used.\n{credits.strip()}\n\n{maps}{MUSIC}\nNarration: synthetic voice.")
-    if len(text) - len(ep["title"]) > 5000:
-        raise SystemExit("description and credits are over the 5,000 characters YouTube allows")
-    (d / "upload.txt").write_text(f"{text}\n\n----- tags -----\n{', '.join(ep['tags'])}\n", encoding="utf-8")
+    return text
 
 
 def build(ep, name):
