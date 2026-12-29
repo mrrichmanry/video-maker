@@ -1,0 +1,487 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "myth",
+ "title": "The Alaska Purchase: The Myth of Seward's Folly",
+ "description": "The story of the Alaska Purchase of 1867: why Russia sold after the Crimean War, William H. Seward and Eduard de Stoeckl, the $7.2 million price, the 37 to 2 Senate vote, why the idea that everyone laughed at Seward's Folly is mostly a myth, the handover at Sitka, the gold rush and statehood in 1959. Figures from Wikipedia, attributed. Public domain photos, credited.",
+ "tags": [
+  "Alaska Purchase",
+  "Seward's Folly",
+  "1867",
+  "William H. Seward",
+  "Alaska history",
+  "Russia",
+  "Sitka",
+  "Klondike Gold Rush",
+  "Alaska statehood",
+  "American history"
+ ],
+ "thumb": [
+  "2 CENTS",
+  "*AN ACRE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Alaska_Purchase_(hi-res).jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Alaska Purchase",
+   "url": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+  },
+  {
+   "name": "National Archives: Check for the Purchase of Alaska",
+   "url": "https://www.archives.gov/education/lessons/alaska"
+  },
+  {
+   "name": "Library of Congress: Alaska Purchase",
+   "url": "https://www.loc.gov/rr/program/bib/ourdocs/Alaska.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "You've probably heard this one. In eighteen sixty seven, America bought Alaska from Russia, and everybody laughed. They called it Seward's Folly. Wikipedia says that story is mostly a *myth*.",
+   "lines": [
+    "Seward's Folly?",
+    "*Mostly a myth*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "This is the actual check. A United States Treasury warrant, made out for the purchase of Alaska. And the amount on it was a lot of money for the *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alaska_Purchase_(hi-res).jpg",
+   "caption": "The Treasury warrant for Alaska",
+   "source": "U.S. Treasury, National Archives, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the price was |seven point two million dollars. For all that land, it came to about two cents an *acre*.",
+   "kicker": "The price of Alaska",
+   "value": 7.2,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 1,
+   "label": "about 2 cents an acre",
+   "tone": "gold",
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Alaska Purchase. Why Russia sold, why America bought, and why the folly turned out to be one of the best deals the country ever *made*.",
+   "text": "The Alaska Purchase: The Myth of Seward's Folly",
+   "line": "1867"
+  },
+  {
+   "type": "chapter",
+   "say": "First, why would Russia sell? |Chapter one. |The *seller*.",
+   "number": 1,
+   "title": "The Seller",
+   "line": "*Russian America*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Russian fur hunters first arrived in Alaska in seventeen thirty two. In seventeen ninety nine, a company called the Russian American Company got a charter to hunt there. For Russia, Alaska was mostly about *fur*.",
+   "lines": [
+    "It was",
+    "*about fur*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "Russia had been in Alaska for decades. This is Sitka, the capital of Russian America, photographed in eighteen sixty eight by Eadweard Muybridge, just after the handover. A small wooden town, at the edge of a very big *wilderness*.",
+   "item": "https://commons.wikimedia.org/wiki/File:View_of_Sitka_from_the_Governor's_Garden,_1868.jpg",
+   "caption": "Sitka from the Governor's Garden, 1868",
+   "source": "Eadweard Muybridge, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And here's how thin Russia's hold really was. Wikipedia says about |seven hundred Russians enforced its rule over a territory more than twice as big as *Texas*.",
+   "kicker": "Russians holding Alaska",
+   "value": 700,
+   "label": "about, for all that land",
+   "tone": "red",
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "Most of the people there weren't Russian at all. Wikipedia says Seward reported about sixty thousand people living in Alaska, and roughly fifty thousand of them were Alaska Natives living outside Russia's *control*.",
+   "lines": [
+    "Most weren't",
+    "*Russian*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "list",
+   "say": "So why sell it? Wikipedia gives three reasons. |Russia had lost the Crimean War, and it needed money. |The sea otters it hunted for fur had been hunted nearly out. |And the colony was far away, and very hard to *defend*.",
+   "title": "Why Russia sold",
+   "points": [
+    "It needed money after the Crimean War",
+    "The sea otter trade had collapsed",
+    "It was too hard to defend"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "That last one was the big one. Wikipedia says Russia worried that British forces in Canada could easily take Alaska in a war. And Russia didn't want Britain as a neighbor across the Bering *Sea*.",
+   "lines": [
+    "Better America",
+    "*than Britain*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "So in the Russian view, it was actually pretty simple. If you're going to lose it anyway, you might as well sell it, and sell it to someone who isn't your *enemy*.",
+   "lines": [
+    "Sell it",
+    "*while you can*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "Russia's man in Washington was a diplomat named Eduard de Stoeckl. This portrait of him was made by the studio of Mathew Brady, the famous Civil War *photographer*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Eduard_de_Stoeckl.jpg",
+   "caption": "Eduard de Stoeckl",
+   "source": "Mathew Brady studio, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "On the other side of the table was a man who wanted it badly. |Chapter two. |The *buyer*.",
+   "number": 2,
+   "title": "The Buyer",
+   "line": "*Washington, 1867*"
+  },
+  {
+   "type": "photo",
+   "say": "This is William H. Seward, the American secretary of state, in a photo from the Brady studio. He'd been Lincoln's secretary of state, and he stayed on under Andrew *Johnson*.",
+   "item": "https://commons.wikimedia.org/wiki/File:William_Seward,_Secretary_of_State,_bw_photo_portrait_circa_1860-1865.jpg",
+   "caption": "William H. Seward",
+   "source": "Mathew Brady, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Seward was a big believer in American expansion. When the chance came to buy Alaska, he jumped at *it*.",
+   "lines": [
+    "He jumped",
+    "*at it*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "The talks went all night. Wikipedia says the treaty was finally signed at four in the morning, on March thirtieth, eighteen sixty seven. One historian later wrote that it was pushed through in the middle of the *night*.",
+   "lines": [
+    "Signed at",
+    "*4 in the morning*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "This painting by Emanuel Leutze shows the scene, with Seward and Stoeckl and the others gathered around a globe. Nobody in that room was getting much *sleep*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alaska_purchase.jpg",
+   "caption": "The Alaska treaty signing, by Leutze",
+   "source": "Emanuel Leutze, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the president, Andrew Johnson, and Seward both believed the purchase might help take attention away from troubles at home. And Seward expected Asia to become a big market for American goods. Alaska could be a stepping *stone*.",
+   "lines": [
+    "A stepping",
+    "*stone to Asia*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "stat",
+   "say": "And the land? Wikipedia says Alaska covers about |five hundred eighty six thousand square miles. That's more than twice the size of *Texas*.",
+   "kicker": "Land in the deal",
+   "value": 586,
+   "suffix": "K sq mi",
+   "label": "about 1.5 million sq km",
+   "tone": "teal",
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the Russian copy of the treaty, signed for the Czar, Alexander the Second. Both governments kept a copy, and this was *Russia's*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Russian_exchange_copy_of_the_Treaty_of_Cession.jpg",
+   "caption": "Russia's copy of the treaty",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then it went to the Senate. Wikipedia says the treaty was sponsored by Charles Sumner, the head of the Senate Foreign Relations Committee. It was ratified on April ninth, and the vote wasn't close at *all*.",
+   "lines": [
+    "The vote",
+    "*wasn't close*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "bars",
+   "say": "Here's the count, in senators. |Thirty seven voted for it. |Only two voted *against*.",
+   "title": "The Senate vote, April 1867",
+   "items": [
+    {
+     "label": "For",
+     "value": 37,
+     "tone": "teal"
+    },
+    {
+     "label": "Against",
+     "value": 2,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "chapter",
+   "say": "So what about all the laughing? |Chapter three. |The *myth*.",
+   "number": 3,
+   "title": "The Myth",
+   "line": "*Seward's Folly*"
+  },
+  {
+   "type": "card",
+   "say": "Yes, there were critics. Wikipedia says some of them called the deal Seward's Folly. Others called it Seward's icebox. And one wit called the new land Walrussia, walrus plus *Russia*.",
+   "lines": [
+    "Seward's",
+    "*icebox*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "list",
+   "say": "The names people remember. |Seward's Folly. |Seward's icebox. |And *Walrussia*.",
+   "title": "What critics called it",
+   "points": [
+    "Seward's Folly",
+    "Seward's icebox",
+    "Walrussia"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "But Wikipedia says the idea that the purchase was widely unpopular is a myth. Most newspapers at the time either supported it or stayed *neutral*.",
+   "lines": [
+    "Most papers",
+    "*were for it*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "There were real complaints, though. Wikipedia says many Americans in eighteen sixty seven believed the purchase process had been corrupt. But that's not the same thing as laughing at the *land*.",
+   "lines": [
+    "Corrupt?",
+    "*Maybe*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "Here's The New York Times on March thirty first, eighteen sixty seven, the day after the signing. Its headline calls it an important *annexation*.",
+   "item": "https://commons.wikimedia.org/wiki/File:NYT_Important_Annexation_1867-03-31.png",
+   "caption": "The New York Times, March 31, 1867",
+   "source": "The New York Times, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "One of the strongest historical myths in American history.",
+   "text": "One of the strongest historical myths in American history.",
+   "by": "Historian Stephen Haycox, on Seward's Folly",
+   "reader": "man",
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "So why do we all remember the jokes? Probably because they're funnier than the real story. A good nickname sticks around a lot longer than a newspaper *editorial*.",
+   "lines": [
+    "A good nickname",
+    "*sticks*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "And here's the Czar's own ratification of the treaty, now in the U.S. National Archives. Both sides signed. The deal was *done*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Czar's_Ratification_of_the_Alaska_Purchase_Treaty_-_NARA_-_299810.jpg",
+   "caption": "The Czar's ratification of the treaty",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then America had to actually take it over. |Chapter four. |The *payoff*.",
+   "number": 4,
+   "title": "The Payoff",
+   "line": "*1867 to 1959*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the formal handover happened on October eighteenth, eighteen sixty seven, in Sitka. The Russian flag came down, and the American flag went *up*.",
+   "lines": [
+    "October 18,",
+    "*1867*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "And it didn't go smoothly. Wikipedia passes on a blacksmith's account that the Russian flag got stuck. Its double headed eagle caught on the pole, and it took a third soldier to finally get it *down*.",
+   "lines": [
+    "The flag",
+    "*got stuck*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "quote",
+   "say": "I transfer to the United States the territory of Alaska.",
+   "text": "I transfer to the United States the territory of Alaska.",
+   "by": "Captain Aleksei Peshchurov, Sitka, 1867",
+   "reader": "man",
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "This is Sitka harbor around that time, photographed by Muybridge from Japanese Island. Quiet water, mountains, and a little town that had just changed *countries*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alaska_Ter._-_Sitka_from_Japanese_Island,_by_Muybridge,_Eadweard,_1830-1904.jpg",
+   "caption": "Sitka from Japanese Island, about 1868",
+   "source": "Eadweard Muybridge, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And it really was little. Wikipedia says that in eighteen sixty seven, Sitka had one hundred sixteen small log cabins and nine hundred sixty eight residents. By eighteen seventy three, it was down to a few *hundred*.",
+   "lines": [
+    "116 log cabins",
+    "*968 people*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "And of course, people already lived there. Muybridge also photographed these Tlingit chiefs at Sitka in eighteen sixty eight. Russia had sold the land, but the Tlingit had been living there long before either *country* showed up.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sitka_chiefs_1868.jpg",
+   "caption": "Tlingit chiefs at Sitka, 1868",
+   "source": "Eadweard Muybridge, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Today, the handover is remembered as Alaska Day, every October eighteenth. Wikipedia says it's a holiday for all state *workers*.",
+   "lines": [
+    "Alaska",
+    "*Day*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "stat",
+   "say": "The first real payoff wasn't gold. It was seals. Wikipedia says that from eighteen seventy to eighteen ninety, the seal fisheries brought in about |one hundred thousand skins a *year*.",
+   "kicker": "Seal skins a year",
+   "value": 100,
+   "suffix": "K",
+   "label": "1870 to 1890",
+   "tone": "ink",
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "For a while, not much happened. Then, decades later, came gold. Wikipedia says the Klondike Gold Rush began in eighteen ninety six, and after that, a lot more people saw Alaska as *valuable*.",
+   "lines": [
+    "Then came",
+    "*gold*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a detail people forget. The Klondike itself was just over the border, in Canada. But thousands of prospectors went through Alaska to get there, like these men climbing the Chilkoot Trail in a long, slow line up the *snow*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Miners_climb_Chilkoot.jpg",
+   "caption": "Climbing the Chilkoot Trail",
+   "source": "Eric A. Hegg, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This is the top of the Chilkoot Pass, with supplies piled everywhere. Every one of those people believed their fortune was waiting on the other side. That was the *dream*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chilkoot_Pass_summit.jpg",
+   "caption": "The Chilkoot Pass summit",
+   "source": "Eric A. Hegg, public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the long road, from Wikipedia. |Eighteen sixty seven, America buys Alaska. |Eighteen ninety six, the Klondike Gold Rush begins. |And nineteen fifty nine, Alaska becomes a *state*.",
+   "title": "From purchase to statehood",
+   "events": [
+    {
+     "year": "1867",
+     "text": "The purchase"
+    },
+    {
+     "year": "1896",
+     "text": "The gold rush begins"
+    },
+    {
+     "year": "1959",
+     "text": "Statehood"
+    }
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "In nineteen fifty eight, President Eisenhower signed the Alaska Statehood Act. This is the signing, from the National Park Service's *files*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Signing_of_the_Alaska_Statehood_Act.jpg",
+   "caption": "Signing the Alaska Statehood Act",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this was the Anchorage Times when statehood came through. Big news, in big *letters*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Anchorage_Times_statehood_edition.jpg",
+   "caption": "The Anchorage Times statehood edition",
+   "source": "Public domain"
+  },
+  {
+   "type": "stat",
+   "say": "So was it a good deal? Wikipedia says seven point two million dollars in eighteen sixty seven is about |one hundred thirty two million in today's money. For a piece of land more than twice the size of *Texas*.",
+   "kicker": "Price in 2024 dollars",
+   "value": 132,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "for 586,412 square miles",
+   "tone": "gold",
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "photo",
+   "say": "And here are some of Alaska's leaders celebrating statehood, photographed by Abbie Rowe, who took pictures for the White House. Ninety two years after the purchase, the folly had a star on the *flag*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Celebrating_alaska_statehood.jpg",
+   "caption": "Celebrating Alaska statehood",
+   "source": "Abbie Rowe, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone agrees it paid off for the government itself. Wikipedia notes that the economist David R. Barker has argued Washington never earned a positive financial return on Alaska. Others look at the gold, the oil and the land and see a *bargain*.",
+   "lines": [
+    "A bargain?",
+    "*Depends who you ask*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  },
+  {
+   "type": "card",
+   "say": "Seward didn't live to see the gold rush, or statehood. But the next time you hear someone call a big gamble a folly, remember. Sometimes the folly is the part that people got *wrong*.",
+   "lines": [
+    "The folly",
+    "*was the myth*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
+  }
+ ]
+}
