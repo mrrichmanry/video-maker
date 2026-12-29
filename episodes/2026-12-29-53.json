@@ -262,9 +262,9 @@
   },
   {
    "type": "photo",
-   "say": "This is a newspaper ad for Shankweiler's Drive In, near Allentown, Pennsylvania, from nineteen fifty five. Look at the bottom line. The ad lists admission at thirty five cents a *person*.",
-   "item": "https://commons.wikimedia.org/wiki/File:1955_-_Shankweilers_Drive-In_15_Jul_MC_-_Allentown_PA.jpg",
-   "caption": "Shankweiler's Drive-In ad, 1955",
+   "say": "This is a newspaper ad for Shankweiler's Drive In, near Allentown, Pennsylvania, from nineteen fifty three. Look at the bottom line. The ad lists admission at thirty five cents a *person*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1953_-_Shankweilers_Drive-In_3_Jun_MC_-_Allentown_PA.jpg",
+   "caption": "Shankweiler's Drive-In ad, 1953",
    "source": "Newspaper scan, public domain"
   },
   {
@@ -302,7 +302,7 @@
   },
   {
    "type": "photo",
-   "say": "And when the sun went down, the neon came on. This is the Fiesta Drive In's sign, lit up at night, with the hours spelled out below. You'd see it from a mile *away*.",
+   "say": "And when the sun went down, the neon came on. This is the Fiesta Drive In's sign, lit up at night, with a note below about which nights it's open. You'd see it from a mile *away*.",
    "item": "https://commons.wikimedia.org/wiki/File:Fiesta_Drive-In,_Closed_(8717413521).jpg",
    "caption": "The Fiesta Drive-In's neon sign",
    "source": "Michael Kilgore, CC BY 2.0"
@@ -406,7 +406,7 @@
   },
   {
    "type": "photo",
-   "say": "For a small theater, that's a lot of popcorn. Many couldn't afford it. This one, near Lompoc, California, was photographed on a foggy *day*.",
+   "say": "For a small theater, that's a lot of popcorn. Many couldn't afford it. This one is near Lompoc, California. The big screen wall is still *standing*.",
    "item": "https://commons.wikimedia.org/wiki/File:Drive-in_theatre_near_Lompoc,_California_LCCN2013632550.tif",
    "caption": "A drive-in near Lompoc, California",
    "source": "Carol M. Highsmith, Library of Congress, public domain"
