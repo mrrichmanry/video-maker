@@ -1,0 +1,487 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "scene",
+ "title": "Titanic: The Night the Unsinkable Ship Sank",
+ "description": "The story of the Titanic, from her launch in Belfast in 1911 to the night of April 14 and 15, 1912: the seven ice warnings, the iceberg, the six flooded compartments, the lifeboat shortage, the distress calls, the Carpathia, who survived, and how the disaster led to the Safety of Life at Sea convention of 1914. Figures from Wikipedia, attributed. Public domain photos, credited.",
+ "tags": [
+  "Titanic",
+  "RMS Titanic",
+  "1912",
+  "Carpathia",
+  "iceberg",
+  "maritime history",
+  "White Star Line",
+  "shipwreck",
+  "SOLAS",
+  "history documentary"
+ ],
+ "thumb": [
+  "1,178 SEATS",
+  "*2,207 PEOPLE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Titanic",
+   "url": "https://en.wikipedia.org/wiki/Titanic"
+  },
+  {
+   "name": "Wikipedia: Sinking of the Titanic",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+  },
+  {
+   "name": "NOAA: RMS Titanic",
+   "url": "https://oceanexplorer.noaa.gov/explorations/04titanic/welcome.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "It's eleven thirty nine at night, Sunday, April fourteenth, nineteen twelve. High up in the crow's nest, a lookout named Frederick Fleet sees something dark in the water, dead *ahead*.",
+   "lines": [
+    "Sunday night,",
+    "*April 14, 1912*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "stat",
+   "say": "He rings the bridge. There's another lookout with him, Reginald Lee. Wikipedia says his words were, iceberg, right ahead. Less than |three hours later, the biggest ship in the world was at the bottom of the North *Atlantic*.",
+   "kicker": "From iceberg to sinking",
+   "value": 2.7,
+   "decimals": 1,
+   "suffix": " hrs",
+   "label": "11:40 PM to 2:20 AM",
+   "tone": "red",
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "This iceberg was photographed by a passing ship's steward in the days after. Some people think it's the one. Nobody can say for *sure*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Titanic_iceberg.jpg",
+   "caption": "An iceberg seen near the site, April 1912",
+   "source": "Steward of the liner Prinz Adalbert, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Titanic. Not the movie. The ship, the warnings, the lifeboats, and the rules that changed because of *her*.",
+   "text": "Titanic: The Night the Unsinkable Ship Sank",
+   "line": "April 14 and 15, 1912"
+  },
+  {
+   "type": "chapter",
+   "say": "First, the ship itself. |Chapter one. |The *ship*.",
+   "number": 1,
+   "title": "The Ship",
+   "line": "*Belfast, 1911*"
+  },
+  {
+   "type": "card",
+   "say": "The Titanic was built in Belfast, Ireland, by a shipyard called Harland and Wolff, for the White Star Line. She was built as a luxury liner, and Wikipedia says she was the largest ship afloat when she *sailed*.",
+   "lines": [
+    "Built in",
+    "*Belfast*"
+   ],
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "Here she is in nineteen eleven, ready to be launched. Wikipedia says she slid into the water on May thirty first that year. Look at the people at the bottom for *scale*.",
+   "item": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_ready_for_launch,_1911.jpg",
+   "caption": "Titanic ready for launch, 1911",
+   "source": "Robert Welch, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And she was huge. Wikipedia says the Titanic measured |eight hundred eighty two feet from end to end. That's almost two and a half football fields, end to *end*.",
+   "kicker": "Length overall",
+   "value": 882,
+   "suffix": " ft",
+   "label": "about 269 meters",
+   "tone": "ink",
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "This photo is from her sea trials on April second, nineteen twelve, just days before her first voyage. Four giant funnels, and smoke pouring out of *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_sea_trials_April_2,_1912_(cropped).jpg",
+   "caption": "Sea trials, April 2, 1912",
+   "source": "Public domain"
+  },
+  {
+   "type": "photo",
+   "say": "The White Star Line ran ads like this one, from April tenth. The largest steamers in the world, it says, with Turkish and electric baths, a swimming pool and a *gym*.",
+   "item": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_Ad_April_10,_1912.jpg",
+   "caption": "A Titanic and Olympic ad, April 10, 1912",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "Her captain was Edward John Smith. Wikipedia calls him the most senior of the White Star Line's captains. He'd crossed the Atlantic many times *before*.",
+   "lines": [
+    "Captain",
+    "*Edward Smith*"
+   ],
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "And on April tenth, nineteen twelve, she sailed. This is the Titanic leaving Southampton, England, on her very first trip. She'd never make a *second*.",
+   "item": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg",
+   "caption": "Titanic leaves Southampton, April 10, 1912",
+   "source": "Francis G. O. Stuart, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Here's the route, from Wikipedia. |Southampton, England, on April tenth. |A stop at Cherbourg, France, that evening. |Then Queenstown, Ireland, the next day. And after that, nothing but open ocean to New *York*.",
+   "title": "The maiden voyage",
+   "points": [
+    "Southampton, England",
+    "Cherbourg, France",
+    "Queenstown, Ireland"
+   ],
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "chapter",
+   "say": "Out on the ocean, the messages started coming in. |Chapter two. |The *warnings*.",
+   "number": 2,
+   "title": "The Warnings",
+   "line": "*April 12 to 14*"
+  },
+  {
+   "type": "card",
+   "say": "The Titanic had a wireless room, run by two operators, Jack Phillips and Harold Bride. Wireless was still pretty new in nineteen twelve, and it was the ship's only way to talk to the rest of the *world*.",
+   "lines": [
+    "The wireless",
+    "*room*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "stat",
+   "say": "But the wireless brought bad news, too. Wikipedia says the operators got |seven warnings about drifting ice from other ships. The first came from a French liner, La Touraine, on April *twelfth*.",
+   "kicker": "Ice warnings received",
+   "value": 7,
+   "label": "the first on April 12",
+   "tone": "red",
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "card",
+   "say": "And there was one more ship nearby. Wikipedia says a liner called the Californian was the closest ship, and it later saw Titanic's distress rockets. It didn't come to *help*.",
+   "lines": [
+    "The ship",
+    "*that didn't come*"
+   ],
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the Californian's third officer saw a large ship about ten or twelve miles away that night. It's one of the hardest parts of the whole story. Help was right there, and it didn't *know*.",
+   "lines": [
+    "Ten or twelve",
+    "*miles away*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, at twenty to midnight, it happened. |Chapter three. |The *iceberg*.",
+   "number": 3,
+   "title": "The Iceberg",
+   "line": "*11:40 PM*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says First Officer William Murdoch is generally believed to have ordered the ship turned hard. It wasn't enough. The iceberg scraped along the side of the ship below the *waterline*.",
+   "lines": [
+    "It wasn't",
+    "*enough*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "Here's another iceberg photographed in the area afterward, from a ship called the Birma. A wall of ice like this doesn't move for anybody. And the Titanic couldn't turn fast *enough*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Possible_Titanic_iceberg_from_SS_Birma.jpg",
+   "caption": "An iceberg seen from the SS Birma",
+   "source": "Crew of the SS Birma, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The ship was split into sixteen watertight compartments. Wikipedia says six of them flooded. She was designed to stay afloat with a few flooded. With five or more, the water would just keep *coming*.",
+   "lines": [
+    "Six of sixteen",
+    "*flooded*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "card",
+   "say": "Before long, the people who knew the ship best understood what that meant. The Titanic was going to sink. The only question was how fast, and whether help could get there in *time*.",
+   "lines": [
+    "She was",
+    "*going to sink*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "bars",
+   "say": "And here's the worst part. |Wikipedia says there were two thousand two hundred seven people aboard. |And there was lifeboat space for one thousand one hundred seventy eight. Not even close to *enough*.",
+   "title": "People vs. lifeboat seats",
+   "items": [
+    {
+     "label": "People aboard",
+     "value": 2207,
+     "tone": "ink"
+    },
+    {
+     "label": "Lifeboat seats",
+     "value": 1178,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "card",
+   "say": "That was legal. Wikipedia says the British rules only required sixteen lifeboats for a ship that size, with room for nine hundred ninety people. So the Titanic actually carried more than the law *asked*. It's just that the law wasn't asking for nearly enough.",
+   "lines": [
+    "More than",
+    "*the law asked*"
+   ],
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "People were furious about that afterward. This cartoon from Puck magazine, in nineteen twelve, is called Luxuries versus Lifeboats. The question was simple. Why so much luxury, and so few *boats*?",
+   "item": "https://commons.wikimedia.org/wiki/File:LuxuriesVersusLifeboatsPuckMagazine1912.jpg",
+   "caption": "Luxuries versus Lifeboats, Puck, 1912",
+   "source": "Udo J. Keppler, Puck, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the longest two hours anyone aboard would ever live through. |Chapter four. |The *night*.",
+   "number": 4,
+   "title": "The Night",
+   "line": "*April 15, 1912*"
+  },
+  {
+   "type": "card",
+   "say": "In the wireless room, Phillips and Bride sent the distress calls again and again. Wikipedia says they used both the old call, C Q D, and the newer one, S O *S*.",
+   "lines": [
+    "C Q D",
+    "*and S O S*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "card",
+   "say": "A ship called the Carpathia heard them. Wikipedia says she was fifty eight miles away. She headed straight for the Titanic. But fifty eight miles at sea is a long *way*.",
+   "lines": [
+    "Fifty eight",
+    "*miles away*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how the night went, from Wikipedia. |Eleven forty, the collision. |Twelve forty five, the first lifeboat goes down, starboard lifeboat number seven. |Two twenty, the Titanic sinks. |And around four in the morning, the Carpathia *arrives*.",
+   "title": "The longest night",
+   "events": [
+    {
+     "year": "11:40 PM",
+     "text": "The collision"
+    },
+    {
+     "year": "12:45 AM",
+     "text": "First lifeboat lowered"
+    },
+    {
+     "year": "2:20 AM",
+     "text": "Titanic sinks"
+    },
+    {
+     "year": "4:00 AM",
+     "text": "Carpathia arrives"
+    }
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "card",
+   "say": "And that first lifeboat? Wikipedia says it left with an estimated twenty eight people in it. And do the math. There were one thousand one hundred seventy eight seats, and about seven hundred twelve people survived. Hundreds of seats went *unused*.",
+   "lines": [
+    "Empty",
+    "*seats*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "card",
+   "say": "The rule was women and children first. And you can see it in who lived. But it didn't save everyone, and the numbers show *it*.",
+   "lines": [
+    "Women and",
+    "*children first*"
+   ],
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "bars",
+   "say": "Here's who survived, from Wikipedia. |About seventy five percent of women. |About fifty percent of children. |And only about twenty percent of *men*.",
+   "title": "Who survived",
+   "items": [
+    {
+     "label": "Women",
+     "value": 75,
+     "tone": "teal"
+    },
+    {
+     "label": "Children",
+     "value": 50,
+     "tone": "gold"
+    },
+    {
+     "label": "Men",
+     "value": 20,
+     "tone": "red"
+    }
+   ],
+   "suffix": "%",
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the ship broke in two before she went down. Some survivors said she sank in one piece. But Wikipedia says the evidence on the sea floor, like where the engines ended up, points to a *break*.",
+   "lines": [
+    "She broke",
+    "*in two*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "stat",
+   "say": "And the water was deadly. Wikipedia says it was |twenty eight degrees Fahrenheit, below freezing, kept liquid by the *salt*.",
+   "kicker": "The water that night",
+   "value": 28,
+   "suffix": "°F",
+   "label": "about minus 2°C",
+   "tone": "red",
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Fifth Officer Harold Lowe took boat number fourteen back to look for people in the water. It found four men still alive. One of them died soon *after*.",
+   "lines": [
+    "Boat fourteen",
+    "*went back*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says about forty people in all were pulled from the water by nearby lifeboats. In water that cold, nobody'd last *long*.",
+   "lines": [
+    "About forty",
+    "*pulled out*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "At dawn, the Carpathia picked up the survivors. These are some of the Titanic's lifeboats, brought aboard the Carpathia. Wikipedia says she had all the survivors aboard by nine fifteen that *morning*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Carpathia_-_Titanic_lifeboats.jpg",
+   "caption": "Titanic's lifeboats on the Carpathia",
+   "source": "The New York Times, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "In the end, Wikipedia says it's generally accepted that |one thousand four hundred ninety five people died. About seven hundred twelve *survived*.",
+   "kicker": "Lives lost",
+   "value": 1495,
+   "label": "about 712 survived",
+   "tone": "red",
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the world found out. |Chapter five. |After the *Titanic*.",
+   "number": 5,
+   "title": "After the Titanic",
+   "line": "*1912 to today*"
+  },
+  {
+   "type": "photo",
+   "say": "This was the front page of The New York Times on April fifteenth. The headline says the Titanic hit an iceberg, and that women were put off in lifeboats. The full story hadn't come in *yet*.",
+   "item": "https://commons.wikimedia.org/wiki/File:19120415_New_Liner_Titanic_Hits_an_Iceberg_-_The_New_York_Times.png",
+   "caption": "The New York Times, April 15, 1912",
+   "source": "The New York Times, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "In New York, crowds gathered outside newspaper offices like this one, the Sun building, waiting for names. Families wanted to know one thing. Who was on the *list*?",
+   "item": "https://commons.wikimedia.org/wiki/File:Sun_Building_in_New_York_City_after_the_sinking_of_the_Titanic.jpg",
+   "caption": "Waiting for news outside the Sun building",
+   "source": "The New York Times Photo Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "For days, the news came in pieces, and some of the first reports were wrong. It wasn't until the Carpathia reached New York that families could really *know*.",
+   "lines": [
+    "The news",
+    "*came in pieces*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "Then came the questions. Both Britain and the United States held inquiries. This page from April twentieth shows J. Bruce Ismay, the head of the White Star Line, testifying at the American *inquiry*.",
+   "item": "https://commons.wikimedia.org/wiki/File:19120420_J._Bruce_Ismay_Testifying_at_the_Senate_Inquiry_-_The_New_York_Times.png",
+   "caption": "J. Bruce Ismay testifies, April 1912",
+   "source": "The New York Times, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And the rules changed. Wikipedia says the International Convention for the Safety of Life at Sea was set up in nineteen fourteen, because of the Titanic. It still governs safety at sea *today*.",
+   "lines": [
+    "Safety of Life",
+    "*at Sea*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  },
+  {
+   "type": "card",
+   "say": "For more than seventy years, nobody knew exactly where she lay. Then in nineteen eighty five, Wikipedia says, a team led by Robert Ballard found the *wreck*.",
+   "lines": [
+    "Found,",
+    "*1985*"
+   ],
+   "source": "Wikipedia, Titanic"
+  },
+  {
+   "type": "photo",
+   "say": "This is the bow of the Titanic today, photographed for NOAA. Wikipedia says the wreck lies about twelve thousand four hundred fifty one feet *down*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg",
+   "caption": "The bow of the wreck",
+   "source": "NOAA, Institute for Exploration, URI, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And slowly, she's going away. These long, rusty icicles are called rusticles. They're formed by bacteria eating the iron, a little more every *year*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Detached_rusticles_hires.jpg",
+   "caption": "Rusticles on the wreck, 2003",
+   "source": "Lori Johnston, NOAA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you step onto a boat and see enough life jackets and lifeboats for everyone aboard, you can thank the people of the Titanic. They're the reason those rules *exist*.",
+   "lines": [
+    "Enough boats",
+    "*for everyone*"
+   ],
+   "source": "Wikipedia, Sinking of the Titanic"
+  }
+ ]
+}
