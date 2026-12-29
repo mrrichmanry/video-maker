@@ -1,0 +1,469 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "myth",
+ "title": "The Great Chicago Fire: The Cow, the Wind and a City of Wood",
+ "description": "The true story of the Great Chicago Fire of October 1871: how it started near the O'Leary barn, why the cow story was made up, the dry summer and wooden city, the watchman's mistake, the night the waterworks burned, the 17,501 buildings lost, the Peshtigo fire the same day, and how Chicago rebuilt. Figures from Wikipedia, attributed. Public domain photos by C. R. Clark and prints by Currier and Ives, credited.",
+ "tags": [
+  "Great Chicago Fire",
+  "1871",
+  "Mrs. O'Leary's cow",
+  "Chicago history",
+  "Currier and Ives",
+  "Peshtigo fire",
+  "disaster history",
+  "American history",
+  "Chicago Water Tower",
+  "fire"
+ ],
+ "thumb": [
+  "17,501 GONE",
+  "*NOT THE COW*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_&_Ives,_1871.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Great Chicago Fire",
+   "url": "https://en.wikipedia.org/wiki/Great_Chicago_Fire"
+  },
+  {
+   "name": "Newberry Library: Chicago Fire of 1871 photographs",
+   "url": "https://collections.carli.illinois.edu/digital/collection/nby_cfire"
+  },
+  {
+   "name": "Library of Congress: Currier and Ives prints",
+   "url": "https://www.loc.gov/pictures/search/?q=Chicago%20in%20flames%20Currier"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "You've probably heard the story. Mrs. O'Leary's cow kicked over a lantern, and the whole city of Chicago burned down. It's one of the most famous stories in American history. And it isn't *true*.",
+   "lines": [
+    "The cow",
+    "*didn't do it*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "photo",
+   "say": "The fire was real, though. It started on the night of October eighth, eighteen seventy one, and burned for more than a day. This is how the printmakers Currier and Ives showed it, the same *year*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_&_Ives,_1871.jpg",
+   "caption": "Chicago in Flames, Currier and Ives, 1871",
+   "source": "Currier and Ives, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "When it was over, Wikipedia says, the fire had destroyed |seventeen thousand five hundred one buildings, and left about a hundred thousand people *homeless*.",
+   "kicker": "Buildings destroyed",
+   "value": 17501,
+   "label": "about 100,000 left homeless",
+   "tone": "red",
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Great Chicago Fire, and of a city that rebuilt itself almost *overnight*.",
+   "text": "The Great Chicago Fire: The Cow, the Wind and a City of Wood",
+   "line": "October 1871"
+  },
+  {
+   "type": "chapter",
+   "say": "It started in a barn. |Chapter one. |The *spark*.",
+   "number": 1,
+   "title": "The Spark",
+   "line": "*October 8, 1871*"
+  },
+  {
+   "type": "photo",
+   "say": "This is the O'Leary family's house on DeKoven Street, photographed in eighteen seventy one. Wikipedia says the fire began in or near the small barn behind it, at about eight thirty that *night*.",
+   "item": "https://commons.wikimedia.org/wiki/File:137_DeKoven_Street_1871.png",
+   "caption": "The O'Leary house, 137 DeKoven Street, 1871",
+   "source": "A. H. Abbott, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So what started it? Here's the honest answer, and it's not very satisfying. Nobody knows. Wikipedia says city officials never figured out the *cause*.",
+   "lines": [
+    "Nobody",
+    "*knows*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "timeline",
+   "say": "So how did the cow get the blame? |In eighteen seventy one, the papers ran with it. |In eighteen ninety three, Wikipedia says, the reporter, Michael Ahern, admitted he'd made it up. |And in nineteen ninety seven, the city council cleared Mrs. *O'Leary*.",
+   "title": "How the cow got blamed",
+   "events": [
+    {
+     "year": "1871",
+     "text": "The cow story runs"
+    },
+    {
+     "year": "1893",
+     "text": "The reporter admits it"
+    },
+    {
+     "year": "1997",
+     "text": "The city clears her"
+    }
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. For more than a hundred years, a whole city blamed one family, and one cow, for something nobody could prove. That's a long time to carry a story that wasn't *true*.",
+   "lines": [
+    "More than",
+    "*a century*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "But a fire in a barn shouldn't burn down a city. So why did this one? The answer is in what the city was made of, and what the weather had been doing all *summer*.",
+   "lines": [
+    "Why this",
+    "*one?*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "chapter",
+   "say": "Chicago was ready to burn. |Chapter two. |The *tinderbox*.",
+   "number": 2,
+   "title": "The Tinderbox",
+   "line": "*Summer 1871*"
+  },
+  {
+   "type": "stat",
+   "say": "It had barely rained. Not for weeks, but for months. Wikipedia says that from July fourth to October ninth, Chicago got just |one inch of rain. The whole city was bone *dry*.",
+   "kicker": "Rain, July 4 to Oct. 9",
+   "value": 1,
+   "suffix": " in",
+   "label": "for the whole summer",
+   "tone": "red",
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "list",
+   "say": "And the city itself was built to burn. |Wikipedia says more than two thirds of the buildings were made of wood. |Every sidewalk in the city was wood, too. |And a strong wind from the southwest carried burning embers from roof to *roof*.",
+   "title": "Built to burn",
+   "points": [
+    "Two thirds of buildings: wood",
+    "Every sidewalk: wood",
+    "A strong southwest wind"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "Then came a mistake. It's the kind that's easy to make, and impossible to take back. Wikipedia says a fire watchman named Mathias Schaffer sent the firefighters to the wrong place. And while they went the wrong way, the fire *grew*.",
+   "lines": [
+    "The wrong",
+    "*place*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "photo",
+   "say": "By the time crews got there, it was too late. The strong wind carried burning embers ahead of the flames. This Currier and Ives view shows the city from above, with the burnt district marked across the *middle*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_City_of_Chicago,_showing_the_burnt_district._LOC_75693037.jpg",
+   "caption": "The burnt district, Currier and Ives",
+   "source": "Currier and Ives, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the city caught fire. |Chapter three. |The *night*.",
+   "number": 3,
+   "title": "The Night",
+   "line": "*October 8 to 10*"
+  },
+  {
+   "type": "photo",
+   "say": "People ran for their lives, carrying whatever they could. Some grabbed their furniture. Some grabbed nothing at all. This Currier and Ives print shows a crowd at the Randolph Street bridge, with the city burning behind *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_in_flames-_Scene_at_Randolph_Street_Bridge_LCCN90715935.jpg",
+   "caption": "The Randolph Street bridge, Currier and Ives",
+   "source": "Currier and Ives, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "The magazines of the day drew it as best they could. This engraving comes from a book about the fire published that same year. Smoke over everything, as far as you can *see*.",
+   "item": "https://commons.wikimedia.org/wiki/File:COLBERT(1871)_p216_CHICAGO_IN_FLAMES.jpg",
+   "caption": "Chicago in flames, an 1871 engraving",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "It moved fast, and it didn't stop for anything. Blocks of wooden houses went up one after another. With wooden sidewalks running between them, there was nothing to slow it *down*.",
+   "lines": [
+    "It didn't stop",
+    "*for anything*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "photo",
+   "say": "Some of the city's biggest landmarks went up in flames. Harper's Weekly drew the destruction of Crosby's Opera House, a famous Chicago *landmark*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Destruction_of_Crosby's_Opera_House_(also_Root_&_Cady's_Music_Store)_in_the_Great_Chicago_Fire,_1871.png",
+   "caption": "Crosby's Opera House burns, Harper's Weekly",
+   "source": "Harper's Weekly, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The fire didn't care what a building was worth. Hotels, banks, churches, newspapers, and thousands of ordinary houses all went the same *way*.",
+   "lines": [
+    "Rich or poor,",
+    "*it all burned*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "And then the worst thing happened, the one thing nobody had planned for. Wikipedia says a burning timber landed on the roof of the city's waterworks, and the building was destroyed. With it, the water mains went *dry*.",
+   "lines": [
+    "The water",
+    "*ran out*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "photo",
+   "say": "Now the firefighters had nothing to fight with. All they could do was watch. Afterward, this is what was left of the Tremont House, one of the city's big *hotels*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Tremont_House_(NBY_1547).jpg",
+   "caption": "Ruins of the Tremont House",
+   "source": "C. R. Clark, Newberry Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It kept going for two nights. Wikipedia says the fire burned from the night of October eighth into October tenth before it was finally *over*.",
+   "lines": [
+    "Two",
+    "*nights*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "chapter",
+   "say": "When the smoke cleared, people saw what was left. |Chapter four. |The *ruins*.",
+   "number": 4,
+   "title": "The Ruins",
+   "line": "*October 1871*"
+  },
+  {
+   "type": "photo",
+   "say": "A photographer named C. R. Clark walked through the ruins and took picture after picture. His photos are some of the best record we've got. This is what was left of the Drake *Block*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Ruins_of_the_Drake_Block_(NBY_1288).jpg",
+   "caption": "Ruins of the Drake Block",
+   "source": "C. R. Clark, Newberry Library, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This was the Palmer House, one of the city's grand hotels. Just a shell of stone, with nothing *inside*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Ruins_of_Palmer_House_(NBY_1447).jpg",
+   "caption": "Ruins of the Palmer House",
+   "source": "C. R. Clark, Newberry Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Look closely at these photos. There's barely any wood left in them at all. What's still standing is stone and brick and iron. Everything else just *vanished*.",
+   "lines": [
+    "Only stone",
+    "*was left*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the courthouse, seen through what was left of the Fifth National Bank. Walls and windows, and nothing *else*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Court_House_Through_Ruins_of_Fifth_National_Bank_(NBY_1364).jpg",
+   "caption": "The courthouse through the ruins of a bank",
+   "source": "C. R. Clark, Newberry Library, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Even the Chicago Tribune building was gutted. The newspaper that would report on the fire had lost its own *home*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Chicago_Tribune_(NBY_1668).jpg",
+   "caption": "The Chicago Tribune building",
+   "source": "C. R. Clark, Newberry Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And somehow, the paper kept going. The rest of the country wanted to know what had happened. And the people of Chicago wanted to tell *them*.",
+   "lines": [
+    "The story",
+    "*kept going*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "From the top of the Tribune building, Clark pointed his camera east. As far as you can see, it's rubble and broken *walls*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_From_Tribune_Building_East_(NBY_1665).jpg",
+   "caption": "Looking east from the Tribune building",
+   "source": "C. R. Clark, Newberry Library, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this was Booksellers Row. A street full of shops, all *gone*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Booksellers_Row_(NBY_1358).jpg",
+   "caption": "Ruins of Booksellers Row",
+   "source": "C. R. Clark, Newberry Library, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the fire burned |three point three square miles of the city. That's more than two thousand one hundred *acres*.",
+   "kicker": "Area burned",
+   "value": 3.3,
+   "decimals": 1,
+   "suffix": " sq mi",
+   "label": "2,112 acres",
+   "tone": "red",
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the whole burnt district on one map. It was sold to raise money for the relief fund. The red is everything that was *lost*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1871_Chicago_Map_-_Burnt_District.jpg",
+   "caption": "Map of the burnt district, 1871",
+   "source": "R. P. Studley Co., public domain"
+  },
+  {
+   "type": "bars",
+   "say": "And the human cost. |Wikipedia estimates about three hundred people died, though only one hundred twenty bodies were found. |And more than a hundred thousand lost their *homes*.",
+   "title": "The human toll",
+   "items": [
+    {
+     "label": "Deaths, estimated",
+     "value": 300,
+     "tone": "red"
+    },
+    {
+     "label": "Bodies recovered",
+     "value": 120,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "Even the count of homeless people isn't exact. Wikipedia gives more than a hundred thousand in one place, and ninety thousand in another. Either way, it's a city's worth of people who woke up with *nothing*.",
+   "lines": [
+    "A city's worth",
+    "*of people*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "stat",
+   "say": "Then there was the money. Wikipedia puts the property losses at |two hundred twenty two million dollars. That was about a third of the value of the whole city in eighteen seventy *one*.",
+   "kicker": "Property lost",
+   "value": 222,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "about a third of the city",
+   "tone": "red",
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "And here's something most people never hear. On the very same day, a much deadlier fire was burning in Peshtigo, Wisconsin. Wikipedia says it killed somewhere between twelve hundred and twenty five hundred people. Yet it's far less famous than the one in *Chicago*.",
+   "lines": [
+    "The same day,",
+    "*Peshtigo*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "chapter",
+   "say": "But Chicago didn't stay down for long. |Chapter five. |The *comeback*.",
+   "number": 5,
+   "title": "The Comeback",
+   "line": "*After the fire*"
+  },
+  {
+   "type": "photo",
+   "say": "People got back to business right away, in whatever they could find. Clark called this picture Temporary Chicago. Wooden shacks, put up in the middle of the *ruins*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Temporary_Chicago_(NBY_1585).jpg",
+   "caption": "Temporary Chicago",
+   "source": "C. R. Clark, Newberry Library, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Some even turned the disaster into a business. This drawing from a history book published in eighteen seventy one shows a young man selling relics from the fire, right across from a burned *hotel*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Enterprising_Young_Merchant_Disposing_of_Relics_Opposite_the_Ruins_of_the_Sherman_House;_from_E._J._Goodspeed,_History_of_Great_Fires_in_Chicago_and_the_West,_1871_(ichi-63818).jpg",
+   "caption": "Selling relics across from the ruins",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "And the city learned. Wikipedia says Chicago improved its building codes, and rebuilt to higher standards. Brick and stone, instead of wood. It wasn't going to burn like that *again*.",
+   "lines": [
+    "Brick and stone,",
+    "*not wood*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "quote",
+   "say": "The World's First Fireproof Building.",
+   "text": "The World's First Fireproof Building.",
+   "by": "How the rebuilt Palmer House billed itself",
+   "reader": "man",
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "The Palmer House came back too. It was rebuilt right across the street from where it burned. And Wikipedia says that's how it billed itself, as the line you just *heard*.",
+   "lines": [
+    "The world's first",
+    "*fireproof building*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "And a few buildings had survived the fire entirely. The most famous is the Chicago Water Tower. Wikipedia lists it among the buildings that made it *through*.",
+   "lines": [
+    "The Water Tower",
+    "*survived*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that in nineteen sixty one, a bronze sculpture called the Pillar of Fire went up at the exact spot where the fire began. That's |ninety years after the *fire*.",
+   "kicker": "The Pillar of Fire, 1961",
+   "value": 90,
+   "suffix": " yrs",
+   "label": "after the fire began there",
+   "tone": "gold",
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "card",
+   "say": "And here's a nice twist. A few years before that, in nineteen fifty six, the city tore down what was left on the O'Leary property, and built the Chicago Fire Academy there. Firefighters now train on the spot where the fire *began*.",
+   "lines": [
+    "The Fire Academy,",
+    "*on the spot*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  },
+  {
+   "type": "photo",
+   "say": "And the city never forgot. It's built right into the city's own symbol. Wikipedia says that when Chicago adopted its flag in nineteen seventeen, one of its four red stars stood for the *fire*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Flag_of_Chicago_photo.jpg",
+   "caption": "The flag of Chicago",
+   "source": "Danny Huizinga, CC BY 2.0"
+  },
+  {
+   "type": "card",
+   "say": "So the next time someone tells you about Mrs. O'Leary's cow, you don't have to argue. You can just tell them the real story. A dry summer, a city of wood, a strong wind, and a wrong turn. And the city came *back*.",
+   "lines": [
+    "The city",
+    "*came back*"
+   ],
+   "source": "Wikipedia, Great Chicago Fire"
+  }
+ ]
+}
