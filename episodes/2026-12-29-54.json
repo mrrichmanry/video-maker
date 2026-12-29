@@ -1,0 +1,549 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "scene",
+ "title": "Polio: How One Shot Ended America's Great Fear",
+ "description": "How America beat polio: the 1952 outbreak of 58,000 cases, the iron lung, FDR and the March of Dimes, Jonas Salk's vaccine and the 1954 trial of 1.8 million children, the April 12, 1955 announcement, the Cutter incident, Albert Sabin's oral drops, and the last U.S. cases in 1979. Figures from Wikipedia, attributed. Public domain and Creative Commons photos, credited.",
+ "tags": [
+  "polio",
+  "Jonas Salk",
+  "polio vaccine",
+  "iron lung",
+  "March of Dimes",
+  "FDR",
+  "Albert Sabin",
+  "1950s",
+  "medical history",
+  "American history"
+ ],
+ "thumb": [
+  "58,000 CASES",
+  "*THEN ONE SHOT*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:SalkatPitt.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Polio vaccine",
+   "url": "https://en.wikipedia.org/wiki/Polio_vaccine"
+  },
+  {
+   "name": "Wikipedia: Jonas Salk",
+   "url": "https://en.wikipedia.org/wiki/Jonas_Salk"
+  },
+  {
+   "name": "Wikipedia: Iron lung",
+   "url": "https://en.wikipedia.org/wiki/Iron_lung"
+  },
+  {
+   "name": "Wikipedia: March of Dimes",
+   "url": "https://en.wikipedia.org/wiki/March_of_Dimes"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "It's April twelfth, nineteen fifty five. Parents all over America are waiting for one piece of news. It's about a shot, and whether it *works*.",
+   "lines": [
+    "April 12,",
+    "*1955*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "stat",
+   "say": "It had been tested on a huge scale. Wikipedia says the trial grew to |one point eight million children, in forty four *states*.",
+   "kicker": "Kids in the 1954 trial",
+   "value": 1.8,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "in 44 states",
+   "tone": "gold",
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "photo",
+   "say": "And that day, the answer came. Wikipedia says the vaccine was announced as safe. And the papers didn't hold *back*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Salk_headlines.jpg",
+   "caption": "Headlines after the announcement",
+   "source": "March of Dimes, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of how America beat polio, and the young doctor who wouldn't patent his *vaccine*.",
+   "text": "Polio: How One Shot Ended America's Great Fear",
+   "line": "1952 to 1979"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand why that news mattered so much, you have to go back a few years. |Chapter one. |The *fear*.",
+   "number": 1,
+   "title": "The Fear",
+   "line": "*1940s and 1950s*"
+  },
+  {
+   "type": "photo",
+   "say": "This is the virus, seen through an electron microscope. It's tiny. And Wikipedia says that in nineteen fifty two alone, it caused an outbreak of fifty eight thousand cases in the United *States*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Polio_EM_PHIL_1875_lores.PNG",
+   "caption": "Poliovirus under an electron microscope",
+   "source": "CDC, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "Here are the numbers, from Wikipedia. |Fifty eight thousand cases in nineteen fifty two, and three thousand two hundred deaths. |Then thirty five thousand cases the next year, and one thousand four hundred *deaths*.",
+   "title": "U.S. polio cases",
+   "items": [
+    {
+     "label": "1952",
+     "value": 58000,
+     "tone": "red"
+    },
+    {
+     "label": "1953",
+     "value": 35000,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "card",
+   "say": "Many of the people it hit were children. Polio could paralyze an arm or a leg. And sometimes, it stopped the muscles that let you *breathe*.",
+   "lines": [
+    "It could stop",
+    "*your breathing*"
+   ],
+   "source": "Wikipedia, Iron lung"
+  },
+  {
+   "type": "photo",
+   "say": "For those patients, there was this. The iron lung. Wikipedia says it was invented by Philip Drinker and Louis Agassiz Shaw, two professors at Harvard's School of Public *Health*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg",
+   "caption": "An iron lung",
+   "source": "CDC, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Here's how it worked. You lay inside, with only your head sticking out. A pump pulled air out of the tank. That pulled your chest open, and air rushed into your *lungs*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Iron_Lung_(PSF).png",
+   "caption": "How the iron lung looked",
+   "source": "Pearson Scott Foresman, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then the pressure eased, your chest fell back, and the air went out. Over and over, all day and all night. The machine did your breathing for *you*.",
+   "lines": [
+    "It breathed",
+    "*for you*"
+   ],
+   "source": "Wikipedia, Iron lung"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says it was first used on a patient on October twelfth, nineteen twenty eight, at Boston Children's Hospital. She was an eight year old girl, and polio had stopped her *breathing*.",
+   "lines": [
+    "October 12,",
+    "*1928*"
+   ],
+   "source": "Wikipedia, Iron lung"
+  },
+  {
+   "type": "photo",
+   "say": "It wasn't cheap. Wikipedia puts an adult Drinker machine at about two thousand dollars in nineteen thirty. A cheaper version came from John Haven Emerson. That's an Emerson model, with a boy *inside*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boy_in_Emerson_Respirator_(NCP_4145),_National_Museum_of_Health_and_Medicine_(3300143156).jpg",
+   "caption": "A boy in an Emerson respirator",
+   "source": "National Museum of Health and Medicine, CC BY 2.0"
+  },
+  {
+   "type": "card",
+   "say": "And during the worst outbreaks, Wikipedia says, rows of iron lungs filled hospital wards. Picture a whole room of them, side by side, each one breathing for a *child*.",
+   "lines": [
+    "Rows of",
+    "*iron lungs*"
+   ],
+   "source": "Wikipedia, Iron lung"
+  },
+  {
+   "type": "stat",
+   "say": "Even after the vaccine, some patients never left them. Wikipedia says that in nineteen fifty nine, |one thousand two hundred people in the U S were still using tank respirators. By twenty oh four, it was thirty *nine*.",
+   "kicker": "Iron lung users, 1959",
+   "value": 1200,
+   "label": "down to 39 by 2004",
+   "tone": "ink",
+   "source": "Wikipedia, Iron lung"
+  },
+  {
+   "type": "chapter",
+   "say": "Fighting it took money. A lot of it. |Chapter two. |The *dimes*.",
+   "number": 2,
+   "title": "The Dimes",
+   "line": "*1938 to 1955*"
+  },
+  {
+   "type": "timeline",
+   "say": "Polio had a powerful enemy, right at the top. |In nineteen twenty one, a future president was diagnosed with it. |In nineteen thirty eight, he helped start a foundation to fight it. |And in nineteen forty six, his face went on the *dime*.",
+   "title": "A president and a disease",
+   "events": [
+    {
+     "year": "1921",
+     "text": "FDR is diagnosed"
+    },
+    {
+     "year": "1938",
+     "text": "A foundation is born"
+    },
+    {
+     "year": "1946",
+     "text": "The Roosevelt dime"
+    }
+   ],
+   "source": "Wikipedia, March of Dimes"
+  },
+  {
+   "type": "photo",
+   "say": "The most famous polio patient in America lived in the White House. Wikipedia says Franklin Roosevelt was diagnosed with polio in nineteen twenty one. This is one of his *wheelchairs*.",
+   "item": "https://commons.wikimedia.org/wiki/File:A_wheelchair_made_for_use_by_FDR._(605685e5-8ad4-46b4-a99a-2e945e560f3f).jpg",
+   "caption": "A wheelchair made for FDR",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here he is in a wheelchair in nineteen forty one, at Hyde Park, New York. It's a side of him the public didn't often *see*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Roosevelt_in_a_wheelchair.jpg",
+   "caption": "Roosevelt in his wheelchair, 1941",
+   "source": "Margaret Suckley, public domain"
+  },
+  {
+   "type": "card",
+   "say": "In January nineteen thirty eight, Roosevelt helped start the National Foundation for Infantile Paralysis. Its president was Basil O'Connor. He'd run it for more than thirty *years*.",
+   "lines": [
+    "The National",
+    "*Foundation*"
+   ],
+   "source": "Wikipedia, March of Dimes"
+  },
+  {
+   "type": "card",
+   "say": "Then a radio star named Eddie Cantor gave the drive a catchy name. It was a play on The March of Time, a famous newsreel. He called it the March of *Dimes*.",
+   "lines": [
+    "The March",
+    "*of Dimes*"
+   ],
+   "source": "Wikipedia, March of Dimes"
+  },
+  {
+   "type": "stat",
+   "say": "And people really did send dimes. Wikipedia gives a final count of |two million six hundred eighty thousand of them. That's two hundred sixty eight thousand *dollars*.",
+   "kicker": "Dimes mailed in",
+   "value": 2680000,
+   "label": "worth $268,000",
+   "tone": "gold",
+   "source": "Wikipedia, March of Dimes"
+  },
+  {
+   "type": "photo",
+   "say": "Collecting them became a national ritual. Here's President Truman's daughter, Margaret, helping with the drive in downtown Washington, at a long counter where people dropped in their *coins*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Margaret_Truman_in_downtown_Washington,_D._C._with_three_year_old_Terry_Tullos,_poster_boy_for_the_March_of_Dimes...._-_NARA_-_199647.jpg",
+   "caption": "Margaret Truman at a March of Dimes drive",
+   "source": "Abbie Rowe, National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And after Roosevelt died, the country put him on the dime itself. Wikipedia says the Roosevelt dime came out in nineteen forty six, on what would've been his sixty fourth *birthday*.",
+   "lines": [
+    "On the dime",
+    "*itself*"
+   ],
+   "source": "Wikipedia, March of Dimes"
+  },
+  {
+   "type": "photo",
+   "say": "All that money needed somewhere to go. Much of it went to a young researcher at the University of *Pittsburgh*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jonas_Salk_candid.jpg",
+   "caption": "Dr. Jonas Salk",
+   "source": "SAS Scandinavian Airlines, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the shot. |Chapter three. |The *trial*.",
+   "number": 3,
+   "title": "The Trial",
+   "line": "*1952 to 1955*"
+  },
+  {
+   "type": "card",
+   "say": "His name was Jonas Salk, born in New York City in nineteen fourteen. Wikipedia says he and a team at Pittsburgh developed the first effective polio vaccine in nineteen fifty *two*.",
+   "lines": [
+    "Jonas Salk,",
+    "*Pittsburgh*"
+   ],
+   "source": "Wikipedia, Polio vaccine and Wikipedia, Jonas Salk"
+  },
+  {
+   "type": "photo",
+   "say": "He was so sure of it that he gave it to his own children. Wikipedia says he did that in nineteen fifty *three*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SalkatPitt.jpg",
+   "caption": "Salk at the University of Pittsburgh",
+   "source": "The Owl yearbook, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then he went public. On March twenty sixth, nineteen fifty three, Wikipedia says, he announced a successful small test on C B S radio. The results came out in a medical journal two days *later*.",
+   "lines": [
+    "On the radio,",
+    "*March 1953*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "card",
+   "say": "But a small test wasn't enough. To be sure, they needed a huge one. A doctor named Thomas Francis led it, and it started with about four thousand children in McLean, *Virginia*.",
+   "lines": [
+    "The Francis",
+    "*Field Trial*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "bars",
+   "say": "By the end, it covered one point eight million kids. |Wikipedia says about four hundred forty thousand got the vaccine. |About two hundred ten thousand got a shot with nothing in it. |And one point two million got no shot, and were just *watched*.",
+   "title": "The 1954 trial, in thousands",
+   "items": [
+    {
+     "label": "Vaccine",
+     "value": 440,
+     "tone": "gold"
+    },
+    {
+     "label": "Placebo shot",
+     "value": 210,
+     "tone": "ink"
+    },
+    {
+     "label": "Watched only",
+     "value": 1200,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "card",
+   "say": "The kids who took part got a nickname. Wikipedia says they were called the polio *pioneers*.",
+   "lines": [
+    "The polio",
+    "*pioneers*"
+   ],
+   "source": "Wikipedia, Jonas Salk"
+  },
+  {
+   "type": "photo",
+   "say": "And on April twelfth, nineteen fifty five, the results were announced. This plaque at the University of Pittsburgh marks the date. The vaccine *worked*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Salk_Polio_Vaccine_plaque_-_University_of_Pittsburgh_-_IMG_1435.JPG",
+   "caption": "The Salk vaccine plaque in Pittsburgh",
+   "source": "Daderot, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "How well? Against the most dangerous kind, the one that attacks breathing, Wikipedia gives a figure of |ninety four percent *effective*.",
+   "kicker": "Against bulbar polio",
+   "value": 94,
+   "suffix": "%",
+   "label": "the form that hits breathing",
+   "tone": "gold",
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't perfect. Polio comes in three types, and Wikipedia says the vaccine was sixty to seventy percent effective against the first. But it was over ninety percent against the other *two*.",
+   "lines": [
+    "Three types,",
+    "*one shot*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "card",
+   "say": "Later, the journalist Ed Murrow asked Salk a simple question. Who owns the *patent*?",
+   "lines": [
+    "Who owns",
+    "*the patent?*"
+   ],
+   "source": "Wikipedia, Jonas Salk"
+  },
+  {
+   "type": "quote",
+   "say": "There is no patent. Could you patent the Sun?",
+   "text": "There is no patent. Could you patent the Sun?",
+   "by": "Jonas Salk, to Edward R. Murrow",
+   "reader": "man",
+   "source": "Wikipedia, Jonas Salk"
+  },
+  {
+   "type": "chapter",
+   "say": "But the hardest part was still ahead. |Chapter four. |The *end of polio*.",
+   "number": 4,
+   "title": "The End of Polio",
+   "line": "*1955 to 1979*"
+  },
+  {
+   "type": "card",
+   "say": "That same year, something went badly wrong with one company's vaccine. Wikipedia says the Cutter vaccine had been given to four hundred nine thousand children in the West and *Midwest*.",
+   "lines": [
+    "The Cutter",
+    "*incident*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "stat",
+   "say": "Investigators later linked it to |two hundred sixty polio cases, and eleven deaths. The Surgeon General pulled all of Cutter's polio vaccine off the *market*.",
+   "kicker": "The Cutter incident",
+   "value": 260,
+   "label": "cases, and 11 deaths",
+   "tone": "red",
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "card",
+   "say": "It was a terrible setback. But the program didn't stop. And the numbers started to fall, fast.",
+   "lines": [
+    "The program",
+    "*kept going*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "photo",
+   "say": "It went worldwide, too. This is the first Salk vaccine arriving at Amsterdam's airport, handed over right on the *tarmac*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Eerste_salk-vaccin_voor_polio_arriveert_op_Schiphol,_Bestanddeelnr_908-9046.jpg",
+   "caption": "The first Salk vaccine arrives in Amsterdam",
+   "source": "Harry Pot, Anefo, CC0"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what happened in America. |Thirty five thousand cases in nineteen fifty three. |Five thousand six hundred by nineteen fifty seven. |And just one hundred sixty one cases in nineteen sixty *one*.",
+   "title": "U.S. polio cases",
+   "items": [
+    {
+     "label": "1953",
+     "value": 35000,
+     "tone": "red"
+    },
+    {
+     "label": "1957",
+     "value": 5600,
+     "tone": "ink"
+    },
+    {
+     "label": "1961",
+     "value": 161,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "photo",
+   "say": "Then came a second vaccine, from Albert Sabin. It didn't need a needle. Wikipedia says a dose is usually just two drops, by *mouth*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Oral_Polio_Vaccine.jpg",
+   "caption": "Oral polio vaccine, given by mouth",
+   "source": "CDC, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that between nineteen sixty two and nineteen sixty five, about |one hundred million Americans took it. That's more than half the *country*.",
+   "kicker": "Took the oral vaccine",
+   "value": 100,
+   "suffix": "M",
+   "label": "Americans, 1962 to 1965",
+   "tone": "gold",
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "card",
+   "say": "Both vaccines had their fans. Salk's was a shot. Sabin's was a couple of drops, and kids didn't mind it. Wikipedia says Sabin's became the vaccine of choice in the U S after it was licensed in nineteen sixty *three*.",
+   "lines": [
+    "The shot",
+    "*or the drops*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "photo",
+   "say": "The government even made posters for it, with a cheerful bee named Wellbee. Tastes good, works fast, prevents *polio*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Polio_vaccine_poster.jpg",
+   "caption": "A CDC oral polio vaccine poster",
+   "source": "CDC, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And here's the ending. Wikipedia says the last paralytic cases from wild polio spreading in the United States were in nineteen seventy nine. After that, it was *gone*.",
+   "lines": [
+    "The last cases,",
+    "*1979*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "photo",
+   "say": "Both men were honored. Here are Salk and Sabin with Eleanor Roosevelt and Basil O'Connor, at the Infantile Paralysis Hall of Fame in Warm Springs, *Georgia*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt,_Albert_Sabin,_Jonas_Salk,_and_Basil_O'Connor_at_The_Infantile_Paralysis_Hall_of_Fame_in_Warm..._-_NARA_-_196188.jpg",
+   "caption": "Salk, Sabin, Eleanor Roosevelt, O'Connor",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And the fight didn't stop at the border. Wikipedia says that worldwide, cases fell from an estimated three hundred fifty thousand in nineteen eighty eight to just |thirty three in twenty *eighteen*.",
+   "kicker": "World polio cases, 2018",
+   "value": 33,
+   "label": "down from about 350,000 in 1988",
+   "tone": "gold",
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "list",
+   "say": "Region by region, it disappeared. |Wikipedia says the Americas were free of it by nineteen ninety four. |The Western Pacific, by two thousand. |And Europe, by two thousand *two*.",
+   "title": "Polio eliminated",
+   "points": [
+    "The Americas, 1994",
+    "The Western Pacific, 2000",
+    "Europe, 2002"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "card",
+   "say": "As of twenty twenty, Wikipedia says, only two countries still had polio spreading on its own. Afghanistan and Pakistan. The finish line is close, but it isn't crossed *yet*.",
+   "lines": [
+    "Close,",
+    "*but not yet*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  },
+  {
+   "type": "photo",
+   "say": "Salk died in nineteen ninety five, at eighty. Congress gave him a gold medal. But he'd never taken a patent. He gave the vaccine away, like the *sun*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Jonas_Salk_Congressional_Gold_Medal.jpg",
+   "caption": "Jonas Salk's Congressional Gold Medal",
+   "source": "U.S. Mint, public domain"
+  },
+  {
+   "type": "card",
+   "say": "He also founded the Salk Institute, in La Jolla, California. Wikipedia says it opened in nineteen sixty three, in a building designed by the architect Louis *Kahn*.",
+   "lines": [
+    "The Salk",
+    "*Institute*"
+   ],
+   "source": "Wikipedia, Jonas Salk"
+  },
+  {
+   "type": "card",
+   "say": "So if you're old enough, you might remember that line at school, or the drops on your tongue. That was the end of a fear your parents knew too well. And most of us never had to know it at *all*.",
+   "lines": [
+    "A fear we",
+    "*never had to know*"
+   ],
+   "source": "Wikipedia, Polio vaccine"
+  }
+ ]
+}
