@@ -206,11 +206,13 @@
    "source": "Wikipedia, Alaska Purchase"
   },
   {
-   "type": "photo",
-   "say": "Here's the Russian copy of the treaty, signed for the Czar, Alexander the Second. Both governments kept a copy, and this was *Russia's*.",
-   "item": "https://commons.wikimedia.org/wiki/File:The_Russian_exchange_copy_of_the_Treaty_of_Cession.jpg",
-   "caption": "Russia's copy of the treaty",
-   "source": "Public domain"
+   "type": "card",
+   "say": "Both governments signed their own copies of the treaty. Russia's was signed for the Czar, Alexander the Second. It was official, on both *sides*.",
+   "lines": [
+    "Signed",
+    "*on both sides*"
+   ],
+   "source": "Wikipedia, Alaska Purchase"
   },
   {
    "type": "card",
