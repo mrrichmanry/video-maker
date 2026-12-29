@@ -381,11 +381,13 @@
    "source": "Wikipedia, Oregon Trail"
   },
   {
-   "type": "photo",
-   "say": "And here's another Bierstadt, from eighteen sixty seven, of emigrants crossing the plains. Painted at a time when the trail was about to *change* forever.",
-   "item": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Emigrants_Crossing_the_Plains_(1867).jpg",
-   "caption": "Emigrants Crossing the Plains, 1867",
-   "source": "Albert Bierstadt, public domain"
+   "type": "card",
+   "say": "By the eighteen sixties, the trail was a well worn road. Families had been walking it for more than twenty years. But it was about to *change* forever.",
+   "lines": [
+    "About to",
+    "*change*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
   },
   {
    "type": "card",
