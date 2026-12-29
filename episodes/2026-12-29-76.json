@@ -1,0 +1,534 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "number",
+ "title": "The Triangle Shirtwaist Fire: New York, 1911",
+ "description": "The story of the Triangle Shirtwaist Factory fire of March 25, 1911, when 146 garment workers, most of them young immigrant women, died in a fire on the top floors of the Asch Building in Greenwich Village. The 1909 shirtwaist strike and Clara Lemlich, the locked door, the collapsed fire escape, the ladders that only reached the seventh floor, the trial and acquittal of owners Max Blanck and Isaac Harris, and the new safety laws pushed by Frances Perkins, Al Smith and Robert Wagner. Figures from Wikipedia, attributed. Photos from the Library of Congress, the National Archives and the Kheel Center at Cornell, credited.",
+ "tags": [
+  "Triangle Shirtwaist fire",
+  "Triangle Shirtwaist Factory",
+  "1911",
+  "New York City history",
+  "Frances Perkins",
+  "Clara Lemlich",
+  "labor history",
+  "workplace safety",
+  "Greenwich Village",
+  "American history"
+ ],
+ "thumb": [
+  "146 DEAD",
+  "*IN 30 MINUTES*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Triangle Shirtwaist Factory fire",
+   "url": "https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire"
+  },
+  {
+   "name": "Wikipedia: New York shirtwaist strike of 1909",
+   "url": "https://en.wikipedia.org/wiki/New_York_shirtwaist_strike_of_1909"
+  },
+  {
+   "name": "Wikipedia: Clara Lemlich",
+   "url": "https://en.wikipedia.org/wiki/Clara_Lemlich"
+  },
+  {
+   "name": "Columbia University Libraries: Frances Perkins and the Triangle Fire",
+   "url": "https://exhibitions.library.columbia.edu/exhibits/show/perkins/triangle-fire"
+  },
+  {
+   "name": "National Geographic: How a tragedy transformed protections for American workers",
+   "url": "https://www.nationalgeographic.com/history/article/triangle-shirtwaist-factory-fire-transformed-protections-american-workers"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "One hundred and forty six. That's how many people died in a single New York factory fire, on a Saturday afternoon in the spring of nineteen eleven. National Geographic says the fire lasted about |*half an hour*.",
+   "kicker": "Lives lost",
+   "value": 146,
+   "label": "March 25, 1911",
+   "tone": "red",
+   "source": "Wikipedia and National Geographic"
+  },
+  {
+   "type": "photo",
+   "say": "This photo was taken while the building was still burning. Smoke pouring out of the top floors, ten stories above Greene Street. And inside were hundreds of young workers, most of them *women*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg",
+   "caption": "The Asch Building, March 25, 1911",
+   "source": "Unknown photographer, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that of the people who died, one hundred twenty three were women and girls. The youngest were just fourteen years *old*.",
+   "lines": [
+    "The youngest",
+    "*were fourteen*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Triangle Shirtwaist Factory fire. What went wrong that day, why so many couldn't get out, and how it changed the rules for every worker in *America*.",
+   "text": "The Triangle Shirtwaist Fire",
+   "line": "New York City, 1911"
+  },
+  {
+   "type": "chapter",
+   "say": "To understand the fire, you've got to start with the factory. |Chapter one. |The *factory*.",
+   "number": 1,
+   "title": "The Factory",
+   "line": "*Greenwich Village*"
+  },
+  {
+   "type": "card",
+   "say": "First, what's a shirtwaist? It's just an old word for a woman's blouse. Wikipedia says that's what this factory *made*.",
+   "lines": [
+    "A woman's",
+    "*blouse*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "And these are the men who ran the Triangle Waist Company. Max Blanck and Isaac Harris, both immigrants themselves. This group portrait may also show some of their workers and *visitors*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Max_Blanck_and_Isaac_Harris,_Triangle_Waist_Company_owners_in_a_group_portrait,_possibly_with_Triangle_factory_workers_and_visitors_(5279327863).jpg",
+   "caption": "Max Blanck and Isaac Harris, owners",
+   "source": "Kheel Center, Cornell, CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says their factory took up the top three floors of the Asch Building. The eighth, ninth and tenth floors, right off Washington Square, in Greenwich *Village*.",
+   "lines": [
+    "The top",
+    "*three floors*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "stat",
+   "say": "And the place was packed. Wikipedia says about |five hundred people worked there. Most were young Italian and Jewish immigrant women and *girls*.",
+   "kicker": "Workers",
+   "value": 500,
+   "label": "about",
+   "tone": "teal",
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "bars",
+   "say": "Here's what a week of work paid, in dollars, according to Wikipedia. |At the low end, seven. |At the top, *twelve*.",
+   "title": "Weekly pay at Triangle, in $",
+   "items": [
+    {
+     "label": "Low end",
+     "value": 7,
+     "tone": "ink"
+    },
+    {
+     "label": "High end",
+     "value": 12,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "card",
+   "say": "And for that, they worked fifty two hours a week. Wikipedia says the owners reportedly preferred immigrant women, because they'd work for less and were less likely to join a *union*.",
+   "lines": [
+    "Fifty two hours",
+    "*a week*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "Work like this was everywhere in New York. This Lewis Hine photo from nineteen twelve shows a mother and her children sewing at home, in a tenement on Elizabeth Street. Sewing for pay, for hours on *end*.",
+   "item": "https://www.loc.gov/item/2018676688/",
+   "caption": "Garment work at home, 1912, by Lewis Hine",
+   "source": "Lewis Hine, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, two years before the fire, the workers had had *enough*. |Chapter two. |The *strike*.",
+   "number": 2,
+   "title": "The Strike",
+   "line": "*1909*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Triangle's own workers walked out first, in September nineteen oh nine. The owners fought back hard. They hired thugs to beat up strikers, and they paid police to arrest *them*.",
+   "lines": [
+    "Triangle",
+    "*walks out*"
+   ],
+   "source": "Wikipedia, New York shirtwaist strike of 1909"
+  },
+  {
+   "type": "photo",
+   "say": "This is Clara Lemlich, a garment worker from Ukraine. Wikipedia says she was twenty three. She'd already been beaten on the picket line and put in the *hospital*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Clara_Lemlich_1910.jpg",
+   "caption": "Clara Lemlich, 1910",
+   "source": "ILGWU Archives, Kheel Center, public domain"
+  },
+  {
+   "type": "card",
+   "say": "That November, there was a huge meeting at Cooper Union. Wikipedia says the men up front spoke for hours, warning against a general strike. Then Clara Lemlich stood up and spoke, in *Yiddish*.",
+   "lines": [
+    "Cooper Union,",
+    "*November 1909*"
+   ],
+   "source": "Wikipedia, New York shirtwaist strike of 1909"
+  },
+  {
+   "type": "quote",
+   "say": "I have no further patience for talk. I move we go on a general strike!",
+   "text": "I have no further patience for talk. I move we go on a general strike!",
+   "by": "Clara Lemlich, at Cooper Union",
+   "reader": "woman",
+   "source": "Wikipedia, New York shirtwaist strike of 1909"
+  },
+  {
+   "type": "stat",
+   "say": "And they did. Wikipedia says about fifteen thousand shirtwaist workers walked out two days later. Before long, the number had grown to as many as |thirty *thousand*.",
+   "kicker": "Strikers, at most",
+   "value": 30000,
+   "label": "20,000 to 30,000",
+   "tone": "red",
+   "source": "Wikipedia, New York shirtwaist strike of 1909"
+  },
+  {
+   "type": "photo",
+   "say": "Here are women on a picket line in February nineteen ten, in a photo from the National Archives. Wikipedia calls it the biggest strike by female American workers up to that *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Women_Picket_during_Ladies_Tailors_Strike,_02-1910_(11192045794).jpg",
+   "caption": "Women on a picket line, February 1910",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "By February, the strike was over. Wikipedia says many shops agreed to better pay and shorter hours. But Blanck and Harris refused to sign with the union. And they didn't fix the safety problems either. That would *matter*.",
+   "lines": [
+    "They refused",
+    "*to sign*"
+   ],
+   "source": "Wikipedia, New York shirtwaist strike of 1909"
+  },
+  {
+   "type": "card",
+   "say": "The union came out of it stronger. But at Triangle, nothing changed. The same owners, the same floors, and the same locked *doors*.",
+   "lines": [
+    "The same",
+    "*locked doors*"
+   ],
+   "source": "Wikipedia, New York shirtwaist strike of 1909"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came Saturday, March twenty fifth, nineteen eleven. Near the end of the work day. |Chapter three. |The *fire*.",
+   "number": 3,
+   "title": "The Fire",
+   "line": "*4:40 in the afternoon*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the fire started at about twenty to five, in a scrap bin under a cutter's table on the eighth floor. The bin held about two months of cloth *scraps*.",
+   "lines": [
+    "A bin full",
+    "*of scraps*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "This is Washington Place, beside the building. It's an ordinary city street. That afternoon, it's where the crowds would *gather*.",
+   "item": "https://www.loc.gov/item/2014689101/",
+   "caption": "The scene on Washington Place",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "What lit it? The fire marshal thought it was probably a match or a cigarette that wasn't put out. Smoking was banned on the floor, but Wikipedia says the cutters sneaked cigarettes *anyway*.",
+   "lines": [
+    "Probably",
+    "*a cigarette*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "card",
+   "say": "Someone on the eighth floor called up to the tenth floor by telephone, and they got the warning. But Wikipedia says there was no way to reach the ninth floor. Nobody up there knew it was *coming*.",
+   "lines": [
+    "No warning",
+    "*for the ninth*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "list",
+   "say": "So what went wrong on the ninth floor? Wikipedia lists it. |A stairway door was locked. |The other stairway filled with fire within three minutes. |And there was only one fire *escape*.",
+   "title": "Why they were trapped",
+   "points": [
+    "A locked stairway door",
+    "Stairs blocked within three minutes",
+    "Only one fire escape"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "card",
+   "say": "Why lock the door? Wikipedia says managers locked the doors to stop theft, and to check the workers' purses on the way out. The foreman who had the key had already gotten out, the other *way*.",
+   "lines": [
+    "To stop",
+    "*theft*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "card",
+   "say": "Some people did get up the stairs to the roof. Wikipedia says dozens escaped that way, and so did the two owners. But for most of the ninth floor, that wasn't an *option*.",
+   "lines": [
+    "Up to",
+    "*the roof*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "And the fire engines raced in. This photo from the Bain News Service shows horse drawn engines on their way to the fire. But they had a big *problem*.",
+   "item": "https://www.loc.gov/item/2002709198/",
+   "caption": "Fire engines on the way, March 25, 1911",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Because the ladders were too short. Wikipedia says the fire department's ladders only reached the seventh floor. The fire was on the eighth, ninth and tenth. They couldn't get *up there*.",
+   "lines": [
+    "The ladders",
+    "*were too short*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "card",
+   "say": "Two elevator operators, Joseph Zito and Gaspar Mortillaro, kept going back up to the ninth floor to bring people down. Wikipedia says they made trip after trip, until the elevator's rails *buckled*.",
+   "lines": [
+    "Trip after",
+    "*trip*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "And the one fire escape? Wikipedia says city officials had let the owner put it up instead of a third staircase. With so many people on it, it twisted and fell. This is the hole it left at the *bottom*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Hole_at_the_Bottom_of_a_Fire_Escape_after_the_Triangle_Shirtwaist_Factory_Fire_-_DPLA_-_4bddc078e052ec0a7daedeeac43bef07.jpg",
+   "caption": "The hole below the fire escape",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says about twenty people fell nearly a hundred feet when the fire escape came down. And with nowhere else to go, sixty two people jumped or fell from the windows, as a crowd on the street *watched*.",
+   "lines": [
+    "Sixty two",
+    "*from the windows*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "quote",
+   "say": "I learned a new sound that day, a sound more horrible than description can picture.",
+   "text": "I learned a new sound that day, a sound more horrible than description can picture.",
+   "by": "William Gunn Shepherd, reporter",
+   "reader": "man",
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "This is the ninth floor afterward. Burned benches and twisted metal. This was the floor nobody could *warn*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Triangle_Waist_Company_shop_in_the_Asch_Building_9th_floor_after_the_Triangle_Fire_(5279327601).jpg",
+   "caption": "The ninth floor, after the fire",
+   "source": "Kheel Center, Cornell, CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "type": "photo",
+   "say": "And these are the crowds that gathered outside on Washington Place. New Yorkers, looking up at what was *left*.",
+   "item": "https://www.loc.gov/item/96513968/",
+   "caption": "Crowds at the scene",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the oldest victim was forty three year old Providenza Panno. And the youngest were two fourteen year olds, Kate Leone and Rosaria *Maltese*.",
+   "lines": [
+    "Fourteen",
+    "*to forty three*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "But one person on the street that day didn't let it go. Frances Perkins was across Washington Square when the alarms went off, and she ran over. Columbia University's library quotes her remembering, there was no place to *go*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_LCCN2014708217.jpg",
+   "caption": "Frances Perkins",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "So who paid for it? And what changed? The answers might surprise you. |Chapter four. |The *aftermath*.",
+   "number": 4,
+   "title": "The Aftermath",
+   "line": "*Courts and laws*"
+  },
+  {
+   "type": "photo",
+   "say": "The city mourned. This is a union procession for the fire victims, marching under the arch at Washington Square, on a wet gray day, with crowds along the *street*.",
+   "item": "https://www.loc.gov/item/2002711809/",
+   "caption": "Union procession for the fire victims",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "That April, Blanck and Harris were charged with manslaughter. Their trial didn't start until December fourth, nineteen eleven. The prosecution said the owners knew that door was *locked*.",
+   "lines": [
+    "Charged with",
+    "*manslaughter*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "card",
+   "say": "The defense said the prosecution couldn't prove the owners knew. Their lawyer, Max Steuer, had a survivor repeat her story, and argued that the witnesses had memorized their stories. The jury didn't convict. Both men were found not *guilty*.",
+   "lines": [
+    "Not",
+    "*guilty*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "bars",
+   "say": "Then came the money, in dollars, per victim. |In a nineteen thirteen civil case, the families got seventy five. |Wikipedia says the owners' insurance paid them about four hundred *more* than their losses.",
+   "title": "Paid out per victim, in $",
+   "items": [
+    {
+     "label": "To the families",
+     "value": 75,
+     "tone": "ink"
+    },
+    {
+     "label": "Extra to the owners",
+     "value": 400,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says that in the summer of nineteen thirteen, Max Blanck was arrested again, for locking a factory door during work hours. His fine was twenty dollars, the lowest the law *allowed*.",
+   "lines": [
+    "Locked",
+    "*again*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "In Albany, two New York politicians took it up. This is Al Smith, in his official portrait as governor a few years later. Wikipedia says he and Robert Wagner pushed for reform in the state *capital*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Al_Smith_Governor_Portrait_1919.jpg",
+   "caption": "Al Smith, as governor of New York",
+   "source": "State of New York, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this is Robert Wagner. Wikipedia says he chaired the new Factory Investigating Commission, and Al Smith was the *co* chair.",
+   "item": "https://commons.wikimedia.org/wiki/File:Robert_F._Wagner,_President_of_the_Senate.jpg",
+   "caption": "Robert F. Wagner",
+   "source": "State of New York, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "They didn't take it lightly. Wikipedia says the commission heard from two hundred twenty two witnesses, and took |thirty five hundred pages of *testimony*.",
+   "kicker": "Pages of testimony",
+   "value": 3500,
+   "label": "from 222 witnesses",
+   "tone": "gold",
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia says sixty of the commission's sixty four proposed laws passed between nineteen eleven and nineteen thirteen. |Fireproofing. |Fire extinguishers and alarms. |Sprinklers and better exits. |And limits on hours for women and *children*.",
+   "title": "What the new laws covered",
+   "points": [
+    "Fireproofing",
+    "Extinguishers and alarms",
+    "Sprinklers and better exits",
+    "Shorter hours for women and children"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "And Frances Perkins went on to become Secretary of Labor under Franklin Roosevelt. National Geographic says she was the first woman in the job. Wikipedia says it came twenty two years after the *fire*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_cph.3a04983.jpg",
+   "caption": "Frances Perkins, Secretary of Labor",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it all fits together, from Wikipedia. |Nineteen oh nine, the strike. |Nineteen eleven, the fire. |Nineteen thirteen, new laws on the books. |And nineteen thirty three, Perkins goes to *Washington*.",
+   "title": "From the strike to the cabinet",
+   "events": [
+    {
+     "year": "1909",
+     "text": "The strike"
+    },
+    {
+     "year": "1911",
+     "text": "The fire"
+    },
+    {
+     "year": "1913",
+     "text": "New laws"
+    },
+    {
+     "year": "1933",
+     "text": "Perkins in the cabinet"
+    }
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "photo",
+   "say": "Six of the victims couldn't be named for a hundred years. Wikipedia says historian Michael Hirsch finally identified them in twenty eleven. They're buried beneath this stone, in a Brooklyn *cemetery*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Memorial_stone_at_the_grave_of_the_unidentified_victims_of_the_Triangle_Shirtwaist_Fire.jpg",
+   "caption": "The grave of the unnamed victims",
+   "source": "Evelyn Beatrice Longman, sculptor, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "The building's still standing, just off Washington Square, the park William Glackens painted here. Today it's called the Brown Building, and it's part of New York University. Wikipedia says it's a National Historic *Landmark*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Early_Spring,_Washington_Square_by_William_James_Glackens.jpg",
+   "caption": "Early Spring, Washington Square, by Glackens",
+   "source": "William Glackens, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And in twenty twenty three, a memorial was unveiled right on the building. Wikipedia says it's a steel ribbon carrying the names and ages of all one hundred forty six *victims*.",
+   "lines": [
+    "All",
+    "*one hundred forty six*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you walk past a sprinkler, a fire alarm or a marked exit at work, you're looking at the kind of rule New York wrote after that Saturday in nineteen *eleven*.",
+   "lines": [
+    "After that",
+    "*Saturday*"
+   ],
+   "source": "Wikipedia, Triangle Shirtwaist Factory fire"
+  }
+ ]
+}
