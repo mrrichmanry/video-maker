@@ -1,0 +1,524 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "question",
+ "title": "The Drive-In: Rise and Fall of America's Outdoor Movies",
+ "description": "How the American drive-in theater began in a New Jersey driveway in 1932, grew to more than 4,000 screens by 1958, and then nearly disappeared: the sound problem and in-car speakers, buck nights and passion pits, color TV, VCRs, daylight saving time, land values and digital projectors, and the surprise comeback of 2020. Figures from Wikipedia, attributed. Public domain and Creative Commons photos, credited.",
+ "tags": [
+  "drive-in",
+  "drive-in theater",
+  "drive-in movie",
+  "1950s",
+  "nostalgia",
+  "Richard Hollingshead",
+  "movie history",
+  "Americana",
+  "Route 66",
+  "baby boomers"
+ ],
+ "thumb": [
+  "4,000 SCREENS",
+  "*WHERE'D THEY GO?*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:66_Drive-In_Theatre,_Route_66,_Carthage,_Missouri_LCCN2010630400.tif",
+ "links": [
+  {
+   "name": "Wikipedia: Drive-in theater",
+   "url": "https://en.wikipedia.org/wiki/Drive-in_theater"
+  },
+  {
+   "name": "Library of Congress: Carol M. Highsmith Archive",
+   "url": "https://www.loc.gov/collections/carol-m-highsmith/"
+  },
+  {
+   "name": "Library of Congress: John Margolies Roadside America",
+   "url": "https://www.loc.gov/collections/john-margolies-roadside-america-photograph-archive/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Do you remember it? The sun going down, the car windows rolled halfway, the kids in pajamas in the back seat. And a screen the size of a building, glowing over a field of *cars*.",
+   "item": "https://commons.wikimedia.org/wiki/File:(Drive-in_Movie_Theater_Screens_at_Sunset)_-_DPLA_-_43f5988384039db1d96b432b52a39e71.jpg",
+   "caption": "Drive-in screens at sunset",
+   "source": "William Hicks, CC BY 4.0"
+  },
+  {
+   "type": "card",
+   "say": "So where did they all go? At one point America had thousands of these. Then, almost all at once, they were *gone*.",
+   "lines": [
+    "Where did",
+    "*they all go?*"
+   ]
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that in nineteen fifty eight there were |more than four thousand drive in theaters across the United States. By twenty nineteen, it counts about three *hundred*.",
+   "kicker": "U.S. drive-ins, 1958",
+   "value": 4000,
+   "suffix": "+",
+   "label": "spread across the country",
+   "tone": "gold",
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the American drive in, from a driveway in New Jersey to the last few screens still *standing*.",
+   "text": "The Drive-In: Rise and Fall of America's Outdoor Movies",
+   "line": "1933 to today"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a man, a projector, and a *driveway*. |Chapter one. |The *idea*.",
+   "number": 1,
+   "title": "The Idea",
+   "line": "*1915 to 1933*"
+  },
+  {
+   "type": "timeline",
+   "say": "The idea was already out there. |In nineteen fifteen, a partly drive in theater opened in Las Cruces, New Mexico. |In nineteen twenty one, one opened in Comanche, Texas. |And in nineteen thirty two, a New Jersey man tested his *own*.",
+   "title": "Before the first real one",
+   "events": [
+    {
+     "year": "1915",
+     "text": "Las Cruces, New Mexico"
+    },
+    {
+     "year": "1921",
+     "text": "Comanche, Texas"
+    },
+    {
+     "year": "1932",
+     "text": "A test in New Jersey"
+    }
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "His name was Richard Hollingshead. Wikipedia says he was the heir to a chemical company in Camden, New Jersey. And he didn't start in a lab. He started in his *driveway*.",
+   "lines": [
+    "Richard",
+    "*Hollingshead*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "list",
+   "say": "Here's what he used, in Riverton, in nineteen thirty two. |A screen in the backyard. |A Kodak projector. |And a radio, for the *sound*.",
+   "title": "The driveway test",
+   "points": [
+    "A screen in the backyard",
+    "A Kodak projector",
+    "A radio for the sound"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "It worked. He didn't waste time, either, and went to the patent office. Wikipedia says he applied on August sixth, nineteen thirty two. And he got patent number one nine oh nine five three seven, on May sixteenth, nineteen thirty *three*.",
+   "lines": [
+    "Patent granted,",
+    "*May 1933*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "stat",
+   "say": "Three weeks later, on June sixth, nineteen thirty three, his drive in opened in Pennsauken Township, New Jersey. It had room for |four hundred *cars*.",
+   "kicker": "Spaces at the first one",
+   "value": 400,
+   "label": "Pennsauken, New Jersey, 1933",
+   "tone": "gold",
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "quote",
+   "say": "The whole family is welcome, regardless of how noisy the children are.",
+   "text": "The whole family is welcome, regardless of how noisy the children are.",
+   "by": "The first drive-in's slogan, 1933",
+   "reader": "man",
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "That line was the whole pitch. You didn't need a babysitter. You didn't need to dress up. You just drove in. The first movie, Wikipedia says, was a comedy called Wives *Beware*.",
+   "lines": [
+    "No babysitter.",
+    "*No dressing up.*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "And here's the odd part. Hollingshead didn't stay with it. Wikipedia says he sold the theater after three years. But by then, the idea was *spreading*.",
+   "lines": [
+    "Sold after",
+    "*three years*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "chapter",
+   "say": "The picture was the easy part. |Chapter two. |The *sound*.",
+   "number": 2,
+   "title": "The Sound",
+   "line": "*1930s and 1940s*"
+  },
+  {
+   "type": "photo",
+   "say": "Early drive ins used big speakers mounted on the screen tower, a bit like this public address horn from nineteen twenty nine. That caused a problem. If you parked in the back, the sound reached you *late*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Portable_5W_public_address_system_1929.jpg",
+   "caption": "A public address system, 1929",
+   "source": "J. E. Smith, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Imagine watching an actor's lips move, and then hearing the words a beat later. Some theaters tried other setups. Wikipedia says one, the Pico Drive In, tried a row of speakers in front of the cars in nineteen thirty *five*.",
+   "lines": [
+    "The words",
+    "*a beat late*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "The real fix came in nineteen forty one. Wikipedia says R C A introduced in car speakers, each with its own volume *control*.",
+   "lines": [
+    "Your own speaker,",
+    "*your own volume*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "You'd pull up next to a metal post like these, lift the speaker off its hook, and hang it on your window. These posts in West Virginia have lost their speakers. The caption says this was once one of seventy five drive ins in the *state*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_screen_and_sound_poles_(minus_their_audio_boxes)_at_the_Hilltop_Drive-In_Theater_in_Chester,_West_Virginia,_which_was_once_one_of_75_active_drive-in_movie_theaters_in_the_state_LCCN2015632003.tif",
+   "caption": "Hilltop Drive-In, Chester, West Virginia",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "There was just one catch. People forgot the speaker was there and drove off with it. Wikipedia says that's one reason theaters later moved the sound to the car radio, which also gave them *stereo*.",
+   "lines": [
+    "Don't drive off",
+    "*with the speaker*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the war ended, and everything changed. |Chapter three. |The *boom*.",
+   "number": 3,
+   "title": "The Boom",
+   "line": "*1947 to 1960s*"
+  },
+  {
+   "type": "bars",
+   "say": "Look at how fast it happened. |In nineteen forty seven, Wikipedia counts one hundred fifty five drive ins. |By nineteen fifty one, four thousand one hundred fifty *one*.",
+   "title": "U.S. drive-ins",
+   "items": [
+    {
+     "label": "1947",
+     "value": 155,
+     "tone": "ink"
+    },
+    {
+     "label": "1951",
+     "value": 4151,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "That's more than twenty five times as many, in just four years. Talk about a growth *spurt*.",
+   "lines": [
+    "Twenty five times",
+    "*in four years*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "Why so fast? Wikipedia points to three things. More families had cars after the war. More families moved out to the suburbs. And there were a lot more *kids*.",
+   "lines": [
+    "Cars, suburbs,",
+    "*and babies*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "list",
+   "say": "And the drive ins knew exactly who they were selling to. |Wikipedia says many had playgrounds in front of the screen. |Some had bottle warmers for the babies. |And tickets were cheaper than at the indoor *theater*.",
+   "title": "Built for families",
+   "points": [
+    "Playgrounds by the screen",
+    "Bottle warmers",
+    "Cheaper than indoors"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "This is a newspaper ad for Shankweiler's Drive In, near Allentown, Pennsylvania, from nineteen fifty five. Look at the bottom line. The ad lists admission at thirty five cents a *person*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1955_-_Shankweilers_Drive-In_15_Jul_MC_-_Allentown_PA.jpg",
+   "caption": "Shankweiler's Drive-In ad, 1955",
+   "source": "Newspaper scan, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Some nights it was even cheaper. Wikipedia says that on buck nights in the fifties and sixties, the whole car got in for |one *dollar*.",
+   "kicker": "A buck night",
+   "value": 1,
+   "prefix": "$",
+   "label": "per car, not per person",
+   "tone": "gold",
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "Shankweiler's is still around. Wikipedia says it opened on April fifteenth, nineteen thirty four, only months after the first one. Here it is from the air, in nineteen seventy *six*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1976_-_Shankweiler_Drive-in_Airphoto_-_15_Apr_MC_-_Allentown_PA.jpg",
+   "caption": "Shankweiler's from the air, 1976",
+   "source": "Newspaper scan, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And the signs? They were half the fun. This is the Campus Drive In, on El Cajon Boulevard in San Diego, photographed by John Margolies. Neon, color, and a screen you could see from the *street*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Campus_Drive-In_Theater,_closer_view_with_neon,_El_Cajon_Boulevard,_San_Diego,_California.jpg",
+   "caption": "Campus Drive-In, San Diego",
+   "source": "John Margolies, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Teenagers loved them too, and not always for the movie. Wikipedia says that in the fifties, the press started calling drive ins passion *pits*.",
+   "lines": [
+    "The passion",
+    "*pits*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "And when the sun went down, the neon came on. This is the Fiesta Drive In's sign, lit up at night, with the hours spelled out below. You'd see it from a mile *away*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fiesta_Drive-In,_Closed_(8717413521).jpg",
+   "caption": "The Fiesta Drive-In's neon sign",
+   "source": "Michael Kilgore, CC BY 2.0"
+  },
+  {
+   "type": "card",
+   "say": "Some of them got enormous. Wikipedia says Loew's Open Air, in Lynn, Massachusetts, could hold five thousand cars. And the Johnny All Weather Drive In on Long Island covered more than twenty nine *acres*.",
+   "lines": [
+    "Five thousand",
+    "*cars*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "stat",
+   "say": "At their peak, Wikipedia says, drive ins made up about |one quarter of all the movie screens in the *country*.",
+   "kicker": "Share of U.S. screens",
+   "value": 25,
+   "suffix": "%",
+   "label": "at the drive-in's peak",
+   "tone": "gold",
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, one by one, the screens went dark. |Chapter four. |The *decline*.",
+   "number": 4,
+   "title": "The Decline",
+   "line": "*Late 1960s to today*"
+  },
+  {
+   "type": "list",
+   "say": "It didn't happen because of one thing. Wikipedia lists a few. |Color TV, and then cable, kept people home. |Then came VCRs, and video rentals. |And in the seventies, the energy crisis meant people drove *less*.",
+   "title": "What kept people home",
+   "points": [
+    "Color TV and cable",
+    "VCRs and video rentals",
+    "The energy crisis"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "And here's one most people never think about. Wikipedia says the energy crisis brought daylight saving time, which pushed the start of the movie an hour later. You can't show a movie until it's *dark*.",
+   "lines": [
+    "You need",
+    "*the dark*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "The biggest problem was the land itself. A drive in needs a huge field, often right on the edge of a growing town. Wikipedia says that by the late seventies, those fields were worth more as something *else*.",
+   "lines": [
+    "The land was",
+    "*worth more*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "So a lot of owners sold. This is the Twin Hi Way Drive In in McKees Rocks, Pennsylvania. The screen is still there. The cars aren't.",
+   "item": "https://commons.wikimedia.org/wiki/File:Twin_Hi-Way_Drive-In,_McKees_Rocks,_Pennsylvania_LCCN2011631306.tif",
+   "caption": "Twin Hi-Way Drive-In, McKees Rocks, Pa.",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Its old entrance sign is still standing too, out by the road, though nobody's lined up to get *in*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Entrance_sign_for_the_Twin_Hi-Way_drive-in_theater,_McKees_Rocks,_Pennsylvania_LCCN2011633375.tif",
+   "caption": "The Twin Hi-Way entrance sign",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that by the late nineteen eighties, there were fewer than two hundred drive ins left in the United States and Canada combined. From more than four thousand, to fewer than two *hundred*.",
+   "lines": [
+    "Fewer than",
+    "*two hundred*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "stat",
+   "say": "And then came one more bill. Hollywood moved from film to digital. Wikipedia says switching a screen to a digital projector started at about |seventy thousand dollars a *screen*.",
+   "kicker": "Going digital",
+   "value": 70000,
+   "prefix": "$",
+   "label": "per screen, to start",
+   "tone": "red",
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "card",
+   "say": "Think about what that means. A drive in can't start the show until it's dark, and it can't show much more than a double feature a night. That's not many tickets to pay off a seventy thousand dollar *machine*.",
+   "lines": [
+    "Not many",
+    "*tickets*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "For a small theater, that's a lot of popcorn. Many couldn't afford it. This one, near Lompoc, California, was photographed on a foggy *day*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Drive-in_theatre_near_Lompoc,_California_LCCN2013632550.tif",
+   "caption": "A drive-in near Lompoc, California",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "But they never quite disappeared. |Chapter five. |The *survivors*.",
+   "number": 5,
+   "title": "The Survivors",
+   "line": "*Still showing*"
+  },
+  {
+   "type": "photo",
+   "say": "And plenty of screens just stand there, waiting. Tall, white, and blank, with nothing to show. For years, people figured that's how the story would end. It *didn't*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Drive-In_Movie_Theater_Screen.jpg",
+   "caption": "An empty drive-in screen",
+   "source": "Kevin, CC BY 2.0"
+  },
+  {
+   "type": "bars",
+   "say": "Here's the count in recent years, from Wikipedia. |Three hundred eighty nine in twenty thirteen. |Three hundred forty eight in twenty fourteen. |And three hundred five in twenty *nineteen*.",
+   "title": "U.S. drive-ins in recent years",
+   "items": [
+    {
+     "label": "2013",
+     "value": 389,
+     "tone": "ink"
+    },
+    {
+     "label": "2014",
+     "value": 348,
+     "tone": "ink"
+    },
+    {
+     "label": "2019",
+     "value": 305,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "Like this one, the sixty six Drive In, along Route sixty six in Carthage, Missouri. The tall screen, the old lettering, the little ticket *booth*.",
+   "item": "https://commons.wikimedia.org/wiki/File:66_Drive-In_Theatre,_Route_66,_Carthage,_Missouri_LCCN2010630400.tif",
+   "caption": "66 Drive-In, Carthage, Missouri",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Some still put the movies right up on the marquee, just like they used to. A double feature, under the evening *sky*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Double_Bill.jpg",
+   "caption": "A double bill on a drive-in marquee",
+   "source": "Jinx!, CC BY 2.0"
+  },
+  {
+   "type": "card",
+   "say": "And then, in twenty twenty, something nobody saw coming. The pandemic closed the indoor theaters. But you could sit in your own car, apart from everyone *else*.",
+   "lines": [
+    "Twenty",
+    "*twenty*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says drive ins saw a surge in several states. It cites a C N N estimate that, at the height of the pandemic, drive ins brought in |eighty five to ninety five percent of North America's box office *money*.",
+   "kicker": "Box office share, 2020",
+   "value": 95,
+   "suffix": "%",
+   "label": "up to, in a CNN estimate",
+   "tone": "gold",
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "For a few months, the old fields were full of cars again. Some looked a lot like this, cars in neat rows, all facing the same *screen*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Top-down_aerial_of_a_drive-in_cinema_(51226671818).jpg",
+   "caption": "A drive-in from above",
+   "source": "dronepicr, CC BY 2.0"
+  },
+  {
+   "type": "photo",
+   "say": "Here's another, from the air. You can see the shape right away. A big fan of parking rows, spread out in front of one white screen. It's built like an *amphitheater*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Keno_Outdoor_Theater.jpg",
+   "caption": "Keno Outdoor Theater from the air",
+   "source": "Towpilot, CC BY 3.0"
+  },
+  {
+   "type": "card",
+   "say": "And one of them didn't just survive, it turned into something else. Wikipedia says the Fort Lauderdale Swap Shop, which opened in nineteen sixty three, is a drive in that's also a daily flea *market*.",
+   "lines": [
+    "Movies by night,",
+    "*flea market by day*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  },
+  {
+   "type": "photo",
+   "say": "Others never left. This drive in sits in the country near Fort Payne, Alabama. A screen, a field, and a lot of *sky*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Drive-In_theatre_near_Fort_Payne,_Alabama_LCCN2010639526.tif",
+   "caption": "Near Fort Payne, Alabama",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So if there's still one near you, go this summer. Bring a blanket. Bring the kids, even the noisy ones. That's exactly who it was built *for*.",
+   "lines": [
+    "Bring the kids,",
+    "*even the noisy ones*"
+   ],
+   "source": "Wikipedia, Drive-in theater"
+  }
+ ]
+}
