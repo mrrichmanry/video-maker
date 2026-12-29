@@ -1,0 +1,518 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "scene",
+ "title": "San Francisco, 1906: The Earthquake and the Fire",
+ "description": "The story of the great San Francisco earthquake of April 18, 1906. The 42 seconds of shaking on the San Andreas Fault, the fires that burned for four days, the ham and eggs fire, dynamite firebreaks, General Frederick Funston's troops and Mayor Eugene Schmitz's looting order, the refugee camps and two-dollar relief houses, the insurance losses and the Panic of 1907, and how the city rebuilt in time for the 1915 world's fair. Figures from Wikipedia and the USGS, attributed. Photos by Arnold Genthe, the USGS, the Library of Congress and the Department of Defense, credited.",
+ "tags": [
+  "1906 San Francisco earthquake",
+  "San Francisco",
+  "earthquake",
+  "San Andreas Fault",
+  "Arnold Genthe",
+  "Frederick Funston",
+  "disaster history",
+  "California history",
+  "Panic of 1907",
+  "American history"
+ ],
+ "thumb": [
+  "42 SECONDS",
+  "*4 DAYS OF FIRE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:San_Francisco_Fire_Sacramento_Street_1906-04-18.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: 1906 San Francisco earthquake",
+   "url": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake"
+  },
+  {
+   "name": "USGS: The Great 1906 San Francisco Earthquake",
+   "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/"
+  },
+  {
+   "name": "Wikipedia: San Andreas Fault",
+   "url": "https://en.wikipedia.org/wiki/San_Andreas_Fault"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "It's twelve minutes past five on a Wednesday morning in April, nineteen oh six. Most of San Francisco is still asleep. And then the ground starts to *move*.",
+   "item": "https://www.loc.gov/item/2003671867/",
+   "caption": "Market and Turk Streets, April 1906",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the strong shaking lasted about |forty two seconds. Less than a minute. That's all it *took*.",
+   "kicker": "Strong shaking",
+   "value": 42,
+   "suffix": " sec",
+   "label": "April 18, 1906, 5:12 am",
+   "tone": "red",
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "But the earthquake wasn't even the worst of it. Wikipedia says most of the destruction came from what happened next. The city caught *fire*.",
+   "lines": [
+    "Then came",
+    "*the fire*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the great San Francisco earthquake of nineteen oh six. The shaking, the fire that burned for days, the army in the streets, and how a ruined city came back in less than ten *years*.",
+   "text": "San Francisco, 1906: The Earthquake and the Fire",
+   "line": "April 18, 1906"
+  },
+  {
+   "type": "chapter",
+   "say": "First, the shaking itself, and the fault that caused it. |Chapter one. |The *quake*.",
+   "number": 1,
+   "title": "The Quake",
+   "line": "*5:12 in the morning*"
+  },
+  {
+   "type": "card",
+   "say": "It didn't come without warning. Wikipedia says a strong foreshock hit about twenty seconds before the main shock. And then the real thing *arrived*.",
+   "lines": [
+    "A twenty second",
+    "*warning*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "stat",
+   "say": "How big was it? Wikipedia says the most widely accepted estimate is a magnitude of |seven point nine. Even today, that'd be an enormous *earthquake*.",
+   "kicker": "Magnitude",
+   "value": 7.9,
+   "decimals": 1,
+   "label": "most accepted estimate",
+   "tone": "red",
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "The cause was the San Andreas Fault, a giant crack in the earth that runs for hundreds of miles through California. And on that morning, a huge piece of it slipped all at *once*.",
+   "lines": [
+    "The San Andreas",
+    "*Fault*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "stat",
+   "say": "The US Geological Survey says the fault broke along about |two hundred ninety six miles, from south of San Francisco all the way up to Cape *Mendocino*.",
+   "kicker": "Fault that broke",
+   "value": 296,
+   "suffix": " mi",
+   "label": "about 477 km",
+   "tone": "gold",
+   "source": "USGS, The Great 1906 San Francisco Earthquake"
+  },
+  {
+   "type": "card",
+   "say": "In places, the ground on one side of the fault slid sideways past the other. Wikipedia says the biggest offset anyone measured on the surface was about twenty *feet*.",
+   "lines": [
+    "Twenty feet,",
+    "*sideways*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "And people felt it far away. The USGS says the shaking reached from southern Oregon to south of Los Angeles, and inland all the way to central *Nevada*.",
+   "lines": [
+    "Oregon to",
+    "*Los Angeles*"
+   ],
+   "source": "USGS, The Great 1906 San Francisco Earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "This is San Francisco City Hall, two days later, photographed by Walter Mendenhall of the Geological Survey. The dome's still standing. The building around it is just *gone*.",
+   "item": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_1906-04-20.jpg",
+   "caption": "City Hall, April 20, 1906",
+   "source": "Walter Mendenhall, USGS, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, the thing that turned a disaster into a catastrophe. |Chapter two. |The *fire*.",
+   "number": 2,
+   "title": "The Fire",
+   "line": "*Four days and nights*"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says more than |thirty fires broke out after the quake. And many of them started the same way, from broken gas *mains*.",
+   "kicker": "Fires after the quake",
+   "value": 30,
+   "label": "more than",
+   "tone": "red",
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "And the city's own fire chief, Dennis Sullivan, was badly hurt in the earthquake. Wikipedia says he later died. So the city lost its fire chief right when it needed him *most*.",
+   "lines": [
+    "The fire chief",
+    "*was hurt*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "One fire even got a nickname. The ham and eggs fire. Wikipedia says a woman lit her stove to make breakfast, on a chimney the quake had damaged. That one fire burned thirty city *blocks*.",
+   "lines": [
+    "The ham and eggs",
+    "*fire*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "This picture was taken that day by the photographer Arnold Genthe. Sacramento Street, with people standing in the road, and smoke filling the sky *ahead*.",
+   "item": "https://commons.wikimedia.org/wiki/File:San_Francisco_Fire_Sacramento_Street_1906-04-18.jpg",
+   "caption": "Sacramento Street, by Arnold Genthe",
+   "source": "Arnold Genthe, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the ham and eggs fire took out City Hall and the Hall of Records. Imagine that. The buildings that held the city's paperwork, *burning*.",
+   "lines": [
+    "The Hall",
+    "*of Records*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "To stop the fire, they tried dynamite. The idea was to blow up buildings in its path, to make a gap the flames couldn't jump. This photo shows walls being dynamited on Market *Street*.",
+   "item": "https://www.loc.gov/item/2005693032/",
+   "caption": "Dynamiting walls on Market Street",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It didn't always work. Wikipedia says the people setting the charges often weren't trained for it. And a lot of the buildings they blew up just caught fire *too*.",
+   "lines": [
+    "It didn't",
+    "*always work*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "stat",
+   "say": "When it was finally over, Wikipedia says about |twenty five thousand buildings had been destroyed, on four hundred ninety city *blocks*.",
+   "kicker": "Buildings destroyed",
+   "value": 25000,
+   "label": "on 490 blocks",
+   "tone": "red",
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "bars",
+   "say": "So which did more damage, the quake or the fire? Here's Wikipedia's estimate, in percent of the destruction. |The fire, as much as ninety five. |The shaking, the *rest*.",
+   "title": "Share of the destruction, in %",
+   "items": [
+    {
+     "label": "Fire, up to",
+     "value": 95,
+     "tone": "red"
+    },
+    {
+     "label": "Shaking, at least",
+     "value": 5,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "This is what was left of the Hibernian Bank, at Market and McAllister Streets. Just walls and *rubble*.",
+   "item": "https://www.loc.gov/item/2025662843/",
+   "caption": "The Hibernian Bank, after the fire",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here's Geary Street, looking toward the ruins of the Palace Hotel. Wikipedia says the opera singer Enrico Caruso was staying there that night. He left town, and reportedly swore he'd never come *back*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Geary_Street_looking_toward_ruins_of_the_Palace_Hotel.jpg",
+   "caption": "Geary Street and the Palace Hotel ruins",
+   "source": "Edgar A. Cohen, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But not everything was lost. Wikipedia says the botanist Alice Eastwood saved the California Academy of Sciences' collection of rare plant *specimens*.",
+   "lines": [
+    "Alice",
+    "*Eastwood*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "chapter",
+   "say": "And while the city burned, the army moved in. |Chapter three. |The *army*.",
+   "number": 3,
+   "title": "The Army",
+   "line": "*Troops in the streets*"
+  },
+  {
+   "type": "photo",
+   "say": "This is General Frederick Funston. Wikipedia says he sent federal troops into the city from Angel Island, out in the *bay*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FUNSTON,_FRED._GENERAL._LCCN2016856110.jpg",
+   "caption": "General Frederick Funston",
+   "source": "Harris and Ewing, Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Before long, Wikipedia says, more than |four thousand federal troops were serving in the city. A whole army, in the middle of San *Francisco*.",
+   "kicker": "Federal troops",
+   "value": 4000,
+   "label": "more than",
+   "tone": "teal",
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "Here are soldiers in the ruins, in a photo from the Defense Department's archives. Soldiers like these were all over the ruined *city*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Soldiers_in_San_Francisco_1906_ruins_DA-SN-03-00962.JPEG",
+   "caption": "Soldiers in the ruins, 1906",
+   "source": "US Department of Defense, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the mayor, Eugene Schmitz. On the very first day, Wikipedia says, he put out a proclamation about looting. And it was blunt.",
+   "item": "https://commons.wikimedia.org/wiki/File:Eugene_E._Schmitz,_Mayor_of_San_Francisco.jpg",
+   "caption": "Mayor Eugene Schmitz",
+   "source": "Elite Studio, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "kill any and all persons found engaged in Looting",
+   "text": "kill any and all persons found engaged in Looting",
+   "by": "Mayor Eugene Schmitz's proclamation",
+   "reader": "man",
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "That order went to the police and the troops. And Wikipedia says not every soldier behaved well either. A retired army captain wrote to his mother about looting by some of the soldiers *themselves*.",
+   "lines": [
+    "Not every",
+    "*soldier*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "These soldiers are posing outside the Hall of Justice. Wikipedia says the army stayed in charge of relief until July first, nineteen oh six, when the city took it *back*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Soldiers_outside_Hall_of_Justice_in_San_Francisco_1906_DA-SN-03-00956.JPEG",
+   "caption": "Soldiers at the Hall of Justice",
+   "source": "US Department of Defense, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "So what happens to a city when most of it is gone? |Chapter four. |The *comeback*.",
+   "number": 4,
+   "title": "The Comeback",
+   "line": "*1906 to 1915*"
+  },
+  {
+   "type": "stat",
+   "say": "First, the people. Wikipedia says somewhere between two hundred twenty seven thousand and |three hundred thousand people lost their homes. The whole city only had about four hundred ten *thousand*.",
+   "kicker": "Left homeless",
+   "value": 300000,
+   "label": "up to, of about 410,000",
+   "tone": "red",
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "So they camped wherever they could. This is Jefferson Square, where five thousand refugees set up camp, according to the photo's own *caption*.",
+   "item": "https://www.loc.gov/item/2023635710/",
+   "caption": "Refugees camped in Jefferson Square",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Help came from all over. Wikipedia says Congress set aside two and a half million dollars. Andrew Carnegie gave a hundred thousand. So did Standard *Oil*.",
+   "lines": [
+    "Help from",
+    "*everywhere*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "And here's the bread line at Jefferson Square. Wikipedia says bread was shipped in from as far away as Idaho and Utah, and soup kitchens fed the *city*.",
+   "item": "https://www.loc.gov/item/2023636670/",
+   "caption": "A bread line at Jefferson Square",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This photo shows a whole street of tents in the Presidio, the army post on the north end of the city. Families lived like this for *months*.",
+   "item": "https://www.loc.gov/item/2005693028/",
+   "caption": "A street of tents in the Presidio",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then the army built little wooden houses. Wikipedia says there were five thousand six hundred ten of them, in eleven camps, for about twenty thousand people. They rented for two dollars a *month*.",
+   "lines": [
+    "Two dollars",
+    "*a month*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "bars",
+   "say": "Now the money. Here's what Wikipedia says the disaster cost, in millions of dollars at the time. |Property losses, more than four hundred. |Insurance paid, up to about two hundred sixty *five*.",
+   "title": "The bill, in millions of $",
+   "items": [
+    {
+     "label": "Property losses",
+     "value": 400,
+     "tone": "red"
+    },
+    {
+     "label": "Insurance paid, up to",
+     "value": 265,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "And here's the catch. Wikipedia says most policies covered fire, but not earthquake shaking. And twenty insurance companies went *bankrupt*.",
+   "lines": [
+    "Fire, yes.",
+    "*Shaking, no*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "And people kept their spirits up. This one is titled, cheerful in adversity, in a refugee camp, April nineteen oh *six*.",
+   "item": "https://www.loc.gov/item/2023635597/",
+   "caption": "Cheerful in adversity, April 1906",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It even rippled through Wall Street. Wikipedia says the gold shipped west to pay San Francisco's insurance claims helped set off the bank panic of nineteen oh *seven*.",
+   "lines": [
+    "The Panic",
+    "*of 1907*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "One bank helped people get started again. Wikipedia says the Bank of Italy, which later became Bank of America, gave out early money, and chartered ships to bring in lumber for *rebuilding*.",
+   "lines": [
+    "The Bank",
+    "*of Italy*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "This is City Hall from Van Ness Avenue, two days after the quake. Out of ruins like these, the city started over. And it didn't waste any *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ruins_of_City_Hall,_from_the_corners_of_Van_Ness_Ave._and_Market_Sts.,_Friday_the_20th,_April_1906_LCCN89709550.jpg",
+   "caption": "City Hall ruins from Van Ness Avenue",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And here's something you might not expect. Wikipedia says the destroyed records helped many Chinese immigrants claim they were citizens, because the papers that might've said otherwise were *gone*.",
+   "lines": [
+    "The records",
+    "*were gone*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "By nineteen fifteen, Wikipedia says, the rebuilding was mostly done. That year, San Francisco hosted a world's fair, the Panama Pacific Exposition, to show off how it had risen from the *ashes*.",
+   "lines": [
+    "Risen from",
+    "*the ashes*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it played out, from Wikipedia. |April eighteenth, nineteen oh six, the quake. |Nineteen oh seven, the bank panic. |June nineteen oh eight, the last relief camp closes. |And nineteen fifteen, the world's *fair*.",
+   "title": "From ruins to the fair",
+   "events": [
+    {
+     "year": "1906",
+     "text": "The quake"
+    },
+    {
+     "year": "1907",
+     "text": "The bank panic"
+    },
+    {
+     "year": "1908",
+     "text": "Last camp closes"
+    },
+    {
+     "year": "1915",
+     "text": "The world's fair"
+    }
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "card",
+   "say": "The scientists learned from it too. The USGS says Harry Fielding Reid studied the way the ground moved in nineteen oh six, and came up with the elastic rebound theory. It's still the main way scientists explain how earthquakes *build up*.",
+   "lines": [
+    "Elastic",
+    "*rebound*"
+   ],
+   "source": "USGS, The Great 1906 San Francisco Earthquake"
+  },
+  {
+   "type": "card",
+   "say": "And the official report on the quake, led by Andrew Lawson, came out in nineteen oh eight. The USGS says it's arguably the most important study of a single earthquake that's ever been *done*.",
+   "lines": [
+    "The Lawson",
+    "*report*"
+   ],
+   "source": "USGS, The Great 1906 San Francisco Earthquake"
+  },
+  {
+   "type": "stat",
+   "say": "And the death toll? Early counts were only in the hundreds. But in two thousand five, Wikipedia says, San Francisco's Board of Supervisors officially recognized more than |three *thousand*.",
+   "kicker": "Deaths, official today",
+   "value": 3000,
+   "label": "more than",
+   "tone": "red",
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  },
+  {
+   "type": "photo",
+   "say": "This is Lotta's Fountain, on Market Street. Wikipedia says survivors have gathered here every year since nineteen fifteen. The last known survivor, William Del Monte, died in twenty sixteen, just eleven days before his hundred and tenth *birthday*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lotta's_Fountain_(San_Francisco)_July_2022.jpg",
+   "caption": "Lotta's Fountain today",
+   "source": "Benoit Prieur, CC0, Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "So if you ever stand on Market Street on an April morning, a little after five, remember. Forty two seconds of shaking, four days of fire, and a city that just wouldn't stay *down*.",
+   "lines": [
+    "Forty two",
+    "*seconds*"
+   ],
+   "source": "Wikipedia, 1906 San Francisco earthquake"
+  }
+ ]
+}
