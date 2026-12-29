@@ -1,0 +1,443 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "question",
+ "title": "The Great Molasses Flood: Boston, 1919",
+ "description": "The story of the Great Molasses Flood of January 15, 1919, when a 2.3-million-gallon tank burst in Boston's North End: the leaking tank painted brown, the warm day, the wave that buckled the elevated railway, why thick, cold molasses made the rescue so hard, the cadets who waded in, the cleanup, the lawsuit that found the company responsible, and the new building rules that followed. Figures from Wikipedia, attributed. Public domain photos, credited.",
+ "tags": [
+  "Great Molasses Flood",
+  "Boston Molasses Disaster",
+  "1919",
+  "Boston history",
+  "North End",
+  "disaster history",
+  "Prohibition",
+  "engineering failure",
+  "American history",
+  "strange history"
+ ],
+ "thumb": [
+  "A WAVE",
+  "*OF MOLASSES*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Great Molasses Flood",
+   "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+  },
+  {
+   "name": "City of Boston Archives: Molasses Flood photos",
+   "url": "https://www.cityofboston.gov/archivesandrecords/"
+  },
+  {
+   "name": "Wikipedia: Eighteenth Amendment",
+   "url": "https://en.wikipedia.org/wiki/Eighteenth_Amendment_to_the_United_States_Constitution"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "This is Boston's North End, in January nineteen nineteen. Buildings crushed. Rail tracks bent. Wagons tossed around like toys. And everything in this picture is covered in something brown and *sticky*.",
+   "item": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
+   "caption": "Boston's North End, January 1919",
+   "source": "Boston Public Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't mud. It wasn't floodwater. It was molasses. So how does a city get hit by a wave of syrup? And how could something that slow ever kill *anyone*?",
+   "lines": [
+    "A wave",
+    "*of syrup?*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says it killed |twenty one people, and hurt about a hundred and fifty more. Horses and dogs were caught in it too. All in the middle of a winter *afternoon*.",
+   "kicker": "People killed",
+   "value": 21,
+   "label": "and about 150 injured",
+   "tone": "red",
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Great Molasses Flood. The day a giant tank burst in Boston, and what it taught America about who's responsible when things *break*.",
+   "text": "The Great Molasses Flood: Boston, 1919",
+   "line": "January 15, 1919"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a tank, and a rush. |Chapter one. |The *tank*.",
+   "number": 1,
+   "title": "The Tank",
+   "line": "*529 Commercial Street*"
+  },
+  {
+   "type": "card",
+   "say": "First, what is molasses? It's the thick, dark syrup that's left over when sugar gets made. You might keep a jar of it for baking. Now picture more than two million gallons of it, in one *place*.",
+   "lines": [
+    "Picture two",
+    "*million gallons*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Here it is, the tank itself, on Commercial Street right by the harbor. Wikipedia says it belonged to the Purity Distilling Company, which a bigger firm, United States Industrial Alcohol, bought in nineteen *seventeen*.",
+   "item": "https://commons.wikimedia.org/wiki/File:North_End_molasses_tank.jpg",
+   "caption": "The molasses tank in the North End",
+   "source": "The Bostonian Society, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Why'd anyone need that much molasses? Wikipedia says it can be fermented into ethanol, and ethanol was a key part of making *munitions*. The company also made rum. And the molasses went into this *tank*.",
+   "lines": [
+    "Molasses into",
+    "*alcohol*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "list",
+   "say": "And this was a big tank. |Wikipedia says it stood fifty feet tall. |It was ninety feet across. |And it could hold up to two point three million gallons of *molasses*.",
+   "title": "The tank",
+   "points": [
+    "50 feet tall",
+    "90 feet across",
+    "Up to 2.3 million gallons"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't built carefully. Wikipedia says the man in charge of building it, Arthur Jell, had no architectural or engineering experience. And he ignored warning signs, like groaning noises every time the tank was *filled*.",
+   "lines": [
+    "Groaning",
+    "*noises*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "stat",
+   "say": "Here's another strange number. Wikipedia says the tank had been filled all the way to the top only |eight times since it was built. For a tank that size, that's barely *broken in*.",
+   "kicker": "Times filled to the top",
+   "value": 8,
+   "label": "before January 1919",
+   "tone": "ink",
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "It leaked, too. Wikipedia says it may have leaked from the very first time it was filled, in nineteen fifteen. It leaked so badly that the company painted it brown, so the leaks wouldn't show. That's not a fix. That's a cover *up*.",
+   "lines": [
+    "Painted brown",
+    "*to hide it*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "And some neighbors didn't mind. Wikipedia says people living nearby would collect the leaking molasses and take it home. Free sugar, right there on the street. They didn't know what they were looking *at*.",
+   "lines": [
+    "Free sugar",
+    "*on the street*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came a warm day in the middle of winter. |Chapter two. |The *wave*.",
+   "number": 2,
+   "title": "The Wave",
+   "line": "*12:30 PM, January 15*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says that after several freezing days, the temperature on January fifteenth rose above forty degrees. A fresh load of molasses had been warmed up two days earlier, so it would flow more *easily*.",
+   "lines": [
+    "A warm day",
+    "*in January*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "At about twelve thirty in the afternoon, the tank came apart. And two million gallons of molasses came pouring out into the *street*.",
+   "lines": [
+    "About",
+    "*12:30 PM*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "bars",
+   "say": "How big was the wave? Wikipedia gives two numbers, in feet, and they don't agree. |The article says it peaked at twenty five feet. |The memorial plaque in the park says forty *feet*.",
+   "title": "The molasses wave, in feet",
+   "items": [
+    {
+     "label": "Height, Wikipedia",
+     "value": 25,
+     "tone": "ink"
+    },
+    {
+     "label": "Height, the plaque",
+     "value": 40,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "stat",
+   "say": "Either way, it moved fast. Wikipedia says the wave of molasses rolled through the streets at about |thirty five miles an hour. Nobody could outrun that. There wasn't time to *try*.",
+   "kicker": "Speed of the wave",
+   "value": 35,
+   "suffix": " mph",
+   "label": "about 56 km/h",
+   "tone": "red",
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "It hit the elevated railway that ran along Atlantic Avenue. The plaque says the wave buckled the tracks. This is what the elevated structure looked like *afterward*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boston_Elevated_Railway_after_the_Molasses_Flood,_January_1919,_from_the_City_of_Boston_Archives_-_9800-018-054.jpg",
+   "caption": "Under the elevated railway, January 1919",
+   "source": "Boston Elevated Railway Co., City of Boston Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And this was a Wednesday, in the middle of a working day, in a crowded neighborhood right by the harbor. People were out in the street, working, shopping, walking home for *lunch*.",
+   "lines": [
+    "A working day,",
+    "*in a crowded place*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says the wave even tipped a streetcar briefly off its tracks. Here's a streetcar sitting in the wreckage afterward, with people standing around in the *mess*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boston_Elevated_Railway_after_the_Molasses_Flood,_January_1919,_from_the_City_of_Boston_Archives_-_9800-018-031.jpg",
+   "caption": "A streetcar in the wreckage",
+   "source": "Boston Elevated Railway Co., City of Boston Archives, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And these are the elevated tracks themselves, twisted out of line. Imagine being on a train up there when the wave came. You'd have felt the whole thing *shake*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boston_Elevated_Railway_after_the_Molasses_Flood,_January_1919,_from_the_City_of_Boston_Archives_-_9800-018-052.jpg",
+   "caption": "The twisted elevated tracks",
+   "source": "Boston Elevated Railway Co., City of Boston Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Buildings went down too. Wikipedia lists a fire station, Firehouse thirty one, among the buildings that were heavily *damaged*.",
+   "lines": [
+    "Firehouse 31,",
+    "*heavily damaged*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "And look at this. Part of the elevated structure, knocked right off its supports. Steel that was built to carry trains, bent by a wave of *syrup*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boston_Elevated_Railway_after_the_Molasses_Flood,_January_1919,_from_the_City_of_Boston_Archives_-_9800-018-035.jpg",
+   "caption": "A wrecked section of the elevated railway",
+   "source": "Boston Elevated Railway Co., City of Boston Archives, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the molasses did something nobody expected. |Chapter three. |The *rescue*.",
+   "number": 3,
+   "title": "The Rescue",
+   "line": "*That afternoon*"
+  },
+  {
+   "type": "card",
+   "say": "Here's the deadly part. Remember, the molasses had been warmed up. When it spilled out into the cold January air, it didn't stay runny. A two thousand sixteen study from Harvard found it cooled and thickened *quickly*.",
+   "lines": [
+    "It got",
+    "*thicker*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "So people caught in it couldn't swim out, and they couldn't climb out. It was like being stuck in wet cement, and every minute it got worse. Wikipedia says it made the rescue much *harder*.",
+   "lines": [
+    "Like wet",
+    "*cement*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Help poured in from all over the city. This photo shows an ambulance in the wreckage, with rescuers trying to work through the *mess*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1919_MolassesFlood_Boston.png",
+   "caption": "An ambulance at the scene",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "The first help came from the water. Wikipedia says one hundred sixteen cadets from a training ship, the U. S. S. Nantucket, got there first. They waded into molasses up to their knees to pull out *survivors*.",
+   "lines": [
+    "The cadets",
+    "*came first*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the cadets were led by Lieutenant Commander H. J. Copeland. They weren't trained for anything like this. Nobody was. There'd never been anything like this *before*.",
+   "lines": [
+    "Nothing like it",
+    "*before*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the American Red Cross's own photo of the scene, from its files on the Boston molasses explosion. The streets are just *gone*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boston,_Mass._Boston_molasses_explosion_14968a.jpg",
+   "caption": "The scene, American Red Cross photo",
+   "source": "American Red Cross, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the wreckage under the elevated tracks. Wood, metal, and molasses, all mixed together into one huge *pile*.",
+   "item": "https://commons.wikimedia.org/wiki/File:GreatMolassesFlood_1919-Wreckage_under_the_elevated_tracks.jpg",
+   "caption": "Wreckage under the elevated tracks",
+   "source": "Public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then Boston had to clean up, and find someone to blame. |Chapter four. |The *aftermath*.",
+   "number": 4,
+   "title": "The Aftermath",
+   "line": "*1919 to 1925*"
+  },
+  {
+   "type": "card",
+   "say": "Even after the rescue, the molasses wasn't going anywhere, and nobody really knew how to get rid of it. It had soaked into the streets, the buildings and the clothes of everyone who'd been out there *helping*.",
+   "lines": [
+    "Soaked into",
+    "*everything*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "The next morning, the news was everywhere. This is the Boston Daily Globe on January sixteenth. Molasses tank explosion, it says, in letters you could read from across the *room*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boston_Daily_Globe_Jan._16,_1919.png",
+   "caption": "The Boston Daily Globe, January 16, 1919",
+   "source": "Boston Daily Globe, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Cleaning it up wasn't easy. Wikipedia says crews used salt water from a fireboat, and sand, to break it up. The area right around the tank took weeks to clear. And the harbor stayed brown until *summer*.",
+   "lines": [
+    "Brown",
+    "*until summer*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the wrecked elevated structure again, with a piece of debris jammed into it. Every surface down here was coated. Wikipedia says Bostonians describe those weeks with one line. Everything a Bostonian touched was *sticky*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boston_1919_molasses_disaster_-_el_train_structure.jpg",
+   "caption": "The elevated structure after the flood",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "And then the timing. Wikipedia says the Eighteenth Amendment, the one that started Prohibition, was ratified the very next day, January sixteenth, nineteen *nineteen*.",
+   "lines": [
+    "The very",
+    "*next day*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "photo",
+   "say": "Here's how The New York Times covered that on January seventeenth, with a map of the states that had voted for it. Wikipedia says the ban took effect one year later. And Boston was still *sticky*.",
+   "item": "https://commons.wikimedia.org/wiki/File:19190117_Prohibition_-_Eighteenth_Amendment_-_The_New_York_Times.jpg",
+   "caption": "The New York Times, January 17, 1919",
+   "source": "The New York Times, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then came the lawsuits. Wikipedia says one hundred nineteen residents sued the company together, in a class action. The company's answer? Anarchists must have blown up the *tank*.",
+   "lines": [
+    "Blame",
+    "*the anarchists*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "A court appointed an auditor named Hugh W. Ogden to sort it out. Wikipedia says after three years of hearings, he found the company was responsible. Not bombers. The tank *itself*.",
+   "lines": [
+    "The tank",
+    "*itself*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "stat",
+   "say": "And the company paid. Wikipedia says the damages came to |six hundred twenty eight thousand dollars. That's about eleven point seven million in today's money. Families of victims got about seven thousand dollars *each*.",
+   "kicker": "Damages paid",
+   "value": 628,
+   "prefix": "$",
+   "suffix": "K",
+   "label": "about $11.7 million today",
+   "tone": "gold",
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "list",
+   "say": "So what went wrong with the tank? |A two thousand fourteen investigation, Wikipedia says, found its steel was only about half as thick as it should have been. |The steel lacked manganese, which made it more brittle. |And cracks formed around the rivet *holes*.",
+   "title": "Why it broke",
+   "points": [
+    "Steel half as thick as needed",
+    "Brittle, low-manganese steel",
+    "Cracks at the rivet holes"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "Out of all that came new rules. Wikipedia says the disaster led to building regulations, like having a licensed architect and civil engineer sign off on big projects like that *tank*.",
+   "lines": [
+    "A licensed",
+    "*engineer, please*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "Think about that the next time you see an engineer's stamp on a set of building plans. It's there because of disasters like this one. Somebody has to check that the steel's thick *enough*.",
+   "lines": [
+    "Somebody has",
+    "*to check*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "quote",
+   "say": "The smell of molasses remained for decades a distinctive, unmistakable atmosphere of Boston.",
+   "text": "The smell of molasses remained for decades a distinctive, unmistakable atmosphere of Boston.",
+   "by": "Edwards Park, quoted by Wikipedia",
+   "reader": "man",
+   "source": "Wikipedia, Great Molasses Flood"
+  },
+  {
+   "type": "card",
+   "say": "Today there's a small plaque in a park near the spot. It says a molasses tank at five twenty nine Commercial Street exploded under pressure, killing twenty one people. For decades, Wikipedia says, people said the old neighborhood smelled sweet on hot summer *days*.",
+   "lines": [
+    "Sweet,",
+    "*on a hot day*"
+   ],
+   "source": "Wikipedia, Great Molasses Flood"
+  }
+ ]
+}
