@@ -1,0 +1,493 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "question",
+ "title": "Sears: The Store That Came in the Mail",
+ "description": "The rise and fall of Sears: Richard Sears and his mail-order watches, the catalog that grew to 532 pages, the giant Chicago mail-order plant, Julius Rosenwald's $21 million pledge, more than 70,000 kit houses sold by mail, the first stores, Craftsman, Allstate and Discover, the Sears Tower, the end of the big book, and the 2018 bankruptcy. Figures from Wikipedia, attributed. Public domain and Creative Commons images, credited.",
+ "tags": [
+  "Sears",
+  "Sears catalog",
+  "Sears kit homes",
+  "mail order",
+  "Richard Sears",
+  "Julius Rosenwald",
+  "Craftsman",
+  "retail history",
+  "nostalgia",
+  "American history"
+ ],
+ "thumb": [
+  "70,000 HOUSES",
+  "*BY MAIL*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:SearsHome115.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Sears",
+   "url": "https://en.wikipedia.org/wiki/Sears"
+  },
+  {
+   "name": "Wikipedia: Sears Catalog Home",
+   "url": "https://en.wikipedia.org/wiki/Sears_Catalog_Home"
+  },
+  {
+   "name": "Library of Congress: Carol M. Highsmith Archive",
+   "url": "https://www.loc.gov/collections/carol-m-highsmith/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Wikipedia says that between nineteen oh eight and nineteen forty two, one store sold |more than seventy thousand houses. By mail. You picked one out of a catalog, and it came by *train*.",
+   "kicker": "Houses sold by mail",
+   "value": 70000,
+   "suffix": "+",
+   "label": "1908 to 1942",
+   "tone": "gold",
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "card",
+   "say": "So how did a company that sold you a house, your tools, your washing machine and your Christmas toys end up with just a handful of stores *left*?",
+   "lines": [
+    "How did it",
+    "*all go?*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "photo",
+   "say": "It started with ads like this one, from eighteen ninety eight. Send us one dollar, it says, and we'll ship you the stove. The name at the bottom is Sears, Roebuck and *Company*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sears,_Roebuck_Acme_Queen_stove_advertisement,_Hoard's_Dairyman,_December_1898.jpg",
+   "caption": "A Sears stove ad, 1898",
+   "source": "Sears, Roebuck & Co., public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Sears, the store that came in the mail. And it's a bigger story than you'd *think*.",
+   "text": "Sears: The Store That Came in the Mail",
+   "line": "1886 to today"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a box of watches. |Chapter one. |The *watches*.",
+   "number": 1,
+   "title": "The Watches",
+   "line": "*1886 to 1900*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Richard Sears. He wasn't a shopkeeper at all. Wikipedia says he was a railroad station agent in Minnesota when he started selling watches by mail in eighteen eighty *six*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Richard_Warren_Sears.jpg",
+   "caption": "Richard W. Sears",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "He called it the R W Sears Watch Company. That same year, he met a watch repairman named Alvah Roebuck. Put their names together, and you've got a name just about every American would come to *know*.",
+   "lines": [
+    "Sears,",
+    "*and Roebuck*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "card",
+   "say": "In eighteen eighty seven, the business moved to Chicago. And Wikipedia says that's when Sears put out its first mail order catalog, selling watches, diamonds and *jewelry*.",
+   "lines": [
+    "Chicago,",
+    "*1887*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "bars",
+   "say": "Then the catalog started to grow. And it didn't grow slowly. |Wikipedia says that by eighteen ninety four it had three hundred twenty two pages. |Just a year later, it had five hundred thirty *two*.",
+   "title": "The Sears catalog, in pages",
+   "items": [
+    {
+     "label": "1894",
+     "value": 322,
+     "tone": "ink"
+    },
+    {
+     "label": "1895",
+     "value": 532,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "photo",
+   "say": "And it sold just about everything. If you couldn't find it in there, you probably didn't need it. Here's a page offering dulcimers. You could order music, farm tools, or furniture, without ever leaving the *farm*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Searsdulcimer.png",
+   "caption": "Dulcimers in a Sears catalog",
+   "source": "Sears, Roebuck & Co., public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Like this parlor organ. It's a real one. A museum in Phoenix shows it with the catalog page from around nineteen oh two. The price was twenty seven dollars and forty five *cents*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Acme_Queen_Parlor_Organ,_$27.45_at_c.1902_Sears_Roebuck_Catalog,_MIM_PHX.jpg",
+   "caption": "An Acme Queen parlor organ, about 1902",
+   "source": "Dave Fey, public domain"
+  },
+  {
+   "type": "card",
+   "say": "For families out in the country, that's hard to overstate. The nearest real store might be a long wagon ride away. But the mail came to *you*.",
+   "lines": [
+    "The mail",
+    "*came to you*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "list",
+   "say": "People gave it nicknames. |In the business, Wikipedia says, it was the Consumers' Bible. |At Christmas, the toy catalog was the Wishbook. |And the main one was simply the big *book*.",
+   "title": "What people called it",
+   "points": [
+    "The Consumers' Bible",
+    "The Wishbook, at Christmas",
+    "The big book"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "chapter",
+   "say": "Then Sears got bigger than anyone imagined. |Chapter two. |The *machine*.",
+   "number": 2,
+   "title": "The Machine",
+   "line": "*1900 to 1925*"
+  },
+  {
+   "type": "photo",
+   "say": "Here's Richard Sears at his desk in nineteen oh six, in a stereo view from that year. Two pictures, side by side, made to be seen through a *viewer*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mr_Sears_-_President_of_Sears_Roebuck_at_his_desk_1906_(6043566777).jpg",
+   "caption": "Richard Sears at his desk, 1906",
+   "source": "CC BY 2.0, uploaded by Richard from USA"
+  },
+  {
+   "type": "card",
+   "say": "Think about what Sears had become by then. A business run almost entirely on paper. Orders came in by mail, by the sackful. And every one of them had to be found, packed and *shipped*.",
+   "lines": [
+    "Run on",
+    "*paper*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "photo",
+   "say": "By then, Sears had a giant mail order plant in Chicago. This view from the same set shows the street outside, at *noon*.",
+   "item": "https://commons.wikimedia.org/wiki/File:On_the_Street_at_Noon_-_Sears_Roebuck_Chicago_ILL_1906_(6043313379).jpg",
+   "caption": "The street at noon, Sears in Chicago, 1906",
+   "source": "CC BY 2.0, uploaded by Richard from USA"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the train shed and the shipping rooms. That's where all those orders headed out across the *country*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Train_Shed_and_Shipping_Rooms_-_Sears_Roebuck_Chicago_ILL_1906_(6043968718).jpg",
+   "caption": "The train shed and shipping rooms, 1906",
+   "source": "CC BY 2.0, uploaded by Richard from USA"
+  },
+  {
+   "type": "card",
+   "say": "An order came in as a letter, and went back out as a package. For millions of families, that was what shopping *meant*.",
+   "lines": [
+    "In as a letter,",
+    "*out as a package*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "photo",
+   "say": "The plant even had a room just for records. That's right, records. Talking machine records, they called them back then. Rows and rows of *shelves*.",
+   "item": "https://commons.wikimedia.org/wiki/File:A_Few_Talking_Machine_Records_-_Sears_Roebuck_Chicago_ILL_1906_(6043529909).jpg",
+   "caption": "Talking machine records at Sears, 1906",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then in nineteen oh eight, a new man took over. Wikipedia says Julius Rosenwald became president of Sears that *year*.",
+   "lines": [
+    "Julius",
+    "*Rosenwald*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "photo",
+   "say": "Here he is years later, outside the White House. He'd lead the company through some of its biggest *years*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Julius_Rosenwald_of_Chicago,_President_of_Sears,_Roebuck_and_Co.,_half-length_portrait,_standing_outside_the_White_House,_facing_left_LCCN94509159.jpg",
+   "caption": "Julius Rosenwald",
+   "source": "National Photo Company, Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And when hard times hit in nineteen twenty one, he did something unusual. Wikipedia says he pledged |twenty one million dollars of his own money to save the company. That's about two hundred ninety million in today's *dollars*.",
+   "kicker": "Rosenwald's pledge, 1921",
+   "value": 21,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "from his own pocket",
+   "tone": "gold",
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "photo",
+   "say": "Sears sold farm equipment too. This ad from nineteen oh six offers a gasoline engine for fifty three dollars and forty five *cents*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sears,_Roebuck_gasoline_engine_advertisement,_Wallaces'_Farmer,_November_1906.jpg",
+   "caption": "A Sears gasoline engine ad, 1906",
+   "source": "Sears, Roebuck & Co., public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then Sears started selling something much bigger. |Chapter three. |The *houses*.",
+   "number": 3,
+   "title": "The Houses",
+   "line": "*1908 to 1940*"
+  },
+  {
+   "type": "photo",
+   "say": "Yes, whole houses. You didn't misread that. Starting in nineteen oh eight, you could flip through a catalog, pick a house, and order it. This page shows one of them, for seven hundred twenty five dollars, with the floor plans right *underneath*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SearsHome115.jpg",
+   "caption": "A house from the Sears catalog",
+   "source": "Sears, Roebuck & Co., public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the nineteen oh eight catalog had forty four styles, priced from three hundred sixty dollars up to |two thousand eight hundred ninety *dollars*.",
+   "kicker": "The priciest, 1908",
+   "value": 2890,
+   "prefix": "$",
+   "label": "the cheapest was $360",
+   "tone": "gold",
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "list",
+   "say": "And here's what showed up. |Wikipedia says the materials came mostly by railroad boxcar. |They weighed about twenty five tons. |And there were more than thirty thousand *parts*.",
+   "title": "A house in a boxcar",
+   "points": [
+    "Shipped by railroad boxcar",
+    "About 25 tons",
+    "More than 30,000 parts"
+   ],
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "photo",
+   "say": "The lumber was even marked, so you'd know where each piece went. You couldn't get lost. This photo shows stamped lumber found inside one of those houses, decades *later*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Photo_of_stamped_lumber_found_in_a_Sears_catalog_house.jpg",
+   "caption": "Stamped lumber in a Sears house",
+   "source": "Rosemary Thornton, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "By the nineteen twenties, there wasn't just one catalog. There was a whole catalog just for homes. This is the cover from nineteen twenty two. Modern Homes, it *says*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1922_Sears_Modern_Homes_Catalog.jpg",
+   "caption": "The 1922 Sears Modern Homes catalog",
+   "source": "Sears, Roebuck and Company, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And there were a lot to choose from. Wikipedia says Sears offered roughly three hundred seventy designs over the years, from tiny cottages to big family *homes*.",
+   "lines": [
+    "About 370",
+    "*designs*"
+   ],
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "photo",
+   "say": "The fanciest model was the Magnolia. Wikipedia says only seven are known to still be standing *today*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sears_Magnolia_Catalog_Image.jpg",
+   "caption": "The Magnolia, in the Sears catalog",
+   "source": "Sears, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Whole neighborhoods went up this way. Wikipedia says that in nineteen eighteen, Standard Oil bought about one hundred forty nine of them in bulk for miners in Carlinville, *Illinois*.",
+   "lines": [
+    "A whole",
+    "*neighborhood*"
+   ],
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "card",
+   "say": "Here's the strange part, and it's true. Nobody knows exactly where they all are. Wikipedia says the company's sales records were later destroyed in a corporate house *cleaning*.",
+   "lines": [
+    "The records",
+    "*are gone*"
+   ],
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "photo",
+   "say": "Many are still lived in today. These twin Sears houses, in Tuscumbia, Alabama, were both built from kits ordered out of the *catalog*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Twin_Sears_houses_built_from_kits_ordered_from_the_Sears_Department_Store_catalog._Tuscumbia,_Alabama_LCCN2010640757.tif",
+   "caption": "Twin Sears kit houses, Tuscumbia, Alabama",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So if you live in an older house, here's a fun thing to check. Look at the beams in the attic or the basement. If you find letters and numbers stamped on the lumber, you might be living in a house that came from a *catalog*.",
+   "lines": [
+    "Check",
+    "*the attic*"
+   ],
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "card",
+   "say": "But the house business had a hard ending. Sears also lent people money to buy them. When the Depression hit, Wikipedia says, many buyers couldn't pay. Sears stopped offering mortgages at the end of nineteen thirty *three*.",
+   "lines": [
+    "The Depression",
+    "*hit*"
+   ],
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says Sears had to liquidate |eleven million dollars in bad home loans. The Modern Homes catalog ended after nineteen *forty*.",
+   "kicker": "Bad home loans",
+   "value": 11,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "liquidated by Sears",
+   "tone": "red",
+   "source": "Wikipedia, Sears Catalog Home"
+  },
+  {
+   "type": "chapter",
+   "say": "Meanwhile, Sears was opening real stores. |Chapter four. |The *stores*.",
+   "number": 4,
+   "title": "The Stores",
+   "line": "*1925 to 2018*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the first Sears store opened on February second, nineteen twenty five, in Chicago. People had cars now, and they didn't have to wait for the mail. They could drive to the store *themselves*.",
+   "lines": [
+    "The first store,",
+    "*1925*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "timeline",
+   "say": "And Sears kept adding brands you'd know. |Craftsman tools, starting in nineteen twenty seven. |Allstate insurance, in nineteen thirty one. |And the Discover card, in nineteen eighty *five*.",
+   "title": "Brands you'd know",
+   "events": [
+    {
+     "year": "1927",
+     "text": "Craftsman"
+    },
+    {
+     "year": "1931",
+     "text": "Allstate"
+    },
+    {
+     "year": "1985",
+     "text": "Discover card"
+    }
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "card",
+   "say": "And the Kenmore name, Wikipedia says, became a major national brand. For a lot of families, the washer, the dryer and the fridge all said *Kenmore*.",
+   "lines": [
+    "It all said",
+    "*Kenmore*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "card",
+   "say": "And in the early nineteen seventies, Sears built the Sears Tower in Chicago. Wikipedia says it was a hundred ten stories, and the tallest building in the *world*.",
+   "lines": [
+    "The tallest",
+    "*in the world*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "photo",
+   "say": "But the stores were the real story. By nineteen twenty nine, there were Sears buildings like this one in Allentown, Pennsylvania. And soon there were Sears stores in towns all over the *country*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1929_-_Sears_Roebuck_Building_-_129-133_North_Seventh_Street_-_Allentown_PA.jpg",
+   "caption": "A Sears building in Allentown, Pa., 1929",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "But the world was changing. Wikipedia says Walmart passed Sears as America's biggest retailer around nineteen ninety. And in January nineteen ninety three, Sears said it would stop the big catalog. For a lot of families, that felt like the end of *something*.",
+   "lines": [
+    "The end of",
+    "*the big book*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand five, Wikipedia says, an investor named Eddie Lampert took control of Sears through Kmart. Two old giants, put *together*.",
+   "lines": [
+    "Sears",
+    "*and Kmart*"
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "stat",
+   "say": "It didn't save them. Not even close. On October fifteenth, twenty eighteen, Sears Holdings filed for bankruptcy. Wikipedia says it was just ahead of a |one hundred thirty four million dollar debt payment, due that *day*.",
+   "kicker": "Debt due, Oct. 15, 2018",
+   "value": 134,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "Sears filed for bankruptcy",
+   "tone": "red",
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "bars",
+   "say": "And look how fast the stores disappeared. |Wikipedia says the company had two thousand seven hundred five stores at its peak, in twenty eleven. |As of December twenty twenty five, only five Sears stores were still open in the U *S*.",
+   "title": "Stores",
+   "items": [
+    {
+     "label": "Peak, 2011",
+     "value": 2705,
+     "tone": "ink"
+    },
+    {
+     "label": "Sears, Dec 2025",
+     "value": 5,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Sears"
+  },
+  {
+   "type": "photo",
+   "say": "But the houses are still out there. Like this one, a modern copy of a Sears Hillrose model in Battle Ground, Indiana. If you live in an old house, it might be one of *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Modern_reproduction_of_a_Sears_Hillrose_catalog_house_in_Battle_Ground_Indiana.jpg",
+   "caption": "A Sears Hillrose house, rebuilt in Indiana",
+   "source": "Rosemary Thornton, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And so are the old catalog pages, like this one for a house that sold for one thousand nine hundred ninety five dollars, plans and *all*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SearsHome52.jpg",
+   "caption": "Another Sears catalog house",
+   "source": "Sears, Roebuck & Co., public domain"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you pick up a Craftsman wrench, or open a Kenmore dryer, or flip through a holiday catalog, think about a railroad agent in Minnesota with a box of watches. That's where it all *started*.",
+   "lines": [
+    "A box of",
+    "*watches*"
+   ],
+   "source": "Wikipedia, Sears"
+  }
+ ]
+}
