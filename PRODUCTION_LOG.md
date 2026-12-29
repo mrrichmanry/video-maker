@@ -211,3 +211,4 @@ Advice behind it (YouTube Creator Playbook, first 15 seconds): grab attention at
 - Lesson (Dec 27): a quote of 3 words failed the voice check (Kmart 'Attention, Kmart shoppers'). Keep quotes at 5 words or more, or put a short line inside a card's narration.
 
 - Lesson (Dec 28): the object cutter keeps the portrait and drops the paper of a banknote (first $20/$100 render showed floating heads). Mark flat things (bills, stamps, posters) with flat=True on shelf items so the whole picture is kept.
+| 2026-12-29-52 | The Interstate: How America Built Its Highways | stakes | catalogue | 52 scenes, 5 ch, 1434 words; Wikipedia (Interstate, 1919 convoy), LoC Highsmith, FHWA, CC0 autobahn | rendering (#85) |

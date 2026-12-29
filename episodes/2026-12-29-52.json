@@ -1,0 +1,508 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "stakes",
+ "title": "The Interstate: How America Built Its Highways",
+ "description": "How the Interstate Highway System came to be: the Army's 1919 cross-country convoy, Eisenhower and the German autobahn, the 1956 Federal-Aid Highway Act and its 90% federal share, how the route numbers work, the final piece through Glenwood Canyon in 1992, and what happened to the towns the highways passed by. Figures from Wikipedia, attributed. Public domain and CC0 photos, credited.",
+ "tags": [
+  "Interstate Highway System",
+  "Eisenhower",
+  "1956 Federal-Aid Highway Act",
+  "1919 convoy",
+  "road trip",
+  "American history",
+  "highways",
+  "Route 66",
+  "Glenwood Canyon",
+  "infrastructure"
+ ],
+ "thumb": [
+  "48,890 MILES",
+  "*HOW?*"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2017689068/",
+ "links": [
+  {
+   "name": "Wikipedia: Interstate Highway System",
+   "url": "https://en.wikipedia.org/wiki/Interstate_Highway_System"
+  },
+  {
+   "name": "Wikipedia: 1919 Motor Transport Corps convoy",
+   "url": "https://en.wikipedia.org/wiki/1919_Motor_Transport_Corps_convoy"
+  },
+  {
+   "name": "Library of Congress: Carol M. Highsmith Archive",
+   "url": "https://www.loc.gov/collections/carol-m-highsmith/"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Think about every mile you drive in a year. Wikipedia says that as of twenty twenty two, about |one quarter of all the miles driven in America were on just one road system. The *Interstates*.",
+   "kicker": "U.S. miles driven, 2022",
+   "value": 25,
+   "suffix": "%",
+   "label": "on the Interstate Highway System",
+   "tone": "gold",
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "card",
+   "say": "They take you to work, to the beach, to your parents' house at Thanksgiving. Most of us can't remember a time before them. But they're younger than a lot of the people driving on *them*.",
+   "lines": [
+    "Younger than",
+    "*you might think*"
+   ]
+  },
+  {
+   "type": "photo",
+   "say": "And the man whose name is on them crossed the country by road in nineteen nineteen, back when it took about two *months*.",
+   "item": "https://www.loc.gov/item/2011633914/",
+   "caption": "A sign for the Eisenhower Interstate System",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of how America built the Interstate *Highways*.",
+   "text": "The Interstate: How America Built Its Highways",
+   "line": "1919 to 1992"
+  },
+  {
+   "type": "chapter",
+   "say": "It starts with a very slow trip. |Chapter one. |The *convoy*.",
+   "number": 1,
+   "title": "The Convoy",
+   "line": "*1919*"
+  },
+  {
+   "type": "photo",
+   "say": "In the summer of nineteen nineteen, the Army sent a convoy of trucks across the country, from Washington, D C, to San Francisco. This is a federal highway agency's map of its first *week*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Transcontinental_Convoy_of_1919_-_1st_Week_(48300055597).jpg",
+   "caption": "The 1919 convoy's first week",
+   "source": "Federal Highway Administration, public domain"
+  },
+  {
+   "type": "card",
+   "say": "One of the officers on board was a twenty eight year old named Dwight Eisenhower. Wikipedia says he later explained he went along partly for a lark, and partly to *learn*.",
+   "lines": [
+    "Partly for a lark,",
+    "*partly to learn*"
+   ],
+   "source": "Wikipedia, Interstate Highway System and Wikipedia, 1919 Motor Transport Corps convoy"
+  },
+  {
+   "type": "stat",
+   "say": "It wasn't easy. Wikipedia's article on the convoy says it had |eighty one vehicles and trailers, and about three hundred officers and *men*.",
+   "kicker": "Vehicles in the convoy",
+   "value": 81,
+   "label": "including trailers",
+   "tone": "gold",
+   "source": "Wikipedia, 1919 Motor Transport Corps convoy"
+  },
+  {
+   "type": "card",
+   "say": "They didn't take a straight line. They followed the Lincoln Highway, which back then was more of an idea than a road. In a lot of places it was just dirt and mud, and the trucks weren't built for *it*.",
+   "lines": [
+    "The Lincoln",
+    "*Highway*"
+   ],
+   "source": "Wikipedia, 1919 Motor Transport Corps convoy"
+  },
+  {
+   "type": "list",
+   "say": "And the road fought them the whole way. |Wikipedia says dozens of wooden bridges broke, fourteen in Wyoming alone. |Nine vehicles dropped out. |And a tractor with a winch kept pulling stuck trucks *free*.",
+   "title": "The road fought back",
+   "points": [
+    "Dozens of bridges broke",
+    "Nine vehicles dropped out",
+    "A winch to pull them free"
+   ],
+   "source": "Wikipedia, 1919 Motor Transport Corps convoy"
+  },
+  {
+   "type": "stat",
+   "say": "The convoy's own log, Wikipedia says, counted |two hundred thirty road incidents. Stops, breakdowns, accidents, and trucks that had to be dragged out of the *mud*.",
+   "kicker": "Road incidents logged",
+   "value": 230,
+   "label": "stops, breakdowns, accidents",
+   "tone": "red",
+   "source": "Wikipedia, 1919 Motor Transport Corps convoy"
+  },
+  {
+   "type": "card",
+   "say": "It was hard on the men too. Twenty one of them were hurt along the way, and they didn't finish the *trip*.",
+   "lines": [
+    "Twenty one",
+    "*hurt on the way*"
+   ],
+   "source": "Wikipedia, 1919 Motor Transport Corps convoy"
+  },
+  {
+   "type": "stat",
+   "say": "They'd planned to average fifteen miles an hour. Wikipedia says the real average was |five point six five miles an hour. That's slower than a lot of people can jog. Think about *that*.",
+   "kicker": "The convoy's real speed",
+   "value": 5.65,
+   "decimals": 2,
+   "suffix": " mph",
+   "label": "the plan was 15 mph",
+   "tone": "ink",
+   "source": "Wikipedia, 1919 Motor Transport Corps convoy"
+  },
+  {
+   "type": "card",
+   "say": "They finally rolled into Oakland on September fifth, and took a ferry across the bay to San Francisco the next morning. Wikipedia's article on the Interstates puts the whole trip at sixty two days. It was about two months on the *road*.",
+   "lines": [
+    "About two",
+    "*months*"
+   ],
+   "source": "Wikipedia, Interstate Highway System and Wikipedia, 1919 Motor Transport Corps convoy"
+  },
+  {
+   "type": "card",
+   "say": "He didn't forget it. Not ever. Years later, he'd be the one in a position to fix *it*.",
+   "lines": [
+    "He never",
+    "*forgot it*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "photo",
+   "say": "And people were already thinking about a better network. In nineteen twenty two, the Army Corps of Engineers drew this. It's known as the Pershing *Map*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Pershing_Map_1922.png",
+   "caption": "The Pershing Map, 1922",
+   "source": "U.S. Army Corps of Engineers, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Then Eisenhower saw what a real highway could be. |Chapter two. |The *autobahn*.",
+   "number": 2,
+   "title": "The Autobahn",
+   "line": "*1930s to 1945*"
+  },
+  {
+   "type": "photo",
+   "say": "This is a German highway, a Reichsautobahn, photographed in nineteen thirty five. Germany built these divided highways in the years before the Second World *War*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Autobahn-RAB4-03-Rudolf-Knobloch-1935.jpg",
+   "caption": "A Reichsautobahn, 1935",
+   "source": "Rudolf Knobloch, CC0"
+  },
+  {
+   "type": "card",
+   "say": "During the war, Eisenhower was the Supreme Commander in Europe. Wikipedia says he came to value the German network, and saw it as part of a national defense *system*.",
+   "lines": [
+    "Part of",
+    "*national defense*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "photo",
+   "say": "Long, smooth, divided lanes, with no crossroads and no stop lights. It's fast. You could move an army on a road like this, and you could move a country's goods on it *too*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Autobahn-RAB4-12-Rudolf-Knobloch-1936.jpg",
+   "caption": "Another stretch of the Reichsautobahn, 1936",
+   "source": "Rudolf Knobloch, CC0"
+  },
+  {
+   "type": "card",
+   "say": "America had some good highways by then. But it didn't have anything like a national system of them, tying the whole country *together*.",
+   "lines": [
+    "No national",
+    "*system*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "stat",
+   "say": "There was one big preview, though. On October first, nineteen forty, the Pennsylvania Turnpike opened |one hundred sixty two miles between Irwin and Carlisle. Today it's part of Interstates seventy and seventy *six*.",
+   "kicker": "Pa. Turnpike, 1940",
+   "value": 162,
+   "suffix": " mi",
+   "label": "Irwin to Carlisle",
+   "tone": "teal",
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "photo",
+   "say": "Here's one of those early roads, the Lehigh Valley Thruway in Pennsylvania, photographed in nineteen fifty four. Two lanes each way, a median, and an overpass *above*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1954_-_New_Lehigh_Valley_Thruway_-_21_Sep_-_Whitehall_Township,_Lehigh_County,_Pennsylvania.jpg",
+   "caption": "A new Pennsylvania thruway, 1954",
+   "source": "Public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Then Congress finally acted. |Chapter three. |The *law*.",
+   "number": 3,
+   "title": "The Law",
+   "line": "*1956*"
+  },
+  {
+   "type": "card",
+   "say": "In June nineteen fifty six, President Eisenhower signed the Federal Aid Highway Act of nineteen fifty six into law. Wikipedia gives June twenty ninth as the day the system was *formed*.",
+   "lines": [
+    "June 29,",
+    "*1956*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "stat",
+   "say": "And the deal was generous. Really generous. Wikipedia says the federal government would pay |ninety percent of the cost of building the Interstates. The states would pay the *rest*.",
+   "kicker": "Federal share of cost",
+   "value": 90,
+   "suffix": "%",
+   "label": "the states paid the rest",
+   "tone": "gold",
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "card",
+   "say": "The money came from the gas pump. Wikipedia says the new Highway Trust Fund started with a fuel tax of three cents a gallon. Later it went up to four and a half cents. And since nineteen ninety three, it's been eighteen point four *cents*.",
+   "lines": [
+    "From",
+    "*the gas pump*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "stat",
+   "say": "So every time you fill up, part of what you pay still goes toward the roads. Today the federal gas tax is |eighteen point four cents a *gallon*.",
+   "kicker": "Federal gas tax",
+   "value": 18.4,
+   "decimals": 1,
+   "suffix": "¢",
+   "label": "since 1993, it started at 3¢",
+   "tone": "ink",
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "card",
+   "say": "And the plan wasn't small. Wikipedia says a committee had proposed a ten year, one hundred billion dollar program to build forty thousand miles of divided *highway*.",
+   "lines": [
+    "Forty thousand",
+    "*miles*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "timeline",
+   "say": "The digging started almost right away, and two states still argue about who went first. |The law was signed in late June. |Wikipedia says Missouri signed the first three contracts on August second. |And Kansas says paving started there on September twenty sixth, that same *year*.",
+   "title": "Who went first?",
+   "events": [
+    {
+     "year": "Jun 1956",
+     "text": "The law is signed"
+    },
+    {
+     "year": "Aug 1956",
+     "text": "Missouri signs contracts"
+    },
+    {
+     "year": "Sep 1956",
+     "text": "Kansas starts paving"
+    }
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "chapter",
+   "say": "And then they built it, one stretch at a time. |Chapter four. |The *building*.",
+   "number": 4,
+   "title": "The Building",
+   "line": "*1956 to 1992*"
+  },
+  {
+   "type": "photo",
+   "say": "This is freeway construction in San Diego, in nineteen sixty four. Scenes like this played out all over the country for more than thirty years. It didn't happen *fast*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Southern_Freeway_construction_at_Balboa_Park,_1964.jpg",
+   "caption": "Freeway construction, San Diego, 1964",
+   "source": "California Division of Highways, public domain"
+  },
+  {
+   "type": "list",
+   "say": "And the numbers follow a simple rule, Wikipedia says. |East to west, even numbers. |North to south, odd numbers. |And a three digit route is a branch off the road in its last two *digits*.",
+   "title": "Reading the numbers",
+   "points": [
+    "East to west: even numbers",
+    "North to south: odd numbers",
+    "Three digits: a branch route"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "photo",
+   "say": "So Interstate four ninety five is a loop off Interstate ninety five. Once you know the trick, the signs start to make *sense*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Interstate_495_Massachusetts_shield.jpg",
+   "caption": "An old Interstate 495 shield, Massachusetts",
+   "source": "SPUI, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The exits work the same way in most states. Wikipedia says the exit number usually matches the nearest mile marker. So exit one twenty is about a hundred twenty miles from the state *line*.",
+   "lines": [
+    "Exit numbers",
+    "*are mile markers*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "card",
+   "say": "And here's a story you may have heard, that one mile in every five has to be straight, so planes can land on it in a war. Wikipedia calls that an urban legend. The military mattered, but the main reasons were *civilian*.",
+   "lines": [
+    "An urban",
+    "*legend*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "quote",
+   "say": "There is no evidence of this rule being included in any Interstate legislation.",
+   "text": "There is no evidence of this rule being included in any Interstate legislation.",
+   "by": "Wikipedia, on the one-mile-in-five legend",
+   "reader": "woman",
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "stat",
+   "say": "The longest one is Interstate ninety. Wikipedia says it runs from Boston to Seattle, for |three thousand twenty and a half *miles*.",
+   "kicker": "I-90, Boston to Seattle",
+   "value": 3020.5,
+   "decimals": 1,
+   "suffix": " mi",
+   "label": "the longest Interstate",
+   "tone": "gold",
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "card",
+   "say": "It didn't go to plan. It took far longer and cost far more. The first estimate, Wikipedia says, was twenty five billion dollars, over twelve *years*.",
+   "lines": [
+    "The first",
+    "*estimate*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how it actually turned out. |The first estimate, twenty five billion dollars. |The final cost, Wikipedia says, one hundred fourteen billion. |And it took thirty five years, not *twelve*.",
+   "title": "Planned vs. actual, $ billions",
+   "prefix": "$",
+   "suffix": "B",
+   "items": [
+    {
+     "label": "First estimate",
+     "value": 25,
+     "tone": "ink"
+    },
+    {
+     "label": "Final cost",
+     "value": 114,
+     "tone": "gold"
+    },
+    {
+     "label": "Years, not twelve",
+     "value": 35,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "photo",
+   "say": "The last big piece was one of the hardest. Wikipedia says construction was declared complete in nineteen ninety two, when Interstate seventy opened through Glenwood Canyon, in *Colorado*.",
+   "item": "https://www.loc.gov/item/2017689068/",
+   "caption": "I-70 through Glenwood Canyon, Colorado",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Look at that. The road clings to the canyon wall, over the river. It's one of the most beautiful stretches of highway in the *country*.",
+   "item": "https://www.loc.gov/item/2017686911/",
+   "caption": "Glenwood Canyon, Colorado",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "But a road that big changes everything around it. |Chapter five. |The *towns*.",
+   "number": 5,
+   "title": "The Towns",
+   "line": "*What changed*"
+  },
+  {
+   "type": "card",
+   "say": "An Interstate's built to keep you moving. That's the point. No stop lights, no main streets, just exits. And Wikipedia says towns and small cities off the new routes lost out, as shoppers followed the *interstate*.",
+   "lines": [
+    "Shoppers followed",
+    "*the interstate*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "photo",
+   "say": "You can still see it today. This is the Blue Star Diner, along the old U S highway sixty, photographed in twenty nineteen. The caption says it's on the old road, from before the *interstate*.",
+   "item": "https://www.loc.gov/item/2020724560/",
+   "caption": "Blue Star Diner, along old U.S. 60",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And along that same old highway, the sign for a shop called Monty's Penguin. By twenty nineteen, the caption says, the shop was *abandoned*.",
+   "item": "https://www.loc.gov/item/2020724561/",
+   "caption": "Monty's Penguin, along old U.S. 60",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And it wasn't only small towns. In cities, Wikipedia says, building the freeways displaced |about one million people in the two decades after the law *passed*.",
+   "kicker": "People displaced",
+   "value": 1000000,
+   "label": "in two decades after 1956",
+   "tone": "red",
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "card",
+   "say": "Some neighborhoods fought back. People called them freeway revolts, and Wikipedia says some routes were canceled or moved because of them. Supporters saw progress and faster trips. Critics saw whole blocks *torn down*.",
+   "lines": [
+    "Freeway",
+    "*revolts*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "card",
+   "say": "That's the same thing that happened to Route sixty six. A faster road came along, and the old road, and the towns on it, got *quieter*.",
+   "lines": [
+    "Faster road,",
+    "*quieter towns*"
+   ],
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "stat",
+   "say": "Today, Wikipedia says, the system has |forty eight thousand eight hundred ninety miles. That's more than the forty thousand they first *planned*.",
+   "kicker": "The system today",
+   "value": 48890,
+   "suffix": " mi",
+   "label": "the plan was 40,000",
+   "tone": "gold",
+   "source": "Wikipedia, Interstate Highway System"
+  },
+  {
+   "type": "photo",
+   "say": "And now the shields don't just sit on signs. Sometimes they're painted right on the road, like these in *Dallas*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Route_shield_pavement_markings_for_Interstate_Highways_30_and_35E_in_Dallas.png",
+   "caption": "Interstate shields painted in Dallas",
+   "source": "Federal Highway Administration, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you merge onto an Interstate, think about that convoy in nineteen nineteen, crawling across the country at five miles an hour. You're driving on what that trip started. Not bad for a *lark*.",
+   "lines": [
+    "What that trip",
+    "*started*"
+   ],
+   "source": "Wikipedia, Interstate Highway System and Wikipedia, 1919 Motor Transport Corps convoy"
+  }
+ ]
+}
