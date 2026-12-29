@@ -434,11 +434,16 @@
    "source": "Wikipedia, Thomas Edison"
   },
   {
-   "type": "photo",
-   "say": "So, did Edison invent the light bulb? Not first, no. But he made one that lasted, and he built everything it needed to light up a city. Like this drawing for an electric lamp, credited to Edison *himself*.",
-   "item": "https://commons.wikimedia.org/wiki/File:Drawing_for_an_Electric_Lamp_-_NARA_-_595450.jpg",
-   "caption": "Edison's drawing for an electric lamp",
-   "source": "Thomas A. Edison, National Archives, public domain"
+   "type": "list",
+   "say": "So, did Edison invent the light bulb? Not first, no. But he made one that lasted. And he built everything else it needed to light up a whole city. |The bulb. |The wires. |The meters. |And the power *plants*.",
+   "title": "What Edison built",
+   "points": [
+    "The bulb",
+    "The wires",
+    "The meters",
+    "The power plants"
+   ],
+   "source": "Wikipedia, Incandescent light bulb"
   },
   {
    "type": "card",
