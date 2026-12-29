@@ -254,6 +254,10 @@ def check_scene(s, i):
         xs, ys = [p[0] for p in s["points"]], [p[1] for p in s["points"]]
         if xs != sorted(set(xs)) or not s["min"] < s["max"] or min(ys) < s["min"] or max(ys) > s["max"]:
             out.append(f"{at}: points must ascend and fit inside min and max")
+    if t == "bars":
+        units = {x["label"].rsplit(",", 1)[1].strip().lower() for x in s["items"] if "," in x["label"] and x["label"].rsplit(",", 1)[1].strip().lower() in ("mph", "ft", "feet", "miles", "mi", "lb", "pounds", "tons", "years", "days", "hours", "people", "%", "percent", "dollars", "acres")}
+        if len(units) > 1:
+            out.append(f"{at}: bars mix units ({', '.join(sorted(units))}); every bar is drawn on one scale with one prefix and suffix, so use one unit or split the scene")
     if t in ("blocks", "bars", "squares") and any(x["value"] <= 0 for x in s["items"]):
         out.append(f"{at}: values must be above zero")
     if t == "blocks" and max(x["value"] for x in s["items"]) > 8:

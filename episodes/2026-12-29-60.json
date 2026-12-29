@@ -224,16 +224,21 @@
   },
   {
    "type": "bars",
-   "say": "Here's how fast and how high it was, from Wikipedia. |The wall of water moved at about forty miles an hour. |And in places, it stood sixty feet *tall*.",
-   "title": "The wall of water",
+   "say": "Here's how tall it was, in feet, from Wikipedia. |The dam was built seventy two feet high. |The club cut it down to sixty nine. |And the water, moving at about forty miles an hour, stood sixty feet tall in *places*.",
+   "title": "The dam and the wave, in feet",
    "items": [
     {
-     "label": "Speed, mph",
-     "value": 40,
+     "label": "Dam, as built",
+     "value": 72,
      "tone": "ink"
     },
     {
-     "label": "Height in places, ft",
+     "label": "Dam, after the club",
+     "value": 69,
+     "tone": "gold"
+    },
+    {
+     "label": "The wave, in places",
      "value": 60,
      "tone": "red"
     }
