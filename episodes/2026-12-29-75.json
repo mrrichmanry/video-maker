@@ -1,0 +1,474 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "stakes",
+ "title": "The Oregon Trail: 2,000 Miles by Wagon",
+ "description": "The story of the Oregon Trail: the 2,170 mile wagon road from Independence, Missouri to Oregon, the Great Migration of 1843, prairie schooners and oxen, why almost nobody rode in the wagons, Chimney Rock, Fort Laramie, Independence Rock and South Pass, cholera and the real dangers on the trail, conflict on Native American land, and how the railroad ended it all in 1869. Figures from Wikipedia, attributed. Paintings by Albert Bierstadt and Alfred Jacob Miller and government photos, credited.",
+ "tags": [
+  "Oregon Trail",
+  "pioneers",
+  "covered wagon",
+  "Westward expansion",
+  "Chimney Rock",
+  "Independence Rock",
+  "Fort Laramie",
+  "cholera",
+  "American West",
+  "American history"
+ ],
+ "thumb": [
+  "2,000 MILES",
+  "*ON FOOT*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Emigrants_Crossing_the_Plains,_or_The_Oregon_Trail_(Albert_Bierstadt),_1869.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Oregon Trail",
+   "url": "https://en.wikipedia.org/wiki/Oregon_Trail"
+  },
+  {
+   "name": "Wikipedia: Chimney Rock National Historic Site",
+   "url": "https://en.wikipedia.org/wiki/Chimney_Rock_National_Historic_Site"
+  },
+  {
+   "name": "Wikipedia: Independence Rock (Wyoming)",
+   "url": "https://en.wikipedia.org/wiki/Independence_Rock_(Wyoming)"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Imagine packing everything you own into one wagon, saying goodbye to everyone you know, and walking two thousand miles. That's what hundreds of thousands of Americans did, on a road called the Oregon *Trail*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Emigrants_Crossing_the_Plains,_or_The_Oregon_Trail_(Albert_Bierstadt),_1869.jpg",
+   "caption": "Emigrants Crossing the Plains, 1869",
+   "source": "Albert Bierstadt, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And this wasn't a vacation. The risk was real. Wikipedia says estimates vary, but somewhere between three and ten percent of the people who set out died along the *way*.",
+   "lines": [
+    "Three to ten",
+    "*percent*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the trail ran about |twenty one hundred seventy miles, from Missouri all the way to Oregon. Mostly on *foot*.",
+   "kicker": "Length of the trail",
+   "value": 2170,
+   "suffix": " mi",
+   "label": "about 3,490 km",
+   "tone": "red",
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Oregon Trail. Who took it, what it cost, what killed people along the way, and why it all ended so *suddenly*.",
+   "text": "The Oregon Trail: 2,000 Miles by Wagon",
+   "line": "1830s to 1869"
+  },
+  {
+   "type": "chapter",
+   "say": "It all started in a little river town in Missouri. |Chapter one. |The *start*.",
+   "number": 1,
+   "title": "The Start",
+   "line": "*Independence, Missouri*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the first emigrant wagon train was organized in Independence, Missouri, in eighteen thirty six. Independence and nearby Westport became the main places to start. For a lot of families, that's where the whole adventure *began*.",
+   "lines": [
+    "Independence,",
+    "*Missouri*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "stat",
+   "say": "And people didn't stop coming. Not for decades. Wikipedia says the trail was used by about |four hundred thousand people. Settlers, farmers, miners, ranchers, business owners, and their *families*.",
+   "kicker": "People on the trail",
+   "value": 400000,
+   "label": "about, over the years",
+   "tone": "teal",
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "card",
+   "say": "The first really big group didn't go until eighteen forty three. Wikipedia says somewhere between seven hundred and a thousand emigrants left for Oregon that year. People called it the Great *Migration*.",
+   "lines": [
+    "The Great",
+    "*Migration*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "card",
+   "say": "So where were they all going? Wikipedia says the trail eventually reached the Willamette Valley in Oregon. Its official end point was Oregon *City*.",
+   "lines": [
+    "The Willamette",
+    "*Valley*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a covered wagon, in a government photo from the National Archives. Wikipedia says people used big Conestoga wagons and smaller covered wagons, the ones they called prairie *schooners*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Conestoga_wagon_on_Oregon_Trail_-_NARA_-_286056_crop.jpg",
+   "caption": "A covered wagon on the Oregon Trail",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And what pulled them? Wikipedia says that by eighteen forty two, a lot of emigrants preferred oxen. Oxen were slow. But slow was fine, if they got you there. You weren't in a hurry. You couldn't *be*.",
+   "lines": [
+    "Oxen,",
+    "*not horses*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "stat",
+   "say": "And you couldn't just stop at a store along the way. So you'd better pack enough food. Wikipedia says that in eighteen fifty five, feeding four people for six months cost about |one hundred fifty *dollars*.",
+   "kicker": "Food for 4, six months",
+   "value": 150,
+   "prefix": "$",
+   "label": "in 1855",
+   "tone": "gold",
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the long walk west. And it was long. |Chapter two. |The *plains*.",
+   "number": 2,
+   "title": "The Plains",
+   "line": "*Nebraska*"
+  },
+  {
+   "type": "card",
+   "say": "Here's something you might not expect. Wikipedia says hardly anyone actually rode in the wagons. They were dusty, rough, and hard on the animals. So people *walked*.",
+   "lines": [
+    "Hardly anyone",
+    "*rode*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "card",
+   "say": "Even the kids didn't get a break. They had jobs too. Wikipedia says collecting buffalo chips was a common chore for children. Dried buffalo dung, picked up off the prairie, to burn as *fuel*.",
+   "lines": [
+    "Buffalo",
+    "*chips*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "photo",
+   "say": "And then, out of the flat Nebraska plains, came the landmark everybody looked for. Chimney Rock. This old engraving of it is linked to the travel writer Richard *Burton*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_-_Richard_F._Burton.tif",
+   "caption": "Chimney Rock, from Richard Burton's book",
+   "source": "Public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here it is in a photo from the National Archives. A tall spire of rock, sticking up out of nowhere. For a lot of travelers, it meant they were making *progress*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chimney_Rock,_Nebraska_-_NARA_-_294354.jpg",
+   "caption": "Chimney Rock, Nebraska",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia lists the big Nebraska landmarks. |Courthouse and Jail Rocks. |Chimney Rock. |Scotts Bluff. |And Ash *Hollow*.",
+   "title": "Landmarks in Nebraska",
+   "points": [
+    "Courthouse and Jail Rocks",
+    "Chimney Rock",
+    "Scotts Bluff",
+    "Ash Hollow"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "photo",
+   "say": "And here's Chimney Rock today, in color. It's still standing out there in western Nebraska, looking a lot like it did when the wagons rolled *past*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_NE.jpg",
+   "caption": "Chimney Rock today",
+   "source": "Mike Tigas, CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "type": "photo",
+   "say": "This painting by Albert Bierstadt shows a wagon camp at night, out under the trees. A fire, the wagons pulled in close, and a long day's walk ahead in the *morning*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Bierstadt_Albert_Oregon_Trail.jpg",
+   "caption": "Oregon Trail, campfire, by Bierstadt",
+   "source": "Albert Bierstadt, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Halfway there, the land started to rise. That's when it got hard. |Chapter three. |The *mountains*.",
+   "number": 3,
+   "title": "The Mountains",
+   "line": "*Wyoming*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Fort Laramie, painted back in the early days by Alfred Jacob Miller. Wikipedia says it sat where the Laramie and North Platte rivers meet. For people on the trail, it was a welcome sight, and a place to *stop*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alfred_Jacob_Miller_-_Fort_Laramie_-_Walters_37194049.jpg",
+   "caption": "Fort Laramie, by Alfred Jacob Miller",
+   "source": "Alfred Jacob Miller, Walters Art Museum, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here's the inside of the fort, in another painting by Miller. It's busier than you'd think. Walls all around, and a crowded yard in the *middle*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alfred_Jacob_Miller_-_Interior_of_Fort_Laramie_-_Walters_371940150.jpg",
+   "caption": "Inside Fort Laramie, by Miller",
+   "source": "Alfred Jacob Miller, Walters Art Museum, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Next came Independence Rock, on the Sweetwater River. You couldn't miss it. Wikipedia says trappers once stored furs there on July fourth, eighteen twenty four. That might be how it got its *name*.",
+   "lines": [
+    "Independence",
+    "*Rock*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "photo",
+   "say": "This is Independence Rock, photographed by William Henry Jackson. Many travelers carved their names into the rock as they passed. It's like a guest book, written in stone. They wanted somebody to know they'd made it this *far*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Independence_Rock_on_the_Sweetwater._Natrona_County,_Wyoming._-_NARA_-_517399.jpg",
+   "caption": "Independence Rock, by William Henry Jackson",
+   "source": "William Henry Jackson, National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then the trail crossed the Continental Divide, the high line down the middle of the continent. Wikipedia says it went over at South Pass, Wyoming. From here on, the rivers ran toward the *Pacific*.",
+   "lines": [
+    "South Pass,",
+    "*Wyoming*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "card",
+   "say": "Further on, past the divide, was Fort Hall. Wikipedia says it was a fur trading post on the Snake River, set up in eighteen thirty two. Long before the wagons, the trappers had come this way *first*.",
+   "lines": [
+    "Fort",
+    "*Hall*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "photo",
+   "say": "And this is what the trail looks like in Wyoming today, in a Bureau of Land Management photo. Open, dry and huge. It's easy to see why people felt so *small*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Oregon_National_Historic_Trail_in_Wyoming.jpg",
+   "caption": "The Oregon Trail in Wyoming today",
+   "source": "Bureau of Land Management, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "The trail could kill you, and not in the way most people think. |Chapter four. |The *danger*.",
+   "number": 4,
+   "title": "The Danger",
+   "line": "*Cholera and more*"
+  },
+  {
+   "type": "card",
+   "say": "The number one killer wasn't what you'd think. It wasn't arrows or outlaws. Wikipedia says it was disease. Plain, ordinary sickness, far from any doctor. And the worst disease of all was *cholera*.",
+   "lines": [
+    "The real",
+    "*killer*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says thousands of travelers died of cholera between eighteen forty nine and eighteen fifty five. In the worst years, it killed up to three percent of everyone on the *trail*.",
+   "lines": [
+    "Cholera,",
+    "*1849 to 1855*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "bars",
+   "say": "Here are Wikipedia's estimates of deaths, in people, at the high end. |Disease, up to twelve thousand five hundred. |Fighting with Native Americans, up to forty five hundred. |And freezing, up to five *hundred*.",
+   "title": "Deaths on the trail, high estimates",
+   "items": [
+    {
+     "label": "Disease",
+     "value": 12500,
+     "tone": "red"
+    },
+    {
+     "label": "Fighting with Native Americans",
+     "value": 4500,
+     "tone": "ink"
+    },
+    {
+     "label": "Freezing",
+     "value": 500,
+     "tone": "teal"
+    }
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "card",
+   "say": "That fighting didn't stay the same. It got worse over time. Wikipedia says attacks increased after eighteen sixty, when most army troops were pulled out, and miners and ranchers moved into Native American *land*.",
+   "lines": [
+    "It got",
+    "*worse*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "card",
+   "say": "And for the Native nations who already lived there, the trail brought hundreds of thousands of strangers across their land. These numbers don't tell their whole *story*.",
+   "lines": [
+    "Both",
+    "*ways*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "photo",
+   "say": "This Bierstadt painting, Campfire, from eighteen sixty three, shows a camp deep in the woods at night. After a day like that, a fire and a little rest meant *everything*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Campfire_(Albert_Bierstadt),_1863.jpg",
+   "caption": "Campfire, by Albert Bierstadt, 1863",
+   "source": "Albert Bierstadt, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And many graves were never marked. Wikipedia says some were even dug right in the trail on purpose, so the animals would trample them flat and hide *them*.",
+   "lines": [
+    "Unmarked",
+    "*graves*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, the last hard stretch, and the end of it all. |Chapter five. |The *end*.",
+   "number": 5,
+   "title": "The End",
+   "line": "*Oregon, 1869*"
+  },
+  {
+   "type": "card",
+   "say": "And the last part? It was some of the toughest of all. Wikipedia says settlers cut a road over the Blue Mountains in eighteen forty three. And in eighteen forty six, the Barlow Road was carved around Mount *Hood*.",
+   "lines": [
+    "Over the",
+    "*mountains*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "bars",
+   "say": "The trip got faster over the years, in days. |In eighteen forty three, Wikipedia says, it took about one hundred sixty to one hundred seventy. |By eighteen sixty, ferries had cut it to about one hundred twenty to one hundred *forty*.",
+   "title": "Days on the trail",
+   "items": [
+    {
+     "label": "1843, up to",
+     "value": 170,
+     "tone": "ink"
+    },
+    {
+     "label": "1860, up to",
+     "value": 140,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "photo",
+   "say": "And here's another Bierstadt, from eighteen sixty seven, of emigrants crossing the plains. Painted at a time when the trail was about to *change* forever.",
+   "item": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Emigrants_Crossing_the_Plains_(1867).jpg",
+   "caption": "Emigrants Crossing the Plains, 1867",
+   "source": "Albert Bierstadt, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And then? In eighteen sixty nine, the transcontinental railroad was finished. Wikipedia says it offered faster, safer and usually cheaper *travel*.",
+   "lines": [
+    "Then came",
+    "*the railroad*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the trail's whole life, from Wikipedia. |Eighteen thirty six, the first wagon train leaves Independence. |Eighteen forty three, the Great Migration. |Eighteen forty six, the Barlow Road opens. |And eighteen sixty nine, the railroad *arrives*.",
+   "title": "The life of the trail",
+   "events": [
+    {
+     "year": "1836",
+     "text": "First wagon train"
+    },
+    {
+     "year": "1843",
+     "text": "The Great Migration"
+    },
+    {
+     "year": "1846",
+     "text": "The Barlow Road"
+    },
+    {
+     "year": "1869",
+     "text": "The railroad"
+    }
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "bars",
+   "say": "Just look at the difference, in days. |By wagon, months on the trail. Wikipedia gives up to one hundred forty days by eighteen sixty. |By train, the trip took about *seven*.",
+   "title": "Getting west, in days",
+   "items": [
+    {
+     "label": "By wagon, 1860",
+     "value": 140,
+     "tone": "ink"
+    },
+    {
+     "label": "By train, 1869",
+     "value": 7,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says a train ticket could cost as little as sixty five dollars. Months of walking, or a week on a train. For most people, it wasn't a hard choice. The wagon days were *over*.",
+   "lines": [
+    "$65",
+    "*and a week*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  },
+  {
+   "type": "photo",
+   "say": "But the trail didn't just vanish. You can still see it. In some places, the wagons wore ruts right into the rock, like these. Wheel after wheel, year after year, until the stone itself gave *way*.",
+   "item": "https://commons.wikimedia.org/wiki/File:OregonTrailRutsPhilKonstantin.jpg",
+   "caption": "Wagon ruts worn into rock",
+   "source": "Phil Konstantin, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And today, people still camp along the old route, wagons and all, to remember what it was like. Wikipedia says even very young children made the real trip, and they had chores *too*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Wagon_encampment_on_the_Oregon_Trail_(14952385060).jpg",
+   "caption": "A wagon camp on the trail today",
+   "source": "Bureau of Land Management, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Four hundred thousand people. Two thousand miles. Most of it on foot. So the next time you're stuck on a long drive and the kids won't stop asking if you're there yet, think about the Oregon *Trail*.",
+   "lines": [
+    "Most of it",
+    "*on foot*"
+   ],
+   "source": "Wikipedia, Oregon Trail"
+  }
+ ]
+}
