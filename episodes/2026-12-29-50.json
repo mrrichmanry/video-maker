@@ -1,0 +1,502 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "number",
+ "title": "The Space Shuttle: Thirty Years, 135 Flights",
+ "description": "The story of NASA's Space Shuttle, 1977 to 2011: Enterprise's glide tests, Columbia's first flight with John Young and Robert Crippen, Sally Ride's 1983 flight, the Challenger and Columbia losses, the launch of Hubble, what the program cost, and where the orbiters are today. Figures from Wikipedia, attributed. NASA public domain photos.",
+ "tags": [
+  "Space Shuttle",
+  "NASA",
+  "Columbia",
+  "Challenger",
+  "Atlantis",
+  "Sally Ride",
+  "Hubble",
+  "STS-1",
+  "space history",
+  "1980s"
+ ],
+ "thumb": [
+  "135 FLIGHTS",
+  "*30 YEARS*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Space Shuttle program",
+   "url": "https://en.wikipedia.org/wiki/Space_Shuttle_program"
+  },
+  {
+   "name": "Wikipedia: Space Shuttle",
+   "url": "https://en.wikipedia.org/wiki/Space_Shuttle"
+  },
+  {
+   "name": "Wikipedia: STS-1",
+   "url": "https://en.wikipedia.org/wiki/STS-1"
+  },
+  {
+   "name": "Wikipedia: Sally Ride",
+   "url": "https://en.wikipedia.org/wiki/Sally_Ride"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Over thirty years, America's space shuttles flew |one hundred thirty five missions. Wikipedia says they carried three hundred fifty five astronauts from sixteen *countries*.",
+   "kicker": "Space shuttle missions",
+   "value": 135,
+   "label": "from 1981 to 2011",
+   "tone": "gold",
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "photo",
+   "say": "It was built to come back and fly again. It went up like a rocket and came home like a glider. And for a whole generation, this is what going to space *looked* like.",
+   "item": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+   "caption": "Columbia lifts off",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But it was also expensive. Very. And two flights ended in tragedy. So was it a triumph, or a costly mistake? The honest answer is a little of *both*.",
+   "lines": [
+    "A triumph,",
+    "*or a mistake?*"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the space shuttle, from its first test flight to its last *landing*.",
+   "text": "The Space Shuttle: Thirty Years, 135 Flights",
+   "line": "1977 to 2011"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a shuttle that never went to space. |Chapter one. |The *test*.",
+   "number": 1,
+   "title": "The Test",
+   "line": "*1977*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the program officially began in nineteen seventy two, the same year the last astronauts walked on the Moon. It took nine more years to get a shuttle into *orbit*.",
+   "lines": [
+    "It began",
+    "*in 1972*"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "photo",
+   "say": "This is Enterprise, riding on the back of a specially modified Boeing seven forty seven. It couldn't reach orbit. It wasn't meant to. It was built to test how the shuttle would fly and *land*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Enterprise_Separates_from_747_SCA_for_First_Tailcone_off_Free_Flight.jpg",
+   "caption": "Enterprise on the Shuttle Carrier Aircraft",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says Enterprise made its first test flight on February eighteenth, nineteen seventy seven. Later, the crew let it go from the top of the jet and glided it down to the *runway*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Enterprise_free_flight.jpg",
+   "caption": "Enterprise in free flight",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "That's the whole idea. Most rockets were used once and thrown away. The shuttle was meant to be different. It'd land, get checked over, and fly *again*.",
+   "lines": [
+    "Fly it,",
+    "*then fly it again*"
+   ],
+   "source": "Wikipedia, Space Shuttle"
+  },
+  {
+   "type": "list",
+   "say": "Here's how it worked, by Wikipedia's description. |The orbiter, with the crew, came back and flew again. |Two rocket boosters fell into the ocean and were refurbished. |And the big external tank was the only major part that wasn't *reused*.",
+   "title": "Three parts",
+   "points": [
+    "The orbiter, reused",
+    "Two boosters, recovered",
+    "The external tank, thrown away"
+   ],
+   "source": "Wikipedia, Space Shuttle"
+  },
+  {
+   "type": "card",
+   "say": "So Wikipedia calls it partially reusable. Not fully. It was a big step from the Apollo days, when almost everything was used once. But it still threw away a huge tank on every single *flight*.",
+   "lines": [
+    "Partially",
+    "*reusable*"
+   ],
+   "source": "Wikipedia, Space Shuttle"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the real thing. It's finally time. |Chapter two. |The first *flight*.",
+   "number": 2,
+   "title": "The First Flight",
+   "line": "*April 12, 1981*"
+  },
+  {
+   "type": "stat",
+   "say": "Getting it ready wasn't easy. Wikipedia says Columbia was covered in about |thirty thousand heat tiles. And when it was delivered to Florida, six thousand of them still had to be put *on*.",
+   "kicker": "Heat tiles on Columbia",
+   "value": 30000,
+   "label": "six thousand still missing at delivery",
+   "tone": "gold",
+   "source": "Wikipedia, Space Shuttle"
+  },
+  {
+   "type": "card",
+   "say": "On April twelfth, nineteen eighty one, the shuttle Columbia launched with two men on board. Wikipedia notes it was the twentieth anniversary of Yuri Gagarin's flight, the first person in *space*.",
+   "lines": [
+    "April 12,",
+    "*1981*"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "card",
+   "say": "The commander was John Young, and the pilot was Robert Crippen. That's it. Two men. Wikipedia says it was the first American crewed space flight since nineteen seventy *five*.",
+   "lines": [
+    "Young",
+    "*and Crippen*"
+   ],
+   "source": "Wikipedia, STS-1"
+  },
+  {
+   "type": "stat",
+   "say": "The flight lasted |two days and six hours, give or take a few minutes. Then Columbia came back down through the atmosphere, with no engine power at all, just *gliding*.",
+   "kicker": "The first mission, STS-1",
+   "value": 2,
+   "suffix": " days",
+   "label": "and about six hours",
+   "tone": "gold",
+   "source": "Wikipedia, STS-1"
+  },
+  {
+   "type": "card",
+   "say": "And here's something remarkable. It hadn't been done before. Wikipedia says it was the first U S crewed space vehicle ever launched without a test flight first, with nobody on board. The first time it flew, it flew with *people*.",
+   "lines": [
+    "No test flight",
+    "*first*"
+   ],
+   "source": "Wikipedia, STS-1"
+  },
+  {
+   "type": "photo",
+   "say": "It landed out in California, on the dry lakebed at Edwards Air Force Base. This is Columbia coming down at the end of that first *mission*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_lands_at_the_end_of_STS-1.jpg",
+   "caption": "Columbia lands at the end of STS-1",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And people turned out to see it. This NASA photo shows the crowds that gathered out on Rogers Dry Lake to watch that first *landing*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Large_crowds_gathered_on_Rogers_Dry_Lake_at_Edwards_AFB_to_see_the_first_landing_of_the_Space_Shuttle_Columbia,_completing_its_first_orbital_mission_(ED06-0045-2).jpg",
+   "caption": "Crowds at Edwards for the first landing",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't perfect, of course. Wikipedia says inspectors found that about sixteen of the heat protecting tiles near the back had come off during the climb to orbit. But Columbia came home *safe*.",
+   "lines": [
+    "Sixteen tiles",
+    "*missing*"
+   ],
+   "source": "Wikipedia, STS-1"
+  },
+  {
+   "type": "photo",
+   "say": "Here are Young and Crippen in their tan flight suits, stepping off Columbia and being greeted by the ground crew. The shuttle era had *started*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_astronauts_John_Young_and_Robert_Crippen_(in_tan_space_suits)_are_greeted_by_members_of_the_ground_crew_after_stepping_off_the_Space_Shuttle_Columbia_after_STS-1_(EC81-15177).jpg",
+   "caption": "Young and Crippen after STS-1",
+   "source": "NASA Armstrong, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And for the next few years, it really did feel like the future. |Chapter three. |The *fleet*.",
+   "number": 3,
+   "title": "The Fleet",
+   "line": "*1981 to 1991*"
+  },
+  {
+   "type": "timeline",
+   "say": "Columbia didn't stay alone for long. It'd soon have company. |Wikipedia says Challenger was delivered in July nineteen eighty two. |Discovery arrived in November eighty three. |Atlantis came in April eighty five. |And Endeavour joined in May nineteen ninety *one*.",
+   "title": "The orbiters arrive",
+   "events": [
+    {
+     "year": "1982",
+     "text": "Challenger"
+    },
+    {
+     "year": "1983",
+     "text": "Discovery"
+    },
+    {
+     "year": "1985",
+     "text": "Atlantis"
+    },
+    {
+     "year": "1991",
+     "text": "Endeavour"
+    }
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "photo",
+   "say": "And the crews started to look a lot more like America. On June eighteenth, nineteen eighty three, Sally Ride flew on Challenger. Wikipedia says she became the first American woman to fly in *space*.",
+   "item": "https://commons.wikimedia.org/wiki/File:STS-7_-_Sally_Ride,_first_American_woman_in_space,_during_STS-7_mission_(s07-31-1603).jpg",
+   "caption": "Sally Ride on the flight deck, STS-7",
+   "source": "NASA Johnson Space Center, public domain"
+  },
+  {
+   "type": "card",
+   "say": "She was thirty two years old, the youngest American astronaut to have flown in space at the time. And she flew again the next year, on Challenger *again*.",
+   "lines": [
+    "Thirty",
+    "*two*"
+   ],
+   "source": "Wikipedia, Sally Ride"
+  },
+  {
+   "type": "card",
+   "say": "A normal shuttle crew, Wikipedia says, was seven astronauts. One mission flew with eight. That's a lot more than the three seats on an Apollo *capsule*.",
+   "lines": [
+    "Seven",
+    "*astronauts*"
+   ],
+   "source": "Wikipedia, Space Shuttle"
+  },
+  {
+   "type": "bars",
+   "say": "And it could carry a lot. Here's what Wikipedia lists, in kilograms. |About twenty seven thousand five hundred up to low orbit. |About sixteen thousand up to the space station. |And about fourteen thousand four hundred back down to *Earth*.",
+   "title": "What it could carry, in kg",
+   "items": [
+    {
+     "label": "To low orbit",
+     "value": 27500,
+     "tone": "gold"
+    },
+    {
+     "label": "To the space station",
+     "value": 16050,
+     "tone": "ink"
+    },
+    {
+     "label": "Back to Earth",
+     "value": 14400,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Space Shuttle"
+  },
+  {
+   "type": "card",
+   "say": "That last number's the unusual one. The shuttle could bring things home. Experiments, equipment, whole labs' worth of gear. A rocket that burns up on the way down can't do *that*.",
+   "lines": [
+    "It could bring",
+    "*things home*"
+   ],
+   "source": "Wikipedia, Space Shuttle"
+  },
+  {
+   "type": "chapter",
+   "say": "But the program also had its darkest days. |Chapter four. |The *losses*.",
+   "number": 4,
+   "title": "The Losses",
+   "line": "*1986 and 2003*"
+  },
+  {
+   "type": "card",
+   "say": "On January twenty eighth, nineteen eighty six, Challenger was lost seventy three seconds after liftoff. Wikipedia says all seven of its crew were *lost*.",
+   "lines": [
+    "Challenger,",
+    "*1986*"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "card",
+   "say": "Seventeen years later, on February first, two thousand three, Columbia was lost about sixteen minutes before it was due to land. All seven of its crew were lost *too*.",
+   "lines": [
+    "Columbia,",
+    "*2003*"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "stat",
+   "say": "In all, |fourteen astronauts died on the shuttle. Each time, the fleet was grounded, and the program had to answer hard questions before it could fly *again*.",
+   "kicker": "Astronauts lost",
+   "value": 14,
+   "label": "on two flights",
+   "tone": "ink",
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "photo",
+   "say": "Sally Ride was part of that, too. Wikipedia says she served on the committees that examined both the Challenger and the Columbia losses, the only person to take part in *both*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sally_Ride_(1984).jpg",
+   "caption": "Sally Ride, 1984",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The shuttle was a remarkable machine. That's true. But it was never as safe or as simple as its designers had hoped. Those two days are part of its story, and they always *will* be.",
+   "lines": [
+    "Part of",
+    "*its story*"
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": "And yet, the shuttle did things no other spacecraft could. |Chapter five. |The *legacy*.",
+   "number": 5,
+   "title": "The Legacy",
+   "line": "*1990 to 2011*"
+  },
+  {
+   "type": "photo",
+   "say": "On April twenty fourth, nineteen ninety, Discovery carried the Hubble Space Telescope into space. Here it is, being let go from the shuttle's robot *arm*.",
+   "item": "https://commons.wikimedia.org/wiki/File:STS-31_Hubble_Space_Telescope_(HST)_drifts_away_from_Discovery's_RMS.jpg",
+   "caption": "Hubble leaves Discovery's arm, 1990",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the view from an IMAX camera on that same mission, as Hubble floated free. Later shuttle crews would come back to repair and upgrade it, more than *once*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1990_s31_IMAX_view_of_HST_release.jpg",
+   "caption": "Hubble's release, seen by an IMAX camera",
+   "source": "NASA and IMAX, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The shuttle also helped build the International Space Station, carrying up the big pieces one flight at a time. Wikipedia says the station's construction was completed during a shuttle mission in August two thousand *seven*.",
+   "lines": [
+    "Building the",
+    "*space station*"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "stat",
+   "say": "The longest single mission was STS eighty. Wikipedia says it lasted |seventeen days and fifteen hours. That's more than two weeks circling the *Earth*.",
+   "kicker": "Longest mission, STS-80",
+   "value": 17,
+   "suffix": " days",
+   "label": "and fifteen hours",
+   "tone": "gold",
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "card",
+   "say": "But it cost a great deal. Back at the start, the early estimate was seven point four five billion dollars to develop, and about nine million dollars a *flight*.",
+   "lines": [
+    "The early",
+    "*estimate*"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "card",
+   "say": "Even near the end, Wikipedia says, the extra cost of a single flight in twenty ten was about four hundred nine million dollars. And that's not counting everything it took to build the *fleet*.",
+   "lines": [
+    "$409 million",
+    "*a flight*"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "stat",
+   "say": "It didn't work out that way. Not even close. Wikipedia says the whole program cost about |one hundred ninety six billion dollars, counted in twenty eleven dollars. That's roughly one and a half billion per *launch*.",
+   "kicker": "Total program cost",
+   "value": 196,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "in 2011 dollars, per Wikipedia",
+   "tone": "gold",
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "photo",
+   "say": "And so the program came to an end. This is Atlantis on the launch pad, lit up at night, before the very last shuttle *flight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Brightly_lit_STS-135_on_launch_pad_39a.jpg",
+   "caption": "Atlantis on the pad for STS-135",
+   "source": "Bill Ingalls, NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "STS one thirty five launched on July eighth, two thousand eleven. This picture was taken from a NASA training plane as Atlantis climbed away for the last *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:STS-135_launch_viewed_from_Shuttle_Training_Aircraft.jpg",
+   "caption": "The last launch, seen from a NASA plane",
+   "source": "Dick Clark, NASA, public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it all fits together. |In nineteen seventy seven, Enterprise flew its first test. |In eighty one, Columbia reached orbit. |In ninety, Hubble went up. |And on July twenty first, two thousand eleven, Atlantis landed for the final *time*.",
+   "title": "Thirty years",
+   "events": [
+    {
+     "year": "1977",
+     "text": "Enterprise tests"
+    },
+    {
+     "year": "1981",
+     "text": "First orbital flight"
+    },
+    {
+     "year": "1990",
+     "text": "Hubble launched"
+    },
+    {
+     "year": "2011",
+     "text": "Last landing"
+    }
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "photo",
+   "say": "After that last landing, ground crews towed Atlantis back to its hangar one more time. Wikipedia says the program formally ended on August thirty first, two thousand *eleven*.",
+   "item": "https://commons.wikimedia.org/wiki/File:STS-135_Atlantis'_final_tow_back.jpg",
+   "caption": "Atlantis's final tow back",
+   "source": "Kim Shiflett, NASA, public domain"
+  },
+  {
+   "type": "list",
+   "say": "And the orbiters didn't go to the scrapyard. Wikipedia says you can still see them. |Atlantis is at the Kennedy Space Center Visitor Complex in Florida. |Enterprise is at the Intrepid Museum in New York. |And Endeavour is at the California Science Center in Los *Angeles*.",
+   "title": "Where they are now",
+   "points": [
+    "Atlantis, Florida",
+    "Enterprise, New York",
+    "Endeavour, Los Angeles"
+   ],
+   "source": "Wikipedia, Space Shuttle program"
+  },
+  {
+   "type": "photo",
+   "say": "This is the building in Florida where Atlantis is shown today, It's one of the few places you can stand right next to a shuttle that actually flew in *space*.",
+   "item": "https://commons.wikimedia.org/wiki/File:KSC_Visitor_Complex_-_Space_Shuttle_Atlantis_exhibit_building.jpg",
+   "caption": "The Atlantis exhibit, Kennedy Space Center",
+   "source": "Kim Shiflett, NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So, was it worth it? It's a fair question. It cost far more than promised, and it cost fourteen lives. But it carried Hubble, built a space station, and showed that a spaceship could come home and fly *again*.",
+   "lines": [
+    "Was it",
+    "*worth it?*"
+   ]
+  },
+  {
+   "type": "card",
+   "say": "And if you were a kid in the eighties, you'll probably remember where you were for at least one of those launches. That's how big a part of our lives it *was*.",
+   "lines": [
+    "Where were",
+    "*you?*"
+   ]
+  }
+ ]
+}
