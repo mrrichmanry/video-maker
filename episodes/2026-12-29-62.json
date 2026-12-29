@@ -1,0 +1,486 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "number",
+ "title": "Hoover Dam: How They Tamed the Colorado River",
+ "description": "The story of Hoover Dam, built from 1931 to 1936: moving the Colorado River through four giant tunnels, the deadly heat of 1931 and the strike, Boulder City, the high scalers on the canyon walls, the official death count and the Tierney story, how the concrete was cooled, and the fight over the dam's name. Figures from Wikipedia, attributed. Public domain photos from the Bureau of Reclamation and the National Archives, credited.",
+ "tags": [
+  "Hoover Dam",
+  "Boulder Dam",
+  "Colorado River",
+  "Great Depression",
+  "Boulder City",
+  "high scalers",
+  "Lake Mead",
+  "engineering history",
+  "Frank Crowe",
+  "American history"
+ ],
+ "thumb": [
+  "726 FEET",
+  "*OF CONCRETE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Hoover_Dam_1935.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Hoover Dam",
+   "url": "https://en.wikipedia.org/wiki/Hoover_Dam"
+  },
+  {
+   "name": "Bureau of Reclamation: Hoover Dam",
+   "url": "https://www.usbr.gov/lc/hooverdam/"
+  },
+  {
+   "name": "National Archives: Hoover Dam construction photos",
+   "url": "https://catalog.archives.gov/search?q=Boulder%20Dam%20construction"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Three and a quarter million cubic yards of concrete. Wikipedia says that's how much went into one wall, built across a desert canyon in the middle of the Great *Depression*.",
+   "kicker": "Concrete in the dam",
+   "value": 3.25,
+   "decimals": 2,
+   "suffix": "M",
+   "label": "cubic yards in the dam itself",
+   "tone": "ink",
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "Here it is in nineteen thirty five, almost finished, with a brand new lake starting to fill up behind it. Back then most people called it Boulder *Dam*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hoover_Dam_1935.jpg",
+   "caption": "The dam in 1935",
+   "source": "National Archives, Hoover Presidential Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It's seven hundred twenty six feet tall. It was finished more than two years early. And it was built in heat so bad that, Wikipedia says, it killed sixteen people in a single *summer*.",
+   "lines": [
+    "Two years early,",
+    "*and in the heat*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Hoover Dam. How thousands of men tamed the Colorado River, and what it cost *them*.",
+   "text": "Hoover Dam: Taming the Colorado",
+   "line": "1931 to 1936"
+  },
+  {
+   "type": "chapter",
+   "say": "First, they had to move a river. |Chapter one. |The *river*.",
+   "number": 1,
+   "title": "The River",
+   "line": "*Black Canyon*"
+  },
+  {
+   "type": "photo",
+   "say": "This is the bottom of Black Canyon in nineteen twenty three, years before work began. The spot where the dam would one day *stand*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_1923_Colorado_River_bed,_the_location_of_the_future_Hoover_Dam.jpg",
+   "caption": "The Colorado River bed, 1923",
+   "source": "Associated Press, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says people had studied this canyon since about nineteen hundred, looking for a dam to control floods, water farms and make electric power. Simple to say. Very hard to *do*.",
+   "lines": [
+    "Floods, farms",
+    "*and power*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "card",
+   "say": "The government picked a group of builders that called themselves Six Companies. Wikipedia says their winning bid was within twenty four thousand dollars of the government's own *estimate*.",
+   "lines": [
+    "Six",
+    "*Companies*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "stat",
+   "say": "And the total? Wikipedia says the budget was about |forty nine million dollars in nineteen thirty one. That's roughly eight hundred thirty four million *today*.",
+   "kicker": "Budget, 1931",
+   "value": 49,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "about $834 million today",
+   "tone": "gold",
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "card",
+   "say": "To build in the riverbed, they'd first have to get the river out of it. So they dug four huge tunnels through the canyon walls, two on each *side*.",
+   "lines": [
+    "Four tunnels",
+    "*through rock*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the canyon looking upstream, with the outlets of all four diversion tunnels cut into the *rock*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Looking_upstream_into_Black_Canyon_toward_Hoover_damsite_showing_four_diversion_tunnel_outlets_-_NARA_-_293813.jpg",
+   "caption": "The four diversion tunnel outlets",
+   "source": "U.S. Bureau of Reclamation, National Archives, public domain"
+  },
+  {
+   "type": "list",
+   "say": "The tunnels were giants. |Wikipedia says each one was fifty six feet across before it was lined. |Together they ran nearly sixteen thousand feet, more than three miles. |And the contract charged three thousand dollars for every day they ran *late*.",
+   "title": "The diversion tunnels",
+   "points": [
+    "56 feet across",
+    "More than 3 miles in all",
+    "$3,000 a day if late"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "Workers lined the tunnels with concrete. Look at the size of them next to the *men*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lining_Diversion_Tunnels_-_NARA_-_293869.jpg",
+   "caption": "Lining the diversion tunnels",
+   "source": "U.S. Bureau of Reclamation, National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "They didn't miss the deadline. Wikipedia says the river was turned into the Arizona tunnels on November thirteenth, nineteen thirty two. The riverbed was finally dry, and that's when the real work could *start*.",
+   "lines": [
+    "The riverbed",
+    "*ran dry*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "chapter",
+   "say": "And the men who did it were working in a furnace. |Chapter two. |The *heat*.",
+   "number": 2,
+   "title": "The Heat",
+   "line": "*Summer 1931*"
+  },
+  {
+   "type": "stat",
+   "say": "The Depression had people desperate for any job. But Wikipedia says that in the summer of nineteen thirty one, the daytime high in the canyon averaged |one hundred nineteen point nine *degrees*.",
+   "kicker": "Average daytime high",
+   "value": 119.9,
+   "decimals": 1,
+   "suffix": "°F",
+   "label": "summer 1931",
+   "tone": "red",
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says sixteen workers and people living by the river died of heat between late June and late July that year. Wikipedia says families had to find their own shelter until Boulder City was ready, and many camped on the river *flats*.",
+   "lines": [
+    "Sixteen dead",
+    "*from the heat*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "card",
+   "say": "That August, the company cut pay for the tunnel workers. The men went on strike. Wikipedia says the boss, Frank Crowe, answered by laying off almost the whole *crew*.",
+   "lines": [
+    "A strike,",
+    "*then layoffs*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "It didn't last. Wikipedia says the strikers got none of their demands, just a promise of no more pay cuts. And the work went on. This crew of Native American workers was photographed at the dam *site*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Indian_construction_workers_at_Boulder_Dam,_Nevada_-_NARA_-_298638.jpg",
+   "caption": "Native American workers at the dam",
+   "source": "U.S. Bureau of Reclamation, National Archives, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "And the crews got bigger and bigger. |Wikipedia says there were more than three thousand men on the payroll by nineteen thirty two. |And at the peak, in July nineteen thirty four, there were five thousand two hundred fifty *one*.",
+   "title": "Workers on the job",
+   "items": [
+    {
+     "label": "By 1932",
+     "value": 3000,
+     "tone": "ink"
+    },
+    {
+     "label": "Peak, July 1934",
+     "value": 5251,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "Here's what a lot of them came home to. This is Boulder City, Nevada, from the air. The government planned it as a model town for the dam's *workers*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Boulder_City,_Nevada_-_NARA_-_293834.jpg",
+   "caption": "Boulder City, Nevada, from the air",
+   "source": "U.S. Bureau of Reclamation, National Archives, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "It had schools, too, and they weren't small. This is a sixth grade class in Boulder City, a whole classroom full of kids whose fathers were building the *dam*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sixth_grade,_public_school,_Boulder_City,_Nevada_-_NARA_-_293734.jpg",
+   "caption": "A sixth grade class, Boulder City",
+   "source": "U.S. Bureau of Reclamation, National Archives, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came the most dangerous job on the river. |Chapter three. |The high *scalers*.",
+   "number": 3,
+   "title": "The High Scalers",
+   "line": "*On the canyon walls*"
+  },
+  {
+   "type": "card",
+   "say": "Before any concrete could go in, the canyon walls had to be cleaned of loose rock. And somebody'd have to hang off those walls to do *it*.",
+   "lines": [
+    "Somebody had",
+    "*to hang there*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "They were called high scalers. Wikipedia says they were lowered from the canyon rim on ropes, and knocked loose rock away with jackhammers and *dynamite*.",
+   "item": "https://commons.wikimedia.org/wiki/File:High-scalers_working_on_Arizona_abutment_-_NARA_-_293766.jpg",
+   "caption": "High scalers on the Arizona side",
+   "source": "U.S. Bureau of Reclamation, National Archives, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Here's another crew, cleaning the wall above where the Nevada power plant would go. Look how far down the canyon floor is. Nobody'd call that an easy *job*.",
+   "item": "https://commons.wikimedia.org/wiki/File:High_scalers_cleaning_canyon_wall_above_Nevada_power_plant_site_-_NARA_-_293863.jpg",
+   "caption": "High scalers above the Nevada power plant site",
+   "source": "U.S. Bureau of Reclamation, National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Their work mattered for everyone below. Wikipedia says falling objects were the most common cause of death on the dam site. Every rock the scalers cleared was one less that could *fall*.",
+   "lines": [
+    "The most",
+    "*common killer*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "stat",
+   "say": "So how many died? The official count, Wikipedia says, is |one hundred twelve deaths tied to building the dam. Ninety six of them happened at the site *itself*.",
+   "kicker": "Official deaths",
+   "value": 112,
+   "label": "96 of them at the site",
+   "tone": "red",
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "card",
+   "say": "And that number doesn't count everyone. Wikipedia says another forty two deaths were recorded as pneumonia. Workers said some of those were really carbon monoxide poisoning from the *tunnels*.",
+   "lines": [
+    "Not in",
+    "*the official count*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "card",
+   "say": "There's a famous story here, and it's mostly true. A surveyor named J. G. Tierney drowned in a flash flood while looking for the best spot for the dam. Wikipedia gives the date as December twentieth, nineteen twenty *two*.",
+   "lines": [
+    "December 20,",
+    "*1922*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "Thirteen years later, to the day, his son Patrick Tierney fell from one of the intake towers, like these going up in nineteen thirty four. Wikipedia says he was the last official death of the *project*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Construction_Intake_Towers_Hoover_Dam_1934.jpg",
+   "caption": "The intake towers going up, 1934",
+   "source": "National Archives, Hoover Presidential Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Here's the part people get wrong. J. G. Tierney's sometimes called the first man to die. Wikipedia says he wasn't. A man named Harold Connelly fell from a barge while surveying, in May nineteen twenty *one*.",
+   "lines": [
+    "Not the first",
+    "*after all*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, finally, they could start pouring. |Chapter four. |The *concrete*.",
+   "number": 4,
+   "title": "The Concrete",
+   "line": "*1933 to 1935*"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says the first concrete went into the dam on June sixth, nineteen thirty three. This is that first eight cubic yard batch, going *in*.",
+   "item": "https://commons.wikimedia.org/wiki/File:First_8-cubic_yard_batch_of_concrete_being_placed_in_Boulder_Dam_-_NARA_-_293883.jpg",
+   "caption": "The first batch of concrete",
+   "source": "U.S. Bureau of Reclamation, National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But there's a catch. Concrete gets hot as it sets. One giant wall poured all at once wouldn't cool for ages, and it'd crack as it *shrank*.",
+   "lines": [
+    "Concrete",
+    "*gets hot*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "stat",
+   "say": "How slowly? Wikipedia says engineers worked out that a single pour would take about |one hundred twenty five years to cool *down*.",
+   "kicker": "Time to cool in one pour",
+   "value": 125,
+   "suffix": " years",
+   "label": "the engineers' estimate",
+   "tone": "red",
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "list",
+   "say": "So here's what they did instead. |They poured the dam in separate blocks, like giant building bricks. |They ran pipes through the concrete and pumped cold water through them. |Wikipedia says the cooling pipes ran more than five hundred eighty two *miles*.",
+   "title": "How they cooled it",
+   "points": [
+    "Poured in blocks",
+    "Cold water through pipes",
+    "Over 582 miles of pipe"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "This is the three millionth cubic yard of concrete, marked with a sign. The Bureau of Reclamation photographed it as a *milestone*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Boulder_Dam_3_Millionth_Cubic_Yard_of_Concrete_(cb36737e-6f94-4352-883c-0083cc042c56).jpg",
+   "caption": "The 3 millionth cubic yard of concrete",
+   "source": "U.S. Bureau of Reclamation, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the superintendent, Frank Crowe, was awarded two patents for the buckets they used to carry the concrete. He knew his *buckets*, and that's not nothing on a job like this.",
+   "lines": [
+    "Two patents",
+    "*for buckets*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "People came just to look at it, and they still do. This is the Union Pacific's new streamlined train, the M ten thousand, visiting Boulder Dam in nineteen thirty *four*.",
+   "item": "https://commons.wikimedia.org/wiki/File:UP_M-10000_at_Boulder_Dam_1934.jpg",
+   "caption": "The M-10000 train at Boulder Dam, 1934",
+   "source": "Galveston Daily News, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the last concrete was poured on May twenty ninth, nineteen thirty five. Two years of pouring, almost to the *day*.",
+   "lines": [
+    "The last",
+    "*pour*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the dam had to earn its keep. It didn't take long. |Chapter five. |The *payoff*.",
+   "number": 5,
+   "title": "The Payoff",
+   "line": "*1935 and after*"
+  },
+  {
+   "type": "card",
+   "say": "On September thirtieth, nineteen thirty five, President Franklin Roosevelt came out to dedicate it. Wikipedia says ten thousand people were there to hear him *speak*.",
+   "lines": [
+    "Ten thousand",
+    "*came to listen*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says the whole job was handed over to the government on March first, nineteen thirty six. That's more than two years ahead of *schedule*.",
+   "lines": [
+    "Two years",
+    "*ahead of schedule*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "Behind it, the river backed up into a huge new lake, called Lake Mead. Here are the intake towers in nineteen thirty five, with the water rising around *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Intake_Towers_Hoover_Dam_Lake_Mead_1935.jpg",
+   "caption": "The intake towers and Lake Mead, 1935",
+   "source": "National Archives, Hoover Presidential Library, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "How big is Lake Mead? Wikipedia says that when it's full, it covers about |two hundred forty seven square miles of *desert*.",
+   "kicker": "Lake Mead, when full",
+   "value": 247,
+   "suffix": " sq mi",
+   "label": "surface area",
+   "tone": "teal",
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "This diagram from the government shows how it all works. Water from the lake goes through the towers, down into the power plant, and out through the *turbines*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lake-mead-hoover-dam-works-dam-face.jpg",
+   "caption": "How the dam works",
+   "source": "U.S. government, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The power came on in September nineteen thirty six. Wikipedia says that from nineteen forty seven to two thousand eight, the dam made an average of four point two billion kilowatt hours a *year*.",
+   "lines": [
+    "Power for",
+    "*the Southwest*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "timeline",
+   "say": "And then there's the name. |Wikipedia says it was named Hoover Dam in nineteen thirty, after President Herbert Hoover. |In nineteen thirty three, the new administration started calling it Boulder Dam. |And in nineteen forty seven, Congress voted to put Hoover's name back, *unanimously*.",
+   "title": "What's in a name",
+   "events": [
+    {
+     "year": "1930",
+     "text": "Named Hoover Dam"
+    },
+    {
+     "year": "1933",
+     "text": "Called Boulder Dam"
+    },
+    {
+     "year": "1947",
+     "text": "Hoover Dam again"
+    }
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  },
+  {
+   "type": "photo",
+   "say": "Today it sits right on the line between Nevada and Arizona. Wikipedia says nearly a million people a year take the Bureau of Reclamation's tours of the *dam*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hoover_Dam_aerial_view.png",
+   "caption": "The dam from the air",
+   "source": "Lynn Betts, USDA NRCS, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you see a picture of that great curved wall, think about the men on the ropes, the ones in the heat, and the kids in that sixth grade class. They built it in the middle of the Depression, and it's still *standing*.",
+   "lines": [
+    "And it's",
+    "*still standing*"
+   ],
+   "source": "Wikipedia, Hoover Dam"
+  }
+ ]
+}
