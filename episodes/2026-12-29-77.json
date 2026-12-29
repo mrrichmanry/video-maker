@@ -1,0 +1,566 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "myth",
+ "title": "The 1918 Flu: The Pandemic That Wasn't Spanish",
+ "description": "The story of the 1918 flu pandemic. Why it was called the Spanish flu, the first recorded American case at Camp Funston, Kansas, the deadly second wave in the fall of 1918, the Philadelphia Liberty Loan parade, masks and closings in Seattle, Chicago and San Francisco, why it killed so many healthy young adults, the Alaska village of Brevig Mission, and how scientists Johan Hultin, Jeffery Taubenberger and Terrence Tumpey found and rebuilt the virus. Figures from Wikipedia and the CDC, attributed. Photos from the National Archives, the National Museum of Health and Medicine and the CDC, credited.",
+ "tags": [
+  "1918 flu",
+  "Spanish flu",
+  "1918 pandemic",
+  "influenza",
+  "Camp Funston",
+  "Brevig Mission",
+  "public health history",
+  "World War I",
+  "medical history",
+  "American history"
+ ],
+ "thumb": [
+  "NOT SPANISH",
+  "*AT ALL*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:165-WW-269B-25-police-l.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Spanish flu",
+   "url": "https://en.wikipedia.org/wiki/Spanish_flu"
+  },
+  {
+   "name": "CDC: 1918 Pandemic Influenza Historic Timeline",
+   "url": "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-commemoration/pandemic-timeline-1918.htm"
+  },
+  {
+   "name": "CDC: History of 1918 Flu Pandemic",
+   "url": "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-commemoration/1918-pandemic-history.htm"
+  },
+  {
+   "name": "CDC: The Deadliest Flu, the Discovery and Reconstruction of the 1918 Pandemic Virus",
+   "url": "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/reconstruction-1918-virus.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Everybody calls it the Spanish flu. But there's no good reason to think it started in Spain. And the case that the pandemic is usually dated from wasn't in some faraway port. It was in *Kansas*.",
+   "lines": [
+    "Not from",
+    "*Spain*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "photo",
+   "say": "This is an emergency hospital at Camp Funston, an army camp in Kansas, in nineteen eighteen. Rows and rows of beds, filled with sick young soldiers. This is where the story usually *begins*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg",
+   "caption": "Camp Funston, Kansas, 1918",
+   "source": "National Museum of Health and Medicine, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And from there, it went everywhere. The CDC says about |five hundred million people caught it. That's about one in every three people on *Earth*.",
+   "kicker": "People infected",
+   "value": 500000000,
+   "label": "about a third of the world",
+   "tone": "red",
+   "source": "CDC, History of 1918 Flu Pandemic"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the nineteen eighteen flu. Where it came from, who it killed, what cities did about it, and how scientists brought the virus back, almost ninety years *later*.",
+   "text": "The 1918 Flu: The Pandemic That Wasn't Spanish",
+   "line": "1918 to 1920"
+  },
+  {
+   "type": "chapter",
+   "say": "So let's start with that name. Where did it come from? |Chapter one. |The *name*.",
+   "number": 1,
+   "title": "The Name",
+   "line": "*Why Spain?*"
+  },
+  {
+   "type": "card",
+   "say": "It was wartime. Wikipedia says censors in the countries fighting World War One kept bad news out of the papers, to keep up *morale*.",
+   "lines": [
+    "Wartime",
+    "*censors*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "card",
+   "say": "But Spain wasn't in the war. Its newspapers were free to report on the outbreak. So it looked like Spain was where it was coming from. Wikipedia says a Spanish official wrote that it was not born in *Spain*.",
+   "lines": [
+    "Spain was",
+    "*neutral*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "list",
+   "say": "And it wasn't only Spain's name on it. Wikipedia says different places called it different things. |The Spanish flu. |The French flu. |And the Flanders *flu*.",
+   "title": "One flu, many names",
+   "points": [
+    "The Spanish flu",
+    "The French flu",
+    "The Flanders flu"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "card",
+   "say": "So where did it start? Wikipedia says nobody knows for sure. But the pandemic is usually dated to March fourth, nineteen eighteen, when an army cook named Albert Gitchell, at Camp Funston, was recorded as a *case*.",
+   "lines": [
+    "Albert",
+    "*Gitchell*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "timeline",
+   "say": "|In January, Wikipedia says, it'd already been seen in Haskell County. |March fourth, Albert Gitchell. |And on April fifth, the CDC says, a weekly health report mentions it for the first *time*.",
+   "title": "Kansas, early 1918",
+   "events": [
+    {
+     "year": "Jan",
+     "text": "Haskell County"
+    },
+    {
+     "year": "Mar 4",
+     "text": "Albert Gitchell"
+    },
+    {
+     "year": "Apr 5",
+     "text": "The first report"
+    }
+   ],
+   "source": "Wikipedia and CDC"
+  },
+  {
+   "type": "stat",
+   "say": "And it moved fast. The CDC says that in March, more than |one hundred soldiers at Camp Funston got sick. Within a week, the number of cases had gone up five *times*.",
+   "kicker": "Sick at Camp Funston",
+   "value": 100,
+   "label": "more than, March 1918",
+   "tone": "gold",
+   "source": "CDC, 1918 pandemic timeline"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a chart of flu and pneumonia at Camp Funston. See that spike? That's the camp getting *hit*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chart_of_influenza_and_pneumonia_at_Camp_Funston_(Reeve_003176),_National_Museum_of_Health_and_Medicine.jpg",
+   "caption": "Flu and pneumonia at Camp Funston",
+   "source": "National Museum of Health and Medicine, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "That first wave wasn't so bad. The second one was. |Chapter two. |The second *wave*.",
+   "number": 2,
+   "title": "The Second Wave",
+   "line": "*Fall 1918*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the first wave, in early nineteen eighteen, looked a lot like a normal flu season. But starting in August, a second wave came through, and it was much, much *deadlier*.",
+   "lines": [
+    "Much",
+    "*deadlier*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "card",
+   "say": "The CDC says the second wave showed up at Camp Devens, an army camp outside Boston. By the end of September, more than fourteen thousand men there were sick, about a quarter of the *camp*.",
+   "lines": [
+    "Camp Devens,",
+    "*Boston*"
+   ],
+   "source": "CDC, 1918 pandemic timeline"
+  },
+  {
+   "type": "photo",
+   "say": "The CDC says hundreds of thousands of soldiers crossed the Atlantic every month. This Red Cross crew in Washington is carrying a patient on a stretcher, everyone in *masks*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1918_flu_outbreak_RedCrossLitterCarriersSpanishFluWashingtonDC.jpg",
+   "caption": "Red Cross stretcher team, Washington",
+   "source": "National Photo Company, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then came Philadelphia. On September twenty eighth, the city held a parade to sell war bonds. Wikipedia says the outbreak that followed caused twelve thousand *deaths*.",
+   "lines": [
+    "The Liberty Loan",
+    "*parade*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "card",
+   "say": "By October, the CDC says Philadelphia had more than five hundred bodies waiting to be buried. A trolley car company gave the city two hundred packing crates, to use as *coffins*.",
+   "lines": [
+    "Crates for",
+    "*coffins*"
+   ],
+   "source": "CDC, 1918 pandemic timeline"
+  },
+  {
+   "type": "stat",
+   "say": "And October was the worst month of all. The CDC says the virus killed an estimated |one hundred ninety five thousand Americans in October alone. In one *month*.",
+   "kicker": "US deaths, October 1918",
+   "value": 195000,
+   "label": "estimated",
+   "tone": "red",
+   "source": "CDC, 1918 pandemic timeline"
+  },
+  {
+   "type": "bars",
+   "say": "Wikipedia compares deaths in the United States from September to December. |In nineteen fifteen, a normal year, about twenty six thousand. |In nineteen eighteen, about two hundred ninety two *thousand*.",
+   "title": "US deaths, September to December",
+   "items": [
+    {
+     "label": "1915",
+     "value": 26000,
+     "tone": "ink"
+    },
+    {
+     "label": "1918",
+     "value": 292000,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "photo",
+   "say": "Hospitals ran out of room. This photo from Oakland, California, shows a big hall filled with patients' beds, and nurses moving between *them*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1918_flu_in_Oakland.jpg",
+   "caption": "A hall full of patients, Oakland",
+   "source": "Edward A. Rogers, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And there weren't enough nurses. The CDC says the shortage was made worse because trained African American nurses weren't being used. Chicago's Red Cross put out an urgent call for *volunteers*.",
+   "lines": [
+    "Not enough",
+    "*nurses*"
+   ],
+   "source": "CDC, 1918 pandemic timeline"
+  },
+  {
+   "type": "photo",
+   "say": "These are volunteer nurses at a Red Cross hospital in Eureka, California, in a photo from the National Archives. All over the country, ordinary people stepped *in*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Medical_Department_-_Influenza_Epidemic_1918_-_Volunteer_nurses_at_Red_Cross_Hospital_during_the_Influenza_Epidemic_Eureka,_California_-_NARA_-_45499325.jpg",
+   "caption": "Volunteer nurses, Eureka, California",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "So what could a city actually do? There wasn't a vaccine. |Chapter three. |The *cities*.",
+   "number": 3,
+   "title": "The Cities",
+   "line": "*Masks and closings*"
+  },
+  {
+   "type": "card",
+   "say": "The CDC says there was no vaccine for this flu, and no antibiotics for the infections that came after it. So cities did the only things they *could*.",
+   "lines": [
+    "No vaccine,",
+    "*no antibiotics*"
+   ],
+   "source": "CDC, History of 1918 Flu Pandemic"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia lists what they tried. |Closing schools and theaters. |Banning big public gatherings. |Quarantines. |And face *masks*.",
+   "title": "What cities tried",
+   "points": [
+    "Closing schools and theaters",
+    "Banning big gatherings",
+    "Quarantines",
+    "Face masks"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "photo",
+   "say": "Here are police officers in Seattle, every one of them in a white cloth *mask*.",
+   "item": "https://commons.wikimedia.org/wiki/File:165-WW-269B-25-police-l.jpg",
+   "caption": "Seattle police in masks, 1918",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "In Chicago, the CDC says the city closed theaters, movie houses and night schools, and banned public gatherings. Out west, San Francisco said anyone serving the public had to wear a *mask*.",
+   "lines": [
+    "Chicago",
+    "*closes up*"
+   ],
+   "source": "CDC, 1918 pandemic timeline"
+  },
+  {
+   "type": "card",
+   "say": "Not everybody went along with it. Wikipedia mentions a group in San Francisco that fought the mask rules. It was called the Anti Mask *League*.",
+   "lines": [
+    "The Anti Mask",
+    "*League*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "photo",
+   "say": "Here's advice from nineteen eighteen. A nurse in a mask, and a list of tips. Keep your mouth and teeth clean. Stay away from people who cough and sneeze. Cover your mouth when you *cough*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Illustrated_Current_News-1918-Thompson,_Paul.png",
+   "caption": "To Prevent Influenza, 1918",
+   "source": "Paul Thompson, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here's a health poster from Troy, New York. Careless spitting, coughing and sneezing spread influenza. The advice hasn't really changed in a hundred *years*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1918_Influenza_Poster.jpg",
+   "caption": "A health poster from Troy, New York",
+   "source": "Rensselaer County Tuberculosis Association, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So did any of it work? Wikipedia says a later study found that these steps could cut the death rate by as much as half. But only if a city started early, and didn't stop too *soon*.",
+   "lines": [
+    "Early, and",
+    "*long enough*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "photo",
+   "say": "These are Red Cross workers in St. Louis, loading a patient into an ambulance. Every city had its own *fight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1918FluVictimsStLouis.jpg",
+   "caption": "Red Cross workers, St. Louis, 1918",
+   "source": "St. Louis Post Dispatch, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And then the war ended. The CDC says the Armistice Day celebrations in November, and the soldiers coming home, helped the flu come back. Salt Lake City put quarantine signs on two thousand *homes*.",
+   "lines": [
+    "The war ends.",
+    "*The flu doesn't*"
+   ],
+   "source": "CDC, 1918 pandemic timeline"
+  },
+  {
+   "type": "card",
+   "say": "A third wave hit in early nineteen nineteen. And in April, at the peace conference in France, President Woodrow Wilson collapsed. Some historians think the flu had weakened *him*.",
+   "lines": [
+    "Even",
+    "*the president*"
+   ],
+   "source": "CDC, 1918 pandemic timeline"
+  },
+  {
+   "type": "chapter",
+   "say": "And here's the part that still puzzles scientists. Who it killed. |Chapter four. |The *victims*.",
+   "number": 4,
+   "title": "The Victims",
+   "line": "*Young and healthy*"
+  },
+  {
+   "type": "card",
+   "say": "Flu's usually hardest on the very old and the very young. But the CDC says it also killed huge numbers of healthy people between twenty and forty. That's what made it so *unusual*.",
+   "lines": [
+    "Twenty",
+    "*to forty*"
+   ],
+   "source": "CDC, History of 1918 Flu Pandemic"
+  },
+  {
+   "type": "photo",
+   "say": "This photo from the Navy's museum shows volunteers at work in masks, under a sign that says, if I fail, he *dies*.",
+   "item": "https://commons.wikimedia.org/wiki/File:WiN-10-1_(17022892740).jpg",
+   "caption": "Volunteers in masks, 1918",
+   "source": "National Museum of the US Navy, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Why? Even now, the CDC says, nobody fully understands what made the virus so deadly. Wikipedia says one idea is that the body's own immune system may have overreacted. But that's still *debated*.",
+   "lines": [
+    "Still",
+    "*debated*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says most people didn't die of the flu itself. They died of bacterial pneumonia that set in afterward. Without antibiotics, doctors had very little to fight it *with*.",
+   "lines": [
+    "Pneumonia",
+    "*afterward*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  },
+  {
+   "type": "bars",
+   "say": "Here are the estimates of how many people died worldwide, in millions. |The CDC says at least fifty. |And Wikipedia says some estimates go as high as one *hundred*.",
+   "title": "Deaths worldwide, in millions",
+   "items": [
+    {
+     "label": "CDC, at least",
+     "value": 50,
+     "tone": "ink"
+    },
+    {
+     "label": "Highest estimates",
+     "value": 100,
+     "tone": "red"
+    }
+   ],
+   "source": "CDC and Wikipedia"
+  },
+  {
+   "type": "stat",
+   "say": "And in the United States, the CDC puts the number at about |six hundred seventy five thousand *Americans*.",
+   "kicker": "US deaths",
+   "value": 675000,
+   "label": "about, says the CDC",
+   "tone": "red",
+   "source": "CDC, History of 1918 Flu Pandemic"
+  },
+  {
+   "type": "photo",
+   "say": "Some places were hit even harder. This is the Alaska coast near a small village called Brevig *Mission*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Flying_along_the_coast_of_the_Seward_Peninsula,_west_of_Brevig_Mission_and_Brevig_Lagoon_(51444780204).jpg",
+   "caption": "The coast near Brevig Mission, Alaska",
+   "source": "Bureau of Land Management, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "The CDC says that in just five days in November nineteen eighteen, the flu killed |seventy two of the village's eighty *adults*.",
+   "kicker": "Adults lost in Brevig",
+   "value": 72,
+   "label": "of 80, in five days",
+   "tone": "red",
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "chapter",
+   "say": "And that tiny Alaska village is where the virus's story picked up again, decades later. |Chapter five. |The *search*.",
+   "number": 5,
+   "title": "The Search",
+   "line": "*Brevig Mission*"
+  },
+  {
+   "type": "card",
+   "say": "The victims in Brevig Mission were buried in ground that stays frozen all year. Permafrost. And the CDC says that in nineteen fifty one, a young scientist named Johan Hultin went there to dig.",
+   "lines": [
+    "Frozen",
+    "*ground*"
+   ],
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "card",
+   "say": "He was twenty five, a graduate student in Iowa. He took lung samples from the frozen bodies and tried to grow the virus in chicken eggs. The CDC says it didn't *work*.",
+   "lines": [
+    "It didn't",
+    "*work*"
+   ],
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "photo",
+   "say": "So the trail went cold for decades. This is what a flu virus looks like under an electron microscope, in a CDC image. It's far too small to *see*.",
+   "item": "https://commons.wikimedia.org/wiki/File:EM_of_influenza_virus.jpg",
+   "caption": "A flu virus, under a microscope",
+   "source": "Cynthia Goldsmith, CDC, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then, in nineteen ninety seven, a scientist named Jeffery Taubenberger, at the Armed Forces Institute of Pathology, published some of the virus's genetic code, from a soldier who'd died in South *Carolina*.",
+   "lines": [
+    "The genetic",
+    "*code*"
+   ],
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "stat",
+   "say": "Hultin read it. And at seventy two years old, he went back to Brevig Mission. The CDC says he paid about |thirty two hundred dollars out of his own *pocket*.",
+   "kicker": "Paid by Hultin",
+   "value": 3200,
+   "prefix": "$",
+   "label": "in 1997, at age 72",
+   "tone": "gold",
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "card",
+   "say": "This time, the CDC says he found a woman buried about seven feet down, her lungs preserved by the frozen ground. She's known as Lucy. About ten days later, the lab had its answer. It was the nineteen eighteen *virus*.",
+   "lines": [
+    "They called",
+    "*her Lucy*"
+   ],
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "photo",
+   "say": "Then in two thousand five, at the CDC, scientist Terrence Tumpey used that code to rebuild the whole virus. Here's a CDC photo of flu research in a high security *lab*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Influenza_virus_research.jpg",
+   "caption": "Flu research at the CDC",
+   "source": "James Gathany, CDC, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The CDC says Tumpey worked alone, after hours. Getting in took a fingerprint scan, and the freezers needed a scan of his eye. And he took flu medicine every day, just in *case*.",
+   "lines": [
+    "Alone,",
+    "*after hours*"
+   ],
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "photo",
+   "say": "And this is what he brought back, seen through an electron microscope. The rebuilt nineteen eighteen flu virus. The CDC says the results were published in the journal Science, in October two thousand *five*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Reconstructed_Spanish_Flu_Virus.jpg",
+   "caption": "The rebuilt 1918 flu virus",
+   "source": "Cynthia Goldsmith, CDC, public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's that long search, from the CDC. |Nineteen eighteen, the pandemic. |Nineteen fifty one, Hultin's first dig. |Nineteen ninety seven, the code, and Lucy. |And two thousand five, the virus is *rebuilt*.",
+   "title": "Ninety years to find it",
+   "events": [
+    {
+     "year": "1918",
+     "text": "The pandemic"
+    },
+    {
+     "year": "1951",
+     "text": "The first dig"
+    },
+    {
+     "year": "1997",
+     "text": "The code, and Lucy"
+    },
+    {
+     "year": "2005",
+     "text": "The virus rebuilt"
+    }
+   ],
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "card",
+   "say": "Why bring back something that deadly? So they'd learn what made it a killer. The CDC's team wrote that it took all eight of the virus's genes together to make it so *dangerous*.",
+   "lines": [
+    "All eight",
+    "*genes*"
+   ],
+   "source": "CDC, The Deadliest Flu"
+  },
+  {
+   "type": "card",
+   "say": "A flu that wasn't Spanish, first recorded in Kansas. And solved, decades later, with help from a village in Alaska that'd lost most of its *adults*.",
+   "lines": [
+    "Kansas, Spain",
+    "*and Alaska*"
+   ],
+   "source": "Wikipedia, Spanish flu"
+  }
+ ]
+}
