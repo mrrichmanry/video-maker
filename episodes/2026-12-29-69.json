@@ -1,0 +1,472 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "scene",
+ "title": "Lewis and Clark: Across the Unknown West",
+ "description": "The story of the Lewis and Clark Expedition, 1804 to 1806: Jefferson's orders after the Louisiana Purchase, the Corps of Discovery, York, the dog Seaman, the death of Sergeant Charles Floyd, the winter at Fort Mandan, Sacagawea and her baby, the reunion with her brother, the first sight of the Pacific, the vote at the coast, Fort Clatsop and the long trip home. Figures from Wikipedia, attributed. Public domain paintings, maps and photos, credited.",
+ "tags": [
+  "Lewis and Clark",
+  "Corps of Discovery",
+  "Sacagawea",
+  "Thomas Jefferson",
+  "Louisiana Purchase",
+  "York",
+  "Fort Clatsop",
+  "American West",
+  "1804",
+  "American history"
+ ],
+ "thumb": [
+  "862 DAYS",
+  "*INTO THE UNKNOWN*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark,_side_by_side.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Lewis and Clark Expedition",
+   "url": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition"
+  },
+  {
+   "name": "Wikipedia: Sacagawea",
+   "url": "https://en.wikipedia.org/wiki/Sacagawea"
+  },
+  {
+   "name": "Wikipedia: Corps of Discovery",
+   "url": "https://en.wikipedia.org/wiki/Corps_of_Discovery"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Four in the afternoon, May fourteenth, eighteen oh four. A group of soldiers pushes off from a camp near St. Louis, and starts rowing up the Missouri River. Nobody knows what's at the other *end*.",
+   "lines": [
+    "May 14, 1804",
+    "*4 in the afternoon*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says they'd be gone |eight hundred sixty two days. More than two years, through country almost no American had ever *seen*.",
+   "kicker": "Days on the trail",
+   "value": 862,
+   "label": "May 1804 to September 1806",
+   "tone": "gold",
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "photo",
+   "say": "They were led by two army officers, Meriwether Lewis and William Clark. These portraits of the two of them were painted by the famous American artist Charles Willson *Peale*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark,_side_by_side.jpg",
+   "caption": "Lewis and Clark, by Charles Willson Peale",
+   "source": "Charles Willson Peale, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Lewis and Clark Expedition. The men who crossed a continent, the young mother who helped them through it, and what they found along the *way*.",
+   "text": "Lewis and Clark: Across the Unknown West",
+   "line": "1804 to 1806"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a very big land deal. |Chapter one. |The *orders*.",
+   "number": 1,
+   "title": "The Orders",
+   "line": "*Washington, 1803*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Thomas Jefferson, painted by Rembrandt Peale in eighteen hundred. Wikipedia says Jefferson commissioned the expedition shortly after the Louisiana Purchase of eighteen oh *three*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg",
+   "caption": "Thomas Jefferson, by Rembrandt Peale",
+   "source": "Rembrandt Peale, public domain"
+  },
+  {
+   "type": "card",
+   "say": "America had just bought a huge piece of the continent, and nobody really knew what was in it. Jefferson wanted somebody to go and *look*.",
+   "lines": [
+    "Go and",
+    "*look*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "quote",
+   "say": "The most direct and practicable water communication across this continent, for the purposes of commerce.",
+   "text": "The most direct and practicable water communication across this continent, for the purposes of commerce.",
+   "by": "Thomas Jefferson, on what the expedition should find",
+   "reader": "man",
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "card",
+   "say": "In plain words, he wanted a river route to the Pacific. And there was a political job too. Wikipedia says the expedition was to tell the Native nations along the way that Washington was now in *charge*.",
+   "lines": [
+    "A river",
+    "*to the Pacific*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "list",
+   "say": "So the orders had three parts. |Find a water route across the continent. |Make contact with the Native nations. |And map and record everything they *saw*.",
+   "title": "Jefferson's orders",
+   "points": [
+    "Find a water route west",
+    "Meet the Native nations",
+    "Map and record it all"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "photo",
+   "say": "Jefferson picked Lewis, an army captain he trusted, to lead it. Wikipedia quotes Jefferson saying Lewis had all the qualities the job needed. Lewis brought in William Clark to share the command. Here's Clark, in another portrait by *Peale*.",
+   "item": "https://commons.wikimedia.org/wiki/File:William_Clark-Charles_Willson_Peale.jpg",
+   "caption": "William Clark, by Charles Willson Peale",
+   "source": "Charles Willson Peale, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Now they needed a crew, a boat and a whole lot of nerve. |Chapter two. |The *river*.",
+   "number": 2,
+   "title": "The River",
+   "line": "*1804*"
+  },
+  {
+   "type": "card",
+   "say": "Lewis had a keelboat built near Pittsburgh, finished at the end of August, eighteen oh three. Then came months of getting ready at a winter base called Camp *Dubois*.",
+   "lines": [
+    "The",
+    "*keelboat*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "stat",
+   "say": "They called themselves the Corps of Discovery, a select group of army and civilian volunteers. Wikipedia says that at its biggest, it had as many as |forty five *members*.",
+   "kicker": "The Corps of Discovery",
+   "value": 45,
+   "label": "as many as, at its biggest",
+   "tone": "teal",
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "card",
+   "say": "One of them was a man named York. Wikipedia says he was enslaved, and he served as Clark's personal servant. He made the whole trip, doing the same hard work as everyone *else*.",
+   "lines": [
+    "A man",
+    "*named York*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "card",
+   "say": "And one member had four legs. Lewis bought a Newfoundland dog in Pittsburgh named Seaman. Wikipedia says he was the only animal to make the entire *trip*.",
+   "lines": [
+    "A dog",
+    "*named Seaman*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "photo",
+   "say": "Here's how that first stretch looked on the expedition's own map, along the middle of the Missouri. Every bend, every creek, every place they camped, written down by *hand*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_Middle_Missouri_BigSioux_James.jpg",
+   "caption": "The middle Missouri, from Clark's map",
+   "source": "Lewis and Clark map, 1814, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then, that August, they lost a man. Wikipedia says Sergeant Charles Floyd died on August twentieth, eighteen oh four, apparently from appendicitis. He was the only member of the Corps to die on the whole *expedition*.",
+   "lines": [
+    "Sergeant",
+    "*Charles Floyd*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "stat",
+   "say": "Think about that. More than two years in the wilderness. Rivers, rapids, mountains and winter storms. And the number of men they lost was just |one, to an illness that doctors back then probably couldn't have *cured*.",
+   "kicker": "Deaths on the expedition",
+   "value": 1,
+   "label": "in more than two years",
+   "tone": "ink",
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "card",
+   "say": "As the weather turned cold, they stopped for the winter near the villages of the Mandan people. Wikipedia says they built Fort Mandan, near what's now Washburn, North *Dakota*.",
+   "lines": [
+    "Fort",
+    "*Mandan*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "chapter",
+   "say": "And that winter, someone joined who would change the whole trip. |Chapter three. |*Sacagawea*.",
+   "number": 3,
+   "title": "Sacagawea",
+   "line": "*Fort Mandan, 1805*"
+  },
+  {
+   "type": "stat",
+   "say": "Sacagawea was a young Shoshone woman. Wikipedia says that around eighteen hundred, when she was only about |twelve years old, she was taken captive by the Hidatsa. Far from her own people. Far from *home*.",
+   "kicker": "Her age when taken",
+   "value": 12,
+   "label": "about, around 1800",
+   "tone": "red",
+   "source": "Wikipedia, Sacagawea"
+  },
+  {
+   "type": "card",
+   "say": "She came to the expedition with her husband, a fur trader named Toussaint Charbonneau. Wikipedia uses a hard word for what he was to her. Her husband and her *owner*.",
+   "lines": [
+    "Husband",
+    "*and owner*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "photo",
+   "say": "This painting by Edgar Paxson imagines the Corps at Three Forks, with Sacagawea among them. It was painted in nineteen twelve, more than a hundred years later, so it's an artist's idea, not a portrait. Nobody ever drew her from *life*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Detail_Lewis_%26_Clark_at_Three_Forks.jpg",
+   "caption": "From Paxson's Lewis and Clark at Three Forks",
+   "source": "Edgar S. Paxson, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And she was pregnant. On February eleventh, eighteen oh five, she gave birth to a boy, Jean Baptiste. And when spring came, she carried him west with the whole *Corps*.",
+   "lines": [
+    "A baby",
+    "*on the trail*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "card",
+   "say": "People often say she was their guide. Wikipedia says that's not quite right. She wasn't the guide, but she mattered as an interpreter and in other ways, including one Clark wrote *down*.",
+   "lines": [
+    "Not the",
+    "*guide*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "quote",
+   "say": "A woman with a party of men is a token of peace.",
+   "text": "A woman with a party of men is a token of peace.",
+   "by": "William Clark, on Sacagawea",
+   "reader": "man",
+   "source": "Wikipedia, Sacagawea"
+  },
+  {
+   "type": "card",
+   "say": "A war party didn't travel with a mother and a baby. So when other nations saw her, they knew this group probably wasn't looking for a *fight*.",
+   "lines": [
+    "Not a",
+    "*war party*"
+   ],
+   "source": "Wikipedia, Sacagawea"
+  },
+  {
+   "type": "card",
+   "say": "And then came the moment nobody could have planned. In the mountains, the Corps met a band of Shoshone. Wikipedia says their leader turned out to be Sacagawea's brother. Years after she'd been taken, she was face to face with her own *family*.",
+   "lines": [
+    "Her",
+    "*brother*"
+   ],
+   "source": "Wikipedia, Sacagawea"
+  },
+  {
+   "type": "list",
+   "say": "It paid off in a big way. Wikipedia says the Shoshone agreed to two things. |They'd trade the Corps horses. |And they'd give them guides to lead them over the Rocky *Mountains*.",
+   "title": "What the Shoshone gave",
+   "points": [
+    "Horses, in trade",
+    "Guides over the Rockies"
+   ],
+   "source": "Wikipedia, Sacagawea"
+  },
+  {
+   "type": "card",
+   "say": "Without those horses, the trip might've ended right there. Rivers don't cross mountains. Horses *do*.",
+   "lines": [
+    "Horses",
+    "*do*"
+   ],
+   "source": "Wikipedia, Sacagawea"
+  },
+  {
+   "type": "photo",
+   "say": "This stone at Three Forks, Montana, honors her, photographed by Asahel Curtis. It stands near the place where three rivers meet to form the Missouri, in the land of her own *people*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Stone_and_plaque_at_Three_Forks,_Montana,_commemorating_Sacagawea_(CURTIS_454).jpeg",
+   "caption": "Sacagawea's stone at Three Forks, Montana",
+   "source": "Asahel Curtis, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Over the mountains, and down to the sea. |Chapter four. |The *ocean*.",
+   "number": 4,
+   "title": "The Ocean",
+   "line": "*1805 to 1806*"
+  },
+  {
+   "type": "photo",
+   "say": "On the far side of the Rockies, they followed rivers down toward the Columbia. This sketch of the Great Falls of the Columbia River is credited to Lewis *himself*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Great_Falls_of_Columbia_River.png",
+   "caption": "Great Falls of the Columbia, sketched by Lewis",
+   "source": "Meriwether Lewis, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And on November seventh, eighteen oh five, Wikipedia says, they saw the Pacific Ocean for the first time. Eighteen months after they'd pushed off from St. *Louis*.",
+   "lines": [
+    "The Pacific,",
+    "*at last*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the lower Columbia on the map that came out of the trip. You can see the river widening out as it heads for the *coast*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Byu-archives_map_lewis_clark_columbia_east_1814.jpg",
+   "caption": "The Columbia River, from the 1814 map",
+   "source": "Lewis and Clark map, 1814, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Now they needed a place to spend the winter. And they did something remarkable. Wikipedia says on November twenty fourth, the group voted on where to put their *camp*.",
+   "lines": [
+    "They took",
+    "*a vote*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "card",
+   "say": "And Wikipedia says both York, an enslaved man, and Sacagawea, a Native woman, took part in that vote. In eighteen oh five, neither one could have voted anywhere else in *America*.",
+   "lines": [
+    "York and",
+    "*Sacagawea voted*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "photo",
+   "say": "They built Fort Clatsop, near the mouth of the Columbia, in what's now Oregon. Wikipedia says it was meant to officially establish an American presence there. And they waited out the winter, a long way from *home*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Fort_Clatsop_replica_2007.jpg",
+   "caption": "Fort Clatsop, rebuilt",
+   "source": "Glenn Scofield Williams, CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "On March twenty third, eighteen oh six, they started home. The trip back had its own surprises. One of Clark's hunters, Pierre Cruzatte, mistook Lewis for an elk, and shot him in the *thigh*.",
+   "lines": [
+    "Mistaken",
+    "*for an elk*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "card",
+   "say": "Lewis survived. And on September twenty third, eighteen oh six, they rowed back into St. Louis. They'd been gone two years, four months and nine *days*.",
+   "lines": [
+    "Back in",
+    "*St. Louis*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the whole trip, from Wikipedia. |May eighteen oh four, they push off. |November eighteen oh five, they see the Pacific. |And September eighteen oh six, they're back in St. *Louis*.",
+   "title": "The journey",
+   "events": [
+    {
+     "year": "1804",
+     "text": "They push off"
+    },
+    {
+     "year": "1805",
+     "text": "The Pacific"
+    },
+    {
+     "year": "1806",
+     "text": "Back in St. Louis"
+    }
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "bars",
+   "say": "And here's what they brought back, counted up by Wikipedia. |About one hundred forty maps. |More than two hundred plants and animals new to science. |And contact with more than seventy Native *nations*.",
+   "title": "What they brought back",
+   "items": [
+    {
+     "label": "Maps drawn",
+     "value": 140,
+     "tone": "teal"
+    },
+    {
+     "label": "New plants and animals",
+     "value": 200,
+     "tone": "gold"
+    },
+    {
+     "label": "Native nations met",
+     "value": 70,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "photo",
+   "say": "And this is the big map that came out of it, published in eighteen fourteen. For the first time, Americans could see the West as more than a blank *space*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_track_map_published_1814_LoC.jpg",
+   "caption": "Lewis and Clark's map, published 1814",
+   "source": "Samuel Lewis after William Clark, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone's story ended well. Wikipedia says that ten years after the expedition, York was still enslaved, working as a wagoner for the Clark *family*.",
+   "lines": [
+    "Still",
+    "*enslaved*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  },
+  {
+   "type": "card",
+   "say": "Sacagawea's son, Jean Baptiste, had a different path. Wikipedia says his parents trusted Clark with his education. He grew up to travel to Europe and live as a frontiersman, until eighteen sixty *six*.",
+   "lines": [
+    "The baby",
+    "*grew up*"
+   ],
+   "source": "Wikipedia, Sacagawea"
+  },
+  {
+   "type": "photo",
+   "say": "In two thousand, the U.S. Mint put Sacagawea on a dollar coin. Wikipedia notes there's no picture of her from her own lifetime, so the face was modeled on a modern Shoshone Bannock *woman*.",
+   "item": "https://commons.wikimedia.org/wiki/File:2003_Sacagawea_Rev.png",
+   "caption": "The back of a Sacagawea dollar",
+   "source": "United States Mint, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "There's even a Mount Sacagawea in Wyoming, seen here in a Forest Service photo. Not bad for a young mother who was never officially part of the *army*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Mount_Sacagawea,_Fremont_Peak.jpg",
+   "caption": "Mount Sacagawea, Wyoming",
+   "source": "USDA Forest Service, public domain"
+  },
+  {
+   "type": "card",
+   "say": "They never found the easy water route Jefferson hoped for. It didn't exist. But they found something bigger. They showed the country what was out there, and that it could be *crossed*.",
+   "lines": [
+    "It could",
+    "*be crossed*"
+   ],
+   "source": "Wikipedia, Lewis and Clark Expedition"
+  }
+ ]
+}
