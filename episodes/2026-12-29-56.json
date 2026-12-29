@@ -1,0 +1,496 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "myth",
+ "title": "The Transcontinental Railroad: The Golden Spike and the Men Who Earned It",
+ "description": "How the first transcontinental railroad was built: Lincoln's 1862 Pacific Railroad Act, the government bonds by the mile, the Chinese crews who carved through the Sierra Nevada, the Union Pacific's soldiers and Irish immigrants on the plains, the 10-mile day, and the golden spike at Promontory Summit on May 10, 1869. Figures from Wikipedia, attributed. Public domain photos by Andrew J. Russell, Alfred A. Hart and others, credited.",
+ "tags": [
+  "transcontinental railroad",
+  "golden spike",
+  "1869",
+  "Promontory Summit",
+  "Central Pacific",
+  "Union Pacific",
+  "Chinese railroad workers",
+  "Lincoln",
+  "American West",
+  "railroad history"
+ ],
+ "thumb": [
+  "1,911 MILES",
+  "*ONE SPIKE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: First transcontinental railroad",
+   "url": "https://en.wikipedia.org/wiki/First_transcontinental_railroad"
+  },
+  {
+   "name": "Wikipedia: Golden spike",
+   "url": "https://en.wikipedia.org/wiki/Golden_spike"
+  },
+  {
+   "name": "Library of Congress: Andrew J. Russell photographs",
+   "url": "https://www.loc.gov/pictures/search/?q=Andrew%20J.%20Russell"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Picture the golden spike. Most people imagine it still sitting in the ground somewhere in Utah, right where it was driven. It isn't. Wikipedia says it was given to a museum at Stanford back in eighteen ninety *eight*.",
+   "lines": [
+    "It's not",
+    "*in the ground*"
+   ],
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "photo",
+   "say": "But this moment really happened. May tenth, eighteen sixty nine. Two locomotives, nose to nose, and a crowd of workers climbing all over them. One railroad came from the east. The other came from the *west*.",
+   "item": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+   "caption": "East and West shaking hands, May 10, 1869",
+   "source": "Andrew J. Russell, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Together, Wikipedia says, they'd laid about |one thousand nine hundred eleven miles of track, across mountains, deserts and *plains*.",
+   "kicker": "Coast to coast, 1869",
+   "value": 1911,
+   "suffix": " mi",
+   "label": "Sacramento to Council Bluffs",
+   "tone": "gold",
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the first transcontinental railroad, and the people who built it, one rail at a *time*.",
+   "text": "The Transcontinental Railroad: The Golden Spike and the Men Who Earned It",
+   "line": "1862 to 1869"
+  },
+  {
+   "type": "chapter",
+   "say": "It began in the middle of a war. |Chapter one. |The *deal*.",
+   "number": 1,
+   "title": "The Deal",
+   "line": "*1862*"
+  },
+  {
+   "type": "card",
+   "say": "The Central Pacific was backed by four investors. Wikipedia says they came to be known as the Big Four. One of them, Leland Stanford, will show up again at the very *end*.",
+   "lines": [
+    "The Big",
+    "*Four*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad and Wikipedia, Golden spike"
+  },
+  {
+   "type": "photo",
+   "say": "On July first, eighteen sixty two, with the Civil War raging, President Lincoln signed the Pacific Railroad Act. This is the original *manuscript*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Pacific_Railroad_Act_of_1862_Original_Manuscript.jpg",
+   "caption": "The Pacific Railroad Act of 1862",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "The plan wasn't complicated. But it was huge. Two companies would build toward each other. The Central Pacific would start in Sacramento, California, and head east. The Union Pacific would start near Omaha, and head *west*.",
+   "lines": [
+    "One from the west,",
+    "*one from the east*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "bars",
+   "say": "And the government would help pay, by the mile. |Wikipedia says the railroads got sixteen thousand dollars a mile on flat ground. |Thirty two thousand in the foothills. |And forty eight thousand in the *mountains*.",
+   "title": "Government bonds per mile, $ thousands",
+   "prefix": "$",
+   "suffix": "K",
+   "items": [
+    {
+     "label": "Flat ground",
+     "value": 16,
+     "tone": "ink"
+    },
+    {
+     "label": "Foothills",
+     "value": 32,
+     "tone": "ink"
+    },
+    {
+     "label": "Mountains",
+     "value": 48,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "card",
+   "say": "So the more track you laid, the more you got paid. And that turned it into a *race*.",
+   "lines": [
+    "It became",
+    "*a race*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "timeline",
+   "say": "It wasn't easy to build during a war. |Lincoln signed the act in eighteen sixty two. |The Central Pacific broke ground in January, eighteen sixty three. |And the Union Pacific didn't really get going until July, eighteen sixty *five*.",
+   "title": "Getting started",
+   "events": [
+    {
+     "year": "1862",
+     "text": "Lincoln signs the act"
+    },
+    {
+     "year": "1863",
+     "text": "Central Pacific breaks ground"
+    },
+    {
+     "year": "1865",
+     "text": "Union Pacific gets going"
+    }
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "chapter",
+   "say": "The Central Pacific had the worst of it. Right away. |Chapter two. |The *mountains*.",
+   "number": 2,
+   "title": "The Mountains",
+   "line": "*The Sierra Nevada*"
+  },
+  {
+   "type": "photo",
+   "say": "Just east of Sacramento stood the Sierra Nevada. High peaks, deep snow, and no easy way through. This view from the summit shows Donner Lake, far off in the *distance*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Summit_of_Sierra_Nevada_-_snow_sheds_in_foreground,_Donner_Lake_in_the_distance,_Central_Pacific_R.R._LCCN2003668259.jpg",
+   "caption": "The Sierra summit and Donner Lake",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Look closer at the front of that picture. Those long wooden roofs are snow sheds, built right over the tracks. Up there, the snow didn't just fall. It *piled*.",
+   "lines": [
+    "Roofs over",
+    "*the tracks*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "card",
+   "say": "The company needed thousands of workers. And it turned to immigrants from China. Wikipedia says many thousands of Chinese workers did most of the Central Pacific's hard manual *labor*.",
+   "lines": [
+    "Workers",
+    "*from China*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "photo",
+   "say": "This photo shows Chinese workers near the Summit Tunnel, taken in the late eighteen sixties by Alfred Hart. Look at all that *rock*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chinese_railroad_workers_near_Summit_Tunnel,_California,_1865–1867.jpg",
+   "caption": "Chinese workers near the Summit Tunnel",
+   "source": "Alfred A. Hart, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "By late eighteen sixty five, Wikipedia says, one count found about |three thousand Chinese workers on the line, and about seventeen hundred white *workers*.",
+   "kicker": "Chinese crews, late 1865",
+   "value": 3000,
+   "label": "about 1,700 white workers",
+   "tone": "gold",
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Chinese workers started at thirty one dollars a month. In eighteen sixty seven, they went on strike, and the pay went up to thirty five *dollars*.",
+   "lines": [
+    "A strike,",
+    "*in 1867*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "stat",
+   "say": "The hardest job was the Summit Tunnel, cut right through the mountain. It's |one thousand six hundred sixty feet long, and Wikipedia says it took almost two years to *dig*.",
+   "kicker": "The Summit Tunnel",
+   "value": 1660,
+   "suffix": " ft",
+   "label": "almost two years of digging",
+   "tone": "ink",
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "card",
+   "say": "At first, the crews moved less than a foot a day at each end of the tunnel. Then they started using nitroglycerin. Wikipedia says that got them to more than a foot and a half a *day*.",
+   "lines": [
+    "Less than",
+    "*a foot a day*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "photo",
+   "say": "This sketch from the era shows Chinese workers in the Sierra, swinging hammers, hauling carts, working through the snow and *rock*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Chinese_railroad_workers_sierra_nevada.jpg",
+   "caption": "Chinese workers in the Sierra, a sketch",
+   "source": "Joseph Becker, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And the mountains just kept going. This is Donner Pass, photographed for a government survey around that *time*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Donner_Pass_kingp052.jpg",
+   "caption": "Donner Pass in the 1860s",
+   "source": "Public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Out on the plains, the other railroad was moving fast. |Chapter three. |The *plains*.",
+   "number": 3,
+   "title": "The Plains",
+   "line": "*1865 to 1869*"
+  },
+  {
+   "type": "card",
+   "say": "The Union Pacific's crews came from all over. Wikipedia says many of them were soldiers who'd just come home from the war, both Union and Confederate. And a lot were immigrants from *Ireland*.",
+   "lines": [
+    "Soldiers",
+    "*and Irishmen*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "photo",
+   "say": "This is General John Casement's construction outfit. It was photographed by the Union Pacific's own photographer, Andrew J. Russell, who'd shoot the whole line as it *grew*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Captain_Andrew_Joseph_Russell_-_General_John_S._Casement_and_His_Outfit_-_Google_Art_Project.jpg",
+   "caption": "General Casement and his outfit",
+   "source": "Andrew J. Russell, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Everything the crews needed had to come in by train, right behind them. These are Union Pacific supply trains, out on the *plains*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Supply_trains._-_DPLA_-_0f4969f43fb62afa9f3c29099aca11ef.jpg",
+   "caption": "Supply trains on the Union Pacific",
+   "source": "Andrew J. Russell, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And remember how they got paid. Out here on flat ground, every mile of track meant sixteen thousand dollars in government bonds. So the faster they built, the faster the money came *in*.",
+   "lines": [
+    "Every mile",
+    "*paid*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "photo",
+   "say": "When they hit a canyon, they didn't go around it. They built a bridge. This is the Dale Creek Bridge in Wyoming. Look how tall it is, and how *thin*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dale_Creek_Bridge_Union_Pacific_Railroad_Company_by_Andrew_J_Russell.jpg",
+   "caption": "The Dale Creek Bridge, Wyoming",
+   "source": "Andrew J. Russell, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And sometimes they built a quick wooden bridge first, then a stronger one right next to it. Here's that pair at the Green River, under Citadel *Rock*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Temporary_and_permanent_bridges_and_Citadel_Rock_Green_River_by_Andrew_J_Russell.jpg",
+   "caption": "Bridges at Green River, Wyoming",
+   "source": "Andrew J. Russell, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone wanted the railroad there. The line ran through Native American lands. Wikipedia says raids killed some survey parties, and the Army sent more and more cavalry *patrols*.",
+   "lines": [
+    "Not everyone",
+    "*wanted it*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "photo",
+   "say": "And the crews kept blasting through rock wherever they had to. This spot was called Burning Rock Cut. And Russell was there with his camera for that, *too*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Burning_Rock_Cut_-_DPLA_-_1607abb69c26907109b72332df4901cf.jpg",
+   "caption": "Burning Rock Cut",
+   "source": "Andrew J. Russell, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the two lines got close. Very close. |Chapter four. |The *spike*.",
+   "number": 4,
+   "title": "The Spike",
+   "line": "*May 10, 1869*"
+  },
+  {
+   "type": "card",
+   "say": "By spring of eighteen sixty nine, both crews were in Utah, racing toward each other. Wikipedia says the Central Pacific's crews laid ten miles of track in a single day, near *Promontory*.",
+   "lines": [
+    "Ten miles,",
+    "*one day*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "bars",
+   "say": "In the end, here's who built how much. |Wikipedia says the Central Pacific laid six hundred ninety miles, starting with the Sierra. |And the Union Pacific laid about one thousand eighty six *miles*.",
+   "title": "Miles of track laid",
+   "items": [
+    {
+     "label": "Central Pacific",
+     "value": 690,
+     "tone": "ink"
+    },
+    {
+     "label": "Union Pacific",
+     "value": 1086,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "card",
+   "say": "They met at a place called Promontory Summit, in Utah. It's out in the high desert, north of the Great Salt Lake. The ceremony was supposed to happen on May eighth. Wikipedia says it got pushed back two *days*.",
+   "lines": [
+    "Promontory",
+    "*Summit*"
+   ],
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "card",
+   "say": "The golden spike was the idea of a San Francisco businessman named David Hewes. Wikipedia says it's seventeen point six karat gold, mixed with copper, and weighs fourteen troy *ounces*.",
+   "lines": [
+    "Seventeen point",
+    "*six karat*"
+   ],
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "quote",
+   "say": "May God continue the unity of our Country, as this Railroad unites the two great Oceans of the world.",
+   "text": "May God continue the unity of our Country, as this Railroad unites the two great Oceans of the world.",
+   "by": "Inscription on the golden spike, 1869",
+   "reader": "man",
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "card",
+   "say": "There were other ceremonial spikes too. Wikipedia says Nevada sent one made of twenty five troy ounces of silver. And Arizona Territory sent one blended from iron, silver and *gold*.",
+   "lines": [
+    "Silver from",
+    "*Nevada*"
+   ],
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "card",
+   "say": "Leland Stanford, one of the Central Pacific's Big Four, lifted a silver hammer to drive the gold spike in. And here's the funny part. Wikipedia says Stanford and Hewes both missed the *spike*.",
+   "lines": [
+    "They missed",
+    "*the spike*"
+   ],
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "photo",
+   "say": "But the moment was saved. Russell took the famous photo. The Union Pacific's engine number one nineteen, and the Central Pacific's Jupiter, nose to nose. Wikipedia says Stanford University has since identified two Chinese workers in that *picture*.",
+   "item": "https://commons.wikimedia.org/wiki/File:East_west_shaking_hands_by_russell.jpg",
+   "caption": "Andrew Russell's photo, a closer look",
+   "source": "Andrew J. Russell, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It didn't matter. Nobody cared about a missed swing. A single word went out by telegraph across the whole country. Done. Wikipedia calls it one of the first nationwide media events in America.",
+   "lines": [
+    "One word.",
+    "*Done.*"
+   ],
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "chapter",
+   "say": "And after that, America got a lot smaller. |Chapter five. |The *legacy*.",
+   "number": 5,
+   "title": "The Legacy",
+   "line": "*After 1869*"
+  },
+  {
+   "type": "card",
+   "say": "Before the railroad, crossing the country could take months, by wagon or by ship. Wikipedia says now it took a matter of *days*.",
+   "lines": [
+    "From months",
+    "*to days*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "card",
+   "say": "Think about what that meant for a family in Ohio with a son in California. A trip that used to be a gamble was now just a long ride. You could buy a ticket and *go*.",
+   "lines": [
+    "Just buy",
+    "*a ticket*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "stat",
+   "say": "And shipping got a lot cheaper. Wikipedia says moving goods by rail cost about |one tenth as much as a stagecoach or a *wagon*.",
+   "kicker": "The cost of shipping",
+   "value": 10,
+   "suffix": "%",
+   "label": "of the stagecoach or wagon price",
+   "tone": "gold",
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "card",
+   "say": "But there was a scandal, too. The Union Pacific's construction company was called Credit Mobilier of America. And Wikipedia ties the scandal around it to the removal of the railroad's boss, Thomas *Durant*.",
+   "lines": [
+    "Credit",
+    "*Mobilier*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  },
+  {
+   "type": "card",
+   "say": "And the golden spike? Remember, it's not in the ground. Wikipedia says it went to the Stanford Museum, now the Cantor Arts Center. And a copy of the Hewes spike is on display at the California State Railroad Museum in *Sacramento*.",
+   "lines": [
+    "Where the",
+    "*spikes are now*"
+   ],
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "photo",
+   "say": "If you go there today, you'll find the Golden Spike National Historic Site. Replicas of the Jupiter and number one nineteen still face each other there, on the same *ground*.",
+   "item": "https://commons.wikimedia.org/wiki/File:The_Jupiter_and_119_face_off_at_the_Last_Spike_site_(04287563-7cfd-4cba-acc3-cf5d0085fe5f).JPG",
+   "caption": "The Jupiter and No. 119 replicas at Promontory",
+   "source": "National Park Service, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Here they are again, smoke and all. It's about as close as you can get to standing there in eighteen sixty *nine*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Golden_Spike_-_steam_locomotives.jpg",
+   "caption": "Steam locomotives at Golden Spike",
+   "source": "U.S. Geological Survey, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The country hasn't forgotten it. Wikipedia says Utah put the driving of the spike on its state quarter in two thousand six. And in twenty nineteen, for the hundred and fiftieth anniversary, the Postal Service issued three *stamps*.",
+   "lines": [
+    "On a quarter,",
+    "*and on stamps*"
+   ],
+   "source": "Wikipedia, Golden spike"
+  },
+  {
+   "type": "card",
+   "say": "So the next time you hear about the golden spike, remember the men in the photo, and the ones who weren't in it. The Chinese crews in the mountains, and the soldiers on the plains. They're the ones who earned *it*.",
+   "lines": [
+    "The men who",
+    "*earned it*"
+   ],
+   "source": "Wikipedia, First transcontinental railroad"
+  }
+ ]
+}
