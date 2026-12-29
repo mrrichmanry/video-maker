@@ -1,0 +1,526 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "scene",
+ "title": "Hurricane Andrew: The Night That Changed Florida",
+ "description": "Hurricane Andrew, August 1992: how it formed, how it struck Elliott Key and Homestead as a Category 5 storm, what it destroyed, the insurers it broke, and how it led to Florida's statewide building code. Figures from Wikipedia, attributed. Public domain photos from NOAA, FEMA and the U.S. Air Force.",
+ "tags": [
+  "Hurricane Andrew",
+  "1992",
+  "Florida",
+  "Homestead",
+  "hurricane history",
+  "Category 5",
+  "FEMA",
+  "Florida Building Code",
+  "natural disasters",
+  "Miami"
+ ],
+ "thumb": [
+  "CATEGORY 5",
+  "*1992*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Hurricane_Andrew.png",
+ "links": [
+  {
+   "name": "Wikipedia: Hurricane Andrew",
+   "url": "https://en.wikipedia.org/wiki/Hurricane_Andrew"
+  },
+  {
+   "name": "Wikipedia: 1992 Atlantic hurricane season",
+   "url": "https://en.wikipedia.org/wiki/1992_Atlantic_hurricane_season"
+  },
+  {
+   "name": "Wikipedia: Saffir-Simpson scale",
+   "url": "https://en.wikipedia.org/wiki/Saffir%E2%80%93Simpson_scale"
+  },
+  {
+   "name": "Wikipedia: Homestead Air Reserve Base",
+   "url": "https://en.wikipedia.org/wiki/Homestead_Air_Reserve_Base"
+  },
+  {
+   "name": "Wikipedia: Effects of Hurricane Andrew in Florida",
+   "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Andrew_in_Florida"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Monday, August twenty fourth, nineteen ninety two. It's not quite five in the morning in south Florida, and the storm everyone was warned about is finally *here*.",
+   "lines": [
+    "August 24,",
+    "*1992*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "photo",
+   "say": "This is what was coming ashore. Look at it. Hurricane Andrew, seen from space. Wikipedia says it struck Elliott Key, just off Miami, as a Category five hurricane, with winds of one hundred sixty five miles an *hour*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hurricane_Andrew.png",
+   "caption": "Hurricane Andrew from space",
+   "source": "NOAA, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "When it was over, Wikipedia says, more than |sixty three thousand homes had been destroyed, and more than one hundred twenty four thousand *damaged*.",
+   "kicker": "Homes destroyed",
+   "value": 63500,
+   "suffix": "+",
+   "label": "and more than 124,000 damaged",
+   "tone": "gold",
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Hurricane Andrew. It's the storm that changed how Florida *builds*.",
+   "text": "Hurricane Andrew: The Night That Changed Florida",
+   "line": "August 1992"
+  },
+  {
+   "type": "chapter",
+   "say": "It started small, a long way off. |Chapter one. |The *storm*.",
+   "number": 1,
+   "title": "The Storm",
+   "line": "*August 16 to 23*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Andrew began on August sixteenth, as a tropical depression out over the eastern Atlantic. For days, it didn't look like much of anything. It wasn't even close to *land*.",
+   "lines": [
+    "August 16,",
+    "*far out at sea*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "stat",
+   "say": "In fact, the whole year had been quiet. Wikipedia says nineteen ninety two was a below average season, with only |six named storms. Andrew was the very first one, named on August *seventeenth*.",
+   "kicker": "Named storms in 1992",
+   "value": 6,
+   "label": "Andrew was the first",
+   "tone": "gold",
+   "source": "Wikipedia, 1992 Atlantic hurricane season"
+  },
+  {
+   "type": "card",
+   "say": "Then it got stronger. Fast. And on August twenty third, near the island of Eleuthera in the Bahamas, Wikipedia says its sustained winds peaked at one hundred seventy five miles an *hour*.",
+   "lines": [
+    "175 mph,",
+    "*at its peak*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "card",
+   "say": "To understand how strong that is, you'll need the scale forecasters use. Wikipedia says it was developed in nineteen seventy one, by an engineer named Herbert Saffir and a meteorologist named Robert *Simpson*.",
+   "lines": [
+    "The Saffir Simpson",
+    "*scale*"
+   ],
+   "source": "Wikipedia, Saffir-Simpson scale"
+  },
+  {
+   "type": "bars",
+   "say": "Here's how Andrew measured up, in miles an hour. |A Category three storm starts at one hundred eleven. |Category five starts at one hundred fifty seven. |At Elliott Key, Andrew's winds were one hundred sixty five. |And at its peak, one hundred seventy *five*.",
+   "title": "Wind speed, mph",
+   "items": [
+    {
+     "label": "Category 3 starts",
+     "value": 111,
+     "tone": "ink"
+    },
+    {
+     "label": "Category 5 starts",
+     "value": 157,
+     "tone": "ink"
+    },
+    {
+     "label": "Andrew at Elliott Key",
+     "value": 165,
+     "tone": "gold"
+    },
+    {
+     "label": "Andrew at its peak",
+     "value": 175,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Saffir-Simpson scale and Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "card",
+   "say": "It crossed the Bahamas and it didn't slow down. It kept heading west. And on the other side of the water, south Florida was right in its *path*.",
+   "lines": [
+    "Right in",
+    "*its path*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "stat",
+   "say": "And a lot of people didn't wait around. Wikipedia says |five hundred fifteen thousand people were ordered to evacuate from Miami Dade County alone. Across the state, almost one point two million people *left*.",
+   "kicker": "Ordered out, Miami-Dade",
+   "value": 515670,
+   "label": "1.2 million left statewide",
+   "tone": "gold",
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "chapter",
+   "say": "Then it came ashore. It didn't miss. |Chapter two. |The *landfall*.",
+   "number": 2,
+   "title": "The Landfall",
+   "line": "*August 24, 1992*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Andrew hit Elliott Key at eight forty in the morning, universal time. That's just before five in the morning in Florida. Then about twenty five minutes later, it made landfall again, near *Homestead*.",
+   "lines": [
+    "Elliott Key,",
+    "*then Homestead*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "stat",
+   "say": "Hurricanes are measured partly by the air pressure at their center, and lower means stronger. At Homestead, Wikipedia says, it was |nine hundred twenty two millibars. That's a very, very strong storm. It's hard to overstate.",
+   "kicker": "Pressure at Homestead",
+   "value": 922,
+   "suffix": " mb",
+   "label": "lower means stronger",
+   "tone": "ink",
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "card",
+   "say": "Even the people who track hurricanes weren't safe. Wikipedia says a wind gauge at the National Hurricane Center's building in Coral Gables measured sustained winds of one hundred fifteen miles an hour, and gusts of one sixty four, before it *failed*.",
+   "lines": [
+    "The gauge",
+    "*failed*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "photo",
+   "say": "This is what the morning looked like. It's hard to recognize. A FEMA photographer took this picture of a neighborhood in south Florida after the storm. That bent sign used to stand up *straight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hurricane_andrew_fema_2446.jpg",
+   "caption": "After Andrew, south Florida",
+   "source": "Bob Epstein, FEMA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "From the air, it's even worse. This FEMA photo shows rows and rows of houses with their roofs torn *open*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Hurricane_andrew_fema_2563.jpg",
+   "caption": "Damaged homes from the air",
+   "source": "Bob Epstein, FEMA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The water came too. Wikipedia says a storm surge of sixteen point nine feet was measured at the Burger King headquarters, near Biscayne Bay. That's higher than the ceiling of most *houses*.",
+   "lines": [
+    "A surge of",
+    "*16.9 feet*"
+   ],
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "photo",
+   "say": "Wind like that can do strange things. It doesn't care what something weighs. Here, a sheet of metal roofing is wrapped around the front of a building like *paper*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FEMA_-_2536_-_Photograph_by_Bob_Epstein_taken_on_08-24-1992_in_Florida.jpg",
+   "caption": "Metal roofing torn loose",
+   "source": "Bob Epstein, FEMA, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Mobile homes had almost no chance. Wikipedia says that in Homestead, more than |ninety nine percent of them were completely destroyed. Of one thousand one hundred seventy six, just nine were left *standing*.",
+   "kicker": "Homestead mobile homes",
+   "value": 99.2,
+   "decimals": 1,
+   "suffix": "%",
+   "label": "destroyed, 9 of 1,176 left",
+   "tone": "ink",
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "photo",
+   "say": "And boats ended up stacked on top of each other, in a pile no one could have *planned*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FEMA_-_2542_-_Photograph_by_Bob_Epstein_taken_on_08-24-1992_in_Florida.jpg",
+   "caption": "Boats piled up after the storm",
+   "source": "Bob Epstein, FEMA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Andrew wasn't done, either. Not yet. It crossed the Gulf of Mexico. Wikipedia says that on August twenty sixth, it hit Louisiana near Morgan City, as a low end Category three *storm*.",
+   "lines": [
+    "Then",
+    "*Louisiana*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia puts the total death toll at |sixty five. In Florida, forty four people died. Fifteen of them directly from the storm, and twenty nine from its *aftermath*.",
+   "kicker": "Deaths, in all",
+   "value": 65,
+   "label": "forty four in Florida",
+   "tone": "ink",
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "chapter",
+   "say": "And then came the long part. Weeks. Months. |Chapter three. |The *aftermath*.",
+   "number": 3,
+   "title": "The Aftermath",
+   "line": "*1992*"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says about |one hundred seventy seven thousand people were left homeless. Almost all of them, about one seventy five thousand, in *Florida*.",
+   "kicker": "People left homeless",
+   "value": 177000,
+   "label": "about 175,000 in Florida",
+   "tone": "gold",
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "card",
+   "say": "More than one point four million people lost power, Wikipedia says. And for the people who'd lost everything, help seemed to take a very long time to *arrive*.",
+   "lines": [
+    "1.4 million",
+    "*without power*"
+   ],
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "quote",
+   "say": "Where in the hell is the cavalry on this one?",
+   "text": "Where in the hell is the cavalry on this one?",
+   "by": "Kate Hale, Dade County emergency director",
+   "reader": "woman",
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "card",
+   "say": "After that, Wikipedia says, soldiers from the eighty second Airborne and the tenth Mountain Division arrived to help. About a third of the Florida National Guard was called up *too*.",
+   "lines": [
+    "The troops",
+    "*arrive*"
+   ],
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "photo",
+   "say": "The Air Force base at Homestead took a direct hit. Wikipedia says most of its two thousand buildings were severely damaged or made unusable. This is its control tower and its welcome sign, the morning *after*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Damaged_control_tower_and_welcome_sign._Hurricane_Andrew_drove_through_the_air_base_damaging_every_building_on_the_base_-_DPLA_-_7a466e0037e4febab412897abfd700c0.jpeg",
+   "caption": "Homestead Air Force Base after Andrew",
+   "source": "Department of Defense, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Inside one of the hangars, an F sixteen fighter jet sits under what's left of the roof. After the storm, the closing of the base was *recommended*.",
+   "item": "https://commons.wikimedia.org/wiki/File:307th_Fighter_Squadron_F-16s_Homestead_Hurricane_Andrew.jpg",
+   "caption": "An F-16 in a wrecked hangar, Homestead",
+   "source": "U.S. Air Force, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Most of the base's planes weren't there, though. That's the good news. Wikipedia says the base flew its F sixteens out before the storm. The jets of one wing, the four eighty second, went to MacDill Air Force Base, in *Tampa*.",
+   "lines": [
+    "The jets",
+    "*flew out*"
+   ],
+   "source": "Wikipedia, Homestead Air Reserve Base"
+  },
+  {
+   "type": "timeline",
+   "say": "The base didn't close, in the end. |In ninety two, Andrew wrecked it. |Wikipedia says that in ninety four, after a review, it came back as a reserve base. |And in two thousand three, it was renamed Homestead Air Reserve *Base*.",
+   "title": "Homestead comes back",
+   "events": [
+    {
+     "year": "1992",
+     "text": "Andrew hits"
+    },
+    {
+     "year": "1994",
+     "text": "Reserve base"
+    },
+    {
+     "year": "2003",
+     "text": "Renamed"
+    }
+   ],
+   "source": "Wikipedia, Homestead Air Reserve Base"
+  },
+  {
+   "type": "photo",
+   "say": "People who'd lost their homes couldn't go back. Many lived in tents for a while. This FEMA photo shows one of the tent camps set up after the *storm*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FEMA_-_2617_-_Photograph_by_Bob_Epstein_taken_on_08-24-1992_in_Florida.jpg",
+   "caption": "A tent camp after Andrew",
+   "source": "Bob Epstein, FEMA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And some families moved into trailers, parked right next to what used to be their *houses*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FEMA_-_2616_-_Photograph_by_Bob_Epstein_taken_on_08-24-1992_in_Florida.jpg",
+   "caption": "Trailers after the storm",
+   "source": "Bob Epstein, FEMA, public domain"
+  },
+  {
+   "type": "list",
+   "say": "And then the bills came. They were enormous. |Wikipedia says eleven insurance companies went bankrupt. |More than nine hundred thirty thousand policyholders lost their coverage. |And there were more than six hundred thousand *claims*.",
+   "title": "The insurance shock",
+   "points": [
+    "11 insurers went bankrupt",
+    "930,000+ lost coverage",
+    "600,000+ claims"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "photo",
+   "say": "People held on to a sense of humor, though. Someone spray painted this on the side of a battered house. Customized by *Andrew*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FEMA_-_2544_-_Photograph_by_Bob_Epstein_taken_on_08-24-1992_in_Florida.jpg",
+   "caption": "Customized by Andrew",
+   "source": "Bob Epstein, FEMA, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "The total damage was huge. |Wikipedia says it came to about twenty seven point three billion dollars, in nineteen ninety two money. |About twenty five point three billion of that was in *Florida*.",
+   "title": "Damage, in 1992 dollars",
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "items": [
+    {
+     "label": "Everywhere",
+     "value": 27.3,
+     "tone": "gold"
+    },
+    {
+     "label": "Florida alone",
+     "value": 25.3,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "card",
+   "say": "At the time, it was the costliest hurricane in American history. Wikipedia says it held that record until Hurricane Katrina in two thousand *five*.",
+   "lines": [
+    "The costliest,",
+    "*until Katrina*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "card",
+   "say": "Nature took a hit too. Wikipedia says more than seventy thousand acres of trees were knocked down or badly damaged in Everglades and Biscayne national parks. That's more than a quarter of the trees in the two *parks*.",
+   "lines": [
+    "The Everglades,",
+    "*flattened*"
+   ],
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "stat",
+   "say": "Even the zoo was hit. Wikipedia says the winds knocked down more than |five thousand trees at Miami's MetroZoo, and wrecked its big Wings of Asia aviary. About a third of its three hundred birds were *lost*.",
+   "kicker": "Trees down at MetroZoo",
+   "value": 5000,
+   "suffix": "+",
+   "label": "and the aviary destroyed",
+   "tone": "ink",
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "card",
+   "say": "And people worried about the Turkey Point nuclear plant, right on the coast. Wikipedia says a water tank and a smokestack were damaged there, but the containment buildings were *unaffected*.",
+   "lines": [
+    "Turkey Point",
+    "*held*"
+   ],
+   "source": "Wikipedia, Effects of Hurricane Andrew in Florida"
+  },
+  {
+   "type": "chapter",
+   "say": "But Andrew left something else behind, too. |Chapter four. |The *lessons*.",
+   "number": 4,
+   "title": "The Lessons",
+   "line": "*1992 to today*"
+  },
+  {
+   "type": "card",
+   "say": "Before Andrew, building rules in Florida were mostly local. Wikipedia says they were set by different towns and counties, so a house in one place could be built very differently from a house a few miles *away*.",
+   "lines": [
+    "Rules that changed",
+    "*town by town*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "timeline",
+   "say": "Florida's answer took years. |Wikipedia says the Florida Building Code was established in nineteen ninety eight. |By two thousand two, it had taken effect. |And it replaced all those local rules with one code for the whole *state*.",
+   "title": "A new building code",
+   "events": [
+    {
+     "year": "1992",
+     "text": "Andrew hits"
+    },
+    {
+     "year": "1998",
+     "text": "Code established"
+    },
+    {
+     "year": "2002",
+     "text": "In effect statewide"
+    }
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "photo",
+   "say": "So when you see a newer Florida home today, it was built to one code for the whole state. And that code grew out of pictures like *this*.",
+   "item": "https://commons.wikimedia.org/wiki/File:FEMA_-_2575_-_Photograph_by_Bob_Epstein_taken_on_08-24-1992_in_Florida.jpg",
+   "caption": "Roofless homes after Andrew",
+   "source": "Bob Epstein, FEMA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "There was one more surprise, years later. When Andrew hit, it was rated a Category four. Wikipedia says a reanalysis published in two thousand four upgraded it to a Category *five*.",
+   "lines": [
+    "Upgraded",
+    "*to Category 5*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "list",
+   "say": "That put Andrew in rare company. The scale's Wikipedia page lists some storms that hit land at Category five. |The Labor Day hurricane of nineteen thirty five. |Camille, in sixty nine. |Andrew, in ninety two. |And Michael, in two thousand *eighteen*.",
+   "title": "Category 5 at landfall",
+   "points": [
+    "Labor Day hurricane, 1935",
+    "Camille, 1969",
+    "Andrew, 1992",
+    "Michael, 2018"
+   ],
+   "source": "Wikipedia, Saffir-Simpson scale"
+  },
+  {
+   "type": "card",
+   "say": "The scientists made it official. Twelve years late. But the people who lived through it didn't need a new number to know how strong it *was*.",
+   "lines": [
+    "They already",
+    "*knew*"
+   ],
+   "source": "Wikipedia, Hurricane Andrew"
+  },
+  {
+   "type": "card",
+   "say": "If you lived in south Florida in nineteen ninety two, you probably still date things by it. Before Andrew, and after. It's that kind of *storm*.",
+   "lines": [
+    "Before Andrew,",
+    "*and after*"
+   ]
+  }
+ ]
+}
