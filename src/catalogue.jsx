@@ -69,8 +69,8 @@ export const CatCard = ({lines, tone, was, frames, cues}) => {
     </Page>
   );
 };
-// tabular digits keep a count-up from wobbling, but give the point a full digit's width ("6. 6") and let an italic % lean into the digit before it
-const Num = ({s}) => <>{[...s].map((ch, i) => ch === "." ? <span key={i} style={{display: "inline-block", width: "0.3em", textAlign: "center"}}>.</span> : ch === "%" ? <span key={i} style={{marginLeft: "0.08em"}}>%</span> : ch)}</>;
+// tabular digits keep a count-up from wobbling, but give the point and comma a full digit's width ("6. 6", "2, 448") and let an italic % lean into the digit before it
+const Num = ({s}) => <>{[...s].map((ch, i) => ch === "." || ch === "," ? <span key={i} style={{display: "inline-block", width: "0.3em", textAlign: "center"}}>{ch}</span> : ch === "%" ? <span key={i} style={{marginLeft: "0.08em"}}>%</span> : ch)}</>;
 export const CatStat = ({kicker, value, prefix = "", suffix = "", decimals = 0, label, tone, was, frames, cues}) => {
   const t = useT(), c = toneOf(tone), hit = cues?.[0] ?? Math.min(1, (frames / FPS) * 0.3), go = ease((t - hit + 0.7) / 1.3), full = `${prefix}${fmt(value, decimals)}${suffix}`;
   const shown = `${prefix}${fmt(go >= 1 ? value : value * go, decimals)}${suffix}`, s = fitTo(full, full.length < 5 ? 330 : 270, 1500, SERIF, 400);
