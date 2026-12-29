@@ -1,0 +1,471 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "stakes",
+ "title": "Sputnik: The Beep That Shook America",
+ "description": "The story of Sputnik 1, launched by the Soviet Union on October 4, 1957: the rocket, the 184-pound beeping ball, how Americans heard it on their radios, Eisenhower's calm and the papers' worry, the Vanguard TV-3 explosion on live TV, Explorer 1, and what came out of it, from ARPA and NASA to new college loans and science money for schools. Figures from Wikipedia, attributed. Public domain photos from NASA, the U.S. Air Force and the U.S. Navy, credited.",
+ "tags": [
+  "Sputnik",
+  "Sputnik 1",
+  "1957",
+  "space race",
+  "Cold War",
+  "Explorer 1",
+  "Vanguard",
+  "NASA history",
+  "Eisenhower",
+  "American history"
+ ],
+ "thumb": [
+  "ONE BEEP",
+  "*SCARED AMERICA*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Sputnik_1.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Sputnik 1",
+   "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+  },
+  {
+   "name": "Wikipedia: Sputnik crisis",
+   "url": "https://en.wikipedia.org/wiki/Sputnik_crisis"
+  },
+  {
+   "name": "Wikipedia: Vanguard TV-3",
+   "url": "https://en.wikipedia.org/wiki/Vanguard_TV-3"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "If you went to college in the sixties on a government loan for math or science, that loan may have started with a metal ball about the size of a beach *ball*.",
+   "lines": [
+    "A loan that started",
+    "*with a ball*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "photo",
+   "say": "This one. It's called Sputnik. In October nineteen fifty seven, the Soviet Union put it in orbit around the Earth, and suddenly the whole world knew it was *there*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sputnik_1.jpg",
+   "caption": "Sputnik 1, in a U.S. Air Force photo",
+   "source": "U.S. Air Force, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It didn't carry a bomb. All it did was beep. And that beep shook up American schools, the military and the whole space *race*.",
+   "lines": [
+    "All it did",
+    "*was beep*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Sputnik. The beeping ball that scared America, and everything the country built because of *it*.",
+   "text": "Sputnik: The Beep That Shook America",
+   "line": "October 1957"
+  },
+  {
+   "type": "chapter",
+   "say": "It started at a launch site in the middle of nowhere. |Chapter one. |The *launch*.",
+   "number": 1,
+   "title": "The Launch",
+   "line": "*October 4, 1957*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says it lifted off on October fourth, nineteen fifty seven, from a range at Tyuratam, in what was then the Kazakh Soviet Republic. Today that place is called the Baikonur *Cosmodrome*.",
+   "lines": [
+    "October 4,",
+    "*1957*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "photo",
+   "say": "The rocket was a modified Soviet R seven. Wikipedia says it was the most powerful rocket in the world at the time. This drawing shows its *shape*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sputnik_rocket.jpg",
+   "caption": "The rocket that carried Sputnik",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "And here's what worried people in Washington. The R seven wasn't built for space. It was built as a missile, one that could reach across an ocean. If it could throw a satellite into orbit, it could throw something else, *too*.",
+   "lines": [
+    "Built as",
+    "*a missile*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "card",
+   "say": "The man behind it was Sergei Korolev, the Soviet Union's chief rocket scientist. Wikipedia says he'd proposed putting up a satellite back in nineteen fifty *four*.",
+   "lines": [
+    "Sergei",
+    "*Korolev*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "stat",
+   "say": "The satellite itself wasn't big at all. Wikipedia says Sputnik weighed |one hundred eighty four pounds, a sphere of polished metal about twenty three inches *across*.",
+   "kicker": "Sputnik's weight",
+   "value": 184,
+   "suffix": " lb",
+   "label": "about 83.6 kg",
+   "tone": "ink",
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "photo",
+   "say": "Here's how it was put together. A shiny ball with four long antennas sticking out the back, two pairs of thin metal *whips*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg",
+   "caption": "Sputnik 1, assembled",
+   "source": "NSSDC, NASA, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And it moved fast. Wikipedia says it went all the way around the Earth once every |ninety six minutes. That's about fifteen times a day, every single *day*.",
+   "kicker": "Once around the Earth",
+   "value": 96,
+   "suffix": " min",
+   "label": "96.2 minutes per orbit",
+   "tone": "teal",
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "chapter",
+   "say": "And then the world started listening. |Chapter two. |The *beep*.",
+   "number": 2,
+   "title": "The Beep",
+   "line": "*October 1957*"
+  },
+  {
+   "type": "card",
+   "say": "Sputnik had a radio, and it beeped on two frequencies with a transmitter of just one watt. Wikipedia says amateur radio operators all over the world could pick it up *easily*.",
+   "lines": [
+    "Anyone could",
+    "*hear it*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "card",
+   "say": "Think about that. If you had a shortwave radio, you could sit in your living room in Ohio and hear a Soviet satellite passing over your house. Wikipedia says the launch surprised the American public, and shattered the idea that the U.S. was ahead in *technology*.",
+   "lines": [
+    "Over",
+    "*your house*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "stat",
+   "say": "And it wasn't a one day thing. Sputnik kept beeping, day after day. Wikipedia says its signal lasted |twenty two days, until the batteries ran out on October twenty *sixth*.",
+   "kicker": "Days of beeping",
+   "value": 22,
+   "label": "until October 26, 1957",
+   "tone": "ink",
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "card",
+   "say": "But was there real panic? Wikipedia says a political analyst named Samuel Lubell found no evidence of panic or hysteria among ordinary people. He concluded the panic was among the elites, in Washington and in the *press*.",
+   "lines": [
+    "Panic,",
+    "*but whose?*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "photo",
+   "say": "The president didn't sound worried, at least not in public. Five days after the launch, Dwight Eisenhower spoke to the public about it. This is him leaving the White House by helicopter that same year, nineteen fifty *seven*.",
+   "item": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_departs_the_White_Houseon_July-12-1957.jpg",
+   "caption": "Eisenhower leaves the White House, 1957",
+   "source": "White House, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "Now, so far as the satellite itself is concerned, that does not raise my apprehensions, not one iota.",
+   "text": "Now, so far as the satellite itself is concerned, that does not raise my apprehensions, not one iota.",
+   "by": "Dwight D. Eisenhower, October 1957",
+   "reader": "man",
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "card",
+   "say": "Privately, he took it more seriously. Wikipedia says that in nineteen fifty eight, Eisenhower named three stark facts the country had to face, including the Soviet lead in space and the chance of a direct military *threat*.",
+   "lines": [
+    "Three",
+    "*stark facts*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "card",
+   "say": "But a lot of people heard it differently. If the Soviets could put a ball over America, what else could they put up there? Wikipedia says the news coverage stirred up a kind of moral *panic*.",
+   "lines": [
+    "What else",
+    "*could they send?*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "photo",
+   "say": "And the Soviets weren't the only ones who noticed. This photo from Italy shows a little car dressed up with a Sputnik on top, for the Italian Communist Party. The ball had become a symbol *overnight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Sputnik_propaganda_PCI.jpg",
+   "caption": "A Sputnik on a campaign car in Italy",
+   "source": "Aldo Savina, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "So America tried to answer, fast. |Chapter three. |The *flop*.",
+   "number": 3,
+   "title": "The Flop",
+   "line": "*December 6, 1957*"
+  },
+  {
+   "type": "card",
+   "say": "America's answer was supposed to be a Navy program called Vanguard. Wikipedia says the first two Vanguard launch attempts failed. The first one was the most *public*.",
+   "lines": [
+    "The first two",
+    "*failed*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "card",
+   "say": "The U.S. had its own satellite program, called Vanguard. On December sixth, nineteen fifty seven, with television cameras watching at Cape Canaveral, it was time to *launch*.",
+   "lines": [
+    "Cape Canaveral,",
+    "*on TV*"
+   ],
+   "source": "Wikipedia, Vanguard TV-3"
+  },
+  {
+   "type": "photo",
+   "say": "And this is what happened. Wikipedia says the rocket rose about four feet, two seconds after liftoff, and then fell back and *exploded*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Vanguard_tv3_launch_failure.jpg",
+   "caption": "Vanguard TV-3 explodes on the pad",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the Navy's photo of the same moment. Wikipedia says the televised failure deepened American *dismay*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Vanguard_rocket_explodes.jpg",
+   "caption": "The Vanguard rocket explodes",
+   "source": "U.S. Navy, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "And here's the part that made it sting. Compare the two satellites, in pounds, from Wikipedia. |Sputnik weighed about one hundred eighty four. |The little Vanguard satellite weighed about three point *three*.",
+   "title": "Satellite weight, in pounds",
+   "items": [
+    {
+     "label": "Sputnik 1",
+     "value": 184,
+     "tone": "red"
+    },
+    {
+     "label": "Vanguard TV-3",
+     "value": 3.3,
+     "tone": "ink"
+    }
+   ],
+   "decimals": 1,
+   "source": "Wikipedia, Vanguard TV-3"
+  },
+  {
+   "type": "card",
+   "say": "Here's the strange part. The tiny satellite survived the whole thing. Wikipedia says it was thrown clear and landed a short distance away, still sending out its signal. Today it's on display at the Smithsonian's National Air and Space *Museum*.",
+   "lines": [
+    "Still",
+    "*sending its signal*"
+   ],
+   "source": "Wikipedia, Vanguard TV-3"
+  },
+  {
+   "type": "list",
+   "say": "The newspapers had fun with it. |Wikipedia says they called it Flopnik. |And Kaputnik. |And Stayputnik, because it never left the *ground*.",
+   "title": "What the papers called it",
+   "points": [
+    "Flopnik",
+    "Kaputnik",
+    "Stayputnik"
+   ],
+   "source": "Wikipedia, Vanguard TV-3"
+  },
+  {
+   "type": "card",
+   "say": "For a few weeks, it really did look like America was behind. And everybody knew it, because a lot of them had watched it happen on TV. The pressure on the next launch was really *enormous*.",
+   "lines": [
+    "All eyes on",
+    "*the next try*"
+   ],
+   "source": "Wikipedia, Vanguard TV-3"
+  },
+  {
+   "type": "chapter",
+   "say": "But the next try was different. |Chapter four. |The *answer*.",
+   "number": 4,
+   "title": "The Answer",
+   "line": "*January 31, 1958*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Explorer one, the first American satellite to make it into orbit. It's long and thin, nothing like Sputnik's *ball*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Explorer1.jpg",
+   "caption": "Explorer 1",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Here it is on top of its rocket, a Jupiter C, lighting up for launch. Wikipedia says it went up on January thirty first, nineteen fifty *eight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Ignition_of_Jupiter-C_with_Explorer_1.jpg",
+   "caption": "The Jupiter-C lifts off with Explorer 1",
+   "source": "NASA, public domain"
+  },
+  {
+   "type": "card",
+   "say": "This time, it worked. Explorer one went up from Cape Canaveral and stayed up. After four months of bad news, America finally had a satellite of its own going around the *Earth*.",
+   "lines": [
+    "This time,",
+    "*it worked*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "photo",
+   "say": "And this is maybe the happiest photo of the whole space race. Three of the men behind Explorer one, holding a model of it over their heads at a press *conference*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Explorer_1_conference_1958.jpg",
+   "caption": "Holding up Explorer 1, 1958",
+   "source": "NASA, JPL, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Those three were William Pickering, James Van Allen and Wernher von Braun, and they'd earned that moment. Pickering ran the lab that built the satellite. Van Allen's instruments rode on board. And von Braun's team built the *rocket*.",
+   "lines": [
+    "The three",
+    "*behind it*"
+   ],
+   "source": "NASA history"
+  },
+  {
+   "type": "photo",
+   "say": "This chart shows Explorer one's basic numbers and its path around the Earth. America was finally in the *game*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Explorer_I_Characteristics.jpg",
+   "caption": "Explorer 1's characteristics",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "Meanwhile, Sputnik was coming down. It couldn't stay up forever. Wikipedia says it made one thousand four hundred forty orbits, and burned up in the atmosphere on January fourth, nineteen fifty eight. Less than a month before Explorer went *up*.",
+   "lines": [
+    "It burned up",
+    "*in January*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "chapter",
+   "say": "And then America started building. Fast. |Chapter five. |What Sputnik *built*.",
+   "number": 5,
+   "title": "What Sputnik Built",
+   "line": "*1958 and after*"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how fast it moved, from Wikipedia. |October nineteen fifty seven, Sputnik. |February nineteen fifty eight, a new military research agency called ARPA. |And July twenty ninth, nineteen fifty eight, Eisenhower signs the law that creates *NASA*.",
+   "title": "From one beep to NASA",
+   "events": [
+    {
+     "year": "Oct 1957",
+     "text": "Sputnik"
+    },
+    {
+     "year": "Feb 1958",
+     "text": "ARPA founded"
+    },
+    {
+     "year": "Jul 1958",
+     "text": "NASA created"
+    }
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "card",
+   "say": "That research agency, ARPA, is still around. Wikipedia says it was later renamed DARPA, and it's part of the Department of Defense *today*.",
+   "lines": [
+    "ARPA,",
+    "*now DARPA*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "card",
+   "say": "And then there were the schools. Eisenhower called for education reform. He told Americans that the country needed scientists in the years ahead, and asked them to look hard at their school's curriculum and *standards*.",
+   "lines": [
+    "Look at",
+    "*your schools*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "stat",
+   "say": "And the money poured in. Wikipedia says Congress raised the National Science Foundation's budget for nineteen fifty nine to |one hundred thirty four million dollars, nearly a hundred million more than the year *before*.",
+   "kicker": "NSF budget, 1959",
+   "value": 134,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "up nearly $100 million",
+   "tone": "gold",
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "card",
+   "say": "Congress passed the National Defense Education Act less than a year after Sputnik. Wikipedia says it offered low interest college loans to students majoring in math and *science*.",
+   "lines": [
+    "Loans for",
+    "*math and science*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  },
+  {
+   "type": "stat",
+   "say": "And it wasn't just one agency. Wikipedia says total education funding grew almost |six times over from nineteen fifty three to nineteen sixty. Plenty of kids who grew up in those years learned their science with that *money*.",
+   "kicker": "Education funding growth",
+   "value": 6,
+   "suffix": "x",
+   "label": "1953 to 1960, almost",
+   "tone": "teal",
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "card",
+   "say": "Sputnik even shaped politics. Wikipedia says that in nineteen sixty, John F. Kennedy campaigned on closing what he called the missile gap. He promised a thousand Minuteman missiles, far more than the Soviets actually *had*.",
+   "lines": [
+    "The missile",
+    "*gap*"
+   ],
+   "source": "Wikipedia, Sputnik crisis"
+  },
+  {
+   "type": "photo",
+   "say": "Today, copies of Sputnik hang in museums, like this one, and people walk right past them without a second look. It's hard to believe something that small, and that simple, set off so *much*.",
+   "item": "https://commons.wikimedia.org/wiki/File:USSR_Sputnik_I,_1957,_1st_Man-made_Satellite_(Replica)_(10437199454).jpg",
+   "caption": "A Sputnik 1 replica",
+   "source": "Gary Todd, CC0"
+  },
+  {
+   "type": "card",
+   "say": "So the next time somebody mentions NASA, or a student loan, or a kid's science fair, think about that shiny ball going around the Earth every ninety six minutes. Beep. Beep. *Beep*.",
+   "lines": [
+    "Beep.",
+    "*Beep. Beep.*"
+   ],
+   "source": "Wikipedia, Sputnik 1"
+  }
+ ]
+}
