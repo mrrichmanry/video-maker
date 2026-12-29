@@ -1,0 +1,441 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "myth",
+ "title": "Lindbergh: Alone Across the Atlantic in the Spirit of St. Louis",
+ "description": "The story of Charles Lindbergh's 1927 flight from New York to Paris: the Orteig Prize and the pilots who died trying for it, the Spirit of St. Louis built in 60 days with no front windshield, the 33-hour solo crossing, the crowd at Le Bourget, the honors, and the harder years after, including the 1932 kidnapping and the America First debate, with both critics' and defenders' views. Figures from Wikipedia, attributed. Public domain and CC0 photos, credited.",
+ "tags": [
+  "Charles Lindbergh",
+  "Spirit of St. Louis",
+  "1927",
+  "Orteig Prize",
+  "transatlantic flight",
+  "aviation history",
+  "Le Bourget",
+  "Lucky Lindy",
+  "Smithsonian",
+  "American history"
+ ],
+ "thumb": [
+  "33 HOURS",
+  "*ALONE*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_and_the_Spirit_of_Saint_Louis_(Crisco_restoration,_with_wings).jpg",
+ "links": [
+  {
+   "name": "Wikipedia: Charles Lindbergh",
+   "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh"
+  },
+  {
+   "name": "Wikipedia: Spirit of St. Louis",
+   "url": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis"
+  },
+  {
+   "name": "Smithsonian: Ryan NYP Spirit of St. Louis",
+   "url": "https://airandspace.si.edu/collection-objects/ryan-nyp-spirit-st-louis/nasm_A19280021000"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "Ask most people who first flew across the Atlantic, and they'll say Charles Lindbergh. That's what a lot of us learned. But Wikipedia says he wasn't the first to fly across *it*.",
+   "lines": [
+    "He wasn't",
+    "*the first*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "photo",
+   "say": "Others had crossed before him, with more than one person in the plane. What Lindbergh did in May nineteen twenty seven wasn't the same thing at all. He did it alone, nonstop, from New York to *Paris*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_and_the_Spirit_of_Saint_Louis_(Crisco_restoration,_with_wings).jpg",
+   "caption": "Charles Lindbergh and the Spirit of St. Louis",
+   "source": "Public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says that flight took more than |thirty three hours, with no co-pilot, nobody to take a turn, and no way to stop and *rest*.",
+   "kicker": "Time in the air",
+   "value": 33.5,
+   "decimals": 1,
+   "suffix": " hrs",
+   "label": "Long Island to Paris",
+   "tone": "ink",
+   "source": "Wikipedia, Spirit of St. Louis"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of Charles Lindbergh and the Spirit of St. Louis. The flight that made him the most famous man in the world, and what that fame cost *him*.",
+   "text": "Lindbergh: Alone Across the Atlantic",
+   "line": "May 20 to 21, 1927"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with a prize, and a lot of people chasing it. |Chapter one. |The *race*.",
+   "number": 1,
+   "title": "The Race",
+   "line": "*1926 and 1927*"
+  },
+  {
+   "type": "photo",
+   "say": "The prize was called the Orteig Prize. Wikipedia says it paid twenty five thousand dollars to the first flight nonstop between New York and Paris. And it pulled in some of the best pilots there *were*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Carte_postale-Oiseau_blanc-1927.jpg",
+   "caption": "Nungesser and Coli's White Bird, 1927",
+   "source": "Postcard, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The prize was also deadly. Most of the teams going for it planned big planes with two or more people aboard. And one by one, things went *wrong*.",
+   "lines": [
+    "One by one,",
+    "*things went wrong*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "list",
+   "say": "|Wikipedia says René Fonck's plane crashed in September nineteen twenty six, and two of his crew died. |Noel Davis and Stanton Wooster died testing their plane that April. |And in May, the French pilots Charles Nungesser and François Coli took off from Paris and *vanished*.",
+   "title": "The ones who tried first",
+   "points": [
+    "Fonck: crashed, two crew killed",
+    "Davis and Wooster: killed in a test",
+    "Nungesser and Coli: vanished"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "That postcard you just saw shows Nungesser and Coli with their plane, the White Bird. They left Paris earlier that same month, headed for New York. Nobody's ever found *them*.",
+   "lines": [
+    "Nobody",
+    "*found them*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "And Lindbergh? He was twenty five, an Army trained pilot who'd flown the mail between St. Louis and Chicago. He didn't have a big team or a famous name. He had a plan. One pilot, one engine, and all the fuel the plane could *lift*.",
+   "lines": [
+    "One pilot,",
+    "*one engine*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "chapter",
+   "say": "So he needed a plane nobody else had. |Chapter two. |The *Spirit*.",
+   "number": 2,
+   "title": "The Spirit",
+   "line": "*San Diego*"
+  },
+  {
+   "type": "card",
+   "say": "He went to a small company called Ryan Airlines. It wasn't a famous name either. Wikipedia says its staff worked with Lindbergh to design and build the Spirit of St. Louis in just sixty *days*.",
+   "lines": [
+    "Built in",
+    "*sixty days*"
+   ],
+   "source": "Wikipedia, Spirit of St. Louis"
+  },
+  {
+   "type": "photo",
+   "say": "Here he is with the finished plane. You can read the name painted on the nose. The name honored his backers in St. Louis. And Wikipedia says Lindbergh put in two thousand dollars of his own *money*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_met_zijn_vliegtuig_'the_Spirit_of_St,_SFA001015554.jpg",
+   "caption": "Lindbergh with the Spirit of St. Louis",
+   "source": "Nationaal Archief, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "It's all built around fuel. |Wikipedia says the plane weighed about two thousand one hundred fifty pounds empty. |And fully loaded, it could take off at five thousand one hundred thirty five pounds, more than twice its own *weight*.",
+   "title": "The Spirit of St. Louis",
+   "items": [
+    {
+     "label": "Empty",
+     "value": 2150,
+     "tone": "ink"
+    },
+    {
+     "label": "Max takeoff",
+     "value": 5135,
+     "tone": "gold"
+    }
+   ],
+   "suffix": " lb",
+   "source": "Wikipedia, Spirit of St. Louis"
+  },
+  {
+   "type": "card",
+   "say": "And here's the strange part. The big fuel tanks sat right in front of the pilot. Wikipedia says that meant there was no front windshield at all. Lindbergh couldn't see straight ahead. He'd have to fly half *blind*.",
+   "lines": [
+    "No front",
+    "*windshield*"
+   ],
+   "source": "Wikipedia, Spirit of St. Louis"
+  },
+  {
+   "type": "photo",
+   "say": "He could look out the side windows, like he's doing here. And Wikipedia says a small periscope was put in to help him see forward, though it's not clear he used it on the *flight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_(1902-1974)_in_de_cockpit_van_het_vliegtuig_'_Spirit_of_St,_SFA022002323.jpg",
+   "caption": "Lindbergh in the cockpit",
+   "source": "Nationaal Archief, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Here's that periscope, on the real plane at the Smithsonian. It's about as simple as it *gets*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis_-_Periskop.jpg",
+   "caption": "The Spirit's periscope",
+   "source": "Smithsonian, CC0"
+  },
+  {
+   "type": "card",
+   "say": "Think about what that means. He'd be flying for more than a day over open water, and to see what was ahead of him, he had to lean out to the side or peek through a *periscope*.",
+   "lines": [
+    "Lean out",
+    "*and look*"
+   ],
+   "source": "Wikipedia, Spirit of St. Louis"
+  },
+  {
+   "type": "photo",
+   "say": "And this is where he sat for the whole flight. A light wicker seat. That's it. Not a lot of padding for thirty three *hours*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis_-_Pilotensitz.jpg",
+   "caption": "The pilot's wicker seat",
+   "source": "Smithsonian, CC0"
+  },
+  {
+   "type": "photo",
+   "say": "And here's the front of the real plane, with its one engine. One engine meant one thing that could fail, and nobody aboard to fix it if it *did*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis_-_Motor.jpg",
+   "caption": "The Spirit's single engine",
+   "source": "Smithsonian, CC0"
+  },
+  {
+   "type": "chapter",
+   "say": "Then, one May morning, he went for it. |Chapter three. |The *flight*.",
+   "number": 3,
+   "title": "The Flight",
+   "line": "*May 20 and 21, 1927*"
+  },
+  {
+   "type": "photo",
+   "say": "Crowds came out to Roosevelt Field on Long Island to watch him go. Some of them probably thought they were watching him *crash*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Groepen_mensen_staan_op_het_vliegveld_Roosevelt_te_kijken_bij_het_vertrek_van_Charles_Lindbergh,_SFA022002322.jpg",
+   "caption": "Crowds at Roosevelt Field",
+   "source": "Nationaal Archief, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says he took off at seven fifty two in the morning, on May twentieth. With that much fuel on board, just getting off the ground was the first big risk, and he didn't get a second *try*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lindbergh_takes_off_from_Roosevelt_Field.jpg",
+   "caption": "Taking off from Roosevelt Field",
+   "source": "Public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the flight, start to finish, from Wikipedia. |Seven fifty two in the morning, May twentieth, he leaves Long Island. |About three thousand six hundred miles later, he's over France. |And at ten twenty two at night, May twenty first, he lands outside *Paris*.",
+   "title": "New York to Paris",
+   "events": [
+    {
+     "year": "May 20",
+     "text": "Takeoff, 7:52 AM"
+    },
+    {
+     "year": "3,600 mi",
+     "text": "Over the Atlantic"
+    },
+    {
+     "year": "May 21",
+     "text": "Paris, 10:22 PM"
+    }
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "In between, he was alone over the ocean with no one to talk to and no one to spell him at the controls. Thirty three hours is a long time to stay awake, with nobody to take a *turn*.",
+   "lines": [
+    "Just staying",
+    "*awake*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "That was the whole idea, though. A second person meant more weight. Flying alone meant more room for fuel, and fuel was what got you to *Paris*.",
+   "lines": [
+    "Alone meant",
+    "*more fuel*"
+   ],
+   "source": "Wikipedia, Spirit of St. Louis"
+  },
+  {
+   "type": "photo",
+   "say": "And in Paris, word had gotten out. This crowd gathered at Le Bourget airfield, waiting in the dark to see if he'd *make it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Een_meningte_heeft_zich_verzameld_op_luchthaven_Le_Bourget_om_de_landing_van_Charles_Lindbergh_af,_SFA022002332.jpg",
+   "caption": "The crowd waiting at Le Bourget",
+   "source": "Nationaal Archief, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "He made it. And when he landed, Wikipedia says a crowd of about |one hundred fifty thousand people stormed the *field*.",
+   "kicker": "Crowd at Le Bourget",
+   "value": 150,
+   "suffix": "K",
+   "label": "estimated",
+   "tone": "gold",
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "He landed into a sea of people. In one night, a mail pilot from the Midwest became the most famous man on *Earth*.",
+   "lines": [
+    "The most",
+    "*famous man on Earth*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "Think about the two crowds. Thousands watched him leave Long Island, not sure they'd see him again. Two days later, a hundred fifty thousand were waiting for him in France. The news had crossed the ocean faster than he *had*.",
+   "lines": [
+    "The news",
+    "*got there first*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "chapter",
+   "say": "And fame, it turned out, was its own kind of flight. |Chapter four. |After *Paris*.",
+   "number": 4,
+   "title": "After Paris",
+   "line": "*1927 to 1974*"
+  },
+  {
+   "type": "photo",
+   "say": "He flew on to England. This is the scene at Croydon Field, outside London, on May twenty ninth, nineteen twenty seven. Look at all those people. They didn't come for the *weather*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_arrived_at_Croydon_Field,_Surrey,_England,_May_29,_1927.jpg",
+   "caption": "Arriving at Croydon, England, May 29, 1927",
+   "source": "Pacific and Atlantic Photos, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "Everywhere he went, crowds turned out. This photo's caption says thousands of people cheered him after his solo *flight*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Duizenden_mensen_juichen_Charles_Lindbergh_toe_als_hij_na_zijn_solovlucht_over_de_Atlantische,_SFA022002367.jpg",
+   "caption": "Crowds cheer Lindbergh after the flight",
+   "source": "Nationaal Archief, public domain"
+  },
+  {
+   "type": "list",
+   "say": "And the honors kept coming. |Wikipedia says he got the Distinguished Flying Cross on June eleventh, nineteen twenty seven. |Congress gave him the Medal of Honor by a special act. |And Time magazine made him its very first Man of the *Year*.",
+   "title": "The honors",
+   "points": [
+    "Distinguished Flying Cross",
+    "The Medal of Honor",
+    "Time's first Man of the Year"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "photo",
+   "say": "Then he took the plane on tour. This is the Spirit of St. Louis coming in to land at Sand Point, in Seattle, that *September*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_arriving_at_Sand_Point_in_Spirit_of_St_Louis,_September_13,_1927_(MOHAI_1841).jpg",
+   "caption": "Landing at Sand Point, Seattle, 1927",
+   "source": "Seattle Post-Intelligencer, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here he is with it on the ground in Seattle, the same day. The papers had a nickname for him by then. Lucky *Lindy*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_with_the_Spirit_of_St_Louis_at_Sand_Point,_Seattle,_September_13,_1927_(MOHAI_1240).jpg",
+   "caption": "Lindbergh in Seattle, September 13, 1927",
+   "source": "Seattle Post-Intelligencer, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But fame had a dark side. On March first, nineteen thirty two, his twenty month old son was kidnapped from the family home. Wikipedia says the boy's remains were found that *May*.",
+   "lines": [
+    "The worst",
+    "*kind of news*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "The case led to the federal Lindbergh Law, which made certain kidnappings a federal crime. A man named Richard Hauptmann was convicted and executed in nineteen thirty six. Wikipedia notes his guilt is still argued *about*.",
+   "lines": [
+    "The Lindbergh",
+    "*Law*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "photo",
+   "say": "Through all of it, the country never stopped honoring the flight itself. The Post Office put the Spirit of St. Louis on an airmail stamp in nineteen twenty seven, and again fifty years *later*.",
+   "item": "https://commons.wikimedia.org/wiki/File:SoSL_US_Stamps.jpg",
+   "caption": "U.S. stamps honoring the flight",
+   "source": "U.S. Post Office, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then came the fight over the war. Before Pearl Harbor, Lindbergh was a leading voice of the America First Committee, which wanted to keep the country out of World War Two. People still argue about this part of his *life*.",
+   "lines": [
+    "America",
+    "*First*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "list",
+   "say": "Both sides, from Wikipedia. |Critics point to a nineteen forty one speech that blamed the British, the Jewish people and Roosevelt. |And to a medal he took from Hermann Göring in nineteen thirty eight, and didn't give *back*. |Defenders say he never publicly backed the *Nazis*.",
+   "title": "Two views",
+   "points": [
+    "A 1941 speech called antisemitic",
+    "A 1938 German medal he kept",
+    "He never publicly backed the Nazis"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says he condemned the Nazis several times, and said in nineteen forty one that no one could condone the persecution of the Jews in Germany. People still don't agree on how to weigh it *all*.",
+   "lines": [
+    "Still",
+    "*argued over*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "stat",
+   "say": "After Pearl Harbor, he was turned down for active duty. But Wikipedia says he still flew |fifty combat missions in the Pacific as a civilian adviser. In nineteen fifty four, he was made a brigadier *general*.",
+   "kicker": "Combat missions, WWII",
+   "value": 50,
+   "label": "as a civilian adviser",
+   "tone": "ink",
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "photo",
+   "say": "And the plane? Wikipedia says it went to the Smithsonian in April nineteen twenty eight, and it's been on display ever since. Today it hangs in the National Air and Space Museum in *Washington*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis,_Charles_Lindbergh,_First_Solo_Trans-Atlantic_Flight,_1927_(10437179716).jpg",
+   "caption": "The Spirit of St. Louis at the Smithsonian",
+   "source": "Gary Todd, CC0"
+  },
+  {
+   "type": "card",
+   "say": "Lindbergh later wrote a book about the trip, also called The Spirit of St. Louis. And Wikipedia lists a Pulitzer Prize among his honors. It's the flight, told in his own *words*.",
+   "lines": [
+    "A Pulitzer,",
+    "*too*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  },
+  {
+   "type": "card",
+   "say": "He died in Hawaii in nineteen seventy four, at seventy two. He lived a long, complicated life. But for one night in May, the whole world was looking up at the same small *plane*.",
+   "lines": [
+    "One night",
+    "*in May*"
+   ],
+   "source": "Wikipedia, Charles Lindbergh"
+  }
+ ]
+}
