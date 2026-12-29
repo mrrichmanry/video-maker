@@ -1,0 +1,530 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "question",
+ "title": "The Lusitania: Eighteen Minutes in 1915",
+ "description": "The story of the Lusitania, the Cunard liner sunk by the German submarine U-20 off Ireland on May 7, 1915. Her record-setting speed, the German embassy's warning in American newspapers, the 18 minutes it took her to sink, the lifeboats that couldn't be lowered, Alfred Vanderbilt and Elbert Hubbard, the war cargo on her manifest, the British and German arguments over blame, the Goetz medal, and what the sinking did and didn't mean for America's entry into World War One. Figures from Wikipedia, attributed. Photos from the Library of Congress and the Bain News Service, credited.",
+ "tags": [
+  "Lusitania",
+  "RMS Lusitania",
+  "1915",
+  "World War I",
+  "U-20",
+  "Cunard",
+  "ocean liner",
+  "Woodrow Wilson",
+  "maritime history",
+  "American history"
+ ],
+ "thumb": [
+  "18 MINUTES",
+  "*1,197 LOST*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Lusitania_by_Norman_Wilkinson,_1907.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: RMS Lusitania",
+   "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+  },
+  {
+   "name": "Wikipedia: Sinking of the RMS Lusitania",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_the_RMS_Lusitania"
+  },
+  {
+   "name": "Wikipedia: SM U-20 (Germany)",
+   "url": "https://en.wikipedia.org/wiki/SM_U-20_(Germany)"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "What would make a passenger ship, full of families, a target in a war? In May nineteen fifteen, a German submarine answered that question with one torpedo. And the whole world was *shocked*.",
+   "lines": [
+    "A passenger ship,",
+    "*a target?*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the ship went down in about |eighteen minutes. Less time than it takes to watch the evening *news*.",
+   "kicker": "Time to sink",
+   "value": 18,
+   "suffix": " min",
+   "label": "May 7, 1915",
+   "tone": "red",
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "The ship was the Lusitania. This photo shows her leaving New York on May first, nineteen fifteen. Its file is labeled as the last photo of her, on her final *voyage*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Last_photo_of_Lusitania_May_1_1915.jpg",
+   "caption": "Leaving New York, May 1, 1915",
+   "source": "G. R. Rance, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Lusitania. The fastest ship on the Atlantic, the warning in the newspapers, the eighteen minutes that killed almost twelve hundred people, and the fight over who was to *blame*.",
+   "text": "The Lusitania: Eighteen Minutes in 1915",
+   "line": "May 7, 1915"
+  },
+  {
+   "type": "chapter",
+   "say": "Before the war, she was the pride of the Atlantic. |Chapter one. |The *greyhound*.",
+   "number": 1,
+   "title": "The Greyhound",
+   "line": "*1906 to 1914*"
+  },
+  {
+   "type": "photo",
+   "say": "Here she is at her launch, in Scotland. Wikipedia says the Lusitania was launched at Clydebank on June seventh, nineteen oh six, for the Cunard *Line*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lusitania_launch.jpg",
+   "caption": "The launch at Clydebank, 1906",
+   "source": "Unknown photographer, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And she was huge for her day. Wikipedia says she was about |seven hundred eighty seven feet long. Room for almost twenty two hundred *passengers*.",
+   "kicker": "Length",
+   "value": 787,
+   "suffix": " ft",
+   "label": "about 240 m",
+   "tone": "gold",
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "She was built to be fast. Wikipedia says that in nineteen oh seven, she won the Blue Riband, the prize for the fastest crossing of the Atlantic. German ships had held it for about ten *years*.",
+   "lines": [
+    "The Blue",
+    "*Riband*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the British government helped pay for her. She was one of two ocean greyhounds Cunard built, with the idea that in a war, ships like her could be put to work for the *navy*.",
+   "lines": [
+    "An ocean",
+    "*greyhound*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "This is the Lusitania in New York in September nineteen oh seven, at the end of her very first trip, with crowds on the dock to see *her*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lusitania_in_New_york_13_sept_1907.jpg",
+   "caption": "New York, September 13, 1907",
+   "source": "George Grantham Bain, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here's how the painter Norman Wilkinson pictured her that same year. Four tall funnels, and a bow cutting through the *waves*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lusitania_by_Norman_Wilkinson,_1907.jpg",
+   "caption": "The Lusitania, by Norman Wilkinson, 1907",
+   "source": "Norman Wilkinson, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then, in nineteen fourteen, World War One began. The United States stayed out of it. But Britain and Germany were at war, and the ocean between them wasn't safe *anymore*.",
+   "lines": [
+    "Then came",
+    "*the war*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, right before her last trip, a strange notice showed up in the papers. |Chapter two. |The *warning*.",
+   "number": 2,
+   "title": "The Warning",
+   "line": "*New York, 1915*"
+  },
+  {
+   "type": "photo",
+   "say": "This is it. Wikipedia says the German embassy in Washington sent this warning to fifty American newspapers. In this one, it ran right below Cunard's own ad for the *Lusitania*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lusitania_warning.jpg",
+   "caption": "The German embassy's warning, 1915",
+   "source": "Imperial German Embassy, public domain"
+  },
+  {
+   "type": "quote",
+   "say": "travellers sailing in the war zone on the ships of Great Britain or her allies do so at their own risk.",
+   "text": "travellers sailing in the war zone on the ships of Great Britain or her allies do so at their own risk.",
+   "by": "Imperial German Embassy, April 1915",
+   "reader": "man",
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "People read it. And most of them didn't stay home. Wikipedia says the Lusitania left Pier fifty four in New York at twenty past noon, on May first, nineteen *fifteen*.",
+   "lines": [
+    "Pier",
+    "*fifty four*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "This is Elbert Hubbard on board the Lusitania, in a photo from the Bain News Service. He was a well known American writer. Wikipedia lists him and his wife Alice among those who'd never come *home*.",
+   "item": "https://www.loc.gov/item/2014698964/",
+   "caption": "Elbert Hubbard on the Lusitania",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this is Alfred Gwynne Vanderbilt, from one of America's richest families. He was aboard too. He was thirty seven, and he'd never make it *home*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alfred_Gwynne_Vanderbilt,_three-quarter_length_portrait,_standing,_facing_front,_wearing_top_hat_and_holding_gloves_LCCN97504454.jpg",
+   "caption": "Alfred Gwynne Vanderbilt",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says there were |one thousand nine hundred sixty people on board. Passengers, crew, and even three *stowaways*.",
+   "kicker": "People on board",
+   "value": 1960,
+   "label": "May 1915",
+   "tone": "teal",
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "The captain was William Turner. Wikipedia says he'd taken over the Lusitania earlier that same *year*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Capt._W.T._Turner_LCCN2014698998.jpg",
+   "caption": "Captain William Turner",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "Six days later, the coast of Ireland came into view. |Chapter three. |The *torpedo*.",
+   "number": 3,
+   "title": "The Torpedo",
+   "line": "*May 7, 1915*"
+  },
+  {
+   "type": "card",
+   "say": "Turner wasn't careless. Wikipedia says he had twenty two lifeboats swung out, ready to go, when the ship entered the war zone. In the morning fog, he slowed down and sounded the *foghorn*.",
+   "lines": [
+    "Lifeboats",
+    "*swung out*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the Lusitania out at sea, in a photo from the Library of Congress. On a calm day, she looked like nothing could ever touch *her*.",
+   "item": "https://www.loc.gov/item/2016806378/",
+   "caption": "The Lusitania at sea",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "By the afternoon of May seventh, Wikipedia says, the ship was about eleven nautical miles off the Old Head of Kinsale, in southern Ireland. Inside the waters Germany had declared a war *zone*.",
+   "lines": [
+    "Off the coast",
+    "*of Ireland*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "stat",
+   "say": "And waiting there was a German submarine, the U twenty, commanded by Walther Schwieger. At about ten past two, Wikipedia says, he fired one torpedo, from about |seven hundred meters *away*.",
+   "kicker": "Torpedo fired from",
+   "value": 700,
+   "suffix": " m",
+   "label": "about, at 2:10 pm",
+   "tone": "red",
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia quotes his log. Torpedo hits starboard side right behind the bridge. And then a second explosion, from somewhere inside the ship. People still argue about what caused *that*.",
+   "lines": [
+    "A second",
+    "*explosion*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "Did Schwieger know what he'd hit? Wikipedia says he later claimed he hadn't identified the ship. But his own log says that, as she turned, the name Lusitania became visible, in golden *letters*.",
+   "lines": [
+    "In golden",
+    "*letters*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "list",
+   "say": "Here's how fast it went, minute by minute, from Wikipedia. |At two twelve, Turner tries to turn the ship. |At two fourteen, the power fails. |About ten minutes in, lifeboats hit the water. |And at eighteen minutes, she's *gone*.",
+   "title": "Eighteen minutes",
+   "points": [
+    "Two twelve, Turner tries to turn",
+    "Two fourteen, the power fails",
+    "Ten minutes in, the first lifeboats",
+    "Eighteen minutes, she sinks"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "bars",
+   "say": "And the lifeboats? The ship was leaning so far over that most couldn't be used. Here's what Wikipedia says, in boats. |On board, forty eight. |Lowered safely, just *six*.",
+   "title": "Lifeboats",
+   "items": [
+    {
+     "label": "On board",
+     "value": 48,
+     "tone": "ink"
+    },
+    {
+     "label": "Lowered safely",
+     "value": 6,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Alfred Vanderbilt was last seen tying a life vest onto a woman who was holding a baby. He didn't *survive*.",
+   "lines": [
+    "The last",
+    "*sighting*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "One boat got away just in time. Wikipedia says lifeboat twenty one, carrying fifty two people, pulled clear of the ship only moments before she went *under*.",
+   "lines": [
+    "Lifeboat",
+    "*twenty one*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "This is how a British magazine, the Illustrated War News, showed the Lusitania that year. A proud ship, already *gone*.",
+   "item": "https://commons.wikimedia.org/wiki/File:RMS_Lusitania_(The_Illustrated_War_News,_1915).jpg",
+   "caption": "From the Illustrated War News, 1915",
+   "source": "The Illustrated War News, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Of the nineteen hundred sixty people aboard, Wikipedia says |eleven hundred ninety seven died. That's about six in every *ten*.",
+   "kicker": "Lives lost",
+   "value": 1197,
+   "label": "of 1,960 aboard",
+   "tone": "red",
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "And many weren't ever found. Wikipedia says only two hundred eighty nine bodies were recovered, and sixty five of those were never *identified*.",
+   "lines": [
+    "Never",
+    "*found*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "bars",
+   "say": "And it was worst for the youngest. Here's Wikipedia's count, in children. |On board, one hundred twenty four. |Lost, ninety *four*.",
+   "title": "The children aboard",
+   "items": [
+    {
+     "label": "On board",
+     "value": 124,
+     "tone": "ink"
+    },
+    {
+     "label": "Lost",
+     "value": 94,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "chapter",
+   "say": "So who was to blame? Britain and Germany told two very different stories. |Chapter four. |The *blame*.",
+   "number": 4,
+   "title": "The Blame",
+   "line": "*Two sides*"
+  },
+  {
+   "type": "card",
+   "say": "Germany's side first. German officials said the Lusitania was carrying contraband, war supplies for Britain. And they pointed out that passengers had been *warned*.",
+   "lines": [
+    "Germany's",
+    "*side*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "Germany's navy chief, Alfred von Tirpitz, went further. Wikipedia says he argued that the Americans on board had sailed in wanton recklessness, after they'd been told the *risk*.",
+   "lines": [
+    "Wanton",
+    "*recklessness*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "stat",
+   "say": "And there was something on board. Wikipedia says the ship's cargo list openly included about |four point two million rounds of rifle *ammunition*.",
+   "kicker": "Rifle rounds aboard",
+   "value": 4.2,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "listed on the manifest",
+   "tone": "gold",
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "Britain's side. A British inquiry led by Lord Mersey cleared the captain and Cunard. It said the blame must rest solely with those who plotted and those who committed the *crime*.",
+   "lines": [
+    "Britain's",
+    "*side*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "Then came the medals. In Munich, an artist named Karl Goetz made a medal mocking Cunard. Wikipedia says it had the wrong date on it, May fifth instead of the *seventh*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Lusitania_medal.jpg",
+   "caption": "The Goetz medal",
+   "source": "Karl Goetz, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Goetz blamed the wrong date on a newspaper mistake, and later made a corrected version. Wikipedia says the Bavarian government finally stopped the medal in April nineteen *seventeen*.",
+   "lines": [
+    "The wrong",
+    "*date*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "And the British turned it around. Wikipedia says the store owner Harry Gordon Selfridge made copies, and sold about two hundred fifty thousand of them, a shilling each, for charity. They kept the wrong date, to claim the attack had been planned *ahead*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Medal,_commemorative_(AM_1965.78.901-14).jpg",
+   "caption": "A British copy of the medal, in its box",
+   "source": "Karl Goetz and the Lusitania Souvenir Medal Committee, CC BY 4.0"
+  },
+  {
+   "type": "photo",
+   "say": "And posters like this one appeared in America. A mother and her baby, sinking in the sea, and one word. *Enlist*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Enlist_-_Fred_Spear._LCCN00651156.jpg",
+   "caption": "Enlist, by Fred Spear, 1915",
+   "source": "Fred Spear, Library of Congress, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And what did it mean for America? It's not as simple as you might think. |Chapter five. |*America*.",
+   "number": 5,
+   "title": "America",
+   "line": "*1915 to 1917*"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says |one hundred twenty eight Americans died on the Lusitania, out of one hundred fifty nine on *board*.",
+   "kicker": "Americans lost",
+   "value": 128,
+   "label": "of 159 aboard",
+   "tone": "red",
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "Americans were furious. Wikipedia says public opinion turned sharply against Germany, and President Woodrow Wilson demanded an apology, and a promise that it wouldn't happen *again*.",
+   "lines": [
+    "Wilson",
+    "*demands answers*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "And this is William Jennings Bryan, Wilson's Secretary of State. Wikipedia says that during the standoff with Germany, Bryan *resigned*.",
+   "item": "https://commons.wikimedia.org/wiki/File:William_Jennings_Bryan,_U.S._Secretary_of_State.jpg",
+   "caption": "William Jennings Bryan",
+   "source": "US Department of State, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But here's the part people often get wrong. America didn't go to war over the Lusitania, not right away. It took almost two more *years*.",
+   "lines": [
+    "Not right",
+    "*away*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how it unfolded, from Wikipedia. |May nineteen fifteen, the sinking. |Germany backs off, for a while. |January nineteen seventeen, it goes back to all out submarine warfare. |And April sixth, Congress declares *war*.",
+   "title": "From the sinking to war",
+   "events": [
+    {
+     "year": "May 1915",
+     "text": "The sinking"
+    },
+    {
+     "year": "1915",
+     "text": "Germany backs off"
+    },
+    {
+     "year": "Jan 1917",
+     "text": "Submarine war again"
+    },
+    {
+     "year": "Apr 1917",
+     "text": "America goes to war"
+    }
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "So the Lusitania didn't start America's war on its own. But Wikipedia says it turned American opinion against Germany, long before the shooting *started*.",
+   "lines": [
+    "Not",
+    "*forgotten*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "photo",
+   "say": "This is President Wilson in April nineteen seventeen, asking Congress to declare war on Germany. Almost two years after the Lusitania went *down*.",
+   "item": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_asking_Congress_to_declare_war_on_Germany,_2_April_1917.jpg",
+   "caption": "Wilson asks Congress for war, April 1917",
+   "source": "Unknown photographer, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And the ship herself? This is the Lusitania in happier days, in a photo from about nineteen ten. Wikipedia says her wreck was found in nineteen thirty five, about eleven miles south of Kinsale, lying on her side about three hundred five feet *down*.",
+   "item": "https://www.loc.gov/item/2014691269/",
+   "caption": "The Lusitania, about 1910",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "That second explosion is still argued about. Wikipedia says Robert Ballard thought it might have been coal dust. A later study by a US government lab said the torpedo did the main damage, with a boiler blast *after*.",
+   "lines": [
+    "Still",
+    "*argued about*"
+   ],
+   "source": "Wikipedia, RMS Lusitania"
+  },
+  {
+   "type": "card",
+   "say": "A warning in the newspaper. One torpedo. Eighteen minutes. And a question about blame that's never been fully *settled*.",
+   "lines": [
+    "Eighteen",
+    "*minutes*"
+   ],
+   "source": "Wikipedia, Sinking of the RMS Lusitania"
+  }
+ ]
+}
