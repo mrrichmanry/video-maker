@@ -1,0 +1,484 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "flashforward",
+ "title": "Escape from Alcatraz: The Night of June 11, 1962",
+ "description": "The true story of the June 1962 Alcatraz escape: Frank Morris and John and Clarence Anglin, the spoons, saw blades and vacuum motor drill, the dummy heads made of soap, toothpaste and toilet paper, the raft of more than fifty raincoats, Allen West left behind, the route over the roof, what searchers found, the FBI's conclusion, the closing of Alcatraz, and the letter, photo and studies that keep the mystery alive. Figures from Wikipedia, attributed. FBI, Library of Congress and other public domain photos, credited.",
+ "tags": [
+  "Alcatraz",
+  "Alcatraz escape",
+  "1962",
+  "Frank Morris",
+  "Anglin brothers",
+  "unsolved mystery",
+  "San Francisco",
+  "FBI",
+  "true crime history",
+  "American history"
+ ],
+ "thumb": [
+  "SOAP HEADS",
+  "*AND A RAFT*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: June 1962 Alcatraz escape attempt",
+   "url": "https://en.wikipedia.org/wiki/June_1962_Alcatraz_escape_attempt"
+  },
+  {
+   "name": "Wikipedia: Alcatraz Federal Penitentiary",
+   "url": "https://en.wikipedia.org/wiki/Alcatraz_Federal_Penitentiary"
+  },
+  {
+   "name": "Wikipedia: Frank Morris (criminal)",
+   "url": "https://en.wikipedia.org/wiki/Frank_Morris_(criminal)"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "card",
+   "say": "In twenty eighteen, the FBI made something public. A letter, sent years earlier, from a man who said he was John Anglin. One of three prisoners who'd vanished from Alcatraz in nineteen sixty *two*.",
+   "lines": [
+    "A letter",
+    "*from a ghost?*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "photo",
+   "say": "This is John Anglin's prison photo, from nineteen sixty. Wikipedia says the letter was written in twenty thirteen, more than fifty years after he went into the *water*.",
+   "item": "https://commons.wikimedia.org/wiki/File:John_Anglin.jpg",
+   "caption": "John Anglin, 1960",
+   "source": "U.S. federal government, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the FBI called the letter's authenticity inconclusive. And the case? The FBI closed its file after |seventeen years. But the U.S. Marshals never *did*.",
+   "kicker": "Years the FBI looked",
+   "value": 17,
+   "label": "closed December 31, 1979",
+   "tone": "red",
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the nineteen sixty two escape from Alcatraz. Three men, a stack of raincoats, and the most famous unanswered question in American prison *history*.",
+   "text": "Escape from Alcatraz: The Night of June 11, 1962",
+   "line": "San Francisco Bay"
+  },
+  {
+   "type": "chapter",
+   "say": "First, you have to understand the place. |Chapter one. |The *Rock*.",
+   "number": 1,
+   "title": "The Rock",
+   "line": "*San Francisco Bay*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Alcatraz Island, out in the middle of San Francisco Bay, photographed from the air by Carol Highsmith. Cold water on every side. That was the whole *point*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Alcatraz_Island,_San_Francisco,_California_LCCN2011632906.tif",
+   "caption": "Alcatraz Island from the air",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And here's how it looked from the air back in nineteen thirty four, in a photo from the National *Archives*.",
+   "item": "https://commons.wikimedia.org/wiki/File:California_-_Alcatraz_Island_-_NARA_-_23935533.jpg",
+   "caption": "Alcatraz Island, 1934",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the federal prison opened on August eleventh, nineteen thirty four. The first one hundred thirty seven prisoners came over that same day, from Leavenworth. People called it The *Rock*.",
+   "lines": [
+    "The",
+    "*Rock*"
+   ],
+   "source": "Wikipedia, Alcatraz Federal Penitentiary"
+  },
+  {
+   "type": "list",
+   "say": "It held some famous names. |Al Capone. |George Machine Gun Kelly. |And Robert Stroud, the man they called the Birdman of *Alcatraz*.",
+   "title": "Some famous inmates",
+   "points": [
+    "Al Capone",
+    "George Machine Gun Kelly",
+    "Robert Stroud, the Birdman"
+   ],
+   "source": "Wikipedia, Alcatraz Federal Penitentiary"
+  },
+  {
+   "type": "stat",
+   "say": "And they kept a close eye on them. Wikipedia says the prisoners were counted |thirteen times a day. Every *day*.",
+   "kicker": "Head counts a day",
+   "value": 13,
+   "label": "every day, on the Rock",
+   "tone": "ink",
+   "source": "Wikipedia, Alcatraz Federal Penitentiary"
+  },
+  {
+   "type": "card",
+   "say": "The idea behind a prison on an island was pretty simple. You don't need walls if you've got water. Even if you got out of your cell, where would you *go*?",
+   "lines": [
+    "Where would",
+    "*you go?*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the island sits about a mile and a quarter from San Francisco. And the official report on the escape described the water as cold, around fifty to fifty five degrees, with strong *currents*.",
+   "lines": [
+    "Cold water,",
+    "*strong currents*"
+   ],
+   "source": "Wikipedia, Alcatraz Federal Penitentiary"
+  },
+  {
+   "type": "photo",
+   "say": "And this is what was waiting just to the north. That big green hill behind Alcatraz is Angel Island. Wikipedia says it's about two miles away, and that's where the escape plan was *headed*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alcatraz_%26_Angel_Island_(2875307468).jpg",
+   "caption": "Alcatraz, with Angel Island behind it",
+   "source": "Daniel Ramirez, CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "type": "chapter",
+   "say": "Four men started planning. Only three would get out. |Chapter two. |The *plan*.",
+   "number": 2,
+   "title": "The Plan",
+   "line": "*Cell block B*"
+  },
+  {
+   "type": "photo",
+   "say": "This is Clarence Anglin. He and his brother John were both serving time on Alcatraz, and so was a man named Frank Morris. The three of them would go *together*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Clarence_Anglin.jpg",
+   "caption": "Clarence Anglin",
+   "source": "U.S. federal government, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this is Frank Morris, in his own prison photo. He's the one whose name usually comes first when people tell this *story*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Frank_Morris.jpg",
+   "caption": "Frank Morris",
+   "source": "U.S. federal government, public domain"
+  },
+  {
+   "type": "card",
+   "say": "There was a fourth man too. His name was Allen West, and he'd been in on it. But he'd end up staying behind, for a reason that almost sounds like a *joke*.",
+   "lines": [
+    "The fourth",
+    "*man*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "list",
+   "say": "Here's what Wikipedia says they used to dig. |Metal spoons from the mess hall. |Discarded saw blades. |And an electric drill they rigged up from the motor of a vacuum *cleaner*.",
+   "title": "The tools",
+   "points": [
+    "Spoons from the mess hall",
+    "Old saw blades",
+    "A drill made from a vacuum motor"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a cell at Alcatraz today, with a display of homemade tools. Bit by bit, they chipped away at the vent behind the *sink*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alcatraz_Island_(7016597417).jpg",
+   "caption": "Tools on display in a cell today",
+   "source": "HarshLight, CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "type": "photo",
+   "say": "To hide the holes, they made fake vent covers. They couldn't just leave a hole in the wall, could they? This is one of them, and it's the real one, found after the escape. From a few feet away, it looked just like the real *thing*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alcatraz_1962_false_grid.jpg",
+   "caption": "A fake vent grille, 1962",
+   "source": "Public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "The most famous part of the plan was sitting in their beds. |Chapter three. |The *heads*.",
+   "number": 3,
+   "title": "The Heads",
+   "line": "*Soap and paint*"
+  },
+  {
+   "type": "photo",
+   "say": "This is one of the dummy heads, now in the FBI's files. It was made to fool the guards on their night counts. If a guard looked in and saw a head on the pillow, he'd keep *walking*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+   "caption": "A dummy head from the escape",
+   "source": "FBI, public domain"
+  },
+  {
+   "type": "list",
+   "say": "Wikipedia says the heads were made from a mix of things. |Soap. |Toothpaste. |Concrete dust. |And toilet *paper*.",
+   "title": "What the heads were made of",
+   "points": [
+    "Soap",
+    "Toothpaste",
+    "Concrete dust",
+    "Toilet paper"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "card",
+   "say": "They painted them with paint from the maintenance shop. And for the finishing touch, they added real hair, swept up off the barbershop *floor*.",
+   "lines": [
+    "Hair from",
+    "*the barbershop*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "photo",
+   "say": "Here they are, all together, in an FBI photo. They're not pretty. Up close, they're honestly a little creepy. But in a dark cell at night, with a blanket pulled up, they did the *job*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Dummy_heads.jpg",
+   "caption": "The dummy heads, in an FBI photo",
+   "source": "FBI, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then came the hardest part. They'd need a boat. Wikipedia says they used more than fifty raincoats, stolen and donated, to make life vests and a rubber raft about six feet by fourteen *feet*.",
+   "lines": [
+    "Fifty",
+    "*raincoats*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, it was time. No more waiting. |Chapter four. |The *night*.",
+   "number": 4,
+   "title": "The Night",
+   "line": "*June 11, 1962*"
+  },
+  {
+   "type": "card",
+   "say": "Lights out was at nine thirty. They didn't waste any time. Wikipedia says that by about ten o'clock, the three men had squeezed through their vent holes and were on their *way*.",
+   "lines": [
+    "Lights out,",
+    "*9:30*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "card",
+   "say": "And Allen West? He couldn't get out. Wikipedia says the cement he'd used to patch his own crumbling vent had hardened and made the opening too small. By the time he broke through, the others were *gone*.",
+   "lines": [
+    "Left",
+    "*behind*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "photo",
+   "say": "This is a cell at Alcatraz today, set up the way it looked that night. The dummy in the bed. And the hole behind the sink, where the vent cover used to *be*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Escape_Alcatraz_Cell.jpg",
+   "caption": "A cell set up as it was on the night",
+   "source": "Samantha Marx, CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "type": "list",
+   "say": "Here's the route, from Wikipedia. |Up a ventilation shaft to the roof. |Down a kitchen vent pipe, about fifty feet. |Over two twelve foot barbed wire fences. |And down to the northeast *shore*.",
+   "title": "The way out",
+   "points": [
+    "Up a shaft to the roof",
+    "Down a 50 foot vent pipe",
+    "Over two barbed wire fences",
+    "To the northeast shore"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "card",
+   "say": "They picked a spot near the power plant. Wikipedia says it was a blind spot, missed by the searchlights and the gun towers. They blew up the raft, pushed off into the dark, and were never seen *again*.",
+   "lines": [
+    "Into",
+    "*the dark*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "chapter",
+   "say": "Then the sun came up. |Chapter five. |The *search*.",
+   "number": 5,
+   "title": "The Search",
+   "line": "*June 12, 1962*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says nobody noticed until seven in the morning. A guard went to wake Clarence Anglin. He reached in, and the head rolled off onto the floor. That's when everybody knew something had gone very, very *wrong*.",
+   "lines": [
+    "The head",
+    "*fell off*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "photo",
+   "say": "This is the hole behind the sink in one of the cells, as it looks today. Through openings like this one, three men had been gone for about nine *hours*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Alcatraz_cell_vent.JPG",
+   "caption": "A cell vent hole at Alcatraz",
+   "source": "Public domain"
+  },
+  {
+   "type": "list",
+   "say": "The search turned up a few things in the water. |On June fourteenth, a paddle floating off Angel Island. |A wallet wrapped in plastic, with names, addresses and photos of the Anglins' friends and family. |And two life *vests*.",
+   "title": "What was found",
+   "points": [
+    "A paddle, off Angel Island",
+    "A wallet wrapped in plastic",
+    "Two life vests"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "card",
+   "say": "One of those vests washed up on a beach almost three miles outside the Golden Gate Bridge. But Wikipedia says the raft itself was never *found*.",
+   "lines": [
+    "The raft",
+    "*was never found*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "card",
+   "say": "After seventeen years, the FBI's conclusion was that the three men most likely drowned in the cold waters of the bay, trying to reach Angel *Island*.",
+   "lines": [
+    "Most likely",
+    "*drowned*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "bars",
+   "say": "And here's the prison's whole record, from Wikipedia, in men who tried. |Twenty three were caught. |Six were shot and killed. |Two drowned. |And five are listed as missing and presumed *drowned*.",
+   "title": "Every escape try, by outcome",
+   "items": [
+    {
+     "label": "Caught",
+     "value": 23,
+     "tone": "ink"
+    },
+    {
+     "label": "Shot and killed",
+     "value": 6,
+     "tone": "red"
+    },
+    {
+     "label": "Drowned",
+     "value": 2,
+     "tone": "teal"
+    },
+    {
+     "label": "Missing, presumed drowned",
+     "value": 5,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Alcatraz Federal Penitentiary"
+  },
+  {
+   "type": "card",
+   "say": "Officially, the prison claimed that no one ever escaped successfully. But missing is not the same as *found*.",
+   "lines": [
+    "Missing isn't",
+    "*found*"
+   ],
+   "source": "Wikipedia, Alcatraz Federal Penitentiary"
+  },
+  {
+   "type": "photo",
+   "say": "Less than a year later, Alcatraz itself was done. Wikipedia says Attorney General Robert Kennedy ordered it closed on March twenty first, nineteen sixty *three*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_San_Francisco,_California,_with_a_focus_on_Alcatraz_Island_LCCN2011636080.tif",
+   "caption": "Alcatraz in the bay, from above",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "Part of the reason was money, in dollars per prisoner per day. |Wikipedia says Alcatraz cost nearly ten dollars. |The federal prison in Atlanta cost about *three*.",
+   "title": "Daily cost per prisoner, in $",
+   "items": [
+    {
+     "label": "Alcatraz",
+     "value": 10,
+     "tone": "red"
+    },
+    {
+     "label": "Atlanta",
+     "value": 3,
+     "tone": "ink"
+    }
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "card",
+   "say": "So did they make it? People have argued about that for more than sixty years, and they still haven't *stopped*.",
+   "lines": [
+    "Did they",
+    "*make it?*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "photo",
+   "say": "Wikipedia says a Dutch university study in twenty fourteen found they could've reached land, but only if they'd left around eleven thirty that night. Any earlier or later, and the odds got slim. Look at all that open water and you can see *why*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Alcatraz_Island,_San_Francisco,_California_LCCN2011633087.tif",
+   "caption": "The water around Alcatraz",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "In two thousand three, the TV show MythBusters built a raincoat raft of their own to test the story. And their verdict, Wikipedia says? The escape was *possible*.",
+   "lines": [
+    "Possible,",
+    "*said MythBusters*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "photo",
+   "say": "And this is John Anglin again. In twenty fifteen, a History Channel documentary showed a photo from Brazil, dated by forensic experts to nineteen seventy five. They said the men were more than likely the Anglin brothers. A deputy marshal disputed *that*.",
+   "item": "https://commons.wikimedia.org/wiki/File:John_Anglin_1960_Mugshot_by_FBI_(cropped).jpg",
+   "caption": "John Anglin, FBI photo",
+   "source": "FBI, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Then there's that letter, the one the FBI made public in twenty eighteen. Its writer claimed Frank Morris died in two thousand eight, and Clarence Anglin in twenty eleven. Nobody's been able to prove it either *way*.",
+   "lines": [
+    "Proof?",
+    "*Not either way*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "quote",
+   "say": "There's an active warrant, and the Marshals Service doesn't give up looking for people.",
+   "text": "There's an active warrant, and the Marshals Service doesn't give up looking for people.",
+   "by": "Deputy U.S. Marshal Michael Dyke",
+   "reader": "man",
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  },
+  {
+   "type": "photo",
+   "say": "Today, Alcatraz is a museum run by the National Park Service. Wikipedia says it drew about one and a half million visitors a year, as of twenty ten. And a lot of them come to see one cell in *particular*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Alcatraz_Island,_San_Francisco,_California_LCCN2011631789.tif",
+   "caption": "Alcatraz today",
+   "source": "Carol M. Highsmith, Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "So that's where it stands. Three men went into the water on a June night in nineteen sixty two. Nobody can say for sure where they came out. And until somebody can, the file stays *open*.",
+   "lines": [
+    "Nobody knows",
+    "*for sure*"
+   ],
+   "source": "Wikipedia, June 1962 Alcatraz escape attempt"
+  }
+ ]
+}
