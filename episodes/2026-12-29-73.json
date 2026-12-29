@@ -1,0 +1,492 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "scene",
+ "title": "The Galveston Hurricane of 1900",
+ "description": "The story of the Galveston hurricane of September 8, 1900, the deadliest natural disaster in U.S. history: the rich island city, Isaac Cline and the Weather Bureau, the Category 4 storm and its surge over an island no higher than 8.7 feet, the St. Mary's orphanage, the grim weeks after, and how Galveston voted for a seawall and raised the whole city, only to lose its place to Houston. Figures from Wikipedia, attributed. NOAA, Library of Congress and other public domain photos, credited.",
+ "tags": [
+  "Galveston hurricane",
+  "1900",
+  "Galveston Texas",
+  "Isaac Cline",
+  "seawall",
+  "deadliest hurricane",
+  "Texas history",
+  "natural disaster",
+  "Gulf Coast",
+  "American history"
+ ],
+ "thumb": [
+  "8,000 LIVES",
+  "*ONE NIGHT*"
+ ],
+ "thumb_item": "https://commons.wikimedia.org/wiki/File:A_big_tip_in_Galveston2.jpg",
+ "links": [
+  {
+   "name": "Wikipedia: 1900 Galveston hurricane",
+   "url": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane"
+  },
+  {
+   "name": "Wikipedia: Galveston Seawall",
+   "url": "https://en.wikipedia.org/wiki/Galveston_Seawall"
+  },
+  {
+   "name": "Wikipedia: Isaac Cline",
+   "url": "https://en.wikipedia.org/wiki/Isaac_Cline"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "say": "Saturday evening, September eighth, nineteen hundred. Galveston, Texas. By morning, houses like this one would be knocked off their foundations, or simply *gone*.",
+   "item": "https://commons.wikimedia.org/wiki/File:A_big_tip_in_Galveston2.jpg",
+   "caption": "A house tipped over by the storm, Galveston",
+   "source": "Griffith & Griffith, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the highest point in the whole city was only |eight point seven feet above sea level. And the water that night rose higher than *that*.",
+   "kicker": "Highest point in town",
+   "value": 8.7,
+   "suffix": " ft",
+   "decimals": 1,
+   "label": "above sea level, in 1900",
+   "tone": "red",
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says it's still the deadliest natural disaster in American history. Not one of the deadliest. The deadliest. And it changed Galveston forever. Not just how it looked, but how *high* it sat.",
+   "lines": [
+    "The deadliest",
+    "*in U.S. history*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Galveston hurricane of nineteen hundred. A rich city on a sandbar, a storm that almost nobody was ready for, and the wall they built so it would never happen *again*.",
+   "text": "The Galveston Hurricane of 1900",
+   "line": "September 8, 1900"
+  },
+  {
+   "type": "chapter",
+   "say": "First, the city. |Chapter one. |The *island*.",
+   "number": 1,
+   "title": "The Island",
+   "line": "*Galveston, 1900*"
+  },
+  {
+   "type": "card",
+   "say": "Galveston sat on a long, narrow island off the Texas coast. In nineteen hundred, Wikipedia says, it had thirty seven thousand, seven hundred eighty eight people. The fourth largest city in *Texas*.",
+   "lines": [
+    "The fourth largest",
+    "*city in Texas*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't just big. It was rich. Wikipedia says people called it the Wall Street of the Southwest. It was one of the busiest ports in the whole *country*.",
+   "lines": [
+    "Wall Street",
+    "*of the Southwest*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "And the weather? People followed it on maps like this one. But in nineteen hundred, there weren't any satellites, and there wasn't any radar. A storm out at sea was very hard to *track*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Galveston_Hurricane_(1900)_SWA.JPG",
+   "caption": "A 1900 weather map of the storm",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "The man in charge of watching the weather was Isaac Cline, who ran the local Weather Bureau office. And back in eighteen ninety one, Wikipedia says, he'd written that a strong hurricane couldn't hit Galveston *Island*.",
+   "lines": [
+    "It can't",
+    "*happen here*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "quote",
+   "say": "Simply an absurd delusion.",
+   "text": "Simply an absurd delusion.",
+   "by": "Isaac Cline's view of the danger, as quoted by Erik Larson",
+   "reader": "man",
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "Here's the storm's path, from a modern map. It came up through the Caribbean, crossed the Gulf of Mexico, and headed straight for the Texas coast. Straight for a city that sat barely above the *waves*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1900_Galveston_hurricane_track.png",
+   "caption": "The track of the 1900 storm",
+   "source": "Public domain map, Wikimedia Commons"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, it came. |Chapter two. |The *storm*.",
+   "number": 2,
+   "title": "The Storm",
+   "line": "*September 8*"
+  },
+  {
+   "type": "photo",
+   "say": "This is the official Weather Bureau map for September seventh, the day before. You can see the storm as a tight set of circles, down in the *Gulf*.",
+   "item": "https://commons.wikimedia.org/wiki/File:1900_Galveston_hurricane_weather_map_9-7-1900_(6977013).jpg",
+   "caption": "Weather Bureau map, September 7, 1900",
+   "source": "NOAA Library, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says Cline is credited with putting out a warning without permission from his bosses. But accounts of exactly what he did, and how hard he tried, are *disputed*.",
+   "lines": [
+    "A warning,",
+    "*but how much?*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the storm made landfall around eight o'clock that night, south of Houston, as a Category four *hurricane*.",
+   "lines": [
+    "Category",
+    "*four*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "stat",
+   "say": "Modern estimates put its strongest winds at about |one hundred forty five miles an hour. At the time, people estimated less. But survivors saw heavy objects flying through the *air*.",
+   "kicker": "Peak winds",
+   "value": 145,
+   "suffix": " mph",
+   "label": "about 235 km/h",
+   "tone": "red",
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "bars",
+   "say": "And here's the problem, in feet. |The highest point on the island was eight point seven feet. |The storm surge was more than fifteen feet. It washed over the entire *island*.",
+   "title": "Land and water, in feet",
+   "items": [
+    {
+     "label": "Highest point in town",
+     "value": 8.7,
+     "tone": "ink"
+    },
+    {
+     "label": "The storm surge",
+     "value": 15,
+     "tone": "red"
+    }
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "Eyewitnesses said the water rose about four feet in just four seconds. Think about that. There wasn't anywhere high enough to *go*.",
+   "lines": [
+    "Four feet",
+    "*in four seconds*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "This is the Weather Bureau's map for September eighth, the day it hit. That night, the storm on this map came ashore right on top of *Galveston*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Galveston_hurricane_weather_map_9-8-1900_(311509).jpg",
+   "caption": "Weather Bureau map, September 8, 1900",
+   "source": "NOAA Library, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "When the sun came up, people saw what was left. |Chapter three. |The *morning*.",
+   "number": 3,
+   "title": "The Morning",
+   "line": "*September 9*"
+  },
+  {
+   "type": "stat",
+   "say": "Nobody knows exactly how many people died. Nobody ever will. Wikipedia says estimates run from six thousand to twelve thousand. The number most often cited in official reports is |eight thousand.",
+   "kicker": "Deaths, the usual figure",
+   "value": 8000,
+   "label": "estimates run 6,000 to 12,000",
+   "tone": "red",
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "This is what much of the city looked like. Whole neighborhoods turned into piles of lumber, with people climbing through the *wreckage*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Galveston_Hurricane_of_1900.jpg",
+   "caption": "Wreckage after the storm",
+   "source": "Galveston photographers, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Even the weatherman wasn't safe. Isaac Cline's own house collapsed. Wikipedia says thirty two people who'd taken shelter there were killed, including his *wife*.",
+   "lines": [
+    "His own",
+    "*house*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "Churches were wrecked too. This is St. Patrick's, after the storm. Even big stone and brick buildings couldn't stand up to the *water*.",
+   "item": "https://commons.wikimedia.org/wiki/File:St_Patrick's_Church,_Galveston_hurricane,_1900.jpg",
+   "caption": "St. Patrick's Church after the storm",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "And then there's the story that's hardest to tell. The orphanage. Wikipedia says St. Mary's Orphans Asylum held ninety three children and ten sisters. Only three children survived. None of the sisters *did*.",
+   "lines": [
+    "St. Mary's",
+    "*Orphans Asylum*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the sisters tied themselves to six to eight children each with clothesline, trying to keep them together, as the building came *down*.",
+   "lines": [
+    "Tied together",
+    "*with clothesline*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia puts the damage at more than |thirty five point four million dollars, in nineteen hundred money. That's about one point three billion today.",
+   "kicker": "Damage, in 1900 dollars",
+   "value": 35.4,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 1,
+   "label": "about $1.3 billion today",
+   "tone": "gold",
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "There were so many dead that the city couldn't bury them. Wikipedia says about seven hundred bodies were taken out to sea, but the currents brought many of them back to *shore*.",
+   "lines": [
+    "Too many",
+    "*to bury*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "So, in the end, they had to burn them. Wikipedia says funeral pyres burned day and night for several weeks. And fifty Black men were forced, at gunpoint, to help with the bodies. It was brutal *work*.",
+   "lines": [
+    "For several",
+    "*weeks*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "list",
+   "say": "So here's where things stood, from Wikipedia. |A city of about thirty seven thousand people. |About eight thousand dead, by the most cited count. |And more than thirty five million dollars in damage, in nineteen hundred *money*.",
+   "title": "What the storm left",
+   "points": [
+    "A city of about 37,800",
+    "About 8,000 dead",
+    "Over $35 million in damage"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "chapter",
+   "say": "Galveston had a choice. Leave, or fight back. |Chapter four. |The *wall*.",
+   "number": 4,
+   "title": "The Wall",
+   "line": "*1902 to 1904*"
+  },
+  {
+   "type": "card",
+   "say": "Galveston didn't quit. It couldn't afford to. Wikipedia says cotton was moving through the port again within three weeks of the storm. The city wanted to stay in *business*.",
+   "lines": [
+    "Back in",
+    "*three weeks*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "In November nineteen oh two, Wikipedia says, the people of Galveston voted on paying for a seawall. The result was three thousand eighty five for it. Twenty one *against*.",
+   "lines": [
+    "3,085",
+    "*to 21*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "Building started that same year, nineteen oh two, and the work went on for a long time. This photo shows the new concrete seawall going up in nineteen oh two. Every section had to be poured and set, one after *another*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Concrete_Seawall_Galveston_1902.jpeg",
+   "caption": "Building the seawall, 1902",
+   "source": "Public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And it was tall. Wikipedia says the first three miles stood about |seventeen feet high. Taller than the surge that had wrecked the *city*.",
+   "kicker": "The first seawall",
+   "value": 17,
+   "suffix": " ft",
+   "label": "high, along the first 3 miles",
+   "tone": "teal",
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a man standing on a finished section, in a photo from the Bain News Service. Look at the size of it next to him. That's a lot of *concrete*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Man_standing_on_portion_of_seawall_built_after_the_hurricane_and_flood_of_1900,_Galveston,_Texas_LCCN2004680402.jpg",
+   "caption": "A finished section of the seawall",
+   "source": "Bain News Service, Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This old postcard shows the wall with a row of big rocks in front of it, to break the waves before they ever *hit*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Postcard_of_Galveston,_Texas,_seawall_(10001291).jpg",
+   "caption": "The seawall and its rocks, on a postcard",
+   "source": "Curt Teich & Company, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't built all at once, and it couldn't be. Wikipedia says the first stretch alone ran three miles. That's a lot of wall to pour by the *sea*.",
+   "lines": [
+    "Three miles,",
+    "*to start*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "Here's that postcard. Solid concrete, with the sections completed one at a time, and wooden forms still standing where the next piece would *go*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Postcard_of_Galveston,_Texas,_seawall_and_3-mile_concrete_sections_(10001290).jpg",
+   "caption": "The seawall in sections, on a postcard",
+   "source": "Clarke & Courts, public domain"
+  },
+  {
+   "type": "card",
+   "say": "The first piece was finished in July nineteen oh four. But they kept going. Wikipedia says the final section wasn't done until nineteen sixty *three*.",
+   "lines": [
+    "Finished in",
+    "*1963*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "This government photo shows part of the wall near Fort Crockett, an army post on the island. The wall ran right past *it*.",
+   "item": "https://commons.wikimedia.org/wiki/File:No._3,_Sea_Wall,_From_West_of_Rapid_Fire_Battery,_Fort_Crockett_-_NARA_-_278143.jpg",
+   "caption": "The seawall near Fort Crockett",
+   "source": "National Archives, public domain"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's how long it took, from Wikipedia. |Nineteen oh two, the vote, and building starts. |Nineteen oh four, the first section is done. |And nineteen sixty three, the last section is *finished*.",
+   "title": "Building the seawall",
+   "events": [
+    {
+     "year": "1902",
+     "text": "The vote, and work starts"
+    },
+    {
+     "year": "1904",
+     "text": "First section done"
+    },
+    {
+     "year": "1963",
+     "text": "Last section finished"
+    }
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "chapter",
+   "say": "And then they did something even bigger. |Chapter five. |The *lift*.",
+   "number": 5,
+   "title": "The Lift",
+   "line": "*Raising a city*"
+  },
+  {
+   "type": "card",
+   "say": "But they didn't stop at a wall. That wasn't enough. They decided to raise the whole city. Wikipedia says they pumped in about fifteen million cubic yards of sand, dredged from the shipping *channel*.",
+   "lines": [
+    "Raise",
+    "*the whole city*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "This postcard shows rows of pilings set into the sand in front of the wall, to help hold back the sea. It wasn't pretty. But it wasn't supposed to *be*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Postcard_of_Galveston,_Texas,_seawall_and_piling_for_breakwall_(10001289).jpg",
+   "caption": "Pilings in front of the seawall",
+   "source": "W. A. Hawkins, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "And they didn't just raise the ground. Wikipedia says more than |twenty one hundred buildings were lifted up too, some sections by as much as seventeen *feet*.",
+   "kicker": "Buildings raised",
+   "value": 2100,
+   "suffix": "+",
+   "label": "some sections up to 17 feet",
+   "tone": "gold",
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "And once it was built, the wall became part of everyday life. People used it for fun too. This old photo shows crowds on the beach right in front of it. A wall built out of grief became a place to spend a *Sunday*.",
+   "item": "https://commons.wikimedia.org/wiki/File:GreatSeawallOfGalveston.jpg",
+   "caption": "Crowds on the beach by the seawall",
+   "source": "Herbert A. French, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "This postcard even says it out loud. One of the finest places in the world, and the wall has saved Galveston many *times*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Postcard_of_Galveston,_Texas,_seawall_and_beach_(10001292).jpg",
+   "caption": "Cars along the seawall, on a postcard",
+   "source": "Public domain"
+  },
+  {
+   "type": "card",
+   "say": "Sadly, Galveston never got its old crown back. Wikipedia says business shifted north to Houston, which took off after oil was found at Spindletop in January nineteen oh *one*.",
+   "lines": [
+    "Then came",
+    "*Houston*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "card",
+   "say": "And then, when the Houston Ship Channel opened in nineteen fourteen, Wikipedia says, it ended Galveston's hopes of getting back its old *status*.",
+   "lines": [
+    "The ship",
+    "*channel*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  },
+  {
+   "type": "photo",
+   "say": "Today, Wikipedia says, the seawall stretches more than ten miles, a lot longer than the first three. People walk it, bike it and watch the sunset from it. Most of them never think about why it's *there*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Gfp-texas-galveston-shoreline-of-seawall-blvd.jpg",
+   "caption": "The seawall today",
+   "source": "Yinan Chen, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But the people of Galveston remember. About eight thousand lives, a whole city sitting on a sandbar, and a wall seventeen feet tall that said, never *again*.",
+   "lines": [
+    "Never",
+    "*again*"
+   ],
+   "source": "Wikipedia, 1900 Galveston hurricane"
+  }
+ ]
+}
