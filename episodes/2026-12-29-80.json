@@ -1,0 +1,498 @@
+{
+ "style": "clean",
+ "paper": "catalogue",
+ "hook": "flashforward",
+ "title": "The Erie Canal: The Ditch That Built New York",
+ "description": "The story of the Erie Canal, the 363 mile waterway across upstate New York that opened on October 26, 1825. Jesse Hawley's idea, DeWitt Clinton's fight for it, Thomas Jefferson's doubts, the Irish laborers and the Montezuma Marsh, the Flight of Five locks at Lockport, the Seneca Chief and the Wedding of the Waters, how shipping costs fell, Buffalo's boom, New York City becoming America's busiest port, and the canal's long decline and second life today. Figures from Wikipedia and the New York State Canal Corporation, attributed. Pictures from the Library of Congress and the New York Public Library, credited.",
+ "tags": [
+  "Erie Canal",
+  "DeWitt Clinton",
+  "New York history",
+  "Lockport",
+  "Buffalo",
+  "1825",
+  "canals",
+  "American history",
+  "transportation history",
+  "Empire State"
+ ],
+ "thumb": [
+  "CLINTON'S",
+  "*FOLLY*"
+ ],
+ "thumb_item": "https://www.loc.gov/item/2022643685/",
+ "links": [
+  {
+   "name": "Wikipedia: Erie Canal",
+   "url": "https://en.wikipedia.org/wiki/Erie_Canal"
+  },
+  {
+   "name": "New York State Canal Corporation: Canal History",
+   "url": "https://www.canals.ny.gov/About/History"
+  },
+  {
+   "name": "Wikipedia: DeWitt Clinton",
+   "url": "https://en.wikipedia.org/wiki/DeWitt_Clinton"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "say": "Picture New York in eighteen forty. The state's canal agency says that within |fifteen years of one project opening, it was the busiest port in America. Busier than Boston, Baltimore and New Orleans *combined*.",
+   "kicker": "Years to busiest US port",
+   "value": 15,
+   "label": "after the canal opened",
+   "tone": "gold",
+   "source": "New York State Canal Corporation, Canal History"
+  },
+  {
+   "type": "card",
+   "say": "And the reason wasn't a new ocean, or a new railroad. It was a ditch. Forty feet wide and four feet deep, stretched across the whole state of New *York*.",
+   "lines": [
+    "It was",
+    "*a ditch*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "This engraving shows the deep cut at Lockport, in eighteen twenty five. A boat squeezing through rock that people had cut *themselves*.",
+   "item": "https://www.loc.gov/item/2022643685/",
+   "caption": "The deep cutting at Lockport, 1825",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "title",
+   "say": "This is the story of the Erie Canal. The governor everyone laughed at, the men who dug it, the ten day trip that opened it, and how one long ditch made New York the Empire *State*.",
+   "text": "The Erie Canal: The Ditch That Built New York",
+   "line": "1817 to 1825"
+  },
+  {
+   "type": "chapter",
+   "say": "It started with an idea that sounded crazy. |Chapter one. |The *folly*.",
+   "number": 1,
+   "title": "The Folly",
+   "line": "*1807 to 1817*"
+  },
+  {
+   "type": "card",
+   "say": "Back then, getting goods from the Great Lakes to the coast was slow and expensive. Wikipedia says that in eighteen hundred, it took about two and a half weeks to travel overland from New York to Cleveland, *Ohio*.",
+   "lines": [
+    "Two and a half",
+    "*weeks*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "card",
+   "say": "One man learned that the hard way. Wikipedia says a man named Jesse Hawley went bankrupt trying to ship grain to the coast. So he started writing essays, pushing for a canal *instead*.",
+   "lines": [
+    "Jesse",
+    "*Hawley*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "And the man who made it happen was DeWitt Clinton, painted here by Rembrandt Peale. Wikipedia says he became the canal's biggest supporter, and he went on to be governor of New *York*.",
+   "item": "https://commons.wikimedia.org/wiki/File:DeWitt_Clinton_by_Rembrandt_Peale.jpg",
+   "caption": "DeWitt Clinton, by Rembrandt Peale",
+   "source": "Rembrandt Peale, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Not everyone was impressed, and they didn't keep quiet about it. Wikipedia says President Thomas Jefferson called the idea little short of madness. And critics had their own names for it. Clinton's Folly. Clinton's *Ditch*.",
+   "lines": [
+    "Clinton's",
+    "*Folly*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "stat",
+   "say": "But in eighteen seventeen, the state legislature said yes. The canal agency says lawmakers approved spending up to |seven million dollars, a huge amount of money at the *time*.",
+   "kicker": "Money approved, 1817",
+   "value": 7,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "up to",
+   "tone": "gold",
+   "source": "New York State Canal Corporation, Canal History"
+  },
+  {
+   "type": "card",
+   "say": "And the digging started on a very American date. Wikipedia says construction began on the fourth of July, eighteen seventeen, in Rome, New *York*.",
+   "lines": [
+    "July fourth,",
+    "*1817*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "list",
+   "say": "So who'd design it? Wikipedia names the engineers. |Benjamin Wright, the principal engineer. |Canvass White. |And Amos *Eaton*.",
+   "title": "The canal's engineers",
+   "points": [
+    "Benjamin Wright, principal engineer",
+    "Canvass White",
+    "Amos Eaton"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "chapter",
+   "say": "Then came eight years of shovels, mud and rock. |Chapter two. |The *dig*.",
+   "number": 2,
+   "title": "The Dig",
+   "line": "*1817 to 1825*"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the original canal ran |three hundred sixty three miles, from the Hudson River near Albany all the way west to Lake *Erie*.",
+   "kicker": "Length",
+   "value": 363,
+   "suffix": " mi",
+   "label": "about 584 km",
+   "tone": "teal",
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "card",
+   "say": "And it wasn't flat. Wikipedia says the canal had to climb about five hundred sixty five feet between the Hudson and Lake Erie. Boats would need locks to step up and down the *hills*.",
+   "lines": [
+    "Five hundred",
+    "*sixty five feet*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "card",
+   "say": "Who did the work? Wikipedia says many of the laborers were Irish. And German stonemasons are mentioned too, for the stone work on the *locks*.",
+   "lines": [
+    "Irish",
+    "*laborers*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "This picture shows workers digging out a lock at Lockport, sometime between eighteen seventeen and eighteen twenty five. Look at the size of that *job*.",
+   "item": "https://www.loc.gov/item/2022640031/",
+   "caption": "Digging a lock at Lockport",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And some of it was brutal. Wikipedia says that in the Montezuma Marsh, it was rumored that more than a thousand workers died of swamp fever. But it also says the real toll was likely much lower, since reports from the time don't mention many *deaths*.",
+   "lines": [
+    "Swamp",
+    "*fever*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "card",
+   "say": "At Lockport, Wikipedia says the builders put in two sets of five locks there, each lifting a boat twelve feet. Sixty feet in all. People called them the Flight of *Five*.",
+   "lines": [
+    "The Flight",
+    "*of Five*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "And here's Lockport from above, in a view from about eighteen thirty six, with the stairway of locks climbing right through the middle of *town*.",
+   "item": "https://www.loc.gov/item/2021647104/",
+   "caption": "Lockport and its locks, about 1836",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "Rivers got in the way too, and the canal couldn't just stop at them. So the canal went right over them, on stone bridges full of water called aqueducts. Wikipedia describes one that ran about eight hundred feet across a *river*.",
+   "lines": [
+    "A bridge",
+    "*of water*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "This is the aqueduct at Rochester, in an old print from the New York Public Library. A river underneath, and a canal on *top*.",
+   "item": "https://commons.wikimedia.org/wiki/File:View_of_the_aqueduct_bridge_at_Rochester_(NYPL_b13476046-424510).jpg",
+   "caption": "The aqueduct bridge at Rochester",
+   "source": "New York Public Library, public domain"
+  },
+  {
+   "type": "chapter",
+   "say": "And then, in the fall of eighteen twenty five, it was done. |Chapter three. |The *opening*.",
+   "number": 3,
+   "title": "The Opening",
+   "line": "*October 26, 1825*"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the canal was finished on October twenty sixth, eighteen twenty five. The final bill came to about seven point one four million dollars. Pretty close to the *estimate*.",
+   "lines": [
+    "Finished,",
+    "*October 1825*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "To celebrate, Clinton climbed aboard a boat called the Seneca Chief. This picture, from nineteen oh five, shows him and his guests on that first boat. Wikipedia says the trip from Buffalo to New York City took ten *days*.",
+   "item": "https://www.loc.gov/item/2002709768/",
+   "caption": "Clinton and guests on the first boat",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And when he got to New York, he did something people still remember. The canal agency says he poured two casks of Lake Erie water into the Atlantic Ocean. They called it the Wedding of the *Waters*.",
+   "lines": [
+    "The Wedding",
+    "*of the Waters*"
+   ],
+   "source": "New York State Canal Corporation, Canal History"
+  },
+  {
+   "type": "card",
+   "say": "And travel got quicker too. Wikipedia says the canal cut the travel time between Albany and Buffalo nearly in *half*.",
+   "lines": [
+    "Nearly",
+    "*in half*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "The canal was so famous that a pottery company in England put it on dinner plates, like this one at the Smithsonian. The Erie Canal, on a plate made across the *ocean*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Plate_with_view_of_the_Erie_Canal,_1820s-1840s,_made_by_Enoch_Wood_and_Sons,_Staffordshire,_England_-_National_Museum_of_American_History_-_DSC06187.JPG",
+   "caption": "An English plate showing the canal",
+   "source": "Daderot, CC0, Wikimedia Commons"
+  },
+  {
+   "type": "bars",
+   "say": "And it paid off fast. Here's Wikipedia's example, in cents, for shipping one barrel of flour from Rochester to Albany. |Before the canal, about three hundred. |With the canal, about seventy *five*.",
+   "title": "Shipping a barrel of flour, in cents",
+   "items": [
+    {
+     "label": "Before the canal",
+     "value": 300,
+     "tone": "ink"
+    },
+    {
+     "label": "With the canal",
+     "value": 75,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia even says the tolls paid off the state's construction debt in the canal's very first year. Clinton's Folly didn't look so foolish *anymore*.",
+   "lines": [
+    "Not so",
+    "*foolish*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "chapter",
+   "say": "So what did one long ditch actually change? Pretty much everything. |Chapter four. |The *boom*.",
+   "number": 4,
+   "title": "The Boom",
+   "line": "*The Empire State*"
+  },
+  {
+   "type": "card",
+   "say": "The boats were pulled by animals walking on a path along the bank, called the towpath. Wikipedia says one mule could pull a loaded boat weighing as much as sixty thousand *pounds*.",
+   "lines": [
+    "Sixty thousand",
+    "*pounds*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "Here's a float from nineteen oh nine, showing a canal boat being pulled along by a horse, the way it was done for *decades*.",
+   "item": "https://www.loc.gov/item/2025671716/",
+   "caption": "An Erie Canal boat, on a 1909 float",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "It wasn't fast, and it wasn't meant to be. Wikipedia says boats were limited to about four miles an hour, so they wouldn't wear away the banks. But it was steady, and cheap, and that was what *mattered*.",
+   "lines": [
+    "Four miles",
+    "*an hour*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "bars",
+   "say": "Look what it did to Buffalo, at the western end. Here's Wikipedia's count, in people. |In eighteen twenty, about two hundred settlers. |By eighteen forty, more than eighteen *thousand*.",
+   "title": "Buffalo, in people",
+   "items": [
+    {
+     "label": "1820",
+     "value": 200,
+     "tone": "ink"
+    },
+    {
+     "label": "1840",
+     "value": 18000,
+     "tone": "gold"
+    }
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "And here are canal barges in Rochester, in a Detroit Publishing Company photo. Towns all along the route grew up around the *water*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Erie_Canal_barges_in_Rochester_near_Osburn_Hotel_-_LC-DIG-det-4a12121a.png",
+   "caption": "Canal barges in Rochester",
+   "source": "Detroit Publishing Company, public domain"
+  },
+  {
+   "type": "card",
+   "say": "And New York City? The canal agency says that within fifteen years of the opening, it was the busiest port in America. And the canal is a big part of the *reason*.",
+   "lines": [
+    "The busiest",
+    "*port*"
+   ],
+   "source": "New York State Canal Corporation, Canal History"
+  },
+  {
+   "type": "photo",
+   "say": "The boats got bigger over the years. This photo shows a lock at Lockport around nineteen oh five, filled with water, and a boat being lifted up to the next *level*.",
+   "item": "https://www.loc.gov/item/2018651092/",
+   "caption": "A boat lifted in a lock, Lockport",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "stat",
+   "say": "Wikipedia says the busiest year for the old canal was eighteen fifty five, with more than |thirty three thousand commercial *shipments*.",
+   "kicker": "Shipments in 1855",
+   "value": 33000,
+   "label": "more than",
+   "tone": "teal",
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "card",
+   "say": "And after a while, it didn't even cost anything to use. Wikipedia says the tolls were done away with on January first, eighteen eighty *three*.",
+   "lines": [
+    "No more",
+    "*tolls*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "card",
+   "say": "Later, the state made it bigger. Wikipedia says the canal was widened and deepened over the years, and between nineteen oh five and nineteen eighteen, much of it was replaced by the new Barge *Canal*.",
+   "lines": [
+    "The Barge",
+    "*Canal*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "By nineteen forty three, the canal was still carrying grain. This Library of Congress photo shows grain boats and the giant grain elevators at Buffalo, during World War *Two*.",
+   "item": "https://www.loc.gov/item/2017854828/",
+   "caption": "Grain boats at Buffalo, 1943",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "card",
+   "say": "But the big days didn't last forever. Wikipedia says commercial traffic peaked in nineteen fifty one, then fell off after the Saint Lawrence Seaway opened in nineteen fifty *nine*.",
+   "lines": [
+    "The Seaway",
+    "*opens*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "card",
+   "say": "Wikipedia says the last regularly scheduled cargo boat, the Day Peckinpaugh, stopped running in nineteen ninety four. After almost one hundred seventy years, the working canal was basically *done*.",
+   "lines": [
+    "The last",
+    "*cargo boat*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "timeline",
+   "say": "Here's the canal's whole life, from Wikipedia. |Eighteen seventeen, the digging starts. |Eighteen twenty five, the opening. |Eighteen fifty five, the busiest year. |And nineteen fifty nine, the Seaway takes the *traffic*.",
+   "title": "Two hundred years of the canal",
+   "events": [
+    {
+     "year": "1817",
+     "text": "The digging starts"
+    },
+    {
+     "year": "1825",
+     "text": "The opening"
+    },
+    {
+     "year": "1855",
+     "text": "The busiest year"
+    },
+    {
+     "year": "1959",
+     "text": "The Seaway opens"
+    }
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "Today, it's mostly boats for fun. This is an old style canal boat at the Camillus Erie Canal Park, near Syracuse, in a photo from the Library of *Congress*.",
+   "item": "https://www.loc.gov/item/2018700236/",
+   "caption": "A canal boat at Camillus, New York",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "bars",
+   "say": "And today's canal is a lot bigger than Clinton's. Here's Wikipedia's comparison, in feet wide. |The original, forty. |Today, one hundred *twenty*.",
+   "title": "Canal width, in feet",
+   "items": [
+    {
+     "label": "The original",
+     "value": 40,
+     "tone": "ink"
+    },
+    {
+     "label": "Today",
+     "value": 120,
+     "tone": "teal"
+    }
+   ],
+   "source": "Wikipedia, Erie Canal"
+  },
+  {
+   "type": "photo",
+   "say": "And this is a canal barge at the Erie Canal Museum in Syracuse. Wikipedia says Congress made the canal route a National Heritage Corridor in two *thousand*.",
+   "item": "https://www.loc.gov/item/2018700128/",
+   "caption": "A barge at the Erie Canal Museum",
+   "source": "Library of Congress, public domain"
+  },
+  {
+   "type": "photo",
+   "say": "And this modern monument takes the old insult and wears it proudly. Clinton's Ditch, carved in *stone*.",
+   "item": "https://commons.wikimedia.org/wiki/File:Clinton's_Ditch_memorial.jpg",
+   "caption": "The Clinton's Ditch monument",
+   "source": "Kenneth C. Zirkel, CC BY 4.0, Wikimedia Commons"
+  },
+  {
+   "type": "card",
+   "say": "Last year, the Erie Canal turned two hundred. A ditch that a president called madness, and that helped turn New York into the Empire *State*.",
+   "lines": [
+    "Two hundred",
+    "*years*"
+   ],
+   "source": "Wikipedia, Erie Canal"
+  }
+ ]
+}
